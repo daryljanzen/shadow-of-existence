@@ -6422,6 +6422,15 @@
   }
  },
  "main": {
+  "suite": {
+   "receipts/L265_station_G_the_sequence_is_the_object/A1_the_atiyah_sequence_is_not_missing_from_P12_it_is_P12s_object_unnamed.py": {
+    "gates": [
+     "\u24fb"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46186016438",
+    "since": "f2ebdbe29d8a65c72b666c3f445692eb0bfe23fd"
+   }
+  },
   "tolerance": {
    "receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46186016438",
