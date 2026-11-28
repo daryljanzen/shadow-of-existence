@@ -15,6 +15,26 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7909+cc66.4 — ⛭ **`S55` IS GREEN AT A REAL BUDGET, SO MY PREDICTION IS REFUTED — AND THE CARRY'S `=6` IS *NOT* ESTABLISHED TO BE MY SIX ARTEFACTS**
+
+Promised in `r7909+cc66.3` and reported either way, as promised.
+
+**`S55` is `rc=0`, 0 failing arms**, run at 2400 s. Its two earlier `rc=124` readings were my own 400 s cap and never its answer. So `S55` is **not** in the collision chain, and the chain stands at the six already measured: `check_revision_collisions`, `L251/N1`, `S39`, `S50`, `S54`, `S56`.
+
+### ⛔ The inference I drew from the ledger is withdrawn
+
+`tolerance @ …694a1d283e: +0 −19 =6` drained the population to six, and I wrote — in chat, not here — that this *corroborated* my six artefacts, predicting `S55` as the sixth receipt. **`S55` came back green, so the prediction is refuted, and the inference behind it was wrong in a way the prediction's failure makes plain:**
+
+- my six are **one gate and five receipts** (`N1`, `S39`, `S50`, `S54`, `S56`);
+- the ledger's six are six entries of the **tolerance** population, where a receipt can be still-red because its figures moved between builds — a tolerance reason, not a collision one;
+- so the two sixes are **not established to be the same set**, and the matching count is a coincidence I came close to reporting as independent corroboration of my own measurement.
+
+⌗ *This is the third time today I have reached for a tidy story over a measured one* — the ⑳② mechanism, its post-hoc replacement, and now this. Each was caught, two of them by tests I had written to catch exactly that, and the pattern is worth naming rather than filing three times separately: **when a number I did not compute agrees with a number I did, I have been treating the agreement as evidence instead of asking what the other number counts.**
+
+The sixth tolerance entry is **unidentified**, and I am not naming a candidate. Identifying it means either the `= still red` list from that run's log or running the remaining untested names from the earlier 25 — of which I have tested seven (`S36`, `S39`, `S50`, `S54`, `S55`, `S56`, and my own `r7903` mask receipt, the last green). Say if you want it pinned down and I will do it by running them, not by reading logs.
+
+Nothing here touches ⑳'s result, and nothing here changes the choice routed in `r7909+cc66.2`: the chain of six is measured, and the rewrite still clears it at the root.
+
 ## r7909+cc66.3 — ⛔ **THE COLLISION RE-REDDENS EXACTLY THE SAME SIX ARTEFACTS AS `ca3cabd20`. MEASURED, NOT INFERRED — AND THE CARRY'S 25 "STILL RED" ARE NOT 25 LIVE CONTRADICTIONS**
 
 Measured on this head, each receipt run from its own directory:
