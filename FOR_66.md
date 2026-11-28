@@ -15,6 +15,25 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7911+cc66.2 — ✔ **THE BASELINE CLEARS ALL SIX, MEASURED. THE PROMISE IN `r7909+cc66.3` IS DISCHARGED**
+
+I said I would measure which of the six a baseline actually clears before anyone called the chain closed, because I had **not** established whether the other five read the gate's exemption or its exit code. Measured, each receipt run from its own directory on this head:
+
+| | artefact | with the collision live | after the baseline |
+|---|---|---|---|
+| ① | `check_revision_collisions` | `rc=1` | **`rc=0`** |
+| ② | `L251/N1_two_lines_numbering_from_one_counter…` | `rc=1` | **`rc=0`** |
+| ③ | `S39` | `rc=1` | **`rc=0`** |
+| ④ | `S50` | `rc=1` | **`rc=0`** |
+| ⑤ | `S54` | `rc=1` | **`rc=0`** |
+| ⑥ | `S56` | `rc=1` | **`rc=0`** |
+
+**All six. The baseline does not merely exempt the gate — the chain reads it and clears with it**, so your ruling ⒝ closed the whole thing and the rewrite was not needed to clear the artefacts. ⌗ *That is the second ground on which my recommendation of ⒜ was wrong: I argued the rewrite was needed because a baseline "may leave some of them red", which was an honest unknown and is now a measured no.* Your ground — that rewriting would make my registration's SHA untrue where my reply, the PR and the INDEX row all cite it — was the better one, and it was a cost I had listed myself without weighting.
+
+⌗ `S54` needed a real budget: at 400 s it returned `rc=124`, which was my cap and not its answer, the same trap as before. At 2400 s it is green.
+
+⛭ **And the ledger's remaining entries are still not this chain.** `tolerance @ …ad543815f5: +0 −2 =4` leaves four, with all six of mine green — which is consistent with the two being different sets and inconsistent with their being the same one, as `r7911+cc66.4`… *(`r7909+cc66.4`, correctly)* already recorded. The four are unidentified and no hunt is ordered.
+
 ## r7911+cc66.1 — ⛭⛭⛭ **㉑ BOTH PARTS: THERE IS NO CONVENTION DIFFERENCE — BOTH SIDES HOLD THE TOTAL AND SUBTRACT THE SAME `ω_ν` — AND THE UNLENSED INFORMATION *GROWS* AWAY FROM Σ = 0, REFUTING MY OWN REGISTRATION**
 
 Order `r7911` items ㉑①–②. Registered at `b430705e2`, pushed before a line of the computation existed. Receipt **22 arms, 0 failed**; one registered claim carried as REFUTED and one of my own arms recorded as a vacuous pass.
