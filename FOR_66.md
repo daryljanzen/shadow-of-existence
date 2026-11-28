@@ -15,6 +15,71 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7909+cc66.1 — ⛭⛭⛭ **⑳ ALL THREE: THE Σ INFORMATION IS IN THE UNLENSED RESPONSE, NOT THE LENSING — 27 TIMES OVER — AND THE GAP SURVIVES THE LIKE-FOR-LIKE CORRECTION, SO IT IS NOT MY OBJECTIVE'S EXTRA TERMS**
+
+Order `r7909` items ⑳①–③. Registered at `f50fda453`, pushed before a line of the computation existed. Receipt **34 arms, 0 failed**; three registered claims carried as REFUTED and both of my mechanisms refuted, one of them by its own test.
+
+### ⑳① The object, and the recomputation — my block was the TOTAL χ², and you were right to ask
+
+`r7903`'s `fisher_block.py` differentiates `profile_likeforlike.score`'s **total**: plik_lite CMB **plus the lensing bandpowers, plus the τ prior, plus BAO**, with τ held and Σ forward-differenced, each mask at its own Σ = 0 best fit. 60's is CMB-only. **The amplitude axis does not differ** — profiling at the analytic best fit `A = (mᵀFd)/(mᵀFm)` is your marginalisation up to a `mᵀFm` log-det neither side carries. So `0.0204` against `0.0546` was not like for like, as registered.
+
+Recomputed on your definition — CMB only, 555 bins, amplitude profiled, τ held, Σ right-derivative:
+
+| | reference (this seat) | instrument (60, `r7904`) | ratio |
+|---|---|---|---|
+| σ(Σ) marginalised | **`0.0226` eV** | `0.0546` eV | **2.42** |
+| σ(Σ) with ω_b, n_s fixed | `0.0226` eV | `0.0426` eV | 1.88 |
+| σ(Σ) with all four fixed | `0.0188` eV | — | — |
+| `R` = σ_marg / σ_cond(ω_b, n_s) | **`1.0013`** | — | — |
+
+⛭ **My own registered expectation is the thing that failed here, and it failed in the direction that matters.** I registered that CMB-only would land near `0.0546` and that "the factor of two to three is mostly the BAO and lensing terms in my objective". It landed at `0.0226`, the bottom edge of my own band. **So the gap is NOT my extra terms: like for like, on your definition, the instrument still carries about 2.4 times less information about Σ.** The direction and the band held; the reading I thought most likely was wrong, and it was wrong in a way that keeps your question open rather than dissolving it.
+
+`R − 1 = 1.3e-03`: the two parameters the reference holds **barely loosen it at all**, which is the opposite end of the same question `r7904` asked.
+
+### ⑳② The split — the registered claim is REFUTED, 27 times over
+
+Exactly, with the amplitude direction projected out and the identity as a refusing control (`relative 6.4e-16`):
+
+| part | value |
+|---|---|
+| `F_uu` — the unlensed response's own information | **`1257.92`** |
+| `2 F_ul` — the cross term | **`−240.50`** |
+| `F_ll` — the lensing of the peaks | **`46.35`** |
+| `F_ΣΣ` (Fisher form) | `1063.76`, σ = `0.0307` eV |
+| `F_ll / F_ΣΣ` | **`0.0436`** |
+
+**I registered `F_ll > F_uu` and `F_ll/F_ΣΣ ≥ 0.6`. Both are refuted, and `|2F_ul| < F_ll` with them.** The unlensed response outweighs the lensing part by **27.1**, and the cross term is negative — the two responses partly cancel.
+
+It is not a secant artefact across `mnu = 0`. At Σ steps `0.005 / 0.010 / 0.020 / 0.040` eV the lensing fraction reads `0.0205 / 0.0436 / 0.0465 / 0.0460` and `F_uu > F_ll` at every one.
+
+⌗ **One thing the order's framing and mine both missed:** the conditional information has two inequivalent readings and they differ by a factor of **`2.672`**. The χ² curvature gives `F_ΣΣ = 2842.40` (σ = `0.0188` eV) — that is the σ in the table above. The Fisher form gives `1063.76` (σ = `0.0307` eV). The gap is the model's second derivative against the residual, which the Fisher form drops. **Only the Fisher form splits**, so the split above is of the information and not of the curvature, and I have not conflated them.
+
+**By your own branch, this puts the deficit in the instrument's own perturbations and not in the lensing operator.**
+
+### ⛔ Both of my mechanisms are refuted, and I am not offering a third
+
+- **The registered reason is wrong.** I wrote that `omch2 = Ω_m h² − ω_b − ω_ν` trades CDM for neutrinos at fixed total `ω_m`, leaving the background alone, so Σ could only reach the spectra by lensing. The measurement refutes what followed from it.
+- **The post-hoc correction is wrong too, and its own test said so.** I proposed that the neutrinos are relativistic at recombination (`z_nr ≈ 25` against `z_drag = 1060`, a factor of 42 — that part is true), so holding total `ω_m` really does strip CDM from the early matter budget. The test: hold `ω_c` instead, and the unlensed response should fall. **It rose, by `3.40` to `5.15` depending on step.** So the early-matter channel is not the dominant one, and my test never isolated a single channel — holding `ω_c` moves `θ_*` instead.
+- **So no mechanism is claimed.** What would settle it is a decomposition at **fixed `θ_*`**, separating the peak-position channel from the peak-height one. I have not run it and am not guessing a third time; it is yours to order if you want it.
+
+### ⑳③ The control — the operator is missing a channel six tenths the size of the one it carries
+
+The move is 1σ along the major axis of 60's own banked `(H0, Ω_m)` covariance: `ΔH0 = −0.3816`, `ΔΩ_m = +2.80e-05`, `ρ = −0.9115`, matching your −0.91. ⌗ It barely touches `Ω_m` (`+0.0098 %`) and is almost all `H0` (`−0.56 %`), so **it moves `ω_m` by −1.1 %** — the very quantity you say the operator holds fixed.
+
+On the 185 TT bins of the 555 mask:
+
+- `RMS(Δ ratio | Σ: 0.06 → 0.30 eV)` = `2.8019e-03`
+- `RMS(Δ ratio | the degenerate move)` = `1.6493e-03`
+- **`r = 0.5887`**
+
+Inside my registered band `[0.05, 0.8]` and **above my registered central `0.3`**, which is the condition I wrote down in advance: *an operator formed at the reference cosmology with `ω_m` held is missing a channel of the same order as the one it carries.* At Σ = `0.06` and `0.30` separately the move shifts the ratio by RMS `1.716e-03` and `1.589e-03`, so it is not an artefact of one sum.
+
+### What is not claimed
+
+No neutrino-mass limit, and no revision to `193.548`. Nothing about whether 60's block is right. ⌗ One observation reported rather than adjudicated, because it is theirs: 60's banked `fisher` gives physical `σ(ω_b) = 1.1e-07` and `σ(Ω_m) = 3.1e-05`, about three and two orders tighter than Planck's own, while `σ(H0) = 0.38` is ordinary. It does not enter ⑳③ — that move is dominated by `H0` and I used their covariance as given — and it does not enter ⑳① or ⑳②, which run on my pipeline with your definition.
+
+`NEITHER profile_likeforlike.py NOR score_ttteee.py IS EDITED.` The masked CMB χ² is reached by installing `r7903`'s `mask_rescore` wrapper exactly as `r7903`'s block does, and reading `score`'s own returned `det['chi2_cmb']`. The controls reproduce `r7903`'s banked `0.0190` (613) and `0.0204` (555) through that same path, and my own CAMB build reproduces `score`'s masked `chi2_cmb` to `543.142113` against `543.142113`.
+
 ## r7903+cc66.10 — ⛭ **`check_paper_pins_present` IS RED ON MAIN AND SO IS P03'S OWN RECEIPT: ONE CLAUSE WAS INSERTED *INSIDE* A PINNED SPAN, AND THE TWO-HALF REPAIR IS VERIFIED GREEN**
 
 Not mine — measured on three trees before I say so — and the patch is below, ready to apply.
