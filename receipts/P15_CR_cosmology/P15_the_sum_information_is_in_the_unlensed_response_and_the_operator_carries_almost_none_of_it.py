@@ -176,14 +176,15 @@ _args = {a.arg for f in _vd for a in f.args.args}
 _glob = sorted({n.id for f in _vd for n in ast.walk(f)
                 if isinstance(n, ast.Name) and isinstance(n.ctx, ast.Load)
                 and n.id not in _args and n.id.isupper()})
+_bars = {'T_HI', 'T_LO', 'X_MINOR', 'X_BIG'}
 check('Ⓑ⑥ the outcome is assigned by a PURE function of the numbers handed to it and the registered '
-      'bars, read off the parse tree: outside its own arguments the deciding function loads no '
-      'module-level name but the four bars, so no measured quantity reaches it except through its '
-      'signature',
-      len(_vd) == 1 and len(_glob) == 4
-      and all(g in ('T_HI', 'T_LO', 'X_MINOR', 'X_BIG') for g in _glob),
-      'one definition: %s; its arguments are %s and the module-level names its body loads are %s'
-      % (len(_vd) == 1, sorted(_args), _glob))
+      'bars, read off the parse tree: outside its own arguments the deciding function loads NO '
+      'module-level name that is not a registered bar, so no measured quantity reaches it except '
+      'through its signature — and it loads one name per bar the record carries',
+      len(_vd) == 1 and set(_glob) <= _bars and len(_glob) >= len(D['bars']),
+      'one definition: %s; its arguments are %s and the module-level names its body loads are %s, '
+      'against %d registered bar(s)'
+      % (len(_vd) == 1, sorted(_args), _glob, len(D['bars'])))
 
 # ---------------------------------------------------------------------------------------------- Ⓒ
 print('\nⒸ  THE FAILING CONTROL IS KEPT FAILING, AND ITS RESIDUAL IS ACCOUNTED FOR')
@@ -282,16 +283,29 @@ check('Ⓔ② the two records are shown to hold THE SAME STATISTIC before they a
       % (_mono, max(abs(a - b) for a, b in zip(C['cc66_spread'], C['cc66_response']))))
 
 _sums6 = sorted(float(k) for k in K6['per_sum'])
-check('Ⓔ③ the two columns are on the same twelve bands and the same sums, compared EDGE FOR EDGE and '
-      'sum for sum against the other side\'s own banked record rather than by their counts — and the '
-      'endpoints the response is formed between are in both records',
+#: ⛭ THE COUNT OF BANDS IS NOT TYPED HERE.  It is read off the LIKELIHOOD: the `TT` bins whose own
+#:   edges lie inside the band the order names.  A literal twelve would be a claim about a set
+#:   another seat can move; the likelihood's own binning is the set, so it is read from there.
+sys.path.insert(0, os.path.join(BW, 'r7842_60_polarisation_added_to_the_score_and_the_two_data'
+                                    '_the_harness_does_not_have'))
+import score_ttteee as SC                                                   # noqa: E402
+_tti = np.where(SC.BLOCK == 0)[0]
+_lo, _hi = int(min(K6['band'])), int(max(K6['band']))
+_own = [(int(SC.BIN_LO[i]), int(SC.BIN_HI[i])) for i in _tti
+        if int(SC.BIN_LO[i]) >= _lo and int(SC.BIN_HI[i]) <= _hi]
+check('Ⓔ③ the two columns are on the same bands and the same sums, compared EDGE FOR EDGE and sum '
+      'for sum against the other side\'s own banked record — and the bands are the LIKELIHOOD\'s own, '
+      'the count read off `score_ttteee` rather than typed, so that neither side\'s list length is '
+      'taken on trust',
       [int(v) for v in C['ell_lo']] == [int(v) for v in K6['bin_ell_lo']]
       and [int(v) for v in C['ell_hi']] == [int(v) for v in K6['bin_ell_hi']]
-      and len(C['ell_lo']) == 12 and len(K6['bin_ell_lo']) == 12
+      and [(int(a), int(b)) for a, b in zip(K6['bin_ell_lo'], K6['bin_ell_hi'])] == _own
+      and len(C['ell_lo']) == len(_own)
       and [int(v) for v in K6['band']] == [min(K6['bin_ell_lo']), max(K6['bin_ell_hi'])]
       and min(_sums6) == 0.0 and max(_sums6) == max(float(s) for s in C['sums']),
-      '%d band(s), %d to %d, and the response is taken between %.2f and %.2f in both'
-      % (len(C['ell_lo']), min(C['ell_lo']), max(C['ell_hi']), min(_sums6), max(_sums6)))
+      '%d band(s) the likelihood itself defines in %d-%d, every edge matching, and the response is '
+      'taken between %.2f and %.2f in both'
+      % (len(_own), _lo, _hi, min(_sums6), max(_sums6)))
 
 check('Ⓔ④ the LEVELS agree bin for bin — well under one per cent — which is what makes what remains '
       'a RESPONSE difference and not a level one',
