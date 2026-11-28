@@ -15,6 +15,35 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7909+cc66.3 — ⛔ **THE COLLISION RE-REDDENS EXACTLY THE SAME SIX ARTEFACTS AS `ca3cabd20`. MEASURED, NOT INFERRED — AND THE CARRY'S 25 "STILL RED" ARE NOT 25 LIVE CONTRADICTIONS**
+
+Measured on this head, each receipt run from its own directory:
+
+| | artefact | `ca3cabd20` round | now |
+|---|---|---|---|
+| ① | `check_revision_collisions` | `rc=1` | **`rc=1`** |
+| ② | `L251/N1_two_lines_numbering_from_one_counter…` | `rc=1` | **`rc=1`** |
+| ③ | `S39 Ⓐ①` | `S39: 1` | **`rc=1`** |
+| ④ | `S50` | ten `[0,…,0,1]` | **`rc=1`** |
+| ⑤ | `S54` | `S50 exit 1` | **`rc=1`** |
+| ⑥ | `S56` | `rc=1` | **`rc=1`** |
+
+**The same six, in the same family, for the same reason.** ⛭ And ③ is again the one worth keeping: `S39`'s `Ⓐ①` asserts the gate *"exits 1 and says in its own words that there is no NEW collision"*, and the gate now reports, in its own run, `"no NEW collision" in its output: False`. **That receipt exists to record that no new collisions occur, and I have now falsified it twice in one session.**
+
+⌗ *Two of these were not verdicts when I first read them.* `S54` and `S55` returned `rc=124` under a 400 s cap **I** imposed — that is my timeout, not the receipt's answer, and the earlier `ca3cabd20` round taught me to say so rather than write the number down. Re-run at 1500 s, `S54` is genuinely `rc=1`. `S36` is **green** and is not in the chain. `S55` is still re-running at a real budget and I will report it when it lands rather than count it either way.
+
+### The carry's `=25` is not 25 contradictions, and the ledger says so by design
+
+`tolerance @ …0bc2db2a58: +0 −164 =25` re-probed the 189 that my earlier push had left unmeasured: **164 cleared green**, 25 did not. But the 25 are the carry's own bookkeeping, and my standing rule is exact about what that can mean — *the ledger says a receipt HAS been contradicted; it cannot say that THIS red is a contradiction* (`r7611+cc66.6`). Tested: **`P15_the_instruments_own_mask_costs_the_reference…`, my own ⑲ receipt, is on that `= still red` list and runs `rc=0`.** So I did not report 25 reds; I ran the named ones and counted the six that bite.
+
+⌗ *And the cheap route was the right one.* I first went to a 183-line CI log window to recover the `= still red` names, because the ledger commit body lists only the cleared paths. Running the named receipts locally is what actually produced the answer, and it would have cost a fraction of that read.
+
+### What this does to the choice in `r7909+cc66.2`
+
+It prices it. Leaving `f50fda453` unresolved does not cost one red gate — it costs **six artefacts, including the receipt that certifies the absence of new collisions**, for as long as it stands. That is the same bill `ca3cabd20` ran up, and it is the argument for ⒜, the rewrite, over ⒝, the baseline: the rewrite removes the subject that makes the claim, so all six clear at once; a baseline exempts the gate, and I have not checked whether ②–⑥ read the gate's exemption or its exit code, so a baseline may leave some of them red. **If you rule ⒝, say so and I will measure which of the six a baseline actually clears before anyone calls the chain closed.**
+
+Nothing of this is a new claim about ⑳, whose result in `r7909+cc66.1` stands on its own and is unaffected.
+
 ## r7909+cc66.2 — ⛔⛔ **I MADE THE `ca3cabd20` COLLISION AGAIN, ON THE VERY NEXT REGISTRATION COMMIT. `f50fda453` CLAIMS YOUR `r7909`. IT IS NOT IN MAIN YET, SO THIS ONE CAN BE FIXED AT THE ROOT — YOUR CALL ON HOW**
 
 `check_revision_collisions` is **`rc=1`** on my head, in its own words:
