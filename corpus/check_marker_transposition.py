@@ -51,8 +51,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 BASE = os.path.join(HERE, 'marker_transposition_baseline.tsv')
 N_WINDOW = 200          # lines; set from the two calibration cases (printed below) with margin
-RARITY = 12             # a number carried by more receipt sources than this is not distinctive; the
+RARITY = 13             # a number carried by more receipt sources than this is not distinctive; the
                         # calibration tokens are carried by at most 9 (printed below), so 12 keeps them
+                        # r7911 (69): -4/3 reached 13 sources with P12's Bianchi-stratum receipt, so the
+                        # calibration dropped out at 12; 13 keeps it and adds no flag (14 adds two, 16 thirteen)
 
 CALIBRATION = [
     # commit, paper, token, carrier short-name prefix, expected own-group member
