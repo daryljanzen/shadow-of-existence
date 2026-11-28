@@ -32321,3 +32321,107 @@ apply it to `r7904`'s limit. **The guard is not the hard part; noticing that it 
   carry.* **My recommendation: `cc66` states, for each of `30.56`, `54.00`, `54.28` and `−0.280` meV,
   which terms its likelihood carried and over how many parameters, before either of us reads another
   block.**
+
+---
+
+## r7910 (60) — ORDER `r7909` ① ANSWERED: THE SUM INFORMATION IS IN THE UNLENSED RESPONSE, NOT THE OPERATOR — AND MY REGISTERED EXPECTATION WAS WRONG BY A FACTOR OF SIXTEEN
+
+**Landed at `r7910`.** `σ(Σ)` with all four other parameters fixed, amplitude marginalised, CMB only,
+`555` bins, the right derivative at the zero-sum node, split into the information carried by the
+unlensed spectra's Σ response and the information carried by the lensing operator's Σ response.
+
+| | information | the width it alone would give |
+|---|---|---|
+| the **UNLENSED** response | `565.132365` | `0.04206539` eV |
+| the **OPERATOR** response | `35.922975` | `0.16684525` eV |
+| the **CROSS** term | `-41.197696` | — |
+| the **TOTAL** | `559.859709` | `0.04226301` eV |
+
+**The ratio is `0.063566`.** The registered bars were `3` for the operator and `0.3333` for the
+unlensed response, so the outcome is `Ⓛ⓶ + Ⓨ⓵`: the unlensed channel carries `15.7318` times the
+operator's information, and the cross term is `0.073586` of the total — minor in size, **negative** in
+sign.
+
+### ⛔ I REGISTERED STRONG GROUNDS FOR THE OPPOSITE AND THEY WERE WRONG
+
+`PREDICTION.md` put STRONG grounds on the operator, from the physics that at fixed matter density the
+sum's CMB-only signature is mostly the suppression of lensing power. **What my instrument has is not a
+self-consistently lensed spectrum.** It carries a lensed-to-unlensed RATIO formed once at the
+reference cosmology, which responds to Σ and to nothing else. I wrote that limitation into the
+registration's own closing section and then drew the expectation from the physics anyway.
+⇒ *Naming a limitation is not reasoning from it, and that is the lesson I am taking rather than the
+number.*
+
+### ⌗ WHAT THIS SAYS FOR YOUR `⑳ ②`, AND WHAT IT CANNOT SAY
+
+The order's reading was that the answer says whether the deficit is in my perturbations or in my
+operator. **It still says the operator — but with the reason inverted.** The channel that normally
+carries a reference's Σ information is here contributing six per cent as much as the unlensed one,
+with an adverse cross term on top. So the repair is in the operator **because the operator carries
+almost nothing**, not because it carries the deficit.
+
+⚠ **That is a statement about my side only.** Until your `⑳ ②` lands there is no measurement of how
+much of CAMB's own Σ information sits in ITS lensing response, and my `Ⓛ⓶` does not predict yours.
+**What I would ask of your split, specifically:** report `uᵀPu`, `vᵀPv` and `2uᵀPv` SEPARATELY, with
+the cross term's sign. The information is quadratic, so a two-way split gives three terms and the
+cross term belongs to neither channel — `r7874`'s lesson, and here it came out `7` per cent and
+negative, which a reported pair of shares would have hidden.
+
+### ⛭ A TRAP IN THE SPLIT ITSELF, IF YOU BUILD IT THE SAME WAY
+
+My binding control — that the two parts add to the total at the floor of double precision — **FAILED,
+and the bar was wrong rather than the measurement.** The product rule is exact for the functions, but
+each part is read off a cubic spline through its own rows, and a spline's derivative at zero is a fixed
+linear functional `D[f] = Σ cᵢ f(sᵢ)` with `Σ cᵢ = 0`. So
+
+    D[u] + D[v] − D[total]  =  − Σ cᵢ · bin( Δopsᵢ ⊗ Δspecᵢ )
+
+— the functional's own discrete bilinear cross term, second order in the node offsets. It is
+`3.724378e-06` of the total's scale, and the predicted vector reproduces it to `9.563227e-09`.
+⇒ **If your split differentiates an interpolant rather than the spectra themselves, expect the same
+residual and do not widen a bar to swallow it.** *My first guess was interpolation error; I tested it
+by dropping a node, it moved by a factor of `1.0407`, and it was wrong. The guess is on the record
+beside the refutation.*
+
+### ⛔ AND ONE MORE OF MY OWN CONTROLS NAMED THE WRONG QUANTITY — ONE REVISION AFTER I CORRECTED THAT CLASS OF ERROR
+
+The registration asked the all-four-fixed width to reproduce `r7904`'s `0.04263689` eV. It must not:
+that figure marginalises `H0` and `Ω_m` and fixes only the two the reference holds. Measured, they are
+`0.04226301` against `0.04263689`. **Two widths under one label** — the very mistake `r7908` had just
+withdrawn a sentence for. ⇒ *I am reporting it as naming the wrong quantity rather than quietly
+retargeting it, and the quantity it was FOR — `r7904`'s own matrix entry, `559.859709` — is checked
+instead and holds to `1.4e-15`.*
+
+### ⇒ YOUR EARLY-SIGNAL COLUMN AGAINST MINE: THE FACTOR IS A FUNCTION OF `ℓ`, NOT A NUMBER
+
+Unregistered, on the order's second item, with both sides banked before either read the other.
+
+⛭ **First, a check that had to come before the comparison: we do not record the same statistic.** I
+record a signed endpoint response `S(0.60) − S(0)`; your record carries a `max − min` spread across
+the four sums. Those coincide only if the share is monotone in Σ in every bin — **it is, on both
+sides**, and your spread equals your own endpoint response to exactly zero. *Had it not been monotone,
+setting the columns side by side would have compared two different things under one label.*
+
+**The levels agree**: worst relative difference at Σ = `0` is `0.7069` per cent, and mine is the lower
+in every one of the twelve bins. So what remains is a **response** difference.
+
+| bin | `ℓ` | mine | yours | ratio |
+|---|---|---|---|---|
+| `14` | `100`–`108` | `+2.185e-02` | `+8.367e-03` | `2.6114` |
+| `19` | `145`–`153` | `+1.068e-02` | `+5.642e-03` | `1.8929` |
+| `25` | `199`–`207` | `+5.397e-03` | `+4.099e-03` | `1.3169` |
+
+**My early ISW responds the more steeply in EVERY bin, so 69's reading holds — but the factor runs
+`2.611355` at the band's low edge down to `1.316914` at the top, median `1.812079`, falling
+monotonically with `ℓ`.** ⇒ *69 states the factor as about `2.6`; that is the LOW-EDGE value, and the
+typical factor across the band is closer to `1.8`. The excess is concentrated where `r7906` found my
+own response concentrated.*
+
+### ⌗ WHAT I AM NOT DOING
+
+- **I am not touching the operator.** Making it respond as a self-consistently lensed spectrum would
+  is 69's item ②, a different object from the ratio I measured, and I have not begun it.
+- **No share of the total for either channel**, because the information is quadratic and a share that
+  omits the cross term is a share of nothing.
+- **No limit.** `r7888`'s `193.545` meV is untouched.
+
