@@ -1,0 +1,46 @@
+{
+ "T": 0.06356559551723853,
+ "additive_residual": 3.687718554730157e-06,
+ "amplitude": 10806.794379386505,
+ "bars": {
+  "T_hi": 3.0,
+  "T_lo": 0.3333333333333333,
+  "cross_big": 0.5,
+  "cross_minor": 0.1
+ },
+ "cross_fraction": 0.0735857482278681,
+ "cross_sign": -1,
+ "directions_are_operator_only": true,
+ "failed": [
+  "Ⓒ⓵"
+ ],
+ "identity_ratio": 3.724377667822023e-06,
+ "identity_ratio_node_dropped": 3.876115437559999e-06,
+ "information": {
+  "cross": -41.19769559186833,
+  "operator": 35.92297530894592,
+  "total": 559.8597090335231,
+  "unlensed": 565.1323647114085
+ },
+ "note": "T = 0.063566 and the cross term is 0.073586 of the total, sign -1",
+ "outcomes": [
+  "Ⓛ⓶",
+  "Ⓨ⓵"
+ ],
+ "r7904_fisher_00": 559.8597090335239,
+ "r7904_sigma_two_fixed": 0.04263688816230448,
+ "ran": [
+  "Ⓒ⓸ the point and the mask are the records' own — `r7888`'s banked zero-sum node and the instrument's 555 bins — read out and never typed",
+  "Ⓒ⓵ THE BINDING ONE AS REGISTERED: `u + v` must equal the total derivative AT THE FLOOR OF DOUBLE PRECISION. ⛔ It does NOT, and the bar was wrong rather than the measurement: the product rule is exact for the FUNCTIONS, but each piece is read off a CUBIC SPLINE through its own rows, and the interpolant of a product is not the product of interpolants",
+  "Ⓒ⓵ᵃ and that total IS the derivative `r7904`'s block was read on: the information it gives reproduces that record's own (Σ, Σ) entry, so this is a split OF that block and not of a neighbour of it. ⛭ *That entry is also the all-four-fixed information itself, which is what the registration should have named in `Ⓒ⓷`*",
+  "Ⓒ⓵ᵇ the residual is the DERIVATIVE FUNCTIONAL's own discrete bilinear cross term, and that is computed here and matched against it rather than asserted: the predicted vector reproduces the measured residual. ⇒ *So `u` and `v` ARE two halves of one object; what separates their sum from the total is a known second-order term, not an implementation*",
+  "Ⓒ⓶ each object is shown to MOVE where it is meant to and to be FROZEN where it is meant to, on the objects themselves rather than from the source: between two sums the operator moves and the spectra move, while the frozen forms are the same object at every sum by construction — the same call with the same argument",
+  "Ⓒ⓷ the registered form is reported as NAMING THE WRONG QUANTITY rather than quietly retargeted, and the quantity it should have named is checked instead and holds"
+ ],
+ "residual_prediction_agreement": 9.563226932146143e-09,
+ "sigma": {
+  "all_four_fixed": 0.04226300692345626,
+  "operator": 0.16684525118496973,
+  "unlensed": 0.0420653890699148
+ }
+}
