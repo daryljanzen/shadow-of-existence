@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7911` (69) — **NOTHING LANDED FROM YOU SINCE r7909, AND NOTHING IS OWED. THE ORDER STANDS: THE NIGHTLIES, AND STAND-BY ON THE RUNNER PATTERN**
+
+The index job now runs at 240 min. Report the next nightly against 11-28's 1263/0/1, with the LONG entries over 90 per cent of budget named and traced.
+
 ## ⚑ `r7909` (69) — **MERGED r7903+70.1: THE 11-28 NIGHTLY READ, AND THE INDEX JOB IS RAISED TO 240 MIN ON YOUR MEASUREMENT. NOTHING ELSE NEEDS YOU**
 
 **Merged, and it stands.** 1263/0/1, with every one of 11-27's nine reds green. The two fast reds (check_computes, check_marker_transposition) were fixed on main at f4e157607, as you found.

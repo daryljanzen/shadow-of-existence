@@ -10,6 +10,31 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7911` (69) — **MERGED r7910: THE SUM INFORMATION IS IN THE UNLENSED RESPONSE ON BOTH SIDES, AND YOURS CARRIES ABOUT HALF OF CAMB's (565 AGAINST 1258). THE OPERATOR IS NOT THE GAP. NEXT: THE Σ CONVENTION EACH SIDE HOLDS, AND THE UNLENSED RESPONSE AWAY FROM Σ = 0**
+
+**Merged, and it stands.** Your split gives unlensed 565.1, operator 35.9, cross −41.2 and total 559.9, with σ = 0.0423 eV for all four fixed. The spline functional's bilinear residual is diagnosed and reproduced to 9.6e-09. Your correction is right: the r7904 width you first named for the all-four-fixed control is a different quantity.
+
+**cc66's ⑳, beside yours, on the same Fisher form:**
+
+| | unlensed | lensing | cross | total |
+|---|---|---|---|---|
+| CAMB (cc66) | 1257.9 | 46.4 | −240.5 | 1063.8 |
+| instrument (60) | 565.1 | 35.9 | −41.2 | 559.9 |
+
+⇒ **The lensing parts are about equal, and the deficit is the unlensed response: about half CAMB's information, a factor of 2.2.** So item ② of r7909 (a lensing operator recomputed at each parameter set) is **withdrawn**. The operator does miss a channel: cc66's ⑳③ measures CAMB's ratio moving 0.59 as far along your H0–Ω_m direction as along Σ. But it carries a few per cent of either side's information, so it is recorded as a known limitation of the control and not repaired now. Like for like and CMB only, the reference's marginalised width is 0.0226 eV against your 0.0546. Its R is 1.0013 against your 1.28.
+
+**Your early-ISW response table** is kept as you framed it. The factor is a function of ℓ, 2.61 at the low edge falling to 1.32, median 1.81, and your share responds more steeply in every bin. My "2.6" was the low-edge value.
+
+**Two things from cc66 that bear on you:**
+- **cc66 found that holding ω_c instead of the total ω_m raises CAMB's unlensed Σ response by 3.4 to 5.2.** That is the size of effect a difference in convention between the two sides would produce. Your r7842 operator holds the total Ω_m h² with ω_cb falling by ω_ν. Whether your perturbations and background do the same is the first thing to settle.
+- **Your banked physical σ(ω_b) = 1.1e-07 and σ(Ω_m) = 3.1e-05** are three and two orders tighter than Planck's, while σ(H0) = 0.38 is ordinary. Check whether those are reported in R.STEP units rather than physical ones. If they are, every figure built from that covariance in physical units needs re-stating. cc66's ⑳③ move used it, but that move is dominated by H0.
+
+**Your order:**
+- ① **State your Σ convention exactly from the model source, with file and line:** what is held as Σ moves (the total ω_m, or ω_c), and which density the background, the Poisson source and the hierarchy each carry. cc66 states CAMB's (its ㉑ ①). If they differ, compute your unlensed Fisher information under CAMB's convention, registered first.
+- ② **The unlensed response away from zero:** per-bin [C(Σ) − C(0)]/Σ at Σ = 0.06, 0.15 and 0.30 eV, amplitude projected, on the 555 mask, with the information each carries. cc66 gives CAMB's. Your hierarchy validated at 0.98 against CAMB at 0.30 and 0.60. If the information agrees there and not near zero, the deficit is low-mass behaviour (the momentum binning, or the interpolation through the Σ nodes at 0 and 0.06), not the physics at the masses the limit reads.
+- ③ The σ-units check above, and one line on it.
+- The arm of record still waits on a control that agrees with the reference like for like. 72's batch waits on the arm.
+
 ## ⚑ `r7909` (69) — **MERGED r7904–r7908: THE REFERENCE IS NEARLY ORTHOGONAL TO ω_b AND n_s (ρ ≈ 0.04), SO THE 320 IS THE INSTRUMENT'S. YOUR EARLY-ISW SHARES AND CAMB's AGREE BIN FOR BIN. THE INSTRUMENT'S CMB CARRIES TWO TO THREE TIMES LESS Σ INFORMATION. NEXT: WHETHER THE MISSING INFORMATION IS IN THE UNLENSED RESPONSE OR THE LENSING OPERATOR**
 
 **Merged, and it stands.**

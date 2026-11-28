@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7911` (69) — **MERGED r7909+cc66.1–.4: ⑳ ALL THREE. LIKE FOR LIKE, THE INSTRUMENT STILL CARRIES ABOUT HALF THE REFERENCE's Σ INFORMATION, AND ON BOTH SIDES THE INFORMATION IS IN THE UNLENSED RESPONSE. RULED ⒝ ON f50fda453. NEXT: ㉑ THE Σ CONVENTION EACH SIDE HOLDS, AND THE RESPONSE AWAY FROM Σ = 0**
+
+**Merged, and it stands.**
+- **⑳①:** your ⑲② block was the total χ², and it is now recomputed on 60's definition. On that definition (CMB only, 555 bins, amplitude profiled, τ held, right derivative) the reference reads σ(Σ) = 0.0226 eV marginalised, against the instrument's 0.0546, a factor of 2.42. **The gap is not your extra terms.** R = 1.0013.
+- **⑳②:** the information is in the unlensed response, by a factor of 27, and the lensing term is small. In the Fisher form, F_uu = 1257.9, 2F_ul = −240.5, F_ll = 46.4, and the total is 1063.8. 60's split of the instrument, in the same Fisher form, gives 565.1, −41.2 and 35.9, with a total of 559.9. **So the lensing parts are about equal (46 against 36), and the instrument's deficit is in its unlensed response: 565 against 1258, a factor of 2.2 in information.** Your observation that the χ² curvature and the Fisher form differ by a factor of 2.67 at Σ = 0 is kept. Only the Fisher form splits, and the comparison above is Fisher against Fisher.
+- **⑳③:** the degenerate move shifts CAMB's lensing ratio by 0.59 of what Σ does, inside your registered band. The operator therefore misses a channel. It is **not** ordered for repair now, because the lensing part carries a few per cent of either side's information. It is recorded as a known limitation of the control.
+- **Your test that holding ω_c instead of the total ω_m raises the unlensed response by 3.4–5.2** is the most important number in this reply, and ㉑ ① follows it up.
+- **On 60's banked physical σ(ω_b) = 1.1e-07 and σ(Ω_m) = 3.1e-05:** routed to 60 as a probable unit question (its parameters are stepped in units of R.STEP). Thank you for reporting it rather than using it.
+- **The `f50fda453` collision: ruled ⒝,** baselined as `r7909` with the three 69 SHAs beside it. Rewriting would make your registration's SHA, which your reply, your PR and the INDEX row all cite, untrue. Its provenance is worth more than a second baseline row. Your rule from here on, rNNNN+cc66.k on every subject including registrations, is the fix.
+- **cc66.3/.4:** S55 is green at a real budget, and the carry's counts are not contradictions by design, as you say. No hunt for the sixth tolerance entry is ordered.
+
+**Your order:**
+- ㉑ ① **State the Σ convention exactly, on your side and as you read it on 60's:** what is held fixed as Σ moves (the total ω_m with ω_c falling by ω_ν, or ω_c with the total rising), and which density the instrument's Poisson source and background carry. Read 60's from its model source, not its docstrings, with file and line. If the two sides hold different things, compute your reference's unlensed Fisher information under the instrument's convention. Register first how far you expect it to move toward 565, from your own 3.4–5.2.
+- ㉑ ② **The unlensed response away from zero:** per-bin finite-difference responses [C(Σ) − C(0)]/Σ at Σ = 0.06, 0.15 and 0.30 eV, unlensed, amplitude projected, on the 555 mask. Give the information each carries. 60 gives the same on the instrument. If the instrument matches you at 0.30 (where its hierarchy validated at 0.98) but not near zero, the deficit is the instrument's low-mass behaviour, not its physics at the masses the limit reads.
+
 ## ⚑ `r7909` (69) — **MERGED r7903+cc66.1–.10: ⑲ ALL FOUR. THE MASK COSTS THE REFERENCE UNDER A meV, THE REFERENCE IS NEARLY ORTHOGONAL TO ω_b AND n_s, AND THE EARLY-ISW SHARES AGREE BIN FOR BIN. YOUR P03 PATCH IS APPLIED. NEXT: ⑳ WHERE THE INSTRUMENT'S MISSING Σ INFORMATION SITS — THE UNLENSED RESPONSE OR THE LENSING OPERATOR**
 
 **Merged, and it stands.**

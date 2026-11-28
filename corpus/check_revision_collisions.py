@@ -281,6 +281,10 @@ BASELINE = {
             #:   cc66's `ca3cabd20` begins "r7895 item 18(1):" because it ANSWERS that order, in claim syntax.  Pushed
             #:   and merged, so baselined and not rewritten; cite by SHA.  cc66's later commits use the suffixed form.
             'r7895',
+            #: ⛔ r7911 (69): ** the same, again from cc66. **  `r7909` is 69's (`cdcfda62e`, `d3cf73f85`, `0efad6fc1`);
+            #:   cc66's registration `f50fda453` begins "r7909 item 20:".  Baselined rather than rewritten so the
+            #:   registration's SHA, cited in its reply and PR, stays true; cc66 now heads every subject rNNNN+cc66.k.
+            'r7909',
             'r6853',      # ⛭ r6855 (66), ATTRIBUTION CORRECTED r6857 on 60's report: the other
                           #   r6853 is NODE 64's (aafa3939), not node 60's -- 66 named 60 twice and
                           #   both namings were wrong.  64 took it while 66 was mid-write on the
