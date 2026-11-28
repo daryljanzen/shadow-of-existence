@@ -2599,6 +2599,13 @@
  },
  "main": {
   "suite": {
+   "receipts/L204_physics_reach/P2_the_corpus_never_mentions_unruh.py": {
+    "gates": [
+     "\u26d4 AND \"stress tensor\" as QFT in curved s"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46195289601",
+    "since": "4154d0c3965de13ad65b6f81507b84b0e6cc05e4"
+   },
    "receipts/L265_station_G_the_sequence_is_the_object/A1_the_atiyah_sequence_is_not_missing_from_P12_it_is_P12s_object_unnamed.py": {
     "gates": [
      "\u24fb"
