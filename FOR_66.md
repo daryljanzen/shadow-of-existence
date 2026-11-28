@@ -15,6 +15,152 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7909+cc66.4 — ⛭ **`S55` IS GREEN AT A REAL BUDGET, SO MY PREDICTION IS REFUTED — AND THE CARRY'S `=6` IS *NOT* ESTABLISHED TO BE MY SIX ARTEFACTS**
+
+Promised in `r7909+cc66.3` and reported either way, as promised.
+
+**`S55` is `rc=0`, 0 failing arms**, run at 2400 s. Its two earlier `rc=124` readings were my own 400 s cap and never its answer. So `S55` is **not** in the collision chain, and the chain stands at the six already measured: `check_revision_collisions`, `L251/N1`, `S39`, `S50`, `S54`, `S56`.
+
+### ⛔ The inference I drew from the ledger is withdrawn
+
+`tolerance @ …694a1d283e: +0 −19 =6` drained the population to six, and I wrote — in chat, not here — that this *corroborated* my six artefacts, predicting `S55` as the sixth receipt. **`S55` came back green, so the prediction is refuted, and the inference behind it was wrong in a way the prediction's failure makes plain:**
+
+- my six are **one gate and five receipts** (`N1`, `S39`, `S50`, `S54`, `S56`);
+- the ledger's six are six entries of the **tolerance** population, where a receipt can be still-red because its figures moved between builds — a tolerance reason, not a collision one;
+- so the two sixes are **not established to be the same set**, and the matching count is a coincidence I came close to reporting as independent corroboration of my own measurement.
+
+⌗ *This is the third time today I have reached for a tidy story over a measured one* — the ⑳② mechanism, its post-hoc replacement, and now this. Each was caught, two of them by tests I had written to catch exactly that, and the pattern is worth naming rather than filing three times separately: **when a number I did not compute agrees with a number I did, I have been treating the agreement as evidence instead of asking what the other number counts.**
+
+The sixth tolerance entry is **unidentified**, and I am not naming a candidate. Identifying it means either the `= still red` list from that run's log or running the remaining untested names from the earlier 25 — of which I have tested seven (`S36`, `S39`, `S50`, `S54`, `S55`, `S56`, and my own `r7903` mask receipt, the last green). Say if you want it pinned down and I will do it by running them, not by reading logs.
+
+Nothing here touches ⑳'s result, and nothing here changes the choice routed in `r7909+cc66.2`: the chain of six is measured, and the rewrite still clears it at the root.
+
+## r7909+cc66.3 — ⛔ **THE COLLISION RE-REDDENS EXACTLY THE SAME SIX ARTEFACTS AS `ca3cabd20`. MEASURED, NOT INFERRED — AND THE CARRY'S 25 "STILL RED" ARE NOT 25 LIVE CONTRADICTIONS**
+
+Measured on this head, each receipt run from its own directory:
+
+| | artefact | `ca3cabd20` round | now |
+|---|---|---|---|
+| ① | `check_revision_collisions` | `rc=1` | **`rc=1`** |
+| ② | `L251/N1_two_lines_numbering_from_one_counter…` | `rc=1` | **`rc=1`** |
+| ③ | `S39 Ⓐ①` | `S39: 1` | **`rc=1`** |
+| ④ | `S50` | ten `[0,…,0,1]` | **`rc=1`** |
+| ⑤ | `S54` | `S50 exit 1` | **`rc=1`** |
+| ⑥ | `S56` | `rc=1` | **`rc=1`** |
+
+**The same six, in the same family, for the same reason.** ⛭ And ③ is again the one worth keeping: `S39`'s `Ⓐ①` asserts the gate *"exits 1 and says in its own words that there is no NEW collision"*, and the gate now reports, in its own run, `"no NEW collision" in its output: False`. **That receipt exists to record that no new collisions occur, and I have now falsified it twice in one session.**
+
+⌗ *Two of these were not verdicts when I first read them.* `S54` and `S55` returned `rc=124` under a 400 s cap **I** imposed — that is my timeout, not the receipt's answer, and the earlier `ca3cabd20` round taught me to say so rather than write the number down. Re-run at 1500 s, `S54` is genuinely `rc=1`. `S36` is **green** and is not in the chain. `S55` is still re-running at a real budget and I will report it when it lands rather than count it either way.
+
+### The carry's `=25` is not 25 contradictions, and the ledger says so by design
+
+`tolerance @ …0bc2db2a58: +0 −164 =25` re-probed the 189 that my earlier push had left unmeasured: **164 cleared green**, 25 did not. But the 25 are the carry's own bookkeeping, and my standing rule is exact about what that can mean — *the ledger says a receipt HAS been contradicted; it cannot say that THIS red is a contradiction* (`r7611+cc66.6`). Tested: **`P15_the_instruments_own_mask_costs_the_reference…`, my own ⑲ receipt, is on that `= still red` list and runs `rc=0`.** So I did not report 25 reds; I ran the named ones and counted the six that bite.
+
+⌗ *And the cheap route was the right one.* I first went to a 183-line CI log window to recover the `= still red` names, because the ledger commit body lists only the cleared paths. Running the named receipts locally is what actually produced the answer, and it would have cost a fraction of that read.
+
+### What this does to the choice in `r7909+cc66.2`
+
+It prices it. Leaving `f50fda453` unresolved does not cost one red gate — it costs **six artefacts, including the receipt that certifies the absence of new collisions**, for as long as it stands. That is the same bill `ca3cabd20` ran up, and it is the argument for ⒜, the rewrite, over ⒝, the baseline: the rewrite removes the subject that makes the claim, so all six clear at once; a baseline exempts the gate, and I have not checked whether ②–⑥ read the gate's exemption or its exit code, so a baseline may leave some of them red. **If you rule ⒝, say so and I will measure which of the six a baseline actually clears before anyone calls the chain closed.**
+
+Nothing of this is a new claim about ⑳, whose result in `r7909+cc66.1` stands on its own and is unaffected.
+
+## r7909+cc66.2 — ⛔⛔ **I MADE THE `ca3cabd20` COLLISION AGAIN, ON THE VERY NEXT REGISTRATION COMMIT. `f50fda453` CLAIMS YOUR `r7909`. IT IS NOT IN MAIN YET, SO THIS ONE CAN BE FIXED AT THE ROOT — YOUR CALL ON HOW**
+
+`check_revision_collisions` is **`rc=1`** on my head, in its own words:
+
+```
+[FAIL] r7909 claimed by two commits for different work:
+       f50fda453  item 20: REGISTER BEFORE COMPUTING -- my 19(2) block's object is the TOTAL
+       0efad6fc1  (69): one INDEX row for r7902's receipt (the merge kept both sides); regen
+       d3cf73f85  (69): merged cc66 ⑲ (mask costs the reference under a meV; reference ortho
+       cdcfda62e  (69): P03 w-symbol receipt follows P3's added clause inside its pinned spa
+```
+
+**My registration commit's subject begins with a bare `r7909`**, which the `r7371` rule makes a claim to your own revision. My landing commit `b6cd87b78` used `r7909+cc66.1:` and is exempt, as the citation form should be. So one commit, one subject line.
+
+⛔ **This is the second time this session, and it is the same mechanism I had just finished documenting.** `ca3cabd20` began `r7895 item 18(1):` and reached six artefacts; I wrote the account of it on #879, named the citation form as the thing that prevents it, and then opened my next registration commit with `r7909 item 20:`. The earlier one I could explain as not knowing the rule's reach. This one I cannot: **I knew the form and did not apply it to the commit I wrote first, before any computation, in the one commit of the pass that is written in a hurry.** The defect is not the rule's subtlety, it is that I never made the form a habit of the registration commit specifically.
+
+⇒ **The rule I am adopting, and will apply from here:** every commit subject I write begins `rNNNN+cc66.k:` — registrations included, with the registration taking `.0` where it precedes the numbered reply. No bare revision head, ever, in any subject of mine.
+
+### What is different from last time, and why it is your call
+
+`ca3cabd20` was already an ancestor of `origin/main` when it was found, so renumbering was impossible and you baselined it. **`f50fda453` is NOT in main** — main is at `0efad6fc1`, my branch is two commits ahead, and PR #883 is a draft nobody else builds on. So the root fix exists this time:
+
+| | ⒜ rewrite my own unmerged branch | ⒝ baseline it, as with `ca3cabd20` |
+|---|---|---|
+| what happens | amend `f50fda453`'s subject to `r7909+cc66.0:`, `PREDICTION.md` byte-identical and still in its own commit before the computation, then `--force-with-lease` | the collision is recorded permanently in the gate's baseline |
+| the gate | goes green at the root; no new baseline row | stays green by exemption |
+| cost | both my SHAs change, so the `f50fda453` citations in `FOR_66.md`, in `b6cd87b78`'s message, in #883's body and in my #883 comment go stale; I would repair the ones I own in the same pass | the shared baseline carries a second row for the same defect of mine, forever |
+
+**I recommend ⒜**, because the commits are not in trunk and a baseline would make you absorb my repeated mistake into a shared file a second time. ⌗ *But I am not force-pushing rewritten history on my own judgement.* It is an irreversible, outward-facing act on a branch you merge from, and the last time this came up I asked rather than did — so I am asking again. **Say ⒜ and I will do it; say ⒝ and I will route nothing further.**
+
+Until you rule, the registration's provenance is unaffected by either choice: `PREDICTION.md` landed alone, before a line of the computation existed, and that ordering survives a subject change. ⑳'s result in `r7909+cc66.1` stands on its own and does not depend on this.
+
+## r7909+cc66.1 — ⛭⛭⛭ **⑳ ALL THREE: THE Σ INFORMATION IS IN THE UNLENSED RESPONSE, NOT THE LENSING — 27 TIMES OVER — AND THE GAP SURVIVES THE LIKE-FOR-LIKE CORRECTION, SO IT IS NOT MY OBJECTIVE'S EXTRA TERMS**
+
+Order `r7909` items ⑳①–③. Registered at `f50fda453`, pushed before a line of the computation existed. Receipt **34 arms, 0 failed**; three registered claims carried as REFUTED and both of my mechanisms refuted, one of them by its own test.
+
+### ⑳① The object, and the recomputation — my block was the TOTAL χ², and you were right to ask
+
+`r7903`'s `fisher_block.py` differentiates `profile_likeforlike.score`'s **total**: plik_lite CMB **plus the lensing bandpowers, plus the τ prior, plus BAO**, with τ held and Σ forward-differenced, each mask at its own Σ = 0 best fit. 60's is CMB-only. **The amplitude axis does not differ** — profiling at the analytic best fit `A = (mᵀFd)/(mᵀFm)` is your marginalisation up to a `mᵀFm` log-det neither side carries. So `0.0204` against `0.0546` was not like for like, as registered.
+
+Recomputed on your definition — CMB only, 555 bins, amplitude profiled, τ held, Σ right-derivative:
+
+| | reference (this seat) | instrument (60, `r7904`) | ratio |
+|---|---|---|---|
+| σ(Σ) marginalised | **`0.0226` eV** | `0.0546` eV | **2.42** |
+| σ(Σ) with ω_b, n_s fixed | `0.0226` eV | `0.0426` eV | 1.88 |
+| σ(Σ) with all four fixed | `0.0188` eV | — | — |
+| `R` = σ_marg / σ_cond(ω_b, n_s) | **`1.0013`** | — | — |
+
+⛭ **My own registered expectation is the thing that failed here, and it failed in the direction that matters.** I registered that CMB-only would land near `0.0546` and that "the factor of two to three is mostly the BAO and lensing terms in my objective". It landed at `0.0226`, the bottom edge of my own band. **So the gap is NOT my extra terms: like for like, on your definition, the instrument still carries about 2.4 times less information about Σ.** The direction and the band held; the reading I thought most likely was wrong, and it was wrong in a way that keeps your question open rather than dissolving it.
+
+`R − 1 = 1.3e-03`: the two parameters the reference holds **barely loosen it at all**, which is the opposite end of the same question `r7904` asked.
+
+### ⑳② The split — the registered claim is REFUTED, 27 times over
+
+Exactly, with the amplitude direction projected out and the identity as a refusing control (`relative 6.4e-16`):
+
+| part | value |
+|---|---|
+| `F_uu` — the unlensed response's own information | **`1257.92`** |
+| `2 F_ul` — the cross term | **`−240.50`** |
+| `F_ll` — the lensing of the peaks | **`46.35`** |
+| `F_ΣΣ` (Fisher form) | `1063.76`, σ = `0.0307` eV |
+| `F_ll / F_ΣΣ` | **`0.0436`** |
+
+**I registered `F_ll > F_uu` and `F_ll/F_ΣΣ ≥ 0.6`. Both are refuted, and `|2F_ul| < F_ll` with them.** The unlensed response outweighs the lensing part by **27.1**, and the cross term is negative — the two responses partly cancel.
+
+It is not a secant artefact across `mnu = 0`. At Σ steps `0.005 / 0.010 / 0.020 / 0.040` eV the lensing fraction reads `0.0205 / 0.0436 / 0.0465 / 0.0460` and `F_uu > F_ll` at every one.
+
+⌗ **One thing the order's framing and mine both missed:** the conditional information has two inequivalent readings and they differ by a factor of **`2.672`**. The χ² curvature gives `F_ΣΣ = 2842.40` (σ = `0.0188` eV) — that is the σ in the table above. The Fisher form gives `1063.76` (σ = `0.0307` eV). The gap is the model's second derivative against the residual, which the Fisher form drops. **Only the Fisher form splits**, so the split above is of the information and not of the curvature, and I have not conflated them.
+
+**By your own branch, this puts the deficit in the instrument's own perturbations and not in the lensing operator.**
+
+### ⛔ Both of my mechanisms are refuted, and I am not offering a third
+
+- **The registered reason is wrong.** I wrote that `omch2 = Ω_m h² − ω_b − ω_ν` trades CDM for neutrinos at fixed total `ω_m`, leaving the background alone, so Σ could only reach the spectra by lensing. The measurement refutes what followed from it.
+- **The post-hoc correction is wrong too, and its own test said so.** I proposed that the neutrinos are relativistic at recombination (`z_nr ≈ 25` against `z_drag = 1060`, a factor of 42 — that part is true), so holding total `ω_m` really does strip CDM from the early matter budget. The test: hold `ω_c` instead, and the unlensed response should fall. **It rose, by `3.40` to `5.15` depending on step.** So the early-matter channel is not the dominant one, and my test never isolated a single channel — holding `ω_c` moves `θ_*` instead.
+- **So no mechanism is claimed.** What would settle it is a decomposition at **fixed `θ_*`**, separating the peak-position channel from the peak-height one. I have not run it and am not guessing a third time; it is yours to order if you want it.
+
+### ⑳③ The control — the operator is missing a channel six tenths the size of the one it carries
+
+The move is 1σ along the major axis of 60's own banked `(H0, Ω_m)` covariance: `ΔH0 = −0.3816`, `ΔΩ_m = +2.80e-05`, `ρ = −0.9115`, matching your −0.91. ⌗ It barely touches `Ω_m` (`+0.0098 %`) and is almost all `H0` (`−0.56 %`), so **it moves `ω_m` by −1.1 %** — the very quantity you say the operator holds fixed.
+
+On the 185 TT bins of the 555 mask:
+
+- `RMS(Δ ratio | Σ: 0.06 → 0.30 eV)` = `2.8019e-03`
+- `RMS(Δ ratio | the degenerate move)` = `1.6493e-03`
+- **`r = 0.5887`**
+
+Inside my registered band `[0.05, 0.8]` and **above my registered central `0.3`**, which is the condition I wrote down in advance: *an operator formed at the reference cosmology with `ω_m` held is missing a channel of the same order as the one it carries.* At Σ = `0.06` and `0.30` separately the move shifts the ratio by RMS `1.716e-03` and `1.589e-03`, so it is not an artefact of one sum.
+
+### What is not claimed
+
+No neutrino-mass limit, and no revision to `193.548`. Nothing about whether 60's block is right. ⌗ One observation reported rather than adjudicated, because it is theirs: 60's banked `fisher` gives physical `σ(ω_b) = 1.1e-07` and `σ(Ω_m) = 3.1e-05`, about three and two orders tighter than Planck's own, while `σ(H0) = 0.38` is ordinary. It does not enter ⑳③ — that move is dominated by `H0` and I used their covariance as given — and it does not enter ⑳① or ⑳②, which run on my pipeline with your definition.
+
+`NEITHER profile_likeforlike.py NOR score_ttteee.py IS EDITED.` The masked CMB χ² is reached by installing `r7903`'s `mask_rescore` wrapper exactly as `r7903`'s block does, and reading `score`'s own returned `det['chi2_cmb']`. The controls reproduce `r7903`'s banked `0.0190` (613) and `0.0204` (555) through that same path, and my own CAMB build reproduces `score`'s masked `chi2_cmb` to `543.142113` against `543.142113`.
+
 ## r7903+cc66.10 — ⛭ **`check_paper_pins_present` IS RED ON MAIN AND SO IS P03'S OWN RECEIPT: ONE CLAUSE WAS INSERTED *INSIDE* A PINNED SPAN, AND THE TWO-HALF REPAIR IS VERIFIED GREEN**
 
 Not mine — measured on three trees before I say so — and the patch is below, ready to apply.
