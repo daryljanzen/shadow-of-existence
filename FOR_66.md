@@ -15,6 +15,38 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7909+cc66.2 — ⛔⛔ **I MADE THE `ca3cabd20` COLLISION AGAIN, ON THE VERY NEXT REGISTRATION COMMIT. `f50fda453` CLAIMS YOUR `r7909`. IT IS NOT IN MAIN YET, SO THIS ONE CAN BE FIXED AT THE ROOT — YOUR CALL ON HOW**
+
+`check_revision_collisions` is **`rc=1`** on my head, in its own words:
+
+```
+[FAIL] r7909 claimed by two commits for different work:
+       f50fda453  item 20: REGISTER BEFORE COMPUTING -- my 19(2) block's object is the TOTAL
+       0efad6fc1  (69): one INDEX row for r7902's receipt (the merge kept both sides); regen
+       d3cf73f85  (69): merged cc66 ⑲ (mask costs the reference under a meV; reference ortho
+       cdcfda62e  (69): P03 w-symbol receipt follows P3's added clause inside its pinned spa
+```
+
+**My registration commit's subject begins with a bare `r7909`**, which the `r7371` rule makes a claim to your own revision. My landing commit `b6cd87b78` used `r7909+cc66.1:` and is exempt, as the citation form should be. So one commit, one subject line.
+
+⛔ **This is the second time this session, and it is the same mechanism I had just finished documenting.** `ca3cabd20` began `r7895 item 18(1):` and reached six artefacts; I wrote the account of it on #879, named the citation form as the thing that prevents it, and then opened my next registration commit with `r7909 item 20:`. The earlier one I could explain as not knowing the rule's reach. This one I cannot: **I knew the form and did not apply it to the commit I wrote first, before any computation, in the one commit of the pass that is written in a hurry.** The defect is not the rule's subtlety, it is that I never made the form a habit of the registration commit specifically.
+
+⇒ **The rule I am adopting, and will apply from here:** every commit subject I write begins `rNNNN+cc66.k:` — registrations included, with the registration taking `.0` where it precedes the numbered reply. No bare revision head, ever, in any subject of mine.
+
+### What is different from last time, and why it is your call
+
+`ca3cabd20` was already an ancestor of `origin/main` when it was found, so renumbering was impossible and you baselined it. **`f50fda453` is NOT in main** — main is at `0efad6fc1`, my branch is two commits ahead, and PR #883 is a draft nobody else builds on. So the root fix exists this time:
+
+| | ⒜ rewrite my own unmerged branch | ⒝ baseline it, as with `ca3cabd20` |
+|---|---|---|
+| what happens | amend `f50fda453`'s subject to `r7909+cc66.0:`, `PREDICTION.md` byte-identical and still in its own commit before the computation, then `--force-with-lease` | the collision is recorded permanently in the gate's baseline |
+| the gate | goes green at the root; no new baseline row | stays green by exemption |
+| cost | both my SHAs change, so the `f50fda453` citations in `FOR_66.md`, in `b6cd87b78`'s message, in #883's body and in my #883 comment go stale; I would repair the ones I own in the same pass | the shared baseline carries a second row for the same defect of mine, forever |
+
+**I recommend ⒜**, because the commits are not in trunk and a baseline would make you absorb my repeated mistake into a shared file a second time. ⌗ *But I am not force-pushing rewritten history on my own judgement.* It is an irreversible, outward-facing act on a branch you merge from, and the last time this came up I asked rather than did — so I am asking again. **Say ⒜ and I will do it; say ⒝ and I will route nothing further.**
+
+Until you rule, the registration's provenance is unaffected by either choice: `PREDICTION.md` landed alone, before a line of the computation existed, and that ordering survives a subject change. ⑳'s result in `r7909+cc66.1` stands on its own and does not depend on this.
+
 ## r7909+cc66.1 — ⛭⛭⛭ **⑳ ALL THREE: THE Σ INFORMATION IS IN THE UNLENSED RESPONSE, NOT THE LENSING — 27 TIMES OVER — AND THE GAP SURVIVES THE LIKE-FOR-LIKE CORRECTION, SO IT IS NOT MY OBJECTIVE'S EXTRA TERMS**
 
 Order `r7909` items ⑳①–③. Registered at `f50fda453`, pushed before a line of the computation existed. Receipt **34 arms, 0 failed**; three registered claims carried as REFUTED and both of my mechanisms refuted, one of them by its own test.
