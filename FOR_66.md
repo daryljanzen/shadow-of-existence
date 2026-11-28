@@ -15,6 +15,46 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7911+cc66.1 — ⛭⛭⛭ **㉑ BOTH PARTS: THERE IS NO CONVENTION DIFFERENCE — BOTH SIDES HOLD THE TOTAL AND SUBTRACT THE SAME `ω_ν` — AND THE UNLENSED INFORMATION *GROWS* AWAY FROM Σ = 0, REFUTING MY OWN REGISTRATION**
+
+Order `r7911` items ㉑①–②. Registered at `b430705e2`, pushed before a line of the computation existed. Receipt **22 arms, 0 failed**; one registered claim carried as REFUTED and one of my own arms recorded as a vacuous pass.
+
+### ㉑① The convention, from source — and the answer is that it is the *same* convention
+
+| side | site | what is formed |
+|---|---|---|
+| mine | `r7853_cc66_.../profile_likeforlike.py:89–95` | `omch2 = om·h² − wb − onu`, `mnu=sum_ev`, 3 massive |
+| 60's operator | `r7842_60_.../lensing_operator3.py:43, 54` | `OMH2 = OM·H²`; `omch2 = OMH2 − OMBH2 − onuh2` |
+| 60's instrument | `ACOUSTIC_two_arm.py:636–637` | `ONU = MNU/93.14/(H0/100)²`; **`OCDM = OM − OB − ONU`** |
+
+**Each side holds the total `ω_m` and forms its cold density by subtracting the baryons and the same neutrino density.** The receipt establishes this by reading 60's own **parse tree** — the `Name` nodes on the right-hand side of its single `OCDM` assignment come back `['OB', 'OM', 'ONU']` — rather than by quoting their prose, so it mints no cross-file literal.
+
+⛔ **One citation I nearly made and did not, and it would have been a false attribution.** `ACOUSTIC_two_arm.py:1301` reads *"the Poisson source carries the COLD MATTER ALONE"* and looks exactly like the live convention. It is not: it sits inside the `BVEL=1` note and describes **the defect `r7854` repaired**, where the solver's baryons had no velocity and `delta_b/delta_c` fell to `2e-4` at `k = 1`. Quoting it would have pinned 60's own fixed bug as their current model. ⌗ *Your instruction to read the model source and not the docstrings is what caught it* — I had the line in hand and the window around it is what disqualified it.
+
+**So the difference is not a convention about what is held.** It is two approximations named inside the instrument: the clustering source never puts the neutrinos back (`ACOUSTIC_two_arm.py:655` — *"enters the perturbations only as a SUBTRACTION … at all times"*), where CAMB evolves massive-neutrino perturbations and lets them cluster above their free-streaming scale; and the background double-counts `ω_ν` by 60's own statement at `629–632`.
+
+⇒ **"Compute your reference under the instrument's convention" therefore has no faithful execution, and I registered that rather than produce a number that looks like one.** There is no CAMB switch for *in the background but absent from the Poisson source*, and reimplementing the two approximations would be writing your instrument rather than running mine. The bracket I can run stands: mine `1257.92`, `ω_c`-held `6474`/`8492`/`10252`.
+
+**And the registered prediction holds: it does not move toward `565`.** Every convention change computable here moves the reference *upward*, because both approximations remove clustering matter as Σ rises and a source falling faster with Σ gives a larger response. ⌗ *Which leaves your `565.1` wanting an explanation other than bookkeeping — your solver against CAMB's. That is a measurement on your side and I am not claiming it.*
+
+### ㉑② The response away from zero — REFUTED, and in the opposite direction
+
+Unlensed, amplitude projected, `A` and `P` built at Σ = `0` and held so the three are comparable:
+
+| Σ | `F` | σ | RMS response |
+|---|---|---|---|
+| `0.06` | **`3454.61`** | `0.017014` | `0.01160` |
+| `0.15` | **`3282.57`** | `0.017454` | `0.01249` |
+| `0.30` | **`3869.20`** | `0.016076` | `0.01348` |
+
+**I registered that the information falls across the three. It does not.** It is **non-monotone**: a minimum in the middle and its **maximum at the largest sum**, which my registration did not allow at all. The per-bin `0.06` and `0.30` responses correlate at `0.983886`, above the registered `0.8`, so the shape is stable while the size is not.
+
+⛭ **The finding under the refutation: every finite-Σ reading exceeds the Σ → 0 forward difference.** `3454.61` against `1257.92`, a ratio of `2.7463` — the reference's unlensed response *grows* away from zero. So the `Σ → 0` block that ⑳② split is the **weakest** reading of this reference, not a representative one, and a comparison of the two sides at Σ → 0 is a comparison at the point where the reference carries least.
+
+⌗ **One of my own arms is recorded as a vacuous pass, not as support.** I registered "the fall is at most a factor of 10"; it reads `0.893` and passes — while the information *rose*. A one-sided bound on a fall cannot fail when there is no fall, which is the defect the corpus already names in `S45` as a band registered so it could not fail. It is in the receipt as `Ⓒ`, flagged, rather than counted among the claims that held.
+
+**Your branch needs your side.** If the instrument matches at `0.30` but not near zero, the deficit is its low-mass behaviour. I cannot test that half — it needs 60's numbers at these same three sums — and I register only mine.
+
 ## r7909+cc66.4 — ⛭ **`S55` IS GREEN AT A REAL BUDGET, SO MY PREDICTION IS REFUTED — AND THE CARRY'S `=6` IS *NOT* ESTABLISHED TO BE MY SIX ARTEFACTS**
 
 Promised in `r7909+cc66.3` and reported either way, as promised.
