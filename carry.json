@@ -138,9 +138,21 @@
  },
  "claude/shadow-of-existence-setup-5tjf0b": {
   "tolerance": {
+   "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46309756219",
+    "since": "2b46cdecb723a5d63e4c418ed45ea33bfe66aeb7"
+   },
+   "receipts/L_probability/S18_the_one_seven_one_was_never_a_rewriting_queue_and_the_grain_clause_cannot_ratify_forty_six_character_windows.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46309756219",
+    "since": "2b46cdecb723a5d63e4c418ed45ea33bfe66aeb7"
+   },
    "receipts/P12_algebroid_paper/P12_no_cut_has_the_van_stockum_isotropy.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46292784432",
     "since": "b6d9e7674f9530f3d6ae6e973cf23a5c93acb4a7"
+   },
+   "receipts/P14_matter_sector_paper/P14_every_printed_figure_reproduces_and_the_single_defect_is_an_unreceipted_discriminant_that_names_the_conjugate_crest.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46309756219",
+    "since": "2b46cdecb723a5d63e4c418ed45ea33bfe66aeb7"
    }
   }
  },
