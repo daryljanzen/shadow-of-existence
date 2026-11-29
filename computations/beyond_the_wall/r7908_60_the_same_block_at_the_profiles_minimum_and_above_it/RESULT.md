@@ -104,3 +104,17 @@ it on `r7906`'s share and not on `r7904`'s limit.
   registration and repeated here.
 - **The branch of the fork not taken** — `Ⓡ⓵`, the per-bin weights of order `r7895` item ③ — is now
   the only live one on this thread, because `Ⓟ⓸` closes the local reading in both directions.
+
+---
+
+## ⛭ WHICH BANK THIS WAS READ ON — added at `r7918`, on order `r7915` ③
+
+**All three points were read on `bank/pol_grid`, blob `291f4477c37e`, which carries none of the four
+repairs.**
+⇒ **What depends on that:** the fall of both correlations along the profile, the degradation factor's
+own fall, and `σ(Σ)`'s monotone fall across the eleven nodes are all that instrument's.
+⛭ **What does NOT depend on it at all, and this is the larger half of this record:** the withdrawal
+of `r7904`'s shortfall is a statement about **two likelihood FUNCTIONS** — `555` bandpowers over five
+parameters against the same score plus BAO plus lensing plus a tau prior over six — and a function's
+argument count is not a property of a bank. *That withdrawal stands on any bank, and so does the
+profile's own curvature accounting for its own crossing, which is read inside one object.*

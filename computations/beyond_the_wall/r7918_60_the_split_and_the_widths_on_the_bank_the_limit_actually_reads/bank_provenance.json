@@ -1,0 +1,74 @@
+{
+ "failed": [],
+ "mapping": {
+  "r7904": {
+   "arms": {
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": 32
+   },
+   "bank": "computations/beyond_the_wall/bank/pol_grid",
+   "blobs": [
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68"
+   ],
+   "generator": "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/gen_pol.sh",
+   "switches": {}
+  },
+  "r7906": {
+   "arms": {
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0": 8
+   },
+   "bank": "computations/beyond_the_wall/r7900_60_the_late_time_potential_decay_source_computed_directly_and_the_support_it_is_integrated_over/srcdec",
+   "blobs": [
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+   ],
+   "generator": "computations/beyond_the_wall/r7900_60_the_late_time_potential_decay_source_computed_directly_and_the_support_it_is_integrated_over/gen_isw.sh",
+   "switches": {
+    "BVEL": "1",
+    "NUFD": "1"
+   }
+  },
+  "r7908": {
+   "arms": {
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": 32
+   },
+   "bank": "computations/beyond_the_wall/bank/pol_grid",
+   "blobs": [
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68"
+   ],
+   "generator": "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/gen_pol.sh",
+   "switches": {}
+  },
+  "r7910": {
+   "arms": {
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": 32
+   },
+   "bank": "computations/beyond_the_wall/bank/pol_grid",
+   "blobs": [
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68"
+   ],
+   "generator": "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/gen_pol.sh",
+   "switches": {}
+  },
+  "r7912": {
+   "arms": {
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": 32
+   },
+   "bank": "computations/beyond_the_wall/bank/pol_grid",
+   "blobs": [
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68"
+   ],
+   "generator": "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/gen_pol.sh",
+   "switches": {}
+  }
+ },
+ "marker": "WHICH BANK THIS WAS READ ON",
+ "missing": [],
+ "ordered_by": "r7915",
+ "ran": 5,
+ "repairs_counted": [
+  "BVEL",
+  "NUFD",
+  "NUPERT",
+  "NUHIER"
+ ],
+ "unregistered": true
+}

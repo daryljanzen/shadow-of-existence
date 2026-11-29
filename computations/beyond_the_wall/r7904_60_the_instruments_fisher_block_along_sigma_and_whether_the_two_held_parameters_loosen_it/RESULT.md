@@ -105,3 +105,18 @@ established before the two were compared, and here it was not.*
   available from this model and was not attempted.
 - **`Ⓕ⓸ᵇ` is a null on the registered question and not a null on 69's reading.** A small `R` locates
   the degeneracy away from the origin's curvature; it does not refute it.
+
+---
+
+## ⛭ WHICH BANK THIS WAS READ ON — added at `r7918`, on order `r7915` ③
+
+**This block was read on `bank/pol_grid`, whose arms name instrument blob `291f4477c37e`, and that
+blob carries NONE of the four repairs** — no baryon velocity, no Fermi-Dirac weight, no fluid
+perturbation repair, no hierarchy. Its generator asks for none of them either.
+⇒ **What depends on that:** every width above, and the degradation factor, are that instrument's.
+`r7918` measures the same unlensed information `1.639137` times larger on the bank `r7888`'s limit
+actually reads, so **the widths are bank-dependent and this record's are the pre-repair ones.**
+⌗ *What does NOT depend on it, as far as anything has been measured: the correlations are
+unit-invariant under a diagonal rescaling, which is this record's own arm, but they have NOT been
+re-measured on the other bank — so the null on the two parameters the reference holds is stated here
+for THIS instrument and is not yet a statement about the repaired one.*
