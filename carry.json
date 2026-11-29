@@ -5278,13 +5278,6 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46195289601",
     "since": "4154d0c3965de13ad65b6f81507b84b0e6cc05e4"
    },
-   "receipts/L257_the_label_did_double_duty/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py": {
-    "gates": [
-     "\u24f9"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46201624621",
-    "since": "7f76f9d8157d68d999302b0533018bb19f7dd29c"
-   },
    "receipts/L265_station_G_the_sequence_is_the_object/A1_the_atiyah_sequence_is_not_missing_from_P12_it_is_P12s_object_unnamed.py": {
     "gates": [
      "\u24fb"
