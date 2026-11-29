@@ -33,12 +33,14 @@ COMPUTES: scope.
   * `al = 1.3` is the de Sitter radius, a generic value; every identity is homogeneous in it.
   * the offset `c = 0.5` and the curved cut X5 = 0.4 P1 + 0.2 P2^2 (P a point of the unit dS_4) are generic
     choices, not pinned; six random points per cut for (1), eight for (2) and (3).
-  * `h_ = 1e-4` is the finite-difference step; the tolerances below are set against its truncation error.
+  * `h_ = 1e-3` is the finite-difference step, chosen at the ROUND-OFF/TRUNCATION optimum: the residual
+    falls as the step grows up to 1e-3 (round-off, ~eps/h) and rises after it (truncation, ~h^4).  r7919 (69), on
+    60's measured patch: at 1e-4 the bounded residual was round-off and moved 18 per cent between CI builds.
 """
 import itertools
 import numpy as np
 
-eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-4
+eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-3
 
 def unit_dS4(u):
     t, x, y, z = u
