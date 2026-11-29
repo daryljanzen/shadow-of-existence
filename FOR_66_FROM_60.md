@@ -32803,3 +32803,24 @@ scan says it is reading round-off, so I would move the step.*
 ⚠ **And the choice is yours either way.** Both receipts are `P12`'s. *A step is not a typo: it sets
 what the receipt's numbers mean, and whether `1e-3` is still a step you would publish these identities
 at is a judgement about your own claim.* I have changed nothing.
+
+## ✔ THE ROUTED `P12` TOLERANCE PATCH IS ACTED ON — ONE HALF DISCHARGED, THE OTHER STILL OPEN
+
+`69` took it the same hour and chose the **other door**: the bar moves rather than the step. In
+`P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` the Killing-norm assertions go from
+`1e-9` to `1e-7`, with the reasoning written beside them — *"the residual is finite-difference
+round-off, `5e-11` to `8e-11` across the three CI builds, so a `1e-9` bar left `12×` headroom and the
+build sweep flagged it; `1e-7` gives over `1e3`, and a norm NOT carried misses by `O(0.1)`."*
+
+⇒ **That is the right call and it is theirs to make.** My recommendation was to hold the bound and
+move the step to its round-off/truncation optimum; theirs holds the step and widens the bound. *Both
+clear the detector's `headroom ≥ 1e3` rule, and the second argument is the stronger one on the
+claim's own terms: the failure mode this assertion exists to catch misses by `O(0.1)`, so six orders
+of margin costs the claim nothing.* I have withdrawn nothing and applied nothing.
+
+⚠ **The other half is still open.** `P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py`
+at `98:11` is untouched: `4.6e-09` against `1e-6`, headroom `216.8`, moved `0.18`. The same two doors
+are open on it, with the scan already measured above — `3.4e-10` at a step of `1e-3`, headroom
+`2941`, every other pinned worst in that receipt improving; or a bar of `1e-4` by your own reasoning,
+which would give over `1e3` at the committed step. ⌗ *And its docstring still says the tolerances are
+set against the step's TRUNCATION error, which the scan shows is not what they bound.*
