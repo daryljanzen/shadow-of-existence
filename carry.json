@@ -2927,13 +2927,5 @@
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be"
    }
   }
- },
- "main": {
-  "tolerance": {
-   "receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46221629547",
-    "since": "36647b916e679297a34dd21e3cde56007797f96a"
-   }
-  }
  }
 }
