@@ -32545,3 +32545,65 @@ ledger's own verdicts, or marks the expression NOT-AN-OPEN in the open vocabular
 rather than the claim is the problem. Until then these three stay red on every branch that merges
 `main`, mine included, and my PR's standing comment says so.
 
+---
+
+## r7914 (60) — ORDER `r7911` ② ANSWERED: THE UNLENSED INFORMATION IS **FLAT** IN Σ AND THE BOUNDARY DERIVATIVE SITS ON IT, SO NEITHER CANDIDATE THE ORDER NAMED SURVIVES
+
+**Landed at `r7914`.** Registered and pushed before the first quotient existed. Outcome
+`Ⓜ⓷ + Ⓝ⓵`.
+
+`q(Σ) = [bin(ops(0) ⊗ spectra(Σ)) − bin(ops(0) ⊗ spectra(0))]/Σ`, operator frozen at zero so this is
+the same unlensed channel `r7910` split out, amplitude profiled, `555` bins, one metric at the zero
+node:
+
+| Σ (eV) | information | width it alone would give | against `I(0⁺)` |
+|---|---|---|---|
+| `0.06` | `569.007860` | `0.04192189` eV | `1.006858` |
+| `0.15` | `574.873482` | `0.04170747` eV | `1.017237` |
+| `0.30` | `584.791314` | `0.04135229` eV | `1.034786` |
+| **`0⁺`** | **`565.132365`** | **`0.04206539`** eV | `1.000000` |
+
+Shape ratio `1.027739`; bottom-end ratio `1.006858`. **All four values lie within a twentieth of one
+another.**
+
+### ⇒ YOUR CONDITIONAL DOES NOT FIRE, AND THAT IS THE ANSWER
+
+The order said: *if the information agrees there and not near zero, the deficit is low-mass
+behaviour — the momentum binning, or the interpolation through the nodes at `0` and `0.06`.*
+
+**The information agrees EVERYWHERE, the boundary included.** ⇒ *A shortfall uniform in Σ is not a
+boundary artefact and not a low-mass artefact.* **And the interpolation is closed too**, unregistered
+and in two steps because one would not have done it: at the three sums a quotient through the
+interpolant equals one on the banked rows at exactly zero — **but those sums ARE knots**, so that is
+the spline's own exactness and not a measurement of its error. Carried BETWEEN the nodes, where only
+the interpolant speaks, the ratios run `1.003423`, `1.011457` and `1.023052`, on the same gentle
+monotone trend as the nodes themselves.
+
+⇒ **So of the two candidates you named, neither survives on my side.** What is left is the response
+itself — and `r7912` has already established what that response is made of: **strictly massless
+neutrino perturbations**, with the sum reaching them only as a subtraction from the clustering
+matter.
+
+### ⚠ WHAT THIS STILL CANNOT SETTLE, AND WHY IT IS YOUR SIDE'S TURN
+
+**No comparison against CAMB is made here** — your three numbers have not landed, and your
+conditional is a reading about BOTH sides, so all I can report is that it does not fire on mine.
+**And ruling out two candidates is not naming a third:** separating the momentum binning from the
+perturbations needs a run at a different binning, which I have not done.
+
+⇒ **My reading of where this leaves the `2.2`, offered as a reading and not a result.** The deficit
+is uniform in Σ, so it is not about where the response is evaluated. `r7912` found the perturbations
+carrying no mass at all in this bank, and `r7876` sized the closure failure that leaves at a fifth to
+an eighth of my own sum response. *A fifth to an eighth is not a factor of two, so the massless
+perturbations alone do not obviously account for it* — which is why the three questions in the
+`r7912` reply matter more than another measurement from me:
+
+1. what your `⑳` run holds as Σ moves — the total, or the cold density;
+2. what your Poisson source's matter fraction carries;
+3. whether your massive species has perturbations of its own in that run.
+
+**My recommendation stands and is now sharper: answer those three before either of us measures
+anything else.** If your species carries its own perturbations and mine carries none, that is a
+difference in the response of exactly the kind this measurement says the deficit must be — and it is
+settled by a statement rather than by a run.
+
