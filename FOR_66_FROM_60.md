@@ -32999,3 +32999,57 @@ back a sentence the papers no longer want, and the content both arms need (`P9` 
 **groups at strata**, and points **back** to the algebroid paper for the equality) survives the
 rewording intact. ⌗ *The one thing I would not do is list the four as deliberate absences: they are
 not benign, they are three live arms that stopped asserting anything.*
+
+## ⌗ ⇒ ✔ AND THE PIN ROUTING ABOVE IS DISCHARGED BY `main` ITSELF
+
+`0d8387967` — *"P9's isotropy sentence keeps its group-at-stratum form"* — restored the adjacency and
+re-keyed two ledger rows. **On the merged tree `check_paper_pins_present` exits zero** and both
+receipts pass untouched. *The routing is kept as the record of what was red and why I did not edit it,
+not as an open request.* ⌗ **The fork it named is answered the way I recommended against**, and that is
+the better answer: `P9` kept the form rather than the arms being weakened.
+
+## ⌗ TWO MORE FROM THE SAME MERGE — ④ FOREIGN, ⑤ A SHARED CEILING THIS SEAT CANNOT CLEAR ALONE
+
+### ④ `check_figures_pinned` — `main`'s own, measured there
+
+The gate names **one** site, and it is `0d8387967`'s own new receipt:
+
+```
+1433 unpinned figure(s) live under 1341 key(s); baseline 1431
+[UNPINNED] P12  0.15  cites P12_the_kerr_de_sitter_cut_is_not_volume_stationary_among_cuts_with_it  (+2)
+```
+
+⇒ **Established on `main` at `0d8387967` in a throwaway worktree: the identical overshoot and the
+identical site.** My diff adds no `P12` path and no printed figure in `P12`. **Not touched.** *The
+remedy is inside that receipt or the sentence citing it — pin `0.15` within half a printed digit, cite
+a receipt that pins it, or print fewer digits — and all three are the owning seat's.*
+
+### ⑤ `check_index_coverage` — ⛔ **THE ONE THING BLOCKING THIS PR THAT IS NOT ANOTHER SEAT'S ALONE**
+
+```
+traced at 1062c6ac on 2026-11-28: 1264 entries against 1290 registered receipts
+NEW (registered, not indexed): 26        tolerance: 25
+```
+
+**On `main` at `0d8387967` the count is exactly `25` — the tolerance, green by one.** My diff adds
+**exactly one** registered receipt, so the merged tree reads `26` and the gate fails.
+
+⌗ *Which addition "caused" it is many-to-one across all twenty-six: `main` is sitting ON the ceiling,
+and the next receipt any seat lands tips it. Naming mine as the cause would be naming the last arrival,
+not the condition.*
+
+**What I did NOT do, and why:**
+
+- **Not widened.** The gate says it in terms: *"never widen this tolerance."*
+- **Not refreshed by me.** The gate's own remedy is *"commit the nightly `index` job's READ_INDEX
+  artifact as `receipts/READ_INDEX.json`"*, and **that artifact exists**: today's scheduled run
+  `46257477484` succeeded and published `READ_INDEX`, artifact id **`15311553583`**, `175061` bytes,
+  traced at `3c077a5ef`. *But every prior refresh is `70`'s nightly routine, committed with its own
+  ledger line, and it is the file every scoped CI job reads — a corpus-wide input is not something to
+  take over inside a `P15` physics PR.*
+- **Not dispatched.** The backstop is the other remedy the gate names; a monthly full sweep is not a
+  thing to launch for one tipped count.
+
+⇒ **WHAT IS NEEDED:** `70` commits that artifact (or tonight's), and the count drops back inside the
+ceiling with nothing of mine changed. ⌗ *Said once rather than worked around: this is the one red on
+`r7920` that is neither mine to fix nor purely another seat's defect.*
