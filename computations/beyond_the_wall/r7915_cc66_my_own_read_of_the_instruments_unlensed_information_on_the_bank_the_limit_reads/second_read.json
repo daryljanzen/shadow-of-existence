@@ -1,0 +1,58 @@
+{
+ "R_at_0p06": 1.7903706481442498,
+ "amplitude_camb": 0.9985343670826152,
+ "amplitude_instrument": 11064.812126962257,
+ "arm": "lcdm",
+ "bins": 555,
+ "blobs": {
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S000.npz": "7bdd86e8e90a6a3e2ff12167d7f6788a7cc612f0a070f7c5ffeeced74ee2b6d2",
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S006.npz": "771552612969ed03d6f0295b842e54409ec7d5989b27adbc618a34471a262f17",
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S015.npz": "0472e24bcab382bedb7e5a109819fd2af467113a65e1d92b264313d255a80c8f",
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S030.npz": "f61b8a547a7a776fe46247dd24ee4de01cb0bacc0c19a62b3488e511a299a6ca",
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S045.npz": "cc37ff5f7df7e2bdd9735dc52f49f8e23870657f32562d42c4555785d524f320",
+  "bank/pol_grid_bvel1_nufd_only/lcdm_S060.npz": "8abc5aa20264876033f48d6a04671796fa030d53157aeb5ee15b2b1ce399e203",
+  "bank/pol_grid_bvel1_nuhier/lcdm_S006.npz": "6664ea95ff79d285df6d0ae87b9df065e7d9a92e1b3201615cd816ef17c650c5",
+  "bank/pol_grid_bvel1_nuhier/lcdm_S015.npz": "63e07c80b8677a8b752413e05f3c0a1618244b512c6e04baee5c953b3ed3cf29",
+  "bank/pol_grid_bvel1_nuhier/lcdm_S030.npz": "29dfec4091d09e676e75ae8e405ef7a203d83e5a78c2fe7534ff5c6ca0fce623",
+  "bank/pol_grid_bvel1_nuhier/lcdm_S045.npz": "69a7fdd34a8ee7dc13a4a0c77549e1ad57c6ae39c11964d54ea6709b67c7f6a5",
+  "bank/pol_grid_bvel1_nuhier/lcdm_S060.npz": "5190343387f60195dcf3e864ec64705fbdf38ec48c1c4759a1906f5fedc7bb54"
+ },
+ "camb": {
+  "0.06": 3454.605991205842,
+  "0.15": 3282.570433382773,
+  "0.30": 3869.2040952666243,
+  "0.45": 4002.4096000173777,
+  "0.60": 3980.027164622892
+ },
+ "composite": {
+  "S006": 1929.5479373428072,
+  "S015": 3077.2736761080137,
+  "S030": 3618.486176653389,
+  "S045": 3733.038849109437,
+  "S060": 3710.0489599278108
+ },
+ "failed": [
+  "3. the rung difference at S006 carries at least 5 per cent of \u24b6's step",
+  "4. \u24b6 and \u24b7 differ at 0.06 by more than \u24b6's own 0.06->0.15 step",
+  "6. the CAMB sequence is non-monotone: F(0.15) < F(0.06) and F(0.60) > F(0.45)"
+ ],
+ "note": "A and P are built at Sigma=0 from EACH SIDE's own model and held across that side's sums; they are not shared between sides, because the amplitude direction belongs to the model being differentiated",
+ "per_block": {
+  "0": 185,
+  "1": 185,
+  "2": 185
+ },
+ "rung_difference": {
+  "S006": 0.09692763609530444,
+  "S015": 0.5349092513142629,
+  "S030": 2.230979334204649,
+  "S045": 5.1782040361305635,
+  "S060": 9.384660442826695
+ },
+ "rung_share_at_S006": 5.023157794891142e-05,
+ "within_rung": {
+  "S006": 1929.615593479579,
+  "S015": 3099.0144958738406,
+  "S030": 3674.6330908360937
+ }
+}
