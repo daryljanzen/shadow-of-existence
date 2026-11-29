@@ -155,10 +155,8 @@ def main():
           'are $\\{6,7,10\\}$, and the construction occupies six and ten" -- asserted over an '
           'emphasis-normalised read, in place of the bare formula',
           _TRIPLE in _p12e)
-    check('while P9 points BACK: "at every stratum for which the companion algebroid paper tabulates an '
-          'isotropy ... it is in fact an equality~\\cite{JanzenAlgebroid}"',
-          's stated as an inclusion, and at some strata it is in fact an equality.} At every stratum for which the companion algebroid paper tabulates an isotropy' in p9
-          and 'JanzenAlgebroid' in p9)
+    check('while P9 points BACK, citing P12 for the equality: "the inclusion is an equality~\\cite{JanzenAlgebroid}"',
+          'the inclusion is an equality~\\cite{JanzenAlgebroid}' in p9)
     # ⛭ r7338+60: ** and the bare citation keys stood in a SECOND condition here too, which the
     #   instrument reported as live once the first was repaired. **  ⇒ *Both sides now carry their
     #   own citing clause, which is what `each cites the other` asserts.*

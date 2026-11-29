@@ -1,6 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
 \usepackage{hyperref}
 
 \theoremstyle{plain}
@@ -149,7 +150,7 @@ With $\mu=x_{0}-x_{0}^{3}$,
 \begin{equation}\label{eq:factor}
 p_{\mu}(x)=(x-x_{0})\bigl(x^{2}+x\,x_{0}+x_{0}^{2}-1\bigr),
 \end{equation}
-so the horizon locus is the union of the line $x=x_{0}$ and the conic
+so the horizon locus (Figure~\ref{fig:locus}) is the union of the line $x=x_{0}$ and the conic
 \begin{equation}\label{eq:ellipse}
 E:\quad x^{2}+x\,x_{0}+x_{0}^{2}=1 .
 \end{equation}
@@ -175,6 +176,18 @@ second reading that will be used in Section~\ref{sec:groupoid}: since the roots 
 $(x_{1},x_{2},x_{3})$ lies in the plane $x_{1}+x_{2}+x_{3}=0$, and parametrising that plane by $(x_{1},x_{2})$ the
 induced Euclidean norm is $2(x_{1}^{2}+x_{1}x_{2}+x_{2}^{2})$. So $E$ is the circle of radius $\sqrt2$ of the
 Euclidean metric on the sum-zero plane---the plane in which the root system $A_{2}$ is usually drawn.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.6\textwidth]{figs/fig_locus.pdf}
+\caption{The horizon locus of the family in the $(x_{0},x)$ plane (Proposition~\ref{prop:locus}): the line
+$x=x_{0}$ and the ellipse $E$. A vertical line is one designation $x_{0}$, and it meets the locus at the three
+roots of the member it designates (dots, for $x_{0}=0.35$). The squares are the degenerate members: where the
+line crosses $E$ the merged root is designated, and at the vertical tangents of $E$ the lone root. The triangles
+mark the de~Sitter member: its roots $0,\pm1$ over $x_{0}=0$, and the point $(1,0)$, its designation $x_{0}=1$,
+to which the root exchange $\sigma$ carries $x_{0}=0$.}
+\label{fig:locus}
+\end{figure}
 
 \begin{proposition}[The root exchange]\label{prop:sigma}
 Let
@@ -367,7 +380,7 @@ equal distance on the same side are one plane, which contains two hinges and is 
 them.
 \end{proof}
 
-The swing therefore runs as follows. Over $w\in[0,\pi/2]$ the slicing plane designates, in turn: the de~Sitter
+The swing therefore runs as follows. Over $w\in[0,\pi/2]$ (Figure~\ref{fig:swing}) the slicing plane designates, in turn: the de~Sitter
 member at its root $x_{0}=0$ ($w=0$, the plane through the axis); for $0<w<\pi/6$ a member with $\mu>0$ at its
 black-hole horizon, the plane secant; the degenerate member at its merged root ($w=\pi/6$, the plane tangent, its
 section the two null rulings); for $\pi/6<w<\pi/3$ a member with $\mu>0$ at its cosmological horizon, the plane
@@ -383,6 +396,21 @@ of one member, not the regimes of the family: the plane that cuts the throat car
 tangent plane the merged pair, and the planes that miss carry the cosmological horizon and the negative root. The
 roots are distances of planes from the axis, not points of the throat; the two points at which a cutting plane
 crosses the throat carry horizon values only at isolated angles.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.74\textwidth]{figs/fig_swing.pdf}
+\caption{The swing of Proposition~\ref{prop:parallel}, in the plane $X_{0}=0$ viewed from $X_{0}>0$, with
+$\alpha=1$. Three hinges (black) stand at $2\alpha$, $120^{\circ}$ apart, at the vertices of the triangle whose
+incircle is the throat (red). The slicing plane at angle $w$ through the first hinge (heavy) and its parallels
+through the other two are drawn with their perpendiculars from the axis. Each plane's signed distance from the
+axis divided by $\sqrt3\,\alpha$ is a root of $p_{\mu}$ at $\mu=\tfrac{2}{3\sqrt3}\sin3w$; the roots are listed under
+each frame, the first plane's in bold. At $w=0$ the designating plane passes through the axis (de~Sitter, roots
+$0,\pm1$); at $20^{\circ}$ it cuts the throat and carries the black-hole horizon; at $30^{\circ}$ two of the planes
+coincide in a side of the triangle, tangent to the throat (Nariai); at $45^{\circ}$ the designating plane misses
+the throat and carries the cosmological horizon, and the plane that cuts the throat is another hinge's.}
+\label{fig:swing}
+\end{figure}
 
 \paragraph{What is and is not an embedding statement.} Equation~\eqref{eq:section} and the null rulings of the
 tangent section are statements about sections of $H$. The normalisation~\eqref{eq:normalisation} is a choice,
