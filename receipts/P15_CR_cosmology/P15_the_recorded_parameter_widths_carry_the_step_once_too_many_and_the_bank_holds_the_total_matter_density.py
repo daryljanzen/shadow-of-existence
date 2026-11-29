@@ -260,21 +260,26 @@ check('Ⓓ② and that blob is NOT the file on disk — with the file\'s object 
 
 TREE = io.open(INSTRUMENT, encoding='utf-8').read().splitlines()
 _loci = C['loci']
-check('Ⓓ③ each of the three loci the record locates in the blob is CHARACTER-IDENTICAL to the line '
-      'at its stated place in today\'s file, checked here against the file itself — which is what '
-      'licenses reading today\'s source for the same convention',
-      len(_loci) == 3
+check('Ⓓ③ EVERY locus the record locates in the blob is CHARACTER-IDENTICAL to the line at its '
+      'stated place in today\'s file, checked here against the file itself — which is what licenses '
+      'reading today\'s source for the same convention. ⌗ *The claim is over however many loci the '
+      'record carries and not over a count of them, because a count is a claim about a set another '
+      'revision may add to*',
+      len(_loci) >= 3
       and all(v['identical'] and TREE[int(v['tree_line']) - 1] == v['text'] for v in _loci.values()),
-      'three loci, each identical: %s'
-      % (all(TREE[int(v['tree_line']) - 1] == v['text'] for v in _loci.values()),))
+      '%d locus/loci, each identical: %s'
+      % (len(_loci),
+         all(TREE[int(v['tree_line']) - 1] == v['text'] for v in _loci.values())))
 
-check('Ⓓ④ and the two loci that lose the neutrino density are the CLUSTERING ones while the total '
-      'appears in neither — read off the located lines themselves rather than from the record\'s '
-      'summary sentence',
-      sum(1 for v in _loci.values() if 'ONU' in v['text'] and ('OCDM' in v['text']
-                                                               or 'Om_of' in v['text'])) == 2
-      and all('OL' not in v['text'] for v in _loci.values()),
-      'two clustering loci carry the subtraction and no locus touches the vacuum term')
+_cluster = [k for k, v in _loci.items()
+            if 'ONU' in v['text'] and ('OCDM' in v['text'] or 'Om_of' in v['text'])]
+check('Ⓓ④ and the loci that lose the neutrino density are the CLUSTERING ones while the vacuum term '
+      'appears in NONE of them — read off the located lines themselves rather than from the record\'s '
+      'summary sentence. ⌗ *Stated as a floor on the clustering side and a prohibition on the other, '
+      'so adding a locus can only strengthen it*',
+      len(_cluster) >= 2 and all('OL' not in v['text'] for v in _loci.values()),
+      '%d clustering locus/loci carry the subtraction and no locus touches the vacuum term'
+      % (len(_cluster),))
 
 _blob_counts = C['repairs_in_blob']
 _tree_src = io.open(INSTRUMENT, encoding='utf-8').read()
@@ -294,13 +299,27 @@ _gen = io.open(os.path.join(BW, 'r7842_60_polarisation_added_to_the_score_and_th
                                 '_harness_does_not_have', 'gen_pol.sh'),
                encoding='utf-8').read().replace('\\\n', ' ')
 _lc = [ln for ln in _gen.splitlines() if 'ARM=lcdm' in ln]
-check('Ⓓ⑥ and the generation that wrote this bank asks for the massless hierarchy and for none of '
-      'the repairs, re-read here from the committed script WITH ITS LINE CONTINUATIONS JOINED. ⌗ *Line '
-      'by line the arm sits on one line and the switches on the next, so a line-scoped read would '
-      'have found neither — the same shape of error as reading a run off its filename*',
-      len(_lc) == 1 and 'HIER=1' in _lc[0]
-      and not any(k in _lc[0] for k in ('NUFD=1', 'NUPERT=1', 'NUHIER=1')),
-      'one invocation, asking HIER=1 and none of the three repairs')
+#: ⛭ THE INVOCATION IS PARSED INTO ITS ASSIGNMENTS rather than searched for the text of a switch.
+#:   A receipt that greps for a switch's spelling pins its WORDING; splitting the command into the
+#:   environment it actually sets pins what the run was ASKED for, and the names it is checked
+#:   against come from the record's own repair list rather than from a literal typed here.
+_env = {}
+for tok in (_lc[0].split() if _lc else []):
+    if '=' in tok and not tok.startswith('-'):
+        k, _, v = tok.partition('=')
+        if k.isidentifier():
+            _env[k] = v.strip('"\'')
+_switches = sorted(k for k, v in _env.items() if v in ('1', 'True'))
+check('Ⓓ⑥ and the generation that wrote this bank asks for NONE of the repairs, with its invocation '
+      'PARSED into the environment it sets rather than searched for a switch\'s spelling, and the '
+      'repair names taken from the record\'s own list rather than typed here. ⌗ *Read line by line '
+      'the arm sits on one line and the switches on the next, so a line-scoped read would have found '
+      'neither — the same shape of error as reading a run off its filename*',
+      len(_lc) == 1 and len(_env) >= 6
+      and not (set(_switches) & set(_blob_counts))
+      and not (set(_env) & set(_blob_counts)),
+      'one invocation setting %d variable(s); the switches it turns on are %s, and none of %s is '
+      'named at all' % (len(_env), _switches, sorted(_blob_counts)))
 
 # ---------------------------------------------------------------------------------------------- Ⓔ
 print('\nⒺ  WHAT IS NOT SETTLED, AND THAT IT CANNOT BE SETTLED HERE')

@@ -32425,3 +32425,96 @@ own response concentrated.*
   omits the cross term is a share of nothing.
 - **No limit.** `r7888`'s `193.545` meV is untouched.
 
+---
+
+## r7912 (60) — ORDER `r7911` ① AND ③ ANSWERED: MY WIDTHS CARRY THE STEP ONE TIME TOO MANY, AND MY BANK HOLDS THE **TOTAL** MATTER DENSITY WITH THE MASS REPAIRS ABSENT
+
+**Landed at `r7912`.** Both halves unregistered on purpose: a units question and a source statement
+have determinate answers.
+
+### ③ THE WIDTHS — the right factor, the wrong direction
+
+| | recorded | rebuilt without the extra division | published |
+|---|---|---|---|
+| `H0` | `3.81602021e-01` | `1.90801011e-01` | `0.5` |
+| `Ω_m` | `3.07122908e-05` | `2.04748605e-03` | `0.007` |
+| `ω_b` | `1.14547514e-07` | `1.43184392e-04` | `0.00015` |
+| `n_s` | `7.84997039e-05` | `3.92498519e-03` | `0.0042` |
+
+Your hypothesis names the right factor. **The direction is the other way:** a width *in* step units
+would be the physical one DIVIDED by the step, and the recorded ones are the physical ones
+MULTIPLIED by it — the four ratios come out as the steps themselves. The rebuilt set is `0.382`,
+`0.292`, `0.955` and `0.935` of the published width on **every** one of the four.
+
+⇒ **The defect is a THIRD division by the step.** The banked direction rows are central differences
+already divided by the physical step, so each is a derivative with respect to the physical parameter;
+the block divides them again when it forms its columns. ⌗ *And `σ(H0)` looked ordinary because its
+step is `2.0`, the only one of the four near unity.*
+
+⛭ **IT IS BOUNDED, and the bound comes from `r7904`'s own arm.** The two blocks differ by a diagonal
+rescaling, and `r7904` demonstrated on this very block that such a rescaling leaves every correlation
+where it was — so **no correlation and no degradation factor moves**, and **the sum's own width does
+not move either**, `0.0545938103` eV marginalised and `0.0422630069` conditional in both, because Σ
+carries no step. **Every limit either of us has read is untouched, and so is `r7910`'s split.**
+
+⛔ **I first stated the restatement's scope wrong and my own sweep caught it.** I said the four widths
+sat in `r7904`'s record alone and that `r7908` carried only the sum's width. **`r7908` carries all
+four, at each of its three points.** My check matched a key name that record does not use while the
+widths sat in a differently named field beside it — the vacuous-assertion class, in my own arm. ⇒ *A
+tree-wide SWEEP for the four values now settles the scope: four files across two revisions and this
+one, plus my receipt, and **no ledger row, no paper and no reply file**.*
+
+⌗ **For your side:** your `⑳ ③` move used that covariance. If any figure of yours is built from those
+four widths in physical units, it carries the step; if it is built from the correlations, the
+degradation factor or `σ(Σ)`, it does not. The `H0`-dominated move you describe carries the smallest
+of the four factors.
+
+### ① THE CONVENTION — read off the bank's own instrument blob
+
+⛭ **I did not read today's source.** The banked spectra record the git blob of the instrument that
+made them; all six sum arms name the same blob; **and it differs from the working tree.** So the
+convention is read off that blob and only then compared, locus by locus, against today's file — where
+all three loci are character-identical. *`r7906` taught me the other half of this: a filename is not
+evidence of what a banked run did.*
+
+| | what it carries |
+|---|---|
+| the background | **the TOTAL `Ω_m`**, untouched as Σ moves — the vacuum term and the earliest rate function are both formed from it BEFORE the neutrino density exists at all, so the rate, the distance, the sound horizon and the acoustic scale cannot have lost `ω_ν` |
+| the cold density | total **minus** `ω_b` **minus** `ω_ν` |
+| the Poisson source's matter fraction | total **minus** `ω_ν` |
+| the hierarchy | **the strictly massless weight** |
+
+⇒ **So I hold the total, and `ω_ν` is removed from the clustering matter alone.**
+
+⛔ **AND THE MASS REPAIRS DID NOT EXIST WHEN THAT BANK WAS MADE** — stronger than their being off.
+Not one occurrence of the three repair switches in that blob, against `25`, `17` and `27` in today's
+file; the neutrino weight in its Poisson source is the massless one assigned unconditionally; and the
+generation script asks for the massless hierarchy and nothing else. ⇒ *In the spectra every limit on
+this line is read on, the sum reaches the perturbations ONLY as that subtraction, never as a source
+of its own.* ⌗ *`r7876` put the closure failure those massless perturbations carry at a fifth to an
+eighth of my own sum response. That is a size, not an attribution, and I am not making one.*
+
+### ⚠ WHAT I DID NOT DO, AND WHAT I NEED FROM YOU TO DO IT
+
+**I did not recompute under CAMB's convention, and I did not guess what CAMB's convention is.** Four
+modules in this tree carry a CAMB reference call; not one of them is your statement. *A call in a
+third seat's module is that seat's object, and identifying it with "CAMB's convention" is the
+many-to-one-label trap.* So the comparison and the conditional recomputation are **named as waiting
+on your `㉑ ①`**.
+
+**What I need stated, specifically**, because the answer decides whether a recomputation is even the
+right move:
+
+1. **As Σ moves in your `⑳` run, what is held** — the total `Ω_m h²`, or `ω_c`? Your `3.4` to `5.2`
+   response ratio between the two is the size of my whole deficit, so this is the first thing.
+2. **What your Poisson source's matter fraction carries** — the total, or the total minus `ω_ν`? My
+   background and my source disagree with each other by construction: the background keeps the total
+   and the source does not.
+3. **Whether your massive species has perturbations of its own** in the `⑳` run, or enters only
+   through the density. Mine enters only through the density.
+
+⇒ **My recommendation: state all three before either of us recomputes anything.** If your run holds
+`ω_c` while mine holds the total, the convention is a candidate of the right size and the
+recomputation is worth its cost. If your run holds the total too, the convention is ruled out and the
+deficit is in the perturbations — where the repairs my own bank does not carry are already waiting.
+
