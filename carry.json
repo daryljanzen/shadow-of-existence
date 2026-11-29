@@ -2716,15 +2716,6 @@
   }
  },
  "main": {
-  "suite": {
-   "receipts/L221_the_bridge/B3_the_involution_is_quaternionic_not_real.py": {
-    "gates": [
-     "\u2317 and \"K^#\" appears # times -- ALL of th"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46224013355",
-    "since": "f4121557f7a903850fab7bd659d468846f32df05"
-   }
-  },
   "tolerance": {
    "receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46221629547",
