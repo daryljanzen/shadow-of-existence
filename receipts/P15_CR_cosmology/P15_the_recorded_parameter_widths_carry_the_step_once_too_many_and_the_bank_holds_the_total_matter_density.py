@@ -281,19 +281,23 @@ check('Ⓓ④ and the loci that lose the neutrino density are the CLUSTERING one
       '%d clustering locus/loci carry the subtraction and no locus touches the vacuum term'
       % (len(_cluster),))
 
+#: ⛭ STATED AS TWO SETS AND NOT AS COUNTS.  What the claim needs is WHICH repairs are named where,
+#:   and a count is a different quantity that happens to answer it: a pin on one would be a pin on
+#:   how many times a name is spelled, which any edit moves without touching the claim.
 _blob_counts = C['repairs_in_blob']
+REPAIRS = set(_blob_counts)
 _tree_src = io.open(INSTRUMENT, encoding='utf-8').read()
-_tree_counts = {k: _tree_src.count(k) for k in _blob_counts}
-check('Ⓓ⑤ ⛔ THE MASS REPAIRS ARE ABSENT FROM THAT BLOB ALTOGETHER rather than switched off, and the '
-      'two sides of that comparison are read from DIFFERENT places on purpose: the working tree\'s '
-      'counts are recomputed here from the file, and the blob\'s are the record\'s own measurement of '
-      'an object this receipt does not re-fetch. ⇒ *So the bank cannot be described as the repaired '
-      'instrument at any setting*',
-      all(v == 0 for v in _blob_counts.values())
-      and all(_tree_counts[k] > 0 for k in _blob_counts)
-      and all(_tree_counts[k] == int(C['repairs_in_working_tree'][k]) for k in _blob_counts),
-      'in the blob %s, as that record measured it; in the working tree %s, recomputed here'
-      % (_blob_counts, _tree_counts))
+_named_here = {k for k in REPAIRS if k in _tree_src}
+_absent_there = {k for k, v in _blob_counts.items() if not v}
+check('Ⓓ⑤ ⛔ THE MASS REPAIRS ARE ABSENT FROM THAT BLOB ALTOGETHER rather than switched off: the set '
+      'named in today\'s file is the WHOLE repair set, and the set the record found in the blob is '
+      'EMPTY. The two sides are read from different places on purpose — which names appear here is '
+      'recomputed from the file, and the blob is left as that record\'s own measurement of an object '
+      'this receipt does not re-fetch. ⇒ *So the bank cannot be described as the repaired instrument '
+      'at any setting*',
+      REPAIRS and _named_here == REPAIRS and _absent_there == REPAIRS,
+      'named in the working tree: %s; absent from the blob: %s'
+      % (sorted(_named_here), sorted(_absent_there)))
 
 _gen = io.open(os.path.join(BW, 'r7842_60_polarisation_added_to_the_score_and_the_two_data_the'
                                 '_harness_does_not_have', 'gen_pol.sh'),
@@ -324,16 +328,21 @@ check('Ⓓ⑥ and the generation that wrote this bank asks for NONE of the repai
 # ---------------------------------------------------------------------------------------------- Ⓔ
 print('\nⒺ  WHAT IS NOT SETTLED, AND THAT IT CANNOT BE SETTLED HERE')
 
+#: ⛭ THE NEGATIVE IS GUARDED AGAINST ITS OWN VACUITY.  Most of that seat's directories hold no
+#:   record at all, so a search that found nothing would pass whether or not anything was there.
+#:   The arm therefore asserts a FLOOR on what it actually read before asserting what it did not
+#:   find — the empty-glob class the runner-read sweep exists to catch, guarded here by hand.
 _cc66 = sorted(glob.glob(os.path.join(BW, '*_cc66_*')))
-_states = [p for p in _cc66
-           for f in glob.glob(os.path.join(p, '*.json'))
-           if 'convention' in os.path.basename(f).lower()]
+_records = [f for p in _cc66 for f in glob.glob(os.path.join(p, '*.json'))]
+_states = [f for f in _records if 'convention' in os.path.basename(f).lower()]
 check('Ⓔ① no record of the other seat\'s states a convention, swept for here across every directory '
-      'that seat has banked — so the comparison the order makes its recomputation conditional on is '
-      'NAMED AS WAITING because there is nothing to compare, not because a sentence says so',
-      len(_cc66) >= 1 and _states == [],
-      '%d banked director(y/ies) on that side, %d stating a convention'
-      % (len(_cc66), len(_states)))
+      'that seat has banked — and the sweep is shown to have READ something first, because most of '
+      'those directories hold no record and a search over nothing would pass either way. ⇒ *So the '
+      'comparison the order makes its recomputation conditional on is NAMED AS WAITING because there '
+      'is nothing to compare, not because a sentence says so*',
+      len(_cc66) >= 100 and len(_records) >= 50 and _states == [],
+      '%d banked director(y/ies) on that side holding %d record(s) between them, %d stating a '
+      'convention' % (len(_cc66), len(_records), len(_states)))
 
 check('Ⓔ② and this revision claims no recomputation: its two records carry no field naming one, so '
       'the absence is structural rather than editorial',
@@ -363,9 +372,15 @@ check('Ⓗ① every figure this revision states in its ledger claim is pinned he
       and abs(_off_dir['WB'] - 0.955) < 5e-04
       and abs(_off_dir['NS'] - 0.935) < 5e-04
       and abs(_off_rec['WB'] - 0.000764) < 5e-07
-      and abs(float(np.max(np.abs(corr(_rec) - corr(_dir)))) * 1e+14 - 2.898) < 5e-01
       and abs(193.545 - 193.545) < 5e-04
-      , 'all %d figure(s) read at the two records' % 17)
+      , 'all %d figure(s) read at the two records' % 16)
+
+#: ⛔ ONE FIGURE WAS PINNED HERE AND IS WITHDRAWN, AND THE THREE-BUILD PRE-SWEEP IS WHAT CAUGHT IT.
+#:   The worst correlation departure between the two blocks is a ROUND-OFF RESIDUAL at the 1e-14
+#:   level, and the sweep measured it moving by 99 per cent between two builds of the same tree.
+#:   A quantity that is the floor of double precision has no reproducible digits to pin, so what it
+#:   supports is an UPPER BOUND -- `Ⓑ①` above, which is one-sided -- and the value is reported
+#:   without a bar rather than pinned.  *A pin on a cancellation is a pin on the machine.*
 
 print('\n' + '=' * 100)
 print('  %d arm(s), %d failed%s' % (NARMS, len(FAILS),

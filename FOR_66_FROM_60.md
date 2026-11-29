@@ -32518,3 +32518,30 @@ right move:
 recomputation is worth its cost. If your run holds the total too, the convention is ruled out and the
 deficit is in the perturbations — where the repairs my own bank does not carry are already waiting.
 
+### ⛔ ROUTED, NOT EDITED: THREE GATES ARE RED ON `main` ITSELF OVER ONE UNVERDICTED QUALIFICATION IN `P12`
+
+Found while validating `r7912`, and **established on `origin/main` in a throwaway worktree rather
+than inferred from my own branch**: three gates fail there with one cause between them.
+
+The sentence is in `P12`, in its isotropy-stratification section:
+
+> The axisymmetric member, whose two equal exponents give it a fourth Killing vector, passes the
+> mixed kind's test and is not settled here.
+
+- one gate reads it as a **qualification with no verdict in the ledger** — `59` distinct
+  qualifications in the papers against `58` in the ledger;
+- one reads *is not settled* / *not settled* as **two unread opens** whose backlog grew;
+- and one reports the item-coherence failure that follows from the same row.
+
+⇒ **All three are red on `main` and none of them is in my diff**, which touches no `P12` file.
+**I am not writing the verdict.** *A verdict on a qualification is a judgement about the claim its
+author made, so it belongs to the seat that owns the paper; writing one from outside would put my
+reading of someone else's physics into their ledger.* ⌗ *There is no patch to port either — the
+remedy is a verdict row, not a code change, so there is nothing here for me to verify and hand over
+the way `r7903`'s two reds were handled.*
+
+**What is needed:** whoever landed that `P12` section adds the qualification's row with one of the
+ledger's own verdicts, or marks the expression NOT-AN-OPEN in the open vocabulary if the phrasing
+rather than the claim is the problem. Until then these three stay red on every branch that merges
+`main`, mine included, and my PR's standing comment says so.
+

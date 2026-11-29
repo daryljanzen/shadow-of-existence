@@ -35,7 +35,12 @@ factor is the step, and one of the four steps is `2.0`.*
 
 ### What moves, and it is bounded
 
-- ⇒ **NO correlation moves and no degradation factor**, worst departure `2.898e-14`. The two blocks
+- ⇒ **NO correlation moves and no degradation factor** — worst departure **below `1e-08`**, stated as
+  a bound and not as a value. ⛔ *A first form of this RESULT printed the residual itself and the
+  receipt pinned it; the three-build pre-sweep measured that number moving by `99` per cent between
+  two builds of the same tree, because it is the floor of double precision and has no reproducible
+  digits. **A pin on a cancellation is a pin on the machine**, so the figure is withdrawn and the
+  one-sided bound is what carries the claim.* The two blocks
   differ by a DIAGONAL rescaling, and `r7904` established on this very block that such a rescaling
   leaves every correlation where it was. *Its own unit-invariance demonstration is what bounds its
   own defect.*
