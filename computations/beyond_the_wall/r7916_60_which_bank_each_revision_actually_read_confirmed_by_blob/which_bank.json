@@ -1,0 +1,113 @@
+{
+ "banks": {
+  "bank/pol_grid": {
+   "arms": 16,
+   "blobs": [
+    "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68"
+   ]
+  },
+  "bank/pol_grid_bvel1_nufd_only": {
+   "arms": 16,
+   "blobs": [
+    "0421f6877f931f916fd06f6ea10d4df363491305"
+   ]
+  },
+  "bank/pol_grid_bvel1_nuhier": {
+   "arms": 5,
+   "blobs": [
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+   ]
+  },
+  "r7884 _legs/pol_full": {
+   "arms": 16,
+   "blobs": [
+    "0421f6877f931f916fd06f6ea10d4df363491305",
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+   ]
+  }
+ },
+ "blob_carried": "0421f6877f931f916fd06f6ea10d4df363491305",
+ "blob_new": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+ "blob_old": "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68",
+ "blob_working_tree": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+ "blobs_retrieved": [
+  "0421f6877f931f916fd06f6ea10d4df363491305",
+  "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68",
+  "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+ ],
+ "composite_by_blob": {
+  "0421f6877f931f916fd06f6ea10d4df363491305": [
+   "H0m",
+   "H0p",
+   "NSm",
+   "NSp",
+   "OMm",
+   "OMp",
+   "S000",
+   "Sm06",
+   "Sm12",
+   "WBm",
+   "WBp"
+  ],
+  "661b45d3ec4ec512f28326a0f465a1068a9049c0": [
+   "S006",
+   "S015",
+   "S030",
+   "S045",
+   "S060"
+  ]
+ },
+ "declared_carry_tags": [
+  "H0m",
+  "H0p",
+  "NSm",
+  "NSp",
+  "OMm",
+  "OMp",
+  "S000",
+  "Sm06",
+  "Sm12",
+  "WBm",
+  "WBp"
+ ],
+ "declared_new_tags": [
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060"
+ ],
+ "failed": [],
+ "live_is_new_leg": true,
+ "ordered_by": "r7915",
+ "ran": 9,
+ "rebank_refused": true,
+ "repair_counts": {
+  "0421f6877f931f916fd06f6ea10d4df363491305": {
+   "BVEL": 24,
+   "NUFD": 13,
+   "NUHIER": 0,
+   "NUPERT": 0
+  },
+  "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": {
+   "BVEL": 0,
+   "NUFD": 0,
+   "NUHIER": 0,
+   "NUPERT": 0
+  },
+  "661b45d3ec4ec512f28326a0f465a1068a9049c0": {
+   "BVEL": 26,
+   "NUFD": 25,
+   "NUHIER": 27,
+   "NUPERT": 17
+  }
+ },
+ "repairs_counted": [
+  "BVEL",
+  "NUFD",
+  "NUPERT",
+  "NUHIER"
+ ],
+ "unregistered": true,
+ "zero_node_blob": "0421f6877f931f916fd06f6ea10d4df363491305"
+}
