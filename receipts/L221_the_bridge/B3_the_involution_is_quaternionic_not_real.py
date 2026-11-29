@@ -137,7 +137,11 @@ def main():
     _k2_in_constraint = sum(1 for m in re.finditer(r'K\^\{?2\}?', allp)
                             if _inv.search(allp[max(0, m.start() - 70):m.start() + 100]
                                            .replace(' ', ''))
-                            or 'extrinsiccurvature' in allp[m.start():m.start() + 200].replace(' ', ''))
+                            or 'extrinsiccurvature' in allp[m.start():m.start() + 200].replace(' ', '')
+                            # r7915 (69): P12's Gauss-equation sentence (72's f4121557f) squares the second fundamental
+                            #   form of a cut in dS_5, "its second fundamental form $K$ ... satisfy one quadratic, $K^{2}-...$"
+                            #   -- the same object one dimension up, named so just before the square.
+                            or 'secondfundamentalform' in allp[max(0, m.start() - 200):m.start()].replace(' ', ''))
     check(f'⌗ and "K^2" appears {n_k2} times -- ALL of them the extrinsic curvature in the '
           f'Hamiltonian constraint or named as its trace ({_k2_in_constraint} of {n_k2} sit in '
           f'$K^2-K_{{ij}}K^{{ij}}$, its transposition, or a sentence naming the extrinsic curvature), a name collision with the antilinear '
