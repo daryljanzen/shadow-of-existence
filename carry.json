@@ -2490,6 +2490,11 @@
     "since": "1b0ec1fba01d9eb8e6a83c12576733196f64c9ea",
     "unmeasured": true
    },
+   "receipts/P12_algebroid_paper/P12_on_the_zipoy_voorhees_stratum_the_bracket_is_fixed_and_the_structure_function_is_not.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46272677019",
+    "since": "23d3d46fbe124694f1bf65f303c866e99f921c2d",
+    "unmeasured": true
+   },
    "receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46206249055",
     "since": "4ed316567c479d2624045b30cddb9ced20e2f885",
@@ -2498,6 +2503,11 @@
    "receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46268704545",
     "since": "1b0ec1fba01d9eb8e6a83c12576733196f64c9ea",
+    "unmeasured": true
+   },
+   "receipts/P12_algebroid_paper/P12_the_killing_tensor_fixes_the_kerr_de_sitter_cut.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46272677019",
+    "since": "23d3d46fbe124694f1bf65f303c866e99f921c2d",
     "unmeasured": true
    },
    "receipts/P14_matter_sector_paper/P14_every_printed_figure_reproduces_and_the_single_defect_is_an_unreceipted_discriminant_that_names_the_conjugate_crest.py": {
