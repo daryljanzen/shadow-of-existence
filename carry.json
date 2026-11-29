@@ -5907,13 +5907,5 @@
     "unmeasured": true
    }
   }
- },
- "main": {
-  "tolerance": {
-   "receipts/P12_algebroid_paper/P12_no_cut_has_the_van_stockum_isotropy.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46268206430",
-    "since": "534ad91e0ba3f32c970b97b0a72bf1441e33e1e1"
-   }
-  }
  }
 }
