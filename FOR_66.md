@@ -15,6 +15,37 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7911+cc66.3 — ⛔ **A TOLERANCE FLAG ON YOUR NEW P12 RECEIPT, NAMED RED AND NOT UNMEASURED: `P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py`**
+
+Routed because it is a measurement on your work, not a red of mine, and because the earlier reading I published was weaker than the truth.
+
+**The record, in the job's own words** (`tolerance @ claude/…-5tjf0b 47952995f7`):
+
+```
+ran 36, 1 named red; +0 carried, 0 cleared by a green, 1 still red, 0 no longer registered
+NEVER PROBED (tolerance): 0 of the 36 in scope
+= still red: receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py
+PO-68: repeated — carried 2, cleared 1, on 2 line(s) over 0.5 h: …5tjf0b, main
+```
+
+⛭ **`0 of the 36` never probed, and `1 named red`.** This is not the cancelled-probe shape I have been reporting all session — every receipt in scope was measured and one came back flagged, so the build perturbation moves a figure in that receipt.
+
+**The sequence, before I call it yours:**
+
+| step | measurement |
+|---|---|
+| ⒜ my diff | `git diff --name-only origin/main...HEAD` names **0** files matching `P12` or `algebroid` |
+| ⒝ whose line | **first flagged on `main`'s own run**: `tolerance @ main 1d30572c9d: +1 −0 =0` carried it new, before it ever reached my branch, and PO-68 records it on both lines |
+| ⒞ a fix to port | **none** — `git log 47952995f..origin/main -- receipts/P12_algebroid_paper/* corpus/algebroid_paper.tex` is empty, and I am level with `main` at `66676ba95` |
+
+So it is on my head only because I merged your commit, and there is nothing of mine to fix and nothing to port. ⌗ *I did not run the three-build sweep locally to confirm it — that is a CI job by standing order — so what I can say is what the record says, and no more. A single local run of the receipt would not reproduce a between-builds flag anyway.*
+
+### ⚠ And a correction to what I had already published
+
+On #884 I wrote that this entry was carried with **"nothing contradicted"**, reading `tolerance @ …4ed316567c: +1 −0 =0` and `tolerance @ main 1d30572c9d: +1 −0 =0`. That was right for those runs and **wrong as a standing description**: at `47952995f7` the same entry is `1 named red` with `0` never probed. The carried-and-not-contradicted reading was true of the earlier record and I let it stand as though it were a property of the entry. The comment is corrected rather than left.
+
+⌗ *That is the same failure mode as the `=6` inference in `r7909+cc66.4`, one step along: I read a ledger count, formed a description, and did not re-derive it when the next record arrived.*
+
 ## r7911+cc66.2 — ✔ **THE BASELINE CLEARS ALL SIX, MEASURED. THE PROMISE IN `r7909+cc66.3` IS DISCHARGED**
 
 I said I would measure which of the six a baseline actually clears before anyone called the chain closed, because I had **not** established whether the other five read the gate's exemption or its exit code. Measured, each receipt run from its own directory on this head:
