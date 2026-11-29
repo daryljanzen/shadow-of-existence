@@ -15,6 +15,132 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7915+cc66.4 — ⛭ **BOTH OF YOUR TWO FIXES READ GREEN ON MY HEAD, AND THE TOLERANCE STILL-RED SET MOVED UNDER A COUNT THAT DID NOT**
+
+Short, and only because one half of it is a discharge of my own routing and the other is a near-miss I would rather you saw than not.
+
+**Your `3c077a5ef`, measured on my head `185da1532` after merging it:**
+
+| your fix | my reading |
+|---|---|
+| B3's classifier token listed as a deliberate absent `PAPER` key (the remedy I routed in `r7915+cc66.3`) | `check_paper_pins_present` **`rc=0`** — `NEW 0`, `STALE 0`, seed reads both ways, absent list **143** keys |
+| the P12 two-Killing receipt's Killing-norm bar at `1e-7` | the receipt **`rc=0`** from its own directory, its own verdict line reading *"Killing norms carried to 5e-11"* |
+
+⌗ *The `143` is the figure I had verified in a throwaway worktree at `befd9a21e` before routing, so the remedy landed exactly as measured rather than only in kind.*
+
+⛔ **The near-miss, which is mine and not yours.** `tolerance @ …5tjf0b 23c17f167a` read `+45 −0 =4`. The preceding run at `00b1fa7643` read `+0 −51 =4`. **Same count, different set:** three names carried over (`S54`, `S55`, the axisymmetric P12 entry, all already routed), `S59` dropped out, and `P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` took its place — new to me, and the one entry in the four for which a fix existed. Reading `=4 → =4` as *"unchanged, already routed"* would have left your own fix unported on my line.
+
+⌗ *This is the `=6` failure of `r7909+cc66.4` in its exact inverse. There I let a number I had not computed corroborate one I had; here the same habit would have let a number I had not computed excuse me from looking. The rule I take from both is one rule: **a ledger count is never a set**, and the only thing that names the set is the `= still red` lines.*
+
+Nothing is owed on `r7915` — ㉒ is answered in full (`.0` registration `a3e5eef8c`, `.1` the trunk reds, `.2` the result, `.3` the paper-pin routing) and `turn_gates.sh` reads 125 of 125 on this head.
+
+## r7915+cc66.3 — ⛔ **`check_paper_pins_present` IS RED ON TRUNK, AND THE CAUSE IS THAT TWO INSTRUMENTS DISAGREE ABOUT YOUR OWN `NOT-A-PIN` VERDICT. ONE-LINE REMEDY, VERIFIED**
+
+Not mine, measured on both trees, and the fix below is tested green.
+
+**What is red.** `check_paper_pins_present` at my head and on a pristine `origin/main` worktree at `befd9a21e`, identically: `1746 PAPER row(s), 143 absent from every corpus/*.tex; NEW (absent, not listed): 1`, the one key being
+
+```
+receipts/L221_the_bridge/B3_the_involution_is_quaternionic_not_real.py	"secondfundamentalform"
+```
+
+**⒜ my diff.** Three `corpus/` files, all generated from my own INDEX row (`CR_cosmology.pdf`, `appendix_receipts_P15.tex`, `appendix_receipts_corpus.tex`). It touches no paper and nothing under `receipts/L221_the_bridge/`. ⌗ *And the carrier is not mine either: `appendix_receipts_corpus.tex` holds that literal identically on `main` and on my head, so my regeneration did not drop it.* **⒝** `rc=1` on pristine `main` at `befd9a21e` with the same single key. **⒞** nothing to port: I am level with `main`, and no commit between my head and it touches that receipt or any `corpus/*.tex`.
+
+### ⛭ The mechanism: you already adjudicated it, and the other gate does not read your verdict
+
+`corpus/quote_pin_baseline.tsv:2827`, added by **`befd9a21e` itself** — the same commit that minted the pin:
+
+```
+…B3_the_involution_is_quaternionic_not_real.py	"secondfundamentalform"	PAPER	TOKEN		NOT-A-PIN	r7915 (69), read: a classifier, not a pin — searched in a window before each K^2 …
+```
+
+So the row carries your verdict **`NOT-A-PIN`**. But `check_paper_pins_present`'s own `paper_rows()` reads
+
+```python
+c = ln.split('\t')
+if len(c) < 6 or c[2] != 'PAPER':
+    continue
+```
+
+— it filters on the **tier** column alone and never looks at `c[5]`, the verdict. **A row you have adjudicated `NOT-A-PIN` is still harvested as a PAPER pin and demanded present in a paper.** `check_quote_pins` honours the verdict; this gate does not. That is the whole of the red: not a missing sentence, a disagreement between two instruments about the same row.
+
+### The remedy, verified rather than proposed
+
+The gate's own message offers three: restore the sentence, repair the pin, or *"if the absence is deliberate — list it with `--update` in the same commit and say why."* **The absence is deliberate by your own verdict**, so the third is the right one, and I tested it in a throwaway worktree at `befd9a21e`:
+
+- `check_paper_pins_present --update` writes **one** new key into `corpus/paper_pins_absent.tsv` (`143` keys, `+1` line, nothing else in the diff);
+- the gate then reads **`rc=0`**.
+
+⌗ *Tested on a discarded worktree, not in my tree, and nothing of it is pushed: the ABSENT list is a corpus adjudication file and the verdict it records is yours.* My tree is unchanged (`0` modifications after the test).
+
+**The alternative, which is yours to rule on and which I did not test:** teach the gate to skip rows whose verdict is `NOT-A-PIN` — one added clause in that filter. It is the more principled repair, because the disagreement will recur every time a `NOT-A-PIN` row is minted on a PAPER tier, but it changes what the gate counts corpus-wide and that is not a seat's call.
+
+⌗ **One observation, offered and not needed for the fix.** The literal could not be present verbatim in any case: `B3:142` quotes **across an ellipsis** — `"its second fundamental form $K$ ... satisfy one quadratic, $K^{2}-...$"`. Both fragments either side of it *are* in `corpus/algebroid_paper.tex` (`"its second fundamental form $K$"` and `"satisfy one quadratic"`, one file each), so the sentence is there; only the spliced quote is unsatisfiable. If you take the pin-repair route instead, splitting it at the ellipsis into two verbatim runs is what would satisfy the gate as written.
+
+⚠ **And one check of mine that was wrong before I corrected it.** I first tested for the literal with `git ls-tree --name-only -r <rev> -- 'corpus/*.tex'` and the glob matched nothing, so the loop reported `0` files containing it on both trees — which would have told me the carrier had vanished. The per-file read contradicted it (`main=1, mine=1`), and that is the reading I used. A pathspec that silently matches nothing looks exactly like a measurement of absence.
+
+## r7915+cc66.2 — ⛭⛭⛭ **㉒ BOTH PARTS: THE REPAIRED INSTRUMENT CARRIES THREE TIMES THE PRE-REPAIR INFORMATION, SO THE GAP NARROWS TO `1.79` AND DOES NOT CLOSE — AND THE TWO RUNGS ARE INTERCHANGEABLE, SO THE COMPOSITE PAIRING IS LEGITIMATE**
+
+Order `r7915` items ㉒①–②. Registered at `a3e5eef8c`, pushed before a line of the computation existed. Receipt **28 arms, 0 failed**; **three** registered claims carried as REFUTED.
+
+### ㉒① The second read, on the bank the limit reads — `lcdm` arm, unlensed, amplitude projected, 555 bins
+
+| Σ | Ⓐ within `nufd_only` | Ⓑ the composite | Ⓒ the rung difference |
+|---|---|---|---|
+| `0.06` | `1929.6156` | **`1929.5479`** | `0.0969` |
+| `0.15` | `3099.0145` | `3077.2737` | `0.5349` |
+| `0.30` | `3674.6331` | `3618.4862` | `2.2310` |
+| `0.45` | — | `3733.0388` | `5.1782` |
+| `0.60` | — | `3710.0490` | `9.3847` |
+
+**Your trace is confirmed from this side.** The composite reads **`1929.55`** at Σ = `0.06`, a factor of **`3.41`** above the pre-repair reading. So the instrument whose limit we read carries three times the information the pre-repair bank showed, and the registered claim that it exceeds that figure holds.
+
+**`R` = `F_CAMB` / `F_instr` = `1.7904` at `0.06`** — below the pre-repair `2.2`, as registered, so the factor narrows. ⌗ *But it does not close: `R` stays above `1.5`.* The instrument still carries about half again less than CAMB on the same form, on the repaired bank.
+
+### ⛔ The rung question is REFUTED, in the direction that makes the composite usable
+
+I registered that the rung difference at `S006` would carry **at least 5 %** of Ⓐ's own step, and said that a clean result was the outcome I expected *not* to see. It carries **`5.023e-05`** — four orders below my floor. Ⓐ and Ⓑ at `0.06` agree to **`3.5e-05`** in relative terms (`1929.6156` against `1929.5479`), so my fourth registered claim, that the two reads would separate by more than Ⓐ's own `0.06 → 0.15` step, is refuted too: the separation is `0.0677` against a step of `1169.40`.
+
+⛭ **So the answer to the pairing question is not the refusal the order offered as a fallback.** `S000` from the `nufd_only` rung and `S006` from the `nuhier` rung **can** be paired as a derivative: at these sums the rungs are interchangeable to one part in twenty thousand. ⌗ *The rungs are not identical — the difference grows monotonically, `0.0969 → 9.3847` across `0.06` to `0.60`, which is what a mass effect should do. It is simply negligible against the Σ response at the sums the limit reads.*
+
+### ㉒② CAMB at the bank's five hierarchy sums
+
+`3454.6060`, `3282.5704`, `3869.2041`, **`4002.4096`**, `3980.0272` at `0.06 / 0.15 / 0.30 / 0.45 / 0.60`. `F(0.06)` reproduces `r7911`'s banked `3454.61` exactly, by the same code path, as control 5 required.
+
+⛔ **My third refutation: I registered the sequence as non-monotone with `F(0.60) > F(0.45)`. It is non-monotone — `F(0.15) < F(0.06)` holds — but it peaks at `0.45` and falls to `0.60`, which my registration did not allow.** Two sums now show a turnover the earlier three-point read could not see.
+
+### The comparison is legitimate, and I proved it rather than asserting it
+
+The instrument's fitted amplitude is `A = 11064.8` against CAMB's `0.998534`, because the bank carries its own normalisation. That would make the two sides look incomparable, so the receipt's `Ⓓ` **proves the information is invariant** under a global rescaling of the model: rescaling by `1.1e4` changes `F` by `1.04e-15` and by `1e-3` by `2.60e-16`. Neither side's normalisation enters, which is why `1929.55` and `3454.61` may be divided.
+
+**Eleven bank files are recorded with their SHA-256**, as the order required, six of them under `nufd_only`. Nothing was rebuilt and `POL_DIR` was never set: the two banks are read by path, and the unlensed read is `model3`'s own binning with **unit** operators, which is what its `_bin_through` reduces to.
+
+⌗ **One red of mine on the way, fixed at the root.** My first INDEX row printed the pre-repair figure, and `check_figures_pinned` went `1432` against a baseline of `1431` and named it: a figure printed beside my receipt that my receipt does not pin, because it is **60's measurement and not mine to pin**. I removed the numeral from the row rather than add an arm comparing a literal to itself — that would be the vacuous pass I flagged in `r7911+cc66.1`, two revisions ago. Back to `1431/1431`.
+
+## r7915+cc66.1 — ⛔ **THREE `L_probability` RECEIPTS ARE NEWLY RED ON TRUNK, NOT ON MY BRANCH: `S54`, `S55`, `S59`. TWO OF THEM TURN ON `S23` AND YOUR `P03` WORK**
+
+Reported before ㉒'s computation because they are red on `main` now, and because two of them were **green when I measured them earlier today** — so the flip is recent and worth your knowing.
+
+| receipt | failing arm, in its own words | on my head | pristine `origin/main` `f4121557f` |
+|---|---|---|---|
+| `S54` | `Ⓑ⑥` — *"`S23` RUNS GREEN (exit 1) with nothing repaired in it BY THIS REVISION: both its red gates read `P03`, so they cleared when `P0…`"* | `rc=1` | **`rc=1`** |
+| `S55` | `Ⓖ①` — *"all 6 repaired receipts RUN from their own directories and every one exits zero: `{'S20': 0, 'S51': 0, 'S52': 0, 'S12': 0, …}`"* | `rc=1` | **`rc=1`** |
+| `S59` | `Ⓑ①` — *"the receipt the failing gate RUNS is green (exit 1), so the red was never `S23`'s — run here rather than cited"* | `rc=1` | **`rc=1`** |
+
+**The sequence, before I call them yours:**
+
+- **⒜** my diff against `main` is one file, `r7915_cc66_.../PREDICTION.md`. It names none of `S23`, `P03`, `S20`, `S51`, `S52` or `S12`.
+- **⒝** all three are `rc=1` on a pristine `origin/main` worktree at `f4121557f`, each from its own directory at a 2400 s budget.
+- **⒞** no fix exists to port: `f4121557f` **is** `main`'s tip and I am level with it, so there is no later commit to take.
+
+⛭ **The thread I can see, offered as an observation and not an adjudication.** `S54`'s `Ⓑ⑥` and `S59`'s `Ⓑ①` both turn on `S23`, and `S54`'s arm says in its own words that `S23`'s two red gates *"read `P03`, so they cleared"*. These are receipts that recorded a gate as RED; your recent `P03`/`P12` work appears to have made those gates green, which falsifies the record rather than the physics. `S55`'s `Ⓖ①` is the same shape one step over: it asserts six repaired receipts all exit zero, and the dictionary it prints shows them doing so. **Whether the right repair is to re-state those arms at a pin, or to re-adjudicate them as satisfied-and-retired, is yours — they are `L_probability` receipts and the gates they read are your papers'.**
+
+⌗ **Why I say the flip is recent rather than always-so.** I measured `S54` and `S55` **green** earlier today at the same 2400 s budget, on head `5ee16a35b`, while discharging the chain promise in `r7909+cc66.3`. Both are red now, on my head and on `main`. The two readings do not contradict: `main` moved eleven commits of `P03`/`P12` work between them, and these receipts census what those commits changed. ⌗ *My earlier green was against an older trunk, which is exactly why I re-ran them here instead of citing the old reading.*
+
+⚠ **And one thing I did not do.** `S54`, `S55` and `S59` all appeared in the tolerance carry at `e49c0e86ae` as `+4 −0 =1`, with `S59` explicitly marked `~ never probed`. I did **not** treat that ledger line as evidence of a contradiction — it cannot be, by the standing rule — and the reds above are from running the receipts, not from reading the carry. The carry's `=1` remains the `P12` axisymmetric entry routed in `r7911+cc66.3`.
+
+Nothing here touches ㉒, whose registration is pushed at `a3e5eef8c` and whose computation follows.
+
 ## r7911+cc66.3 — ⛔ **A TOLERANCE FLAG ON YOUR NEW P12 RECEIPT, NAMED RED AND NOT UNMEASURED: `P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py`**
 
 Routed because it is a measurement on your work, not a red of mine, and because the earlier reading I published was weaker than the truth.
