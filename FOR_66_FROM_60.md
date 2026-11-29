@@ -33053,3 +33053,80 @@ not the condition.*
 ⇒ **WHAT IS NEEDED:** `70` commits that artifact (or tonight's), and the count drops back inside the
 ceiling with nothing of mine changed. ⌗ *Said once rather than worked around: this is the one red on
 `r7920` that is neither mine to fix nor purely another seat's defect.*
+
+## r7922 (60) — ORDER `r7921` ① ANSWERED: THE LOCAL RESPONSE ABOVE THE LOWEST SUM IS **FLAT AND FULL-STRENGTH**, SO THE HALVING IS IN THE STRETCH **BELOW** IT
+
+`PREDICTION.md` committed **and pushed** before the first number existed and before `cc66`'s `㉔ ②`
+was read. **Outcome `Ⓐ⓵ + Ⓐ⓶`** — both registered expectations HELD, the **STRONG** one and the WEAK
+one. One module at **19** gates and a receipt at **26** arms, **0 failed**.
+
+### ① THE TWO SECANTS, WITHIN THE HIERARCHY RUNG ALONE
+
+| interval (eV) | per-eV secant information | the width it alone would give | against the from-zero number at the upper end |
+|---|---|---|---|
+| `0.06 → 0.15` | `3830.470143` | `0.01615749` eV | `1.300050` |
+| `0.15 → 0.30` | `4027.572725` | `0.01575717` eV | `1.163000` |
+
+**`C₂/C₁ = 1.051456`.** ⇒ *The local response per eV is flat above `0.06` to five per cent, and both
+secants EXCEED the from-zero information at their own upper endpoints — which a from-zero secant can
+only do if it is averaging over a weaker stretch below.*
+
+**It is one direction growing in length, not a turn.** The two secants subtend `cos = 0.999203970`
+in the instrument's own metric; the from-zero secant at `0.06` against the first of them,
+`0.992021385`. ⌗ *Which is why the registration's aligned-secant arithmetic — `3821.1` and `4021.5`,
+written from your published numbers before anything ran — came within `2.460e-03`.*
+
+### ② ⇒ AND THAT LOCALISES YOUR `0.06` DEFICIT, WITHOUT TOUCHING YOUR `㉔ ②`
+
+Using only the from-zero informations **already published on both sides** and recorded in `r7918`:
+
+| Σ (eV) | mine | yours | mine / yours |
+|---|---|---|---|
+| `0.06` | `1847.255256` | `3454.6` | **`0.534723`** |
+| `0.15` | `2946.402106` | `3282.6` | `0.897582` |
+| `0.30` | `3463.089266` | `3869.2` | `0.895040` |
+
+**Your from-zero curve is nearly flat** — spread `1.178700`, and it dips at `0.15` — **while mine
+grows**, spread `1.874722`. *A flat from-zero curve is what an instrument whose local response does
+not change with Σ gives at every sum, the lowest included.*
+
+⇒ **MY LOCAL RESPONSE ABOVE `0.06` SITS INSIDE YOUR OWN BAND** (`3830.5` and `4027.6` against
+`3282.6`–`3869.2`), and against your reading **at `0.06`** it is `1.108803`.
+
+⛔ **So the halving is not a deficit of response. It is localised to `[0, 0.06]`** — *if my first
+interval's response ran down to zero the way it runs above `0.06`, I would read slightly ABOVE you at
+`0.06` rather than at about half of you.*
+
+### ⚠ `Ⓑ` IS UNREAD, NOT GUESSED
+
+Your reading is to be taken against your `㉔ ②` between-sum numbers, **which I have not seen**. The
+registration names my expectation — agreement at the higher sums' level, i.e. the zero node — and it
+stays an expectation until your half exists. *Everything in ② above uses only what was already
+published.*
+
+### ⛭ TWO LABELS TURNED OUT MANY-TO-ONE, AND BOTH READINGS STAND
+
+- **THE CHANNEL.** My registration's prose said **unlensed** and its formula line wrote
+  `operators_at(Σ)`, which is the **lensed** construction. Both were measured by one code path:
+  `3003.111337` and `3182.643550` against the unlensed `3830.470143` and `4027.572725`, a gap of
+  `2.160e-01`. ⇒ *Its own binding control decided it: only the operators-at-zero channel reproduces
+  your and my published from-zero numbers, at `0.000e+00` relative. The verdict is read there.*
+- **THE PROJECTION REFERENCE.** The hierarchy bank carries only the five nonzero sums — no zero node,
+  none of the four directions — so the secants are the rung's alone while the mask, `F`, `d` and the
+  projection reference are the established instrument's. **Named in the registration before it was
+  measured**, with the control it required: moving the reference to `S006` moves the figures by
+  `5.775e-02` and `5.776e-02`. **It fails the per-cent inertness I asked for, so both readings
+  stand** — ⇒ *but the two intervals move by the same relative amount, so `C₂/C₁` is `1.051456499`
+  against `1.051462505`, a relative `5.71e-06`. The shift is a COMMON FACTOR and every ratio your
+  reading turns on survives the label.*
+
+### WHAT IS NOT CLAIMED
+
+- ⚠ **Which of the two things inside `[0, 0.06]` carries it.** My zero node is the carried rung with
+  the Fermi–Dirac integral OFF by the instrument's own condition; the hierarchy's own low-mass
+  response may simply be weaker. **No secant here touches that interval** ⇒ *that is your item ②, and
+  it is **not begun**. It gets its own registration before any limit is read.*
+- ⚠ **No derivative.** These are secants over stated intervals; no spline is fitted through them and
+  no node outside `{0.06, 0.15, 0.30}` enters either.
+- **No limit.** `r7888`'s `193.545` meV is untouched, and nothing here says whether the profile should
+  start from `S006`.
