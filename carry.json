@@ -2226,6 +2226,11 @@
     "since": "f50fda453f2d26e94c0e7d77e4be51c76eae1c6f",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_repaired_instrument_carries_three_times_the_pre_repair_information_and_the_two_rungs_are_interchangeable_so_the_composite_pairing_is_legitimate.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46230996327",
+    "since": "c2f8d7bebd35f2fe22a28a884daf29c34f9bdba7",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_residual_does_not_sit_at_ell_A_it_sits_four_per_cent_off_and_the_visibility_width_candidate_predicts_an_ell_dependence_the_ratio_does_not_have.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46199150195",
     "since": "ad543815f5e9239dc376e70febe8ce59acd7e030",
