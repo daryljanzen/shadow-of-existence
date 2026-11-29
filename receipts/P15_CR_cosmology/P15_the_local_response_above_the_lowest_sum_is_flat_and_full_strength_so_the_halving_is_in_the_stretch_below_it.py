@@ -33,6 +33,7 @@ import glob
 import io
 import json
 import os
+import subprocess
 import sys
 
 import numpy as np
@@ -55,6 +56,15 @@ R7922 = glob.glob(os.path.join(BW, 'r7922_60_*'))[0]
 os.environ['POL_DIR'] = CARRIED
 sys.path.insert(0, R7842)
 import model3 as M3                                                         # noqa: E402
+
+#: ⛭ THE RECORD-REPRODUCTION TOLERANCE, SET BY WHAT THE CLAIM NEEDS AND NOT BY THE ROUND-OFF FLOOR.
+#:   What those arms assert is that the record is not a SEPARATE claim -- that the figures in it are
+#:   the ones re-derived here -- and that needs agreement to many digits, not to the last bit.  At
+#:   `1e-12` the three-build perturbation reported one site sitting at the precision floor with
+#:   `750` times headroom and `83` per cent movement between builds: round-off with thin margin, which
+#:   is the shape `r6947` suffered.  `1e-9` leaves a million-fold margin and is still eight orders
+#:   below anything any reading here turns on.
+REC_TOL = 1e-9
 
 FAILED = []
 
@@ -109,13 +119,35 @@ check('Ⓐ⓶ and the zero node the projection reads carries the OTHER rung, the
       and W16['blob_carried'] != W16['blob_new'],
       str(blob_of(os.path.join(CARRIED, 'lcdm_S000.npz')))[:12])
 
-_hier_lcdm = {p[len('lcdm_'):-len('.npz')] for p in os.listdir(NUHIER)
-              if p.startswith('lcdm_') and p.endswith('.npz') and not p.endswith('_tt.npz')}
-check('Ⓐ⓷ the hierarchy bank holds EXACTLY the five nonzero sums for this arm and nothing else -- a '
-      'set statement, so no count can be matched by a different composition',
-      _hier_lcdm == {'S006', 'S015', 'S030', 'S045', 'S060'},
+#: ⛔ THE SET IS TAKEN OVER THE *TRACKED* ARMS, NOT OVER A DIRECTORY LISTING.  A listing is green only
+#:   on the disk that has the data: this bank also carries per-run `.log` files that are NOT tracked,
+#:   so a listing here and a listing in a clone are different objects even though the claim below is
+#:   the same in both.  `git ls-files` is what a clone would hold, so that is what the arm speaks
+#:   about -- and the difference is PRINTED rather than hidden.  *This line's own trackedness probe
+#:   named those logs, which is what sent the arm to the tracked set.*
+_tracked = subprocess.run(('git', '-C', ROOT, 'ls-files', '--', os.path.relpath(NUHIER, ROOT)),
+                          capture_output=True, text=True)
+_tnames = {os.path.basename(x) for x in _tracked.stdout.split('\n') if x.strip()}
+_hier_lcdm = {x[len('lcdm_'):-len('.npz')] for x in _tnames
+              if x.startswith('lcdm_') and x.endswith('.npz') and not x.endswith('_tt.npz')}
+_listed = {x for x in os.listdir(NUHIER)}
+print('      ⌗ tracked in that bank: %d file(s); present on this disk: %d -- the difference is the\n'
+      '        per-run logs, which no arm here reads' % (len(_tnames), len(_listed)))
+check('Ⓐ⓷ the hierarchy bank\'s TRACKED arms for this arm are EXACTLY the five nonzero sums and '
+      'nothing else -- a set statement over what a clone would hold, so no count can be matched by '
+      'a different composition and no listing of this disk can carry it',
+      _tracked.returncode == 0 and _tnames
+      and _hier_lcdm == {'S006', 'S015', 'S030', 'S045', 'S060'},
       ', '.join(sorted(_hier_lcdm)))
-check('Ⓐ⓸ ⇒ so it carries NO zero node and NONE of the four directions, which is why the projection '
+check('Ⓐ⓸ and every arm file this receipt OPENS is tracked, so nothing it reads is data that only '
+      'exists on the disk it was written on',
+      all(('lcdm_%s.npz' % tg) in _tnames for tg in TAGS.values())
+      and 'lcdm_S000.npz' in {os.path.basename(x) for x in
+                              subprocess.run(('git', '-C', ROOT, 'ls-files', '--',
+                                              os.path.relpath(CARRIED, ROOT)),
+                                             capture_output=True, text=True).stdout.split('\n')
+                              if x.strip()})
+check('Ⓐ⓹ ⇒ so it carries NO zero node and NONE of the four directions, which is why the projection '
       'cannot come from it and the reference control below has to exist',
       'S000' not in _hier_lcdm
       and not ({'%s%s' % (k, sg) for k in ('H0', 'OM', 'WB', 'NS') for sg in ('p', 'm')}
@@ -147,7 +179,7 @@ check('Ⓑ⓵ the mask the tracked bank gives is the 555-bin mask the record nam
       '%d bin(s) against the record\'s %d' % (mod.nb, int(W['nbins'])))
 check('Ⓑ⓶ and the free amplitude re-derived here reproduces the recorded one, so the projection is '
       'the same projection even though the bank read is the tracked one',
-      abs(A / float(W['amplitude']) - 1.0) < 1e-12,
+      abs(A / float(W['amplitude']) - 1.0) < REC_TOL,
       'A = %.9f against %.9f' % (A, float(W['amplitude'])))
 
 OPS0 = M3.operators_at(0.0)
@@ -176,7 +208,7 @@ check('Ⓒ⓵ every from-zero information re-derives to `r7918`\'s published val
       'Fisher form, the operators and the projection built here ARE that instrument',
       max(_rel.values()) < 1e-9, 'worst relative %.3e' % max(_rel.values()))
 check('Ⓒ⓶ and they re-derive to `r7922`\'s own record too, so the record is not a separate claim',
-      max(abs(FROM0[s] / REC0[s] - 1.0) for s in TAGS) < 1e-12,
+      max(abs(FROM0[s] / REC0[s] - 1.0) for s in TAGS) < REC_TOL,
       'worst relative %.3e' % max(abs(FROM0[s] / REC0[s] - 1.0) for s in TAGS))
 
 # --------------------------------------------------------------------------------------------- Ⓓ
@@ -188,7 +220,7 @@ C1, C2 = C[(0.06, 0.15)], C[(0.15, 0.30)]
 for a, b in SEC:
     print('      %4.2f -> %4.2f eV : %14.6f   recorded %14.6f   sigma %.8f eV'
           % (a, b, C[(a, b)], RECC[(a, b)], 1.0 / np.sqrt(C[(a, b)])))
-check('Ⓓ⓵ both secants re-derive to the record', max(abs(C[k] / RECC[k] - 1.0) for k in C) < 1e-12,
+check('Ⓓ⓵ both secants re-derive to the record', max(abs(C[k] / RECC[k] - 1.0) for k in C) < REC_TOL,
       'worst relative %.3e' % max(abs(C[k] / RECC[k] - 1.0) for k in C))
 check('Ⓓ⓶ the first secant is `3830.47` per eV within half a printed digit',
       abs(C1 - 3830.47) < 0.005, '%.6f' % C1)
@@ -222,7 +254,7 @@ check('Ⓔ⓵ THE CHANNEL: binning through the operators AT the sum is a differe
       'binning through the operators at zero -- the operator carries its own response to the sum -- '
       'and the gap is far above anything a tolerance could absorb',
       min(abs(CL[k] / C[k] - 1.0) for k in C) > 1e-2
-      and max(abs(CL[k] / RECL[k] - 1.0) for k in C) < 1e-12,
+      and max(abs(CL[k] / RECL[k] - 1.0) for k in C) < REC_TOL,
       ', '.join('%.6f' % CL[k] for k in SEC))
 check('Ⓔ⓶ and only the operators-at-zero channel reproduces the published from-zero numbers, which '
       'is what decides which of the two the comparison is about',
@@ -236,7 +268,7 @@ check('Ⓔ⓷ THE PROJECTION REFERENCE: moving it off the zero node onto the low
       'the absolute figures by more than the per cent the registration asked for, so that label is '
       'two-to-one and both readings stand',
       min(_refrel.values()) > 1e-2
-      and max(abs(CR[k] / RECR[k] - 1.0) for k in C) < 1e-12,
+      and max(abs(CR[k] / RECR[k] - 1.0) for k in C) < REC_TOL,
       'relative moves %s' % ', '.join('%.3e' % _refrel[k] for k in SEC))
 _rat = (CR[(0.15, 0.30)] / CR[(0.06, 0.15)]) / (C2 / C1)
 check('Ⓔ⓸ ⇒ BUT IT IS A COMMON FACTOR: both intervals move by the same relative amount, so the '
