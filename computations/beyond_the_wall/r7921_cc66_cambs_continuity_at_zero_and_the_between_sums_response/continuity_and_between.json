@@ -1,0 +1,159 @@
+{
+ "amplitude": 0.9985343670826152,
+ "between": {
+  "0.06->0.15": {
+   "F": 3173.372150056259,
+   "rms": 0.013198139023433952,
+   "sigma": 0.01775168149204083
+  },
+  "0.15->0.30": {
+   "F": 4510.449818321092,
+   "rms": 0.014487779536406186,
+   "sigma": 0.014889841415363168
+  }
+ },
+ "bins": 555,
+ "builder": "imported from r7911_cc66_the_sigma_convention_each_side_holds_and_the_unlensed_response_away_from_zero/response_away.py",
+ "camb_version": "2.0.4",
+ "configuration": {
+  "0": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 0,
+   "num_nu_massive": 0,
+   "num_nu_massless": 3.044,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.11827719364793753,
+   "omega_m_total": 0.14077679682420888,
+   "omnuh2": 0.0,
+   "sum": 0.0
+  },
+  "0.0001": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 1,
+   "num_nu_massless": 2.0293333333333337,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.11827135818631188,
+   "omega_m_total": 0.14077679682420885,
+   "omnuh2": 5.835461625644877e-06,
+   "sum": 0.0001
+  },
+  "0.001": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 1,
+   "num_nu_massless": 2.0293333333333337,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.11826474751766766,
+   "omega_m_total": 0.14077679682420888,
+   "omnuh2": 1.2446130269868896e-05,
+   "sum": 0.001
+  },
+  "0.06": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 1,
+   "num_nu_massless": 2.0293333333333337,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.1176322942725172,
+   "omega_m_total": 0.14077679682420888,
+   "omnuh2": 0.0006448993754203254,
+   "sum": 0.06
+  },
+  "0.15": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 2,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.11666490373663312,
+   "omega_m_total": 0.14077679682420888,
+   "omnuh2": 0.0016122899113044063,
+   "sum": 0.15
+  },
+  "0.3": {
+   "H0": 68.6375795090625,
+   "nu_mass_eigenstates": 2,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "ombh2": 0.022499603176271348,
+   "omch2": 0.11505280154750404,
+   "omega_m_total": 0.14077679682420888,
+   "omnuh2": 0.0032243921004334866,
+   "sum": 0.3
+  }
+ },
+ "continuity": {
+  "0.0001": {
+   "EE": {
+    "absmax_over_rms": 0.0003873226093281235,
+    "bins_guarded_out": 25,
+    "rel_max_guarded": 0.00032490026363246615,
+    "rms_C0": 0.0003294789231484413
+   },
+   "TE": {
+    "absmax_over_rms": 0.004565327691811729,
+    "bins_guarded_out": 97,
+    "rel_max_guarded": 0.0031394425479672815,
+    "rms_C0": 0.0036215415417833394
+   },
+   "TT": {
+    "absmax_over_rms": 0.006182030990014432,
+    "bins_guarded_out": 128,
+    "rel_max_guarded": 0.0014764607470995074,
+    "rms_C0": 0.3439773454751103
+   },
+   "absmax_over_rms_all": 0.006182030990014432,
+   "rel_max_all_blocks": 0.0031394425479672815
+  },
+  "0.001": {
+   "EE": {
+    "absmax_over_rms": 0.0003890722844606703,
+    "bins_guarded_out": 25,
+    "rel_max_guarded": 0.00032487124716482047,
+    "rms_C0": 0.0003294789231484413
+   },
+   "TE": {
+    "absmax_over_rms": 0.004477814313646264,
+    "bins_guarded_out": 97,
+    "rel_max_guarded": 0.0030212620500208055,
+    "rms_C0": 0.0036215415417833394
+   },
+   "TT": {
+    "absmax_over_rms": 0.006053234814078236,
+    "bins_guarded_out": 128,
+    "rel_max_guarded": 0.0014457002254435213,
+    "rms_C0": 0.3439773454751103
+   },
+   "absmax_over_rms_all": 0.006053234814078236,
+   "rel_max_all_blocks": 0.0030212620500208055
+  }
+ },
+ "definition": "24(1) max|C(s)-C(0)|/C per bin, unlensed, 555 mask, guarded on |C0| > 0.1*RMS per block; 24(2) [C(b)-C(a)]/(b-a), unlensed, amplitude projected, A and P built at Sigma=0 from the lensed model and held",
+ "failed": [
+  "24(1) max|C(1e-4)-C(0)|/C inside the registered band [1e-7, 1e-3]",
+  "24(1) max|C(1e-3)-C(0)|/C inside the registered band [1e-6, 3e-3]",
+  "24(1) REGISTERED: the ratio is >= 3, i.e. scaling with Sigma and not a step",
+  "24(1) and the same call on the RMS-normalised measure, which needs no guard"
+ ],
+ "from_zero_recomputed": {
+  "0.06": 3454.605991205842,
+  "0.15": 3282.570433382773,
+  "0.30": 3869.2040952666243
+ },
+ "massive_count_changes_at_zero": true,
+ "per_block": {
+  "0": 185,
+  "1": 185,
+  "2": 185
+ },
+ "point": {
+  "H0": 68.6375795090625,
+  "Om": 0.2988182786295471,
+  "ns": 0.9678409782010123,
+  "ombh2": 0.022499603176271348,
+  "tau": 0.056155706302428374
+ },
+ "ratio_relative": 0.96235621574824,
+ "ratio_rms_normalised": 0.9791660416869091
+}

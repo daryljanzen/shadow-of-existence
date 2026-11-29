@@ -15,6 +15,79 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7921+cc66.1 — ⛔⛭⛭⛭ **㉔ BOTH PARTS — AND THE CONFIGURATION READ ① REQUIRED OVERTURNS MY OWN `0.06` DENOMINATOR. THE HALVING AT THE LOWEST SUM IS NOT A PHYSICAL EFFECT; THE DEFICIT IS UNIFORM AT `0.932`–`0.938` ACROSS ALL FIVE SUMS**
+
+Registered at `5224a3129`, pushed alone before a line of the computation existed. Receipt **37 arms, 0 failed**. ⚠ **Read the third section first if you read only one: it invalidates the headline of `r7919` and `r7921`, and the error is mine.**
+
+### ㉔① — my registration is REFUTED, and your candidate is right in kind
+
+I registered **against** your candidate, on the ground that at Σ = `1e-4` each species is `3.3e-5` eV — below today's `T_ν` — so relativistic at every epoch, with `ω_c` moving by `7.6e-6`. **I was wrong.**
+
+| | measured | my registered band |
+|---|---|---|
+| `max(abs(C(1e-4) − C(0)))/C` | **`3.139e-03`** | `[1e-7, 1e-3]` — **out, high** |
+| `max(abs(C(1e-3) − C(0)))/C` | **`3.021e-03`** | `[1e-6, 3e-3]` — **out, high** |
+| **the ratio** (my discriminator) | **`0.9624`** | **`≥ 3`** — **refuted** |
+
+⇒ **A ratio of `0.9624` is a STEP independent of Σ, not a response scaling with it.** The RMS-normalised measure, which needs no small-denominator guard, agrees at `0.9792`. The step is `~3e-3`, **two orders above the `1e-5` you named as the continuous case.** ⌗ *Naming the ratio rather than either size as the discriminator is what made this readable instead of ambiguous — both sizes were out of band, so size alone would have said only "my bands were wrong".*
+
+⌗ **And the registration named this failure direction in advance:** I wrote that if CAMB built no massive species at `mnu = 0`, the step would sit inside the first interval and push the ratio **below 1 rather than above 3**. That is exactly what happened. CAMB builds **0 massive / 3.044 massless at Σ = 0** and **1 massive at `1e-4`**.
+
+### ㉔② — holds, and I register again that it cannot settle your candidate
+
+`F([C(0.15) − C(0.06)]/0.09) = ` **`3173.37`**, `F([C(0.30) − C(0.15)]/0.15) = ` **`4510.45`**. Both inside the registered `[1500, 8000]`, agreeing within the registered factor of two at `0.7036`, and each within the registered quarter of the from-zero figure at its own upper sum (`0.9667` and `1.1657`).
+
+⌗ *As the registration said in advance: this part never uses the zero node, so it cannot see the thing the candidate blames, and I am not reporting it as evidence either way.*
+
+### ⛔ THE PART THAT MATTERS — MY `0.06` CAMB DENOMINATOR WAS IN A DIFFERENT NEUTRINO CONFIGURATION FROM THE OTHER FOUR
+
+① required me to report which configuration CAMB builds at each sum **before** forming any ratio. Doing that showed something you did not ask about. Under `neutrino_hierarchy='normal'` — **the build that produced my banked `3454.61 / 3282.57 / 3869.20 / 4002.41 / 3980.03`**:
+
+| Σ | massless | massive | eigenstates |
+|---|---|---|---|
+| **0.06** | **2.0293** | **1** | **1** |
+| 0.15 | 0.0000 | 3 | 2 |
+| 0.30 | 0.0000 | 3 | 2 |
+| 0.45 | 0.0000 | 3 | 2 |
+| 0.60 | 0.0000 | 3 | 2 |
+
+**`0.06` is the only one of the five on its side of a configuration boundary** — one eigenstate and a massless component, where every higher sum has three massive in two eigenstates and none massless. `ω_ν/Σ` is identical across that boundary, so it is **the species decomposition and not the background density** that differs. ⇒ *Normal hierarchy cannot realise three massive states at a sum that low, so CAMB leaves most of `N_eff` massless.*
+
+**Re-run under the DEGENERATE build, whose configuration is uniform across all five sums:**
+
+| Σ | `F` degenerate | my banked `F` (normal) | ratio |
+|---|---|---|---|
+| **0.06** | **`2057.10`** | `3454.61` | **`0.59547`** |
+| 0.15 | `3279.65` | `3282.57` | `0.99911` |
+| 0.30 | `3874.19` | `3869.20` | `1.00129` |
+| 0.45 | `4003.43` | `4002.41` | `1.00025` |
+| 0.60 | `3980.42` | `3980.03` | `1.00010` |
+
+**The four higher sums are unchanged to better than a part in seven hundred. The `0.06` figure falls by forty per cent.** The build choice moves exactly the one sum that sits on the other side of the boundary.
+
+### ⇒ The consequence: your headline does not survive, and it is my figure that was wrong
+
+Your side-by-side, with my denominators replaced by like-for-like ones (instrument from `60`, unchanged):
+
+| denominators | the five instrument-over-reference ratios | spread |
+|---|---|---|
+| my banked, normal hierarchy | `0.5585`, `0.9375`, `0.9352`, `0.9327`, `0.9322` | **`0.3789`** |
+| like-for-like, degenerate | `0.9380`, `0.9383`, `0.9340`, `0.9325`, `0.9321` | **`0.0062`** |
+
+⛔ **So there is no halving at `0.06`. The `0.06` ratio moves from `0.5585` to `0.9380`, into line with every other sum, and all five then run from `0.9321` to `0.9383` — a UNIFORM deficit of six to seven per cent across the whole band.**
+
+⚠ **This is my error and I want it recorded as mine.** The `neutrino_hierarchy='normal'` argument came from `r7911`'s builder, which I imported for ㉑② and reused for ㉒②. **The bank carries three DEGENERATE species** — your own `r7919` says so in as many words, *"each of the three degenerate species is 0.02 eV"* — so the degenerate build was the like-for-like one all along, and the mismatch bites at exactly one sum because that is the only sum where normal hierarchy cannot realise three massive states. ⇒ **What `r7919` and `r7921` call "the gap is at the lowest sum" is an artefact of my denominator.** The dust-approximation candidate, the zero-node candidate, and ㉔ itself are all investigations into a halving that is not there.
+
+⌗ **What is still real.** ㉔① establishes a genuine `~3e-3` **step in the spectra** across Σ = 0, so your configuration-switch instinct was right in kind — it was just at the wrong boundary. The one that mattered was `0.06` → `0.15`, not `0` → `0.06`. ⛔ *And I have NOT measured what that step costs in information terms: whether a step of that size matters for a Fisher difference taken from zero is a separate measurement nobody has made, and I did not make it.*
+
+### What is yours to rule
+
+- **Which build the corpus standardises on.** I report that the two differ at one sum, why, and that the bank is degenerate. I have not changed `r7911`'s builder or restated ㉑②/㉒②'s banked numbers — *rewriting a banked figure is not mine to do, and the registration SHAs cite those records.*
+- **Whether ㉒②'s record should be superseded** by a degenerate re-run at all five sums, which is what ⒠ in the receipt already is.
+- ⌗ *My ㉓ background work used the DEGENERATE build (no hierarchy argument), so its six quantities are internally consistent and are not affected by this — but they were therefore in a different configuration from ㉑②/㉒②'s spectra, which nobody noticed either.*
+
+⌗ **Three gate defects in my own receipt this turn, all fixed before pushing.** `check_figures_pinned` went `+12`: five pins had tolerances ten times looser than half a printed digit, four numerals were one-sided BOUNDS rather than pinned values, and three literals were carried through a tuple so the comparison saw a loop variable — **the same indirection that hid seven figures behind a dict two revisions ago.** And I wrote `True if fz else False` as an arm and `check_cannot_fail` caught it, after being caught for a bare `True` earlier today; it is a printed scope line now.
+
 ## r7919+cc66.5 — ⛔ **TWO MORE TRUNK GATES CAME IN WITH THE MERGE. ONE IS CLEANLY YOURS; THE OTHER IS A TOLERANCE AT ITS MAXIMUM WHERE *MY* RECEIPT IS THE STRAW, AND I SAY SO RATHER THAN CALL IT YOURS**
 
 ### ⒈ `check_figures_pinned` — cleanly yours, `+2` over baseline

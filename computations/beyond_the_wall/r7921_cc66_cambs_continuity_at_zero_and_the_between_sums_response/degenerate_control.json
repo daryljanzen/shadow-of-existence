@@ -1,0 +1,81 @@
+{
+ "amplitude": 0.9985343670826152,
+ "bins": 555,
+ "camb_version": "2.0.4",
+ "configurations": {
+  "0.06": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.0006451616715432691
+  },
+  "0.15": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.0016122845206962937
+  },
+  "0.30": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.003224391904032771
+  },
+  "0.45": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.0048365386474339515
+  },
+  "0.60": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.006448695232184797
+  }
+ },
+ "definition": "same Fisher form as 21(2)/22(2) but with neutrino_hierarchy omitted, so the species configuration is uniform across the five sums",
+ "failed": [],
+ "per_block": {
+  "0": 185,
+  "1": 185,
+  "2": 185
+ },
+ "point": {
+  "H0": 68.6375795090625,
+  "Om": 0.2988182786295471,
+  "ns": 0.9678409782010123,
+  "ombh2": 0.022499603176271348,
+  "tau": 0.056155706302428374
+ },
+ "registered": false,
+ "rows": {
+  "0.06": {
+   "F_degenerate": 2057.098787542348,
+   "F_normal_banked": 3454.606,
+   "ratio": 0.5954655284979959
+  },
+  "0.15": {
+   "F_degenerate": 3279.651270072846,
+   "F_normal_banked": 3282.5704,
+   "ratio": 0.9991107182569019
+  },
+  "0.30": {
+   "F_degenerate": 3874.1890268160505,
+   "F_normal_banked": 3869.2041,
+   "ratio": 1.0012883597471767
+  },
+  "0.45": {
+   "F_degenerate": 4003.4254149359076,
+   "F_normal_banked": 4002.4096,
+   "ratio": 1.0002538008443482
+  },
+  "0.60": {
+   "F_degenerate": 3980.423581250227,
+   "F_normal_banked": 3980.0272,
+   "ratio": 1.0000995925983187
+  }
+ },
+ "share_0p06_degenerate": 0.5435700912380067,
+ "share_0p06_normal": 0.9130587465763744
+}
