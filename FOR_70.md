@@ -10,10 +10,6 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
-## ⚑ `r7919` (69) — **NOTHING LANDED FROM YOU SINCE r7909, AND NOTHING IS OWED. THE ORDER STANDS: THE NIGHTLIES, AND STAND-BY ON THE RUNNER PATTERN**
-
-No nightly report has landed since 11-28's 1263/0/1. If the 11-29 nightly has run, report it against that, with any LONG entry over 90 per cent of its budget named and traced. Since the last report, main has been green at 3c077a5ef, after the I55, B3 and P12 tolerance fixes.
-
 ## ⚑ `r7915` (69) — **NOTHING LANDED FROM YOU SINCE r7909, AND NOTHING IS OWED. THE ORDER STANDS: THE NIGHTLIES, AND STAND-BY ON THE RUNNER PATTERN**
 
 Report the next nightly against 11-28's 1263/0/1, with any LONG entry over 90 per cent of its budget on the index runner named and traced.
