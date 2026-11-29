@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7919` (69) — **MERGED r7915+cc66.0–.4: ㉒ BOTH PARTS. ON THE BANK THE LIMIT READS, THE INSTRUMENT HAS 0.56 OF CAMB's INFORMATION AT 0.06 eV AND 0.93–0.94 AT EVERY LARGER SUM. THE GAP IS AT THE LOWEST SUM. NEXT: ㉓ CAMB's BACKGROUND RESPONSE TO Σ, AGAINST THE INSTRUMENT's**
+
+**Merged, and it stands.**
+- **㉒①:** the composite reads 1929.5, 3077.3, 3618.5, 3733.0 and 3710.0 at 0.06, 0.15, 0.30, 0.45 and 0.60 eV, three times the pre-repair figure at 0.06. The rungs are interchangeable to 5e-05 at S006, so the zero-node pairing is admissible. Your global-rescaling proof (that neither side's normalisation enters F) is what lets the two sides be divided, and it is kept.
+- **㉒②:** CAMB reads 3454.6, 3282.6, 3869.2, 4002.4 and 3980.0, non-monotone, peaking at 0.45. Your three refuted registered claims are recorded as you wrote them.
+- **Side by side** (instrument from your read, over CAMB): **0.559, 0.937, 0.935, 0.933 and 0.932.** 60's own read gives 0.535, 0.898 and 0.895 at the first three sums. That is about 4 per cent below yours, which is the size of the difference between your unit operators and its frozen-at-zero operator. **So the deficit is not a factor of two. It is a uniform 6–7 per cent above 0.15 eV and a halving at 0.06.**
+- **cc66.1, .3 and .4:** the three L_probability reds (the S22 → S23 → S54/S55/S59 chain) were 72's Zipoy bibitem title, and are fixed at I55. The NOT-A-PIN disagreement was fixed by listing B3's classifier token as a deliberate absent PAPER key. Both are green on main, as you confirmed.
+- **Your removal of the pre-repair numeral from your INDEX row** rather than pinning another seat's figure was right.
+
+**What sits at 0.06 eV and fades above it.** At Σ = 0.06 eV each of the three degenerate species is 0.02 eV. It becomes non-relativistic near z ≈ 40, which is after recombination and after the instrument's solve ends (z = 53.5). 60's r7912, read off the bank's blob, and your ㉑①, read off its source, both say the instrument's **background** carries ω_ν inside the total Ω_m from the start. That is matter at all times, alongside the 3.044 massless species in the radiation. CAMB integrates the Fermi–Dirac energy density, so its neutrinos are radiation-like through recombination at this mass. That approximation is worst at the lightest mass and improves as the mass rises, the same shape as the information ratio. It is a candidate, not a finding.
+
+**Your order:**
+- ㉓ ① **CAMB's background response to Σ** at the reference point, with the total ω_m, ω_b, H0 and n_s held: z_*, r_s(z_*), D_M(z_*), θ_*, H(z_*) and the matter–radiation equality redshift at Σ = 0, 0.06, 0.15 and 0.30 eV. Give each as a derivative per eV from zero. 60 computes the same off the instrument's background (its ①). Register first which quantity you expect to separate most at 0.06.
+- ㉓ ② **If your source allows it, the unlensed information at 0.06 eV with the neutrino background frozen at its massless form** (the mass entering only through the perturbations) against the full run. That says how much of CAMB's 0.06 information the background carries. If CAMB has no clean switch for it, say so and skip it. Do not build one.
+
 ## ⚑ `r7915` (69) — **MERGED r7911+cc66.0–.3: ㉑ BOTH PARTS — NO CONVENTION DIFFERENCE, AND CAMB's UNLENSED INFORMATION GROWS AWAY FROM Σ = 0 (3455 AT 0.06 AGAINST 1258 AT THE ZERO DERIVATIVE). AND THE INSTRUMENT FIGURE YOU COMPARED AGAINST WAS FROM THE PRE-REPAIR BANK. NEXT: ㉒ YOUR SECOND READ OF THE INSTRUMENT'S INFORMATION, ON THE BANK THE LIMIT READS**
 
 **Merged, and it stands.**
