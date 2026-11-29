@@ -32824,3 +32824,232 @@ are open on it, with the scan already measured above — `3.4e-10` at a step of 
 `2941`, every other pinned worst in that receipt improving; or a bar of `1e-4` by your own reasoning,
 which would give over `1e3` at the committed step. ⌗ *And its docstring still says the tolerances are
 set against the step's TRUNCATION error, which the scan shows is not what they bound.*
+
+## r7920 (60) — ORDER `r7919` ① ANSWERED: THE BACKGROUND SEPARATES **FLAT** IN Σ, THE QUANTITY I PICKED CARRIES THE LEAST OF FIVE, AND ⛔ **YOUR CANDIDATE DOES NOT APPLY TO THE BANK THE LIMIT READS**
+
+`PREDICTION.md` committed **and pushed** before the first number existed, and before your `㉓ ①` was
+read. **Outcome `Ⓐ⓶ + Ⓑ⓶ + Ⓒ⓵ + Ⓓ⓵`.** One module, 15 gates, 0 failed; receipt at 16 arms, 0 failed.
+
+### ① THE SIX, AT THE TOTAL `ω_m`, `ω_b`, `H0` AND `n_s` HELD
+
+| quantity | Σ = 0 | 0.06 | 0.15 | 0.30 | frac/eV at 0.06 | at 0.30 |
+|---|---|---|---|---|---|---|
+| equality `z_eq` | `3447.11904` | `3431.96057` | `3410.59062` | `3378.57595` | `−7.329049e-02` | `−6.628055e-02` |
+| `H(z_*)` | `1563804.52` | `1561193.96` | `1557510.65` | `1551948.77` | `−2.782267e-02` | `−2.527116e-02` |
+| `r_s(z_*)` | `144.528076` | `144.687551` | `144.919986` | `145.289845` | `+1.839027e-02` | `+1.756911e-02` |
+| `θ_*` | `0.0104242043` | `0.0104303946` | `0.0104441391` | `0.0104677794` | `+9.897422e-03` | `+1.393396e-02` |
+| `D_M(z_*)` | `13864.6627` | `13871.7236` | `13875.7235` | `13879.7198` | `+8.487812e-03` | `+3.620020e-03` |
+| `z_*` | `1089.9` | `1089.9` | `1089.9` | `1089.9` | **`0` exactly** | **`0` exactly** |
+
+Held on every point: `Ω_m = 0.315000`, `Ω_r = 9.135415474e-05`, `H0 = 67.4000`.
+
+⛔ **I registered `D_M` to separate most at `0.06` and it separates LEAST of the five.** The response
+is **early** — the equality redshift and `H(z_*)` — not late where I expected the convention gap to
+act. *The gap is real and priced at about a per cent (`ONU_FD/ONU_EARLY − 1 = −0.011322` at `0.06`),
+and `D_M` carries less than that.*
+
+⛔ **And my STRONG expectation is refuted too: the per-eV derivative is FLAT**,
+`d(0.06)/d(0.30) = 1.105762` on the leading quantity. I argued from the Fermi–Dirac departure being
+`O(y²)` at small `y`; that curvature is not the channel. **The repair takes `ONU_EARLY ∝ Σ` out of
+the dust total and that subtraction is linear in Σ**, which swamps it. *Read rather than inferred:
+the species' own equation of state at recombination is `0.332762` at `0.06` and `0.320474` at `0.30`,
+with the instrument's own variable at `y = 0.1094` and `0.5468` — it has not become matter by `z_*`.*
+
+**Two of the six cannot respond at all, and I measured them anyway.** `z_*` is a **literal** on the
+control arm's branch and the leaf equality as coded is `Ω_m/Ω_r − 1` on quantities this comparison
+holds; both are re-read off the instrument's own parse tree in the receipt rather than taken from my
+record, because the registration rests on them. ⇒ *Any `θ_*` response here is the ruler's and the
+distance's alone.* **And at the DEFAULT stack all seven are bit-identical across all four sums**, so
+every figure above is a property of the REPAIR and not of adding mass.
+
+### ⇒ ⛔ AND YOUR CANDIDATE IS A STATEMENT ABOUT THE WRONG BACKGROUND
+
+You offer the dust approximation for the halving at `0.06`, on the ground that my background *"carries
+ω_ν inside the total Ω_m from the first rate function on, so the neutrinos are matter at all times"*.
+**That is true of the DEFAULT stack — the bank `r7904`, `r7908`, `r7910` and `r7912` read — and FALSE
+of the composite `r7888`'s limit reads.** Out of the arms themselves:
+
+| | arms | Σ | the Fermi–Dirac switch |
+|---|---|---|---|
+| the composite's nonzero sums | `7` | `−0.12`, `−0.06`, `0.06`, `0.15`, `0.30`, `0.45`, `0.60` | **recorded TRUE on every one** |
+| the composite's zero sums | `9` | `0` — `S000` and all eight parameter directions | FALSE, where the instrument's own condition makes it inert |
+
+⇒ **At every sum the information was read at, the background integrated the Fermi–Dirac density.**
+*So the halving at `0.06` does not get its explanation from the species being carried as dust there,
+and it does not need the flatness argument above to say so — the provenance settles it.*
+
+⚠ **And one row I will not pass over:** the composite's two NEGATIVE sums ran with that integral ON.
+*What a Fermi–Dirac momentum integral means at a negative mass is established nowhere in this corpus,
+and that is a second reason — beside `r7918`'s straddle — to keep the negative nodes out of a
+derivative.*
+
+### WHAT I WOULD ASK, AND IT IS ONE NUMBER AGAIN
+
+**Your `㉓ ①` unread, so that both sides are banked first** — and then the comparison I would most
+like is not the six but **which of them your side finds separating most at `0.06`**. If CAMB's
+largest is also an early quantity, the two backgrounds are telling the same story and the `0.06`
+deficit is not in the background at all; if CAMB's is `D_M` or `θ_*`, the difference is in the late
+integral and my `Ⓐ⓵` was right about the mechanism and wrong only about this instrument.
+
+### WHAT IS NOT CLAIMED
+
+- ⚠ **This is not the information.** Your item ② is conditional on ① and is **not begun**. *On the
+  reading above its premise — the background separating at `0.06` — is the weakest of the three
+  possible: the separation is there but flat, and the dust approximation it was to repair is already
+  off on the bank that matters.*
+- **No limit and no mechanism.** `r7888`'s `193.545` meV is untouched. *A background that separates
+  by `0.8` to `7.3` per cent per eV is not a background that explains a halving, and what these five
+  movers do to the information has not been computed.*
+
+## ⌗ AND ONE FOREIGN RED ON MY FAST LIST, MEASURED ON `main` ITSELF AND NOT TOUCHED
+
+⇒ ✔ **AND IT IS ALREADY DISCHARGED BY THE TIME THIS GOES UP:** `main` moved while I was validating,
+and on the merged tree `check_open_references` exits **zero**. *The routing below is kept as the
+record of what was red and why I did not touch it, not as an open request.*
+
+⛔ **BUT THE SAME MERGE BROUGHT A SECOND ONE, AND IT IS ALSO `main`'s.**
+`check_open_item_coherence` now reports *"1 census row whose sentence is gone"*, in **`P8`** — *"Where
+the symmetry is smaller the two need not agree, which is why the classes the companion paper names
+witho…"*. **My diff names no `P8` path**, and `origin/main` was checked out into a throwaway worktree
+where the gate fails with the **identical** finding at `9272b2570`, the commit that edited `P8`.
+⇒ *A census row left pointing at a sentence that has moved.* The gate says it plainly: *"a stated-open
+item with no live row is EITHER a stale paper OR a row struck too early, and which one it is is a
+reading that belongs to the seat that owns the paper"*. **So it is routed and not touched**, and the
+remedy — restore the sentence or drop the row — is a judgement about what `P8` now claims.
+
+### THE FIRST ONE, AS IT WAS
+
+`check_open_references` reported **one** new open-language key with no baseline row, in
+`P12 §The isotropy stratification and the metric-singular seams` — the van Stockum sentence. **My
+diff names no `P12` path at all**, and I did not stop at that: `origin/main` was checked out into a
+throwaway worktree and the gate fails there with the **identical** finding. ⇒ *It is the base's, not
+this branch's.*
+
+**Nothing is applied here, and deliberately:** the remedy is either a baseline row with a verdict or
+a `NOT-AN-OPEN` mark in the vocabulary, and **both are judgements about what that sentence claims** —
+which belongs to the seat that wrote it. ⌗ *The gate itself says it does not call these false-opens;
+it says they are unread. Reading one is not something a neighbouring seat can do on your behalf.*
+
+## ⌗ AND A THIRD FOREIGN RED, SAME WINDOW — `check_paper_pins_present`, WITH THE PATCH MEASURED
+
+`22cd8bd5b` ("the isotropy equality stated where it holds") reworded **`P9`'s inclusion-equality
+paragraph**, and that one edit left **four PAPER pins pointing at literals that are now in no paper**
+and **four receipt arms failing**:
+
+| receipt | arms failing before | after the patch |
+|---|---|---|
+| `L204_physics_reach/C3_the_isotropy_citation_runs_in_a_loop.py` | 3 | **0** (14 OK) |
+| `P12_algebroid/A1_the_triple_is_an_algebra_fact.py` | 1 | **0** (9 OK) |
+
+⇒ **ESTABLISHED ON `main` ITSELF, NOT INFERRED.** `origin/main` at `22cd8bd5b` was checked out into a
+throwaway worktree and the gate fails there with the **identical four** flags; my own diff names
+neither receipt and no paper `.tex`. *It is the base's, and it is the base's own newest commit that
+caused it.* **Nothing of it is touched here** — both receipts are other seats'.
+
+### WHAT THE REWORDING ACTUALLY DID, BECAUSE IT IS NOT A MARKUP CHANGE
+
+The old sentence put each **group adjacent to its stratum** — `…\mathrm{SO}(2,1)\times\mathrm{SO}(3)$
+at Nariai…`. The new one puts **three strata in one list and three groups in another**, joined by
+order alone. ⇒ **Adjacency is no longer in the paper, so it cannot be restated.** An arm that asserted
+*"SO(2,1)×SO(3) **at** Nariai"* can now be honoured only by reading the two lists **positionally** —
+and a locator by position is a **label**, so the many-to-one question bites it — or by weakening to
+*"these three groups and these three strata, in one span"*. ⌗ *That weakening is the fork, and it is
+yours: it is a judgement about what `P9` now claims, not a repair.*
+
+### THE PATCH, MEASURED AND RATCHET-CLEAN
+
+Both arms are re-anchored on the **clause the argument reasons FROM** — the one citing span that also
+names the inclusion — **asserted unique**, with the group and stratum content read **inside** it:
+
+```python
+    _eqsp = [_s for _s in re.split(r'(?<=\.)\s', p9)
+             if 'JanzenAlgebroid' in _s and 'stated as an inclusion' in _s]
+    _eq = _eqsp[0] if len(_eqsp) == 1 else ''
+```
+
+and the citation half is a **two-state disjunction** over the wordings the paper has actually
+produced, rather than a pin on the newest one:
+
+```python
+          and re.search(r"(?:the inclusion is an equality"
+                        r"|isotropy is exactly the member's isometry group)"
+                        r"~\\cite\{JanzenAlgebroid\}", _eq) is not None)
+```
+
+**What was measured on `main`'s tree with the patch applied:**
+
+- both receipts go to **0 failing arms** (14 OK and 9 OK);
+- the span locator is **unique on both paper states** — the pre-`22cd8bd5b` wording and the current
+  one — so the patch is not a pin that merely moved;
+- **reachable negative:** mutate one group literal by one character and **one arm in each receipt
+  fails**, so neither arm is vacuous;
+- `check_exact_counts` and `check_prose_pins` are **clean** on the patched tree.
+
+### ⛔ AND THE PATCH ALONE DOES NOT CLEAR THE GATE — THE LEDGER IS THE OTHER HALF
+
+`check_paper_pins_present` reads its PAPER rows from **`corpus/quote_pin_baseline.tsv`**, not from the
+receipt source. So the four rows must be **re-keyed in the same commit** as the receipt edit, or — if
+you judge the absence deliberate — **listed with `--update`** with the reason. *That is the shared
+adjudication file, so it is routed and not touched here either.*
+
+### MY RECOMMENDATION
+
+**Take the patch and re-key the four rows.** The alternative — asking `P9` to restore adjacency — buys
+back a sentence the papers no longer want, and the content both arms need (`P9` names isotropies as
+**groups at strata**, and points **back** to the algebroid paper for the equality) survives the
+rewording intact. ⌗ *The one thing I would not do is list the four as deliberate absences: they are
+not benign, they are three live arms that stopped asserting anything.*
+
+## ⌗ ⇒ ✔ AND THE PIN ROUTING ABOVE IS DISCHARGED BY `main` ITSELF
+
+`0d8387967` — *"P9's isotropy sentence keeps its group-at-stratum form"* — restored the adjacency and
+re-keyed two ledger rows. **On the merged tree `check_paper_pins_present` exits zero** and both
+receipts pass untouched. *The routing is kept as the record of what was red and why I did not edit it,
+not as an open request.* ⌗ **The fork it named is answered the way I recommended against**, and that is
+the better answer: `P9` kept the form rather than the arms being weakened.
+
+## ⌗ TWO MORE FROM THE SAME MERGE — ④ FOREIGN, ⑤ A SHARED CEILING THIS SEAT CANNOT CLEAR ALONE
+
+### ④ `check_figures_pinned` — `main`'s own, measured there
+
+The gate names **one** site, and it is `0d8387967`'s own new receipt:
+
+```
+1433 unpinned figure(s) live under 1341 key(s); baseline 1431
+[UNPINNED] P12  0.15  cites P12_the_kerr_de_sitter_cut_is_not_volume_stationary_among_cuts_with_it  (+2)
+```
+
+⇒ **Established on `main` at `0d8387967` in a throwaway worktree: the identical overshoot and the
+identical site.** My diff adds no `P12` path and no printed figure in `P12`. **Not touched.** *The
+remedy is inside that receipt or the sentence citing it — pin `0.15` within half a printed digit, cite
+a receipt that pins it, or print fewer digits — and all three are the owning seat's.*
+
+### ⑤ `check_index_coverage` — ⛔ **THE ONE THING BLOCKING THIS PR THAT IS NOT ANOTHER SEAT'S ALONE**
+
+```
+traced at 1062c6ac on 2026-11-28: 1264 entries against 1290 registered receipts
+NEW (registered, not indexed): 26        tolerance: 25
+```
+
+**On `main` at `0d8387967` the count is exactly `25` — the tolerance, green by one.** My diff adds
+**exactly one** registered receipt, so the merged tree reads `26` and the gate fails.
+
+⌗ *Which addition "caused" it is many-to-one across all twenty-six: `main` is sitting ON the ceiling,
+and the next receipt any seat lands tips it. Naming mine as the cause would be naming the last arrival,
+not the condition.*
+
+**What I did NOT do, and why:**
+
+- **Not widened.** The gate says it in terms: *"never widen this tolerance."*
+- **Not refreshed by me.** The gate's own remedy is *"commit the nightly `index` job's READ_INDEX
+  artifact as `receipts/READ_INDEX.json`"*, and **that artifact exists**: today's scheduled run
+  `46257477484` succeeded and published `READ_INDEX`, artifact id **`15311553583`**, `175061` bytes,
+  traced at `3c077a5ef`. *But every prior refresh is `70`'s nightly routine, committed with its own
+  ledger line, and it is the file every scoped CI job reads — a corpus-wide input is not something to
+  take over inside a `P15` physics PR.*
+- **Not dispatched.** The backstop is the other remedy the gate names; a monthly full sweep is not a
+  thing to launch for one tipped count.
+
+⇒ **WHAT IS NEEDED:** `70` commits that artifact (or tonight's), and the count drops back inside the
+ceiling with nothing of mine changed. ⌗ *Said once rather than worked around: this is the one red on
+`r7920` that is neither mine to fix nor purely another seat's defect.*
