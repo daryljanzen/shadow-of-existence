@@ -59,7 +59,7 @@ $\mathbb{Z}_3$ — "which is what carrying no colour would mean" — are its fou
 
 **⛭⛭ AND WHAT SEPARATES THE TWO SIDES IS NOW NAMED, which is the useful part:**
 > ***A count of GRADINGS becomes a count of FIELDS when the gradings are the KERNEL of an operator.***
-*The coloured three are the **index of a Dirac operator on a compact leaf** — kernel ⇒ identical particles ⇒ second
+*The coloured three are the **kernel of a Dirac operator on the leaf, three gapped wall-local indices** — kernel ⇒ identical particles ⇒ second
 quantisation ⇒ fields. **The colourless four are representations of a group and the kernel of nothing.***
 
 ⇒ ***So P14's refusal to draw on the four ("a count of gradings and not of fields") is exactly right, and P13's
@@ -75,69 +75,20 @@ gradings?*** ⚠ *Nothing exhibits one. **`PO-5` is open and its closure runs by
 > about `F13`, `F14`, or `L-213`'s answer.* ***A node reading it would have proceeded on a picture missing the
 > sector's two newest results and its oldest question's verdict.***
 
-**⛔ ① P14's LEAF-COMPACTNESS CLAIM — WHICH CARRIES THE GENERATION INDEX — DIVERGES AT THE MEMBER THE PROGRAMME
-FORCES.** *(`F14`, node 55, reproduced independently r2442.)*
-*The claim: "in the leaf's proper measure the closed slicing has **finite** total length, **so the leaf is
-compact** and its Dirac operator carries a well-defined analytical index — exactly where the bulk index on the
-non-compact substrate is obstructed."* **Its receipt runs at $M=0.12\alpha=0.62\,M_N$**, where $f$ has three
-**simple** roots (leaf length 1.7671, reproduced).
-⇒ ***At the Nariai member the two positive roots MERGE — $f'(r_0)=0$, $f''(r_0)=-6/\alpha^2$ exactly — so
-$1/\sqrt{\lvert f\rvert}$ becomes a SIMPLE POLE and the leaf length diverges LOGARITHMICALLY, at rate
-$\alpha/\sqrt3$ per e-fold.*** ⌗ **And it is the very exponent the receipt's own control fabricates to prove the
-test discriminates.**
-⚠ ***The receipt declares its member honestly in its header; the PAPER's sentence drops the qualifier*** *— and
-**P7 forces the Nariai member** ("the asymptotic alignment of collapse therefore forces the Nariai member").*
-⌗ ***NOT a refutation, and it must not be read as one: a divergent leaf LENGTH may or may not break a Dirac INDEX,
-the operative condition being the zero mode's normalisability.*** *Routed as `FOR_54` 24, as scope plus a question.*
-
-**⛭ ② $\mathfrak{su}(3)$ EMBEDS IN EXACTLY ONE REAL FORM, AND THAT SHARPENS `PO-4` RATHER THAN THREATENING IT.**
-*(`F13`, verified r2442.)* *$\mathfrak{so}(6,\mathbb C)$ has **four** real forms, not two. $\mathfrak{su}(3)$ is
-compact of dimension 8, so it needs a maximal compact of dimension $\ge8$: that excludes $\mathfrak{so}(4,2)$ (7)
-and $\mathfrak{so}(3,3)$ (6), and $\mathfrak{so}(5,1)$'s maximal compact $\mathfrak{so}(5)$ cannot hold it because
-**$\mathfrak{su}(3)$'s smallest faithful REAL representation is six-dimensional** — the sector's own count.*
-⇒ **So P13's "nothing in the group theory privileges one" is false, and the concession gives away more than the
-paper needs** *(routed as item 25).* ⌗ ***The ontological argument that follows is untouched, and the wall gets
-TIGHTER: the compact face is the only real form that could have hosted colour.***
-
-**✔ ③ AND `L-213` IS ANSWERED — the external-constraint question, closed in the negative at r2448.**
-*`THE_BASE_RATE` had split it into an **ADD** and a **DELETE** reading before either could be made, and set three
-requirements the DELETE reading must supply.* **`F13` supplies ①** *— what the compact face carries that the
-Lorentzian one does not.* ⇒ ⛔ ***And supplying it made the argument an ADD: the case can finally be stated —
-"take the compact face as physical because it uniquely hosts colour" — which is proposing a venue in order to
-accommodate content.***
-⌗ *② is untouched and now harder: P13 denies the face existence by **a stated criterion the programme uses
-elsewhere** ("existence is what a clock measures … no timelike direction, no clock, no duration"), so* ***the face
-demonstrably carries something and still carries no clock. Declining it is a principle APPLIED, not a restriction
-DISCARDED.***
-
-⇒ ⛭⛭ **SO THE SECTOR'S POSITION IS: the colour wall is TIGHTER than it was** *(the compact face is the unique
-possible host, and taking it as physical is priced as an ADD)*, **and the generation index has a stated-scope
-question it did not have** *(`F14`)*. ***Neither is a reversal; both are the sector becoming more exactly known.***
-
-
-# STATE — the matter sector and the colour input
-
-> **⌗ CHECKED AGAINST c54.163 AND DECLARED CURRENT r2394.** *The fork changed **none of these eight**
-> documents in the c54.153→c54.163 span, so the question was not "what moved in the file" but* ***"did
-> anything the span withdrew bear on what this file says"***. *The span's one withdrawal is the **species
-> selection rule** (c54.162): the crossing is* ***lossless for every species rather than for cold ones
-> alone***, *because the kernel acts on oscillatory content and nothing arrives oscillating on the
-> progenitor's interior.* ⇒ **This file does not carry that claim, so the check clears it rather than
-> correcting it.** ⌗ *One of the eight — `STATE_programme` — did carry it and was corrected.*
-
-
-
-
-> **⌗ r2376+c54.21 — [`THE_FERMION_SECTOR_GEOMETRY.md`](THE_FERMION_SECTOR_GEOMETRY.md) is now the matter sector's geometric front.** *Nine terms across the whole fermion content: $\sigma$/colour, $T$/weak isospin, $R$/chirality-and-species, fractional charge as the equatorial arc, confinement as failure to close the lap (**11 of 11 against the hadron spectrum**), leptons as axial, the exact $3\times2=6$ count, **the L8.1-a weld that must split**, and the colour problem reframed into the position charge already occupies. **The load-bearing identification (`L-70`) is NOT made** and every term carries a refutation clause.*
-
-*Written r2314. **This is a position, not a log.** For how it was arrived at, see the build ledger; for what
-was tried and abandoned, see the closing section. **Read this first.***
+**① THE GENERATION INDEX DOES NOT REST ON LEAF COMPACTNESS, AND THE LEAF IS NOT COMPACT AT THE NARIAI MEMBER.**
+*At Nariai the between-horizon arc converges to $\pi\alpha/\sqrt3$, but the arc from $r=0$ to the merged horizon
+diverges logarithmically, at $\alpha/(2\sqrt3)$ per e-fold of the closing gap — and P7 forces the Nariai member.*
+⇒ ***What the count rests on is local to each wall***: the domain-wall (Callias) index, fixed by the signs of the
+superpotential on the two static regions a wall separates and invariant under every deformation keeping them and
+the gap. *Each wall's mode stays bound at Nariai, more tightly as the arcs lengthen. On each closed bead the index is
+$1-1=0$, the matter wall's mode beside its antiparticle on the reversed wall* — P14 `sec:count`,
+`P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them`.
 
 ## ⌗ WHAT THE CORPUS DELIVERS, and it is more than a count
 
 | delivered | where |
 |---|---|
-| **three generations** — a $\gamma^5$-graded index of wall-localized zero modes, $\dim\ker_+=3$, $\dim\ker_-=0$ | P14 `sec:count` |
+| **three generations** — three gapped wall-local indices, $\dim\ker_+=3$, $\dim\ker_-=0$ on the matter walls, each closed bead balancing its matter mode against the antiparticle on its reversed wall | P14 `sec:count` |
 | **chirality** — the diagram automorphism acting as $\gamma^5$ on a Jackiw–Rebbi mode; the superpotential $W=\lambda\sqrt f/r$ **odd in the signed radius** | P14 `sec:chirality` |
 | **the family symmetry $S_3$** — global, not gauged | P14 `sec:family` |
 | **the correspondence** — what a generation *contains*: five multiplets, **15 Weyl fermions**, and *the quark/lepton distinction is which carries the colour $\mathbf 3$* | P14 `sec:correspondence` |

@@ -98,6 +98,8 @@ Written r3150, `L-264`.  Stated for reversal.
 """
 import importlib.util
 import os
+import re
+import subprocess
 
 import numpy as np
 import sympy as sp
@@ -159,13 +161,22 @@ def main():
     print('  ' + '=' * 74)
     print('  PART 1 -- ⛭ WHAT THE CORPUS HOLDS, MEASURED BEFORE ANYTHING IS THROWN')
     print('  ' + '=' * 74)
-    check('⓵ P14 asserts the index and marks the Atiyah--Singer statement TRACED rather than '
-          'computed', 'the net chirality a $\\gamma^5$-graded index' in B['P14']
+    # ** ⓵ and ⓵ᵇ are the baseline AS THROWN, so they read P14 as it stood before its index was
+    #    computed: b86b429ca, the commit before sec:count was rewritten to three gapped wall indices. **
+    _p14_traced = re.sub(r'\s+', ' ', '\n'.join(l for l in subprocess.run(
+        ['git', 'show', 'b86b429ca:corpus/matter_sector_paper.tex'], cwd=ROOT, capture_output=True,
+        text=True, errors='replace').stdout.split('\n') if not l.lstrip().startswith('%')))
+    check('⓵ ⌗ HISTORICAL, at b86b429ca: P14 asserted the index and marked the Atiyah--Singer '
+          'statement TRACED rather than computed', 'the net chirality a $\\gamma^5$-graded index' in _p14_traced
           and 'marks the Atiyah--Singer statement on the branched bead as traced rather than '
-              'computed' in B['P14'])
-    check('⓵ᵇ and it establishes COMPACTNESS in the leaf measure, which is what makes the index '
-          'finite', 'the leaf is compact and its Dirac operator carries a well-defined analytical '
-                    'index' in B['P14'])
+              'computed' in _p14_traced)
+    check('⓵ᵇ ⌗ HISTORICAL, at b86b429ca: and it claimed COMPACTNESS in the leaf measure as what made the '
+          'index finite', 'the leaf is compact and its Dirac operator carries a well-defined analytical '
+                    'index' in _p14_traced)
+    check('⓵ᶜ AND CURRENT: P14 computes the stability as three gapped wall (Callias) indices, needing '
+          'no compactness, the closed bead\'s index zero as the matter/antimatter balance',
+          'The local index needs no compactness' in B['P14']
+          and 'the zero is the matter/antimatter balance and not an absence' in B['P14'])
     n_fred = sum(RB.counts('Fredholm').values())
     lp = RB.counts('limit-point')
     # ** ⛭⛭⛭ RE-PINNED r3972, AND THE CORPUS ASKS THE QUESTION NOW -- WHICH IS THIS STATION'S OWN

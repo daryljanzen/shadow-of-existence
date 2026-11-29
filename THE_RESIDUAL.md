@@ -23,11 +23,11 @@ sources: [chat]
 | **OPEN / remains open** | 27 | 11 |
 | **NOT CLAIMED** — explicit declinations | 10 | 7 |
 | **stated AT A WEIGHT** | 6 | 5 |
-| **TRACED, not computed** | 2 | 1 |
+| **TRACED, not computed** | 0 | 0 |
 | **INHERITED, not derived** | 2 | 2 |
 | **RECALLED, not derived** | 1 | 1 |
 
-⇒ ***84 across the corpus. But the classes are not equally load-bearing, and sorting them is the work.***
+⇒ ***82 across the corpus. But the classes are not equally load-bearing, and sorting them is the work.***
 
 ---
 
@@ -232,11 +232,6 @@ claim these programmes are internally flawed"* (P10) · *"we do not claim that t
 
 # IV · THE WEIGHT-MARKED AND TRACED ITEMS — **where a computation would upgrade a statement**
 
-*· **TRACED, not computed** (P14): *"Index-theoretic stability under deformations preserving the
-three-wall structure is the expected behaviour of such a graded count and is **traced rather than
-computed** here … and marks the Atiyah--Singer statement on the branched bead as **traced**."*
-⇒ ⛭ ***That is a named, bounded computation. It is also exactly where r2568 found the mod-2 index
-question — so ONE calculation may serve both.***
 *· **RECALLED, not derived** (P15): the lensing figure the construction's own $\Phi$ matches is *"recalled
 rather than derived here, so what is established is internal consistency"*.*
 *· **INHERITED, not derived**: the handover datum and the progenitor spectrum, which *"may remain measured

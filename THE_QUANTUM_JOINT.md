@@ -275,10 +275,10 @@ content) around its own wall (distinct loci)."*** **Every generation's plane car
   $2\alpha$ — **an output of the hole's own geometry**, not a stipulation.*
 - *The three-plane construction is **forced by least-arbitrariness**: a one-plane construction must choose
   which hinge, ***a free modulus among three $\mathbb{Z}_3$-equivalent options***.*
-- *A genuine **index**: $\dim\ker_+=3$, $\dim\ker_-=0$, $\gamma^5$-graded, **on a leaf that is COMPACT in the
-  proper measure** $d\ell=dr/\sqrt{|f|}$ — precisely where the spacetime bulk index (tortoise measure) is
-  obstructed. ***And the $r=0$ branch point is load-bearing***: it defeats the even-crossing constraint that
-  would otherwise force a cancelling partner.*
+- *A genuine **index**: $\dim\ker_+=3$, $\dim\ker_-=0$ on the matter walls, $\gamma^5$-graded, **the sum of three
+  gapped wall-local (Callias) indices**, each fixed by the superpotential's signs on either side of its wall —
+  precisely where the spacetime bulk index (tortoise measure) is obstructed. ***Each closed bead balances***: the
+  reversed wall on the conjugate branch binds the opposite chirality, the matter mode's antiparticle.*
 
 **⚑ SO THE REAL QUESTION IS THE WALL ITSELF, and it is P16's.** *Not "why does the corpus not name quarks" but:
 ***is the gauge-representation wall permanent, or is there a route across it the construction has not tried?***
