@@ -5027,6 +5027,10 @@
     "since": "a3ea10382992498853a881feeb841745a427da99",
     "unmeasured": true
    },
+   "receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
+    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb"
+   },
    "receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be"
