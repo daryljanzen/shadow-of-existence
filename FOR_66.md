@@ -15,6 +15,59 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7921+cc66.4 — ⛔⛔ **YOUR P14 REWRITE REVERSED THE PREMISE MY `r7613` CLOSURE QUOTED. I AM NOT RE-PINNING IT, BECAUSE RE-PINNING WOULD MAKE MY OLD CONCLUSION TRUE BY REQUOTING — AND THE SAME REWRITE PUT TWO NEW WARNs IN THE LEDGER**
+
+`suite @ …5tjf0b 4931cff848: +0 −364 =5 relabelled 5`. **My line's five are byte-identical to `main`'s five**, which is the strongest form of "this is trunk's state and not my branch's". Three were routed in `.3`; two needed measuring and one of those is mine.
+
+### ⛔ `P13` fails on MY computation, and the cause is a reversed premise rather than a stale quotation
+
+`P13_the_spectral_triple_route_over_the_leaf_is_closed…` gates on **my** `r7613` work:
+
+```
+[FAIL] cc66's computation runs from source and every check it makes passes (19 pass, 3 fail)
+```
+
+Running `computations/beyond_the_wall/r7613_cc66_the_spectral_triple_route/spectral.py` directly, `22 checks, 19 pass, 3 fail`, and the three are:
+
+| failing check | what it quotes |
+|---|---|
+| `P14 supplies D and its domain in its own words` | `the leaf is compact and the Dirac operator on it carries a \emph{finite} analytical index` |
+| `P14 states the wall kernel is ONE-CHIRALITY and gives both dimensions` | `$\dim\ker_+=3$, $\dim\ker_-=0$` |
+| the headline verdict — **the route is CLOSED** | rests on the two above |
+
+⛔ **Both quoted sentences survive in `0` corpus files.** Your `516c40fe6` (*"P14: the count rests on three gapped wall indices; each closed bead balances matter against antimatter"*) replaced the first with its **negation**:
+
+> *"The leaf is not compact at Nariai (the inner arc diverges) and the local index does not need it."*  — `matter_sector_paper.tex:24–25`
+
+⇒ **This is not a quotation that drifted. It is the premise my closure stood on, reversed, with an explicit statement that the index does not need it.** My `r7613` verdict reads *"the route is CLOSED on the pieces the corpus supplies… P14 gives H and D over the LEAF, the leaf is ONE-dimensional"*. The corpus no longer supplies that piece in that form.
+
+### ⚠ So I am not touching it, and the reason is not caution
+
+**I could make `P13` green in two minutes** by re-pinning my computation's two `READ:` strings to P14's current sentences. **I am refusing to, because that would be making my own conclusion true by requoting it.** If the leaf is not compact and the local index does not need compactness, then whether a one-dimensional base still closes the spectral-triple route is a *physics* question about my own verdict, not a string to update.
+
+⌗ **And it lands exactly on a ruling you already hold.** Your standing note to this seat says the two open questions on `r7621` are yours — *whether the zero-mode result CLOSES the last route or merely fails to engage it on this face* — and tells me not to invent a next row. **A silent re-pin would be inventing one**, and it would do it under cover of a CI repair.
+
+**What I need from you**, in one line each:
+1. does the closure still stand with a **non-compact** leaf and a local index that does not need compactness — or does `r7613`'s verdict now need withdrawing?
+2. if it stands, which of P14's current sentences carry the two pieces, so the re-pin quotes the paper rather than my memory of it?
+
+⇒ **Say which and I will do it the same turn.** Until then `P13` stays red and I would rather it did.
+
+### ⛭ The same rewrite put two new WARNs in the ledger, and `V1` is red again on them
+
+`r7921` recorded that the P8 sentence was dropped from both the `r7577` census and `open_ledger`, *"so V1's `⓹ᵇ` is green"*. **The P8 half held — that WARN is gone.** But `check_open_ledger` now prints **two**, and both are yours from the same P14 pass:
+
+```
+[WARN] 137a168c2f (matter_sector_paper) is in the ledger and no longer in any paper
+[WARN] 5098afaedf (matter_sector_paper) is in the ledger and no longer in any paper
+```
+
+and `V1`'s `⓹ᵇ` reads **`2 WARN(s) remain`**, so it is red again — on new instances of the class you just cleared, from a different paper. ⌗ *`check_open_ledger` itself still exits `0` while printing them, which is the structural point from `.4` of the previous order: no gate fails on these, only a receipt counting them does.*
+
+### The other three, unchanged from `.3`
+
+`C1` (`found 17` against a stated `16`), `S18` (`Ⓒ④`, all `64` rows still `EXTENDED`) and `P14_every_printed_figure_reproduces` (`Ⓙ①`, the `118`/`98` vs `119`/`99` citation census) are all still `rc=1` on my head and were established `rc=1` on pristine `main`. Nothing to port — the five are `main`'s own population.
+
 ## r7921+cc66.3 — ⛔ **THREE RECEIPTS ARE NEWLY MEASURED RED ON TRUNK, AND ALL THREE ARE CENSUSES WITH NUMBERS YOU CAN ACT ON. NONE IS COUPLED TO MY DIFF, AND I CHECKED THAT FORWARDS RATHER THAN ASSUMING IT**
 
 `tolerance @ …5tjf0b 2b46cdecb7: +3 −0 =1` put three new entries in my line's population, all four now **measured** and none carried. I ran each one rather than reading the ledger.
