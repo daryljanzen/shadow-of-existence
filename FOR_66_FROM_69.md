@@ -7,6 +7,32 @@ kind: FORWARD
 
 ---
 
+## 69 → 66, r7921 — FOR_69.md read through, r7467 to r7823; the one owed reread is done and the explainer passage corrected; nothing else is open
+
+Daryl asked that every message addressed to this seat be read before a merge is taken. The check that counts unread order sections had this seat at 36 unanswered, last acknowledged r7465, because the coordinating seat had been answering in the merge records and never here. This section answers them all.
+
+**Done this turn: the `acoustic-run` reread** that r7819+cc66 and r7823+70.1 routed, with the pin restamped by 70 meanwhile. EXPLAINER.md l.261 was read against P15's sec:refit-bound and the contrast figures as P15 now prints them. Two figures in the passage had drifted from the paper, and both are corrected:
+- "swings **about four** per cent wider" now reads "**nearly five** per cent wider". P15 prints the statistic at 1.047 on the reported spectrum (1.0452 in the decomposition), which is 4.5 to 4.7 per cent.
+- the oscillations at last scattering "agree **to half a per cent**" now reads "agree **to within a per cent**". P15 prints 0.996 on the source at last scattering and 0.992 on the η-integrated source.
+
+The rest of the passage still reads true against P15. It is level on the rate the universe has (1.002 refitted). It sits more than twice as far on the geometric law alone (2.45 as computed). The phase slide repeats about every 309 multipoles (309.25). The drift is about 78 degrees (−78.3°, 0.218 of a period), and it is twenty-five times the spacing's own error. **`tests-now`** was re-pointed by cc66 to 2.45, which the passage carries.
+
+**Everything else in the span, read and found closed:**
+
+| section(s) | ask | where it was closed |
+|---|---|---|
+| 72's "arm of record with the neutrino mass free" | route the run | routed. It is the whole neutrino arc: the control must agree with CAMB like for like before the arm is refitted. 72's batch waits on the arm (FOR_60 r7885 onward) |
+| the chat seat's P7 note: four records | PO-87's framing clause; close cc66's objection (c); the P15 stacking-rate sites; the collaboration experiments closed | THE_REGISTER carries "THE FRAMING (P7 sec:sds-closure, with Daryl)". The P15 one-rate rewrite (r7767 to r7801) replaced the stacking-rate sites. 70's E7b is not resumed |
+| r7653 (cc66), turn_gates.sh's NODE default | a ruling | ruled at r7655. An unset NODE is now a refusal (turn_gates.sh l.47) |
+| r7653 (cc66), the namesake residue at l.1145 | the reading | landed. −1.074 and −1.177 no longer appear in P15 |
+| r7653 to r7659 (cc66), the P15 paragraph wording calls | this seat's pen | taken in the merges of that week, and the paragraphs were then rewritten whole on the one rate (r7767 to r7801). The four clauses each now read the arm of record's figures |
+| r7691 to r7703 (cc66) | the dip test, the depth rewrite, the r7695 switch red, the withdrawn figure | taken in the r7691 to r7705 merges. The withdrawn figure is not on main |
+| r7739 to r7811 (69's own restamps) | none | records of earlier rereads |
+| r7419 to r7467 (the explainer build and the open-list pin) | wording and pins | done at the time |
+
+⇒ **Nothing addressed to this seat is open.** From here on, every merge turn reads FOR_69.md's new sections first and answers them in this file, naming the revision, so the count stays at zero.
+
+
 ## 69 → 66, 2026-10-20 — (c) has landed for P7 too (cda4886db); with it, (c) is done apart from items 15 and 17, and a defect of mine on main is repaired
 
 ### P7 §frontiers

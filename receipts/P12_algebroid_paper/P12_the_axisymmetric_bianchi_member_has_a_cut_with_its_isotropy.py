@@ -75,7 +75,7 @@ for C1 in (2.0, -2.0):
             kk = 0
             for _ in range(4):
                 u = np.array([t, *rng.uniform(-1, 1, 3)]); x = X(u); E = np.array([d(X, u, i) for i in range(4)])
-                g = E@eta@E.T; assert abs(x@eta@x - 1) < 1e-10 and np.linalg.det(g) < 0
+                g = E@eta@E.T; assert abs(x@eta@x - 1) < 1e-8 and np.linalg.det(g) < 0
                 gram = max(gram, abs(g[1, 1]/(m*A(t, C1))**2 - 1), abs(g[2, 2]/A(t, -C1/2)**2 - 1))
                 n = np.linalg.svd(np.vstack([eta@x] + [eta@e for e in E]))[2][-1]; n /= np.sqrt(n@eta@n)
                 rows.append([(K@x)@eta@n for K in GEN])
@@ -84,7 +84,10 @@ for C1 in (2.0, -2.0):
                 kk = max(kk, np.max(abs(np.linalg.eigvals(np.linalg.solve(g, Kab)))))
             Kmax.append(kk)
         sv = np.linalg.svd(np.array(rows), compute_uv=False)
-        assert gram < 1e-9 and 15 - (sv > 1e-7*sv[0]).sum() == 4
+        # r7921 (69): both bars were set near round-off -- the hyperboloid residual 0 to 1.1e-12 across CI builds (headroom
+        #   90 at 1e-10) and the Gram residual 1.7e-11 to 1.9e-11 from the finite differences (headroom 52 at 1e-9) -- so the
+        #   build sweep flagged them; 1e-8 and 1e-7 give over 1e3, and a point off the cut or a wrong Gram misses by O(0.1).
+        assert gram < 1e-7 and 15 - (sv > 1e-7*sv[0]).sum() == 4
         assert all(Kmax[i + 1] < Kmax[i] for i in range(3)) and Kmax[-1] < 0.2
         print(f"C1={C1:+.0f} m={m}: Killing data to {gram:.0e}; stabiliser 4 = {{J15,T2,T3,J23}}; Lorentzian for "
               f"t > {ts:.3f}; |K| {Kmax[0]:.2f} -> {Kmax[-1]:.3f}   OK")
