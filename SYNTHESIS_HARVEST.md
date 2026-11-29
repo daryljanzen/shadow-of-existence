@@ -1077,7 +1077,7 @@ note to self carries the same risk and matches no keyword. **A comment sweep is 
 ③ HOME — P9 §2 and §8.
 ④ ANCHOR — `K7_range_is_essential_image`.
 ⑤ JOINS — [[p8-slicing-operator]] · [[p17-geometric-core]] · [[p12-algebroid]] · [[p7-cr-framework]].
-⑥ NOT OP FOR — **The bound is an INCLUSION**, and it is an equality only at the strata where an isotropy is tabulated. *The restriction is structural, not a limit of the survey*: a cut's isotropy preserves the second fundamental form as well as the induced metric, so the two coincide only where the symmetry is large enough to fix the embedding too. **The low-symmetry classes — Type I, Kerr–de Sitter, the wall — are exactly where they need not coincide.**
+⑥ NOT OP FOR — **The bound is an INCLUSION**, and it is an equality at Type O, Nariai, generic SdS, Kerr–de Sitter, Zipoy–Voorhees and the axisymmetric Bianchi-I member, where P12's cuts have exactly the member's isometry group. *It fails at the generic Bianchi-I member and van Stockum's*, whose cuts all have a larger stabiliser (six against three; at least three against two), because their Killing data cannot be carried without further symmetry. **That is not the second-fundamental-form obstruction, which can only make a cut's isotropy smaller than its induced geometry's isometry group.**
 
 ### in-class-surjectivity-and-what-the-content-actually-is
 ① CLAIM — Within a reachable class the operator's four data — **leaf, lapse, shift, vantage** — supply exactly the functions the general invariant metric admits, so the cut spans the class.
