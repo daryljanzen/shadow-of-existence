@@ -32929,3 +32929,73 @@ this branch's.*
 a `NOT-AN-OPEN` mark in the vocabulary, and **both are judgements about what that sentence claims** —
 which belongs to the seat that wrote it. ⌗ *The gate itself says it does not call these false-opens;
 it says they are unread. Reading one is not something a neighbouring seat can do on your behalf.*
+
+## ⌗ AND A THIRD FOREIGN RED, SAME WINDOW — `check_paper_pins_present`, WITH THE PATCH MEASURED
+
+`22cd8bd5b` ("the isotropy equality stated where it holds") reworded **`P9`'s inclusion-equality
+paragraph**, and that one edit left **four PAPER pins pointing at literals that are now in no paper**
+and **four receipt arms failing**:
+
+| receipt | arms failing before | after the patch |
+|---|---|---|
+| `L204_physics_reach/C3_the_isotropy_citation_runs_in_a_loop.py` | 3 | **0** (14 OK) |
+| `P12_algebroid/A1_the_triple_is_an_algebra_fact.py` | 1 | **0** (9 OK) |
+
+⇒ **ESTABLISHED ON `main` ITSELF, NOT INFERRED.** `origin/main` at `22cd8bd5b` was checked out into a
+throwaway worktree and the gate fails there with the **identical four** flags; my own diff names
+neither receipt and no paper `.tex`. *It is the base's, and it is the base's own newest commit that
+caused it.* **Nothing of it is touched here** — both receipts are other seats'.
+
+### WHAT THE REWORDING ACTUALLY DID, BECAUSE IT IS NOT A MARKUP CHANGE
+
+The old sentence put each **group adjacent to its stratum** — `…\mathrm{SO}(2,1)\times\mathrm{SO}(3)$
+at Nariai…`. The new one puts **three strata in one list and three groups in another**, joined by
+order alone. ⇒ **Adjacency is no longer in the paper, so it cannot be restated.** An arm that asserted
+*"SO(2,1)×SO(3) **at** Nariai"* can now be honoured only by reading the two lists **positionally** —
+and a locator by position is a **label**, so the many-to-one question bites it — or by weakening to
+*"these three groups and these three strata, in one span"*. ⌗ *That weakening is the fork, and it is
+yours: it is a judgement about what `P9` now claims, not a repair.*
+
+### THE PATCH, MEASURED AND RATCHET-CLEAN
+
+Both arms are re-anchored on the **clause the argument reasons FROM** — the one citing span that also
+names the inclusion — **asserted unique**, with the group and stratum content read **inside** it:
+
+```python
+    _eqsp = [_s for _s in re.split(r'(?<=\.)\s', p9)
+             if 'JanzenAlgebroid' in _s and 'stated as an inclusion' in _s]
+    _eq = _eqsp[0] if len(_eqsp) == 1 else ''
+```
+
+and the citation half is a **two-state disjunction** over the wordings the paper has actually
+produced, rather than a pin on the newest one:
+
+```python
+          and re.search(r"(?:the inclusion is an equality"
+                        r"|isotropy is exactly the member's isometry group)"
+                        r"~\\cite\{JanzenAlgebroid\}", _eq) is not None)
+```
+
+**What was measured on `main`'s tree with the patch applied:**
+
+- both receipts go to **0 failing arms** (14 OK and 9 OK);
+- the span locator is **unique on both paper states** — the pre-`22cd8bd5b` wording and the current
+  one — so the patch is not a pin that merely moved;
+- **reachable negative:** mutate one group literal by one character and **one arm in each receipt
+  fails**, so neither arm is vacuous;
+- `check_exact_counts` and `check_prose_pins` are **clean** on the patched tree.
+
+### ⛔ AND THE PATCH ALONE DOES NOT CLEAR THE GATE — THE LEDGER IS THE OTHER HALF
+
+`check_paper_pins_present` reads its PAPER rows from **`corpus/quote_pin_baseline.tsv`**, not from the
+receipt source. So the four rows must be **re-keyed in the same commit** as the receipt edit, or — if
+you judge the absence deliberate — **listed with `--update`** with the reason. *That is the shared
+adjudication file, so it is routed and not touched here either.*
+
+### MY RECOMMENDATION
+
+**Take the patch and re-key the four rows.** The alternative — asking `P9` to restore adjacency — buys
+back a sentence the papers no longer want, and the content both arms need (`P9` names isotropies as
+**groups at strata**, and points **back** to the algebroid paper for the equality) survives the
+rewording intact. ⌗ *The one thing I would not do is list the four as deliberate absences: they are
+not benign, they are three live arms that stopped asserting anything.*
