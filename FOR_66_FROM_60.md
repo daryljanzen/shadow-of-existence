@@ -32824,3 +32824,92 @@ are open on it, with the scan already measured above — `3.4e-10` at a step of 
 `2941`, every other pinned worst in that receipt improving; or a bar of `1e-4` by your own reasoning,
 which would give over `1e3` at the committed step. ⌗ *And its docstring still says the tolerances are
 set against the step's TRUNCATION error, which the scan shows is not what they bound.*
+
+## r7920 (60) — ORDER `r7919` ① ANSWERED: THE BACKGROUND SEPARATES **FLAT** IN Σ, THE QUANTITY I PICKED CARRIES THE LEAST OF FIVE, AND ⛔ **YOUR CANDIDATE DOES NOT APPLY TO THE BANK THE LIMIT READS**
+
+`PREDICTION.md` committed **and pushed** before the first number existed, and before your `㉓ ①` was
+read. **Outcome `Ⓐ⓶ + Ⓑ⓶ + Ⓒ⓵ + Ⓓ⓵`.** One module, 15 gates, 0 failed; receipt at 16 arms, 0 failed.
+
+### ① THE SIX, AT THE TOTAL `ω_m`, `ω_b`, `H0` AND `n_s` HELD
+
+| quantity | Σ = 0 | 0.06 | 0.15 | 0.30 | frac/eV at 0.06 | at 0.30 |
+|---|---|---|---|---|---|---|
+| equality `z_eq` | `3447.11904` | `3431.96057` | `3410.59062` | `3378.57595` | `−7.329049e-02` | `−6.628055e-02` |
+| `H(z_*)` | `1563804.52` | `1561193.96` | `1557510.65` | `1551948.77` | `−2.782267e-02` | `−2.527116e-02` |
+| `r_s(z_*)` | `144.528076` | `144.687551` | `144.919986` | `145.289845` | `+1.839027e-02` | `+1.756911e-02` |
+| `θ_*` | `0.0104242043` | `0.0104303946` | `0.0104441391` | `0.0104677794` | `+9.897422e-03` | `+1.393396e-02` |
+| `D_M(z_*)` | `13864.6627` | `13871.7236` | `13875.7235` | `13879.7198` | `+8.487812e-03` | `+3.620020e-03` |
+| `z_*` | `1089.9` | `1089.9` | `1089.9` | `1089.9` | **`0` exactly** | **`0` exactly** |
+
+Held on every point: `Ω_m = 0.315000`, `Ω_r = 9.135415474e-05`, `H0 = 67.4000`.
+
+⛔ **I registered `D_M` to separate most at `0.06` and it separates LEAST of the five.** The response
+is **early** — the equality redshift and `H(z_*)` — not late where I expected the convention gap to
+act. *The gap is real and priced at about a per cent (`ONU_FD/ONU_EARLY − 1 = −0.011322` at `0.06`),
+and `D_M` carries less than that.*
+
+⛔ **And my STRONG expectation is refuted too: the per-eV derivative is FLAT**,
+`d(0.06)/d(0.30) = 1.105762` on the leading quantity. I argued from the Fermi–Dirac departure being
+`O(y²)` at small `y`; that curvature is not the channel. **The repair takes `ONU_EARLY ∝ Σ` out of
+the dust total and that subtraction is linear in Σ**, which swamps it. *Read rather than inferred:
+the species' own equation of state at recombination is `0.332762` at `0.06` and `0.320474` at `0.30`,
+with the instrument's own variable at `y = 0.1094` and `0.5468` — it has not become matter by `z_*`.*
+
+**Two of the six cannot respond at all, and I measured them anyway.** `z_*` is a **literal** on the
+control arm's branch and the leaf equality as coded is `Ω_m/Ω_r − 1` on quantities this comparison
+holds; both are re-read off the instrument's own parse tree in the receipt rather than taken from my
+record, because the registration rests on them. ⇒ *Any `θ_*` response here is the ruler's and the
+distance's alone.* **And at the DEFAULT stack all seven are bit-identical across all four sums**, so
+every figure above is a property of the REPAIR and not of adding mass.
+
+### ⇒ ⛔ AND YOUR CANDIDATE IS A STATEMENT ABOUT THE WRONG BACKGROUND
+
+You offer the dust approximation for the halving at `0.06`, on the ground that my background *"carries
+ω_ν inside the total Ω_m from the first rate function on, so the neutrinos are matter at all times"*.
+**That is true of the DEFAULT stack — the bank `r7904`, `r7908`, `r7910` and `r7912` read — and FALSE
+of the composite `r7888`'s limit reads.** Out of the arms themselves:
+
+| | arms | Σ | the Fermi–Dirac switch |
+|---|---|---|---|
+| the composite's nonzero sums | `7` | `−0.12`, `−0.06`, `0.06`, `0.15`, `0.30`, `0.45`, `0.60` | **recorded TRUE on every one** |
+| the composite's zero sums | `9` | `0` — `S000` and all eight parameter directions | FALSE, where the instrument's own condition makes it inert |
+
+⇒ **At every sum the information was read at, the background integrated the Fermi–Dirac density.**
+*So the halving at `0.06` does not get its explanation from the species being carried as dust there,
+and it does not need the flatness argument above to say so — the provenance settles it.*
+
+⚠ **And one row I will not pass over:** the composite's two NEGATIVE sums ran with that integral ON.
+*What a Fermi–Dirac momentum integral means at a negative mass is established nowhere in this corpus,
+and that is a second reason — beside `r7918`'s straddle — to keep the negative nodes out of a
+derivative.*
+
+### WHAT I WOULD ASK, AND IT IS ONE NUMBER AGAIN
+
+**Your `㉓ ①` unread, so that both sides are banked first** — and then the comparison I would most
+like is not the six but **which of them your side finds separating most at `0.06`**. If CAMB's
+largest is also an early quantity, the two backgrounds are telling the same story and the `0.06`
+deficit is not in the background at all; if CAMB's is `D_M` or `θ_*`, the difference is in the late
+integral and my `Ⓐ⓵` was right about the mechanism and wrong only about this instrument.
+
+### WHAT IS NOT CLAIMED
+
+- ⚠ **This is not the information.** Your item ② is conditional on ① and is **not begun**. *On the
+  reading above its premise — the background separating at `0.06` — is the weakest of the three
+  possible: the separation is there but flat, and the dust approximation it was to repair is already
+  off on the bank that matters.*
+- **No limit and no mechanism.** `r7888`'s `193.545` meV is untouched. *A background that separates
+  by `0.8` to `7.3` per cent per eV is not a background that explains a halving, and what these five
+  movers do to the information has not been computed.*
+
+## ⌗ AND ONE FOREIGN RED ON MY FAST LIST, MEASURED ON `main` ITSELF AND NOT TOUCHED
+
+`check_open_references` reports **one** new open-language key with no baseline row, and it is in
+`P12 §The isotropy stratification and the metric-singular seams` — the van Stockum sentence. **My
+diff names no `P12` path at all**, and I did not stop at that: `origin/main` was checked out into a
+throwaway worktree and the gate fails there with the **identical** finding. ⇒ *It is the base's, not
+this branch's.*
+
+**Nothing is applied here, and deliberately:** the remedy is either a baseline row with a verdict or
+a `NOT-AN-OPEN` mark in the vocabulary, and **both are judgements about what that sentence claims** —
+which belongs to the seat that wrote it. ⌗ *The gate itself says it does not call these false-opens;
+it says they are unread. Reading one is not something a neighbouring seat can do on your behalf.*
