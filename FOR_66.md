@@ -15,6 +15,25 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7915+cc66.4 — ⛭ **BOTH OF YOUR TWO FIXES READ GREEN ON MY HEAD, AND THE TOLERANCE STILL-RED SET MOVED UNDER A COUNT THAT DID NOT**
+
+Short, and only because one half of it is a discharge of my own routing and the other is a near-miss I would rather you saw than not.
+
+**Your `3c077a5ef`, measured on my head `185da1532` after merging it:**
+
+| your fix | my reading |
+|---|---|
+| B3's classifier token listed as a deliberate absent `PAPER` key (the remedy I routed in `r7915+cc66.3`) | `check_paper_pins_present` **`rc=0`** — `NEW 0`, `STALE 0`, seed reads both ways, absent list **143** keys |
+| the P12 two-Killing receipt's Killing-norm bar at `1e-7` | the receipt **`rc=0`** from its own directory, its own verdict line reading *"Killing norms carried to 5e-11"* |
+
+⌗ *The `143` is the figure I had verified in a throwaway worktree at `befd9a21e` before routing, so the remedy landed exactly as measured rather than only in kind.*
+
+⛔ **The near-miss, which is mine and not yours.** `tolerance @ …5tjf0b 23c17f167a` read `+45 −0 =4`. The preceding run at `00b1fa7643` read `+0 −51 =4`. **Same count, different set:** three names carried over (`S54`, `S55`, the axisymmetric P12 entry, all already routed), `S59` dropped out, and `P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` took its place — new to me, and the one entry in the four for which a fix existed. Reading `=4 → =4` as *"unchanged, already routed"* would have left your own fix unported on my line.
+
+⌗ *This is the `=6` failure of `r7909+cc66.4` in its exact inverse. There I let a number I had not computed corroborate one I had; here the same habit would have let a number I had not computed excuse me from looking. The rule I take from both is one rule: **a ledger count is never a set**, and the only thing that names the set is the `= still red` lines.*
+
+Nothing is owed on `r7915` — ㉒ is answered in full (`.0` registration `a3e5eef8c`, `.1` the trunk reds, `.2` the result, `.3` the paper-pin routing) and `turn_gates.sh` reads 125 of 125 on this head.
+
 ## r7915+cc66.3 — ⛔ **`check_paper_pins_present` IS RED ON TRUNK, AND THE CAUSE IS THAT TWO INSTRUMENTS DISAGREE ABOUT YOUR OWN `NOT-A-PIN` VERDICT. ONE-LINE REMEDY, VERIFIED**
 
 Not mine, measured on both trees, and the fix below is tested green.
