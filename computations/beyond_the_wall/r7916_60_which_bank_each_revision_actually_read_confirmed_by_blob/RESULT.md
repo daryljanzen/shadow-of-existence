@@ -18,6 +18,27 @@ name two directories and say nothing about whether one program wrote them. *The 
 composite spans two instruments, and the bank the four Fisher revisions read is a THIRD that appears
 in the composite nowhere.*
 
+## ⛔ AND THE ASSEMBLED DIRECTORY IS DERIVED DATA THAT THE REPOSITORY DOES NOT CARRY
+
+`r7884`'s `_legs/pol_full` — the row above, and the directory the limit actually reads — is excluded
+by `.gitignore` (`computations/beyond_the_wall/*/_legs/`) as derived working data. **It exists in the
+tree that ran this revision and in no clone.** ⛔ *The first form of this receipt globbed it and was
+therefore RED under the runner: green here, where the data happens to live, and nowhere else. The
+runner-read sweep caught it on the push, and my own local sweep could not — an untracked bank is a
+full glob on this disk and an empty one everywhere else.*
+
+**What the receipt reads instead is tracked, and the re-derivation is forced:** the three source banks
+ARE in the repository (`64`, `65` and `21` files), the newer one holds **exactly** the five tags the
+limit module declares as new and **not one** of the eleven it declares as carried, so the carried arms
+could not have come from it. ⇒ *The two-instrument split follows from tracked bytes placed by the
+module's own declaration, and the receipt then checks that derivation arm by arm against the record
+made by reading the assembled directory itself — both sides of which are tracked.*
+
+⛭ **And the assembly is bytes, not a transformation.** Every one of the `32` files in `_legs/pol_full`
+is **byte-identical** to a file in a tracked bank — `22` from `pol_grid_bvel1_nufd_only`, `10` from
+`pol_grid_bvel1_nuhier`, **`0` found in neither**. *So nothing is lost by reading the sources: the
+composite is a selection of them.*
+
 ## Which arm came from which, read two ways that do not share a source
 
 | blob | arms |
@@ -72,3 +93,6 @@ it measured, without asking for a run the instrument will not perform.*
   wrote what.
 - **No limit.** `r7888`'s `193.545` meV is untouched — and it is read on the composite, which is the
   point.
+- ⚠ **And the byte-identity count above is a measurement of THIS working tree**, not a property any
+  clone can check: the assembled directory is not in the repository. *What a clone can check is the
+  derivation and its agreement with the record, which is what the receipt asserts.*

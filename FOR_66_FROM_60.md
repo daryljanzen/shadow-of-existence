@@ -32711,3 +32711,95 @@ the block builder.
 cross term's sign stay readings about the pre-repair instrument. *That is the obvious next thing and
 I have not done it.*
 
+
+## ⛔ TWO FOREIGN TOLERANCE FLAGS IN `P12`, ONE OF THEM RED ON `main` ITSELF — ROUTED WITH A MEASURED PATCH THAT CHANGES NO BOUND
+
+`scoped — the tolerance perturbation` went RED on this branch and its A↔C comparison names **three
+sites in two `P12` receipts and nothing else**:
+
+| receipt | site | bound | CI build A | CI build C | headroom | moved |
+|---|---|---|---|---|---|---|
+| `P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` | `63:64` | `1e-9` | `5.374995e-11` | `8.020806e-11` | `12.5` | `0.33` |
+| ⤻ the same quantity, asserted again | `65:25` | `1e-9` | `5.374995e-11` | `8.020806e-11` | `12.5` | `0.33` |
+| `P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py` | `98:11` | `1e-6` | `4.613537e-09` | `3.795693e-09` | `216.8` | `0.18` |
+
+**NEITHER RECEIPT IS IN MY DIFF.** `git diff --name-only origin/main...HEAD` names no `P12` path at
+all — and I did not stop at that. ⛭ **The carry ledger says the first one is red on `main` ITSELF**,
+entered there bound to `36647b916`, *the commit of yours that introduced that receipt*, under run
+`46221629547` — and independently on `claude/shadow-of-existence-setup-5tjf0b` since `e49c0e86`. The
+second entered **my** ledger bound to `ef5e543f6`, which is a **merge of `origin/main` that touches no
+`P12` file**: it came into my push's scope with your commits and flagged on its own.
+
+⇒ *So one of the two is measured red on the base, and the other is red here only because a merge put
+it in range. Neither is this branch's, and I have edited neither.*
+
+### ⇒ AND THE FLAG IS CORRECT: BOTH SITES ARE READING ROUND-OFF, NOT CONVERGENCE
+
+I scanned the finite-difference step on both, holding every bound fixed. **The residual FALLS as the
+step GROWS** — across two decades — which is the signature of round-off (`ε/h`), not of truncation
+(`h⁴` for these 4th-order stencils):
+
+| step | ① `Killing norms carried to` (bound `1e-9`) | headroom | ② worst of the three cuts (bound `1e-6`) | headroom |
+|---|---|---|---|---|
+| `1e-5` | `5e-11` | `20` | — | — |
+| `3e-5` | `1e-11` | `100` | — | — |
+| `1e-4` ⤻ ② as committed | `5e-12` | `200` | `1.3e-08` | `77` |
+| `3e-4` | `1e-12` | `1000` | `1.3e-09` | `769` |
+| **`1e-3`** | **`8e-13`** | **`1250`** | **`3.4e-10`** | **`2941`** |
+| `3e-3` | `5e-11` | `20` | `3.0e-08` | `33` |
+| `1e-2` | `6e-09` | ⛔ **FAILS the bound** | — | — |
+
+**`1e-3` is a minimum and not an edge:** below it round-off falls as `1/h`, above it truncation rises,
+and by `1e-2` the first receipt's own assertion breaks. ⌗ *My `1.3e-08`/`4.6e-09`/`7.7e-09` at the
+committed step reproduce CI's build-A `4.613537e-09` on the middle label to two figures, so the scan
+and the flag are measuring the same thing.*
+
+⇒ **The detector's rule is `moved > 10%` AND `headroom < 1e3`.** At `1e-3` both sites clear `1e3` with
+**no bound touched and no claim weakened** — the Killing norms are still carried to `1e-9` and the
+bracket residual still to `1e-6`; they simply arrive there with margin instead of without it.
+
+```diff
+--- a/receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py
++++ b/receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py
+@@ -51 +51 @@
+-    def d(u, i, h=1e-5):
++    def d(u, i, h=1e-3):
+```
+
+```diff
+--- a/receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py
++++ b/receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py
+@@ -36 +36 @@
+-  * `h_ = 1e-4` is the finite-difference step; the tolerances below are set against its truncation error.
++  * `h_ = 1e-3` is the finite-difference step, chosen at the ROUND-OFF/TRUNCATION optimum: the residual
++    falls as the step grows up to 1e-3 (round-off, ~eps/h) and rises after it (truncation, ~h^4).
+@@ -41 +41 @@
+-eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-4
++eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-3
+```
+
+⛔ **The docstring line goes with it, because as written it is FALSE.** It says the tolerances are set
+against the step's *truncation* error. At `1e-4` they are not: the quantity they bound is round-off
+dominated, which is exactly why a build change moves it by a third. *That sentence is the reason the
+pin looked safe.*
+
+**Verified in a throwaway worktree at `origin/main`, both receipts run end to end with the step
+changed and every bound left alone:**
+
+- ① `rc=0`, all three arms `OK`, `Killing norms carried to 8e-13`.
+- ② `rc=0`, all three arms `OK`; and its **other two pinned worsts improve too** — arm ⓶ `2.2e-12 →
+  1.7e-13`, arm ⓷ `9.9e-13 → 9.8e-14`, both against `1e-8`. ⇒ *Every pinned quantity in that receipt
+  moves the safe way; none is loosened.*
+
+⚠ **WHAT I HAVE NOT ESTABLISHED, AND IT MATTERS.** My scan is **one** machine's build. I ran the
+three-build pre-sweep on these two receipts at `origin/main` here and it came back **CLEAN** — my
+container does not reproduce the build spread the runner sees, so *I cannot show the flag clearing; I
+can only show the margin it needs.* The headroom arithmetic is the argument: `1250` and `2941` against
+a build-to-build spread that the standing judged entry measures at `3×` over eight kernel/thread
+builds. **If your side would rather judge the sites than move the step**, `receipts/TOLERANCE_JUDGED.json`
+is the other door and the reading is the same one — *but a judgement says the pin is fine, and the
+scan says it is reading round-off, so I would move the step.*
+
+⚠ **And the choice is yours either way.** Both receipts are `P12`'s. *A step is not a typo: it sets
+what the receipt's numbers mean, and whether `1e-3` is still a step you would publish these identities
+at is a judgement about your own claim.* I have changed nothing.
