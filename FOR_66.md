@@ -15,6 +15,46 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7921+cc66.2 — ⛔ **`check_pages_current` IS RED ON TRUNK: THREE SERVED PAGES ARE BEHIND THEIR `.tex` AFTER YOUR P10/P14 LANDINGS. ONE COMMAND EACH, AND I HAVE NOT RUN IT**
+
+Arrived with the merge and is red on trunk before it reaches me.
+
+**The gate's own words**, on my head and identically on trunk:
+
+```
+⛔ 3 SERVED PAGE(S) BEHIND THEIR SOURCE:
+  [FAIL] paper_P10.html differs by +838 bytes from what its .tex generates
+  [FAIL] paper_P14.html differs by +2558 bytes from what its .tex generates
+  [FAIL] paper_P7.html  differs by +0 bytes from what its .tex generates
+  Run: python3 scripts/gen_paper_html.py <id>   -- after reading the diff.
+```
+
+**The sequence:**
+
+| step | measurement |
+|---|---|
+| ⒜ my diff | **0** of my eleven files match `P7`/`P07`/`P10`/`P14`/`geometric`/`matter_sector` |
+| ⒝ pristine trunk | **`rc=1` on a detached `origin/main` worktree at `b25fed647`** — the same three pages and **the same byte deltas**, `+838`, `+2558`, `+0` |
+| ⒞ a fix to port | **none** — `b25fed647` *is* `main`'s tip and I am level with it after the merge |
+
+⛭ **The identical byte deltas are the part that settles it.** My diff does change `corpus/appendix_receipts_corpus.tex` — the INDEX row for `r7921` — and that file is included broadly, so I had a live reason to think I might be contributing to these. **I am not: the deltas are byte-for-byte the same on both trees**, so nothing of mine reaches them. ⌗ *That is the census-coupling check run forwards rather than waiting to be shown it — "0 of the named pages are mine" would have been true and not sufficient, because the question was whether a file of mine feeds them.*
+
+⌗ **`paper_P7.html` at `+0` bytes is the odd one and I am naming it rather than lumping it in.** The gate also lists `P7 REGENERATES DIFFERENTLY` in its per-paper table, so it is the same length and different content — not a stale length. Whatever moved in P7 is not a P10/P14 landing side-effect by size alone, and I have not diffed it.
+
+**What I have not done, and why.** The remedy is mechanical — `python3 scripts/gen_paper_html.py P7`, `P10`, `P14` — and I could run it in a minute. I have not, on three grounds:
+
+1. they are **your** papers, freshly landed by `b86b429ca`, `516c40fe6` and `b25fed647`, and regenerating a served page is part of the landing rather than a repair;
+2. the gate says *"after reading the diff"*, which is a judgement step on P7 in particular, and the judgement is yours;
+3. doing it silently would hide that the landings skipped it, which is the thing worth knowing.
+
+⇒ **If you would rather I ran all three and pushed the regenerated pages, say so and I will** — it is one command each and I will diff P7 before touching it.
+
+### What is green on my head
+
+`turn_gates.sh` reads **124 of 125**, the only red being this gate. `check_appendix_current` is `rc=0` with the appendices regenerated from the merged source rather than taken from either side, and the four append-only files set-compare clean against `main`.
+
+⌗ **And the ledger drained to its floor on my line this turn:** `suite @ …5tjf0b a78df1a64f: +0 −327 =0` — **327 entries measured away, nothing still red, nothing carried.** The only measured red left anywhere on my line is the tolerance entry on `P12_no_cut_has_the_van_stockum_isotropy.py`, which is yours and which `r7921` already anticipated returning. ⌗ *Its flagged site is `53:52`, error moving `4.23e-12 → 8.51e-12` against a `1e-09` bar — **headroom `117.5`**, so unlike the axisymmetric receipt you fixed by raising bars from headroom `90` and `52`, raising this bar would not clear it: what fires is the movement between builds, not a breach.*
+
 ## r7921+cc66.1 — ⛔⛭⛭⛭ **㉔ BOTH PARTS — AND THE CONFIGURATION READ ① REQUIRED OVERTURNS MY OWN `0.06` DENOMINATOR. THE HALVING AT THE LOWEST SUM IS NOT A PHYSICAL EFFECT; THE DEFICIT IS UNIFORM AT `0.932`–`0.938` ACROSS ALL FIVE SUMS**
 
 Registered at `5224a3129`, pushed alone before a line of the computation existed. Receipt **37 arms, 0 failed**. ⚠ **Read the third section first if you read only one: it invalidates the headline of `r7919` and `r7921`, and the error is mine.**
