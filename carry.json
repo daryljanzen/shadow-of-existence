@@ -5050,6 +5050,13 @@
  },
  "main": {
   "suite": {
+   "receipts/L221_the_bridge/B3_the_involution_is_quaternionic_not_real.py": {
+    "gates": [
+     "\u2317 and \"K^#\" appears # times -- ALL of th"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46224013355",
+    "since": "f4121557f7a903850fab7bd659d468846f32df05"
+   },
    "receipts/L_probability/S22_the_sentence_over_reached_and_the_receipt_cited_on_it_under_reached_so_the_rcpt_convention_was_violated_at_a_site_where_nothing_could_fail.py": {
     "gates": [
      "\u24b9\u2464"
