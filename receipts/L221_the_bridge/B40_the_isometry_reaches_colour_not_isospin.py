@@ -94,9 +94,9 @@ def main():
     p14 = re.sub(r'\s+', ' ', body(os.path.join(ROOT, 'corpus', 'matter_sector_paper.tex')))
 
     # ⓵ the leaf is compact with a Dirac index
-    check('⛭⛭ ⓵ P14: "the leaf is compact and its Dirac operator carries a well-defined analytical '
-          'index" -- so an isometry acts on the spinor bundle and hence on the kernel',
-          'has \\emph{finite} total length\\rcpt{P14_leaf_compactness}, so the leaf is compact and its Dirac operator carries a well-defined' in p14)
+    check('⛭⛭ ⓵ P14: each wall\'s operator "has exactly one normalizable zero mode of one chirality" '
+          '-- so an isometry acts on the spinor bundle and hence on the kernel',
+          'has exactly one normalizable zero mode of one chirality and none of the other' in p14)
 
     # ⓶ two candidate doublets, different dimensions
     check('⛔ ⓶ and there are TWO candidate spaces: P14 gives "three throat walls, hence three chiral '

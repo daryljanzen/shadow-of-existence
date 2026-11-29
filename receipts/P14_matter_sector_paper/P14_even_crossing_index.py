@@ -1,29 +1,26 @@
 """
-even_crossing_index.py  --  L5/L6 shared line (built r1328, Arthur): the trace that turns
-"three same-chirality wall modes" into "net index = 3", and the even-crossing objection it answers.
+even_crossing_index.py  --  L5/L6 shared line (built r1328, Arthur): the even-crossing rule on a closed
+loop, and where it puts the partners of P14's three wall modes.
 
-P14 sec:count: "the signed-radius flip is through the r=0 BRANCH POINT rather than a single-valued
-crossing on a loop -- so the even-crossing constraint that binds a single-valued sign function on a
-circle does not apply, and the three same-chirality modes on disjoint support have no cancelling
-partner.  Hence dim ker_+ = 3, dim ker_- = 0."
+P14 sec:count: each vantage's signed radius vanishes twice on its closed bead, at the front and the
+back of the throat circle; the second zero, on the conjugate (r<0, 2M<0) branch, reverses the sign
+change and binds the opposite chirality.  The three walls are zeros of three DIFFERENT signed radii,
+so the rule binds each vantage's bead separately and imposes nothing among the three.
 
-WHAT IS CHECKABLE HERE (and what is traced):
+WHAT IS COMPUTED HERE:
   (A) The Jackiw-Rebbi fact: a domain wall in m(x) binds ONE normalizable zero-mode; its chirality
       (sigma_y eigenvalue) is the SIGN of the crossing (m: -to+ binds one sign, +to- the other);
-      the conjugate branch grows and is rejected.  [computed]
+      the conjugate branch grows and is rejected.
   (B) THE EVEN-CROSSING CONSTRAINT: for a continuous SINGLE-VALUED periodic m on a loop S^1, the
-      crossing-signs SUM TO ZERO -- m must return to itself, so #(-to+) = #(+to-).  Net chirality
-      index = 0.  A net of 3 (three same-sign crossings) is impossible on a simple single-valued loop.
-      [computed + topological]
-  (C) THEREFORE net index 3 REQUIRES the non-simple structure: r is a SIGNED coordinate and the
-      slicing closes through r=0 as a BRANCH POINT (the cosmogenetic bead), so the three r=0 walls are
-      NOT even-crossing zeros of one single-valued m on a circle.  The branch point is exactly what
-      lets three same-chirality walls stand with no cancelling partner.  [the paper's mechanism, and
-      the computation shows WHY the branch point is necessary -- (B) forbids net 3 without it.]
-  TRACED, not computed from scratch: that the Atiyah-Singer index on the branched leaf equals exactly
-  3 and is deformation-protected (P14 cites AtiyahSinger1968).  (A)+(B) establish the mechanism and
-  the necessity of the branch point; the full index on the bead is the index-theory claim they support.
-"""
+      crossing-signs SUM TO ZERO -- m must return to itself, so #(-to+) = #(+to-).  The closed
+      loop's net chirality index is 0.
+  (C) P14's geometry: vantage j's signed radius on the throat circle is r_j = alpha sin(phi -
+      theta_j), single-valued, with two zeros of opposite crossing sign.  Over the three vantages
+      the matter walls (one per vantage) carry three modes of one chirality and the reversed walls
+      three of the other: each bead balances, 1 - 1, and the generation count is the sum of the
+      three matter walls' local indices, 3.
+The deformation invariance of those local indices, on P14's own leaf operator, is
+P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them."""
 import numpy as np
 from scipy.integrate import quad
 
@@ -66,23 +63,21 @@ for label,mfun in [("m=sin x (2 zeros)", np.sin),
 print("     => on ANY continuous single-valued periodic m, #(-to+)=#(+to-): NET chirality index = 0.")
 print("     => a net of 3 (three SAME-sign crossings) is impossible for single-valued m on a simple loop.")
 
-# ---- (C) the CR three walls: same crossing-sign => needs the branch point ------------------------
-# the three r=0 walls (one per hinge) each flip the SIGNED radius the same way -> same chirality (+1):
-cr_wall_signs=[+1,+1,+1]                                     # all sigma_y=+1 (Prop:wall, L4)
-ok&=check("the three CR walls carry the SAME chirality sign (all +1): net = 3, not 0",
-          sum(cr_wall_signs)==3)
-ok&=check("net 3 is FORBIDDEN on a single-valued loop by (B) => the r=0 BRANCH POINT is REQUIRED",
-          sum(cr_wall_signs)!=0)   # i.e. inconsistent with the (B) constraint, so not a simple loop
-print("     => r is a SIGNED coordinate, the slicing closes through r=0 as a branch point (the bead),")
-print("        so the three r=0 walls are NOT even-crossing zeros of one single-valued m on a circle;")
-print("        the branch point is exactly what lets three same-chirality walls stand uncancelled.")
-print("        Hence dim ker_+ = 3, dim ker_- = 0 -- net chirality index 3.")
+# ---- (C) P14's three vantages: each r_j single-valued on the throat circle, two zeros each --------
+phi=np.linspace(0,2*np.pi,20001)
+per_vantage=[]
+for tj in (0.0, 2*np.pi/3, 4*np.pi/3):
+    per_vantage.append(crossing_signs(lambda x, tj=tj: np.sin(x-tj), phi))
+ok&=check(f"each vantage's signed radius has two zeros of opposite crossing sign: {per_vantage}",
+          all(sorted(s)==[-1,1] for s in per_vantage))
+matter=[max(s) for s in per_vantage]; reversed_=[min(s) for s in per_vantage]   # the two zeros of each r_j
+ok&=check("each bead balances (1 - 1 = 0); the matter walls' local indices sum to 3",
+          all(sum(s)==0 for s in per_vantage) and sum(matter)==3 and sum(reversed_)==-3)
+cr_wall_signs=matter
 print("="*80)
-print("RESULT:", "ALL PASS -- (A) JR one-mode-per-wall, (B) even-crossing => net 0 on a simple loop,"
-      "\n         (C) three same-sign walls => net 3, which REQUIRES the r=0 branch point." if ok
+print("RESULT:", "ALL PASS -- (A) JR one-mode-per-wall, (B) even-crossing => net 0 on a closed loop,"
+      "\n         (C) each vantage's bead pairs its matter wall with a reversed wall; the three matter walls give 3." if ok
       else "SOME FAILED -- see above.")
-print("  Traced (not computed here): the Atiyah-Singer index on the branched bead = 3, deformation-")
-print("  protected.  (A)+(B)+(C) establish the mechanism and that the branch point is necessary for it.")
 print("="*80)
 
 # --- assertions added r2376+c54.161 (the file carried none: its OK certified only exit 0) ---
@@ -106,11 +101,10 @@ assert _sig["m=sin x (2 zeros)"] == [1, -1], _sig
 assert _sig["m=sin 2x (4 zeros)"] == [1, -1, 1, -1], _sig
 assert _sig["m=sin x + 0.3 sin 3x (still single-valued)"] == [1, -1], _sig
 assert all(sum(s) == 0 and len(s) % 2 == 0 for s in _sig.values()), _sig
-# (3) PART (C), and the ONE thing to be careful about: cr_wall_signs is P14 prop:wall's INPUT
-#     (all three walls same-chirality), not something computed here -- so what is asserted is
-#     the INCOMPATIBILITY, which IS computed: a net of 3 is not among the net indices any
-#     single-valued loop can produce, all of which are 0.  That incompatibility is exactly the
-#     receipt's conclusion that the r=0 BRANCH POINT is required.
+# (3) PART (C): every single-valued loop nets 0, and each vantage's bead is one -- so the 3 is
+#     not a net index of any one loop but the sum of the three matter walls, one per vantage,
+#     each bead carrying its reversed wall beside its matter wall.
 _nets = {sum(s) for s in _sig.values()}
 assert _nets == {0}, _nets
 assert sum(cr_wall_signs) == 3 and 3 not in _nets
+assert len(per_vantage) == 3 and all(sorted(v) == [-1, 1] for v in per_vantage), per_vantage

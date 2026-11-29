@@ -91,9 +91,9 @@ def main():
     check('⛭ P14 names the licence for second quantisation: the three wall modes are ONE OPERATOR\'S '
           'KERNEL and therefore identical particles',
           "the three wall modes are one operator's kernel and therefore identical particles" in p14)
-    check('and that is what makes the count an INDEX: the leaf is compact and its Dirac operator '
-          'carries a well-defined analytical index',
-          's \\emph{finite} total length\\rcpt{P14_leaf_compactness}, so the leaf is compact and its Dirac operator carries a well-defined analytical index' in p14)
+    check('and that is what makes the count an INDEX: each wall carries a gapped local index, fixed by '
+          'the signs of the superpotential on its two sides',
+          'That count is an index, and what protects it is local to each wall.' in p14)
     check('⇒ so the coloured three cross to fields BECAUSE they are a kernel: '
           'kernel -> identical particles -> second quantisation -> fields',
           "e one operator's kernel" in p14 and 'Second quantisation' in p14)

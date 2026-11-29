@@ -172,6 +172,8 @@ rate = np.log(split_anti[2]/split_anti[3])
 check('antiperiodic: the splitting falls exponentially in lambda, at the rate the arc sets -- the arc integral of '
       '|m| per unit lambda, 2 x 6.9258 = 13.85, which is the tunnelling exponent between the two walls',
       abs(rate - 2*Fh) < 0.3, f'{split_anti[1]:.2e}, {split_anti[2]:.2e}, {split_anti[3]:.2e}; rate {rate:.2f} per unit lambda')
+check('the printed figures: the rate 13.71 per unit lambda against the arc\'s 2 x 6.9258 = 13.85',
+      abs(rate - 13.71) < 0.005 and abs(2*Fh - 13.85) < 0.005, f'{rate:.4f} and {2*Fh:.4f}')
 
 print('\n  (2)  THE LOCAL INDEX, from the signs of m on the arcs each wall separates')
 xs, mu1, h1 = base_mu(N, 1)
@@ -182,6 +184,8 @@ check('the matter-entry wall has local index +1 and the reversed wall -1; they s
       iB == 1 and iA == -1, f'{iB:+.0f}, {iA:+.0f}')
 check('the gap on the arcs is |m| >= lambda/r_c (the cosmological turning point), bounded away from zero',
       abs(np.min(np.abs(mu1/h1)) - 1/rc) < 0.01, f'min |m| = {np.min(np.abs(mu1/h1)):.4f}, 1/r_c = {1/rc:.4f}')
+check('the printed gap: min abs(m) = 1.1814 per unit lambda', abs(np.min(np.abs(mu1/h1)) - 1.1814) < 5e-5,
+      f'{np.min(np.abs(mu1/h1)):.5f}')
 
 print('\n  (3)  DEFORMATION INVARIANCE: forty random deformations of the cores and the arcs')
 rng = np.random.default_rng(14)
@@ -219,6 +223,8 @@ check('with most of their weight in that wall\'s half of the bead: above 0.85 at
       f'{min(rows[~hi, 2].min(), rows[~hi, 3].min()):.3f} and {min(rows[hi, 2].min(), rows[hi, 3].min()):.4f}')
 check('the deformations break R: the loop integral of m ranges far from zero',
       rows[:, 4].max() > 10 and (rows[:, 4] > 0.05).sum() >= 38, f'|oint m| from {rows[:, 4].min():.2f} to {rows[:, 4].max():.1f}')
+check('the printed figure: the loop integral of m reaches 39.4 in size', abs(rows[:, 4].max() - 39.4) < 0.05,
+      f'{rows[:, 4].max():.3f}')
 spl = []
 for lam in (1, 2, 3, 4):
     x, mu, h = deform(lam, False, strength=3.0, seed=7)
@@ -245,6 +251,8 @@ check('CONTROL: the between-horizon arc converges to pi alpha/sqrt3 = 1.8138 alp
 inc = np.diff(Lin)
 check('the inner arc diverges: it grows by ln10 alpha/(2 sqrt3) = 0.665 alpha per decade of the gap',
       np.all(np.abs(inc[-2:] - np.log(10)/(2*np.sqrt(3))) < 0.01), f'{np.array2string(Lin, precision=3)}, increments {np.array2string(inc, precision=3)}')
+check('the printed figures: the between-horizon arc 1.8138 alpha and the inner arc\'s 0.665 alpha per decade',
+      abs(Lst[-1] - 1.8138) < 5e-5 and abs(inc[-1] - 0.665) < 5e-4, f'{Lst[-1]:.5f} and {inc[-1]:.5f}')
 
 print()
 if FAILED:

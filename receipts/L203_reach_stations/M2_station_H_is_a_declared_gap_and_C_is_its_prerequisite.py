@@ -90,6 +90,12 @@ def main():
                                    encoding='utf-8', errors='replace').read())
     # ** THE HISTORICAL HALF OF THE L-249 (r3105) REPAIR: R-M as it stood at THIS FILE'S OWN BUILD.
     #   027bb3bf is the commit that ADDED this receipt (r2492) -- a git read, not a memory. **
+    # ** P14 AS IT STOOD BEFORE ITS INDEX WAS COMPUTED: b86b429ca, the commit before P14 sec:count was
+    #    rewritten to three gapped wall indices with the closed bead's zero as the matter/antimatter
+    #    balance.  The traced-weight declaration this receipt reads is that text, read by git. **
+    _p14_traced = re.sub(r'\s+', ' ', '\n'.join(l for l in _sp.run(
+        ['git', 'show', 'b86b429ca:corpus/matter_sector_paper.tex'], cwd=ROOT, capture_output=True,
+        text=True, errors='replace').stdout.split('\n') if not l.lstrip().startswith('%')))
     _rm_at_build = re.sub(r'\s+', ' ', _sp.run(
         ['git', 'show', '027bb3bf:THE_MATHEMATICS_REACH.md'],
         cwd=ROOT, capture_output=True, text=True, errors='replace').stdout)
@@ -111,8 +117,8 @@ def main():
           'BIT.**' in rm)
 
     # ⓵ the corpus declares the gap
-    check('P14 establishes dim ker_+ = 3, dim ker_- = 0, the net chirality a gamma^5-graded index',
-          '\\dim\\ker_+=3' in p14 and '\\dim\\ker_-=0' in p14)
+    check('⌗ HISTORICAL, at b86b429ca: P14 stated dim ker_+ = 3, dim ker_- = 0, the net chirality a '
+          'gamma^5-graded index', '\\dim\\ker_+=3' in _p14_traced and '\\dim\\ker_-=0' in _p14_traced)
     check('⛭ and marks its own weight: "marks the Atiyah--Singer statement on the branched bead as '
           'TRACED rather than COMPUTED"',
           # ⛭ WIDENED r7287+cc66: the span OPENED ON A FINITE VERB, `marks`, and named no
@@ -120,16 +126,20 @@ def main():
           'the receipt establishes the mechanism---one mode per wall, the even-crossing '
           'obstruction on a simple loop, and the necessity of the $r=0$ branch '
           'point---and marks the Atiyah--Singer statement on the branched bead as '
-          'traced rather than computed' in p14)
+          'traced rather than computed' in _p14_traced)
     check('⇒ so Ⓗ is a DECLARED traced-weight item, not an unknown -- the corpus named it before '
           'the reach reached it',
-          's the expected behaviour of such a count and is stated here at traced weight' in p14)
+          's the expected behaviour of such a count and is stated here at traced weight' in _p14_traced)
+    check('⛭ AND CURRENT: P14 now COMPUTES the stability it traced -- three gapped wall (Callias) indices, '
+          'the closed bead\'s zero the matter/antimatter balance, on the receipt that computes it',
+          'the zero is the matter/antimatter balance and not an absence' in p14
+          and 'P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them' in p14 and 'Callias1978' in p14)
 
     # ⓶ why it can only be traced
     # ⛭ r7135+cc66.102: the label's claim is that P14 USES THE PHRASE, and `>= 2` asserted a count the
     #   label never names.  ** Count printed, presence asserted. **
-    n_bb = len(re.findall('branched bead', p14, re.I))
-    check(f'the object is a BRANCHED BEAD, and P14 uses that phrase ({n_bb} occurrences, printed and '
+    n_bb = len(re.findall('branched bead', _p14_traced, re.I))
+    check(f'⌗ HISTORICAL, at b86b429ca: the object was a BRANCHED BEAD, and P14 used that phrase ({n_bb} occurrences, printed and '
           f'not pinned)', n_bb > 0)
     check('⛭ while carrying ZERO occurrences of "equivariant" and zero of "Kawasaki"',
           len(re.findall('equivariant', p14, re.I)) == 0

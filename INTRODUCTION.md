@@ -349,8 +349,8 @@ algebroid** over the space of cuts, the anchor is the ADM data and **the symmetr
 term for term.** *This is station ① of the other arc, reached here from the opposite end.*
 
 **Ⓗ An index theorem, as the destination rather than the entrance.** *`P14`.*
-A Dirac field on the slicing curve: $\dim\ker_+=3$, $\dim\ker_-=0$, **a $\gamma^5$-graded index protected
-under any deformation preserving the three-wall structure**. *The count is topological; what makes it three is
+A Dirac field on the slicing curve: $\dim\ker_+=3$, $\dim\ker_-=0$, **three gapped wall-local indices, each
+protected under every deformation keeping the superpotential's signs on either side of its wall**. *The count is topological; what makes it three is
 the substrate's own three-foldness, and a one-hinge truncation is excluded because it carries an unfixed
 modulus.*
 
