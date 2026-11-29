@@ -174,6 +174,9 @@ if __name__ == '__main__':
     _root = os.path.dirname(os.path.dirname(_here))
     src = open(os.path.join(_root, 'corpus', 'algebroid_paper.tex'),
                encoding='utf-8', errors='replace').read()
+    # r7915 (69): P12 now cites Zipoy1966, whose TITLE is "Topology of some spheroidal metrics" (72's 36647b916).  A
+    #   reference list names sources and treats no base's topology, so the census reads the body only.
+    src = src.split('\\begin{thebibliography}')[0]
     counts = {w: len(re.findall(w, src, re.I)) for w in
               ['characteristic class', 'Chern', 'obstruction to', 'simply connected',
                'contractible', 'topology of', 'homotopy type', 'fundamental group']}

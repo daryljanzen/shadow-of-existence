@@ -60,9 +60,11 @@ def zv_stab(m, psi, gam=1.7, kap=2.0, seed=3):
     sv = np.linalg.svd(np.array(rows), compute_uv=False)
     return 15 - (sv > 1e-7*sv[0]).sum(), err
 
-s, e = zv_stab(0.1, lambda r, z: 0.4 + 0*r); assert s == 10 and e < 1e-9
+# r7915 (69): the Killing-norm residual is finite-difference round-off, 5e-11 to 8e-11 across the three CI builds, so a
+#   1e-9 bar left 12x headroom and the build sweep flagged it; 1e-7 gives over 1e3, and a norm NOT carried misses by O(0.1).
+s, e = zv_stab(0.1, lambda r, z: 0.4 + 0*r); assert s == 10 and e < 1e-7
 s1, e1 = zv_stab(0.1, lambda r, z: z); s2, e2 = zv_stab(0.1, lambda r, z: r*z + 0.3*r)
-assert s1 == s2 == 2 and max(e1, e2) < 1e-9
+assert s1 == s2 == 2 and max(e1, e2) < 1e-7
 assert zv_stab(0.01, lambda r, z: z)[0] == 2
 assert zv_stab(0.0, lambda r, z: z)[0] == zv_stab(0.0, lambda r, z: r*z + 0.3*r)[0] == 7
 assert cent(J(0, 1)) == 7                           # n = const is fixed by J01's centraliser so(1,1) + so(4)
