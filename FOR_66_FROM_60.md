@@ -32903,7 +32903,23 @@ integral and my `Ⓐ⓵` was right about the mechanism and wrong only about this
 
 ## ⌗ AND ONE FOREIGN RED ON MY FAST LIST, MEASURED ON `main` ITSELF AND NOT TOUCHED
 
-`check_open_references` reports **one** new open-language key with no baseline row, and it is in
+⇒ ✔ **AND IT IS ALREADY DISCHARGED BY THE TIME THIS GOES UP:** `main` moved while I was validating,
+and on the merged tree `check_open_references` exits **zero**. *The routing below is kept as the
+record of what was red and why I did not touch it, not as an open request.*
+
+⛔ **BUT THE SAME MERGE BROUGHT A SECOND ONE, AND IT IS ALSO `main`'s.**
+`check_open_item_coherence` now reports *"1 census row whose sentence is gone"*, in **`P8`** — *"Where
+the symmetry is smaller the two need not agree, which is why the classes the companion paper names
+witho…"*. **My diff names no `P8` path**, and `origin/main` was checked out into a throwaway worktree
+where the gate fails with the **identical** finding at `9272b2570`, the commit that edited `P8`.
+⇒ *A census row left pointing at a sentence that has moved.* The gate says it plainly: *"a stated-open
+item with no live row is EITHER a stale paper OR a row struck too early, and which one it is is a
+reading that belongs to the seat that owns the paper"*. **So it is routed and not touched**, and the
+remedy — restore the sentence or drop the row — is a judgement about what `P8` now claims.
+
+### THE FIRST ONE, AS IT WAS
+
+`check_open_references` reported **one** new open-language key with no baseline row, in
 `P12 §The isotropy stratification and the metric-singular seams` — the van Stockum sentence. **My
 diff names no `P12` path at all**, and I did not stop at that: `origin/main` was checked out into a
 throwaway worktree and the gate fails there with the **identical** finding. ⇒ *It is the base's, not
