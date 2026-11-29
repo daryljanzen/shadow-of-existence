@@ -1,0 +1,140 @@
+{
+ "G": 1.6391368449876587,
+ "G_as_constructed": 4.663623436302141,
+ "H": 1.9941659342843252,
+ "H_as_constructed": 0.7008954731122169,
+ "J": 0.0,
+ "amplitude": 10806.796236758999,
+ "arm_blobs": {
+  "H0m": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "H0p": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "NSm": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "NSp": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "OMm": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "OMp": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "S000": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "S006": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "S015": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "S030": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "S045": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "S060": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "Sm06": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "Sm12": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "WBm": "0421f6877f931f916fd06f6ea10d4df363491305",
+  "WBp": "0421f6877f931f916fd06f6ea10d4df363491305"
+ },
+ "available_sums": [
+  -0.12,
+  -0.06,
+  0.0,
+  0.06,
+  0.15,
+  0.3,
+  0.45,
+  0.6
+ ],
+ "bank": "computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full",
+ "bars": {
+  "G_hi": 2.0,
+  "G_lo": 0.5,
+  "H_hi": 1.5,
+  "H_lo": 0.6666666666666666,
+  "J_floor": 1e-12,
+  "J_share": 0.1
+ },
+ "blob_set": [
+  "0421f6877f931f916fd06f6ea10d4df363491305",
+  "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+ ],
+ "cc66_information": {
+  "0.06": 3454.6,
+  "0.15": 3282.6,
+  "0.30": 3869.2
+ },
+ "cc66_shape_reported": 2.75,
+ "chi2_cmb_at_node": 538.2648620654442,
+ "control_detail": {
+  "bins": 555,
+  "median_relative": 0.0,
+  "worst_relative": 0.0
+ },
+ "control_spectrum": "today_S000.npz",
+ "failed": [],
+ "information": {
+  "0.06": 1847.255255658375,
+  "0.15": 2946.4021060707278,
+  "0.30": 3463.089265663197
+ },
+ "information_right_derivative": 2635.564540680976,
+ "information_right_derivative_positive_nodes": 926.3297621826671,
+ "label_was_two_to_one": true,
+ "nbins_new": 555,
+ "nbins_old": 555,
+ "negative_sums_present": [
+  -0.12,
+  -0.06
+ ],
+ "note": "G = 1.639137, H = 1.994166, J = 0.000000e+00 against a step of 5.045122e+00",
+ "old_bank": {
+  "information": {
+   "0.06": 569.0078601141506,
+   "0.15": 574.8734823427529,
+   "0.30": 584.7913142184624
+  },
+  "information_right_derivative": 565.1323647114089
+ },
+ "old_bank_probe": {
+  "I_positive_nodes": 565.1326580909366,
+  "I_two_sided": 565.1323647114089,
+  "amplitude": 10806.794379386505,
+  "bank": "bank/pol_grid",
+  "nbins": 555,
+  "positive_sums": [
+   0.0,
+   0.06,
+   0.15,
+   0.3,
+   0.45,
+   0.6
+  ],
+  "sums": [
+   -0.12,
+   -0.06,
+   0.0,
+   0.06,
+   0.15,
+   0.3,
+   0.45,
+   0.6
+  ]
+ },
+ "old_bank_straddle_factor": 0.9999994808660877,
+ "ordered_by": "r7915",
+ "outcomes": [
+  "Ⓖ⓶",
+  "Ⓗ⓵",
+  "Ⓙ⓵"
+ ],
+ "ran": 4,
+ "ratio_to_cc66": {
+  "0.06": 0.5347233415325581,
+  "0.15": 0.8975818272316846,
+  "0.30": 0.8950401286217298
+ },
+ "registered": true,
+ "same_mask": true,
+ "sigma_alone": {
+  "0.06": 0.023266793993539772,
+  "0.15": 0.018422730197217626,
+  "0.30": 0.016992925637227024
+ },
+ "step_to_first_sum": 5.045121999068342,
+ "straddle_factor": 2.8451688030307043,
+ "x5_at_zero": [
+  0.6238607523014783,
+  -0.011972106035788448,
+  -0.00014852562620306758,
+  -0.008157071921226524,
+  0.0539961885406388
+ ]
+}
