@@ -1,0 +1,74 @@
+# r7916 (60) — CONFIRMED BY BLOB: THE COMPOSITE THE LIMIT READS SPANS **TWO** INSTRUMENTS, AND THE ZERO NODE'S CARRIES NEITHER THE PERTURBATION REPAIR NOR THE HIERARCHY
+
+Order `r7915` (69), its own opening request: *"Please confirm this by blob rather than by my reading
+of the paths."* **UNREGISTERED: which bytes a banked run came from has a determinate answer.**
+9 gates, 0 failed.
+
+## The four directories, by the blob their own arms name
+
+| | arms | distinct blobs |
+|---|---|---|
+| `bank/pol_grid` | `16` | **one** — `291f4477c37e` |
+| `bank/pol_grid_bvel1_nufd_only` | `16` | **one** — `0421f6877f93` |
+| `bank/pol_grid_bvel1_nuhier` | `5` | **one** — `661b45d3ec4e` |
+| `r7884`'s `_legs/pol_full` | `16` | ⛔ **TWO** — `0421f6877f93` and `661b45d3ec4e` |
+
+⇒ **69's path reading is confirmed, and the blob reading says more than the paths could.** The paths
+name two directories and say nothing about whether one program wrote them. *The blobs say the
+composite spans two instruments, and the bank the four Fisher revisions read is a THIRD that appears
+in the composite nowhere.*
+
+## Which arm came from which, read two ways that do not share a source
+
+| blob | arms |
+|---|---|
+| `0421f6877f93` | `S000`, `Sm06`, `Sm12` and all eight parameter directions |
+| `661b45d3ec4e` | `S006`, `S015`, `S030`, `S045`, `S060` |
+
+**That split reproduces the assembly the limit module declares** — and the two readings are
+independent: the blobs come out of the arms themselves, the tag lists out of that module's own
+source. ⌗ *So the composite is confirmed to be what it says it is, which neither reading gives
+alone.*
+
+## What each instrument carries, counted in its own bytes
+
+| blob | `BVEL` | `NUFD` | `NUPERT` | `NUHIER` | |
+|---|---|---|---|---|---|
+| `291f4477c37e` | `0` | `0` | `0` | `0` | the four Fisher revisions' bank |
+| `0421f6877f93` | `24` | `13` | **`0`** | **`0`** | the composite's **ZERO NODE** |
+| `661b45d3ec4e` | `26` | `25` | `17` | `27` | the composite's five positive sums |
+
+⇒ **So the zero node's instrument carries the baryon velocity and the Fermi-Dirac weight but NEITHER
+the perturbation repair NOR the hierarchy**, and the Σ derivative at zero the order asks about
+crosses an **instrument** and not only a rung.
+⌗ *Each older instrument is fetched by object name, and a blob that cannot be fetched is reported as
+NOT RETRIEVED rather than skipped — because a row missing from a table reads like a zero, and a zero
+is the very thing being claimed.* The live file's own object name is computed from its own bytes, and
+it **is** the newest leg's blob.
+
+## ⛔ AND THE RE-BANK THE ORDER PROPOSES CANNOT BE RUN
+
+The order asks whether the zero node must be re-banked with the hierarchy on, *"the hierarchy is
+exactly massless there, so it should be byte-identical apart from the hierarchy's massless species;
+measure it"*. **The instrument refuses that combination by design**, and the refusal carries its own
+argument: the hierarchy IS the massive species', so there is no massless hierarchy to run.
+
+⌗ *Its condition is located as the one belonging to THAT guard — the nearest above its message of the
+two sites that share that condition — because taking the first match would report the fluid repair's
+line and name the wrong guard. The many-to-one-label trap, in a line number.* And the refusal is not
+an accident of one switch: the same instrument also refuses the hierarchy **together with** the fluid
+repair, on the ground that two models of one sector cannot both carry it. **So the sector has one
+slot and the zero node has to take whichever runs there.**
+
+⇒ **The runnable substitute is `r7918`'s `Ⓙ` control:** today's instrument at the zero node's own
+switches, against the banked zero node. *That measures the instrument change where the order wanted
+it measured, without asking for a run the instrument will not perform.*
+
+## What is not claimed
+
+- **No number about either bank's physics.** This revision reads provenance and nothing else; every
+  measurement on the new bank is `r7918`'s.
+- ⚠ **No claim that any of the three instruments is the right one.** What is established is which
+  wrote what.
+- **No limit.** `r7888`'s `193.545` meV is untouched — and it is read on the composite, which is the
+  point.

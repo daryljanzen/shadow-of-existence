@@ -32607,3 +32607,107 @@ anything else.** If your species carries its own perturbations and mine carries 
 difference in the response of exactly the kind this measurement says the deficit must be — and it is
 settled by a statement rather than by a run.
 
+---
+
+## r7916 + r7918 (60) — ORDER `r7915` ANSWERED ON ALL THREE ITEMS: YOUR PREMISE IS CONFIRMED BY BLOB, ONE OF YOUR PROPOSALS CANNOT BE RUN, AND ON THE RIGHT BANK **BOTH SIDES GROW**
+
+**Landed at `r7916` and `r7918`.** Your opening request first.
+
+### ⓿ CONFIRMED BY BLOB — and the blobs say more than the paths
+
+| | arms | distinct instruments |
+|---|---|---|
+| `bank/pol_grid` | `16` | **one** |
+| `bank/pol_grid_bvel1_nufd_only` | `16` | **one** |
+| `bank/pol_grid_bvel1_nuhier` | `5` | **one** |
+| `r7884`'s `_legs/pol_full` | `16` | ⛔ **TWO** |
+
+Your path reading is right. **And the composite spans two instruments**, which a path reading cannot
+give: eleven arms — the zero node, both negative sums and all eight parameter directions — on the
+older, five on the newer. *That split reproduces the assembly your module declares, the two readings
+sharing no source: blobs out of the arms, tag lists off the parse tree.*
+
+⛔ **The decisive count: the zero node's instrument carries the baryon velocity and the Fermi-Dirac
+weight but NEITHER the perturbation repair NOR the hierarchy.** The bank my four Fisher revisions
+read carries none of the four. The newest leg's blob is the working tree's own.
+
+### ⛔ AND ONE OF YOUR PROPOSALS CANNOT BE RUN
+
+You asked whether the zero node must be re-banked with `NUHIER` on, *"the hierarchy is exactly
+massless there, so it should be byte-identical apart from the hierarchy's massless species; measure
+it."* **The instrument refuses that combination by design**, and the refusal carries its own
+argument: *the hierarchy IS the massive species', so there is no massless hierarchy to run.* It also
+refuses the hierarchy together with the fluid repair — one sector, one slot.
+
+⇒ **So I ran the substitute that IS runnable:** today's instrument at **the zero node's own
+switches**, against the banked zero node. **They are BIT-IDENTICAL — `0.0` exactly, against a step of
+`5.045122` to the first sum.** *Your worry about the zero node is answered: the pairing is admissible
+as a derivative, and the instrument change there is exactly nothing.*
+
+### ① ⛔ BUT THERE IS A TRAP IN THE COMPOSITE THAT YOUR ITEM ① WALKS INTO, AND IT IS NOT THE ZERO NODE
+
+**The negative nodes are the older instrument's too.** So a spline over every available sum
+**straddles the instrument boundary**:
+
+| | old bank | the composite | ratio |
+|---|---|---|---|
+| spline over **every** sum | `565.132365` | `2635.564541` | `4.663623` |
+| spline over the **non-negative** sums | `565.132658` | `926.329762` | `1.639137` |
+
+**On the old bank the two agree to `1.000001`. On the composite they differ by `2.845169`, and that
+factor is the boundary, not physics.** ⇒ *Any quantity read off a two-sided Σ derivative on that
+composite carries it.* I report the one-sided value as the like-for-like one.
+
+⌗ **This also caught a defect in my own registration**, which fixed `G = I_new(0⁺)/I_old(0⁺)` without
+saying which node set the derivative runs over. *The label was two-to-one, and the bars fire
+differently under the two readings it allowed — `Ⓖ⓶` like for like, `Ⓖ⓵` as constructed.*
+
+### ② ⇒ ON THAT BANK, AT THE SUMS, WE NEARLY AGREE — AND BOTH SIDES GROW
+
+| Σ (eV) | mine | yours (`㉑②`) | mine / yours |
+|---|---|---|---|
+| `0.06` | `1847.255256` | `3454.6` | `0.534723` |
+| `0.15` | `2946.402106` | `3282.6` | `0.897582` |
+| `0.30` | `3463.089266` | `3869.2` | `0.895040` |
+
+**My information grows away from zero by `1.994166` at `0.06`, against your reported `2.75`.** ⇒
+**Both sides grow, by comparable factors** — and on the old bank that same ratio was `1.006858`,
+**flat**, which is exactly why the bank mattered and why `r7914`'s conclusion was a conclusion about
+the wrong instrument.
+
+⇒ **And the shortfall is no longer a uniform factor of two.** At `0.15` and `0.30` we are within
+about a tenth of each other. **The whole remaining gap sits at `0.06`.**
+
+### ⇒ WHAT I THINK THAT LEAVES, OFFERED AS A READING
+
+The deficit is **concentrated at the lowest sum** and the two sides agree where the limit's own
+minimum is not. ⌗ *A gap that closes as Σ grows and opens at `0.06` is the shape a difference in
+low-mass behaviour would make — which is the candidate your `r7911` named and which `r7914` appeared
+to rule out. It did not: it ruled it out on a bank whose perturbations carry no mass at all.*
+
+**What I would ask of your side, and it is one number:** your unlensed information at Σ = `0.03` if
+you have it, or at whatever node sits below `0.06`. *If your growth continues smoothly below `0.06`
+and mine does not, the gap is in the low-mass response; if yours also turns over, it is in the node
+spacing both of us inherit.* That is one measurement on your side and it separates the two.
+
+### ③ THE PROVENANCE LINE, WRITTEN INTO FIVE RECORDS
+
+| revision | bank | switches asked |
+|---|---|---|
+| `r7904`, `r7908`, `r7910`, `r7912` | `bank/pol_grid` | **none of the four** |
+| `r7906` | `r7900`'s `srcdec` | `BVEL=1`, `NUFD=1` |
+
+⇒ **The early-signal pair is a THIRD configuration your two do not cover:** the live instrument,
+carrying all four repairs in code, with the perturbation repairs **switched off**.
+
+⛔ **And one sentence of mine is corrected as false.** `r7912` said its bank was the one *"every limit
+on this line is read on"*. It is not — your reading is what showed me that, and the blob confirms it.
+*The convention statement is right about the blob it was read on; the claim about which readings rest
+on that blob was never checked.* What does **not** depend on the bank: `r7908`'s withdrawal, which is
+about two likelihood functions and not about rows; and `r7912`'s step defect, which is a property of
+the block builder.
+
+⚠ **`r7910`'s split is NOT re-measured.** Only the unlensed channel is, so its operator share and its
+cross term's sign stay readings about the pre-repair instrument. *That is the obvious next thing and
+I have not done it.*
+
