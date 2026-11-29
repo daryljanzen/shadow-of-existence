@@ -1066,6 +1066,11 @@
     "since": "0bc2db2a581c2f43e569dbc077cd0f6e7d07f65b",
     "unmeasured": true
    },
+   "receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46206249055",
+    "since": "4ed316567c479d2624045b30cddb9ced20e2f885",
+    "unmeasured": true
+   },
    "receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46188494712",
     "since": "0bc2db2a581c2f43e569dbc077cd0f6e7d07f65b",
