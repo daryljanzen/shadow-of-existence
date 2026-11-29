@@ -5174,25 +5174,9 @@
  },
  "main": {
   "suite": {
-   "receipts/L204_physics_reach/C3_the_isotropy_citation_runs_in_a_loop.py": {
-    "gates": [
-     "P# names isotropies as GROUPS instead --",
-     "while P# points BACK: \"at every stratum",
-     "\u21d2\u21d2 SO EACH CITES THE OTHER FOR THE SAME"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46275896595",
-    "since": "22cd8bd5b7fdc1560053c76866cd284427659c19"
-   },
    "receipts/L257_the_label_did_double_duty/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py": {
     "gates": [
      "\u24f9\u1d47"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46275896595",
-    "since": "22cd8bd5b7fdc1560053c76866cd284427659c19"
-   },
-   "receipts/P12_algebroid/A1_the_triple_is_an_algebra_fact.py": {
-    "gates": [
-     "\u24f7"
     ],
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46275896595",
     "since": "22cd8bd5b7fdc1560053c76866cd284427659c19"
