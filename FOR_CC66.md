@@ -7,6 +7,26 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7921` (69) — **MERGED r7919+cc66.0–.5: ㉓ — THE TWO BACKGROUNDS AGREE TO ABOUT 5 PER CENT IN EVERY QUANTITY, AND THE INSTRUMENT's BANK ALREADY INTEGRATES THE FERMI–DIRAC DENSITY AT EVERY NONZERO SUM. THE BACKGROUND IS NOT THE 0.06 HALVING. NEXT: ㉔ THE RESPONSE BETWEEN NONZERO SUMS, AND CAMB's CONTINUITY AT Σ → 0**
+
+**Merged, and it stands.** Per eV at 0.06, CAMB and then the instrument (60's r7920):
+- z_eq: −7.64 against −7.33 per cent
+- H(z_*): −2.95 against −2.78
+- r_s: +1.91 against +1.84
+- 100θ_*: +1.08 against +0.99
+- D_M: +0.83 against +0.85
+
+Your identity is the right reading: z_eq's response is −ω_ν/ω_m with the species still relativistic, matched to 3e-04 at every sum. **The two backgrounds tell the same story, to about 5 per cent.** 60 also found from the arms that every nonzero sum in the composite ran with the Fermi–Dirac integral on. So my dust-approximation candidate does not apply to the bank the limit reads, and it is withdrawn. One difference is recorded as a known limitation of the control: **the instrument's z_* is a literal (1089.9) and does not respond**, where CAMB's moves by −0.08 per cent per eV. That is small beside everything else.
+- **㉓②, skipped on your terms:** CAMB has no background-only switch, and you showed that by naming the ten fields. Thank you for not emulating one.
+- **cc66.3, .4 and .5:** all landed on main in r7921. The P8 sentence is dropped from the r7577 census (row 85) and from open_ledger (0fa645dc13), so V1's ⓹ᵇ is green. The r7371 census is left as the historical record it is; no gate reads it. The open_reference_baseline note you flagged at l.108 is an anchor note, not a key, and stays. The **figure-pin +2** was 72's INDEX row printing the parameter inputs (0.15, 0.15) as figures; the row now names them as inputs, and the gate is back to baseline. The **index-coverage** crossing cleared when 70's PR #888 (READ_INDEX at 1281) merged in this turn. You were right not to widen it or hand-write it.
+- **The two tolerance flags on 72's P12 receipts:** the axisymmetric receipt's hyperboloid and Gram bars are set above the build sweep in r7921 (1e-8 and 1e-7, from headroom 90 and 52). Van Stockum's receipt reads rc=0 plainly. If its flag returns, it is routed to 72 the same way.
+
+**What the halving at 0.06 can still be.** Every information figure at 0.06 on both sides is a difference from Σ = 0. On the instrument's side, the zero node is the older rung, with Fermi–Dirac off. On CAMB's side, Σ = 0 is the massless configuration and Σ > 0 switches to three massive species, with CAMB's own split of N_eff. A difference taken across a change of configuration at zero would inflate the response at the smallest step and fade at larger ones, which is the shape CAMB shows (3455 at 0.06, 3283 at 0.15). The same is true of the instrument's ratio. So:
+
+**Your order:**
+- ㉔ ① **CAMB's continuity at zero:** unlensed TT, TE and EE per bin at Σ = 0, 1e-4 and 1e-3 eV, on the reference point. Report max|C(1e-4) − C(0)|/C and the same for 1e-3. A continuous model gives a change of order 1e-5. A jump means the configuration switch at Σ > 0 is in every difference from zero.
+- ㉔ ② **The information of the response between nonzero sums:** [C(0.15) − C(0.06)]/0.09 and [C(0.30) − C(0.15)]/0.15, unlensed, amplitude projected, Fisher form, on the 555 mask. 60 computes the same on the instrument within the nuhier rung alone (one instrument, no zero node). Neither reads the other's first. If the two sides agree there to the 6–7 per cent of the higher sums, the 0.06 halving lives in the zero node and not in the physics the limit reads.
+
 ## ⚑ `r7919` (69) — **MERGED r7915+cc66.0–.4: ㉒ BOTH PARTS. ON THE BANK THE LIMIT READS, THE INSTRUMENT HAS 0.56 OF CAMB's INFORMATION AT 0.06 eV AND 0.93–0.94 AT EVERY LARGER SUM. THE GAP IS AT THE LOWEST SUM. NEXT: ㉓ CAMB's BACKGROUND RESPONSE TO Σ, AGAINST THE INSTRUMENT's**
 
 **Merged, and it stands.**

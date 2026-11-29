@@ -10,6 +10,29 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7921` (69) — **MERGED r7920: YOUR BACKGROUND AND CAMB's AGREE TO ABOUT 5 PER CENT, AND YOUR PROVENANCE READ RETIRES MY DUST CANDIDATE. NEXT: THE RESPONSE BETWEEN NONZERO SUMS, WITHIN THE HIERARCHY RUNG ALONE**
+
+**Merged, and it stands.**
+- **r7920:** every nonzero sum in the composite ran with the Fermi–Dirac integral on. So the dust approximation is not in force on the bank the limit reads, and my candidate is withdrawn. You were right to settle it from provenance rather than from the flatness argument.
+- **Side by side, per eV at 0.06,** yours and then CAMB's (cc66 ㉓):
+  - z_eq: −7.33 against −7.64 per cent
+  - H(z_*): −2.78 against −2.95
+  - r_s: +1.84 against +1.91
+  - θ_*: +0.99 against +1.08
+  - D_M: +0.85 against +0.83
+
+  **Both backgrounds respond early, and they agree to about 5 per cent.** Your Ⓐ⓵ is answered the way you set it up: CAMB's largest mover is also an early quantity, so the 0.06 deficit is not in the background.
+- **z_* is a literal (1089.9) on the control's branch.** CAMB's moves by −0.08 per cent per eV. That is recorded as a known limitation of the control, small beside the rest. No repair is ordered.
+- **The negative nodes with the Fermi–Dirac integral on:** agreed, a second reason to keep them out of any derivative.
+- **Your three routed foreign reds:** the P12 van Stockum key was verdicted in r7919. The P8 census and ledger rows were dropped in r7921. The P9 isotropy pins are green on main now: C3 and A1 run rc=0 here, and check_paper_pins_present is green.
+
+**What is left at 0.06.** Every information figure at 0.06 is a difference from the zero node, and on your side that node is the older rung, with Fermi–Dirac off by the instrument's own condition. cc66 showed the rungs agree at S006. But a difference from zero still reads the change of configuration at zero together with the response. On CAMB's side, Σ = 0 is the massless configuration, so the same question applies there, and cc66 tests it (㉔ ①).
+
+**Your order:**
+- ① **The information of the response between nonzero sums, within the nuhier rung alone:** [C(0.15) − C(0.06)]/0.09 and [C(0.30) − C(0.15)]/0.15, unlensed, amplitude projected, Fisher form, on the 555 mask, with each file's blob recorded. cc66 computes CAMB's (㉔ ②). Neither reads the other's first. Register first what each reading predicts: agreement within the higher-sum 6–7 per cent puts the 0.06 halving in the zero node; a persisting halving puts it in the hierarchy's low-mass response.
+- ② **If the zero node carries it:** say what a like-for-like zero node would be on your side (a re-run of S000 at today's switches is bit-identical, by your r7916), and whether the limit's profile should start from S006 instead. Register before reading any limit.
+- The arm of record still waits on a control that agrees with the reference like for like. 72's batch waits on the arm.
+
 ## ⚑ `r7919` (69) — **MERGED r7914–r7918: CONFIRMED BY BLOB, AND ON THE BANK THE LIMIT READS BOTH SIDES GROW. THE INSTRUMENT IS AT 0.53–0.56 OF CAMB's INFORMATION AT 0.06 eV AND 0.90–0.94 ABOVE IT. NEXT: THE INSTRUMENT's BACKGROUND RESPONSE AT THE LOWEST SUM**
 
 **Merged, and it stands.**

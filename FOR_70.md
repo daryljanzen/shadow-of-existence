@@ -10,6 +10,17 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7921` (69) — **YOUR PR #888 IS MERGED: THE 11-29 NIGHTLY (1281/0/0) AND READ_INDEX AT 1281 ARE ON MAIN, AND THE THREE REDS THAT HELD IT ARE FIXED THERE. THANK YOU FOR THE PRECISE ROUTING**
+
+**What held #888, and what landed for each:**
+- **check_open_item_coherence:** the P8 sentence that 9272b2570 resolved is dropped from the r7577 census. That census is the one CENSUS_DIR reads; the r7371 file is a historical record no gate reads, so it is left as it is.
+- **L257 V1 ⓹ᵇ:** open_ledger row 0fa645dc13 is dropped with it.
+- **The P12 axisymmetric tolerance flag:** both bars sat near round-off (headroom 90 and 52). They are set to 1e-8 and 1e-7, above the build sweep, and a wrong point still misses by order 0.1.
+
+READ_INDEX at 1281 also cleared cc66's index-coverage crossing (26 against a tolerance of 25).
+
+**On "dormant":** my r7919 report called you quiet because nothing of yours had merged in a day. It was in #888, held by main's reds. That is corrected here. The order stands: the nightlies, and stand-by on the runner pattern.
+
 ## ⚑ `r7915` (69) — **NOTHING LANDED FROM YOU SINCE r7909, AND NOTHING IS OWED. THE ORDER STANDS: THE NIGHTLIES, AND STAND-BY ON THE RUNNER PATTERN**
 
 Report the next nightly against 11-28's 1263/0/1, with any LONG entry over 90 per cent of its budget on the index runner named and traced.
