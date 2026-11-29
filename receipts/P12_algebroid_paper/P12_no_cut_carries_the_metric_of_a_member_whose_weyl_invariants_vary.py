@@ -20,7 +20,8 @@ R_ab = 3c g_ab, then K^2 - S K + mu = 0 with S = tr K and mu = 3(c - c'): the sh
   with the substrate's own Lambda) only the first cases occur: the Weyl tensor vanishes.  (Fialkow 1938 classified
   Einstein hypersurfaces of Riemannian space forms; this is the Lorentzian form of that algebra.)
 
-THE MEMBERS.  The Weyl square C_abcd C^abcd varies over each of: Schwarzschild--de Sitter (48 M^2/r^6); Kerr--de Sitter;
+THE MEMBERS.  The Weyl square C_abcd C^abcd varies over each of: Schwarzschild--de Sitter (48 M^2/r^6); Kerr--de Sitter
+(48 Re Psi2^2 with Psi2 = -M/(r - i a cos theta)^3);
 Bianchi I, generic and axisymmetric (8 sum E_i^2 with E_i = (2 + C_i cosh 3t - C_i^2)/sinh^2 3t, P9); Zipoy--Voorhees;
 van Stockum (3/(4 rho^3), for any harmonic Omega).  Nariai dS_2(a) x S^2(a), Lambda = 1/a^2, has constant invariants
 and is the product cut -X0^2 + X1^2 + X2^2 = a^2, X3^2 + X4^2 + X5^2 = a^2 of the de Sitter space of radius sqrt(2) a,
@@ -103,8 +104,10 @@ a = sp.Rational(3, 10); Xi = 1 + a**2
 Dr = (r**2 + a**2)*(1 - r**2) - 2*M*r; Dt = 1 + a**2*sp.cos(th)**2; p2 = r**2 + a**2*sp.cos(th)**2; s2 = sp.sin(th)**2
 gtt = -(Dr - Dt*a**2*s2)/(p2*Xi**2); gtp = a*s2*(Dr - Dt*(r**2 + a**2))/(p2*Xi**2)
 gpp = s2*(Dt*(r**2 + a**2)**2 - Dr*a**2*s2)/(p2*Xi**2)
-check("Kerr--de Sitter", sp.Matrix([[gtt, 0, 0, gtp], [0, p2/Dr, 0, 0], [0, 0, p2/Dt, 0], [gtp, 0, 0, gpp]]),
-      [t, r, th, ph], [{r: 0.5, th: 0.7}, {r: 0.7, th: 1.2}], 3)
+vk = check("Kerr--de Sitter", sp.Matrix([[gtt, 0, 0, gtp], [0, p2/Dr, 0, 0], [0, 0, p2/Dt, 0], [gtp, 0, 0, gpp]]),
+           [t, r, th, ph], [{r: 0.5, th: 0.7}, {r: 0.7, th: 1.2}], 3)
+for c2, (rr, tt) in zip(vk, ((0.5, 0.7), (0.7, 1.2))):          # type D: C^2 = 48 Re Psi2^2, Psi2 = -M/(r - i a cos)^3
+    assert abs(c2 - 48*((-0.1/(rr - 0.3j*np.cos(tt))**3)**2).real) < 1e-9*abs(c2)
 d = sp.Rational(17, 10); F = ((x - 1)/(x + 1))**d; E2 = ((x**2 - 1)/(x**2 - y**2))**(d**2)
 check("Zipoy--Voorhees (delta = 1.7)", sp.diag(-F, E2*(x**2 - y**2)/((x**2 - 1)*F), E2*(x**2 - y**2)/((1 - y**2)*F),
       (x**2 - 1)*(1 - y**2)/F), [t, x, y, ph], [{x: 1.5, y: 0.2}, {x: 2.5, y: 0.6}, {x: 4, y: -0.3}], 0)
