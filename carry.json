@@ -2903,20 +2903,6 @@
     ],
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be"
-   },
-   "receipts/P15_CR_cosmology/P15_the_early_isw_share_is_structured_across_the_band_and_the_sum_response_falls_with_it_by_a_factor_of_four.py": {
-    "gates": [
-     "\u24ba\u2462"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
-    "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be"
-   },
-   "receipts/P15_CR_cosmology/P15_the_instrument_is_not_locally_degenerate_along_the_sum_against_either_parameter_the_reference_holds.py": {
-    "gates": [
-     "\u24b8\u2461"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
-    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb"
    }
   },
   "tolerance": {
