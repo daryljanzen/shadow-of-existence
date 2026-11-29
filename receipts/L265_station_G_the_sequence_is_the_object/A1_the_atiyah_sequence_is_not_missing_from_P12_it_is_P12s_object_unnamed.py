@@ -338,7 +338,9 @@ def main():
     check('⓻ P12 identifies the STRUCTURE FUNCTION with the coset METRIC -- a different object from '
           'a curvature, and untouched here',
           'The structure function is the substrate\'s metric' in B['P12']
-          and 'identified with the coset metric of the symmetric space' in B['P12'])
+          # r7911 (69): P12's Theorem 2 rewrite (72's f2ebdbe29) states it as "\emph{The structure function is identified
+          #   with the coset metric}" -- the same identification, the sentence's head rather than its tail.
+          and 'The structure function is identified with the coset metric' in B['P12'])
     # ⌗ and this one too (r3970).  The load-bearing half is the FIRST clause -- the corpus calls
     #   nothing the curvature of a connection, which is what keeps PART 6's "not a re-find" claim
     #   true -- and it still holds at zero.  `splitting` and `horizontal` arrived in P12 with the

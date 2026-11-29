@@ -230,7 +230,9 @@ def main():
           and sorted(_st_where) == ['canonical_time.tex', 'matter_sector_paper.tex']
           and 'what the field equations trade for the stress tensor' in body(
               os.path.join(ROOT, 'corpus', 'canonical_time.tex'))
-          and not re.search(r'\\langle\s*(?:\\hat\s*\{?\s*)?T(?![A-Za-z])', _prose_nobib)
+          # r7911 (69): P12's Kerr-de Sitter cut writes the pairing of two isometry generators, $\langle T,J_{23}\rangle$ (72's
+          #   4154d0c39) -- an inner product on so(5,1), not a stress tensor.  A comma after T is that pairing, so it is excluded.
+          and not re.search(r'\\langle\s*(?:\\hat\s*\{?\s*)?T(?![A-Za-z,])', _prose_nobib)
           and not re.search(r'point-splitting', _prose_nobib, re.I)
           and all('Bunch--Davies' in _s for _s in _hadamard_sents))
     check('⛭ AND "trans-Planckian" is in print -- at ZERO when this receipt was written, supplied at '
