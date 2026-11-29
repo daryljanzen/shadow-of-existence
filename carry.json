@@ -2351,6 +2351,11 @@
     "since": "f50fda453f2d26e94c0e7d77e4be51c76eae1c6f",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_sum_information_is_in_the_unlensed_response_and_the_operator_carries_almost_none_of_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46224341473",
+    "since": "a3e5eef8c0f44d37b14d84ce7278bbc8e3ba3a09",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_symmetric_comparison_was_never_runnable_and_the_quarter_was_two_fifths.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46184952113",
     "since": "f50fda453f2d26e94c0e7d77e4be51c76eae1c6f",
