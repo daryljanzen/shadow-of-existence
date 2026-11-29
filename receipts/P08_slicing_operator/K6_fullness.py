@@ -21,7 +21,7 @@ print("   "+"-"*96)
 for lab,iso,di,geo,dg in rows:
     print(f"   {lab:26s} {iso:22s} {di:>4d}   {geo:30s} {dg:>4d}   {'YES' if di==dg else 'NO'}")
 print("""
-  *** AT EVERY STRATUM P12 NAMES, THE CUT'S ISOTROPY IS THE GEOMETRY'S ISOMETRY GROUP -- the SAME
+  *** AT EACH OF THESE STRATA, THE CUT'S ISOTROPY IS THE GEOMETRY'S ISOMETRY GROUP -- the SAME
       GROUP, not merely the same dimension.  P12 writes the generic one as 'Schwarzschild-de Sitter
       R_t x SO(3)', which IS that geometry's isometry group. ***
   So within one alpha there is nothing left over: no isometry of a geometry in the range fails to
