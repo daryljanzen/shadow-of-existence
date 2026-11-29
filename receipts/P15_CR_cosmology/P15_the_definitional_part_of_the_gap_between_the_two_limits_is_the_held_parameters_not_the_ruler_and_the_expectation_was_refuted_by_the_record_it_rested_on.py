@@ -325,13 +325,21 @@ check('Ⓔ① every figure this revision states in its RESULT is pinned here aga
 # ---------------------------------------------------------------------------------------------- Ⓝ
 print('\nⓃ  WHAT THIS DOES NOT CLAIM')
 
-_tail = RRAW.split('\n## ')[-1]
-_bul = [l for l in _tail.splitlines() if l.startswith('- ')]
-check('Ⓝ① and the RESULT closes on a disclaimer section rather than on its result, with five or more '
+#: ⛔ A LOCATOR BY POSITION IS A LABEL, and this one went TWO-TO-ONE: `r7918` appended a
+#:   bank-provenance section to five of this line's RESULTs, and every arm that took "the last
+#:   section" as the disclaimers then counted a section with no bullets.  Two such arms went RED at
+#:   CI on that push, and this is the same site.
+#: ⌗ The repair keeps the original motive -- no heading text and no word of the prose is quoted, so a
+#:   REWORDING still cannot break it -- by identifying the disclaimer section as THE SECTION THAT
+#:   DISCLAIMS: the one carrying the most bullets.  Position and wording both drop out, and a RESULT
+#:   with no such section fails rather than passing on an empty tail.
+_bul = max((([l for l in _t.splitlines() if l.startswith('- ')])
+         for _t in RRAW.split('\n## ')), key=len)
+check('Ⓝ① and the RESULT DISCLAIMS at length rather than closing on its result -- the section that disclaims, located by what it carries rather than by being last, with five or more '
       'bullets — among them that the reference\'s treatment is not claimed to be the RIGHT one, which '
       'matters because this revision measures what adopting it does and not whether to adopt it',
       len(_bul) >= 5,
-      '%d disclaimer bullet(s)' % len(_bul))
+      '%d disclaimer bullet(s) in the section that disclaims' % len(_bul))
 
 print('      ⛔ Holding the two parameters is not claimed to be the right treatment. It is the')
 print('         reference\'s, and what is measured is what adopting it does to this limit.')

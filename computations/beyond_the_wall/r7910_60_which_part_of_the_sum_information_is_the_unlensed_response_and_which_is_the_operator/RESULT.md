@@ -134,3 +134,17 @@ own response concentrated.*
   measured here says it stays small elsewhere on the profile.
 - **The three information terms are not a partition** and no share of the total is reported for
   either channel, because a share that excludes the cross term is not a share of anything.
+
+---
+
+## ⛭ WHICH BANK THIS WAS READ ON — added at `r7918`, on order `r7915` ③
+
+**The split was read on `bank/pol_grid`, blob `291f4477c37e`, which carries none of the four
+repairs.**
+⇒ **What depends on that: the whole split.** `T = 0.06356560`, the negative cross term, and both
+channel widths are that instrument's, and `r7918` has re-measured only the UNLENSED channel on the
+bank the limit reads — finding it `1.639137` times larger like for like. **The operator's share and
+the cross term's sign have NOT been re-measured there**, so `Ⓛ⓶ + Ⓨ⓵` is a verdict about the
+pre-repair instrument and is not carried over.
+⌗ *What does not depend on the bank: the derivative-functional account of the `Ⓒ⓵` residual, which is
+a property of a cubic spline's end derivative and holds for any rows it runs through.*

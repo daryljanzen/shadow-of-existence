@@ -111,3 +111,21 @@ neutrino switch: a reading that trusted the config would have had nothing to rea
   measured the closure failure the massless perturbations carry and put it at a fifth to an eighth of
   this instrument's own sum response; that is a size, not an attribution, and the attribution is not
   made here.*
+
+---
+
+## ⛭ WHICH BANK THIS WAS READ ON — added at `r7918`, on order `r7915` ③
+
+⛔ **AND ONE SENTENCE ABOVE IS WRONG, which `r7916` established by blob.** This record says the bank
+it describes is the one "every limit on this line is read on". **It is not.** `r7888`'s limit reads
+`r7884`'s composite, and the four revisions `r7904`, `r7908`, `r7910` and `r7912` read
+`bank/pol_grid` — a bank that appears in that composite nowhere. *The convention statement is correct
+about the blob it was read on; the claim about which readings rest on that blob was not checked and
+was false.*
+⇒ **What depends on the bank:** the convention and the absent repairs are properties of blob
+`291f4477c37e`. The composite spans **two** instruments, `0421f6877f93` and `661b45d3ec4e`, and their
+conventions have not been read here — *so "the instrument holds the total" is established for one
+blob and not for the three.*
+⌗ *What does NOT depend on the bank: the step defect. It is a property of the BLOCK BUILDER — a third
+division by the step when it forms its columns — so it holds for any rows the builder is handed, and
+the restatement of the four widths stands on every bank.*

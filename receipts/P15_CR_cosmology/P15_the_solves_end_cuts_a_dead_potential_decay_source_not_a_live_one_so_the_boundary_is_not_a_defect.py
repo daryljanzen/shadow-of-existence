@@ -138,17 +138,25 @@ check('Ⓒ① the registration fixed three outcomes and three only, and the one 
       len(_gl) >= 3 and D['outcome'] in ('Ⓨ⓵', 'Ⓨ⓶', 'Ⓨ⓷'),
       '%d registered outcome glyph(s); reported %s' % (len(_gl), D['outcome']))
 
-_nc = RRAW.split('\n## ')[-1]
-_bul = [l for l in _nc.splitlines() if l.startswith('- ')]
+#: ⛔ A LOCATOR BY POSITION IS A LABEL, and this one went TWO-TO-ONE: `r7918` appended a
+#:   bank-provenance section to five of this line's RESULTs, and every arm that took "the last
+#:   section" as the disclaimers then counted a section with no bullets.  Two such arms went RED at
+#:   CI on that push, and this is the same site.
+#: ⌗ The repair keeps the original motive -- no heading text and no word of the prose is quoted, so a
+#:   REWORDING still cannot break it -- by identifying the disclaimer section as THE SECTION THAT
+#:   DISCLAIMS: the one carrying the most bullets.  Position and wording both drop out, and a RESULT
+#:   with no such section fails rather than passing on an empty tail.
+_bul = max((([l for l in _t.splitlines() if l.startswith('- ')])
+         for _t in RRAW.split('\n## ')), key=len)
 #: ⛭ the grounds narrative belongs in the RESULT and in this docstring, and a gate SEARCHING the
 #:   RESULT for a predecessor's name would be a pin on its wording with no tooth in it — the arm
 #:   above already establishes that the fired outcome was one of the registered three. What is worth
 #:   gating is structural: that the RESULT closes on what it declines rather than on what it found.
-check('Ⓒ② and the RESULT closes on a disclaimer section rather than on its result, among them that '
+check('Ⓒ② and the RESULT DISCLAIMS at length rather than closing on its result -- the section that disclaims, located by what it carries rather than by being last, among them that '
       'this is NOT the eta-profile of the band — the reading the measurement most obviously invites '
       'and the one the registration ruled out before the run',
       len(_bul) >= 4,
-      '%d disclaimer bullet(s) in the closing section' % len(_bul))
+      '%d disclaimer bullet(s) in the section that disclaims' % len(_bul))
 
 # ---------------------------------------------------------------------------------------------- Ⓔ
 print('\nⒺ  THE FIGURES, EACH READ INSIDE ITS OWN COMPARISON')

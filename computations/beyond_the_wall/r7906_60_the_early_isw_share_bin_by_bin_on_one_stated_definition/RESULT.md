@@ -92,3 +92,18 @@ bin is fully covered by the banked grid, which starts at `ℓ = 100`, the first 
   against the self pair's `8.5`. One label, two objects, and only the difference is measured.
 - **No mechanism and no limit.** A share is not a mechanism; `r7888`'s `193.545` meV is untouched.
 - **Nothing about the late ISW**, which `69` closed as a fork at `r7903`.
+
+---
+
+## ⛭ WHICH BANK THIS WAS READ ON — added at `r7918`, on order `r7915` ③
+
+**This reading was NOT on `bank/pol_grid`.** It reads `r7900`'s own banked decompositions, whose arms
+name instrument blob `661b45d3ec4e` — the live instrument, which carries all four repairs in code —
+and whose generator asks for `BVEL=1` and `NUFD=1` and **for neither of the two neutrino
+perturbation repairs**.
+⇒ **So this is a THIRD configuration**, distinct both from the bank with no repairs at all and from
+the composite the limit reads: *the repaired instrument with the baryons clustering, the Fermi-Dirac
+weight on, and the massive species' own perturbations switched off.*
+⌗ *Every share and every response column above is that configuration's. The twelve-bin comparison
+against the reference is unaffected by this, being a comparison of two pipelines rather than of two
+banks — but a like-for-like reading needs the other side's configuration stated too.*

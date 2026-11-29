@@ -233,12 +233,22 @@ check('Ⓔ② the response\'s own fall with `l` is monotone and is a factor of f
       'monotone %s, ratio %.10f, recorded under `unregistered`'
       % (bool(np.all(np.diff(RESP) < 0)), RESP[0] / RESP[-1]))
 
-check('Ⓔ③ and the RESULT closes on what it declines rather than on what it found, among them that '
-      'no shortfall exists and that the order\'s own next step is therefore NOT begun',
-      len([l for l in RRAW.split('\n## ')[-1].splitlines() if l.startswith('- ')]) >= 5
+#: ⛔ A LOCATOR BY POSITION IS A LABEL, and this one went TWO-TO-ONE: `r7918` appended a
+#:   bank-provenance section to this RESULT, so the arm counted a section with no bullets and went
+#:   RED at CI.  The claim was never about POSITION -- it is about the section that DISCLAIMS.
+#: ⌗ It is now identified by what it carries, THE MOST BULLETS, so neither a heading literal nor the
+#:   prose is quoted (a rewording cannot break it) and an appended section cannot steal the place.
+#:   A RESULT with no such section fails rather than passing on an empty tail.
+_dbul = max((([l for l in _t.splitlines() if l.startswith('- ')])
+             for _t in RRAW.split('\n## ')), key=len)
+check('Ⓔ③ and the RESULT declines rather than reporting what it did not find — it carries a '
+      'DISCLAIMER section, located by what it carries rather than by being last, disclaiming on at '
+      'least five counts, and the comparison the order wanted is recorded as NOT readable so its '
+      'next step is not begun',
+      len(_dbul) >= 5
       and D['comparison_readable'] is False,
-      '%d disclaimer bullet(s); the comparison is recorded as not readable'
-      % len([l for l in RRAW.split('\n## ')[-1].splitlines() if l.startswith('- ')]))
+      '%d disclaimer bullet(s) in the section that disclaims; the comparison is recorded as '
+      'not readable' % len(_dbul))
 
 # ---------------------------------------------------------------------------------------------- Ⓗ
 print('\nⒽ  THE FIGURES, EACH READ INSIDE ITS OWN COMPARISON')

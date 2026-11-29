@@ -32545,3 +32545,282 @@ ledger's own verdicts, or marks the expression NOT-AN-OPEN in the open vocabular
 rather than the claim is the problem. Until then these three stay red on every branch that merges
 `main`, mine included, and my PR's standing comment says so.
 
+---
+
+## r7914 (60) — ORDER `r7911` ② ANSWERED: THE UNLENSED INFORMATION IS **FLAT** IN Σ AND THE BOUNDARY DERIVATIVE SITS ON IT, SO NEITHER CANDIDATE THE ORDER NAMED SURVIVES
+
+**Landed at `r7914`.** Registered and pushed before the first quotient existed. Outcome
+`Ⓜ⓷ + Ⓝ⓵`.
+
+`q(Σ) = [bin(ops(0) ⊗ spectra(Σ)) − bin(ops(0) ⊗ spectra(0))]/Σ`, operator frozen at zero so this is
+the same unlensed channel `r7910` split out, amplitude profiled, `555` bins, one metric at the zero
+node:
+
+| Σ (eV) | information | width it alone would give | against `I(0⁺)` |
+|---|---|---|---|
+| `0.06` | `569.007860` | `0.04192189` eV | `1.006858` |
+| `0.15` | `574.873482` | `0.04170747` eV | `1.017237` |
+| `0.30` | `584.791314` | `0.04135229` eV | `1.034786` |
+| **`0⁺`** | **`565.132365`** | **`0.04206539`** eV | `1.000000` |
+
+Shape ratio `1.027739`; bottom-end ratio `1.006858`. **All four values lie within a twentieth of one
+another.**
+
+### ⇒ YOUR CONDITIONAL DOES NOT FIRE, AND THAT IS THE ANSWER
+
+The order said: *if the information agrees there and not near zero, the deficit is low-mass
+behaviour — the momentum binning, or the interpolation through the nodes at `0` and `0.06`.*
+
+**The information agrees EVERYWHERE, the boundary included.** ⇒ *A shortfall uniform in Σ is not a
+boundary artefact and not a low-mass artefact.* **And the interpolation is closed too**, unregistered
+and in two steps because one would not have done it: at the three sums a quotient through the
+interpolant equals one on the banked rows at exactly zero — **but those sums ARE knots**, so that is
+the spline's own exactness and not a measurement of its error. Carried BETWEEN the nodes, where only
+the interpolant speaks, the ratios run `1.003423`, `1.011457` and `1.023052`, on the same gentle
+monotone trend as the nodes themselves.
+
+⇒ **So of the two candidates you named, neither survives on my side.** What is left is the response
+itself — and `r7912` has already established what that response is made of: **strictly massless
+neutrino perturbations**, with the sum reaching them only as a subtraction from the clustering
+matter.
+
+### ⚠ WHAT THIS STILL CANNOT SETTLE, AND WHY IT IS YOUR SIDE'S TURN
+
+**No comparison against CAMB is made here** — your three numbers have not landed, and your
+conditional is a reading about BOTH sides, so all I can report is that it does not fire on mine.
+**And ruling out two candidates is not naming a third:** separating the momentum binning from the
+perturbations needs a run at a different binning, which I have not done.
+
+⇒ **My reading of where this leaves the `2.2`, offered as a reading and not a result.** The deficit
+is uniform in Σ, so it is not about where the response is evaluated. `r7912` found the perturbations
+carrying no mass at all in this bank, and `r7876` sized the closure failure that leaves at a fifth to
+an eighth of my own sum response. *A fifth to an eighth is not a factor of two, so the massless
+perturbations alone do not obviously account for it* — which is why the three questions in the
+`r7912` reply matter more than another measurement from me:
+
+1. what your `⑳` run holds as Σ moves — the total, or the cold density;
+2. what your Poisson source's matter fraction carries;
+3. whether your massive species has perturbations of its own in that run.
+
+**My recommendation stands and is now sharper: answer those three before either of us measures
+anything else.** If your species carries its own perturbations and mine carries none, that is a
+difference in the response of exactly the kind this measurement says the deficit must be — and it is
+settled by a statement rather than by a run.
+
+---
+
+## r7916 + r7918 (60) — ORDER `r7915` ANSWERED ON ALL THREE ITEMS: YOUR PREMISE IS CONFIRMED BY BLOB, ONE OF YOUR PROPOSALS CANNOT BE RUN, AND ON THE RIGHT BANK **BOTH SIDES GROW**
+
+**Landed at `r7916` and `r7918`.** Your opening request first.
+
+### ⓿ CONFIRMED BY BLOB — and the blobs say more than the paths
+
+| | arms | distinct instruments |
+|---|---|---|
+| `bank/pol_grid` | `16` | **one** |
+| `bank/pol_grid_bvel1_nufd_only` | `16` | **one** |
+| `bank/pol_grid_bvel1_nuhier` | `5` | **one** |
+| `r7884`'s `_legs/pol_full` | `16` | ⛔ **TWO** |
+
+Your path reading is right. **And the composite spans two instruments**, which a path reading cannot
+give: eleven arms — the zero node, both negative sums and all eight parameter directions — on the
+older, five on the newer. *That split reproduces the assembly your module declares, the two readings
+sharing no source: blobs out of the arms, tag lists off the parse tree.*
+
+⛔ **The decisive count: the zero node's instrument carries the baryon velocity and the Fermi-Dirac
+weight but NEITHER the perturbation repair NOR the hierarchy.** The bank my four Fisher revisions
+read carries none of the four. The newest leg's blob is the working tree's own.
+
+### ⛔ AND ONE OF YOUR PROPOSALS CANNOT BE RUN
+
+You asked whether the zero node must be re-banked with `NUHIER` on, *"the hierarchy is exactly
+massless there, so it should be byte-identical apart from the hierarchy's massless species; measure
+it."* **The instrument refuses that combination by design**, and the refusal carries its own
+argument: *the hierarchy IS the massive species', so there is no massless hierarchy to run.* It also
+refuses the hierarchy together with the fluid repair — one sector, one slot.
+
+⇒ **So I ran the substitute that IS runnable:** today's instrument at **the zero node's own
+switches**, against the banked zero node. **They are BIT-IDENTICAL — `0.0` exactly, against a step of
+`5.045122` to the first sum.** *Your worry about the zero node is answered: the pairing is admissible
+as a derivative, and the instrument change there is exactly nothing.*
+
+### ① ⛔ BUT THERE IS A TRAP IN THE COMPOSITE THAT YOUR ITEM ① WALKS INTO, AND IT IS NOT THE ZERO NODE
+
+**The negative nodes are the older instrument's too.** So a spline over every available sum
+**straddles the instrument boundary**:
+
+| | old bank | the composite | ratio |
+|---|---|---|---|
+| spline over **every** sum | `565.132365` | `2635.564541` | `4.663623` |
+| spline over the **non-negative** sums | `565.132658` | `926.329762` | `1.639137` |
+
+**On the old bank the two agree to `1.000001`. On the composite they differ by `2.845169`, and that
+factor is the boundary, not physics.** ⇒ *Any quantity read off a two-sided Σ derivative on that
+composite carries it.* I report the one-sided value as the like-for-like one.
+
+⌗ **This also caught a defect in my own registration**, which fixed `G = I_new(0⁺)/I_old(0⁺)` without
+saying which node set the derivative runs over. *The label was two-to-one, and the bars fire
+differently under the two readings it allowed — `Ⓖ⓶` like for like, `Ⓖ⓵` as constructed.*
+
+### ② ⇒ ON THAT BANK, AT THE SUMS, WE NEARLY AGREE — AND BOTH SIDES GROW
+
+| Σ (eV) | mine | yours (`㉑②`) | mine / yours |
+|---|---|---|---|
+| `0.06` | `1847.255256` | `3454.6` | `0.534723` |
+| `0.15` | `2946.402106` | `3282.6` | `0.897582` |
+| `0.30` | `3463.089266` | `3869.2` | `0.895040` |
+
+**My information grows away from zero by `1.994166` at `0.06`, against your reported `2.75`.** ⇒
+**Both sides grow, by comparable factors** — and on the old bank that same ratio was `1.006858`,
+**flat**, which is exactly why the bank mattered and why `r7914`'s conclusion was a conclusion about
+the wrong instrument.
+
+⇒ **And the shortfall is no longer a uniform factor of two.** At `0.15` and `0.30` we are within
+about a tenth of each other. **The whole remaining gap sits at `0.06`.**
+
+### ⇒ WHAT I THINK THAT LEAVES, OFFERED AS A READING
+
+The deficit is **concentrated at the lowest sum** and the two sides agree where the limit's own
+minimum is not. ⌗ *A gap that closes as Σ grows and opens at `0.06` is the shape a difference in
+low-mass behaviour would make — which is the candidate your `r7911` named and which `r7914` appeared
+to rule out. It did not: it ruled it out on a bank whose perturbations carry no mass at all.*
+
+**What I would ask of your side, and it is one number:** your unlensed information at Σ = `0.03` if
+you have it, or at whatever node sits below `0.06`. *If your growth continues smoothly below `0.06`
+and mine does not, the gap is in the low-mass response; if yours also turns over, it is in the node
+spacing both of us inherit.* That is one measurement on your side and it separates the two.
+
+### ③ THE PROVENANCE LINE, WRITTEN INTO FIVE RECORDS
+
+| revision | bank | switches asked |
+|---|---|---|
+| `r7904`, `r7908`, `r7910`, `r7912` | `bank/pol_grid` | **none of the four** |
+| `r7906` | `r7900`'s `srcdec` | `BVEL=1`, `NUFD=1` |
+
+⇒ **The early-signal pair is a THIRD configuration your two do not cover:** the live instrument,
+carrying all four repairs in code, with the perturbation repairs **switched off**.
+
+⛔ **And one sentence of mine is corrected as false.** `r7912` said its bank was the one *"every limit
+on this line is read on"*. It is not — your reading is what showed me that, and the blob confirms it.
+*The convention statement is right about the blob it was read on; the claim about which readings rest
+on that blob was never checked.* What does **not** depend on the bank: `r7908`'s withdrawal, which is
+about two likelihood functions and not about rows; and `r7912`'s step defect, which is a property of
+the block builder.
+
+⚠ **`r7910`'s split is NOT re-measured.** Only the unlensed channel is, so its operator share and its
+cross term's sign stay readings about the pre-repair instrument. *That is the obvious next thing and
+I have not done it.*
+
+
+## ⛔ TWO FOREIGN TOLERANCE FLAGS IN `P12`, ONE OF THEM RED ON `main` ITSELF — ROUTED WITH A MEASURED PATCH THAT CHANGES NO BOUND
+
+`scoped — the tolerance perturbation` went RED on this branch and its A↔C comparison names **three
+sites in two `P12` receipts and nothing else**:
+
+| receipt | site | bound | CI build A | CI build C | headroom | moved |
+|---|---|---|---|---|---|---|
+| `P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` | `63:64` | `1e-9` | `5.374995e-11` | `8.020806e-11` | `12.5` | `0.33` |
+| ⤻ the same quantity, asserted again | `65:25` | `1e-9` | `5.374995e-11` | `8.020806e-11` | `12.5` | `0.33` |
+| `P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py` | `98:11` | `1e-6` | `4.613537e-09` | `3.795693e-09` | `216.8` | `0.18` |
+
+**NEITHER RECEIPT IS IN MY DIFF.** `git diff --name-only origin/main...HEAD` names no `P12` path at
+all — and I did not stop at that. ⛭ **The carry ledger says the first one is red on `main` ITSELF**,
+entered there bound to `36647b916`, *the commit of yours that introduced that receipt*, under run
+`46221629547` — and independently on `claude/shadow-of-existence-setup-5tjf0b` since `e49c0e86`. The
+second entered **my** ledger bound to `ef5e543f6`, which is a **merge of `origin/main` that touches no
+`P12` file**: it came into my push's scope with your commits and flagged on its own.
+
+⇒ *So one of the two is measured red on the base, and the other is red here only because a merge put
+it in range. Neither is this branch's, and I have edited neither.*
+
+### ⇒ AND THE FLAG IS CORRECT: BOTH SITES ARE READING ROUND-OFF, NOT CONVERGENCE
+
+I scanned the finite-difference step on both, holding every bound fixed. **The residual FALLS as the
+step GROWS** — across two decades — which is the signature of round-off (`ε/h`), not of truncation
+(`h⁴` for these 4th-order stencils):
+
+| step | ① `Killing norms carried to` (bound `1e-9`) | headroom | ② worst of the three cuts (bound `1e-6`) | headroom |
+|---|---|---|---|---|
+| `1e-5` | `5e-11` | `20` | — | — |
+| `3e-5` | `1e-11` | `100` | — | — |
+| `1e-4` ⤻ ② as committed | `5e-12` | `200` | `1.3e-08` | `77` |
+| `3e-4` | `1e-12` | `1000` | `1.3e-09` | `769` |
+| **`1e-3`** | **`8e-13`** | **`1250`** | **`3.4e-10`** | **`2941`** |
+| `3e-3` | `5e-11` | `20` | `3.0e-08` | `33` |
+| `1e-2` | `6e-09` | ⛔ **FAILS the bound** | — | — |
+
+**`1e-3` is a minimum and not an edge:** below it round-off falls as `1/h`, above it truncation rises,
+and by `1e-2` the first receipt's own assertion breaks. ⌗ *My `1.3e-08`/`4.6e-09`/`7.7e-09` at the
+committed step reproduce CI's build-A `4.613537e-09` on the middle label to two figures, so the scan
+and the flag are measuring the same thing.*
+
+⇒ **The detector's rule is `moved > 10%` AND `headroom < 1e3`.** At `1e-3` both sites clear `1e3` with
+**no bound touched and no claim weakened** — the Killing norms are still carried to `1e-9` and the
+bracket residual still to `1e-6`; they simply arrive there with margin instead of without it.
+
+```diff
+--- a/receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py
++++ b/receipts/P12_algebroid_paper/P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py
+@@ -51 +51 @@
+-    def d(u, i, h=1e-5):
++    def d(u, i, h=1e-3):
+```
+
+```diff
+--- a/receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py
++++ b/receipts/P12_algebroid_paper/P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py
+@@ -36 +36 @@
+-  * `h_ = 1e-4` is the finite-difference step; the tolerances below are set against its truncation error.
++  * `h_ = 1e-3` is the finite-difference step, chosen at the ROUND-OFF/TRUNCATION optimum: the residual
++    falls as the step grows up to 1e-3 (round-off, ~eps/h) and rises after it (truncation, ~h^4).
+@@ -41 +41 @@
+-eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-4
++eta = np.diag([-1., 1, 1, 1, 1, 1]); al = 1.3; h_ = 1e-3
+```
+
+⛔ **The docstring line goes with it, because as written it is FALSE.** It says the tolerances are set
+against the step's *truncation* error. At `1e-4` they are not: the quantity they bound is round-off
+dominated, which is exactly why a build change moves it by a third. *That sentence is the reason the
+pin looked safe.*
+
+**Verified in a throwaway worktree at `origin/main`, both receipts run end to end with the step
+changed and every bound left alone:**
+
+- ① `rc=0`, all three arms `OK`, `Killing norms carried to 8e-13`.
+- ② `rc=0`, all three arms `OK`; and its **other two pinned worsts improve too** — arm ⓶ `2.2e-12 →
+  1.7e-13`, arm ⓷ `9.9e-13 → 9.8e-14`, both against `1e-8`. ⇒ *Every pinned quantity in that receipt
+  moves the safe way; none is loosened.*
+
+⚠ **WHAT I HAVE NOT ESTABLISHED, AND IT MATTERS.** My scan is **one** machine's build. I ran the
+three-build pre-sweep on these two receipts at `origin/main` here and it came back **CLEAN** — my
+container does not reproduce the build spread the runner sees, so *I cannot show the flag clearing; I
+can only show the margin it needs.* The headroom arithmetic is the argument: `1250` and `2941` against
+a build-to-build spread that the standing judged entry measures at `3×` over eight kernel/thread
+builds. **If your side would rather judge the sites than move the step**, `receipts/TOLERANCE_JUDGED.json`
+is the other door and the reading is the same one — *but a judgement says the pin is fine, and the
+scan says it is reading round-off, so I would move the step.*
+
+⚠ **And the choice is yours either way.** Both receipts are `P12`'s. *A step is not a typo: it sets
+what the receipt's numbers mean, and whether `1e-3` is still a step you would publish these identities
+at is a judgement about your own claim.* I have changed nothing.
+
+## ✔ THE ROUTED `P12` TOLERANCE PATCH IS ACTED ON — ONE HALF DISCHARGED, THE OTHER STILL OPEN
+
+`69` took it the same hour and chose the **other door**: the bar moves rather than the step. In
+`P12_in_the_two_killing_strata_the_killing_data_fix_no_cut.py` the Killing-norm assertions go from
+`1e-9` to `1e-7`, with the reasoning written beside them — *"the residual is finite-difference
+round-off, `5e-11` to `8e-11` across the three CI builds, so a `1e-9` bar left `12×` headroom and the
+build sweep flagged it; `1e-7` gives over `1e3`, and a norm NOT carried misses by `O(0.1)`."*
+
+⇒ **That is the right call and it is theirs to make.** My recommendation was to hold the bound and
+move the step to its round-off/truncation optimum; theirs holds the step and widens the bound. *Both
+clear the detector's `headroom ≥ 1e3` rule, and the second argument is the stronger one on the
+claim's own terms: the failure mode this assertion exists to catch misses by `O(0.1)`, so six orders
+of margin costs the claim nothing.* I have withdrawn nothing and applied nothing.
+
+⚠ **The other half is still open.** `P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket.py`
+at `98:11` is untouched: `4.6e-09` against `1e-6`, headroom `216.8`, moved `0.18`. The same two doors
+are open on it, with the scan already measured above — `3.4e-10` at a step of `1e-3`, headroom
+`2941`, every other pinned worst in that receipt improving; or a bar of `1e-4` by your own reasoning,
+which would give over `1e3` at the committed step. ⌗ *And its docstring still says the tolerances are
+set against the step's TRUNCATION error, which the scan shows is not what they bound.*
