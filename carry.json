@@ -3985,6 +3985,11 @@
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_adjudicated_endpoints_verdict_is_arm_independent_and_the_penalty_the_paper_prints_is_not.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
+    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_admissible_band_is_a_third_and_the_two_entries_differ_against_the_potential.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
@@ -4305,6 +4310,11 @@
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_instrument_is_not_locally_degenerate_along_the_sum_against_either_parameter_the_reference_holds.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
+    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_interiors_transfer_imprints_its_own_running_so_the_channel_hunt_answered_the_wrong_question.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
@@ -4590,6 +4600,11 @@
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
+    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_references_sigma_information_is_in_the_unlensed_response_and_an_operator_held_at_the_reference_cosmology_misses_a_channel_six_tenths_the_size_of_the_one_it_carries.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
@@ -4818,6 +4833,11 @@
    "receipts/P15_CR_cosmology/P15_the_two_readings_are_different_quantities_and_the_projection_width_is_the_unmeasured_one.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
     "since": "ef5e543f60e14ad76cee5b2c23c19b40708213be",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_unlensed_sum_information_is_flat_across_the_band_and_the_boundary_derivative_sits_on_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46226481832",
+    "since": "a2fde1445c30e64f385e864415ee331692e9f4cb",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_visibilitys_clock_is_the_one_the_kernel_reads_and_the_comb_votes_against_the_alternative.py": {
