@@ -1,0 +1,73 @@
+\documentclass[RNAAS]{aastex701}
+
+\usepackage{amsmath}
+
+\begin{document}
+
+\title{Virgo's Turnaround Radius Is Set by Its Dynamical Mass, Not Its Baryons}
+
+\author[gname=Daryl,sname=Janzen]{Daryl Janzen}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+\email[show]{daryl.janzen@usask.ca}
+
+\begin{abstract}
+In a $\Lambda$CDM universe the turnaround radius of a structure of mass $M$ cannot exceed $(3GM/\Lambda c^{2})^{1/3}$. The bound is independent of how the mass is distributed, but which mass enters it is a question for measurement. Virgo's turnaround radius is located kinematically, and its baryonic mass is measured independently of that radius. All four published determinations of its turnaround radius exceed the bound its baryons allow, by 21 to 35 per cent, and lie inside the bound its dynamical mass allows.
+\end{abstract}
+
+\keywords{\uat{Virgo Cluster}{1772} --- \uat{Cosmological constant}{334} --- \uat{Dark matter}{353} --- \uat{Galaxy clusters}{584}}
+
+\section{The bound and its mass}
+
+The turnaround radius of a structure is the shell at which the mean radial velocity about its centre vanishes, separating the infall region from the Hubble flow. In a $\Lambda$CDM universe it cannot exceed
+\begin{equation}
+R_{\mathrm{ta,max}}=\left(\frac{3GM}{\Lambda c^{2}}\right)^{1/3},
+\end{equation}
+with $M$ the mass it encloses, independently of cosmic epoch, the nature of the dark matter or baryonic effects \citep{PavlidouTomaras2014}. The bound has been proposed as a test of $\Lambda$CDM, claimed violated on group scales \citep{Lee2015}, and worked out in modified gravity \citep{Bhattacharya2017, Capozziello2019}. In those tests the enclosed mass is usually replaced by a virial mass.
+
+The independence from baryonic effects is a statement about the profile, given $M$. It does not say which mass gravitates, and the two candidates are far apart: a bound set by the baryons alone is smaller by $f_{b}^{1/3}\simeq0.54$ for a cosmic baryon fraction $f_{b}\simeq0.157$. Deciding between them needs one system with a kinematically located turnaround radius and a baryonic mass measured independently of it. Virgo is that system.
+
+\section{Data}
+
+Four determinations of the radius of Virgo's zero-velocity surface, $R_{0}$, are listed in Table~\ref{tab:virgo}: three from the spherical infall model fitted to galaxy distances and velocities \citep{Karachentsev2014, Kashibadze2020a, Kashibadze2020b} and one from Numerical Action orbit reconstruction \citep{Shaya2017}. All use $H_{0}\simeq73$\,km\,s$^{-1}$\,Mpc$^{-1}$, which we adopt with $\Omega_{\Lambda}=0.7$.
+
+The hot gas is taken from the Planck Sunyaev--Zeldovich map of Virgo fitted jointly with X-ray data: the ellipsoidal model of \citet{Planck2016XL}, summed over its four regions, holds $1.41\times10^{14}\,M_{\odot}$ inside $2.5$\,Mpc and $1.58\times10^{14}\,M_{\odot}$ inside $5$\,Mpc (their Table~1). The stars are measured out to the turnaround radius: the $K_{s}$ luminosity of the Virgo association, radius $7$\,Mpc, is $1.0\times10^{13}\,L_{\odot}$ \citep{KourkchiTully2017}, or $0.6$--$1.0\times10^{13}\,M_{\odot}$ for $M/L_{K}=0.6$--$1.0$. The baryonic mass is $1.47$--$1.68\times10^{14}\,M_{\odot}$.
+
+For the dynamical mass we take values that do not use $R_{0}$: the virial mass from internal motions within $1.7$\,Mpc, $(6.3\pm0.9)\times10^{14}\,M_{\odot}$ \citep{Kashibadze2020a}, which the Numerical Action reconstruction also returns \citep{Shaya2017}. The Planck gas mass divided by the cosmic baryon fraction gives $7.6$--$8.7\times10^{14}\,M_{\odot}$ \citep{Planck2016XL}, a larger bound still.
+
+\begin{deluxetable}{lccc}
+\tablecaption{Virgo's turnaround radius against the bound for each mass.\label{tab:virgo}}
+\tablehead{\colhead{$R_{0}$ determination} & \colhead{$R_{0}$ (Mpc)} & \colhead{$R_{0}/R_{\mathrm{ta,max}}$, baryons} & \colhead{$R_{0}/R_{\mathrm{ta,max}}$, dynamical}}
+\startdata
+\citet{Kashibadze2020a} & $7.8\pm0.3$ & $1.35$ & $0.87$ \\
+\citet{Shaya2017} & $7.3\pm0.3$ & $1.26$ & $0.81$ \\
+\citet{Karachentsev2014} & $7.2\pm0.7$ & $1.24$ & $0.80$ \\
+\citet{Kashibadze2020b} & $7.0\pm0.3$ & $1.21$ & $0.78$ \\
+\enddata
+\tablecomments{Bounds for $H_{0}=73$\,km\,s$^{-1}$\,Mpc$^{-1}$, $\Omega_{\Lambda}=0.7$: $5.79$\,Mpc for the upper baryonic mass, $1.68\times10^{14}\,M_{\odot}$, and $8.99$\,Mpc for the virial mass, $6.3\times10^{14}\,M_{\odot}$. The first value is quoted by \citet{Kashibadze2020a} from their 2018 analysis.}
+\end{deluxetable}
+
+\section{Result}
+
+Every determination exceeds the bound the baryons allow, by $21$ to $35$ per cent, and lies inside the bound the virial mass allows, at $0.78$ to $0.87$ of it (Table~\ref{tab:virgo}). The smallest radius allowed by any quoted error, $6.5$\,Mpc, still exceeds the baryonic bound by $12$ per cent. Planck's $H_{0}$ and $\Omega_{\Lambda}$ raise every bound by $6$ per cent, which leaves the baryonic excess at $14$ to $27$ per cent.
+
+The gas is measured inside $5$\,Mpc, short of $R_{0}$, so the baryonic mass is a lower limit on the baryons inside it. For the baryon-only bound to hold, the baryons inside $R_{0}$ would have to be $1.77$ to $2.45$ times the measured gas and stars, $3.0$--$4.1\times10^{14}\,M_{\odot}$, or half to two thirds of the virial mass. The stars, already counted to $7$\,Mpc, cannot supply the difference. The gas would have to more than double outside $5$\,Mpc, where the fitted profile grows by $12$ per cent between $2.5$ and $5$\,Mpc.
+
+So on Virgo the turnaround radius is set by the dynamical mass, dark component included. This is consistent with the finding that Virgo's outskirts between the virial radius and the zero-velocity surface hold little dark matter beyond what the virial mass already counts \citep{Kashibadze2020a}. The bound is then nearly attained: Virgo's turnaround radius sits at $0.8$ to $0.9$ of the maximum for its mass, as expected for a structure whose growth has largely stopped \citep{Tanoglidis2015}. A gas mass measured out to about $25^{\circ}$ from M87 would turn the lower limit on the baryons into a measurement and close the comparison.
+
+The computation is available from the author.
+
+\begin{thebibliography}{}
+\bibitem[{Bhattacharya} {et~al.}(2017)]{Bhattacharya2017} Bhattacharya, S., Dialektopoulos, K.~F., Romano, A.~E., Skordis, C., \& Tomaras, T.~N. 2017, JCAP, 2017, 018, doi:\doi{10.1088/1475-7516/2017/07/018}
+\bibitem[{Capozziello} {et~al.}(2019)]{Capozziello2019} Capozziello, S., Dialektopoulos, K.~F., \& Luongo, O. 2019, IJMPD, 28, 1950058, doi:\doi{10.1142/S0218271819500585}
+\bibitem[{Karachentsev} {et~al.}(2014)]{Karachentsev2014} Karachentsev, I.~D., Tully, R.~B., Wu, P.-F., Shaya, E.~J., \& Dolphin, A.~E. 2014, ApJ, 782, 4, doi:\doi{10.1088/0004-637X/782/1/4}
+\bibitem[{Kashibadze} {et~al.}(2020a)]{Kashibadze2020a} Kashibadze, O.~G., Karachentsev, I.~D., \& Karachentseva, V.~E. 2020a, A\&A, 635, A135, doi:\doi{10.1051/0004-6361/201936172}
+\bibitem[{Kashibadze} {et~al.}(2020b)]{Kashibadze2020b} Kashibadze, O.~G., Karachentsev, I.~D., \& Karachentseva, V.~E. 2020b, arXiv:2006.03721
+\bibitem[{Kourkchi} \& {Tully}(2017)]{KourkchiTully2017} Kourkchi, E., \& Tully, R.~B. 2017, ApJ, 843, 16, doi:\doi{10.3847/1538-4357/aa76db}
+\bibitem[{Lee} {et~al.}(2015)]{Lee2015} Lee, J., Kim, S., \& Rey, S.-C. 2015, ApJ, 815, 43, arXiv:1511.00056
+\bibitem[{Pavlidou} \& {Tomaras}(2014)]{PavlidouTomaras2014} Pavlidou, V., \& Tomaras, T.~N. 2014, JCAP, 2014, 020, doi:\doi{10.1088/1475-7516/2014/09/020}
+\bibitem[{Planck Collaboration} {et~al.}(2016)]{Planck2016XL} {Planck Collaboration}, Ade, P.~A.~R., Aghanim, N., {et~al.} 2016, A\&A, 596, A101, doi:\doi{10.1051/0004-6361/201527743}
+\bibitem[{Shaya} {et~al.}(2017)]{Shaya2017} Shaya, E.~J., Tully, R.~B., Hoffman, Y., \& Pomar\`ede, D. 2017, ApJ, 850, 207, doi:\doi{10.3847/1538-4357/aa9525}
+\bibitem[{Tanoglidis} {et~al.}(2015)]{Tanoglidis2015} Tanoglidis, D., Pavlidou, V., \& Tomaras, T.~N. 2015, JCAP, 2015, 060, doi:\doi{10.1088/1475-7516/2015/12/060}
+\end{thebibliography}
+
+\end{document}
