@@ -1,5 +1,7 @@
-"""P12 sec:strata -- THE KERR--DE SITTER CUT IS NOT VOLUME-STATIONARY AMONG THE CUTS WITH ITS KILLING DATA, SO THE
-FOUR-VOLUME IS NOT THE DATUM THAT FIXES THE FREE ANGLE.
+"""P12 sec:strata -- NEITHER THE FOUR-VOLUME NOR HARMONICITY FIXES THE FREE ANGLE: THE CUTS THE RULE FIXES ARE NOT
+VOLUME-STATIONARY AMONG THE CUTS WITH THEIR KILLING DATA, AND NOT HARMONIC IN THE ANGLE.
+
+(1) THE FOUR-VOLUME.
 
 The cuts with the Kerr--de Sitter Killing data (lapse and axial radius matched, receipt
 P12_the_kerr_de_sitter_stratum_has_a_cut_with_its_isotropy_and_no_cut_carries_its_frame_dragging) differ only in the
@@ -8,10 +10,25 @@ four-volume under it is -int H eta(delta X, n) dV, so the cut is stationary amon
 curvature H vanishes wherever J45 X has a normal component.  On the cut the Killing tensor fixes (X4 = r cos theta),
 both H and eta(J45 X, n) are nonzero at points across the static region, for two parameter sets.
 
+(2) HARMONICITY.
+
+A cut with the Killing data of a stationary axisymmetric member is a map from the member's orbit space into the
+orbit space of dS_5 under the boost and the rotation, with coordinates the two Killing norms and the angle psi of
+(X4, X5) on its circle of squared radius R^2.  The Killing data fix the first two; the component of the harmonic-map
+equation along psi is div(w R^2 grad psi) = 0 on the member's orbit space, here tested with w = 1 (two-dimensional
+harmonicity, which needs only the conformal structure) and with w = sqrt(-det of the Killing Gram matrix) (the weight
+the stationary axisymmetric vacuum equations carry).  In isothermal coordinates x = int dr/sqrt(Delta_r),
+y = int dtheta/sqrt(Delta_theta) the divergence is sqrt(Delta_r) d_r(w R^2 Delta_r d_r psi) + sqrt(Delta_theta)
+d_theta(w R^2 Delta_theta d_theta psi), up to that positive factor per term.  On the Schwarzschild--de Sitter cut
+(a = 0, fixed outright by the rule) and the Kerr--de Sitter cut (fixed by the Killing tensor), alpha = 1, M = 0.1,
+it is nonzero for both weights.
+
 COMPUTES: scope.
-  * alpha = ell = 1; (M, a) = (0.1, 0.1) and (0.15, 0.15); six points each (three radii between the horizons, two
+  * (1): alpha = ell = 1; (M, a) = (0.1, 0.1) and (0.15, 0.15); six points each (three radii between the horizons, two
     values of cos theta).  Second fundamental form by finite differences (h = 1e-4 first, 1e-3 second); the normal
     oriented by its X5 component; H step-insensitive at one point.
+  * (2): a = 0 and 0.1; nine points per case (three radii between the horizons, theta = 0.7, 1.2, 2.2); nested central
+    differences (inner 1e-4, outer 1e-3), step-insensitive at one point (inner 2e-5, outer 5e-4).
 """
 import numpy as np, sympy as sp
 
@@ -52,3 +69,30 @@ for M, a in ((0.1, 0.1), (0.15, 0.15)):
 st = [H_and_normal(0.1, 0.1, np.array([0.1, 0.5, 0.3, 0.7]), h, hh)[0] for h, hh in ((1e-4, 1e-3), (5e-5, 2e-3), (2e-4, 5e-4))]
 assert max(st) - min(st) < 1e-3
 print(f"H at one point for three step pairs: {', '.join(f'{v:.5f}' for v in st)}   OK")
+
+# (2) harmonicity in the free angle
+
+def parts(M, a, r, th):
+    Xi = 1 + a*a; c, s = np.cos(th), np.sin(th)
+    Dr = (r*r + a*a)*(1 - r*r) - 2*M*r; Dt = 1 + a*a*c*c; S = r*r + a*a*c*c
+    gtt = -(Dr - Dt*a*a*s*s)/(S*Xi**2); gtp = a*s*s*(Dr - Dt*(r*r + a*a))/(S*Xi**2)
+    gpp = s*s*(Dt*(r*r + a*a)**2 - Dr*a*a*s*s)/(S*Xi**2)
+    q = Xi**2*(-gtt + gtp**2/gpp); R2 = 1 - q - gpp; x4 = r*c; x5 = np.sqrt(R2 - x4*x4)
+    return np.arctan2(x5, x4), R2, np.sqrt(-(gtt*gpp - gtp**2)), Dr, Dt
+def divergence(M, a, r, th, weighted, e=1e-4, E=1e-3):
+    P = lambda rr, tt: parts(M, a, rr, tt)
+    W = lambda rr, tt: P(rr, tt)[2] if weighted else 1.0
+    fr = lambda rr, tt: W(rr, tt)*P(rr, tt)[1]*P(rr, tt)[3]*(P(rr + e, tt)[0] - P(rr - e, tt)[0])/(2*e)
+    ft = lambda rr, tt: W(rr, tt)*P(rr, tt)[1]*P(rr, tt)[4]*(P(rr, tt + e)[0] - P(rr, tt - e)[0])/(2*e)
+    return (fr(r + E, th) - fr(r - E, th))/(2*E) + (ft(r, th + E) - ft(r, th - E))/(2*E)
+for a in (0.0, 0.1):
+    M = 0.1
+    rts = sorted(z.real for z in np.roots([-1, 0, 1 - a*a, -2*M, a*a]) if abs(z.imag) < 1e-9 and z.real > 0)
+    rb, rc = rts[-2], rts[-1]
+    for weighted in (False, True):
+        v = [divergence(M, a, r, th, weighted) for r in np.linspace(rb + 0.1, rc - 0.1, 3) for th in (0.7, 1.2, 2.2)]
+        big = max(abs(x) for x in v); assert big > 0.15
+        v1 = divergence(M, a, rc - 0.1, 2.2, weighted); v2 = divergence(M, a, rc - 0.1, 2.2, weighted, 2e-5, 5e-4)
+        assert abs(v1 - v2) < 1e-3*abs(v1)
+        print(f"a = {a} ({'Schwarzschild--de Sitter' if a == 0 else 'Kerr--de Sitter'}), "
+              f"{'weighted' if weighted else 'w = 1'}: div(w R^2 grad psi) up to {big:.3f}, step-insensitive   OK")
