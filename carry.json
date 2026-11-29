@@ -5291,12 +5291,6 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46186016438",
     "since": "f2ebdbe29d8a65c72b666c3f445692eb0bfe23fd"
    }
-  },
-  "tolerance": {
-   "receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46203422616",
-    "since": "1d30572c9dfec375e77c5f7155675508917ec717"
-   }
   }
  }
 }
