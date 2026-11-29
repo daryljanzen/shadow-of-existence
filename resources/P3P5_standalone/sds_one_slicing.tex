@@ -179,13 +179,15 @@ Euclidean metric on the sum-zero plane---the plane in which the root system $A_{
 
 \begin{figure}[t]
 \centering
-\includegraphics[width=0.6\textwidth]{figs/fig_locus.pdf}
+\includegraphics[width=0.62\textwidth]{figs/fig_locus.pdf}
 \caption{The horizon locus of the family in the $(x_{0},x)$ plane (Proposition~\ref{prop:locus}): the line
-$x=x_{0}$ and the ellipse $E$. A vertical line is one designation $x_{0}$, and it meets the locus at the three
-roots of the member it designates (dots, for $x_{0}=0.35$). The squares are the degenerate members: where the
-line crosses $E$ the merged root is designated, and at the vertical tangents of $E$ the lone root. The triangles
-mark the de~Sitter member: its roots $0,\pm1$ over $x_{0}=0$, and the point $(1,0)$, its designation $x_{0}=1$,
-to which the root exchange $\sigma$ carries $x_{0}=0$.}
+$x=x_{0}$ and the ellipse $E$. A vertical line is one designation $x_{0}$ and meets the locus at the three roots of
+the member it designates; the shaded region is where $f<0$ for that member. The three de~Sitter designations
+$x_{0}=0,\pm1$ each carry the roots $0,\pm1$ (circles). Each Nariai member has two designations, each carrying the
+merged root (large square) and the lone root (small square): for $\mu>0$ these are $x_{0}=1/\sqrt3$ and
+$x_{0}=-2/\sqrt3$, with merged root $1/\sqrt3$ and lone root $-2/\sqrt3$, and for $\mu<0$ their images under $R$.
+The merged roots lie where $E$ reaches $x=\pm1/\sqrt3$, at its crossings with the line and at its vertical
+tangents, and the lone roots directly above or below them, at $x=\pm2/\sqrt3$.}
 \label{fig:locus}
 \end{figure}
 
@@ -380,6 +382,25 @@ equal distance on the same side are one plane, which contains two hinges and is 
 them.
 \end{proof}
 
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figs/fig_swing.pdf}
+\caption{The swing of Proposition~\ref{prop:parallel}, in the plane $X_{0}=0$ viewed from $X_{0}>0$, with
+$\alpha=1$. Three hinges (black) stand at $2\alpha$, $120^{\circ}$ apart, at the vertices of the triangle whose
+incircle is the throat (red). The slicing plane at angle $w$ through the first hinge (heavy) and its parallels
+through the other two are drawn with their perpendiculars from the axis. Each plane's signed distance from the
+axis divided by $\sqrt3\,\alpha$ is a root of $p_{\mu}$ at $\mu=\tfrac{2}{3\sqrt3}\sin3w$; the roots are listed under
+each frame, the first plane's in bold. Over $w\in[0,\pi/2]$ the frames run through the cycle: at $w=0$ the
+designating plane passes through the axis (de~Sitter, its root $0$); at $20^{\circ}$ it cuts the throat and carries
+the black-hole horizon; at $30^{\circ}$ it is a side of the triangle, tangent to the throat, and coincides with a
+second plane (Nariai with $\mu>0$, its merged root); at $45^{\circ}$ it misses the throat and carries the
+cosmological horizon, while another hinge's plane cuts the throat; at $60^{\circ}$ it carries the de~Sitter horizon
+$x_{0}=1$ and another plane passes through the axis; at $90^{\circ}$ it stands at the hinge's own distance
+$2\alpha$ and carries the lone root of the negative-mass Nariai member, the other two planes coinciding in the
+opposite side of the triangle.}
+\label{fig:swing}
+\end{figure}
+
 The swing therefore runs as follows. Over $w\in[0,\pi/2]$ (Figure~\ref{fig:swing}) the slicing plane designates, in turn: the de~Sitter
 member at its root $x_{0}=0$ ($w=0$, the plane through the axis); for $0<w<\pi/6$ a member with $\mu>0$ at its
 black-hole horizon, the plane secant; the degenerate member at its merged root ($w=\pi/6$, the plane tangent, its
@@ -391,26 +412,20 @@ plane passes through the mirror images of these planes, carrying the same design
 $\sin(\pi-w)=\sin w$; from $\pi$ to $2\pi$ it passes through the same planes facing the other way, every distance
 reversed and every designation carried to its image under $R$. Over the full turn $\mu$ vanishes at every multiple
 of $\pi/3$ and reaches $\pm\tfrac{2}{3\sqrt3}$ at the odd multiples of $\pi/6$, so no real swing angle reaches an
-overcritical member. By Proposition~\ref{prop:parallel} the conic trichotomy of~\eqref{eq:section} sorts the roots
+overcritical member. The overcritical members are reached by continuing the swing from a rotation to a boost. At
+$w=\pm\pi/2+i\psi$ with $\psi$ real, $\sin w=\pm\cosh\psi$ and $\sin3w=\mp\cosh3\psi$, so
+\begin{equation}\label{eq:boost}
+x_{0}=\pm\tfrac{2}{\sqrt3}\cosh\psi,\qquad \mu=\mp\tfrac{2}{3\sqrt3}\cosh3\psi ,
+\end{equation}
+both real: the upper sign gives each negative-mass overcritical member at its one real root, and the lower sign
+each positive-mass one at its one real root, which is negative. A plane designating such a root would lie at
+distance $\sqrt3\,\alpha|x_{0}|>2\alpha$ from the axis, beyond the hinge, so these designations are reached by the
+continued chart and not by a plane through a hinge. The continuation is the one that carries the slicing surface
+across its seam in Section~\ref{sec:surface}, where $r=\alpha\cosh\psi$. By Proposition~\ref{prop:parallel} the conic trichotomy of~\eqref{eq:section} sorts the roots
 of one member, not the regimes of the family: the plane that cuts the throat carries the black-hole horizon, the
 tangent plane the merged pair, and the planes that miss carry the cosmological horizon and the negative root. The
 roots are distances of planes from the axis, not points of the throat; the two points at which a cutting plane
 crosses the throat carry horizon values only at isolated angles.
-
-\begin{figure}[!htbp]
-\centering
-\includegraphics[width=0.74\textwidth]{figs/fig_swing.pdf}
-\caption{The swing of Proposition~\ref{prop:parallel}, in the plane $X_{0}=0$ viewed from $X_{0}>0$, with
-$\alpha=1$. Three hinges (black) stand at $2\alpha$, $120^{\circ}$ apart, at the vertices of the triangle whose
-incircle is the throat (red). The slicing plane at angle $w$ through the first hinge (heavy) and its parallels
-through the other two are drawn with their perpendiculars from the axis. Each plane's signed distance from the
-axis divided by $\sqrt3\,\alpha$ is a root of $p_{\mu}$ at $\mu=\tfrac{2}{3\sqrt3}\sin3w$; the roots are listed under
-each frame, the first plane's in bold. At $w=0$ the designating plane passes through the axis (de~Sitter, roots
-$0,\pm1$); at $20^{\circ}$ it cuts the throat and carries the black-hole horizon; at $30^{\circ}$ two of the planes
-coincide in a side of the triangle, tangent to the throat (Nariai); at $45^{\circ}$ the designating plane misses
-the throat and carries the cosmological horizon, and the plane that cuts the throat is another hinge's.}
-\label{fig:swing}
-\end{figure}
 
 \paragraph{What is and is not an embedding statement.} Equation~\eqref{eq:section} and the null rulings of the
 tangent section are statements about sections of $H$. The normalisation~\eqref{eq:normalisation} is a choice,
