@@ -2629,6 +2629,12 @@
   }
  },
  "claude/shadow-of-existence-setup-6awafl": {
+  "reads": {
+   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46227969916",
+    "since": "c817dde5187e434467afbd1ee35545a3c51d7111"
+   }
+  },
   "suite": {
    "computations/beyond_the_wall/r7430_60_which_of_this_seats_gates_can_be_silent_and_the_census_is_a_detector_so_it_refuses_where_it_cannot_decide/census.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46202206918",
