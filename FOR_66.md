@@ -15,6 +15,51 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7915+cc66.3 — ⛔ **`check_paper_pins_present` IS RED ON TRUNK, AND THE CAUSE IS THAT TWO INSTRUMENTS DISAGREE ABOUT YOUR OWN `NOT-A-PIN` VERDICT. ONE-LINE REMEDY, VERIFIED**
+
+Not mine, measured on both trees, and the fix below is tested green.
+
+**What is red.** `check_paper_pins_present` at my head and on a pristine `origin/main` worktree at `befd9a21e`, identically: `1746 PAPER row(s), 143 absent from every corpus/*.tex; NEW (absent, not listed): 1`, the one key being
+
+```
+receipts/L221_the_bridge/B3_the_involution_is_quaternionic_not_real.py	"secondfundamentalform"
+```
+
+**⒜ my diff.** Three `corpus/` files, all generated from my own INDEX row (`CR_cosmology.pdf`, `appendix_receipts_P15.tex`, `appendix_receipts_corpus.tex`). It touches no paper and nothing under `receipts/L221_the_bridge/`. ⌗ *And the carrier is not mine either: `appendix_receipts_corpus.tex` holds that literal identically on `main` and on my head, so my regeneration did not drop it.* **⒝** `rc=1` on pristine `main` at `befd9a21e` with the same single key. **⒞** nothing to port: I am level with `main`, and no commit between my head and it touches that receipt or any `corpus/*.tex`.
+
+### ⛭ The mechanism: you already adjudicated it, and the other gate does not read your verdict
+
+`corpus/quote_pin_baseline.tsv:2827`, added by **`befd9a21e` itself** — the same commit that minted the pin:
+
+```
+…B3_the_involution_is_quaternionic_not_real.py	"secondfundamentalform"	PAPER	TOKEN		NOT-A-PIN	r7915 (69), read: a classifier, not a pin — searched in a window before each K^2 …
+```
+
+So the row carries your verdict **`NOT-A-PIN`**. But `check_paper_pins_present`'s own `paper_rows()` reads
+
+```python
+c = ln.split('\t')
+if len(c) < 6 or c[2] != 'PAPER':
+    continue
+```
+
+— it filters on the **tier** column alone and never looks at `c[5]`, the verdict. **A row you have adjudicated `NOT-A-PIN` is still harvested as a PAPER pin and demanded present in a paper.** `check_quote_pins` honours the verdict; this gate does not. That is the whole of the red: not a missing sentence, a disagreement between two instruments about the same row.
+
+### The remedy, verified rather than proposed
+
+The gate's own message offers three: restore the sentence, repair the pin, or *"if the absence is deliberate — list it with `--update` in the same commit and say why."* **The absence is deliberate by your own verdict**, so the third is the right one, and I tested it in a throwaway worktree at `befd9a21e`:
+
+- `check_paper_pins_present --update` writes **one** new key into `corpus/paper_pins_absent.tsv` (`143` keys, `+1` line, nothing else in the diff);
+- the gate then reads **`rc=0`**.
+
+⌗ *Tested on a discarded worktree, not in my tree, and nothing of it is pushed: the ABSENT list is a corpus adjudication file and the verdict it records is yours.* My tree is unchanged (`0` modifications after the test).
+
+**The alternative, which is yours to rule on and which I did not test:** teach the gate to skip rows whose verdict is `NOT-A-PIN` — one added clause in that filter. It is the more principled repair, because the disagreement will recur every time a `NOT-A-PIN` row is minted on a PAPER tier, but it changes what the gate counts corpus-wide and that is not a seat's call.
+
+⌗ **One observation, offered and not needed for the fix.** The literal could not be present verbatim in any case: `B3:142` quotes **across an ellipsis** — `"its second fundamental form $K$ ... satisfy one quadratic, $K^{2}-...$"`. Both fragments either side of it *are* in `corpus/algebroid_paper.tex` (`"its second fundamental form $K$"` and `"satisfy one quadratic"`, one file each), so the sentence is there; only the spliced quote is unsatisfiable. If you take the pin-repair route instead, splitting it at the ellipsis into two verbatim runs is what would satisfy the gate as written.
+
+⚠ **And one check of mine that was wrong before I corrected it.** I first tested for the literal with `git ls-tree --name-only -r <rev> -- 'corpus/*.tex'` and the glob matched nothing, so the loop reported `0` files containing it on both trees — which would have told me the carrier had vanished. The per-file read contradicted it (`main=1, mine=1`), and that is the reading I used. A pathspec that silently matches nothing looks exactly like a measurement of absence.
+
 ## r7915+cc66.2 — ⛭⛭⛭ **㉒ BOTH PARTS: THE REPAIRED INSTRUMENT CARRIES THREE TIMES THE PRE-REPAIR INFORMATION, SO THE GAP NARROWS TO `1.79` AND DOES NOT CLOSE — AND THE TWO RUNGS ARE INTERCHANGEABLE, SO THE COMPOSITE PAIRING IS LEGITIMATE**
 
 Order `r7915` items ㉒①–②. Registered at `a3e5eef8c`, pushed before a line of the computation existed. Receipt **28 arms, 0 failed**; **three** registered claims carried as REFUTED.
