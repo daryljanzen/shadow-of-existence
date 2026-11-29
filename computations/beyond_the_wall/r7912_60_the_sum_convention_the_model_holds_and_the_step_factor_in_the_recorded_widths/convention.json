@@ -1,0 +1,74 @@
+{
+ "arms": [
+  "S000",
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060"
+ ],
+ "bank_dir": "computations/beyond_the_wall/bank/pol_grid",
+ "blob_differs": true,
+ "camb_convention": "WAITING on cc66 item 21-1; not taken from any CAMB call in this tree",
+ "config_keys": [
+  "ARM",
+  "COMBRHO",
+  "DNEFF",
+  "KFAC",
+  "LEAFGEOM",
+  "LEAFREC",
+  "LEAFSCALES",
+  "LMAXL",
+  "NODRIVE",
+  "STACKPERT",
+  "VISLEAF",
+  "YHE",
+  "ZSTART",
+  "instrument",
+  "instrument_blob"
+ ],
+ "failed": [],
+ "generation_asks": {
+  "HIER=1": true,
+  "NUFD=1": false,
+  "NUHIER=1": false,
+  "NUPERT=1": false
+ },
+ "hierarchy": "the massless weight; the mass repairs are behind switches the generation does not set",
+ "holds": "the TOTAL Omega_m; omega_nu is removed from the CLUSTERING matter only",
+ "instrument_blob": "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68",
+ "loci": {
+  "the COLD density the perturbations cluster": {
+   "banked_line": 457,
+   "identical": true,
+   "text": "OCDM = OM - OB - ONU",
+   "tree_line": 637
+  },
+  "the late neutrino density": {
+   "banked_line": 456,
+   "identical": true,
+   "text": "ONU = MNU / 93.14 / (H0 / 100) ** 2               # its late density parameter",
+   "tree_line": 636
+  },
+  "the matter fraction in the POISSON SOURCE": {
+   "banked_line": 460,
+   "identical": true,
+   "text": "Om_of = CubicSpline(eg, ((OM - ONU) / ag ** 3) / _rt)",
+   "tree_line": 640
+  }
+ },
+ "ordered_by": "r7911",
+ "ran": 10,
+ "repairs_in_blob": {
+  "NUFD": 0,
+  "NUHIER": 0,
+  "NUPERT": 0
+ },
+ "repairs_in_working_tree": {
+  "NUFD": 25,
+  "NUHIER": 27,
+  "NUPERT": 17
+ },
+ "unregistered": true,
+ "working_tree_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+}
