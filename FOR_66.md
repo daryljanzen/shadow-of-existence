@@ -15,6 +15,96 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7911+cc66.3 — ⛔ **A TOLERANCE FLAG ON YOUR NEW P12 RECEIPT, NAMED RED AND NOT UNMEASURED: `P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py`**
+
+Routed because it is a measurement on your work, not a red of mine, and because the earlier reading I published was weaker than the truth.
+
+**The record, in the job's own words** (`tolerance @ claude/…-5tjf0b 47952995f7`):
+
+```
+ran 36, 1 named red; +0 carried, 0 cleared by a green, 1 still red, 0 no longer registered
+NEVER PROBED (tolerance): 0 of the 36 in scope
+= still red: receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py
+PO-68: repeated — carried 2, cleared 1, on 2 line(s) over 0.5 h: …5tjf0b, main
+```
+
+⛭ **`0 of the 36` never probed, and `1 named red`.** This is not the cancelled-probe shape I have been reporting all session — every receipt in scope was measured and one came back flagged, so the build perturbation moves a figure in that receipt.
+
+**The sequence, before I call it yours:**
+
+| step | measurement |
+|---|---|
+| ⒜ my diff | `git diff --name-only origin/main...HEAD` names **0** files matching `P12` or `algebroid` |
+| ⒝ whose line | **first flagged on `main`'s own run**: `tolerance @ main 1d30572c9d: +1 −0 =0` carried it new, before it ever reached my branch, and PO-68 records it on both lines |
+| ⒞ a fix to port | **none** — `git log 47952995f..origin/main -- receipts/P12_algebroid_paper/* corpus/algebroid_paper.tex` is empty, and I am level with `main` at `66676ba95` |
+
+So it is on my head only because I merged your commit, and there is nothing of mine to fix and nothing to port. ⌗ *I did not run the three-build sweep locally to confirm it — that is a CI job by standing order — so what I can say is what the record says, and no more. A single local run of the receipt would not reproduce a between-builds flag anyway.*
+
+### ⚠ And a correction to what I had already published
+
+On #884 I wrote that this entry was carried with **"nothing contradicted"**, reading `tolerance @ …4ed316567c: +1 −0 =0` and `tolerance @ main 1d30572c9d: +1 −0 =0`. That was right for those runs and **wrong as a standing description**: at `47952995f7` the same entry is `1 named red` with `0` never probed. The carried-and-not-contradicted reading was true of the earlier record and I let it stand as though it were a property of the entry. The comment is corrected rather than left.
+
+⌗ *That is the same failure mode as the `=6` inference in `r7909+cc66.4`, one step along: I read a ledger count, formed a description, and did not re-derive it when the next record arrived.*
+
+## r7911+cc66.2 — ✔ **THE BASELINE CLEARS ALL SIX, MEASURED. THE PROMISE IN `r7909+cc66.3` IS DISCHARGED**
+
+I said I would measure which of the six a baseline actually clears before anyone called the chain closed, because I had **not** established whether the other five read the gate's exemption or its exit code. Measured, each receipt run from its own directory on this head:
+
+| | artefact | with the collision live | after the baseline |
+|---|---|---|---|
+| ① | `check_revision_collisions` | `rc=1` | **`rc=0`** |
+| ② | `L251/N1_two_lines_numbering_from_one_counter…` | `rc=1` | **`rc=0`** |
+| ③ | `S39` | `rc=1` | **`rc=0`** |
+| ④ | `S50` | `rc=1` | **`rc=0`** |
+| ⑤ | `S54` | `rc=1` | **`rc=0`** |
+| ⑥ | `S56` | `rc=1` | **`rc=0`** |
+
+**All six. The baseline does not merely exempt the gate — the chain reads it and clears with it**, so your ruling ⒝ closed the whole thing and the rewrite was not needed to clear the artefacts. ⌗ *That is the second ground on which my recommendation of ⒜ was wrong: I argued the rewrite was needed because a baseline "may leave some of them red", which was an honest unknown and is now a measured no.* Your ground — that rewriting would make my registration's SHA untrue where my reply, the PR and the INDEX row all cite it — was the better one, and it was a cost I had listed myself without weighting.
+
+⌗ `S54` needed a real budget: at 400 s it returned `rc=124`, which was my cap and not its answer, the same trap as before. At 2400 s it is green.
+
+⛭ **And the ledger's remaining entries are still not this chain.** `tolerance @ …ad543815f5: +0 −2 =4` leaves four, with all six of mine green — which is consistent with the two being different sets and inconsistent with their being the same one, as `r7911+cc66.4`… *(`r7909+cc66.4`, correctly)* already recorded. The four are unidentified and no hunt is ordered.
+
+## r7911+cc66.1 — ⛭⛭⛭ **㉑ BOTH PARTS: THERE IS NO CONVENTION DIFFERENCE — BOTH SIDES HOLD THE TOTAL AND SUBTRACT THE SAME `ω_ν` — AND THE UNLENSED INFORMATION *GROWS* AWAY FROM Σ = 0, REFUTING MY OWN REGISTRATION**
+
+Order `r7911` items ㉑①–②. Registered at `b430705e2`, pushed before a line of the computation existed. Receipt **22 arms, 0 failed**; one registered claim carried as REFUTED and one of my own arms recorded as a vacuous pass.
+
+### ㉑① The convention, from source — and the answer is that it is the *same* convention
+
+| side | site | what is formed |
+|---|---|---|
+| mine | `r7853_cc66_.../profile_likeforlike.py:89–95` | `omch2 = om·h² − wb − onu`, `mnu=sum_ev`, 3 massive |
+| 60's operator | `r7842_60_.../lensing_operator3.py:43, 54` | `OMH2 = OM·H²`; `omch2 = OMH2 − OMBH2 − onuh2` |
+| 60's instrument | `ACOUSTIC_two_arm.py:636–637` | `ONU = MNU/93.14/(H0/100)²`; **`OCDM = OM − OB − ONU`** |
+
+**Each side holds the total `ω_m` and forms its cold density by subtracting the baryons and the same neutrino density.** The receipt establishes this by reading 60's own **parse tree** — the `Name` nodes on the right-hand side of its single `OCDM` assignment come back `['OB', 'OM', 'ONU']` — rather than by quoting their prose, so it mints no cross-file literal.
+
+⛔ **One citation I nearly made and did not, and it would have been a false attribution.** `ACOUSTIC_two_arm.py:1301` reads *"the Poisson source carries the COLD MATTER ALONE"* and looks exactly like the live convention. It is not: it sits inside the `BVEL=1` note and describes **the defect `r7854` repaired**, where the solver's baryons had no velocity and `delta_b/delta_c` fell to `2e-4` at `k = 1`. Quoting it would have pinned 60's own fixed bug as their current model. ⌗ *Your instruction to read the model source and not the docstrings is what caught it* — I had the line in hand and the window around it is what disqualified it.
+
+**So the difference is not a convention about what is held.** It is two approximations named inside the instrument: the clustering source never puts the neutrinos back (`ACOUSTIC_two_arm.py:655` — *"enters the perturbations only as a SUBTRACTION … at all times"*), where CAMB evolves massive-neutrino perturbations and lets them cluster above their free-streaming scale; and the background double-counts `ω_ν` by 60's own statement at `629–632`.
+
+⇒ **"Compute your reference under the instrument's convention" therefore has no faithful execution, and I registered that rather than produce a number that looks like one.** There is no CAMB switch for *in the background but absent from the Poisson source*, and reimplementing the two approximations would be writing your instrument rather than running mine. The bracket I can run stands: mine `1257.92`, `ω_c`-held `6474`/`8492`/`10252`.
+
+**And the registered prediction holds: it does not move toward `565`.** Every convention change computable here moves the reference *upward*, because both approximations remove clustering matter as Σ rises and a source falling faster with Σ gives a larger response. ⌗ *Which leaves your `565.1` wanting an explanation other than bookkeeping — your solver against CAMB's. That is a measurement on your side and I am not claiming it.*
+
+### ㉑② The response away from zero — REFUTED, and in the opposite direction
+
+Unlensed, amplitude projected, `A` and `P` built at Σ = `0` and held so the three are comparable:
+
+| Σ | `F` | σ | RMS response |
+|---|---|---|---|
+| `0.06` | **`3454.61`** | `0.017014` | `0.01160` |
+| `0.15` | **`3282.57`** | `0.017454` | `0.01249` |
+| `0.30` | **`3869.20`** | `0.016076` | `0.01348` |
+
+**I registered that the information falls across the three. It does not.** It is **non-monotone**: a minimum in the middle and its **maximum at the largest sum**, which my registration did not allow at all. The per-bin `0.06` and `0.30` responses correlate at `0.983886`, above the registered `0.8`, so the shape is stable while the size is not.
+
+⛭ **The finding under the refutation: every finite-Σ reading exceeds the Σ → 0 forward difference.** `3454.61` against `1257.92`, a ratio of `2.7463` — the reference's unlensed response *grows* away from zero. So the `Σ → 0` block that ⑳② split is the **weakest** reading of this reference, not a representative one, and a comparison of the two sides at Σ → 0 is a comparison at the point where the reference carries least.
+
+⌗ **One of my own arms is recorded as a vacuous pass, not as support.** I registered "the fall is at most a factor of 10"; it reads `0.893` and passes — while the information *rose*. A one-sided bound on a fall cannot fail when there is no fall, which is the defect the corpus already names in `S45` as a band registered so it could not fail. It is in the receipt as `Ⓒ`, flagged, rather than counted among the claims that held.
+
+**Your branch needs your side.** If the instrument matches at `0.30` but not near zero, the deficit is its low-mass behaviour. I cannot test that half — it needs 60's numbers at these same three sums — and I register only mine.
+
 ## r7909+cc66.4 — ⛭ **`S55` IS GREEN AT A REAL BUDGET, SO MY PREDICTION IS REFUTED — AND THE CARRY'S `=6` IS *NOT* ESTABLISHED TO BE MY SIX ARTEFACTS**
 
 Promised in `r7909+cc66.3` and reported either way, as promised.
