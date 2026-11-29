@@ -81,3 +81,61 @@ ax.set_xlim(-L, L); ax.set_ylim(-L, L); ax.set_xlabel(r'$x_{0}$'); ax.set_ylabel
 ax.legend(loc='upper center', bbox_to_anchor=(0.5, -0.13), ncol=3, fontsize=7.5, frameon=False)
 plt.savefig('figs/fig_locus.pdf'); plt.savefig('figs/fig_locus.png', dpi=180); plt.close()
 print('built figs/fig_swing.pdf, figs/fig_locus.pdf')
+
+# ---------------------------------------------------------------- the residue frame's holonomy
+import itertools
+from mpl_toolkits.mplot3d import Axes3D  # noqa: F401
+from mpl_toolkits.mplot3d.art3d import Line3DCollection
+muN = 2/(3*S3)
+def follow(prev, new):
+    best = min(itertools.permutations(range(3)), key=lambda q: sum(abs(prev[i] - new[q[i]]) for i in range(3)))
+    return np.array([new[best[i]] for i in range(3)])
+def loop(center, mu0=0.1, rad=0.15, n=1500):
+    a = center - rad*np.sign(center - mu0); th0 = np.angle(a - center)
+    path = list(np.linspace(mu0, a, n)) + [center + rad*np.exp(1j*(th0 + t)) for t in np.linspace(0, 2*np.pi, 4*n)] \
+        + list(np.linspace(a, mu0, n))
+    r = np.sort(np.roots([1, 0, -1, mu0]).real).astype(complex); s = np.sqrt(1/(3*r**2 - 1) + 0j)
+    rs, frame = [r.copy()], None
+    for c in path:
+        rn = follow(r, np.roots([1, 0, -1, c])); sn = np.sqrt(1/(3*rn**2 - 1) + 0j)
+        sn = np.where(abs(sn - s) < abs(sn + s), sn, -sn); r, s = rn, sn; rs.append(r.copy())
+    r0 = np.sort(np.roots([1, 0, -1, mu0]).real).astype(complex); s0 = np.sqrt(1/(3*r0**2 - 1) + 0j)
+    M = np.zeros((3, 3))
+    for i in range(3):
+        j = int(np.argmin(abs(r0 - r[i]))); M[j, i] = np.real(s[i]/s0[j]).round(6)
+    return np.array(path), np.array(rs), M
+pA, rA, MA = loop(muN); pB, rB, MB = loop(-muN)
+assert np.array_equal(MA, [[1, 0, 0], [0, 0, -1], [0, 1, 0]]) and np.array_equal(MB, [[0, 1, 0], [-1, 0, 0], [0, 0, 1]])
+cA, cB = '#1f3b73', '#d9822b'
+fig = plt.figure(figsize=(8.6, 7.6))
+ax1 = fig.add_axes([0.07, 0.60, 0.40, 0.34]); ax1.set_aspect('equal')
+ax1.plot(pA.real, pA.imag, color=cA, lw=1.4); ax1.plot(pB.real, pB.imag, color=cB, lw=1.4)
+ax1.plot([muN, -muN], [0, 0], 'kx', ms=7); ax1.plot(0.1, 0, 'ko', ms=4)
+ax1.text(muN, -0.17, r'$+2/(3\sqrt{3})$', ha='center', va='top', fontsize=8); ax1.text(-muN, -0.17, r'$-2/(3\sqrt{3})$', ha='center', va='top', fontsize=8)
+ax1.text(0.1, 0.035, r'$\mu=0.1$', ha='center', fontsize=8)
+ax1.set_xlim(-0.65, 0.65); ax1.set_ylim(-0.32, 0.25); ax1.set_xlabel(r'Re $\mu$'); ax1.set_ylabel(r'Im $\mu$')
+ax1.set_title('(a) loops about the Nariai values', fontsize=9)
+ax2 = fig.add_axes([0.56, 0.60, 0.42, 0.34]); ax2.set_aspect('equal')
+for rs, col in ((rA, cA), (rB, cB)):
+    for i in range(3): ax2.plot(rs[:, i].real, rs[:, i].imag, color=col, lw=1.2)
+r0 = np.sort(np.roots([1, 0, -1, 0.1]).real)
+for i, x in enumerate(r0):
+    ax2.plot(x, 0, 'ko', ms=4); ax2.text(x, -0.13, f'$x_{i+1}$', ha='center', va='top')
+ax2.set_xlim(-1.35, 1.35); ax2.set_ylim(-0.6, 0.6); ax2.set_xlabel(r'Re $x$'); ax2.set_ylabel(r'Im $x$')
+ax2.set_title(r'(b) the roots: $x_2\leftrightarrow x_3$ (blue), $x_1\leftrightarrow x_2$ (orange)', fontsize=9.5)
+ax3 = fig.add_axes([0.22, 0.0, 0.56, 0.56], projection='3d')
+V = np.array(list(itertools.product([-1, 1], repeat=3)), float)
+E = [(a, b) for a in range(8) for b in range(a + 1, 8) if np.sum(abs(V[a] - V[b])) == 2]
+ax3.add_collection3d(Line3DCollection([(V[a], V[b]) for a, b in E], colors='0.6', lw=0.8))
+for k, col, lab in ((0, cA, r'$A$: axis $x_1$'), (2, cB, r'$B$: axis $x_3$')):
+    d = np.zeros(3); d[k] = 1.0; ax3.plot(*np.array([-1.7*d, 1.7*d]).T, color=col, lw=2.0)
+    t = np.linspace(0, np.pi/2, 40); u, v = [i for i in range(3) if i != k]
+    arc = np.zeros((40, 3)); arc[:, k] = 1.45; arc[:, u] = 0.55*np.cos(t); arc[:, v] = 0.55*np.sin(t)
+    ax3.plot(*arc.T, color=col, lw=1.6)
+    ax3.text(*(1.8*d), lab, color=col, fontsize=8.5, ha='center')
+ax3.plot(*np.array([[0, -1.7, 0], [0, 1.7, 0]]).T, color='0.35', lw=1.0, ls='--'); ax3.text(0, 1.8, 0, r'$x_2$', fontsize=8.5, color='0.35')
+ax3.set_box_aspect((1, 1, 1), zoom=1.35); ax3.set_axis_off(); ax3.view_init(elev=22, azim=35)
+ax3.set_xlim(-1.6, 1.6); ax3.set_ylim(-1.6, 1.6); ax3.set_zlim(-1.6, 1.6)
+ax3.text2D(0.5, 0.04, '(c) quarter turns of the frame', transform=ax3.transAxes, ha='center', fontsize=9)
+plt.savefig('figs/fig_cube.pdf'); plt.savefig('figs/fig_cube.png', dpi=180); plt.close()
+print('built figs/fig_cube.pdf')
