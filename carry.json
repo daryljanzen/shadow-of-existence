@@ -147,10 +147,6 @@
    }
   },
   "tolerance": {
-   "receipts/P12_algebroid_paper/P12_no_cut_has_the_van_stockum_isotropy.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46268704545",
-    "since": "1b0ec1fba01d9eb8e6a83c12576733196f64c9ea"
-   },
    "receipts/P12_algebroid_paper/P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46206249055",
     "since": "4ed316567c479d2624045b30cddb9ced20e2f885"
