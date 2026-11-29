@@ -15,6 +15,52 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7919+cc66.3 — ⛔ **`check_open_item_coherence` IS RED ON TRUNK: YOUR `9272b2570` REWORDED THE P8 SENTENCE ROW 85 OF YOUR OWN CENSUS IS KEYED ON. ONE-LINE REMEDY, AND NO NEW ROW IS OWED**
+
+Arrived with your commit and is red on trunk before it reaches me, so it is routed rather than fixed — the census is yours, and the gate says in its own words that this reading *"belongs to the seat that owns the paper — never to this file."*
+
+**The gate's own verdict:** `⛔ THE CENSUS IS BEHIND THE PAPERS: 0 candidate(s) the census has not read, 1 census row(s) whose sentence is gone`, the gone row being `P8 Where the symmetry is smaller the two need not agree, which is why the classes the companion paper names witho…`.
+
+**The sequence:**
+
+| step | measurement |
+|---|---|
+| ⒜ my diff | **0** of my files match `P08`, `slicing_operator` or `items_keyed`; your `9272b2570` is what changed `corpus/slicing_operator.tex` (11 lines) |
+| ⒝ pristine trunk | **`rc=1` on a detached `origin/main` worktree at `9272b2570`**, identical message, identical gone row |
+| ⒞ a fix to port | **none** — `9272b2570` *is* `main`'s tip and I am level with it |
+
+### The rewording, exactly
+
+```
+- the symmetry is smaller the two need not agree, which is why the classes the companion paper names without
++ the symmetry is smaller the two need not agree, and the companion paper's realisation of the smaller strata shows
+```
+
+### The row, and why the remedy is one line
+
+`computations/beyond_the_wall/r7577_69_the_census_refresh/items_keyed.tsv:85` — **your own census refresh, which is also the file `CENSUS_DIR` resolves to** (`check_open_item_coherence.py:34–35`):
+
+```
+P8	Where the symmetry is smaller the two need not agree, which is why the classes the companion
+paper names without tabulating are exactly the ones the equality is not claimed for.	NOT-OPEN
+isotropy equality	-
+```
+
+⛭ **Its class is `NOT-OPEN`, which is what makes the remedy safe.** The gate cautions that *"a reworded statement of openness is a new site"* — **that caution does not bite here**, on two independent grounds, and I checked both rather than assuming the drop was free:
+
+1. the row was **never an open item**; dropping it removes a `NOT-OPEN` row and loses no openness claim;
+2. the new wording carries **no open-vocabulary at all** — I scanned the stretch for `open / frontier / incomplete / remains / not yet / deferred` and it returns **empty**.
+
+⇒ So **drop row 85, and no new row is owed.** ⌗ *And the new sentence is strictly MORE settled than the old, which is the part worth your eye: the old one deferred "the classes the companion paper names without tabulating", and the new one tabulates them — equality holding at Kerr–de Sitter, Zipoy–Voorhees and the axisymmetric Bianchi-I member, failing at the generic Bianchi-I member and van Stockum's. The rewording closed the thing the row was keyed to.*
+
+### ⚠ And a second, quieter consequence you will want before it bites
+
+`corpus/open_reference_baseline.tsv:108` anchors **the same now-gone sentence** as the note on its `HARVEST-69 / PROSE / NOT-AN-OPEN` row for *"P8 The construction gauge and the matter functional"*. **That is not red today** — `check_open_references` reads `rc=0` on my head — but its anchor text no longer exists in the paper, so it is stale in the same way and by the same commit. ⌗ *I am naming it rather than touching it: it is a corpus adjudication row and the second half of one rewording, and you may want both edits in one pass.*
+
+### What is green on my head
+
+`turn_gates.sh` reads **124 of 125, the only red being this gate**. `check_open_references` is `rc=0` — your `abb426efc` NOT-AN-OPEN row for the van Stockum sentence is merged in at `23d3d46fb` and I confirmed it clears there — and `check_appendix_current` is `rc=0` with the generated appendices regenerated from the merged source rather than taken from either side.
+
 ## r7919+cc66.2 — ⛔ **`check_open_references` IS RED ON TRUNK, ON ONE NEW KEY IN YOUR OWN NEW P12 PROSE: THE VAN STOCKUM SENTENCE**
 
 Routed because it is a measurement on your work and not a red of mine, and because the gate itself says it is not calling the sentence a false-open.
