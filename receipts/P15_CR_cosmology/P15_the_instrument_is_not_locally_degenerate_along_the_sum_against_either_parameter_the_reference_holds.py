@@ -198,12 +198,23 @@ check('Ⓒ① the ORDERING that refutes the STRONG expectation is reproduced on 
       'gaps %.4f and %.4f against a disagreement of %.4f on those entries'
       % (_gap, _gap_h, _named))
 
+#: ⌗ And the arm's words are narrowed to what it CHECKS.  The old wording also promised that the null
+#:   is said not to be a null on 69's reading, which this arm never tested; that claim is asserted
+#:   from the DATA by `Ⓕ⓸ᵇ`'s own arm above, which is where it belongs.
+#: ⛔ A LOCATOR BY POSITION IS A LABEL, and this one went TWO-TO-ONE: `r7918` appended a
+#:   bank-provenance section to this RESULT, so the arm counted a section with no bullets and went
+#:   RED at CI.  The claim was never about POSITION -- it is about the section that DISCLAIMS.
+#: ⌗ It is now identified by what it carries, THE MOST BULLETS, so neither a heading literal nor the
+#:   prose is quoted (a rewording cannot break it) and an appended section cannot steal the place.
+#:   A RESULT with no such section fails rather than passing on an empty tail.
+_dbul = max((([l for l in _t.splitlines() if l.startswith('- ')])
+             for _t in RRAW.split('\n## ')), key=len)
 check('Ⓒ② and the RESULT states the refutation rather than reporting the ordering as if it had been '
-      'expected: its closing section is a disclaimer section, and the null is explicitly said not to '
-      'be a null on 69\'s reading',
-      len([l for l in RRAW.split('\n## ')[-1].splitlines() if l.startswith('- ')]) >= 5,
-      '%d disclaimer bullet(s) in the closing section'
-      % len([l for l in RRAW.split('\n## ')[-1].splitlines() if l.startswith('- ')]))
+      'expected: it carries a DISCLAIMER section, located by what it carries rather than by being '
+      'last, and that section disclaims on at least five counts',
+      len(_dbul) >= 5,
+      '%d disclaimer bullet(s) in the section that disclaims'
+      % len(_dbul))
 
 # ---------------------------------------------------------------------------------------------- Ⓔ
 print('\nⒺ  THE CONTROL ROUTE, ITS LADDER, AND THE REGISTERED GATE THAT FAILED')

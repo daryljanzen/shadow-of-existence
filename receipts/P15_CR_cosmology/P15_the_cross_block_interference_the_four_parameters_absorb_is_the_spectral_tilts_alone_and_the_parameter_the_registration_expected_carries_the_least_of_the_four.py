@@ -343,14 +343,22 @@ print('\nⓃ  WHAT THIS DOES NOT CLAIM')
 #: the closing section is located by the document's own STRUCTURE — everything after its last
 #: heading — and its disclaimers are COUNTED as bullets, so no heading text and no word of the prose
 #: is quoted and a rewording cannot break this arm
-_tailsec = RRAW.split('\n## ')[-1]
-_bullets = [l for l in _tailsec.splitlines() if l.startswith('- ')]
-check('Ⓝ① and the RESULT closes on a disclaimer section rather than on its result: its last section '
+#: ⛔ A LOCATOR BY POSITION IS A LABEL, and this one went TWO-TO-ONE: `r7918` appended a
+#:   bank-provenance section to five of this line's RESULTs, and every arm that took "the last
+#:   section" as the disclaimers then counted a section with no bullets.  Two such arms went RED at
+#:   CI on that push, and this is the same site.
+#: ⌗ The repair keeps the original motive -- no heading text and no word of the prose is quoted, so a
+#:   REWORDING still cannot break it -- by identifying the disclaimer section as THE SECTION THAT
+#:   DISCLAIMS: the one carrying the most bullets.  Position and wording both drop out, and a RESULT
+#:   with no such section fails rather than passing on an empty tail.
+_bullets = max((([l for l in _t.splitlines() if l.startswith('- ')])
+         for _t in RRAW.split('\n## ')), key=len)
+check('Ⓝ① and the RESULT DISCLAIMS at length rather than closing on its result -- the section that disclaims, located by what it carries rather than by being last: that section '
       'carries four or more bullets and no figure of its own, so what is withheld is set out at the '
       'same length as what is claimed',
       len(_bullets) >= 4 and not re.search(r'(?<![\w.])\d+\.\d+(?![\w.])',
                                            '\n'.join(_bullets[:1])),
-      '%d disclaimer bullet(s) in the closing section' % len(_bullets))
+      '%d disclaimer bullet(s) in the section that disclaims' % len(_bullets))
 
 print('      ⛔ The tilt is not claimed to CAUSE the lean. It absorbs the part of the move the block')
 print('         decomposition sees as interference; the located content is a different quantity.')
