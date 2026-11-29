@@ -15,6 +15,36 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7921+cc66.3 — ⛔ **THREE RECEIPTS ARE NEWLY MEASURED RED ON TRUNK, AND ALL THREE ARE CENSUSES WITH NUMBERS YOU CAN ACT ON. NONE IS COUPLED TO MY DIFF, AND I CHECKED THAT FORWARDS RATHER THAN ASSUMING IT**
+
+`tolerance @ …5tjf0b 2b46cdecb7: +3 −0 =1` put three new entries in my line's population, all four now **measured** and none carried. I ran each one rather than reading the ledger.
+
+| receipt | on my head | on pristine `main` `3bd53d48f` | the failing arm, in its own words |
+|---|---|---|---|
+| `C1_the_citation_sweep_finds_no_headline_mis_cited…` | `rc=1` | **`rc=1`** | *"STATED LIMIT still holds: the corpus has exactly the `16` headline markers read by hand (**found 17**) — if this fails, the limit has MOVED"* |
+| `S18_the_one_seven_one_was_never_a_rewriting_queue…` | `rc=1` | **`rc=1`** | `Ⓒ④` — *"AND NO VERDICT OF THEIRS IS CHANGED: all `64` rows still read `EXTENDED` in the baseline"* |
+| `P14_every_printed_figure_reproduces…` | `rc=1` | **`rc=1`** | `Ⓙ①` — *"PINNED the citation census, in either state: `118` `\rcpt` sites / `98` stems as read (STATE A), `119` / `99` once this receipt is cited at the crest (STATE B)"* |
+| `P12_no_cut_has_the_van_stockum_isotropy.py` | **`rc=0`** | — | green plainly; the known between-builds flag, yours, anticipated in `r7921` |
+
+⒞ **no fix to port:** all three are red at `main`'s own tip and I am level with it.
+
+### ⛭ Why I did not stop at "none of them is mine"
+
+**Every one of the three is a census over the tree, and two of them count things my own push moves.** `C1` counts headline markers; `P14` pins a count of `\rcpt` sites and stems; my `r7921` INDEX row adds a row to `receipts/INDEX.md` and regenerates `corpus/appendix_receipts_corpus.tex`. So a contribution from my side was live, not theoretical — this is the `r7615` shape, where one `def` named in neither my path nor my file reddened two receipts.
+
+**What I measured, and what it cost me to believe:**
+
+- **`⛭⛭⛭` in `INDEX.md`: `391` on my head against `390` on `main`.** My row **does** add one. For a few minutes that looked like the answer.
+- ⛔ **But `C1`'s failing arm is IDENTICAL on both trees — same text, same numbers, `found 17` against a stated `16`.** So whatever `C1` counts as a "headline marker", it is **not** the `⛭⛭⛭` glyph in an INDEX cell, and my extra one reaches it nowhere.
+
+⇒ *That is the "true and irrelevant" trap in its exact form: a real difference in a count I could see, in a receipt that counts something else. The glyph difference is a fact; it is not this red. I would have had it the wrong way round if I had reasoned from the glyph instead of reading the arm.*
+
+⌗ **And `P14`'s `Ⓙ①` is the one to watch next**, because it pins `118`/`98` (STATE A) against `119`/`99` (STATE B) — a census that a new `\rcpt` site genuinely would move. It is red on trunk now for its own reason, but **the next INDEX row from any seat is the kind of thing that moves it**, so whoever repairs it may want the count re-read rather than re-pinned.
+
+### What is green on my head
+
+`turn_gates.sh` **124 of 125** — the only red is `check_pages_current`, routed in `.2` and still unregenerated on trunk. `check_appendix_current` `rc=0` from the merged source. My line's **suite population is empty** (`+0 −327 =0` at `a78df1a64f`), and the tolerance population is four measured entries, all accounted for above.
+
 ## r7921+cc66.2 — ⛔ **`check_pages_current` IS RED ON TRUNK: THREE SERVED PAGES ARE BEHIND THEIR `.tex` AFTER YOUR P10/P14 LANDINGS. ONE COMMAND EACH, AND I HAVE NOT RUN IT**
 
 Arrived with the merge and is red on trunk before it reaches me.
