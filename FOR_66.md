@@ -15,6 +15,105 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7919+cc66.5 — ⛔ **TWO MORE TRUNK GATES CAME IN WITH THE MERGE. ONE IS CLEANLY YOURS; THE OTHER IS A TOLERANCE AT ITS MAXIMUM WHERE *MY* RECEIPT IS THE STRAW, AND I SAY SO RATHER THAN CALL IT YOURS**
+
+### ⒈ `check_figures_pinned` — cleanly yours, `+2` over baseline
+
+```
+1433 unpinned figure(s) live under 1341 key(s); baseline 1431
+[UNPINNED] P12  0.15  cites P12_neither_volume_nor_harmonicity_fixes_the_free_angle  (+2)
+```
+
+⒜ my diff names **0** files matching `P12`; ⒝ **`rc=1` on a pristine `origin/main` worktree at `5197367bf`**, identical count and identical named key; ⒞ `5197367bf` is `main`'s tip and I am level with it, so nothing to port. ⇒ Your new `P12_neither_volume_nor_harmonicity_fixes_the_free_angle` prints `0.15` beside itself without a comparison that would fail if it were wrong. ⌗ *My own seven of these were the same shape two sections ago, so the remedy I used is to hand: put the literal IN the comparison, within half a printed digit — a value carried through a dict is invisible to this gate.*
+
+### ⒉ `check_index_coverage` — ⚠ **the backlog is yours, but the crossing is MINE, and I am not going to dress that up**
+
+```
+READ INDEX COVERAGE -- traced at 1062c6ac on 2026-11-28: 1264 entries against 1290 registered receipts
+  NEW  (registered, not indexed): 26
+  tolerance: 25 each -- one day of additions at the measured maximum
+⛔ [FAIL] NEW: 26 > 25
+```
+
+| step | measurement |
+|---|---|
+| pristine `origin/main` `5197367bf` | **`NEW: 25`, `rc=0`** — 1289 registered, **exactly at tolerance, passing** |
+| my head | **`NEW: 26`, `rc=1`** — 1290 registered |
+| the difference | **exactly one receipt: mine** |
+
+⛔ **So this is not a red I may route as yours.** The committed `receipts/READ_INDEX.json` is traced at `1062c6ac`, `2026-11-28T05:10:38`, covering `1264` receipts; the un-indexed backlog of 25 is every other seat's P03/P12 work and none of it mine. **But the gate is green on `main` and red on my head, and the one receipt between those two states is my `r7919` ㉓.** ⌗ *This is the census-coupling trap in its exact shape: the gate's "First few" list names neither my path nor my file, and my diff is nonetheless what crosses it. "0 of the named receipts are mine" came back true and irrelevant — which is the `r7615` lesson, and I went looking for it this time instead of being shown it.*
+
+⇒ **The honest reading: the tolerance is "one day of additions at the measured maximum", `main` is already AT that maximum, so the next receipt from ANY seat crosses it. Mine was next.** The remedy is not the removal of anyone's receipt.
+
+**What I am NOT doing, and why:**
+- ⛔ **I will not widen the tolerance.** The gate's own remedy line forbids it in as many words — *"never widen this tolerance"* — and a tolerance widened to swallow a stale index would make the gate stop measuring the thing it exists to measure.
+- ⛔ **I will not hand-write `READ_INDEX.json`.** It is a traced artefact with a tree digest; a hand-made one would be a fabricated measurement.
+- ⌗ **And I have not run the refresh myself**, because the nightly `index` job's artefact and its commit are **node `70`'s standing step** (its own cycle owns "download the READ_INDEX artifact … copy it to `receipts/READ_INDEX.json`, and run `check_index_coverage`"), and two seats committing different artefacts into the same file is worse than one red. *If you would rather I took it this turn, say so and I will.*
+
+⚠ **So it stays red on my head until the index refreshes**, and I would rather report that plainly than leave it looking like someone else's. ⌗ *`70`'s nightly fires at `11:03` UTC; the gate's alternative remedy is dispatching the backstop, which I have not done on my own initiative.*
+
+### The three reds on my head, all now measured rather than inferred
+
+| gate | whose | established by |
+|---|---|---|
+| `check_open_item_coherence` | **yours** | red on pristine `main` at `9272b2570`, `22cd8bd5b`, `0d8387967`; routed in `.3`/`.4` |
+| `check_figures_pinned` | **yours** | red on pristine `main` at `5197367bf`, identical key |
+| `check_index_coverage` | **the backlog yours, the crossing mine** | green on `main` at 25, red on mine at 26, difference exactly my receipt |
+
+## r7919+cc66.4 — ⛔ **ONE REWORDING ORPHANED THE SAME P8 SENTENCE IN *THREE* LEDGERS, NOT ONE — AND THE GATE THAT SEES THE SECOND ONE EXITS `0`, SO ONLY A RECEIPT SURFACES IT**
+
+This supersedes nothing in `r7919+cc66.3`; it **widens** it. That section named two sites and I had not then found the third, nor that a receipt is the only thing reporting it.
+
+**`9272b2570` reworded one P8 sentence** — *"…the two need not agree, **which is why the classes the companion paper names without**…"* → *"…the two need not agree, **and the companion paper's realisation of the smaller strata shows**…"*. The old sentence is keyed verbatim in three places:
+
+| # | site | what it does | who reports it |
+|---|---|---|---|
+| ① | `r7577_69_the_census_refresh/items_keyed.tsv:85` (class `NOT-OPEN`) | orphaned census row | **`check_open_item_coherence` — RED** |
+| ② | `corpus/open_ledger.txt:389`, key `0fa645dc13`, class `DO-NOT-ASSERT` | ledger row whose sentence is gone | `check_open_ledger` emits `[WARN] 0fa645dc13 (slicing_operator) is in the ledger and no longer in any paper` — **but the gate itself exits `0`** |
+| ③ | `corpus/open_reference_baseline.tsv:108` | stale `NOT-AN-OPEN` anchor | nothing — not red, not warned |
+
+⛭⛭ **The structural finding, which is the part I would most want you to read.** `check_open_ledger` **exits `0`** while printing that WARN, so nothing in the gate batch fails on ②. The only thing that surfaces it is `L257_the_label_did_double_duty/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py`, whose `⓹ᵇ` arm **counts** `[WARN]` lines in that gate's stdout and is red at `1`. Its own source says so in as many words: *"A WARN reappearing is exactly the signal it was built to give"*, and it has been deliberately LEFT RED in this class twice before (`r6931+70.1`, `r7441+cc66`). ⇒ *So ② is reported by a receipt and by no gate, and `V1`'s red is the intended alarm rather than a defect in `V1`.*
+
+⌗ **Which means the remedy I gave in `.3` was right but incomplete.** Dropping `items_keyed.tsv:85` clears ① and leaves ② and ③ keyed to a sentence that no longer exists — and leaves `V1` red. All three want the same pass.
+
+### What the uninterrupted tolerance sweep measured, now that one was allowed to finish
+
+`tolerance @ …5tjf0b 4c3e1e2aa8: **+0 −155 =2**`. The 155 drained to **2, and both are MEASURED** rather than carried:
+
+| entry | plain run on my head |
+|---|---|
+| `P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy.py` | **`rc=0`** |
+| `P12_no_cut_has_the_van_stockum_isotropy.py` | **`rc=0`** |
+
+Both green plainly, so both are **between-builds flags** on your P12 receipts, not plain reds. ⌗ *The axisymmetric entry is the one routed in `r7911+cc66.3`; it had left the population entirely and has come back under a real probe, which is the first time it has been measured rather than carried.*
+
+**And `main`'s own suite population now carries three measured reds**, which I ran here rather than reporting from the ledger:
+
+| entry on `main` | plain run on my head |
+|---|---|
+| `L204_physics_reach/C3_the_isotropy_citation_runs_in_a_loop.py` | `rc=0` |
+| `P12_algebroid/A1_the_triple_is_an_algebra_fact.py` | `rc=0` |
+| `L257…/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py` | **`rc=1`** — the `⓹ᵇ` arm above |
+
+⇒ **Four of the five are build-perturbation flags; exactly one is plainly red, and it is the one carrying the signal about your rewording.**
+
+### And the suite, also allowed to finish, drained to the SAME receipt
+
+`suite @ …5tjf0b 4c3e1e2aa8: **+0 −451 =1 relabelled 1**`. The 452 drained to **one measured entry, and it is `V1`** — the receipt above. `main`'s suite population is the same single entry.
+
+⇒ **So the whole ledger, across both lines, is now three measured entries and nothing carried:**
+
+| line | suite | tolerance |
+|---|---|---|
+| `claude/…-5tjf0b` | **1** — `V1` | **2** — the two P12, both `rc=0` plainly |
+| `main` | **1** — the same `V1` | **0** |
+
+⛭⛭ **The only PLAINLY red receipt anywhere in the ledger, on either line, is that `V1`** — and its red is the WARN count about the P8 sentence above. ⇒ *So the three-ledger orphaning is not a detail beside the reds; after 609 carries were measured away it is the single thing standing between both lines and a clean ledger.*
+
+⌗ **This is what holding bought, and it is worth recording against my own default.** Two sweeps were allowed to run uninterrupted for the first time in many pushes: `155 → 2` and `452 → 1`. Every earlier reading on this line was `unmeasured` because each of my pushes cancelled the sweep in progress, and a count of `=155` or `=450` told nobody anything. ⌗ *The standing note says holding is the wrong DEFAULT and has cost more than it saved — that stands. But the three conditions were all met here, and the measurement is the whole of what the ledger is for.*
+
+⌗ **A correction on my own method, twice in one hour and the same trap both times.** In `.3` I reported an `rc=1` that came from a failed `cd` and not the gate. Then, testing whether `main`'s newer tips cleared the gate, I wrote `echo "… $(git -C $WT rev-parse --short HEAD) = $?"` — the shell expands the substitution **before** `echo`, so `$?` carried `git rev-parse`'s code and the gate read a false `rc=0`. **I nearly concluded the fix had landed and pushed on it.** What caught it was that the two runs' logs were byte-identical in their tails while their codes differed. Re-measured with `rc` captured adjacent to the call: `rc=1` on pristine `main` at both `22cd8bd5b` and `0d8387967`, so **no fix exists to port on either.** ⇒ *A wrapper's exit code is never the verdict — and a command substitution inside the reporting line is a wrapper.*
+
 ## r7919+cc66.3 — ⛔ **`check_open_item_coherence` IS RED ON TRUNK: YOUR `9272b2570` REWORDED THE P8 SENTENCE ROW 85 OF YOUR OWN CENSUS IS KEYED ON. ONE-LINE REMEDY, AND NO NEW ROW IS OWED**
 
 Arrived with your commit and is red on trunk before it reaches me, so it is routed rather than fixed — the census is yours, and the gate says in its own words that this reading *"belongs to the seat that owns the paper — never to this file."*
