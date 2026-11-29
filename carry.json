@@ -4427,15 +4427,6 @@
   }
  },
  "main": {
-  "suite": {
-   "receipts/L257_the_label_did_double_duty/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py": {
-    "gates": [
-     "\u24f9\u1d47"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46275896595",
-    "since": "22cd8bd5b7fdc1560053c76866cd284427659c19"
-   }
-  },
   "tolerance": {
    "receipts/P12_algebroid_paper/P12_no_cut_has_the_van_stockum_isotropy.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46283180869",
