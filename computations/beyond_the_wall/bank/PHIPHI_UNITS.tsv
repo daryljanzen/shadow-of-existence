@@ -10,17 +10,24 @@
 #    evidence named per row, so that a reader can audit the ruling instead of recomputing it.
 #    ⚠ ** A bank that is neither self-declaring nor listed here is REFUSED. **  Magnitudes are
 #    NEVER read to decide a row: every `evidence` field below cites a switch, a log line, a
-#    generator default or a directory the generator itself wrote, and never a bandpower's size.
+#    generator default, or a RE-RUN that reproduced the bank's own bytes -- and never a
+#    bandpower's size.
+#    ⛭ ** THE STRONGEST ROWS SAY `REPRODUCED`, AND THEY ARE THE TWO THE LIMIT DEPENDS ON. **
+#    `gen_phiphi.sh:15` takes the output directory from `PPOUT`, which a CALLER sets, so a
+#    directory NAME is a human label and not a record the generator wrote.  Rather than lean on
+#    one, `r7926` regenerated a point of each contested bank at the switches its name claims and
+#    compared bit for bit; a bit-identical re-run confirms the whole switch set at once.  The two
+#    rows that were not reproduced say so in their own evidence field.
 #
 # A grid file's OWN `switches` record wins over this table for the units state.  The amplitude and
 # pivot are taken from this table for every bank now committed, because no banked file records them.
 # `ns` is always read from the grid file's own `switches` and never from here.
 #
 # bank	units	a_s	k_pivot	evidence
-phiphi_grid_eta4000	relative	-	-	generated before r7884 so it declares nothing; PRIMNORM defaults OFF in phiphi.py:54 and r7856's own control checked the default-off path against the banked vectors
-phiphi_grid_eta4000_bvel1_primnorm1	absolute	2.1e-9	0.05	the directory name the generator wrote records PRIMNORM=1; PRIM_AS and PRIM_KPIVOT unset at that run so phiphi.py:55-56 defaults stand
-phiphi_grid_eta4000_bvel1_primnorm1_nufd_only	absolute	2.1e-9	0.05	as above; this is the carry half of the composite limits_nuhier.py assembles
+phiphi_grid_eta4000	relative	-	-	REPRODUCED: r7926 regenerated lcdm_S000 at this bank's recorded switches with PRIMNORM unset and got its bandpowers BIT-IDENTICALLY, max|diff| = 0.000e+00; PRIMNORM also defaults OFF at phiphi.py:54
+phiphi_grid_eta4000_bvel1_primnorm1	absolute	2.1e-9	0.05	not reproduced directly; it is the same generator path as the nufd_only bank below, which r7926 DID reproduce bit-identically at PRIMNORM=1, and its own points carry no switch that changes the normalisation
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_only	absolute	2.1e-9	0.05	REPRODUCED: r7926 regenerated lcdm_S000 at BVEL=1 NUFD=1 PRIMNORM=1 with PRIM_AS and PRIM_KPIVOT unset and got its bandpowers BIT-IDENTICALLY, max|diff| = 0.000e+00; this is the carry half of the composite limits_nuhier.py assembles
 phiphi_grid_eta4000_bvel1_primnorm1_nuhier	absolute	2.1e-9	0.05	its own switches declare PRIMNORM=1 and its per-file .log siblings carry __SWITCHES__ ... PRIMNORM=1; neither records an amplitude, so the phiphi.py defaults stand
-phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff	absolute	2.1e-9	0.05	directory name written by the generator at PRIMNORM=1; amplitude unset at that run
-phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044	absolute	2.1e-9	0.05	directory name written by the generator at PRIMNORM=1; amplitude unset at that run
-phiphi_grid_ics_eta4000_bvel1	relative	-	-	r7856's pre-normalisation ICS grid; generated before r7884 and before the PRIMNORM path existed in the form phiphi.py now carries
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff	absolute	2.1e-9	0.05	not reproduced directly; many of its points are BYTE-IDENTICAL to the reproduced nufd_only bank's, and the switch that distinguishes it changes the species count and not the normalisation
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044	absolute	2.1e-9	0.05	not reproduced directly; as for the dneff bank, points byte-identical to the reproduced nufd_only bank's and an offset switch that does not touch the normalisation
+phiphi_grid_ics_eta4000_bvel1	relative	-	-	r7856's pre-normalisation ICS grid: generated before r7884 and before the PRIMNORM switch existed in the form phiphi.py:54 now carries, so the default-off path is the only one it could have taken; not reproduced, and no limit on this line reads it

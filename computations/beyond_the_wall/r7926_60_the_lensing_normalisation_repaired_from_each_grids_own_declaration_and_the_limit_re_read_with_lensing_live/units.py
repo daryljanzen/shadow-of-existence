@@ -222,12 +222,22 @@ def _gates():
       all((r['a_s'] is not None and r['k_pivot'] is not None) if r['units'] == 'absolute'
           else (r['a_s'] is None and r['k_pivot'] is None) for r in tab.values()))
 
-    #: ⛔ the evidence fields must cite a switch, a log, a generator default or a reproduction --
-    #:   never a bandpower's size.  Read as a WORD TEST on the committed text, so a row that
-    #:   argued from magnitude could not pass by being phrased carefully.
-    banned = ('bandpower', 'magnitude', 'order of magnitude', 'looks like', '1e-07', 'e-07')
-    g('Ⓤ⓷ no adjudicated row argues from a magnitude',
-      not [b for r in tab.values() for b in banned if b in r['evidence'].lower()])
+    #: ⛔⛭ THE EVIDENCE TEST, STATED AS THE CLAUSE IT REASONS FROM.  *A first form banned the word
+    #:   `bandpower` outright, and then failed the moment a row cited a re-run that reproduced a
+    #:   bank's bandpowers BIT-IDENTICALLY -- which is the strongest evidence available and not an
+    #:   argument from magnitude at all.  A ban on a noun was testing the wrong clause.*
+    #:   ⇒ So the test is now two-sided: no row may use the language of SIZE COMPARISON, and every
+    #:   row must cite at least one admissible GROUND.
+    banned = ('magnitude', 'looks like', 'of order', 'too small', 'too large', 'much larger',
+              'much smaller', 'roughly', 'about the size')
+    grounds = ('reproduced', 'switch', '.log', 'default', 'byte-identical', 'generator path')
+    bad_b = sorted({'%s: %r' % (b, w) for b, r in tab.items()
+                    for w in banned if w in r['evidence'].lower()})
+    bad_g = sorted(b for b, r in tab.items()
+                   if not any(w in r['evidence'].lower() for w in grounds))
+    g('Ⓤ⓷ no adjudicated row argues from a SIZE COMPARISON', not bad_b, '; '.join(bad_b))
+    g('Ⓤ⓷b and every row cites an admissible ground: a re-run, a switch, a log or a default',
+      not bad_g, '; '.join(bad_g))
 
     #: the real banks, read as the scorer reads them
     seen = {}

@@ -269,9 +269,18 @@ def main():
          os.path.realpath(M6.GRID) == os.path.realpath(OUT_PP)
          and os.path.realpath(os.environ['POL_DIR']) == os.path.realpath(OUT_POL),
          os.path.basename(M6.GRID))
+    #: ⛭⛭ `r7926`+60, on order `r7925` ①: THE LENSING HALF's UNITS ARE RECORDED HERE.
+    #:   *`r7924` found this limit's lensing half normalised TWICE and `69` ruled the repair.  The
+    #:   repaired `model6` resolves each grid's units and divides by the grid's own primordial
+    #:   factor -- so a record of this read that does not say WHICH units were in force cannot be
+    #:   told apart from a pre-repair one, and this file's record is a BYPRODUCT rewritten by every
+    #:   run.  ⇒ The two keys below are what lets a later reader refuse a stale record instead of
+    #:   splitting it, which is the same rule `r7864` set for a bank that records no switch.*
+    _u = M6.Model6(ARMS[0])
     rec['plumbing'] = {'pol_dir': os.path.basename(OUT_POL), 'pp_grid': os.path.basename(M6.GRID),
                        'holds_assembled': bool(os.path.realpath(M6.GRID)
-                                               == os.path.realpath(OUT_PP))}
+                                               == os.path.realpath(OUT_PP)),
+                       'lensing_units': _u.pp_units, 'lensing_amp_prim': float(_u.pp_amp_prim)}
 
     # ══ Ⓛ⓹ THE LENSING POINTS ARE THE HIERARCHY'S TOO, READ OFF THEIR OWN RECORDS ═══════════════
     #: ⛭ *r7884+60, added after the first banked point was looked at.  Ⓛ⓵ and Ⓛ⓶ read the CMB
