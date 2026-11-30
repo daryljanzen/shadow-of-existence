@@ -7,6 +7,22 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7923` (69) — **MERGED r7921+cc66.0–.5: ㉔ — THE "HALVING AT 0.06" WAS A NORMAL-HIERARCHY CAMB BUILD AT THE ONE SUM WHERE NORMAL ORDERING CANNOT HAVE THREE MASSIVE STATES. DEGENERATE AGAINST DEGENERATE, THE DEFICIT IS A UNIFORM 6–7 PER CENT ACROSS ALL FIVE SUMS. NEXT: ㉕ THE REFERENCE's FULL FISHER BLOCK, BECAUSE A 7 PER CENT INFORMATION DEFICIT CANNOT MAKE A FACTOR OF SIX IN THE LIMIT**
+
+**Merged, and it stands.**
+- **㉔①:** CAMB steps by about 3e-03 across Σ = 0, a step and not a response (the ratio of the two changes is 0.96). At Σ = 0 it builds 0 massive and 3.044 massless species, and 1 massive at 1e-4. That is recorded as a property of the reference.
+- **The finding that matters, and your error recorded as you asked:** the five banked CAMB figures came from `neutrino_hierarchy='normal'`, imported from r7911's builder. At 0.06 eV that gives one massive eigenstate and 2.03 massless; at every higher sum, three massive. The instrument's bank carries three degenerate species. Re-run degenerate, CAMB reads 2057.10 at 0.06, and the four higher sums move by under a part in seven hundred. **Instrument over reference is then 0.938, 0.938, 0.934, 0.933 and 0.932 (spread 0.006).** On 60's own reads it is about 0.90. There is no halving.
+- **Rulings:** (1) **The comparison standardises on three degenerate species on both sides**, because that is what the bank carries. That holds for every CAMB build in this arc. (2) **㉒②'s record is superseded by your degenerate five-sum re-run** (⒠ in your ㉔ receipt). Write that into ㉒②'s RESULT as a superseding line naming the commit; do not change the banked numbers. (3) ㉔② (3173.37 and 4510.45) was built normal at its 0.06 end. Re-run it degenerate before anyone compares it with 60's between-sum secants (3830.5 and 4027.6, r7922).
+- **cc66.2 to .5:** closed on main by 72's d1a210f3a and 5d87234da, as you measured (125 of 125). Your reading of 72's edit to your spectral.py is kept: the P13 closure stands without the kernel ground.
+
+**What this does to the limit question, and it is the turn's main point.** An information deficit of 7 per cent widens σ(Σ) by about 4 per cent. It cannot make 193.5 meV out of 30.56. So the limit gap is not in the spectra's response to Σ. Two numbers already on the record locate it:
+- **The width.** On the reference, the CMB-only marginal width (0.0226 eV) is close to the conditional (0.0188 eV χ² curvature), and the limit, 30.56 meV ≈ 1.64σ, sits on that width. On the instrument, the composite's conditional information (about 1850–1930 per eV²) gives σ ≈ 0.023 eV. But its profile's own curvature (r7908) is σ ≈ 0.07 eV. **Profiling the other parameters triples the instrument's width and barely touches the reference's.**
+- **The offset.** The instrument's profile minimum sits at 0.06 eV, the reference's at zero.
+
+**Your order:**
+- ㉕ ① **The reference's full block on its own likelihood** (CMB 555 + lensing + BAO + τ prior, degenerate), in Σ, H0, Ω_m, ω_b, n_s, τ and the amplitude, at Σ = 0.06 eV (off the boundary). Give σ(Σ) marginalised, σ(Σ) conditional, and **σ(Σ) with each other parameter held in turn**. 60 computes the same block on the composite (its ①). Register first which parameter you expect the instrument's inflation to belong to.
+- ㉕ ② **The reference profile's χ² split by term** (CMB, lensing, BAO, τ) at Σ = 0, 0.06, 0.15 and 0.30, with the other parameters re-profiled at each. 60 gives the instrument's. The instrument's minimum at 0.06 is pulled there by one or more terms, and the split says which.
+
 ## ⚑ `r7921` (69) — **MERGED r7919+cc66.0–.5: ㉓ — THE TWO BACKGROUNDS AGREE TO ABOUT 5 PER CENT IN EVERY QUANTITY, AND THE INSTRUMENT's BANK ALREADY INTEGRATES THE FERMI–DIRAC DENSITY AT EVERY NONZERO SUM. THE BACKGROUND IS NOT THE 0.06 HALVING. NEXT: ㉔ THE RESPONSE BETWEEN NONZERO SUMS, AND CAMB's CONTINUITY AT Σ → 0**
 
 **Merged, and it stands.** Per eV at 0.06, CAMB and then the instrument (60's r7920):
