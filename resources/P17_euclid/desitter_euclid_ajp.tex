@@ -1,0 +1,198 @@
+% AJP asks for REVTeX in the Physical Review B preprint format.
+\documentclass[aps,prb,preprint,amsmath,amssymb]{revtex4-2}
+\usepackage{graphicx}
+\usepackage{bm}
+\usepackage{amsthm}
+
+\newcommand{\pow}{\mathrm{pow}}
+\newtheorem{proposition}{Proposition}
+
+\begin{document}
+
+\title{De Sitter's light cones in Euclid's quantity}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\date{\today}
+
+\begin{abstract}
+De Sitter space is the hyperboloid $-x_0^{2}+|\bm X|^{2}=\alpha^{2}$ in a flat space of one more dimension, and its waist $x_0=0$ is a circle (a sphere, in general) of radius $\alpha$. Read from above, the hyperboloid's equation says that the power of a point's foot with respect to the waist, $|\bm X|^{2}-\alpha^{2}$, is the square of the point's height. Euclid's theorem on the tangent from an external point (\emph{Elements} III.36) then becomes a statement about light: the tangent from the foot is the shadow of a light ray, every straight line ruled on the hyperboloid is such a tangent lifted, and the light cone of a point meets the waist's plane in the circle about its foot whose radius is its height, a circle orthogonal to the waist. The chord of contact, which pole--polar duality, the radical axis and inversion each construct by their own route, is the point's horizon on the waist; along any secant the nearer meeting point is timelike-separated from the point and the farther one spacelike, the interval vanishing at the geometric mean of the two segments. The identity is the classical one by which Laguerre's geometry of oriented circles and the M\"obius and Lie geometry of spheres identify de~Sitter space with a space of circles; what is new here is reading causal structure off the overhead figure with nothing but a compass, a straightedge and Euclid. The construction also bounds itself: it works for this one circle and for no other, and the theorems that do not use it (Ptolemy's, La Hire's, Casey's) return nothing.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+De Sitter space is usually met in coordinates: a static patch with a horizon at $r=\alpha$, or an expanding slicing with scale factor $\cosh(t/\alpha)$ or $e^{t/\alpha}$~\cite{Spradlin2001,Moschella2006}. Its geometry is simpler than any of these. It is a hyperboloid in a flat space of one more dimension, and its light rays are straight lines lying on that hyperboloid~\cite{Lasenby2005,Spradlin2001}. Students who have drawn the hyperboloid have seen its light cones; what they usually have not seen is that the same figure, viewed from above, is a figure of plane geometry that Euclid could have drawn, and that every causal question about a point and the hyperboloid's waist is answered there by classical plane geometry.
+
+The key is one identity. A point $P$ of the hyperboloid stands at height $x_0$ above a foot $\bm X$ in the plane of the waist, and the hyperboloid's equation reads
+\begin{equation}\label{eq:key}
+|\bm X|^{2}-\alpha^{2}=x_0^{2}.
+\end{equation}
+The left side is the \emph{power} of $\bm X$ with respect to the waist, the quantity behind Propositions 35 and 36 of Euclid's Book~III, which Steiner named in 1826~\cite{Steiner1826}. The right side is the point's height squared. In a space with signature $(-,+,\dots,+)$ a displacement that runs as far across as it drops is a light ray. So the tangent from $\bm X$ to the waist, whose length is the square root of the power, is the shadow of a light ray from $P$.
+
+This identity is not new, and it is worth saying at the start where it comes from. In Laguerre's geometry of oriented circles each circle of the plane is a point of a three-dimensional Minkowski space, and two circles touch exactly when their points are null-separated~\cite{FillmoreSpringer1995}. In the M\"obius and Lie-sphere geometry of hyperspheres, the oriented spheres of $S^{n}$ are the points of de~Sitter space one dimension up~\cite{Cecil2008}. Equation~\eqref{eq:key} is the statement that the circle about $\bm X$ with radius $|x_0|$ cuts the waist at right angles, so the hyperboloid is the family of circles orthogonal to the waist (Sec.~\ref{sec:circles}). What this paper adds is the use of that identification in the other direction: starting from the hyperboloid a relativity student already knows, it reads the causal structure off the overhead figure, with compass and straightedge.
+
+Section~\ref{sec:hyperboloid} sets up the hyperboloid and its straight null rulings. Section~\ref{sec:power} proves that the tangent is null, and Sec.~\ref{sec:trace} draws a point's light cone on the waist's plane. Section~\ref{sec:chord} constructs the point's horizon on the waist three ways, and Sec.~\ref{sec:secant} reads timelike and spacelike separation off a secant. Section~\ref{sec:bound} shows why only one circle carries the signature. Section~\ref{sec:circles} connects the figure to Laguerre's circles and to the Cayley--Klein projective metric, and Sec.~\ref{sec:coda} closes with an algebraic coda on the horizons of a black hole in de~Sitter space. Every identity stated is verified numerically by a short script available as supplementary material, and Sec.~\ref{sec:problems} offers problems.
+
+\section{The hyperboloid and its rulings}\label{sec:hyperboloid}
+
+Take Minkowski space $\mathbb{R}^{1,n}$ with points $P=(x_0,\bm X)$, $\bm X\in\mathbb{R}^{n}$, and inner product
+\begin{equation}
+\eta(P,Q)=-x_0y_0+\bm X\cdot\bm Y .
+\end{equation}
+De Sitter space $\mathrm{dS}_n$ of radius $\alpha$ is the hyperboloid $\eta(P,P)=\alpha^{2}$, with the metric it inherits. Its \emph{waist} is the section $x_0=0$, the sphere $|\bm X|=\alpha$ of the horizontal plane; for $n=2$, the case drawn in the figures, it is a circle. The \emph{foot} of $P$ is $\bm X$, the point directly below it in the waist's plane. Every foot lies on or outside the waist, since $|\bm X|^{2}=\alpha^{2}+x_0^{2}$; no point of the hyperboloid stands above the disk the waist encloses.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.55\textwidth]{fig_hyperboloid.pdf}
+\caption{Two-dimensional de~Sitter space as the hyperboloid $-x_0^{2}+x^{2}+y^{2}=\alpha^{2}$, with its two families of straight null rulings (grey) and its waist (black). The two rulings through a point $P$ (red) are its light cone; each touches the waist at the point where the tangent from the foot $X$ touches it.}
+\label{fig:hyperboloid}
+\end{figure}
+
+A straight line $P+sK$ through $P$ stays on the hyperboloid when
+\begin{equation}
+\eta(P+sK,P+sK)=\alpha^{2}+2s\,\eta(P,K)+s^{2}\eta(K,K)=\alpha^{2}
+\end{equation}
+for every $s$, that is, when $\eta(K,K)=0$ and $\eta(P,K)=0$. The lines of the hyperboloid are therefore null lines, and they are exactly the null lines through $P$ in the hyperplane $\eta(P,Y)=\alpha^{2}$ tangent to the hyperboloid at $P$. Since a null geodesic of the hyperboloid is a curve whose tangent is null and whose acceleration is normal to the surface, these straight lines are null geodesics, and every null geodesic is one of them~\cite{Moschella2006}. For $n=2$ there are two through each point, one from each of the two families of rulings in Fig.~\ref{fig:hyperboloid}; in general they form a cone, the light cone of $P$:
+\begin{equation}\label{eq:lightcone}
+\text{light cone of }P=\{Y:\ \eta(Y,Y)=\alpha^{2},\ \eta(P,Y)=\alpha^{2}\}.
+\end{equation}
+
+Write a null direction through $P$ as $K=(1,\bm u)$ with $|\bm u|=1$. The condition $\eta(P,K)=0$ is $\bm X\cdot\bm u=x_0$, and the ruling reaches the waist's plane at $s=-x_0$, at the point
+\begin{equation}\label{eq:T}
+\bm T=\bm X-x_0\bm u .
+\end{equation}
+Two lines of algebra show what $\bm T$ is: $|\bm T|^{2}=|\bm X|^{2}-2x_0\,\bm X\cdot\bm u+x_0^{2}=|\bm X|^{2}-x_0^{2}=\alpha^{2}$, so $\bm T$ is on the waist; and $(\bm X-\bm T)\cdot\bm T=x_0\bm u\cdot(\bm X-x_0\bm u)=0$, so the segment from the foot to $\bm T$ is perpendicular to the radius at $\bm T$. \emph{The shadow of a ruling through $P$ is a tangent from the foot of $P$ to the waist, and the ruling meets the waist at the point of tangency.}
+
+\section{The power of a point is its height}\label{sec:power}
+
+For a point $\bm X$ and a circle of centre $\bm O$ and radius $\alpha$, Euclid proves (\emph{Elements} III.35--36~\cite{Euclid}) that every line through $\bm X$ meeting the circle at $\bm A$ and $\bm B$ has the same product $\overline{XA}\cdot\overline{XB}$, and that for $\bm X$ outside the circle this product is the square of the tangent from $\bm X$. Steiner shifted the emphasis from the chords to the point and named the constant the point's power~\cite{Steiner1826}:
+\begin{equation}\label{eq:pow}
+\pow(\bm X)=|\bm X-\bm O|^{2}-\alpha^{2}.
+\end{equation}
+With $\bm O$ the centre of the waist, Eq.~\eqref{eq:key} says
+\begin{equation}\label{eq:powheight}
+\pow(\bm X)=x_0^{2}:
+\end{equation}
+\emph{the power of the foot of a point with respect to the waist is the square of the point's height.}
+
+\begin{proposition}[The tangent is a light ray]\label{prop:null}
+Let $P=(x_0,\bm X)$ lie on the hyperboloid and let $\bm T$ be a point at which a tangent from $\bm X$ touches the waist. The displacement from $(0,\bm T)$ to $P$ is null, and the line through them is a ruling of the hyperboloid.
+\end{proposition}
+
+\begin{proof}
+The tangent length satisfies $|\bm X-\bm T|^{2}=|\bm X|^{2}-\alpha^{2}$ by Pythagoras on the right angle between radius and tangent, the tangent case of III.36. By Eq.~\eqref{eq:powheight} this is $x_0^{2}$, so $\eta(P-T,P-T)=-x_0^{2}+|\bm X-\bm T|^{2}=0$. Both $P$ and $(0,\bm T)$ lie on the hyperboloid and the displacement between them is null, so by Sec.~\ref{sec:hyperboloid} the line through them lies on it.
+\end{proof}
+
+Two features of the proposition deserve emphasis. The first is that the figure in the plane is a shadow. The waist's plane carries the positive-definite restriction of $\eta$, so no displacement \emph{within} it is null; what is null is the lifted displacement from the point of tangency up to $P$. The second is that the proposition uses two ingredients, and it is easy to count only one. One is the minus sign of the metric, without which the tangent's length and the point's height would be two numbers that happen to agree. The other is the power itself: Euclid proves a relation among segments, and Eq.~\eqref{eq:powheight} needs the invariant attached to the point.
+
+\section{The light cone drawn on the waist's plane}\label{sec:trace}
+
+The light cone of $P$ in the embedding space, $\eta(Y-P,Y-P)=0$, meets the plane $y_0=0$ where
+\begin{equation}\label{eq:trace}
+|\bm Y-\bm X|^{2}=x_0^{2}.
+\end{equation}
+This is the circle $C_P$ about the foot with radius equal to the height, drawn dashed in Fig.~\ref{fig:overhead}. By Eq.~\eqref{eq:key}, $|\bm X|^{2}=\alpha^{2}+x_0^{2}$: the distance between the centres of $C_P$ and the waist is the hypotenuse of a right triangle whose legs are their radii. \emph{The light cone's trace is orthogonal to the waist}, and it meets the waist exactly at the two points of tangency $\bm T_\pm$, where the radius of each circle is tangent to the other.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.65\textwidth]{fig_overhead.pdf}
+\caption{The view from above. The waist (solid circle) and the foot $X$ of a point $P$ at height $x_0$. The tangents from $X$ (red) touch the waist at $T_\pm$; the circle about $X$ of radius $|x_0|$ (dashed) is the light cone's trace, orthogonal to the waist through $T_\pm$. The chord $T_+T_-$ is $P$'s horizon on the waist. A secant from $X$ meets the waist at a near point $N$, timelike-separated from $P$, and a far point $F$, spacelike-separated.}
+\label{fig:overhead}
+\end{figure}
+
+The trace also sorts the rest of the waist. For a point $Y=(0,\bm Y)$ on the waist, the interval from $P$ is
+\begin{equation}\label{eq:interval}
+\eta(Y-P,Y-P)=-x_0^{2}+|\bm Y-\bm X|^{2},
+\end{equation}
+negative inside $C_P$, zero on it, and positive outside. Since $\eta(Y-P,Y-P)=2\alpha^{2}-2\eta(P,Y)$ for two points of the hyperboloid, the sign also decides whether $P$ and $Y$ lie on a common timelike geodesic, which they do exactly when $\eta(P,Y)>\alpha^{2}$~\cite{Moschella2006}. So the arc of the waist inside the dashed circle is the part of the waist in causal contact with $P$: in its past if $x_0>0$, in its future if $x_0<0$. The rest of the waist cannot exchange a signal with $P$. In $\mathrm{dS}_n$ the same reading holds with spheres in place of circles: $C_P$ is an $(n-1)$-sphere orthogonal to the waist, and the two meet in an $(n-2)$-sphere bounding the cap of the waist that $P$ can see.
+
+\section{The horizon on the waist, three ways}\label{sec:chord}
+
+The boundary of what $P$ sees on the waist is marked by $\bm T_\pm$, and the line through them, the \emph{chord of contact}, can be constructed by three classical routes that share no machinery. That they agree is elementary; what is worth seeing is that each one is a different piece of the causal structure.
+
+\emph{Pole and polar.} The polar of $\bm X$ with respect to the waist is the line $\bm X\cdot\bm Y=\alpha^{2}$~\cite{Coxeter1987b}. It passes through $\bm T_\pm$, since $\bm X\cdot\bm T=\bm T\cdot\bm T+(\bm X-\bm T)\cdot\bm T=\alpha^{2}$. Physically, it is the trace on the waist's plane of the hyperplane tangent to the hyperboloid at $P$: setting $y_0=0$ in $\eta(P,Y)=\alpha^{2}$ gives exactly $\bm X\cdot\bm Y=\alpha^{2}$. Since $\eta(P,Y)=\bm X\cdot\bm Y$ for any $Y$ on the waist, the side of the polar facing $\bm X$, where $\bm X\cdot\bm Y>\alpha^{2}$, is precisely the causally connected arc of Sec.~\ref{sec:trace}.
+
+\emph{Radical axis.} The radical axis of two circles is the locus of points with equal power with respect to both. For the waist and $C_P$ it is
+\begin{equation}
+|\bm Y|^{2}-\alpha^{2}=|\bm Y-\bm X|^{2}-x_0^{2}
+\ \Longleftrightarrow\
+2\bm X\cdot\bm Y=|\bm X|^{2}-x_0^{2}+\alpha^{2}=2\alpha^{2},
+\end{equation}
+the same line. The reason is visible in the embedding: the waist is the trace of the hyperboloid, $C_P$ the trace of $P$'s light cone in the embedding space, and their equations differ by the linear equation of the tangent hyperplane. The radical axis is the trace of the difference.
+
+\emph{Inversion.} Inversion in the waist sends $\bm Y$ to $\alpha^{2}\bm Y/|\bm Y|^{2}$. The circle on $\overline{OX}$ as diameter passes through $\bm T_\pm$, since the angle at each is right (Thales); its equation is $|\bm Y|^{2}=\bm X\cdot\bm Y$, and its image under inversion is $\bm X\cdot\bm Y=\alpha^{2}$, the chord of contact once more.
+
+The three routes are three faces of one fact: the light cone of $P$ on the hyperboloid is the section by its tangent hyperplane, Eq.~\eqref{eq:lightcone}, and the chord of contact is where that section meets the waist.
+
+\section{Tangent and secant: timelike, null, spacelike}\label{sec:secant}
+
+Draw any line from the foot $\bm X$ that cuts the waist, at a near point $\bm N$ and a far point $\bm F$. Euclid III.36 says $\overline{XN}\cdot\overline{XF}=\pow(\bm X)=x_0^{2}$, so the tangent length $|x_0|$ is the geometric mean of the two segments and
+\begin{equation}
+\overline{XN}<|x_0|<\overline{XF}.
+\end{equation}
+By Eq.~\eqref{eq:interval}, the near point is timelike-separated from $P$ and the far point spacelike. Along the secant, the interval from $P$ to a point of the plane at distance $t$ from $\bm X$ is $-x_0^{2}+t^{2}$, which vanishes at $t=\sqrt{\overline{XN}\cdot\overline{XF}}$, where the secant crosses $C_P$. The tangent is the limiting secant whose two meeting points merge: the timelike and spacelike points coalesce into the single null one. Euclid's distinction between lines that cut, touch and miss a circle becomes a causal one: a sightline from the foot that cuts the waist meets it once inside the light cone's trace and once outside, one that touches it does so along the shadow of a light ray, and one that misses it meets no point of the waist at all.
+
+\section{One circle, and only one}\label{sec:bound}
+
+Equation~\eqref{eq:powheight} is a fact about one circle: the waist. The power of $\bm X$ with respect to any other circle of the plane is a perfectly good Euclidean quantity, but it is not a height, because Eq.~\eqref{eq:key} is the hyperboloid's own equation and the hyperboloid has one waist. This bounds what classical circle geometry can say about de~Sitter's causal structure, and the bound is sharp. A theorem whose quantity is the power with respect to the waist carries the signature with it: III.36, the polar, the radical axis and the inversion above all do. A theorem built from other quantities returns plane geometry unchanged. Ptolemy's theorem relates chords~\cite{CoxeterGreitzer1967}; La Hire's reciprocity, that $\bm Y$ lies on the polar of $\bm X$ exactly when $\bm X$ lies on the polar of $\bm Y$, is a statement about a symmetric bilinear relation~\cite{Coxeter1987b}; Casey's theorem on bitangents uses powers with respect to circles other than the waist~\cite{Casey1866}. All three hold on the figure, and none says anything causal.
+
+La Hire's reciprocity fails to transfer for a second, sharper reason. The polar of an external foot $\bm X$ crosses the interior of the waist, where $\pow<0$ and the hyperboloid has no point. Only the two ends of the chord of contact are lifts of points of de~Sitter space; its interior runs through the hole. A reciprocity that runs through that interior relates feet of which at most one belongs to the hyperboloid.
+
+\section{Two classical readings of the figure}\label{sec:circles}
+
+\emph{De Sitter space as the space of circles.} Read Eq.~\eqref{eq:key} as Laguerre would. The point $P=(x_0,\bm X)$ names the circle about $\bm X$ with signed radius $x_0$, the sign giving its orientation. Laguerre's geometry puts the oriented circles of the plane at the points of a Minkowski space $\mathbb{R}^{1,2}$, and two circles are in oriented contact exactly when their points are null-separated; Fillmore and Springer define that separation as Steiner's power extended from a point and a circle to two circles~\cite{FillmoreSpringer1995}. The hyperboloid is the set of circles orthogonal to the waist, and the figure has a second meaning, in which the statements above become statements about circles. A null separation between two points of the hyperboloid is the contact of two circles orthogonal to the waist. A ruling is a pencil of such circles all touching one another at one point $\bm T$ of the waist, their common tangent there being the radius $OT$. The points of the ruling through $\bm T$ are $(s,\bm T+s\bm t)$, with $\bm t$ a unit tangent to the waist at $\bm T$, and the circle about $\bm T+s\bm t$ of radius $|s|$ passes through $\bm T$ perpendicular to $OT$ for every $s$. In higher dimensions the oriented spheres of $S^{n}$ are the unit spacelike vectors of $\mathbb{R}^{n+1,1}$, the points of de~Sitter space one dimension up, and this is the starting point of Lie-sphere geometry~\cite{Cecil2008}.
+
+\emph{The Cayley--Klein reading.} The null cone $\eta(Y,Y)=0$ of the embedding space plays the role of Cayley's \emph{absolute}~\cite{Cayley1859,Klein1871}. If $P$ and $Q$ lie on a common timelike geodesic with proper time $\tau$ between them, the straight line through $P$ and $Q$ in the embedding space meets the null cone at two points $A$ and $B$, and
+\begin{equation}
+\tau=\frac{\alpha}{2}\,\bigl|\ln (P,Q;A,B)\bigr|,
+\end{equation}
+where $(P,Q;A,B)$ is the cross-ratio of the four points on the line. The radius $\alpha$ is thus the constant of a projective geometry whose absolute is the light cone. The polar of $P$ with respect to the absolute, the hyperplane $\eta(P,Y)=0$ through the origin, is Lorentzian because $\eta(P,P)=\alpha^{2}>0$, and it cuts the hyperboloid in a totally geodesic $\mathrm{dS}_{n-1}$; for $n=2$ it is the timelike geodesic of points $\eta$-orthogonal to $P$. The polar of $P$ with respect to the hyperboloid, the tangent hyperplane $\eta(P,Y)=\alpha^{2}$, is parallel to it, and Eq.~\eqref{eq:lightcone} says that this second polar cuts the hyperboloid in $P$'s light cone. Pole and polar thus appear twice: with respect to the waist in the overhead figure (Sec.~\ref{sec:chord}), and with respect to the hyperboloid in the embedding, the first being the trace of the second.
+
+\section{Coda: the horizons of a mass in de~Sitter space}\label{sec:coda}
+
+A mass $M$ placed in de~Sitter space gives the Schwarzschild--de~Sitter metric, with $f(r)=1-2M/r-r^{2}/\alpha^{2}$ in units $G=c=1$. Its horizons are the roots of the depressed cubic
+\begin{equation}\label{eq:cubic}
+r^{3}-\alpha^{2}r+2M\alpha^{2}=0 .
+\end{equation}
+Below the Nariai mass, $27M^{2}<\alpha^{2}$, the discriminant $4\alpha^{6}-108M^{2}\alpha^{4}$ is positive and the three roots are real: the black hole's horizon, the cosmological horizon, and a negative root. Vi\`ete's trigonometric solution gives them as
+\begin{equation}
+r_k=\frac{2\alpha}{\sqrt3}\cos\!\Bigl[\tfrac13\arccos\Bigl(-\frac{3\sqrt3\,M}{\alpha}\Bigr)-\frac{2\pi k}{3}\Bigr],\quad k=0,1,2,
+\end{equation}
+a form Visser uses to compute products of the horizon areas~\cite{Visser2013}. The trigonometric form is not a convenience. As a polynomial in $r$ over the field of rational functions of $M$, Eq.~\eqref{eq:cubic} is irreducible: a root $r(M)$ that was a rational function of degree $d$ in $M$ would give $2M\alpha^{2}=\alpha^{2}r-r^{3}$ of degree $3d$, never $1$. An irreducible cubic with three real roots is the \emph{casus irreducibilis}, and for it no root can be written in real radicals: Cardano's formula must pass through the complex numbers to reach the real horizon radii~\cite{vanderWaerden1985}. Above the Nariai mass the discriminant is negative, one root is real, and Cardano's formula delivers it in real radicals. The classical algebra of the cubic, like the classical geometry of the circle, has something to say about de~Sitter space once its quantities are read in the right figure.
+
+\section{Problems for students}\label{sec:problems}
+
+\begin{enumerate}
+\item Show that through each point of $\mathrm{dS}_2$ there are exactly two straight lines lying on the hyperboloid, and that they meet the waist at the points of tangency of the two tangents from the point's foot.
+\item A point of $\mathrm{dS}_2$ stands at height $x_0=\alpha$. Find the angle its two tangents make at the foot, and the fraction of the waist it is in causal contact with. (Answer: $90^\circ$ and one quarter.)
+\item Show that the arc of the waist inside $C_P$ shrinks to a point as $x_0\to0$ and approaches half the waist as $|x_0|\to\infty$. Interpret both limits physically.
+\item Verify by direct substitution that inversion in the waist maps the circle on $\overline{OX}$ as diameter onto the polar of $\bm X$.
+\item For two points $P=(x_0,\bm X)$ and $Q=(y_0,\bm Y)$ of $\mathrm{dS}_2$, show that the circles about $\bm X$ and $\bm Y$ of radii $|x_0|$ and $|y_0|$ touch exactly when $P$ and $Q$ are null-separated. Which kind of contact, internal or external, corresponds to which relative sign of $x_0$ and $y_0$?
+\end{enumerate}
+
+\begin{acknowledgments}
+Every identity in this paper is verified on random data by the Python script \texttt{euclid\_checks.py}, provided as supplementary material, and the figures are drawn by \texttt{euclid\_figures.py}.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{Spradlin2001} M.~Spradlin, A.~Strominger, and A.~Volovich, ``Les Houches lectures on de Sitter space,'' arXiv:hep-th/0110007 (2001).
+\bibitem{Moschella2006} U.~Moschella, ``The de Sitter and anti-de Sitter sightseeing tour,'' in \emph{Einstein, 1905--2005}, Progress in Mathematical Physics Vol.~47 (Birkh\"auser, Basel, 2006), pp.~120--133.
+\bibitem{Lasenby2005} A.~Lasenby and C.~Doran, ``Closed universes, de Sitter space and inflation,'' Phys.\ Rev.\ D \textbf{71}, 063502 (2005).
+\bibitem{Steiner1826} J.~Steiner, ``Einige geometrische Betrachtungen,'' J.\ Reine Angew.\ Math.\ \textbf{1}, 161--184 (1826).
+\bibitem{FillmoreSpringer1995} J.~P.~Fillmore and A.~Springer, ``New Euclidean theorems by the use of Laguerre transformations---some geometry of Minkowski $(2+1)$-space,'' J.\ Geom.\ \textbf{52}, 74--90 (1995).
+\bibitem{Cecil2008} T.~E.~Cecil, \emph{Lie Sphere Geometry: With Applications to Submanifolds}, 2nd ed.\ (Springer, New York, 2008).
+\bibitem{Euclid} Euclid, \emph{The Thirteen Books of the Elements}, translated by T.~L.~Heath, 2nd ed.\ (Dover, New York, 1956), Vol.~2, Book~III, Props.~35--36.
+\bibitem{Coxeter1987b} H.~S.~M.~Coxeter, \emph{Projective Geometry}, 2nd ed.\ (Springer, New York, 1987).
+\bibitem{CoxeterGreitzer1967} H.~S.~M.~Coxeter and S.~L.~Greitzer, \emph{Geometry Revisited} (Mathematical Association of America, Washington, DC, 1967).
+\bibitem{Casey1866} J.~Casey, ``On the equations and properties of the circles of a triangle,'' Proc.\ R.\ Irish Acad.\ \textbf{9}, 396--423 (1866).
+\bibitem{Cayley1859} A.~Cayley, ``A sixth memoir upon quantics,'' Philos.\ Trans.\ R.\ Soc.\ London \textbf{149}, 61--90 (1859).
+\bibitem{Klein1871} F.~Klein, ``\"Uber die sogenannte Nicht-Euklidische Geometrie,'' Math.\ Ann.\ \textbf{4}, 573--625 (1871).
+\bibitem{Visser2013} M.~Visser, ``Area products for stationary black hole horizons,'' Phys.\ Rev.\ D \textbf{88}, 044014 (2013).
+\bibitem{vanderWaerden1985} B.~L.~van der Waerden, \emph{A History of Algebra: From al-Khw\=arizm\=\i\ to Emmy Noether} (Springer, Berlin, 1985).
+\end{thebibliography}
+
+\end{document}
