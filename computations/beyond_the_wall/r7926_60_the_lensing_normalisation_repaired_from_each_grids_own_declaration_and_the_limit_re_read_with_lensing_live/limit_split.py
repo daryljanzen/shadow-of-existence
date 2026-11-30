@@ -151,10 +151,25 @@ def main():
     lens = np.array([r['lensing'] for r in rows])
     cc = np.asarray(CC66_LENS, float)
     out['lensing_span'] = float(lens.max() - lens.min())
-    g('Ⓣ⓷ the lensing term is LIVE here and FALLS with the sum, where the reference`s RISES',
-      bool(np.all(np.diff(lens) < 0.0)) and bool(np.all(np.diff(cc) > 0.0)),
-      'this: %s   reference: %s' % (' -> '.join('%.3f' % v for v in lens),
-                                    ' -> '.join('%.2f' % v for v in cc)))
+    out['lensing_monotone_on_profile'] = bool(np.all(np.diff(lens) < 0.0))
+    #: ⛭⛭ ⛔ **TWO DIFFERENT OBJECTS, AND THE REGISTERED READING IS REFUTED ON THE SECOND.**
+    #:   *`repair_check.py` measured this term AT FIXED PARAMETERS, on `r7888`'s banked points: it
+    #:   falls `547.04` across `0` to `0.30 eV`, monotonically, which is what made `Ⓑ⓵`'s direction
+    #:   predictable.  ALONG THE RE-READ PROFILE it does not: the other five parameters are
+    #:   re-optimised at every node with lensing live, and they absorb almost the whole of that
+    #:   preference.  What is left spans about one unit and is NOT monotone -- it falls to `0.15`
+    #:   and rises again at `0.30`.*
+    #:   ⇒ So "the live lensing half prefers more mass" is TRUE of the response at fixed parameters
+    #:   and FALSE of the term's value along the profile, and the two were one sentence in the
+    #:   registration.  The gate asserts the pair rather than the sentence.
+    g('Ⓣ⓷ the lensing term is LIVE -- it spans about a unit where it spanned 5.4e-07 -- and it is '
+      'NOT monotone along the profile, which REFUTES the registered reading of its own direction',
+      (lens.max() - lens.min()) > 0.5 and not bool(np.all(np.diff(lens) < 0.0)),
+      'this: %s   the reference`s, which rises: %s'
+      % (' -> '.join('%.3f' % v for v in lens), ' -> '.join('%.2f' % v for v in cc)))
+    g('Ⓣ⓷b and the reference`s own term RISES across the same four sums, so the two instruments` '
+      'lensing halves still run opposite ways at FIXED parameters',
+      bool(np.all(np.diff(cc) > 0.0)), ' -> '.join('%.2f' % v for v in cc))
     #: ⛭ the size at the zero node is the independent check that the repair is RIGHT and not merely
     #:   different: with the limit read's own halving the prediction should sit ON the data
     g('Ⓣ⓸ at the limit`s own amplitude convention the absolute prediction sits ON the data, with '
@@ -163,12 +178,30 @@ def main():
       'median pred/data at the zero node = %.6f' % rows[0]['pred_over_data_median'])
 
     tot = np.array([r['total'] for r in rows])
+    cmbv = np.array([r['cmb'] for r in rows])
+    tauv = np.array([r['tau'] for r in rows])
     dro = np.array([r['lensing'] for r in rows]) - rows[0]['lensing']
     out['lensing_drop_from_zero'] = [float(v) for v in dro]
     out['total_from_zero'] = [float(v) for v in (tot - tot[0])]
-    g('Ⓣ⓹ and the lensing term is now what MOVES the total, where at `r7924` it moved it by 5.4e-07',
-      abs(dro[-1]) > abs(tot[-1] - tot[0]) * 0.1,
-      'lensing falls %.4f from zero to 0.30 while the total moves %.4f' % (dro[-1], tot[-1] - tot[0]))
+    out['cmb_from_zero'] = [float(v) for v in (cmbv - cmbv[0])]
+    #: ⛔ **AND THE SECOND REGISTERED READING IS REFUTED TOO, IN THE SAME DIRECTION.**  *The
+    #:   registration expected the live lensing term to become what moves the total.  It does not:
+    #:   the total moves `8.34` from zero to `0.30` and the CMB term moves `8.48` of it, while the
+    #:   lensing term moves `-0.37`.  ⇒ `r7924`'s `Ⓒ⓵` finding -- that the CMB term is what shapes
+    #:   this profile -- SURVIVES the repair, and it now survives it with a live lensing half
+    #:   rather than an inert one, which is the stronger statement.*
+    g('Ⓣ⓹ the term that moves the total is STILL the CMB`s, which refutes the registered expectation '
+      'and carries `r7924``s own finding through the repair',
+      abs(cmbv[-1] - cmbv[0]) > 5.0 * abs(dro[-1]),
+      'CMB moves %+.4f and lensing %+.4f while the total moves %+.4f'
+      % (cmbv[-1] - cmbv[0], dro[-1], tot[-1] - tot[0]))
+    #: ⛭ Ⓑ⓷, registered WEAK: `r7924` measured `tau`'s hold restoring EXACTLY one and named that a
+    #:   property of the defect.  Along this profile the `tau` term is no longer zero and MOVES.
+    out['tau_term'] = [float(v) for v in tauv]
+    g('Ⓑ⓷ `tau` stops decoupling: its term is nonzero and moves across the sums, where at `r7924` '
+      'it was 0.000000 at every node',
+      float(np.max(np.abs(tauv))) > 1e-3 and float(tauv.max() - tauv.min()) > 1e-3,
+      ' -> '.join('%.6f' % v for v in tauv))
 
     json.dump(out, io.open(os.path.join(HERE, 'limit_split.json'), 'w', encoding='utf-8'),
               indent=1, sort_keys=True, default=float)
