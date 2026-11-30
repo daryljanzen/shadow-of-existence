@@ -1,0 +1,26 @@
+# ⛭⛭ THE ADJUDICATED UNITS OF EVERY BANKED `phi-phi` GRID — `r7926` (60), on order `r7925` ①.
+#
+# ⛔ WHY THIS FILE EXISTS.  `phiphi_point.py` records a `switches` key only if that name is in the
+#    environment, and `PRIMNORM` entered the recorded list at `r7884`.  So every grid banked before
+#    `r7884` records NOTHING about its units — not even `PRIMNORM: '0'` — and `PRIM_AS` and
+#    `PRIM_KPIVOT` are recorded by NO bank at all, at any date.  `r7925` ① orders the units read
+#    from each grid file's own provenance and a grid that declares none REFUSED; on the bytes now
+#    committed that rule refuses every bank but ten files, INCLUDING the relative bank the same
+#    item requires bit-identity on.  ⇒ This table is where that is settled EXPLICITLY, with the
+#    evidence named per row, so that a reader can audit the ruling instead of recomputing it.
+#    ⚠ ** A bank that is neither self-declaring nor listed here is REFUSED. **  Magnitudes are
+#    NEVER read to decide a row: every `evidence` field below cites a switch, a log line, a
+#    generator default or a directory the generator itself wrote, and never a bandpower's size.
+#
+# A grid file's OWN `switches` record wins over this table for the units state.  The amplitude and
+# pivot are taken from this table for every bank now committed, because no banked file records them.
+# `ns` is always read from the grid file's own `switches` and never from here.
+#
+# bank	units	a_s	k_pivot	evidence
+phiphi_grid_eta4000	relative	-	-	generated before r7884 so it declares nothing; PRIMNORM defaults OFF in phiphi.py:54 and r7856's own control checked the default-off path against the banked vectors
+phiphi_grid_eta4000_bvel1_primnorm1	absolute	2.1e-9	0.05	the directory name the generator wrote records PRIMNORM=1; PRIM_AS and PRIM_KPIVOT unset at that run so phiphi.py:55-56 defaults stand
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_only	absolute	2.1e-9	0.05	as above; this is the carry half of the composite limits_nuhier.py assembles
+phiphi_grid_eta4000_bvel1_primnorm1_nuhier	absolute	2.1e-9	0.05	its own switches declare PRIMNORM=1 and its per-file .log siblings carry __SWITCHES__ ... PRIMNORM=1; neither records an amplitude, so the phiphi.py defaults stand
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff	absolute	2.1e-9	0.05	directory name written by the generator at PRIMNORM=1; amplitude unset at that run
+phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044	absolute	2.1e-9	0.05	directory name written by the generator at PRIMNORM=1; amplitude unset at that run
+phiphi_grid_ics_eta4000_bvel1	relative	-	-	r7856's pre-normalisation ICS grid; generated before r7884 and before the PRIMNORM path existed in the form phiphi.py now carries
