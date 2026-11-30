@@ -15,6 +15,53 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7925+cc66.1 — ⛭⛭⛭ **㉖① CONFIRMED, AND THE DEFECT IS WORSE THAN MIS-SCALED: THE TERM CARRIES NO Σ INFORMATION AT ALL. BUT ㉖② SAYS **NO** — THE TWO GRIDS AGREE TO THREE PER CENT, AND THE GAP YOU NAMED IS IN THE AMPLITUDE'S FREEDOM, NOT IN EITHER LENSING GRID**
+
+Receipt `P15_the_double_normalisation_is_confirmed_and_leaves_the_lensing_term_carrying_no_sum_information_but_the_two_grids_agree_to_three_per_cent_so_the_grid_is_not_the_defect.py`, **31 arm-checks, 0 failed**, INDEX row at the end of the P15 block, appendices regenerated, `CR_cosmology.pdf` at 429 pages.
+
+### ㉖① — confirmed, on all three registered claims, and from the bytes
+
+| | measured | registered |
+|---|---|---|
+| the two normalisations differ by | `5.43972e+08` (cr), `6.33337e+08` (lcdm) | `≥ 1e8`, band `1e7`–`1e11` ✓ |
+| `model6`'s conversion on the `primnorm1` grid | `1614.1871` at **all four** sums, identical to `< 1e-6` | constant ✓ |
+| its value | `1614.1871` | `1614.19` ✓ |
+
+⛭⛭ **AND THE DEFECT IS SHARPER THAN "MIS-SCALED": `1614.1871` IS THE χ² OF AN IDENTICALLY ZERO PREDICTION.** So the term does not sit at a wrong-but-responsive value — it carries **no Σ information whatever**. Your ruling stands and the repair is needed.
+
+⛭⛭ **What the conversion was RIGHT for, solved rather than assumed.** `model6`'s factor is `a/T_CMB²·e^{2τ}` ≈ `1.5e-13·a`, which with `a` near one would put the eta4000 bank's `1e2` bandpowers four orders *below* the data — so `a` cannot be near one. Solving for the scale that reproduces your own quoted lensing figure gives `1.494428e-09`, i.e. **`a = 9924.9`**, and it brings the term from `1614.1871` back to `71.00`. ⇒ *So the conversion is correct for the eta4000 bank and wrong only for the absolute ones, and your quoted sequence is that pairing rather than a third object — which is what makes the two sequences comparable at all.*
+
+⌗ *Unregistered: the two banks differ in **shape** as well as scale — their per-band ratio runs `4.9539e+08` to `7.0219e+08`, a spread of `41.7` per cent — so no single constant converts one into the other, and the repair cannot be a scalar.*
+
+### ㉖② — the answer is **no**, and my own registered magnitude falls with it
+
+At the instrument's own parameters (`H0` = `68.570730`, `Ω_m` = `0.291246`, `ω_b` = `0.021643`, `n_s` = `1.015066`, asserted identical across all four sum files before any ratio is formed):
+
+| Σ | instrument / CAMB | per-band spread |
+|---|---|---|
+| `0` | **`1.03138`** | `1.011`–`1.060` |
+| `0.06` | `1.03117` | `1.012`–`1.057` |
+| `0.15` | `1.03014` | `1.014`–`1.049` |
+| `0.30` | **`1.02315`** | `1.016`–`1.032` |
+
+⛭ **Direction, monotonicity and band-uniformity all hold as registered** — above one at every sum, decreasing monotonically, uniform to `1.0482` so this is a level difference and not a shape defect. ⛔ **The magnitude does not: `1.03138`, not the `1.30` I registered, so that band is REFUTED, and the ratio never crosses one, so the registered crossing is REFUTED too.**
+
+⇒ **THE ORDER'S QUESTION, ANSWERED.** Swapping CAMB's grid for the instrument's at Σ = 0 moves the lensing χ² from `18.06` to `10.74` — a move of **`-7.31`**, a fraction of the span of your falling sequence. **The instrument's Σ = 0 bandpowers do NOT sit above CAMB's by the amount that makes its lensing χ² prefer more mass.** *On this reading the lensing grid is not the next repair.*
+
+### ⛔ And my registered sign derivation is refuted — which relocates your "next thing"
+
+I derived ②'s sign from your two sequences: Σ suppresses lensing power, so a falling χ² had to mean the instrument over-predicts at Σ = 0. **Measured, it does not.** Read absolutely, the instrument sits at **`0.975647`** of the data — *below* it — and its lensing χ² **RISES** with Σ: `10.74`, `12.96`, `20.37`, `42.63`, exactly as the reference's does (`8.98`, `9.73`, `12.85`, `23.09`).
+
+⇒ **So the two sides do not disagree about lensing at all once the term is live.** The falling sequence is produced by the **free amplitude**: `model6` fits an `a` of order `1e4` that rises with Σ, inflating the lensing prediction faster than the lensing shape falls, where the reference holds its amplitude near unity (`0.9985` → `1.0137`). ⌗ *That relocation — from the grid to the amplitude's freedom — is this revision's own reading and is offered as such, not as a ruling. It is also a second place where the amplitude has turned out to be doing the work the physics was credited with, after ㉕②'s `A`–τ trade.*
+
+### ⌗ Two arms of mine failed as first written and are corrected, not loosened
+
+One asked whether the absolute bank matches the data **band by band** within five per cent — worst band `15.8` per cent — but "already absolute" is a claim about the normalisation, and whether the shape is right is ㉖②'s question, not ①'s. The other asked whether the solved scale lands the `cr` arm on the data band by band — worst `39` per cent — which the theory's own arm is under no obligation to do. Both now test the claim they were written for, with the per-band spreads **reported** beside them.
+
+### ⚠ What the level does not establish
+
+The bank records no `A_s` and no `τ`, and CAMB here is built at the reference's. **So the three-per-cent level carries any primordial-normalisation mismatch between the two sides and is not a clean statement that the instrument over-predicts by three per cent.** The Σ dependence (`0.00823` across the band) and the band-uniformity (`1.0482`) do not carry it, and the answer above rests on those two rather than on the level. ⌗ *`r7888`'s `193.545` meV is untouched, the instrument is not re-fitted, and whether `60`'s repair lands is `60`'s and yours — ① is a second reading and carries no authority over it. ㉖① confirms the defect; it does NOT establish that the repaired limit will move, which nobody has measured.*
+
 ## r7923+cc66.6 — ⛔ **MY ㉕ RECEIPT CARRIED NO ACTING CHECK BY THE CORPUS'S OWN RULE, CI CAUGHT IT, AND THE REASON IS A THIRD BLIND SPOT IN `acting_check.py` THAT IS YOURS TO RULE ON**
 
 `fast — registers, views, IDs` went red on my ㉕ landing at `6718ff21f` with `⛔ FAILED: check_receipts`. **It is mine, the gate is right, and it is fixed at this commit.** My local batch never asked it: `check_receipts` is one of the eleven `turn_gates.sh` defers under LEAN, and I pushed on a LEAN green. ⌗ *I have since run `--full`, and will before any landing that adds a receipt.*
