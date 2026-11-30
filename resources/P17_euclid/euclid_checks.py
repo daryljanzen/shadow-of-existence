@@ -157,6 +157,28 @@ for P_ in P[:100]:
                 ok &= abs((C - T) @ T) < 1e-12                                       # tangent there is the line OT
 check('each ruling is a pencil of throat-orthogonal circles touching one another at its point of tangency', ok)
 
+# 8c. a point Y of the hyperboloid with eta(P,Y) > a^2 lies on a timelike geodesic through P:
+#     Z(t) = P cosh(t/a) + a V sinh(t/a), V unit timelike, eta(P,V) = 0, reaching Y at cosh(t/a) = eta(P,Y)/a^2
+ok = True
+for P_ in P[:100]:
+    for _ in range(5):
+        Y = point(rng.uniform(-3, 3), rng.uniform(0, 2 * np.pi))
+        c = eta(P_, Y) / a ** 2
+        if c <= 1:
+            continue
+        t = a * np.arccosh(c) * (1 if Y[0] >= P_[0] else -1)
+        V = (Y - P_ * np.cosh(t / a)) / (a * np.sinh(t / a))
+        Z = P_ * np.cosh(t / a) + a * V * np.sinh(t / a)
+        ok &= abs(eta(P_, V)) < 1e-9 and abs(eta(V, V) + 1) < 1e-9 and np.allclose(Z, Y, atol=1e-9)
+check('every point with eta(P,Y) > a^2 lies on a timelike geodesic through P, and eta(P,Z) = a^2 cosh along it', ok)
+
+# 8d. problem 2: at height x0 = a the tangents meet at 90 degrees and the waist arc in causal contact is a quarter
+X2 = np.array([np.sqrt(2.0) * a, 0.0])
+T2 = tangency(X2)
+ang = np.degrees(np.arccos(((T2[0] - X2) @ (T2[1] - X2)) / (np.linalg.norm(T2[0] - X2) * np.linalg.norm(T2[1] - X2))))
+arc = np.degrees(np.arccos((T2[0] @ T2[1]) / a ** 2)) / 360
+check(f'problem 2: tangents at {ang:.6f} degrees, causal arc {arc:.6f} of the waist', abs(ang - 90) < 1e-9 and abs(arc - 0.25) < 1e-9)
+
 # 9. the Schwarzschild-de Sitter horizon cubic r^3 - a^2 r + 2 M a^2 = 0 below the Nariai mass: three real roots,
 #    the trigonometric (Viete) form, and a positive discriminant (casus irreducibilis)
 ok = True

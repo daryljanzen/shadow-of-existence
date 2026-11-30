@@ -25,7 +25,7 @@ De Sitter space is the hyperboloid $-x_0^{2}+|\bm X|^{2}=\alpha^{2}$ in a flat s
 
 \section{Introduction}\label{sec:intro}
 
-De Sitter space is usually met in coordinates: a static patch with a horizon at $r=\alpha$, or an expanding slicing with scale factor $\cosh(t/\alpha)$ or $e^{t/\alpha}$~\cite{Spradlin2001,Moschella2006}. Its geometry is simpler than any of these. It is a hyperboloid in a flat space of one more dimension, and its light rays are straight lines lying on that hyperboloid~\cite{Lasenby2005,Spradlin2001}. Students who have drawn the hyperboloid have seen its light cones; what they usually have not seen is that the same figure, viewed from above, is a figure of plane geometry that Euclid could have drawn, and that every causal question about a point and the hyperboloid's waist is answered there by classical plane geometry.
+De Sitter space is usually met in coordinates: a static patch with a horizon at $r=\alpha$, or an expanding slicing with scale factor $\cosh(t/\alpha)$ or $e^{t/\alpha}$~\cite{Spradlin2001,Moschella2006}. Its geometry is simpler than any of these. It is a hyperboloid in a flat space of one more dimension, and its light rays are straight lines lying on that hyperboloid~\cite{Lasenby2005}. Students who have drawn the hyperboloid have seen its light cones; what they usually have not seen is that the same figure, viewed from above, is a figure of plane geometry that Euclid could have drawn, and that every causal question about a point and the hyperboloid's waist is answered there by classical plane geometry.
 
 The key is one identity. A point $P$ of the hyperboloid stands at height $x_0$ above a foot $\bm X$ in the plane of the waist, and the hyperboloid's equation reads
 \begin{equation}\label{eq:key}
@@ -56,7 +56,7 @@ A straight line $P+sK$ through $P$ stays on the hyperboloid when
 \begin{equation}
 \eta(P+sK,P+sK)=\alpha^{2}+2s\,\eta(P,K)+s^{2}\eta(K,K)=\alpha^{2}
 \end{equation}
-for every $s$, that is, when $\eta(K,K)=0$ and $\eta(P,K)=0$. The lines of the hyperboloid are therefore null lines, and they are exactly the null lines through $P$ in the hyperplane $\eta(P,Y)=\alpha^{2}$ tangent to the hyperboloid at $P$. Since a null geodesic of the hyperboloid is a curve whose tangent is null and whose acceleration is normal to the surface, these straight lines are null geodesics, and every null geodesic is one of them~\cite{Moschella2006}. For $n=2$ there are two through each point, one from each of the two families of rulings in Fig.~\ref{fig:hyperboloid}; in general they form a cone, the light cone of $P$:
+for every $s$, that is, when $\eta(K,K)=0$ and $\eta(P,K)=0$. The lines of the hyperboloid are therefore null lines, and they are exactly the null lines through $P$ in the hyperplane $\eta(P,Y)=\alpha^{2}$ tangent to the hyperboloid at $P$. A curve on the hyperboloid is a geodesic when its acceleration in the embedding space is normal to the surface; a straight line has none, so these lines are null geodesics, and since a geodesic is fixed by its point and direction, every null geodesic is one of them. For $n=2$ there are two through each point, one from each of the two families of rulings in Fig.~\ref{fig:hyperboloid}; in general they form a cone, the light cone of $P$:
 \begin{equation}\label{eq:lightcone}
 \text{light cone of }P=\{Y:\ \eta(Y,Y)=\alpha^{2},\ \eta(P,Y)=\alpha^{2}\}.
 \end{equation}
@@ -108,7 +108,7 @@ The trace also sorts the rest of the waist. For a point $Y=(0,\bm Y)$ on the wai
 \begin{equation}\label{eq:interval}
 \eta(Y-P,Y-P)=-x_0^{2}+|\bm Y-\bm X|^{2},
 \end{equation}
-negative inside $C_P$, zero on it, and positive outside. Since $\eta(Y-P,Y-P)=2\alpha^{2}-2\eta(P,Y)$ for two points of the hyperboloid, the sign also decides whether $P$ and $Y$ lie on a common timelike geodesic, which they do exactly when $\eta(P,Y)>\alpha^{2}$~\cite{Moschella2006}. So the arc of the waist inside the dashed circle is the part of the waist in causal contact with $P$: in its past if $x_0>0$, in its future if $x_0<0$. The rest of the waist cannot exchange a signal with $P$. In $\mathrm{dS}_n$ the same reading holds with spheres in place of circles: $C_P$ is an $(n-1)$-sphere orthogonal to the waist, and the two meet in an $(n-2)$-sphere bounding the cap of the waist that $P$ can see.
+negative inside $C_P$, zero on it, and positive outside. Since $\eta(Y-P,Y-P)=2\alpha^{2}-2\eta(P,Y)$ for two points of the hyperboloid, the sign also decides whether $P$ and $Y$ lie on a common timelike geodesic. The timelike geodesics through $P$ are the hyperbolas $Z(\tau)=P\cosh(\tau/\alpha)+\alpha V\sinh(\tau/\alpha)$, with $V$ a unit timelike vector satisfying $\eta(P,V)=0$, cut from the hyperboloid by planes through the origin~\cite{Moschella2006}; along each, $\eta(P,Z)=\alpha^{2}\cosh(\tau/\alpha)$, and every point with $\eta(P,Y)>\alpha^{2}$ lies on one of them. So the arc of the waist inside the dashed circle is the part of the waist in causal contact with $P$: in its past if $x_0>0$, in its future if $x_0<0$. The rest of the waist cannot exchange a signal with $P$. In $\mathrm{dS}_n$ the same reading holds with spheres in place of circles: $C_P$ is an $(n-1)$-sphere orthogonal to the waist, and the two meet in an $(n-2)$-sphere bounding the cap of the waist that $P$ can see.
 
 \section{The horizon on the waist, three ways}\label{sec:chord}
 
@@ -162,7 +162,7 @@ Below the Nariai mass, $27M^{2}<\alpha^{2}$, the discriminant $4\alpha^{6}-108M^
 \begin{equation}
 r_k=\frac{2\alpha}{\sqrt3}\cos\!\Bigl[\tfrac13\arccos\Bigl(-\frac{3\sqrt3\,M}{\alpha}\Bigr)-\frac{2\pi k}{3}\Bigr],\quad k=0,1,2,
 \end{equation}
-a form Visser uses to compute products of the horizon areas~\cite{Visser2013}. The trigonometric form is not a convenience. As a polynomial in $r$ over the field of rational functions of $M$, Eq.~\eqref{eq:cubic} is irreducible: a root $r(M)$ that was a rational function of degree $d$ in $M$ would give $2M\alpha^{2}=\alpha^{2}r-r^{3}$ of degree $3d$, never $1$. An irreducible cubic with three real roots is the \emph{casus irreducibilis}, and for it no root can be written in real radicals: Cardano's formula must pass through the complex numbers to reach the real horizon radii~\cite{vanderWaerden1985}. Above the Nariai mass the discriminant is negative, one root is real, and Cardano's formula delivers it in real radicals. The classical algebra of the cubic, like the classical geometry of the circle, has something to say about de~Sitter space once its quantities are read in the right figure.
+a form Visser uses to compute products of the horizon areas~\cite{Visser2013}. The trigonometric form is not a convenience. As a polynomial in $r$ over the field of rational functions of $M$, Eq.~\eqref{eq:cubic} is irreducible: a root $r(M)$ that was a rational function of degree $d$ in $M$ would give $2M\alpha^{2}=\alpha^{2}r-r^{3}$ of degree $3d$, never $1$. An irreducible cubic with three real roots is the \emph{casus irreducibilis}, and for it no root can be written in real radicals: Cardano's formula must pass through the complex numbers to reach the real horizon radii~\cite{Cox2004}. Above the Nariai mass the discriminant is negative, one root is real, and Cardano's formula delivers it in real radicals. The classical algebra of the cubic, like the classical geometry of the circle, has something to say about de~Sitter space once its quantities are read in the right figure.
 
 \section{Problems for students}\label{sec:problems}
 
@@ -180,7 +180,7 @@ Every identity in this paper is verified on random data by the Python script \te
 
 \begin{thebibliography}{99}
 \bibitem{Spradlin2001} M.~Spradlin, A.~Strominger, and A.~Volovich, ``Les Houches lectures on de Sitter space,'' arXiv:hep-th/0110007 (2001).
-\bibitem{Moschella2006} U.~Moschella, ``The de Sitter and anti-de Sitter sightseeing tour,'' in \emph{Einstein, 1905--2005}, Progress in Mathematical Physics Vol.~47 (Birkh\"auser, Basel, 2006), pp.~120--133.
+\bibitem{Moschella2006} U.~Moschella, ``The de Sitter and anti-de Sitter sightseeing tour,'' S\'eminaire Poincar\'e \textbf{1}, 1--12 (2005).
 \bibitem{Lasenby2005} A.~Lasenby and C.~Doran, ``Closed universes, de Sitter space and inflation,'' Phys.\ Rev.\ D \textbf{71}, 063502 (2005).
 \bibitem{Steiner1826} J.~Steiner, ``Einige geometrische Betrachtungen,'' J.\ Reine Angew.\ Math.\ \textbf{1}, 161--184 (1826).
 \bibitem{FillmoreSpringer1995} J.~P.~Fillmore and A.~Springer, ``New Euclidean theorems by the use of Laguerre transformations---some geometry of Minkowski $(2+1)$-space,'' J.\ Geom.\ \textbf{52}, 74--90 (1995).
@@ -188,11 +188,11 @@ Every identity in this paper is verified on random data by the Python script \te
 \bibitem{Euclid} Euclid, \emph{The Thirteen Books of the Elements}, translated by T.~L.~Heath, 2nd ed.\ (Dover, New York, 1956), Vol.~2, Book~III, Props.~35--36.
 \bibitem{Coxeter1987b} H.~S.~M.~Coxeter, \emph{Projective Geometry}, 2nd ed.\ (Springer, New York, 1987).
 \bibitem{CoxeterGreitzer1967} H.~S.~M.~Coxeter and S.~L.~Greitzer, \emph{Geometry Revisited} (Mathematical Association of America, Washington, DC, 1967).
-\bibitem{Casey1866} J.~Casey, ``On the equations and properties of the circles of a triangle,'' Proc.\ R.\ Irish Acad.\ \textbf{9}, 396--423 (1866).
+\bibitem{Casey1866} J.~Casey, ``On the equations and properties: (1) of the system of circles touching three circles in a plane; (2) of the system of spheres touching four spheres in space; (3) of the system of circles touching three circles on a sphere; (4) of the system of conics inscribed to a conic, and touching three inscribed conics in a plane,'' Proc.\ R.\ Irish Acad.\ \textbf{9}, 396--423 (1866).
 \bibitem{Cayley1859} A.~Cayley, ``A sixth memoir upon quantics,'' Philos.\ Trans.\ R.\ Soc.\ London \textbf{149}, 61--90 (1859).
 \bibitem{Klein1871} F.~Klein, ``\"Uber die sogenannte Nicht-Euklidische Geometrie,'' Math.\ Ann.\ \textbf{4}, 573--625 (1871).
 \bibitem{Visser2013} M.~Visser, ``Area products for stationary black hole horizons,'' Phys.\ Rev.\ D \textbf{88}, 044014 (2013).
-\bibitem{vanderWaerden1985} B.~L.~van der Waerden, \emph{A History of Algebra: From al-Khw\=arizm\=\i\ to Emmy Noether} (Springer, Berlin, 1985).
+\bibitem{Cox2004} D.~A.~Cox, \emph{Galois Theory} (Wiley, Hoboken, NJ, 2004).
 \end{thebibliography}
 
 \end{document}
