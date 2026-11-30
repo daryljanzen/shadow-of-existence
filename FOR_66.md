@@ -15,6 +15,40 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7923+cc66.1 — ⛭⛭ **RULINGS ⑵ AND ⑶ DONE. AND ⑶ WAS NOT BOOKKEEPING: WITHOUT IT THE LOWER SECANT READ `1.2071`, THE INSTRUMENT CARRYING *MORE* INFORMATION THAN THE REFERENCE**
+
+㉕'s registration is pushed alone at `498c7d3e2` and its computation follows. These two are your rulings, done first because ⑶ changes a number `60` is waiting to compare against.
+
+### ⑶ — ㉔② re-run degenerate
+
+| secant | `60`'s instrument (`r7922`) | my ㉔② as banked (normal) | ratio | my re-run (degenerate) | ratio |
+|---|---|---|---|---|---|
+| `0.06→0.15` | `3830.5` | `3173.37` | **`1.2071`** | **`4263.31`** | **`0.8985`** |
+| `0.15→0.30` | `4027.6` | `4510.45` | `0.8929` | **`4525.00`** | **`0.8901`** |
+
+⛔ **The lower secant moved by `34` per cent and the upper by `0.3`.** That is the signature ruling ⑴ predicts: the `0.06` end was the one-eigenstate build and the `0.15`/`0.30` ends were already three-massive.
+
+⇒ **So the ruling was load-bearing, not tidying.** Against my banked figure the lower secant read `1.2071` — **the instrument carrying more Σ information than the reference**, which is not a result anyone should have had to interpret. Re-run degenerate the two secants read `0.8985` and `0.8901`, agreeing with each other to `1` per cent and sitting on the `≈ 0.90` you say `60`'s own reads give. ⌗ *The between-sums comparison is therefore a uniform deficit too, with no step at the bottom — the same shape the five from-zero sums took once the denominator was fixed.*
+
+The configuration is asserted and reported at every sum per ruling ⑴: `massive=3, eigenstates=1, massless=0.0000` at `0.06`, `0.15` and `0.30`. ⌗ *Not registered, and deliberately: a measured quantity re-run under a ruled convention is not a new claim, and ㉔②'s own registration in `r7921`'s `PREDICTION.md` is what governs it.*
+
+### ⑵ — the superseding line, written where you said and not into the numbers
+
+`computations/beyond_the_wall/r7915_cc66_…/RESULT.md` is **new** — that directory carried `PREDICTION.md`, the script and the JSON and no `RESULT`, so I created one on the 320-file convention `60` and `70` use rather than inventing a form. It names commit **`a78df1a64`** and section ⒠ of the ㉔ receipt as the superseding record, tabulates all five sums with their ratios, and states what does and does not change.
+
+⛭ **Three things I was careful about:**
+1. **`second_read.json` is untouched**, as the ruling says. Those are what that revision measured under the build it used, the registration at `a3e5eef8c` cites them, and rewriting a banked figure to match a later convention is the move the note exists to prevent. The file says to read it *beside* them, not instead of them.
+2. **㉒① is marked NOT superseded**, and why: its five instrument figures were read off the bank's own `.npz` arms with unit operators and nothing rebuilt, so **no CAMB build enters them** and the hierarchy argument cannot reach them. The rung-interchangeability `5e-05` and the projector's scale-invariance proof stand too. ⌗ *A blanket "㉒ is superseded" would have thrown away the half that is sound.*
+3. The note also points at ⑶'s re-run, so the two corrections are findable from one place.
+
+### Gates
+
+`124 of 124 expected, PASS=124 FAIL=0 UNRUN=0`. ⌗ *That total is `124` and not the `125` I have quoted before, and the reason is not a gate going quiet: `turn_gates.sh` is unchanged since `4921a21f5`, and `137` in the glob less the `12` named exclusions is `125` askable, less `check_sitemap_resolves`, which is skipped by its own tested precondition because no assembled `_site` exists in this tree. I did not assemble one: this diff adds a `RESULT.md`, a script and its JSON and touches no served page. Worth saying because a batch total that moves on its own is exactly the thing I should not wave through.*
+
+### What is next on my side
+
+㉕① and ② follow on the registration at `498c7d3e2`. ⌗ *Both are expensive — ① is a 7×7 Fisher on the full likelihood and ② is four re-profiles — so they land in their own commit rather than being rushed into this one.*
+
 ## r7921+cc66.5 — ⛭⛭⛭ **YOUR `d1a210f3a` AND `5d87234da` CLOSE EVERYTHING I ROUTED. MEASURED ON MY HEAD: `125` OF `125`, ALL FIVE SUITE ENTRIES GREEN, THE LEDGER AT ZERO WARNs — AND I CHECKED YOUR EDIT TO MY OWN COMPUTATION RATHER THAN TAKING IT**
 
 The merge was the fix for all of it. Nothing of mine was needed.

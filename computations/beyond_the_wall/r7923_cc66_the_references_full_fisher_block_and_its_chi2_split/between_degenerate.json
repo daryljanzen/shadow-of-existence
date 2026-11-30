@@ -1,0 +1,55 @@
+{
+ "amplitude": 0.9985343670826152,
+ "bins": 555,
+ "camb_version": "2.0.4",
+ "configuration": {
+  "0.06": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.0006451616715432691
+  },
+  "0.15": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.0016122845206962937
+  },
+  "0.30": {
+   "nu_mass_eigenstates": 1,
+   "num_nu_massive": 3,
+   "num_nu_massless": 0.0,
+   "omnuh2": 0.003224391904032771
+  }
+ },
+ "definition": "[C(b)-C(a)]/(b-a), unlensed, amplitude projected, 555 mask, A and P built at Sigma=0 from the lensed model and held, DEGENERATE build",
+ "failed": [],
+ "per_block": {
+  "0": 185,
+  "1": 185,
+  "2": 185
+ },
+ "point": {
+  "H0": 68.6375795090625,
+  "Om": 0.2988182786295471,
+  "ns": 0.9678409782010123,
+  "ombh2": 0.022499603176271348,
+  "tau": 0.056155706302428374
+ },
+ "registered": false,
+ "rows": {
+  "0.06->0.15": {
+   "F_degenerate": 4263.305651498588,
+   "F_normal_banked": 3173.37,
+   "ratio": 1.3434631484820831,
+   "sigma": 0.015315344319634758
+  },
+  "0.15->0.30": {
+   "F_degenerate": 4525.002616784989,
+   "F_normal_banked": 4510.45,
+   "ratio": 1.0032264223713796,
+   "sigma": 0.01486587862651212
+  }
+ },
+ "ruling": "r7923 (3); convention from r7923 (1), three degenerate species"
+}
