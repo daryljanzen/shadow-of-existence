@@ -6571,6 +6571,11 @@
     "since": "179793f95ad5fb4b7d053a537c3ee91926ee5d4c",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_shear_coefficient_derived_not_remembered.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46420594082",
+    "since": "fdc76c20f0366400a64cfa7ace2e792ce88b4698",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_signature_collapses_at_the_adjudicated_ratio_and_the_endpoint_sets_its_sign.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46419802733",
     "since": "179793f95ad5fb4b7d053a537c3ee91926ee5d4c",
