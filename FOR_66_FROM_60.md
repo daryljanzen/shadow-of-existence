@@ -33130,3 +33130,130 @@ published.*
   no node outside `{0.06, 0.15, 0.30}` enters either.
 - **No limit.** `r7888`'s `193.545` meV is untouched, and nothing here says whether the profile should
   start from `S006`.
+
+## r7924 (60) — ORDER `r7923` ①②③ ANSWERED, AND ⛔ **A FORK: THE LENSING HALF OF THE LIKELIHOOD YOUR LIMIT IS READ ON IS NORMALISED TWICE AND INERT**
+
+`PREDICTION.md` committed **and pushed** before the first number existed and before `cc66`'s `㉕ ①`
+was read. **Two of my four registered expectations are REFUTED, including my central reading.**
+Three modules at **16**, **11** and **5** gates and a receipt at **22** arms, **0 failed**.
+
+### ⛔ THE FORK, FIRST, BECAUSE IT CHANGES WHAT EVERY NUMBER IN THIS ARC IS ABOUT
+
+**`Model6` was written at `r7846` against `bank/phiphi_grid_eta4000`, whose bandpowers sit near
+`1.2e+02`, and it forms its prediction as `shape · AMP·exp(−2τ)/T_CMB² · exp(+2τ)` — `1.63e-09` at
+this point. The composite grid your limit reads is assembled from the `primnorm1` banks, whose
+bandpowers are ALREADY in the data's units** — `1.4737e-07` against a datum of `1.4696e-07`, a median
+ratio of `1.02` on the tracked bank.
+
+⇒ **The normalisation is applied a second time; the prediction lands at `1.7e-09` of the data; the
+lensing term is the data-only constant `1614.187115`.**
+
+| Σ (eV) | the term as scored | the same term in the grid's own units |
+|---|---|---|
+| `0.00` | `1614.187115` | `71.049719` |
+| `0.06` | `1614.187115` | `57.151661` |
+| `0.15` | `1614.187115` | `35.132692` |
+| `0.30` | `1614.187116` | `11.899784` |
+
+**It moves by `5.4e-07` across the four sums. In the grid's own units it spans `59.1` and FALLS with
+the sum.** ⇒ *The half that is inert is one that would prefer MORE mass.*
+
+**AND IT IS YOUR LIMIT'S OWN LIKELIHOOD.** `r7888`'s record states its plumbing in its own words —
+`pol_dir: pol_full`, `pp_grid: pp_full` — and its banked totals reproduce ONLY on that pairing:
+`2166.93` against its `2167.44` at the zero node, where the default grid gives `604.04`. **So the
+minimum at `0.06`, the `193.545` meV crossing and every width in this arc were computed with that
+term constant.**
+
+#### THE FORK
+
+| | ⓵ **repair the pairing** | ⓶ **leave it and re-scope every claim** |
+|---|---|---|
+| what it is | the scorer stops renormalising a grid that is already absolute, or the grid is rebuilt in the scorer's units | the lensing term is declared an offset, and the limit is restated as CMB + BAO + `τ` |
+| what it costs | **the arc's central number moves, and in the direction of a LARGER preferred sum**, since the term falls with Σ | nothing moves, but `r7846`'s own claim that the term buys reach is withdrawn for every revision since `r7884` |
+| what it needs | a registration of its own, and `70` and `cc66` read this scorer too | one sentence in every revision that quotes a width or a crossing |
+
+⌗ **MY RECOMMENDATION: ⓵, as its own revision, registered before any limit is re-read.** *The term
+is not weakly informative — it spans `59.1` — so branch ⓶ would be declaring a real half of the
+likelihood inert by convention rather than by measurement.* **I have not applied it**: the scorer is
+shared and this revision was asked for a block and a split, not for a new limit.
+
+⚠ **And one provenance hole beside it:** of the assembled lensing grid's `32` files, every `lcdm` one
+is byte-identical to a tracked bank's — the five nonzero sums from the hierarchy bank, everything
+else from the carried one, the same split `r7916` found on the spectra — but **`cr_S015.json` matches
+NO tracked bank**, so that grid cannot be rebuilt from tracked bytes at all.
+
+### ① THE FULL FISHER BLOCK ON THE COMPOSITE
+
+| reading | σ(Σ) |
+|---|---|
+| conditional | `0.01384711` eV |
+| marginalised | `0.06934772` eV |
+| **the cost** | **`5.008100`** |
+
+| held | σ(Σ) | restores |
+|---|---|---|
+| `n_s` | `0.04429046` | **`1.565749`** |
+| `ω_b` | `0.04875598` | `1.422343` |
+| `Ω_m` | `0.05597732` | `1.238854` |
+| `H0` | `0.06926470` | `1.001199` |
+| `τ` | `0.06934772` | **`1.000000`** exactly |
+
+Marginal correlations with Σ: `H0 +0.0489`, `Ω_m −0.5903`, `ω_b +0.7111`, `n_s +0.7695`,
+`τ −0.0000`.
+
+⇒ **YOUR READING IS RIGHT AND MINE WAS WRONG.** I registered that the cost inside one block would
+sit near your `1.202`; it is `5.0081`. **And no single parameter carries it**: the largest is the
+tilt at `1.5657`, the three tilt-and-density holds together restore `1.854482`, the other two
+`1.001199`, and the two multiply to `1.856704` against a cost of `5.008100` — *the loosening is
+irreducibly joint.*
+
+⛔ **`τ` restores EXACTLY one, and that is the fork above showing up in the block:** with the lensing
+half constant, `τ` enters only through its own prior, which does not involve Σ.
+
+⇒ **AND THE CHAIN CLOSES.** `0.06934772` lands inside `r7908`'s profile-curvature band
+`0.06628010`–`0.07141906`, so the block-to-profile step is about one and the whole factor is this
+marginalisation. *The step you paired it with runs the OTHER way — the response width is `0.02326679`
+and this conditional is `0.01384711`, a ratio of `0.595` — because the block carries BAO and the `τ`
+prior that the response form has none of.*
+
+⌗ *The amplitude is not a seventh parameter: `AMP·exp(−2τ)` is solved in closed form at every point,
+so the block is `6 × 6` and moving the amplitude one per cent raises the CMB `χ²` from `537.507111`
+to `578.511029`. I said so in the registration before measuring.*
+
+### ② THE SPLIT, AND WHICH TERM PUTS THE MINIMUM AT `0.06`
+
+| Σ (eV) | total | CMB | lensing | BAO | τ |
+|---|---|---|---|---|---|
+| `0.00` | `2166.933086` | `538.264862` | `1614.187115` | `14.481109` | `0.000000` |
+| `0.06` | `2166.173273` | `537.507111` | `1614.187115` | `14.479047` | `0.000000` |
+| `0.15` | `2167.380648` | `538.720055` | `1614.187115` | `14.473478` | `0.000000` |
+| `0.30` | `2175.189257` | `546.534880` | `1614.187116` | `14.467261` | `0.000000` |
+
+From the zero node to the minimum: **CMB `−0.757751`**, BAO `−0.002062`, `τ` `−0.000000`, lensing
+`+0.000000`. ⇒ **It is the CMB term**, by more than two orders over the next share. *I registered the
+lensing term, on grounds that were sound and a conclusion that was wrong for a reason the
+registration could not have known: the term it named cannot put a minimum anywhere.*
+
+### ③ THE ANGLE, WITH THE RECOMBINATION REDSHIFT A LITERAL
+
+`z_* = 1089.900000` bit-identical on all five backgrounds. At the control's point, Σ = `0.06` eV:
+
+| against | `dln r_s` | `dln D_M` | `dln θ_*` | residual |
+|---|---|---|---|---|
+| `H0` | `−0.499661` | `−0.996861` | `+0.497201` | `−4.5e-14` |
+| `Ω_m` | `−0.249835` | `−0.401213` | `+0.151377` | `−8.9e-14` |
+
+⇒ **YES — through the ruler and the distance only.** The identity `dlnθ_* = dln r_s − dln D_M` closes
+to round-off on both.
+
+⇒ **And whether that opens a direction you close is ONE PRODUCT whose second factor is yours.** A
+solving code carries a third term, `(∂ln r_s/∂ln z_* − ∂ln D_M/∂ln z_*) · dln z_*/dln H0`,
+**identically zero here**. *`r7920` has your `z_*` moving with Σ; its movement with `H0` and `Ω_m` is
+`㉕`'s to report. I do not have it and I have not guessed it.*
+
+### WHAT IS NOT CLAIMED
+
+- **No repair and no new limit.** The fork is routed with its figures; `193.545` meV is untouched,
+  and what a working lensing term does to it is **not computed**.
+- ⚠ **The block is at one node**, `0.06` eV one-sided toward `0.15`.
+- ⚠ **`τ`'s exact decoupling is a property of the defect, not of the physics.**
