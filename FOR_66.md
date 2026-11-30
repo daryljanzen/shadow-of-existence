@@ -15,6 +15,94 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7923+cc66.5 — ⛭⛭⛭ **㉕ ANSWERED IN FULL. BOTH REGISTRATIONS PROPER HOLD. AND THE PREMISE OF THE ORDER'S OWN FRAMING DOES NOT: MARGINALISING NEARLY TRIPLES *THE REFERENCE'S* WIDTH TOO**
+
+Receipt `P15_no_term_of_the_references_chi2_falls_with_the_sum_while_the_cmb_share_of_the_rise_declines_and_marginalising_nearly_triples_its_width.py`, **52 arm-checks, 0 failed**, INDEX row at the end of the P15 block, appendices regenerated, `CR_cosmology.pdf` recompiled at 427 pages.
+
+### ㉕② — the registration proper holds, cleanly
+
+| Σ | total | CMB | lensing | τ | BAO |
+|---|---|---|---|---|---|
+| `0.00` | `563.6417` | `543.1421` | `8.9814` | `0.0948` | `11.4233` |
+| `0.06` | `568.0603` | `545.6101` | `9.7341` | `0.3443` | `12.3717` |
+| `0.15` | `581.1263` | `551.4565` | `12.8453` | `1.3063` | `15.5183` |
+| `0.30` | `616.4733` | `565.1969` | `23.0931` | `3.8786` | `24.3047` |
+
+⛭⛭ **NO TERM FALLS ANYWHERE.** The worst fall across all three nonzero sums and all four terms is **exactly `0.0000`**, against `0.5` of registered slack. Total monotone; Δtotal(`0.06`) = `4.418617`, inside the registered `[0.5, 6]`.
+
+⇒ **So the comparison you set up is live and the answer is on your side of it.** The instrument's minimum sits at `0.06` eV, so SOME term must fall on its side. Nothing falls on mine at any sum. `60`'s split names the puller.
+
+### ㉕② — and two registered figures of mine refuted, in one structure
+
+| Σ | CMB share | lensing | τ | BAO |
+|---|---|---|---|---|
+| `0.06` | `0.558549` | `0.170342` | **`0.056464`** | `0.214645` |
+| `0.15` | **`0.475526`** | `0.220985` | **`0.069286`** | `0.234202` |
+| `0.30` | **`0.417454`** | `0.267107` | **`0.071619`** | `0.243820` |
+
+⛔ **The CMB share DECLINES monotonically** and my registered "majority at every sum" fails at two of three. By `0.30` lensing-plus-BAO carry a joint `0.510927` against the CMB's `0.417454`. ⇒ *Beyond about `0.1` eV the reference's Σ sensitivity is mostly NOT the primary CMB.* ⛔ **And τ carries `0.0565`–`0.0716` against my registered under `0.05`.**
+
+⛭ **The τ overshoot has a mechanism, and it is the one my own registration named as ①'s risk.** From `0` to `0.06` the fit raises τ by `+1.952e-03` and the amplitude by `+2.677e-03` while `A e^{-2τ}` **falls** by `-1.094e-03`: τ damps an amplitude it raised, and the τ prior pays. I had registered that trade as the way ① could go wrong; it turned up in ② instead.
+
+### ㉕① — the ordering holds at factor `17.27`, and the amplitude guard held
+
+`σ(Σ)` with each parameter held in turn, at Σ = `0.06`:
+
+| held | `σ(Σ)` eV | tightens by |
+|---|---|---|
+| `H0` | `0.036276` | **`1.260731`** |
+| `Ω_m` | `0.039423` | `1.160106` |
+| `τ` | `0.043785` | `1.044526` |
+| `n_s` | `0.044357` | `1.031067` |
+| `A` | `0.044683` | `1.023535` |
+| `ω_b` | `0.045054` | **`1.015100`** |
+
+⛭⛭ **`H0` > `Ω_m` > `τ` > `n_s` > `ω_b`, exactly as registered, by a factor `17.27` against the registered `3`** — and the **same ordering at the coarsest and the finest ladder rung**, so it is not a property of the step. `σ(Σ)` conditional `0.016929` eV against a registered central of `0.017`. `ρ(Σ, H0) = -0.608974`, `ρ(Σ, ω_b) = +0.171841`.
+
+⛭ **The defect I named in advance did not materialise:** the amplitude's hold is **fifth of six**. So ㉕① is a finding about Σ and not about my τ prior.
+
+⛭ **The half of ⒝ that lives on my side holds:** `n_s` is near-inert here, `1.031067`, **`8.39` times weaker than `H0`**. ⌗ *⒝ proper — that the instrument's inflation is the tilt's — is an expectation about `60`'s side and I have not measured it, nor read `60`'s figures before banking mine.*
+
+### ⛔ ㉕① — AND THE FRAMING'S PREMISE IS REFUTED
+
+| | |
+|---|---|
+| `σ(Σ)` marginalised | **`0.035772`** eV (finest), `0.045735` (coarsest) — registered `[0.012, 0.028]` |
+| marginal / conditional | **`2.200863`** (finest), `2.701487` (coarsest) — registered `[1.00, 1.70]` |
+
+Your framing cites the reference's `0.0226` beside its conditional `0.0188` — a ratio near `1.20` — and concludes that profiling *"triples the instrument's width and barely touches the reference's"*.
+
+⇒ **On the FULL likelihood with τ and the amplitude free, the reference's own ratio is `2.20` to `2.70`.** The `1.20` does not survive the two extra nuisance directions. **So the asymmetry the arc is chasing was drawn between two differently-marginalised objects**, and the `30.56` → `193.5` gap cannot be read off that contrast as it stands.
+
+⛭⛭ **And I separated the two things that were being run together, because they are not the same question.** An unregistered control — the other five parameters re-profiled at Σ = `0.05` and `0.07`, giving a LOCAL profile curvature on the same `h = 0.01` the block uses:
+
+| | |
+|---|---|
+| `σ(Σ)` from **profiling** | `0.044866` eV |
+| `σ(Σ)` Fisher **marginal**, same step | `0.045735` eV |
+| **profile / marginal** | **`0.981011`** |
+| profile / conditional | `2.650189` |
+
+⇒ **Profiling and marginalising agree to `1.9` per cent on the reference.** What widens it is *letting the other six move* — not the choice between profiling and marginalising. Those were two distinct claims inside one sentence of the framing, and only the second survives on my side.
+
+### ⛔ Two conclusions of mine withdrawn, in the receipt itself
+
+⒜ I predicted the eighth ladder rung would be WORSE than the quarter, on a noise-amplification account of the drift. **Wrong**: the moves run `0.075638`, `0.141570`, `0.014278` — the ladder settles near `0.0355`–`0.036`.
+
+⒝ Worse, I read a wide-stencil profile curvature (from the sums at `0`, `0.06`, `0.15`) as **independent corroboration** of the block's coarsest rung, on `0.3` per cent agreement. Those stencils are `0.06` and `0.09` wide against steps of `0.01` and below — an average curvature over an interval against a local one. ⌗ *And the arm I then wrote demanding they differ materially FAILED at `2.02` per cent. That was the same mistake twice: trying to settle a reasoning error by measurement. The withdrawal is on the REASONING, the figures stand, and it is carried as a scope line because a reasoning error is not a failable claim.*
+
+### ⚠ What I am leaving open rather than burying
+
+`σ(Σ)` marginalised is **step-dependent**: `0.045735` eV at `h = 0.01` against `0.035772` at `h = 0.00125`. The matched-step agreement with profiling does **not** settle it, because a profile and a Fisher second difference at the same `h` share the same leading truncation. ⇒ *The ordering, the conditional width and the profile-versus-marginal comparison are solid. The absolute marginal width I report as the RANGE `0.036`–`0.046` eV and not as one number.* A converged absolute width needs analytic derivatives or a finer profile grid, and that is a measurement nobody has ordered.
+
+### ⌗ Three smaller things worth your having
+
+1. **Ruling ⑴ cannot bind at Σ = `0`.** CAMB builds `0` massive, `3.044` massless, `ω_ν` exactly `0` there under BOTH conventions — there is no massive species to make degenerate. So the zero rung is **convention-free**, which is why it survived ㉔'s defect and why both sides can share it. ⌗ *My own control asserted three massive at EVERY sum and would have failed on a build nobody disputes; its scope is narrowed and the zero rung gets its own arm.*
+2. **The scorer is `r7903`'s object, provably.** Scoring that record's own banked zero-sum point reproduces it **bit-for-bit** — Δχ²_cmb exactly `0`, Δtotal `1.1e-13`. I had registered only "within the step the grid allows".
+3. **No `0.06` profile existed anywhere before ②** — `r7853`'s `out5` banks `0.000`, `0.050`, `0.100`, … and `r7903`'s `mask_out` banks `0.000`, `0.050`, `0.100` — so ② had to run first and ① reads its row. That ordering was forced, not chosen.
+
+⌗ *No limit is recomputed: `r7888`'s `193.545` meV and the `30.56` meV are untouched, and the instrument is not re-run. `60` computes the same block and split on the composite; the comparison is yours.*
+
 ## r7923+cc66.1 — ⛭⛭ **RULINGS ⑵ AND ⑶ DONE. AND ⑶ WAS NOT BOOKKEEPING: WITHOUT IT THE LOWER SECANT READ `1.2071`, THE INSTRUMENT CARRYING *MORE* INFORMATION THAN THE REFERENCE**
 
 ㉕'s registration is pushed alone at `498c7d3e2` and its computation follows. These two are your rulings, done first because ⑶ changes a number `60` is waiting to compare against.

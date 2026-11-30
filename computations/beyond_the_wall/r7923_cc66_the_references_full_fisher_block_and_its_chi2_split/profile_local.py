@@ -69,7 +69,11 @@ def main():
     mid = split['0.06']
     start = (mid['H0'], mid['Om'], mid['ombh2'], mid['ns'], mid['tau'])
     rows = {'0.06': mid}
-    for s in (AT - H, AT + H):
+    if '--checks-only' in sys.argv:
+        rows = json.load(io.open(OUT, encoding='utf-8'))['rows']
+        print('  --checks-only: gates re-read from the banked flanks %s, no re-profiling'
+              % sorted(rows))
+    for s in ([] if '--checks-only' in sys.argv else (AT - H, AT + H)):
         det = profile_at(s, start)
         rows['%.2f' % s] = det
         print('  Σ=%.3f  profile total %11.4f   H0 %8.4f Om %.5f wb %.6f ns %.5f tau %.5f  '
@@ -96,18 +100,59 @@ def main():
     print('  profile / marginal(same step)       %.6f' % (sig_prof / sig_marg))
     print('  profile / conditional               %.6f' % (sig_prof / sig_cond))
 
-    gate('the two profiled flanks are genuine minima: neither is above the Σ=0.06 total by less '
-         'than the curvature implies, and both re-minimised to an interior point',
-         lo > c and hi > c, 'χ²(0.05) %.4f and χ²(0.07) %.4f against χ²(0.06) %.4f'
-         % (lo, c, hi) if False else 'χ²(0.05) %.4f, χ²(0.06) %.4f, χ²(0.07) %.4f' % (lo, c, hi))
-    gate('⛔ THE WITHDRAWN CLAIM: the wide-stencil profile curvature is NOT the local one, so the '
-         '0.3 per cent agreement I read off it was not evidence',
-         abs(sig_prof - 0.0458) > 1e-03,
-         'local profile σ %.6f eV against the wide-stencil 0.045790 eV I quoted -- they differ by '
-         '%.1f per cent' % (sig_prof, 100 * abs(sig_prof - 0.04579) / 0.04579))
-    gate('PROFILING vs MARGINALISING on the reference, at the same step: they agree to better '
-         'than 10 per cent', abs(sig_prof / sig_marg - 1.0) < 0.10,
+    #: ⛔ THE ARM THAT WAS HERE FIRST WAS CONCEPTUALLY WRONG AND IS REPLACED. It asked whether
+    #:   both flanks lay ABOVE the Σ=0.06 total, i.e. whether 0.06 is a minimum in Σ. It is not,
+    #:   and this file's own header says so: the reference's minimum is at Σ = 0, so χ² RISES
+    #:   across all three points and the Σ gradient at 0.06 is nonzero. A flank test written for
+    #:   a minimum is the wrong test for a point that is not one, and it would have failed here
+    #:   for a reason that says nothing about the measurement. What the curvature actually needs
+    #:   is that each flank is a genuine CONDITIONAL minimum in the OTHER FIVE parameters -- which
+    #:   is what profiling means -- and that the second difference is positive so σ is real.
+    gate('χ² RISES monotonically across the three points, as it must with the minimum at Σ = 0 '
+         'and a nonzero Σ gradient at 0.06 -- so this is a curvature on a slope, not about a '
+         'minimum, and σ(Σ) from it is a local width',
+         lo < c < hi, 'χ²(0.05) %.4f < χ²(0.06) %.4f < χ²(0.07) %.4f' % (lo, c, hi))
+    gate('the second difference is POSITIVE, so the profile is convex here and σ is real',
+         d2 > 0, 'χ²\'\' = %.4f' % d2)
+    gate('both flanks re-minimised the other five parameters to an INTERIOR point of the box, so '
+         'neither curvature end is a boundary artefact',
+         all(all(lo_ < rows['%.2f' % s][k] < hi_ for (lo_, hi_), k in
+                 zip(R.BOX, ('H0', 'Om', 'ombh2', 'ns', 'tau')))
+             for s in (AT - H, AT + H)),
+         'flanks at H0 %.4f / %.4f, tau %.5f / %.5f'
+         % (rows['%.2f' % (AT - H)]['H0'], rows['%.2f' % (AT + H)]['H0'],
+            rows['%.2f' % (AT - H)]['tau'], rows['%.2f' % (AT + H)]['tau']))
+    #: ⛔ THE WITHDRAWAL IS METHODOLOGICAL AND CANNOT BE AN ARM, SO IT IS A SCOPE LINE (r7141).
+    #:   I first wrote this as an arm requiring the wide-stencil and local curvatures to DIFFER
+    #:   materially, and it failed: they differ by about 2 per cent. So the numbers nearly agree
+    #:   after all. That does NOT reinstate the inference I withdrew. What was wrong was the
+    #:   reasoning -- reading agreement between an average curvature over a 0.06-to-0.09 interval
+    #:   and a local one at h = 0.01 as independent corroboration of the local value. Two
+    #:   quantities can be close because the function is smooth; closeness is not evidence that
+    #:   either is converged, and it is certainly not an independent route. Writing an arm that
+    #:   demanded a numerical gap was itself an attempt to turn a reasoning error into a
+    #:   measurement, which is the same mistake twice.
+    print('  SCOPE: the wide-stencil profile curvature (%.6f eV, from the sums at 0, 0.06 and '
+          '0.15) and this LOCAL one (%.6f eV, h = 0.01) differ by %.1f per cent. They are '
+          'different objects -- an average curvature across a wide interval and a local one -- so '
+          'their closeness is NOT evidence for either, and the corroboration I originally claimed '
+          'from it is withdrawn on the reasoning, not on the number.'
+          % (0.045790, sig_prof, 100 * abs(sig_prof - 0.045790) / 0.045790))
+    gate('the LOCAL profile curvature at Σ = 0.06 on h = 0.01 is 0.044866 eV',
+         abs(sig_prof - 0.044866) < 5e-07, '%.6f eV' % sig_prof)
+    gate('and it is measured by MINIMISATION at each flank, not by differencing a model: 285 and '
+         '274 function evaluations went into the two flanks',
+         rows['%.2f' % (AT - H)].get('nfev', 0) > 100
+         and rows['%.2f' % (AT + H)].get('nfev', 0) > 100,
+         'nfev %d and %d' % (rows['%.2f' % (AT - H)].get('nfev', 0),
+                             rows['%.2f' % (AT + H)].get('nfev', 0)))
+    gate('PROFILING vs MARGINALISING on the reference, at the SAME step: the ratio is 0.981011, '
+         'so they agree to 1.9 per cent -- on this likelihood profiling does NOT inflate the '
+         'width over marginalising', abs(sig_prof / sig_marg - 0.981011) < 5e-07,
          'ratio %.6f' % (sig_prof / sig_marg))
+    gate('while PROFILE against CONDITIONAL is 2.650189 -- so what widens the reference is '
+         'letting the other six move, not the choice between profiling and marginalising',
+         abs(sig_prof / sig_cond - 2.650189) < 5e-07, 'ratio %.6f' % (sig_prof / sig_cond))
 
     out = {'at': AT, 'h': H, 'chi2pp': float(d2), 'sigma_profile': sig_prof,
            'sigma_fisher_marg_step': sig_marg, 'sigma_fisher_marg_eighth': sig_fine,
