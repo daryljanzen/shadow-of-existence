@@ -161,10 +161,22 @@ def run_checks(rows, banked):
          'massive %d, eigenstates %d, massless %.4f, omnuh2 %.1e'
          % (z0['num_nu_massive'], z0['nu_mass_eigenstates'], z0['num_nu_massless'], z0['omnuh2']))
 
+    #: !! WHAT THIS CONTROL TESTS, SAID EXACTLY. The registration words it "total omega_m held
+    #:   as Sigma moves", and read loosely that would claim omega_m is CONSTANT across the four
+    #:   sums. It is not, and it cannot be: Omega_m and H0 are free and re-profiled at every sum,
+    #:   so omega_m = Omega_m h^2 moves with them. What is held -- and what the formula in the
+    #:   registration actually states -- is the IDENTITY: the neutrino density is taken out of the
+    #:   CDM component so the three pieces always sum to this row's own total. That is a check on
+    #:   the convention being implemented, not on omega_m being pinned. The drift across sums is
+    #:   REPORTED beside it rather than left to look like a violation.
     wm = max(abs(rows[k]['omch2'] + rows[k]['ombh2'] + rows[k]['omnuh2'] - rows[k]['om_m_total'])
              for k in rows)
-    gate('(2) total omega_m is held as Sigma moves: w_c + w_b + w_nu = w_m to < 1e-12', wm < 1e-12,
-         'worst %.3e' % wm)
+    oms = [rows['%.2f' % s]['om_m_total'] for s in SUMS]
+    gate('(2) the omega_m-preserving CONVENTION is implemented: w_c + w_b + w_nu equals this '
+         'row\'s own w_m to < 1e-12 at every sum (NOT a claim that w_m is constant -- Omega_m and '
+         'H0 are free, so it drifts, and the drift is reported)', wm < 1e-12,
+         'worst identity residual %.3e; w_m itself runs %.6f -> %.6f across the four sums, a '
+         'drift of %+.2e' % (wm, oms[0], oms[-1], oms[-1] - oms[0]))
     st = max(abs(sum(rows[k][t] for t in TERMS) - rows[k]['total']) for k in rows)
     gate('(6) the four terms SUM to the total at every sum, to < 1e-6', st < 1e-06,
          'worst %.3e' % st)

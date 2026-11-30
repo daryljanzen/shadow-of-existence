@@ -54,6 +54,14 @@ AT_SUM = 0.06
 SPLIT = os.path.join(HERE, 'chi2_split.json')
 OUT = os.path.join(HERE, 'fisher7.json')
 RATIO_FACTOR = 3.0                #: the registration's "at least three" between largest and smallest
+#: ⛔ THE LADDER IS FOUR RUNGS, NOT TWO, BECAUSE TWO RUNGS CANNOT SHOW A PLATEAU. The first run
+#:   of this file halved the step once and σ(Σ) marginalised moved 7.56 per cent -- which says the
+#:   coarse step is not converged but says NOTHING about where it settles. `r7904`'s control had
+#:   its entire discrepancy in truncation at a step its registration had named, and the lesson
+#:   there was to show the plateau rather than assert a step. Two further halvings are the cheapest
+#:   way to tell a plateau from a drift, and the finest rungs also show differencing noise rising
+#:   if it does.
+SCALES = (('step', 1.0), ('half', 0.5), ('quarter', 0.25), ('eighth', 0.125))
 
 FAILS, RAN = [], []
 _CACHE = {}
@@ -146,7 +154,7 @@ def main():
     out = {'names': list(NAMES), 'steps': list(STEP), 'at_sum': AT_SUM,
            'point': {k: float(v) for k, v in zip(NAMES, x0)}, 'ladder': {}}
 
-    for tag, sc in (('step', 1.0), ('half', 0.5)):
+    for tag, sc in SCALES:
         step = tuple(s * sc for s in STEP)
         F, f0, Fraw = hessian(x0, step)
         asym = float(np.max(np.abs(Fraw - Fraw.T)) / max(np.max(np.abs(Fraw)), 1e-300))
@@ -204,19 +212,42 @@ def main():
     r2 = max(max(abs(h['sigma'] - h['route2']) for h in L['holds'].values()) for L in (A, B))
     gate('⑸ each hold agrees between its two arithmetic routes to < 1e-12',
          r2 < 1e-12, 'worst %.3e' % r2)
-    conv = abs(B['sigma_Sigma_marg'] - A['sigma_Sigma_marg']) / A['sigma_Sigma_marg']
-    gate('the Σ step is CONVERGED: halving every step moves σ(Σ) marginalised by < 5 per cent',
-         conv < 0.05, 'moves %.3f per cent' % (100 * conv))
+    tags = [t for t, _ in SCALES]
+    seq = [out['ladder'][t]['sigma_Sigma_marg'] for t in tags]
+    rels = [abs(seq[i + 1] - seq[i]) / seq[i] for i in range(len(seq) - 1)]
+    print('\n    LADDER on σ(Σ) marginalised: ' + '  '.join(
+        '%s %.6f' % (t, v) for t, v in zip(tags, seq)))
+    print('    successive relative moves: ' + '  '.join('%.3f%%' % (100 * r) for r in rels))
+    out['ladder_sigma_marg'] = dict(zip(tags, seq))
+    out['ladder_rel_moves'] = rels
+    gate('the Σ step reaches a PLATEAU: the last halving moves σ(Σ) marginalised by < 2 per cent, '
+         'and by less than the halving before it -- a plateau, not merely a small step',
+         rels[-1] < 0.02 and rels[-1] < rels[0],
+         'moves ' + ' then '.join('%.3f%%' % (100 * r) for r in rels))
+    FINE = out['ladder'][tags[-1]]
+    gate('the ORDERING is the same at the coarsest and finest rung, so the registration proper '
+         'does not depend on the step',
+         [k for k in sorted(A['holds'], key=lambda k: -A['holds'][k]['tighten'])]
+         == [k for k in sorted(FINE['holds'], key=lambda k: -FINE['holds'][k]['tighten'])],
+         'coarse ' + ' > '.join(sorted(A['holds'], key=lambda k: -A['holds'][k]['tighten']))
+         + '   |   fine ' + ' > '.join(sorted(FINE['holds'],
+                                              key=lambda k: -FINE['holds'][k]['tighten'])))
 
     # ── the registered claims ───────────────────────────────────────────────────────────────────
+    #: read at the FINEST rung, since the coarse one is shown above not to be converged; both
+    #: are printed so the reader sees the step dependence rather than one chosen number.
     gate('⒜ σ(Σ) marginalised is inside the registered band [0.012, 0.028] eV',
-         0.012 <= A['sigma_Sigma_marg'] <= 0.028, '%.6f eV (central registered 0.021)'
-         % A['sigma_Sigma_marg'])
+         0.012 <= FINE['sigma_Sigma_marg'] <= 0.028,
+         '%.6f eV at the finest rung (%.6f at the coarsest; central registered 0.021)'
+         % (FINE['sigma_Sigma_marg'], A['sigma_Sigma_marg']))
     gate('⒜ σ(Σ) conditional is inside the registered band [0.009, 0.022] eV',
-         0.009 <= A['sigma_Sigma_cond'] <= 0.022, '%.6f eV (central registered 0.017)'
-         % A['sigma_Sigma_cond'])
+         0.009 <= FINE['sigma_Sigma_cond'] <= 0.022,
+         '%.6f eV at the finest rung (%.6f at the coarsest; central registered 0.017)'
+         % (FINE['sigma_Sigma_cond'], A['sigma_Sigma_cond']))
     gate('⒜ the ratio marginal/conditional is inside the registered band [1.00, 1.70]',
-         1.00 <= A['ratio'] <= 1.70, '%.6f (central registered 1.25)' % A['ratio'])
+         1.00 <= FINE['ratio'] <= 1.70,
+         '%.6f at the finest rung (%.6f at the coarsest; central registered 1.25)'
+         % (FINE['ratio'], A['ratio']))
 
     tight = {k: v['tighten'] for k, v in A['holds'].items()}
     order = sorted(tight, key=lambda k: -tight[k])
