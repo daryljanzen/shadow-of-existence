@@ -23,19 +23,19 @@ building the triple over the **face** needs a Dirac operator there, and `P13` §
 its own words — read here — *"the round face carries no Dirac zero modes, so there is no massless
 content for it to act on"*.
 
-**On the kernel reading the route closes twice over.** `P14` states $\dim\ker_+=3$, $\dim\ker_-=0$,
-so a real structure anti-commuting with the grading would have to carry a 3-dimensional eigenspace
-onto a 0-dimensional one: the gap is **3** and an antilinear bijection cannot close it. The control is
-a **construction**, not an assertion — on a balanced $(3,3)$ space the gap is 0 and the $J$ is
-exhibited, anti-commuting with the grading and squaring to $+1$. And on the kernel $D$ is zero by
-construction, so every inner fluctuation $a[D,b]$ vanishes: the fluctuation span has rank **0**,
-against rank **11** for the same expression on the circle triple.
+**On the kernel reading the fluctuations vanish, and the chirality count does not close it.** On the kernel $D$
+is zero by construction, so every inner fluctuation $a[D,b]$ vanishes: the fluctuation span has rank **0**,
+against rank **11** for the same expression on the circle triple. One wall's kernel is $(1,0)$, and a real
+structure anti-commuting with the grading cannot carry a 1-dimensional eigenspace onto a 0-dimensional one.
+But `P14` states the index on each closed bead as $1-1$, one mode of each chirality, the reversed wall's mode
+being the matter mode's antiparticle: over the three beads the kernel is balanced, $(3,3)$, the gap is 0, and
+the $J$ is exhibited, anti-commuting with the grading and squaring to $+1$. It is the exchange $R$ of matter
+wall and reversed wall.
 
 ⚠ **The reading this does NOT close, named in `PREDICTION.md` before it was computed and held to
-here.** The $(3,0)$ count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
-leaf's spinors the grading is balanced and the chirality obstruction does not apply. So question ⑴ is
-closed on the **kernel** reading and **open** on the $L^2$ reading — and question ⑵, the locus, is
-what decides the latter. *The file says this in its own output rather than letting one reading stand
+here.** A chirality count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
+leaf's spinors the grading is balanced, as it is on the closed beads' kernel, so question ⑴ is open on
+both readings — and question ⑵, the locus, is what decides the route. *The file says this in its own output rather than letting one reading stand
 in for both.*
 
 ⛔ **Not claimed:** that no route exists — `B59`'s **composite/emergent** route is untouched and

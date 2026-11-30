@@ -294,6 +294,9 @@ HEAD = [('P16_recollapse_is_the_nariai_threshold', 'EXACTLY THE NARIAI THRESHOLD
         ('Q6r_polar_is_the_background', 'signature (1,4)'),
         ('P14_dual_norm', 'LEAF norm'),
         ('P14_leaf_compactness', 'FINITE total length'),
+        # read by hand (chat seat): P14's abstract cites it for the deformation invariance of each wall's mode, and
+        #   its part (3) computes exactly that on the leaf operator
+        ('P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them', 'Deformation invariance, computed'),
         ('P14_mode_monodromy_at_the_wall', 'the wall IS the branch point'),
         ('P14_the_count_specified', 'the count problem, specified'),
         ('W1_the_two_plus_one_plus_one_is_excluded_by_a_symmetry_the_chiral_member_does_not_have',
@@ -326,7 +329,8 @@ HEAD_READ = sorted([
     ('matter_sector_paper.tex', 'C1_the_weyl_closure_is_generic_to_cubics_and_the_match_is_D3_alone'),
     ('matter_sector_paper.tex', 'P14_dual_norm'),
     ('matter_sector_paper.tex', 'P14_leaf_compactness'),
-    ('matter_sector_paper.tex', 'P14_leaf_compactness'),
+    ('matter_sector_paper.tex', 'P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them'),
+    ('matter_sector_paper.tex', 'P14_the_three_are_gapped_wall_indices_and_the_closed_bead_balances_them'),
     ('matter_sector_paper.tex', 'P14_mode_monodromy_at_the_wall'),
     ('matter_sector_paper.tex', 'P14_quark_lepton_frontier'),
     ('matter_sector_paper.tex', 'P14_the_count_specified'),

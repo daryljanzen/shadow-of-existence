@@ -3,8 +3,8 @@
  THE PIECES THE CORPUS SUPPLIES -- READ FROM THE PAPERS, NOT RECALLED
 ==============================================================================
 
-  [PASS] P14 supplies D and its domain in its own words -- READ: "the leaf is compact and the Dirac operator on it car..."   ->  found in matter_sector_paper.tex
-  [PASS] P14 states the wall kernel is ONE-CHIRALITY and gives both dimensions -- READ: "$\dim\ker_+=3$, $\dim\ker_-=0$"   ->  found in matter_sector_paper.tex
+  [PASS] P14 supplies D and its domain in its own words -- READ: "Vantage $j$'s signed radius $r_j$ is a single-valued..."   ->  found in matter_sector_paper.tex
+  [PASS] P14 states the closed-bead kernel and gives both dimensions -- READ: "It is zero as $1-1$, one mode of each chirality"   ->  found in matter_sector_paper.tex
   [PASS] P14 states the three wall modes are the kernel of ONE operator, so H_ker is a space of one field's states -- READ, not recalled   ->  found in matter_sector_paper.tex
   [PASS] P13 sec:face-status states the FACE obstruction in its own words -- READ: "the round face carries no Dirac zero modes, so there..."   ->  found in boundary_paper.tex
 
@@ -41,19 +41,20 @@
  QUESTION (1) -- IS THERE A REAL STRUCTURE J ON THE CORPUS'S OWN HILBERT SPACE?
 ==============================================================================
 
-  P14's wall kernel is ONE chirality: dim ker_+ = 3, dim ker_- = 0, READ above.  A real
-  structure in the KO-dimensions where J ANTI-commutes with the grading must carry the +1
-  eigenspace ONTO the -1 eigenspace, and an antilinear BIJECTION cannot do that between spaces
-  of different dimension.  ** That is a RANK statement and it is computed, with a balanced
-  space as the control where such a J exists and is exhibited. **
+  P14's closed-bead kernel is BALANCED: one mode of each chirality per bead, so dim ker_+ = 3 and
+  dim ker_- = 3 over the three beads, READ above; a single wall's kernel is (1,0).  A real structure
+  in the KO-dimensions where J ANTI-commutes with the grading must carry the +1 eigenspace ONTO the
+  -1 eigenspace, and an antilinear BIJECTION does that only between spaces of equal dimension.
+  ** That is a RANK statement and it is computed: on one wall it obstructs, on the closed beads it
+  does not, and there the J is exhibited -- the exchange R of matter and reversed wall. **
 
-  [PASS] ON THE READING H = ker D: no invertible J can anti-commute with the grading, because it would have to map a 3-dimensional eigenspace onto a 0-dimensional one -- the gap is 3 and an antilinear bijection cannot close it   ->  |dim ker_+ - dim ker_-| = 3
-  [PASS] CONTROL: on a BALANCED (3,3) graded space the same count gives gap 0 AND the J is EXHIBITED, anti-commuting with the grading and squaring to +1 -- so the obstruction above is about the corpus's chirality count and not about the axiom   ->  gap = 0, ||Jgamma+gammaJ|| = 0.00e+00, ||J^2-1|| = 0.00e+00
+  [PASS] ON ONE WALL'S KERNEL no invertible J can anti-commute with the grading, because it would have to map a 1-dimensional eigenspace onto a 0-dimensional one -- the gap is 1   ->  one wall: |dim ker_+ - dim ker_-| = 1
+  [PASS] ON THE CLOSED BEADS P14's kernel is BALANCED (3,3): the same count gives gap 0 AND the J is EXHIBITED, anti-commuting with the grading and squaring to +1 -- the block swap is R, matter wall to reversed wall, particle to antiparticle; so the kernel reading does not close question (1)   ->  gap = 0, ||Jgamma+gammaJ|| = 0.00e+00, ||J^2-1|| = 0.00e+00
 
   ⚠ AND THE READING THIS DOES **NOT** CLOSE, named in PREDICTION.md before it was computed:
-    the (3,0) count belongs to ker D, not to H.  On the full L^2 of the leaf the grading is
-    balanced and this obstruction does not apply.  So question (1) is closed on the KERNEL
-    reading and OPEN on the L^2 reading, and question (2) is what decides the latter.
+    the (1,0) count belongs to one wall's kernel, not to H.  On the closed beads the kernel is
+    balanced, and on the full L^2 of the leaf the grading is balanced too, so this obstruction
+    does not close question (1) on either reading; question (2) is what decides the route.
 
 ==============================================================================
  QUESTION (2) -- OVER WHICH LOCUS, AND IS THERE A TWO-FORM THERE FOR A CURVATURE TO BE?
@@ -68,7 +69,7 @@
     base dimension -> independent two-forms: p=1 -> 0, p=2 -> 1, p=3 -> 3, p=5 -> 10
   [PASS] ** THE LEAF IS ONE-DIMENSIONAL AND CARRIES ZERO INDEPENDENT TWO-FORMS, so a connection built over it has NO OBJECT a field strength could be -- whatever its inner fluctuations are. **  This closes the route on the pieces the corpus actually supplies, and it closes it BEFORE the real structure is reached   ->  two-forms over the leaf (p=1) = 0
   [PASS] CONTROL: and the same counter is NON-zero at p = 2, 3 and 5, so the zero above is the leaf's dimension and not my counter -- the FACE, at p = 5, would carry 10   ->  p=2 -> 1, p=3 -> 3, p=5 -> 10
-  [PASS] ** AND THE REPAIR IS WHERE THE CORPUS STATES AN OBSTRUCTION RATHER THAN SUPPLIES A PIECE: building the triple over the FACE instead needs a Dirac operator there, and P13 sec:face-status says in its own words that the round face carries NO Dirac zero modes -- read from the paper, not recalled **   ->  P13 sec:face-status, read above
+  [PASS] ** AND OVER THE FACE THE CORPUS STATES NO PIECE AND NO OBSTRUCTION TO ONE: P13 sec:face-status says in its own words that the round face carries NO Dirac zero modes -- which bears on massless content, not on whether a Dirac operator exists there, and the round face carries one -- so a triple over the face is left open here, not closed **   ->  P13 sec:face-status, read above
 
 ==============================================================================
  QUESTION (3) -- THE ORDER-ONE CONDITION ON THE CORPUS'S OWN ALGEBRA
@@ -97,7 +98,7 @@
  THE VERDICT -- INSIDE THE ASSERT, WHERE IT CAN FAIL
 ==============================================================================
 
-  [PASS] ** THE SPECTRAL-TRIPLE ROUTE IS CLOSED ON THE PIECES THE CORPUS SUPPLIES, AND IT CLOSES ON THE LOCUS: P14 gives H and D over the LEAF, the leaf is ONE-dimensional, and a one-dimensional base carries ZERO two-forms, so there is no object a field strength could be -- before the real structure is ever reached.  The kernel reading closes twice over, the fluctuations there being identically zero and the chirality count (3,0) admitting no grading-reversing J.  Building over the FACE instead is where P13 states no Dirac zero modes.  ** AND THIS IS NOT "NO ROUTE EXISTS": B59's composite/emergent route is untouched and unexamined **   ->  closed on the locus; (1) closed on the kernel reading; (3) vacuous; (4) zero
+  [PASS] ** THE SPECTRAL-TRIPLE ROUTE IS CLOSED ON THE PIECES THE CORPUS SUPPLIES, AND IT CLOSES ON THE LOCUS: P14 gives H and D over the LEAF, the leaf is ONE-dimensional, and a one-dimensional base carries ZERO two-forms, so there is no object a field strength could be -- before the real structure is ever reached.  On the kernel the fluctuations are identically zero; the closed-bead kernel is balanced (3,3), so a grading-reversing J exists there and it is R.  A triple over the FACE is not closed here (r7615: no zero modes is not no Dirac operator).  ** AND THIS IS NOT "NO ROUTE EXISTS": B59's composite/emergent route is untouched and unexamined **   ->  closed on the locus; (1) a J exists on the closed beads, R; (3) vacuous; (4) zero
   [PASS] ** AND THE PRE-REGISTERED PREDICTION IS SCORED HONESTLY: B61 priced the risk as J or the order-one condition; PREDICTION.md priced it as the LOCUS, reached first.  The locus fires and the order-one condition does NOT close the route -- it passes vacuously -- so the registered call holds and B61's expected killer is not the one that fired **   ->  locus closes it; order-one passes vacuously
 
   22 checks, 22 pass, 0 fail

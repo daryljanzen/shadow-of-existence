@@ -14,9 +14,10 @@ figures the row quotes are pinned against its output:
   * over the FACE the corpus states no piece and no obstruction to one: P13 sec:face-status says the
     round face carries no Dirac zero modes, which bears on massless content and not on whether a Dirac
     operator exists there -- the round five-sphere carries one -- so a triple over the face is open;
-  * on the reading H = ker D the route closes twice over: P14's (3,0) chirality admits no
-    grading-reversing J, the gap being 3 against 0 on a balanced space where the J is EXHIBITED, and
-    every inner fluctuation a[D,b] vanishes, rank 0 against rank 11 on a circle triple;
+  * on the reading H = ker D every inner fluctuation a[D,b] vanishes, rank 0 against rank 11 on a
+    circle triple; the chirality count does not close it: one wall's kernel is (1,0), gap 1, but P14's
+    closed-bead kernel is balanced, one mode of each chirality per bead, so a grading-reversing J
+    exists there and is EXHIBITED -- the exchange R of matter wall and reversed wall;
   * the order-one condition does NOT close the route -- it holds vacuously, because D is zero on a
     kernel -- and that is reported as a pass that buys the route nothing;
   * and the checker is certified on a triple that IS one (the two-point bimodule: J^2 = 1, JD = DJ,
@@ -68,18 +69,18 @@ def has(*pats):
 
 gate(f"cc66's computation runs from source and every check it makes passes ({n_pass} pass, {n_fail} fail)",
      rc == 0 and n_pass == 22 and n_fail == 0 and 'ALL CHECKS PASS' in out)
-gate('the pieces are READ from the papers and not recalled: P14 states that the leaf is compact with a '
-     "finite analytical index, and that the wall kernel is (3,0); P13 sec:face-status states the face's "
+gate('the pieces are READ from the papers and not recalled: P14 states its operator on each closed bead '
+     "and the index there as 1 - 1, one mode of each chirality; P13 sec:face-status states the face's "
      'obstruction in its own words',
      has(r'supplies D and its domain in its own words.*->\s+found in matter_sector_paper\.tex',
-         r'ONE-CHIRALITY and gives both dimensions.*->\s+found in matter_sector_paper\.tex',
+         r'closed-bead kernel and gives both dimensions.*->\s+found in matter_sector_paper\.tex',
          r'FACE obstruction in its own words.*->\s+found in boundary_paper\.tex'))
 gate('PINNED: the leaf is one-dimensional and carries ZERO independent two-forms, with the counter '
      'returning 1, 3 and 10 at p = 2, 3 and 5 so the zero is the leaf and not the counter',
      has(r'two-forms over the leaf \(p=1\) = 0\b', r'p=2 -> 1, p=3 -> 3, p=5 -> 10\b'))
-gate('PINNED: the chirality gap on the kernel reading is 3, against 0 on a balanced space where the J '
-     'is exhibited anti-commuting with the grading and squaring to +1',
-     has(r'\|dim ker_\+ - dim ker_-\| = 3\b', r'gap = 0, \|\|Jgamma\+gammaJ\|\| = 0', r'\|\|J\^2-1\|\| = 0'))
+gate('PINNED: the chirality gap is 1 on one wall\'s kernel and 0 on the closed beads\' balanced kernel, where '
+     'the J is exhibited anti-commuting with the grading and squaring to +1',
+     has(r'one wall: \|dim ker_\+ - dim ker_-\| = 1\b', r'gap = 0, \|\|Jgamma\+gammaJ\|\| = 0', r'\|\|J\^2-1\|\| = 0'))
 gate('PINNED: the inner fluctuations over the kernel span rank 0, against rank 11 for the same '
      'expression on the circle triple, so the zero is the pieces and not the formula',
      has(r'rank of their span = 0\b', r"circle triple's fluctuation span = 11\b"))

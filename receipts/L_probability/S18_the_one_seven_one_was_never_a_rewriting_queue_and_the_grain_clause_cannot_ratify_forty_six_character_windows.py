@@ -334,11 +334,28 @@ gate(f"Ⓒ③ ⛔⛭⛭ AND THE CLAUSE CANNOT RATIFY `{E['clipped']}` OF THE `{E
 _RL = os.path.join(ROOT, 'computations', 'beyond_the_wall', 'r7255_70_word_aligned_recut', 'ledger.json')
 _RECUT = {(x['receipt'], json.dumps(x['lit'], ensure_ascii=False)): json.dumps(x['recut'], ensure_ascii=False)
           for x in (json.load(open(_RL, encoding='utf-8')) if os.path.exists(_RL) else []) if x['outcome'] == 'APPLIED'}
+# ⛭ chat seat, P14 rewrite (b86b429ca): A CHANGED CLAIM, DECLARED as r7811's was.  P14 no longer says the leaf is
+#   compact and its Dirac operator carries an index -- the count now rests on three gapped wall indices, which need no
+#   compactness -- so B40's EXTENDED pin on that sentence was re-keyed onto the new statement as DELIBERATE.  Checked:
+#   the old key must be gone and the new key live and read DELIBERATE.
+RESTATED_EXT = {
+    ('receipts/L221_the_bridge/B40_the_isometry_reaches_colour_not_isospin.py',
+     json.dumps("has \\emph{finite} total length\\rcpt{P14_leaf_compactness}, so the leaf is compact and its Dirac operator carries a well-defined")):
+        '"has exactly one normalizable zero mode of one chirality and none of the other"',
+}
+def _ext_key(r):
+    k = _RECUT.get((r[0], r[1]), r[1])
+    return REKEYED.get((r[0], k), k)
+def _ext_ok(r):
+    k = _ext_key(r)
+    if (r[0], k) in RESTATED_EXT:
+        return (r[0], k) not in _bmap and _bmap.get((r[0], RESTATED_EXT[(r[0], k)])) == 'DELIBERATE'
+    return _bmap.get((r[0], k)) == 'EXTENDED'
 gate(f"Ⓒ④ ⛔ AND NO VERDICT OF THEIRS IS CHANGED: all `{len(EXT)}` rows still read `EXTENDED` in the"
      f" baseline, because they are another seat's repairs and a measurement that overturns `46` of them"
      f" is an order and not a conversion.  ⌗ *The prefix is this seat's on the board, so the restraint"
      f" is a choice and it is stated as one*",
-     all(_bmap.get((r[0], REKEYED.get((r[0], _RECUT.get((r[0], r[1]), r[1])), _RECUT.get((r[0], r[1]), r[1])))) == 'EXTENDED' for r in EXT if r[0] not in _gone))
+     all(_ext_ok(r) for r in EXT if r[0] not in _gone))
 
 A = STATS['alignment_contrast']
 gate(f"Ⓒ⑤ ⛭⛭⛭ ONE INSTRUMENT, TWO POPULATIONS: `{A['this_seats_171_clipped']}` of this line's"

@@ -48,13 +48,16 @@ head('THE PIECES THE CORPUS SUPPLIES -- READ FROM THE PAPERS, NOT RECALLED')
 #   P14 without opening P14, and r7611 attributed the order 27 the same way; check_unread_figure named
 #   both.  A label that says "the paper's own" is a claim about a FILE, and the only thing that
 #   discharges it is opening the file here.
-LEAF = r'the leaf is compact and the Dirac operator on it carries a \emph{finite} analytical index'
-KER = r'$\dim\ker_+=3$, $\dim\ker_-=0$'
+# ⌗ chat seat, P14 rewrite (b86b429ca): P14 now states its operator on each vantage's CLOSED BEAD and its index there
+#   as 1 - 1, one mode of each chirality, the reversed wall's mode being the matter mode's antiparticle.  The reads
+#   below are that text; the original (3,0) reading is in git at b86b429ca^.
+LEAF = r"Vantage $j$'s signed radius $r_j$ is a single-valued function on its closed bead"
+KER = r'It is zero as $1-1$, one mode of each chirality'
 ONE_D = r'\emph{The three wall modes are the kernel of one Dirac operator}'
 FACE = r'the round face carries no Dirac zero modes, so there is no massless content for it to act on'
 check(f'P14 supplies D and its domain in its own words -- READ: "{LEAF[:52]}..."', LEAF in P14,
       'found in matter_sector_paper.tex')
-check(f'P14 states the wall kernel is ONE-CHIRALITY and gives both dimensions -- READ: "{KER}"',
+check(f'P14 states the closed-bead kernel and gives both dimensions -- READ: "{KER}"',
       KER in P14, 'found in matter_sector_paper.tex')
 check('P14 states the three wall modes are the kernel of ONE operator, so H_ker is a space of one '
       "field's states -- READ, not recalled", ONE_D in P14, 'found in matter_sector_paper.tex')
@@ -190,11 +193,12 @@ check('the grading axioms hold for gamma^5: gamma^2 = 1 and it ANTI-commutes wit
 
 # ============================================================ QUESTION 1 -- the real structure J
 head('QUESTION (1) -- IS THERE A REAL STRUCTURE J ON THE CORPUS\'S OWN HILBERT SPACE?')
-print("  P14's wall kernel is ONE chirality: dim ker_+ = 3, dim ker_- = 0, READ above.  A real")
-print('  structure in the KO-dimensions where J ANTI-commutes with the grading must carry the +1')
-print('  eigenspace ONTO the -1 eigenspace, and an antilinear BIJECTION cannot do that between spaces')
-print('  of different dimension.  ** That is a RANK statement and it is computed, with a balanced')
-print('  space as the control where such a J exists and is exhibited. **')
+print("  P14's closed-bead kernel is BALANCED: one mode of each chirality per bead, so dim ker_+ = 3 and")
+print('  dim ker_- = 3 over the three beads, READ above; a single wall\'s kernel is (1,0).  A real structure')
+print('  in the KO-dimensions where J ANTI-commutes with the grading must carry the +1 eigenspace ONTO the')
+print('  -1 eigenspace, and an antilinear BIJECTION does that only between spaces of equal dimension.')
+print('  ** That is a RANK statement and it is computed: on one wall it obstructs, on the closed beads it')
+print('  does not, and there the J is exhibited -- the exchange R of matter and reversed wall. **')
 print()
 
 
@@ -218,27 +222,26 @@ def exhibit_J(d):
     return anti, sq
 
 
-_gap_corpus = anti_grading_J_rank_gap(3, 0)
-_gap_bal = anti_grading_J_rank_gap(3, 3)
+_gap_wall = anti_grading_J_rank_gap(1, 0)
+_gap_corpus = anti_grading_J_rank_gap(3, 3)
+_gap_bal = _gap_corpus
 _anti_b, _sq_b = exhibit_J(3)
-check('ON THE READING H = ker D: no invertible J can anti-commute with the grading, because it would '
-      'have to map a 3-dimensional eigenspace onto a 0-dimensional one -- the gap is 3 and an '
-      'antilinear bijection cannot close it',
-      _gap_corpus == 3, f'|dim ker_+ - dim ker_-| = {_gap_corpus}')
-check('CONTROL: on a BALANCED (3,3) graded space the same count gives gap 0 AND the J is EXHIBITED, '
-      'anti-commuting with the grading and squaring to +1 -- so the obstruction above is about the '
-      "corpus's chirality count and not about the axiom",
+check('ON ONE WALL\'S KERNEL no invertible J can anti-commute with the grading, because it would have '
+      'to map a 1-dimensional eigenspace onto a 0-dimensional one -- the gap is 1',
+      _gap_wall == 1, f'one wall: |dim ker_+ - dim ker_-| = {_gap_wall}')
+check('ON THE CLOSED BEADS P14\'s kernel is BALANCED (3,3): the same count gives gap 0 AND the J is '
+      'EXHIBITED, anti-commuting with the grading and squaring to +1 -- the block swap is R, matter '
+      'wall to reversed wall, particle to antiparticle; so the kernel reading does not close question (1)',
       _gap_bal == 0 and _anti_b < 1e-12 and _sq_b < 1e-12,
       f'gap = {_gap_bal}, ||Jgamma+gammaJ|| = {_anti_b:.2e}, ||J^2-1|| = {_sq_b:.2e}')
-# ⌗ ** AND THE TRAP PREDICTION.md NAMED IN ADVANCE, HELD TO HERE. **  The (3,0) count is a property of
-#   ker D and NOT of H.  On the full L^2 of the leaf's spinors the grading is balanced, so the
-#   argument above does NOT close question (1) on that reading -- and this file says so rather than
-#   letting the kernel reading stand in for both.
+# ⌗ ** AND THE TRAP PREDICTION.md NAMED IN ADVANCE, HELD TO HERE. **  A chirality count is a property of
+#   ker D and NOT of H.  On the full L^2 of the leaf's spinors the grading is balanced, as it is on the
+#   closed beads' kernel, so question (1) is open on both readings and the locus decides the route.
 print()
 print('  ⚠ AND THE READING THIS DOES **NOT** CLOSE, named in PREDICTION.md before it was computed:')
-print('    the (3,0) count belongs to ker D, not to H.  On the full L^2 of the leaf the grading is')
-print('    balanced and this obstruction does not apply.  So question (1) is closed on the KERNEL')
-print('    reading and OPEN on the L^2 reading, and question (2) is what decides the latter.')
+print('    the (1,0) count belongs to one wall\'s kernel, not to H.  On the closed beads the kernel is')
+print('    balanced, and on the full L^2 of the leaf the grading is balanced too, so this obstruction')
+print('    does not close question (1) on either reading; question (2) is what decides the route.')
 
 # ============================================================ QUESTION 2 -- the locus
 head('QUESTION (2) -- OVER WHICH LOCUS, AND IS THERE A TWO-FORM THERE FOR A CURVATURE TO BE?')
@@ -327,12 +330,12 @@ head('THE VERDICT -- INSIDE THE ASSERT, WHERE IT CAN FAIL')
 check('** THE SPECTRAL-TRIPLE ROUTE IS CLOSED ON THE PIECES THE CORPUS SUPPLIES, AND IT CLOSES ON THE '
       'LOCUS: P14 gives H and D over the LEAF, the leaf is ONE-dimensional, and a one-dimensional base '
       'carries ZERO two-forms, so there is no object a field strength could be -- before the real '
-      'structure is ever reached.  The kernel reading closes twice over, the fluctuations there being '
-      'identically zero and the chirality count (3,0) admitting no grading-reversing J.  A triple over '
+      'structure is ever reached.  On the kernel the fluctuations are identically zero; the closed-bead '
+      'kernel is balanced (3,3), so a grading-reversing J exists there and it is R.  A triple over '
       'the FACE is not closed here (r7615: no zero modes is not no Dirac operator).  ** AND THIS IS NOT "NO ROUTE '
       'EXISTS": B59\'s composite/emergent route is untouched and unexamined **',
-      dims[1] == 0 and _gap_corpus == 3 and _fmax < 1e-12 and FACE in P13 and LEAF in P14,
-      'closed on the locus; (1) closed on the kernel reading; (3) vacuous; (4) zero')
+      dims[1] == 0 and _gap_corpus == 0 and _fmax < 1e-12 and FACE in P13 and LEAF in P14,
+      'closed on the locus; (1) a J exists on the closed beads, R; (3) vacuous; (4) zero')
 check('** AND THE PRE-REGISTERED PREDICTION IS SCORED HONESTLY: B61 priced the risk as J or the '
       'order-one condition; PREDICTION.md priced it as the LOCUS, reached first.  The locus fires and '
       'the order-one condition does NOT close the route -- it passes vacuously -- so the registered '

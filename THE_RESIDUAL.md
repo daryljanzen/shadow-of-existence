@@ -84,10 +84,9 @@ was mis-bucketed by the trigger.***
 `PRECISION` item (light-nuclide rates' last percent) and three `OPEN-DOWNSTREAM` (the exact regulated peak, twice,
 and one scalar-spectrum consequence behind it).*
 
-⌗ **AND `137a168c2f` IS THE CONVERGENCE TARGET, NOW RECORDED AS SUCH:** *P14's index-theoretic stability is
-**"stated here at TRACED weight"** — the receipt establishes the mechanism, the Atiyah–Singer statement is traced.*
-⇒ ***That is `PO-5`'s mod-2 question, P14's multiplicity gap, and this traced statement: one calculation, three
-names — and the ledger now says so in the file rather than in a changelog.***
+⌗ **P14's index-theoretic stability is computed, not traced:** *the count is three gapped wall indices, each a
+Callias index unchanged by any deformation that keeps its wall's gap open, and the closed bead balances them; the
+ledger carries its rows `137a168c2f` and `5098afaedf` as answered.*
 
 ---
 
