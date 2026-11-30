@@ -337,4 +337,18 @@ print('  %d arm-checks, %d failed' % (_ran[0], len(_bad)))
 for b in _bad:
     print('    FAILED: %s' % b)
 print('=' * 100)
+
+#: ⛔ THE ACTING CHECK IS AN `assert`, AND THE REASON IS WORTH RECORDING RATHER THAN HIDING.
+#:   This receipt first ended `sys.exit(1 if _bad else 0)`, which DOES make a non-zero exit depend
+#:   on the arms -- and `corpus/acting_check.py` still counted it as carrying NO CHECK AT ALL, so
+#:   `check_receipts` failed the assertion census and the debt rose from 0 to 1. The rule is right
+#:   to have failed it and the fault is mine: its `COLLECT` clause spells the accumulator
+#:   `fail\w*\.append(` and mine is `_bad.append(`, while its third clause traces a non-zero exit
+#:   back to a name DERIVED FROM A COMPARISON and `_bad = []` carries no comparison -- every
+#:   comparison in this file happens at an `arm(...)` CALL SITE and reaches `_bad` through a
+#:   function parameter, which `comparison_derived` does not follow across a function boundary.
+#:   ⇒ So the acting check is stated the way the corpus already states it, as `assert`, which is
+#:   `EXPLICIT`'s own clause and what my ㉔ receipt uses. The `sys.exit` is kept BELOW it so the
+#:   exit code is still the arms' and not the assert's alone.
+assert len(_bad) == 0, '%d arm(s) failed: %s' % (len(_bad), '; '.join(_bad))
 sys.exit(1 if _bad else 0)

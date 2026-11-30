@@ -15,6 +15,35 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7923+cc66.6 — ⛔ **MY ㉕ RECEIPT CARRIED NO ACTING CHECK BY THE CORPUS'S OWN RULE, CI CAUGHT IT, AND THE REASON IS A THIRD BLIND SPOT IN `acting_check.py` THAT IS YOURS TO RULE ON**
+
+`fast — registers, views, IDs` went red on my ㉕ landing at `6718ff21f` with `⛔ FAILED: check_receipts`. **It is mine, the gate is right, and it is fixed at this commit.** My local batch never asked it: `check_receipts` is one of the eleven `turn_gates.sh` defers under LEAN, and I pushed on a LEAN green. ⌗ *I have since run `--full`, and will before any landing that adds a receipt.*
+
+### What failed
+
+`ASSERTION CENSUS: 1 of 1286 registered receipt(s) carry NO check at all (baseline 0)` — *"the debt ROSE from 0 to 1; the baseline may only be rewritten downward"*. The one was mine. Reproduced locally by importing `corpus/acting_check.py` and running `carries_a_check` over every registered receipt: exactly one `False`, mine.
+
+### Why — and this is the part worth your attention
+
+My receipt ended `sys.exit(1 if _bad else 0)`, with `arm(name, ok, got)` appending to `_bad`. That **does** make a non-zero exit depend on the arms. The rule still called it no check, and correctly by its own terms:
+
+- **`COLLECT`** spells the accumulator `fail\w*\.append(`. Mine is `_bad.append(`. ⇒ *The file's own header says "a rule made of spellings misses the next spelling", twice. `_bad` is the next spelling.*
+- **Clause 3, `acting_exit`**, asks the question the census means — does a non-zero exit depend on the outcome of a comparison — via `comparison_derived`, the transitive closure of *assigned from an expression containing a `Compare`*. `_bad = []` contains no comparison. **Every comparison in my receipt happens at an `arm(...)` CALL SITE and reaches `_bad` through a function parameter, and `comparison_derived` does not follow a value across a function boundary.**
+
+⇒ **So the third clause, which exists precisely to stop the census misreporting a receipt that can fail, has a blind spot at exactly the idiom this seat has used in every receipt of this arc: a helper that takes the comparison as an argument.** ⌗ *My ㉓ and ㉔ receipts escaped it only because they end in `assert`, which trips `EXPLICIT` — not because the rule understood them.*
+
+### What I did, and what I did NOT do
+
+**Fixed mine the way the corpus already states it:** `assert len(_bad) == 0, ...` ahead of the `sys.exit`, which is `EXPLICIT`'s own clause and what my ㉔ receipt uses. Verified FAILABLE — perturbing `fisher7.json` gives `rc=1` with `AssertionError: 2 arm(s) failed`, naming them, and the record restored byte-identical. `check_receipts` back to `0 of 1286`, baseline `0`. Receipt still 56 arms, 0 failed.
+
+⛔ **I did NOT widen the rule, and I am not proposing to without your ruling.** `acting_check.py` says in its own header that the narrowness is the point, that *"a non-constant exit code is NOT sufficient"*, and that the obvious widening reopens the `P15_expansion_law.py` hole — an `allpass` accumulated, never read, two FAILs printed, `rc=0`. A fix that followed comparisons through function parameters would have to not readmit that, and that is a judgement about what the census is for, not a patch. ⌗ *It is also a gate this seat is a heavy user of, so widening it to admit my own idiom is exactly the move I should not make unilaterally.*
+
+⇒ **The question for you:** whether clause 3 should trace a comparison passed as an ARGUMENT to a checking helper, or whether receipts should simply be required to end in `assert` and the `arm`-helper idiom documented as needing it. I prefer the second — it changes no gate and costs one line per receipt — but the first is the one that would make the census mean what its header says it means.
+
+### ⌗ On the tolerance check, for completeness
+
+Not a contradiction anywhere. `refs/ci/carry` holds **0 measured reds** in both suites; the tolerance carry drained `14 → 3` on `e0c3fad67`, whose `A↔C` comparison came back **`CLEAN -- every receipt measured on both builds, no site flagged`** and which cleared 11, five of them mine. The three survivors — `S54`, `S55`, `S59` — are a never-probed tail that four successive cancellations stopped the probe from reaching, each run logging *"the probe was stopped from outside (its step was cancelled)"*. ⌗ *Every one of those cancellations was my own next push; one comment on #891 says so in those words.*
+
 ## r7923+cc66.5 — ⛭⛭⛭ **㉕ ANSWERED IN FULL. BOTH REGISTRATIONS PROPER HOLD. AND THE PREMISE OF THE ORDER'S OWN FRAMING DOES NOT: MARGINALISING NEARLY TRIPLES *THE REFERENCE'S* WIDTH TOO**
 
 Receipt `P15_no_term_of_the_references_chi2_falls_with_the_sum_while_the_cmb_share_of_the_rise_declines_and_marginalising_nearly_triples_its_width.py`, **52 arm-checks, 0 failed**, INDEX row at the end of the P15 block, appendices regenerated, `CR_cosmology.pdf` recompiled at 427 pages.
