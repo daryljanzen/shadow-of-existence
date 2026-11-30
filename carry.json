@@ -6129,5 +6129,17 @@
     "since": "9f847ac283d173582d0bd81600b2261e3163cf1e"
    }
   }
+ },
+ "main": {
+  "suite": {
+   "receipts/P18_CR_synthesis/P18_every_figure_traces_to_its_companion_and_the_two_defects_are_a_superseded_acoustic_cluster_and_a_register_count_from_a_retired_document.py": {
+    "gates": [
+     "\u24b6\u2461",
+     "\u24be\u2467"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46433651371",
+    "since": "5b5aa135b8eba8875232e051bb95627807eb982f"
+   }
+  }
  }
 }
