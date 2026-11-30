@@ -1,0 +1,247 @@
+{
+ "assembled": "beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pp_full",
+ "banks_searched": [
+  "phiphi_grid_eta4000",
+  "phiphi_grid_eta4000_bvel1_primnorm1",
+  "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+  "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+  "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+  "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+  "phiphi_grid_ics_eta4000_bvel1"
+ ],
+ "files": {
+  "cr_H0m.json": {
+   "sha256": "5ac8141b51c42db59d6c51551c3bbd5d78daf74f50ab898995e24e969b720a48",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_H0p.json": {
+   "sha256": "e05da9a18f9dc6d352264dd5757838155b54050d52ecc41a2bcf39a658ccd064",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_NSm.json": {
+   "sha256": "9fdf3887463e2a510564f1ca7b80a4d1d81e397e8d0527ce8b7654aad7f7eb10",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_NSp.json": {
+   "sha256": "e0857f7dd93cc0d743c5010d7ede1665068e62f5933140df475454e45b6cebbd",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_OMm.json": {
+   "sha256": "26f8120e5ccf1301bee10560b0e1db420a4c8343c1769d18ce952ffc0c888ae7",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_OMp.json": {
+   "sha256": "0c103cb0f316c9b3f11d219647f814c15578c445022f4e55147696b4452e0a55",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_S000.json": {
+   "sha256": "81d65a853b8739f669b0da246af7b6b83c213c3acd611a2463c4d774fdf759cf",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_S006.json": {
+   "sha256": "41e9d723e8823c38199f2a37afe10f4eaec85358f84ba468064c84d1307e110a",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "cr_S015.json": {
+   "sha256": "554e6295a8a07f70e7f39d843f9ece610626494114f3fef8390ed0be775f3e76",
+   "tracked_banks": []
+  },
+  "cr_S030.json": {
+   "sha256": "da0a33b38a8af8eb88898c0326a0fefe013ead3dfdf34f1b34a62c0aa915f22c",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "cr_S045.json": {
+   "sha256": "75f56fdfb02c14d1a50eb4d18263ba17a8840dbe090a760cb8ed7b797eb5c35f",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "cr_S060.json": {
+   "sha256": "f36575ad8ec9a0494ae620e82536542ae2166b968cb82f246956b6dc1a126553",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "cr_Sm06.json": {
+   "sha256": "549c425daf5d68fed3b11f89f47c1833529ffec368882bfc41eabf3f5911f9e7",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_Sm12.json": {
+   "sha256": "458e0aa1b575a1b93f2a7b5cf7738c454d1070d720fce539fb4c7bcace351e8c",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_WBm.json": {
+   "sha256": "e828b0d555137f8e6245c28fb673226ceab8cfee0314a95c192e8d2be3554e3e",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "cr_WBp.json": {
+   "sha256": "513398fac3c3dfa39a849deadd46bec68a67ff885a467f8d64c2b699d6f2e0b1",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_H0m.json": {
+   "sha256": "266104ee60a85805369a294dbc10b99a212d1fc7863930bd802cacbe7ff5ba45",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_H0p.json": {
+   "sha256": "bdc3277edf64dc38c20b0f91bb40193b6d8c9634dc0310e0dbfade1f89d26234",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_NSm.json": {
+   "sha256": "86a6574c9a475cd2205348d93962b9686640bfe0475af9fd62795234976c1a7d",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_NSp.json": {
+   "sha256": "87a64abf4bfd2927d8c6632dee80ac6364fd3964c77a67d842205dd81e226189",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_OMm.json": {
+   "sha256": "dd144870c70acd486d42b5d7eb4246ff5ff7fb54858c0945d8c7630d7dd1374b",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_OMp.json": {
+   "sha256": "b0a6198545165c7ffee066bae5821770013a5541178c87fc374e10b78e09ff93",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_S000.json": {
+   "sha256": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_S006.json": {
+   "sha256": "df43922bc8cc186fdb5e08f9f06bd813a015e2722332310f3040ff6c63d5f0de",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "lcdm_S015.json": {
+   "sha256": "ceb321b6100c0366206a8442d24615d04f70ea124ab418a63032c7da7764db99",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "lcdm_S030.json": {
+   "sha256": "f1ea3e8cd80b6a5f08d192d977fa404d22cb192238badcf2cfb472a4919873b8",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "lcdm_S045.json": {
+   "sha256": "1f10d65f413da1459496557b779f44f3c022210470726ef319bc10c9ae7f0683",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "lcdm_S060.json": {
+   "sha256": "9055b89704aa1c9afabbe8b39ae2f99d1db778fa9c2bd65c19a7dce4aaeb4d09",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   ]
+  },
+  "lcdm_Sm06.json": {
+   "sha256": "78c1cb1a8c256b72e0087f164e2d520f044ed26a6e809aacdf6115ecbb513f69",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_Sm12.json": {
+   "sha256": "0db1c119b629b16ecdea639fc3bd07c713cb9dd545887e875bebbc218e5844ba",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_WBm.json": {
+   "sha256": "14487b28e454ca7dfbc1dc1e75136572b2630374e2880b15429b07bd06a54336",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  },
+  "lcdm_WBp.json": {
+   "sha256": "d0851c4d041267a25e84562118fbf27e449869e71748b8529f01f516d6926eee",
+   "tracked_banks": [
+    "phiphi_grid_eta4000_bvel1_primnorm1",
+    "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+   ]
+  }
+ },
+ "unmatched": [
+  "cr_S015.json"
+ ]
+}
