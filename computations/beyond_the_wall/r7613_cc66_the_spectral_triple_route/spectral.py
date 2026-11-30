@@ -245,7 +245,7 @@ print('    does not close question (1) on either reading; question (2) is what d
 
 # ============================================================ QUESTION 2 -- the locus
 head('QUESTION (2) -- OVER WHICH LOCUS, AND IS THERE A TWO-FORM THERE FOR A CURVATURE TO BE?')
-print("  P14's H and D are the LEAF's: the leaf is compact of finite proper length (READ above), a")
+print("  P14's H and D are the LEAF's: the operator acts on each vantage's closed bead (READ above), a")
 print('  ONE-dimensional domain.  The bar asks for a curvature on the compact FACE or on E.  A gauge')
 print('  curvature is a TWO-FORM on its base, so the question has an arithmetic answer: how many')
 print('  independent two-forms does a base of each dimension carry?  Counted by solving the')

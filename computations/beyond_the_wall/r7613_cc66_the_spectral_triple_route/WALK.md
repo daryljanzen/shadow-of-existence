@@ -9,9 +9,9 @@
 **The spectral-triple route is closed on the pieces the corpus supplies, and it closes on the LOCUS,
 before the real structure is ever reached.**
 
-`P14` supplies `H` and `D` over the **leaf** — read from the paper, not recalled: *"the leaf is
-compact and the Dirac operator on it carries a `\emph{finite}` analytical index"*. The leaf is a
-compact **one**-dimensional domain. A gauge curvature is a **two-form on its base**, and the space of
+`P14` supplies `H` and `D` over the **leaf** — read from the paper, not recalled: the operator acts on each
+vantage's closed bead, on which *"Vantage $j$'s signed radius $r_j$ is a single-valued function"*. The leaf is a
+**one**-dimensional domain. A gauge curvature is a **two-form on its base**, and the space of
 two-forms over a one-dimensional base is **zero**-dimensional — counted by solving
 $M+M^{\mathsf T}=0$ for the free entries, never by quoting $\binom p2$, with the counter returning
 **1, 3 and 10** at $p=2,3,5$ so the zero is the leaf's dimension and not the counter's. ⇒ *So a
@@ -32,8 +32,7 @@ being the matter mode's antiparticle: over the three beads the kernel is balance
 the $J$ is exhibited, anti-commuting with the grading and squaring to $+1$. It is the exchange $R$ of matter
 wall and reversed wall.
 
-⚠ **The reading this does NOT close, named in `PREDICTION.md` before it was computed and held to
-here.** A chirality count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
+⚠ **The trap named in `PREDICTION.md` before it was computed, held to here.** A chirality count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
 leaf's spinors the grading is balanced, as it is on the closed beads' kernel, so question ⑴ is open on
 both readings — and question ⑵, the locus, is what decides the route. *The file says this in its own output rather than letting one reading stand
 in for both.*

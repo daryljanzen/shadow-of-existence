@@ -60,7 +60,7 @@
  QUESTION (2) -- OVER WHICH LOCUS, AND IS THERE A TWO-FORM THERE FOR A CURVATURE TO BE?
 ==============================================================================
 
-  P14's H and D are the LEAF's: the leaf is compact of finite proper length (READ above), a
+  P14's H and D are the LEAF's: the operator acts on each vantage's closed bead (READ above), a
   ONE-dimensional domain.  The bar asks for a curvature on the compact FACE or on E.  A gauge
   curvature is a TWO-FORM on its base, so the question has an arithmetic answer: how many
   independent two-forms does a base of each dimension carry?  Counted by solving the

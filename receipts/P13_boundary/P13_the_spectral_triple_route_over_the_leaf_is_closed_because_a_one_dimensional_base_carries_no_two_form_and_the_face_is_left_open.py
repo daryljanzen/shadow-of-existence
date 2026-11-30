@@ -7,7 +7,7 @@ WHAT IS CHECKED.  cc66's computation at r7613+cc66
 (computations/beyond_the_wall/r7613_cc66_the_spectral_triple_route/spectral.py, registered before it
 existed in PREDICTION.md there) is run from source; every one of its 22 checks must pass, and the
 figures the row quotes are pinned against its output:
-  * P14 supplies H and D over the LEAF, and the leaf is a compact ONE-dimensional domain; the space
+  * P14 supplies H and D over the LEAF, and the leaf is a ONE-dimensional domain; the space
     of two-forms over a one-dimensional base is ZERO-dimensional, counted by solving M + M^T = 0 and
     not by quoting a binomial, with the counter returning 1, 3 and 10 at p = 2, 3 and 5 as the
     control -- so a connection over the leaf has no object a field strength could be;
