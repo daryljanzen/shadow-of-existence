@@ -136,14 +136,6 @@
    }
   }
  },
- "claude/shadow-of-existence-setup-5tjf0b": {
-  "tolerance": {
-   "receipts/P18_CR_synthesis/P18_every_figure_traces_to_its_companion_and_the_two_defects_are_a_superseded_acoustic_cluster_and_a_register_count_from_a_retired_document.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46421283147",
-    "since": "f0451af58c43b97e290b1e369d63e7fb2e189423"
-   }
-  }
- },
  "claude/shadow-of-existence-setup-6awafl": {
   "tolerance": {
    "receipts/P12_algebroid_paper/P12_no_cut_has_the_van_stockum_isotropy.py": {
