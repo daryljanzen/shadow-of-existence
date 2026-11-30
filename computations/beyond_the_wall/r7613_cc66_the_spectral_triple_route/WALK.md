@@ -9,9 +9,9 @@
 **The spectral-triple route is closed on the pieces the corpus supplies, and it closes on the LOCUS,
 before the real structure is ever reached.**
 
-`P14` supplies `H` and `D` over the **leaf** — read from the paper, not recalled: *"the leaf is
-compact and the Dirac operator on it carries a `\emph{finite}` analytical index"*. The leaf is a
-compact **one**-dimensional domain. A gauge curvature is a **two-form on its base**, and the space of
+`P14` supplies `H` and `D` over the **leaf** — read from the paper, not recalled: the operator acts on each
+vantage's closed bead, on which *"Vantage $j$'s signed radius $r_j$ is a single-valued function"*. The leaf is a
+**one**-dimensional domain. A gauge curvature is a **two-form on its base**, and the space of
 two-forms over a one-dimensional base is **zero**-dimensional — counted by solving
 $M+M^{\mathsf T}=0$ for the free entries, never by quoting $\binom p2$, with the counter returning
 **1, 3 and 10** at $p=2,3,5$ so the zero is the leaf's dimension and not the counter's. ⇒ *So a
@@ -23,19 +23,18 @@ building the triple over the **face** needs a Dirac operator there, and `P13` §
 its own words — read here — *"the round face carries no Dirac zero modes, so there is no massless
 content for it to act on"*.
 
-**On the kernel reading the route closes twice over.** `P14` states $\dim\ker_+=3$, $\dim\ker_-=0$,
-so a real structure anti-commuting with the grading would have to carry a 3-dimensional eigenspace
-onto a 0-dimensional one: the gap is **3** and an antilinear bijection cannot close it. The control is
-a **construction**, not an assertion — on a balanced $(3,3)$ space the gap is 0 and the $J$ is
-exhibited, anti-commuting with the grading and squaring to $+1$. And on the kernel $D$ is zero by
-construction, so every inner fluctuation $a[D,b]$ vanishes: the fluctuation span has rank **0**,
-against rank **11** for the same expression on the circle triple.
+**On the kernel reading the fluctuations vanish, and the chirality count does not close it.** On the kernel $D$
+is zero by construction, so every inner fluctuation $a[D,b]$ vanishes: the fluctuation span has rank **0**,
+against rank **11** for the same expression on the circle triple. One wall's kernel is $(1,0)$, and a real
+structure anti-commuting with the grading cannot carry a 1-dimensional eigenspace onto a 0-dimensional one.
+But `P14` states the index on each closed bead as $1-1$, one mode of each chirality, the reversed wall's mode
+being the matter mode's antiparticle: over the three beads the kernel is balanced, $(3,3)$, the gap is 0, and
+the $J$ is exhibited, anti-commuting with the grading and squaring to $+1$. It is the exchange $R$ of matter
+wall and reversed wall.
 
-⚠ **The reading this does NOT close, named in `PREDICTION.md` before it was computed and held to
-here.** The $(3,0)$ count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
-leaf's spinors the grading is balanced and the chirality obstruction does not apply. So question ⑴ is
-closed on the **kernel** reading and **open** on the $L^2$ reading — and question ⑵, the locus, is
-what decides the latter. *The file says this in its own output rather than letting one reading stand
+⚠ **The trap named in `PREDICTION.md` before it was computed, held to here.** A chirality count belongs to $\ker D$, **not** to $\mathcal H$. On the full $L^2$ of the
+leaf's spinors the grading is balanced, as it is on the closed beads' kernel, so question ⑴ is open on
+both readings — and question ⑵, the locus, is what decides the route. *The file says this in its own output rather than letting one reading stand
 in for both.*
 
 ⛔ **Not claimed:** that no route exists — `B59`'s **composite/emergent** route is untouched and

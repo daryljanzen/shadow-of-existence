@@ -389,9 +389,11 @@ print('Ⓙ the systematic passes over the whole paper')
 
 CITES = re.findall(r'\\rcpt\{([A-Za-z0-9_]+)\}', P14)
 STEMS = sorted(set(CITES))
+# ⌗ chat seat, P14 rewrite (516c40fe6): the count section now rests on three gapped wall indices, which moved the
+#   census from 119 / 99 to 120 / 98 in STATE B; STATE A's 118 / 98 is the reading at the time it was taken.
 check('Ⓙ① PINNED the citation census, in either state: 118 \\rcpt sites / 98 stems as read '
-      '(STATE A), 119 / 99 once this receipt is cited at the crest (STATE B)',
-      (len(CITES), len(STEMS)) in ((118, 98), (119, 99)),
+      '(STATE A), 120 / 98 in STATE B since the count section was rewritten on the gapped wall indices',
+      (len(CITES), len(STEMS)) in ((118, 98), (120, 98)),
       f'{len(CITES)} sites, {len(STEMS)} stems')
 missing = [s for s in STEMS
            if not any(os.path.exists(os.path.join(ROOT, 'receipts', d, s + '.py'))
