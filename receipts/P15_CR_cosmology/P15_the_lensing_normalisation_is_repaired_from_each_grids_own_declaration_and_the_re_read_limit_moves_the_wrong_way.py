@@ -172,25 +172,32 @@ arm('Ⓔ⓵ no adjudicated row argues from a SIZE COMPARISON, and every row cite
 arm('Ⓔ⓶ every absolute row carries an amplitude AND a pivot; every relative row carries neither',
     all((r['a_s'] is not None and r['k_pivot'] is not None) if r['units'] == 'absolute'
         else (r['a_s'] is None and r['k_pivot'] is None) for r in tab.values()))
-try:
-    UN.resolve(dict(tag='X', switches={'NS': '1.0'}),
-               os.path.join(BANK, 'no_such_bank_receipt_r7926'), tab)
-    arm('Ⓔ⓷ a grid that neither declares nor is adjudicated is REFUSED', False, 'it returned')
-except UN.UnitsRefused:
-    arm('Ⓔ⓷ a grid that neither declares nor is adjudicated is REFUSED', True)
-try:
-    UN.resolve(dict(tag='X', switches={'PRIMNORM': '1', 'NS': '1.0'}), rel, tab)
-    arm('Ⓔ⓸ a file declaring against its bank`s adjudication is REFUSED, not voted on', False,
-        'it returned')
-except UN.UnitsRefused:
-    arm('Ⓔ⓸ a file declaring against its bank`s adjudication is REFUSED, not voted on', True)
-try:
-    UN.resolve(dict(tag='X', switches={'PRIMNORM': '1'}), nuh, tab)
-    arm('Ⓔ⓹ an absolute grid recording no tilt is REFUSED, since its pivot factor cannot be formed',
-        False, 'it returned')
-except UN.UnitsRefused:
-    arm('Ⓔ⓹ an absolute grid recording no tilt is REFUSED, since its pivot factor cannot be formed',
-        True)
+#: ⛭ THE REFUSAL IS FAULTED ON ITS OWN REASON, NOT ON A LITERAL `True` IN AN `except`.  *A bare
+#:   `True` in the handler is an assertion that cannot fail at that site: it adds a PASS and tests
+#:   nothing, which is what the cannot-fail ratchet counts.  ⇒ Each fault below RETURNS the
+#:   refusal's message and the arm checks that the message names the ground it refused on, so a
+#:   refusal raised for some other reason -- a typo, a missing file, an unrelated `KeyError`
+#:   rewrapped -- would FAIL here rather than pass.*
+def refusal_of(record, grid, note=''):
+    try:
+        UN.resolve(record, grid, tab)
+    except UN.UnitsRefused as exc:
+        return str(exc)
+    except Exception as exc:                                               # noqa: BLE001
+        return 'WRONG EXCEPTION %s: %s%s' % (type(exc).__name__, exc, note)
+    return ''
+
+
+r1 = refusal_of(dict(tag='X', switches={'NS': '1.0'}),
+                os.path.join(BANK, 'no_such_bank_receipt_r7926'))
+arm('Ⓔ⓷ a grid that neither declares nor is adjudicated is REFUSED, and ON THAT GROUND',
+    'declares no PRIMNORM' in r1 and 'not adjudicated' in r1, r1 or 'it returned instead')
+r2 = refusal_of(dict(tag='X', switches={'PRIMNORM': '1', 'NS': '1.0'}), rel)
+arm('Ⓔ⓸ a file declaring against its bank`s adjudication is REFUSED as NOT RECONCILED, not voted on',
+    'not reconciled' in r2.lower(), r2 or 'it returned instead')
+r3 = refusal_of(dict(tag='X', switches={'PRIMNORM': '1'}), nuh)
+arm('Ⓔ⓹ an absolute grid recording no tilt is REFUSED because its pivot factor cannot be formed',
+    'records no NS' in r3, r3 or 'it returned instead')
 
 # ══ Ⓡ THE RE-RUN EVIDENCE AND THE RESIDUAL IT EXPOSED ═══════════════════════════════════════════
 print('\nⓇ  THE EVIDENCE FOR THE TWO ROWS THE LIMIT DEPENDS ON')
@@ -288,6 +295,42 @@ arm('Ⓛ⓽ the figures this read is measured against are `r7888``s OWN record, 
     abs(float(L['calibrated']['crossing_meV']) - cal['was_crossing_meV']) < REC_TOL
     and abs(float(L['calibrated']['min_at']) - cal['was_min_at']) < REC_TOL,
     '%.6f meV at %.3f eV' % (L['calibrated']['crossing_meV'], L['calibrated']['min_at']))
+
+# ══ Ⓝ THE FIGURES THE LEDGER ROW PRINTS, PINNED WITHIN HALF THEIR LAST DIGIT ════════════════════
+#: ⛭ *The arms above assert COMPARISONS -- that the crossing moved up, that the minimum rose.  A
+#:   comparison does not fail if the number itself is wrong, and the ledger row beside this receipt
+#:   prints the numbers.  ⇒ So each printed figure is pinned here, to half its own last printed
+#:   digit, so that a sentence quoting it would fail with the receipt if it drifted.*
+print('\nⓃ  THE PRINTED FIGURES, PINNED')
+#: ⛭ WRITTEN OUT WITH THEIR LITERALS, not looped over a table.  *A first form put the figures and
+#:   their tolerances in a tuple and compared through loop variables -- which reads correctly to a
+#:   person and pins NOTHING to the gate, because the pin detector parses this file's SOURCE and a
+#:   loop variable is not a literal it can resolve.  The gate was right and my form was the defect.*
+_x = float(cal['crossing_meV'])
+arm('Ⓝ⓵ the re-read calibrated crossing is 200.035 meV', abs(_x - 200.035) <= 0.0005,
+    '%.6f' % _x)
+_x = float(cal['was_crossing_meV'])
+arm('Ⓝ⓶ the limit of record it replaces is 193.545 meV', abs(_x - 193.545) <= 0.0005, '%.6f' % _x)
+_x = float(cal['min_at'])
+arm('Ⓝ⓷ the re-read minimum is at 0.100 eV', abs(_x - 0.100) <= 0.0005, '%.6f' % _x)
+_x = float(cal['was_min_at'])
+arm('Ⓝ⓸ the minimum it replaces is at 0.06 eV', abs(_x - 0.06) <= 0.005, '%.6f' % _x)
+_x = float(mini['crossing_meV'])
+arm('Ⓝ⓹ the minimised crossing is 200.816 meV', abs(_x - 200.816) <= 0.0005, '%.6f' % _x)
+_x = float(lens[-1] - lens[0])
+arm('Ⓝ⓺ the lensing term`s move from zero to 0.30 is -0.37', abs(_x + 0.37) <= 0.005, '%.6f' % _x)
+_x = float(cmb[-1] - cmb[0])
+arm('Ⓝ⓻ the CMB term`s move over the same stretch is +8.48', abs(_x - 8.48) <= 0.005, '%.6f' % _x)
+_x = float(tot[-1] - tot[0])
+arm('Ⓝ⓼ the total`s move over the same stretch is +8.34', abs(_x - 8.34) <= 0.005, '%.6f' % _x)
+_x = float(rep.max() - rep.min())
+arm('Ⓝ⓽ the fixed-parameter span of the live term is 547.04', abs(_x - 547.04) <= 0.005, '%.6f' % _x)
+_x = float(cal['crossing_meV']) - float(cal['was_crossing_meV'])
+arm('Ⓝ⓾ the move the repair costs this seat`s limit is 6.49 meV', abs(_x - 6.49) <= 0.005,
+    '%.6f' % _x)
+_x = float(SPL['split'][0]['pred_over_data_median'])
+arm('Ⓝ⑪ and the absolute prediction over the data at the zero node is 1.0012',
+    abs(_x - 1.0012) <= 0.00005, '%.6f' % _x)
 
 print('\n' + '=' * 100)
 print('  ran %d arm(s), %d failed' % (len(ARMS), len(FAILS)))
