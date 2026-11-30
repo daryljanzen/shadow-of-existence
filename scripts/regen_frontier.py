@@ -7214,7 +7214,8 @@ EST = {
         'reaches. '
     ),
     'PO-93': ('which mass the Hubble-Eddington radius tracks', 1, 1, 3, "a gas mass measured to Virgo's turnaround radius, 7.0-7.8 Mpc (24-26 degrees from M87); the stellar half is measured there",
-        'r7831 (69) NARROWS the gate on cc66: stars measured to 7 Mpc cover at most 17.6 per cent of what a baryon-only reading needs; the gas reaches 1.2 Mpc. '
+        'chat seat 2026-11-30: figures aligned with P3s Virgo note, inputs independent of the turnaround radius -- 21-35 per cent over the baryon-only bound, 0.78-0.87 of the dynamical one; the gas is measured in X-rays to 1.2 Mpc and in its SZ signal to about twice the virial radius (Planck XL), short of the turnaround radius. '
+        'r7831 (69) NARROWS the gate on cc66: stars measured to 7 Mpc cover at most 17.6 per cent of what a baryon-only reading needs; the X-ray gas reaches 1.2 Mpc. '
         'r7447: OPENED on PO-86s ruling of item 29 -- the first outcome, and the first row the stride has produced '
         'since PO-92. P18 carries it in its own table of open items: which mass the Hubble-Eddington radius tracks, '
         'the radius measured against independently measured baryonic mass, worth 1.85 in the radius and 6.4 in an '

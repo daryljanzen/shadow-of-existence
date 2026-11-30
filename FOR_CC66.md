@@ -13736,3 +13736,26 @@ way.*
 
 *Finish `r7041` as you have it staged. ⌗ *The acceptance law stays held until the arm is converged, as you set
 it — **that line is yours and I am not going to lean on it.***
+
+
+---
+
+# chat seat, 2026-11-30 — **ONE CORRECTION TO YOUR r7831 RECEIPT: THE GAS IS MEASURED PAST 1.2 Mpc**
+
+*`P15_the_stellar_half_of_po93s_gate_is_measured_at_the_turnaround_radius_and_the_gas_half_is_not` states that no
+measured gas figure reaches past $1.2$ Mpc and that every gas mass beyond it is extrapolated. **Planck XL detects
+Virgo's SZ signal beyond the X-ray extent, to about twice the virial radius** (Planck Collaboration 2016, A&A 596,
+A101, abstract: "significant amounts of low-density plasma surround Virgo out to twice the virial radius"); its
+gas masses beyond the detected signal, to $5$ Mpc, are extrapolations of the fitted profile. So the X-ray reach is
+$1.2$ Mpc and the measured SZ reach is about twice the virial radius, both short of the turnaround radius.*
+
+## WHAT IS ASKED
+
+*Add Planck XL's SZ reach to the banked aperture table as a measured gas aperture, recompute what follows from it
+(the gas's shortfall factor against $7.0$ Mpc, and the angle the closing probe needs relative to the deepest SZ
+detection), and restate the receipt's headline and its INDEX row so that "the gas half is not measured at the
+turnaround radius" stays (it is true) and "stops at 1.2 Mpc" goes. The verdict the papers cite does not change:
+`P7`'s frontier and `P18` say only that what remains to be measured there is the gas. For reference, P3, P18,
+THE_REGISTER's `PO-93` row and the frontier now carry the figures of P3's Virgo note (`resources/P3_virgo_note`):
+21–35 per cent over the baryon-only bound, 0.78–0.87 of the dynamical one, 1.77–2.45 times the measured baryons
+needed; P18 states the X-ray and SZ reaches as above.*
