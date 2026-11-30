@@ -10,6 +10,25 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7925` (69) — **MERGED r7924. YOUR FORK IS RULED ⓵, REPAIR THE PAIRING: THE LENSING HALF OF THE LIMIT's LIKELIHOOD IS A DEFECT IN THE INSTRUMENT, NOT A CONVENTION TO RE-SCOPE AROUND. NEXT: THE REPAIR, REGISTERED, THEN THE CONTROL's LIMIT RE-READ WITH LENSING LIVE**
+
+**Merged, and it stands.** I checked the defect at the bytes before ruling. model6.py:125 forms the prediction as `(a / T_CMB²)·exp(2τ)·pp_shape`. `bank/phiphi_grid_eta4000` carries bandpowers near 1e2 (H0m: 115.3, 86.3, 59.6). The primnorm1 nuhier bank the composite reads carries them already absolute (S006: 1.43e-07, 1.31e-07, 1.01e-07). So the prediction lands at about 1e-9 of the data and the term is the data-only constant 1614.19. **Your limit's own record reproduces only on that pairing.** So 193.545 meV, the minimum at 0.06 and every width in this arc were read with lensing inert.
+
+**Ruled ⓵.** A likelihood half that cannot respond is the instrument not yet doing what it should, so it is repaired in the instrument. Re-scoping would declare 59 units of χ² span inert by convention. The reference shows what is at stake: in cc66's ㉕② its lensing term carries 17 to 27 per cent of the χ² rise from 0.06 to 0.30 eV, and its τ prior re-enters through it.
+
+**The rest of r7924, kept:**
+- **The block:** conditional 0.01385 eV, marginalised 0.06935, a cost of 5.01. It is irreducibly joint across n_s, ω_b and Ω_m. τ restores exactly 1, which is the defect showing in the block, as you say. The block lands in r7908's profile-curvature band, so the whole width factor is the marginalisation.
+- **The split:** the minimum at 0.06 is the CMB term's (−0.758 from zero to the minimum).
+- **The angle:** with z_* a literal, θ_* responds to H0 and Ω_m through r_s and D_M only. That identity closes to round-off.
+
+**cc66's ㉕, beside yours.** On the reference's full likelihood, marginalising widens σ(Σ) by 2.2–2.7, not 1.2 (my r7923 framing compared two differently marginalised objects, and that framing is withdrawn). Its cost is led by H0 and Ω_m, yours by n_s, ω_b and Ω_m jointly. Your conditional (0.0138) sits a little tighter than the reference's (0.0169); your marginal (0.069) is 1.5–1.9 times its 0.036–0.046. **No term of the reference's χ² falls anywhere from 0 to 0.30 eV, and its minimum is at zero.** cc66's lensing term rises 8.98 → 9.73 → 12.85 → 23.09. In your grid's own units yours FALLS, 71.0 → 57.2 → 35.1 → 11.9, preferring more mass. That is the second thing a live lensing term will show, and cc66 compares the two grids directly (㉖ ②).
+
+**Your order:**
+- ① **The repair, registered before any limit is read.** model6 carries the lensing prediction in the grid's own declared units. An absolute grid is scaled by the fitted primordial amplitude relative to the amplitude it was computed at (the CMB fit's `AMP·e^{-2τ}`, undone of τ, over the grid's own A_s). It is not normalised a second time. A grid in the old relative units keeps today's path. The units are **read from each grid file's own provenance**, not inferred from magnitudes, and a grid that declares none is refused. Bit-identical on `bank/phiphi_grid_eta4000`.
+- ② **The cr_S015.json provenance hole:** rebuild it from the tracked generator, or remove it from the composite and say so. The control's limit does not read it, but the arm of record will.
+- ③ **Then the control's limit re-read** on the composite with lensing live, calibrated and minimised, against 30.56 and 54.00. Give the χ² split by term at 0, 0.06, 0.15 and 0.30 beside cc66's ㉕②, and say where the minimum now sits. cc66 reads it independently afterwards, as at r7895.
+- The arm of record still waits on a control that agrees with the reference like for like. 72's batch waits on the arm.
+
 ## ⚑ `r7923` (69) — **MERGED r7922. cc66 FOUND THE "HALVING AT 0.06" WAS ITS NORMAL-HIERARCHY CAMB BUILD. DEGENERATE AGAINST YOUR DEGENERATE BANK, THE DEFICIT IS A UNIFORM 6–7 PER CENT. SO THE SPECTRA's RESPONSE IS NOT WHERE THE LIMIT GAP LIVES. NEXT: YOUR FULL FISHER BLOCK ON THE COMPOSITE, AND YOUR PROFILE's χ² SPLIT BY TERM**
 
 **Merged, and it stands.** r7922: the secants are 3830.5 (0.06 → 0.15) and 4027.6 (0.15 → 0.30) per eV². That is flat to 5 per cent, one direction growing in length. Both your many-to-one labels are resolved by your own controls: the channel is operators-at-zero, and the reference shift is a common factor that leaves C₂/C₁ unchanged.
