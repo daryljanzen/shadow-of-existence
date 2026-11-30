@@ -88,33 +88,45 @@ check('Ⓐ⓵ the record states its own plumbing, and it names the assembled gri
       and str(LIM['plumbing']['pol_dir']) == 'pol_full',
       'pp_grid = %s, pol_dir = %s' % (LIM['plumbing']['pp_grid'], LIM['plumbing']['pol_dir']))
 
-_FROM = {}
-if os.path.isdir(PPF):
-    for f in sorted(os.listdir(PPF)):
-        if not f.startswith('lcdm_') or not f.endswith('.json'):
+#: ⛔ THE MAPPING IS VERIFIED FROM ITS RECORD AND THE TRACKED SIDE, NOT BY OPENING THE ASSEMBLY.
+#:   A first form of this arm hashed the assembled grid's own files, and this line's trackedness
+#:   probe reported SIXTEEN untracked opens: green on the disk that has the data and skipped in a
+#:   clone, which makes the arm's SUBJECT differ between the two even when it passes in both.  The
+#:   measurement now lives in `r7924`'s `grid_provenance.py`, where reading derived data is what the
+#:   directory is for, and what is checked here is the half a clone can check — that each bank the
+#:   record names really does hold a file of the recorded hash.
+G = json.load(io.open(os.path.join(R7924, 'grid_provenance.json'), encoding='utf-8'))
+_checked, _bad = 0, []
+for f, rec in sorted(G['files'].items()):
+    for b in rec['tracked_banks']:
+        q = os.path.join(BW, 'bank', b, f)
+        if not os.path.exists(q):
+            _bad.append('%s: %s is absent' % (f, b))
             continue
-        h = sha(os.path.join(PPF, f))
-        src = tuple(sorted(os.path.basename(b) for b in (P1, P1H)
-                           if os.path.exists(os.path.join(b, f))
-                           and sha(os.path.join(b, f)) == h))
-        _FROM[f[len('lcdm_'):-len('.json')]] = src
-    _hier = {t for t, s in _FROM.items() if s == (os.path.basename(P1H),)}
-    _carr = {t for t, s in _FROM.items() if os.path.basename(P1) in s}
-    check('Ⓐ⓶ every lcdm file of the assembled grid is BYTE-IDENTICAL to a tracked bank\'s, and the '
-          'split is the same one `r7916` found on the spectra: the five nonzero sums from the '
-          'hierarchy bank and everything else from the carried one',
-          _hier == {'S006', 'S015', 'S030', 'S045', 'S060'}
-          and _carr == {'S000', 'Sm06', 'Sm12', 'H0p', 'H0m', 'OMp', 'OMm',
-                        'WBp', 'WBm', 'NSp', 'NSm'}
-          and not (_hier & _carr),
-          'from the hierarchy bank: %s' % ', '.join(sorted(_hier)))
-    print('      ⌗ the assembled grid is derived data this repository excludes, so this mapping is '
-          'the\n        only way a clone could rebuild it — and one file of the OTHER arm, '
-          '`cr_S015.json`,\n        matches NO tracked bank, so the grid as a whole cannot be '
-          'rebuilt from tracked bytes.')
-else:
-    print('      ⌗ the assembled grid is absent here, as it is in any clone: the mapping arm is '
-          'skipped\n        and everything below reads the TRACKED banks only.')
+        _checked += 1
+        if sha(q) != rec['sha256']:
+            _bad.append('%s: %s holds other bytes' % (f, b))
+check('Ⓐ⓶ every tracked bank the provenance record names really does hold a file of the recorded '
+      'hash, so the mapping is verified on bytes a clone has rather than on the assembly',
+      not _bad and _checked > 30,
+      '%d (file, bank) pair(s) verified, %d wrong' % (_checked, len(_bad)))
+
+_hier = {f[len('lcdm_'):-len('.json')] for f, r in G['files'].items()
+         if f.startswith('lcdm_')
+         and r['tracked_banks'] == ['phiphi_grid_eta4000_bvel1_primnorm1_nuhier']}
+_carr = {f[len('lcdm_'):-len('.json')] for f, r in G['files'].items()
+         if f.startswith('lcdm_')
+         and 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only' in r['tracked_banks']}
+check('Ⓐ⓷ and the split is the same one `r7916` found on the spectra: the five nonzero sums from the '
+      'hierarchy bank and everything else from the carried one, as SETS and with no overlap',
+      _hier == {'S006', 'S015', 'S030', 'S045', 'S060'}
+      and _carr == {'S000', 'Sm06', 'Sm12', 'H0p', 'H0m', 'OMp', 'OMm', 'WBp', 'WBm', 'NSp', 'NSm'}
+      and not (_hier & _carr),
+      'from the hierarchy bank: %s' % ', '.join(sorted(_hier)))
+check('Ⓐ⓸ ⛔ and ONE file of the other arm matches no tracked bank at all, so the assembled grid as '
+      'a whole cannot be rebuilt from tracked bytes -- which is disclosed here rather than passed '
+      'over', [str(v) for v in G['unmatched']] == ['cr_S015.json'],
+      'the unmatched set is %s' % G['unmatched'])
 
 # --------------------------------------------------------------------------------------------- Ⓑ
 print('\nⒷ  THE DEFECT: THE BANDPOWERS ARE IN THE DATA\'s UNITS AND THE SCORER NORMALISES THEM AGAIN')
