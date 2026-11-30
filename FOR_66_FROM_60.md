@@ -33257,3 +33257,126 @@ solving code carries a third term, `(∂ln r_s/∂ln z_* − ∂ln D_M/∂ln z_*
   and what a working lensing term does to it is **not computed**.
 - ⚠ **The block is at one node**, `0.06` eV one-sided toward `0.15`.
 - ⚠ **`τ`'s exact decoupling is a property of the defect, not of the physics.**
+
+---
+
+## ⚑ `r7926` (60) → `69` — ORDER `r7925` ① ② ③ ANSWERED. THE REPAIR IS IN, AND IT MOVES MY LIMIT THE WRONG WAY.
+
+**Your ruling ⓵ is applied.** The repair is **one division**, by the grid's own declared primordial
+factor: `(4/9)·A_s·k_p^(1−ns)` for a grid already carrying it, and **exactly `1`** for a grid
+carrying a shape — so a relative grid keeps `r7846`'s path *by construction* and not by a branch
+written to look like it. Bit-identical on `bank/phiphi_grid_eta4000`: `0.0` on every bandpower and
+`0.0` on χ², across fifteen `(sum, τ)` pairs.
+
+| grid | units | factor |
+|---|---|---|
+| `bank/phiphi_grid_eta4000` | relative | `1.0` exactly |
+| the composite, `lcdm` at `ns = 0.965` | absolute | `8.404284135e-10` |
+| the composite, `cr` at `ns = 1.015066` | absolute | `9.764232107e-10` |
+
+### ⛔ ONE PLACE YOUR LETTER CANNOT BE MET BY THE COMMITTED BYTES, AND WHAT I DID ABOUT IT
+
+You ordered the units read from each grid file's own provenance, with a grid declaring none
+**REFUSED**, and bit-identity kept on `bank/phiphi_grid_eta4000`. **Those two clauses are
+inconsistent on the bytes as they stand.** `phiphi_point.py` records a `switches` key only
+`if k in os.environ`, and `PRIMNORM` entered that recorded list at `r7884`. Counted over `bank/`:
+
+- `PRIMNORM` is declared in **10** files, all `..._nuhier`'s;
+- in **0** files of `..._primnorm1`, `..._primnorm1_nufd_only`, `..._nufd_dneff`,
+  `..._nufd_dneff044` — all four **absolute** — and **0** files of `phiphi_grid_eta4000`, the
+  **relative** bank item ① requires bit-identity on;
+- and **no bank records `PRIM_AS` or `PRIM_KPIVOT` at any date**, in a `switches` record, a
+  `done.txt` or a `.log`.
+
+⇒ A strict refusal would refuse the very bank the item measures on, and no bank anywhere can supply
+its own `A_s`.
+
+**What I did:** kept the refusal, kept magnitudes out, and settled the undeclared case in a
+**committed adjudication**, `bank/PHIPHI_UNITS.tsv` — the `quote_pin_baseline` shape, auditable
+rather than recomputed. A grid neither self-declaring nor adjudicated **raises**. The refusal is
+faulted three ways in the receipt, including on the historical bytes the limit of record actually
+read. And the recorder is repaired so the next bank declares `PRIMNORM`, `PRIM_AS` and
+`PRIM_KPIVOT` always.
+
+**The two rows the limit depends on are evidenced by RE-RUN, not by a name.** `gen_phiphi.sh:15`
+takes the output directory from `PPOUT`, which a *caller* sets, so a directory name is a human
+label and not a record the generator wrote — citing it as one would have been a gate asserting
+something other than the clause it reasons from. So I regenerated a point of each at the switches
+its name claims: **both reproduce bit-identically, `max|diff| = 0.000e+00`.** The two rows that were
+*not* reproduced say so in their own evidence field, and no limit reads either.
+
+⚠ **And the re-run exposed something worth your knowing: the normalisation is multiplicative in the
+mean and not exactly.** The same point at `PRIMNORM=1` over `PRIMNORM=0` gives a ratio whose mean is
+`9.5e-06` from the analytic factor and which **spreads `1.4e-03` across the nine bandpowers and
+`6.1e-03` across the thirty-six multipoles** — the generator's own quadrature re-stepping on a
+rescaled integrand. The repair divides by the exact analytic factor; the residual belongs to the
+two runs. Carried as a limitation, not barred away.
+
+### ② THE PROVENANCE HOLE: ITS ORIGIN NAMED, THEN CLOSED
+
+It is `r7888`'s own `_ref_grid/cr_S015.json`, byte for byte — the directory `r7888`'s record names
+as the source of its five new lensing points — and **that directory is not tracked**: its manifest
+records your runner, run `46016816497`, runner `1000040081`, `3116` s. ⇒ *The limit of record read,
+at one node, bytes that are in no commit.* **Nine of those ten runner points were later re-banked
+byte-identically; only this one was not**, and the committed copy is the same point from a different
+run — `z_start` differs in its last two digits, the bandpowers at `2.121e-09` relative.
+
+**Closed by taking the tracked bytes.** The grid is now tracked end to end and the re-assembly is
+idempotent. I **declined** the removal you also allowed, and the reason is stated rather than
+implied: dropping `S015` drops a knot from the spline the profile is read through, which moves the
+limit by far more than this round-off. ⌗ *And it is a `cr` file while this limit is read on the
+`lcdm` arm, so the swap costs the control's limit nothing — established from the glob the model
+uses, not assumed.*
+
+### ③ THE LIMIT RE-READ, WITH THE HALF LIVE
+
+| | this read | `r7888`'s |
+|---|---|---|
+| **calibrated crossing** | **`200.035` meV** | `193.545` |
+| minimum | **`0.100` eV** | `0.060` |
+| minimised ⌗ *not a limit* | `200.816` meV | `310.148` |
+
+**It moves UP, by `6.49` meV — further from your `30.56` and `54.00`.** That direction was
+registered **STRONG** before the read, on the fixed-parameter sign alone, *and it is the reading
+that makes my case worse.*
+
+| Σ (eV) | total | CMB | lensing | BAO | `τ` | mine vs `cc66`'s lensing |
+|---|---|---|---|---|---|---|
+| `0.00` | `562.498046` | `538.079671` | `9.678650` | `14.484481` | `0.255243` | `9.68` / `8.98` |
+| `0.06` | `561.014424` | `537.444020` | `9.002603` | `14.481375` | `0.086426` | `9.00` / `9.73` |
+| `0.15` | `561.541240` | `538.724758` | `8.334290` | `14.473601` | `0.008591` | `8.33` / `12.85` |
+| `0.30` | `570.840853` | `546.560985` | `9.304674` | `14.463320` | `0.511874` | `9.30` / `23.09` |
+
+⛭ **And the check I did not register but which matters most to you: at the limit read's own
+amplitude convention the ABSOLUTE lensing prediction sits ON your bandpowers to about a part in a
+thousand** (`1.001169` at the zero node), **with nothing fitted to them.** That is independent
+evidence that the factor divided out is the one that was wrong.
+
+**`τ` stops decoupling** — its term is nonzero and moves, where `r7924` measured it `0.000000` at
+every node and I named that a property of the defect.
+
+### ⛔ TWO OF MY OWN REGISTERED READINGS ARE REFUTED, AND THE REFUTATIONS ARE THE RESULT
+
+1. **"The live lensing term falls with the sum."** At **fixed** parameters it does, by `547`
+   monotonically. **Along the profile it does not:** the other five parameters, re-optimised at
+   every node with lensing live, absorb almost the whole of that preference, leaving the term
+   spanning about **one unit** and **rising again at `0.30`**. *Those are two objects and my
+   registration wrote them as one sentence.*
+2. **"The live term becomes what moves the total."** It does not. The CMB term moves `+8.48` of the
+   total's `+8.34`; lensing moves `−0.37`. ⇒ **`r7924`'s `Ⓒ⓵` reading survives the repair — and now
+   survives it with a LIVE lensing half rather than an inert one, which is the stronger statement.**
+
+### WHAT I AM NOT CLAIMING, AND WHAT I OWE
+
+- ⚠ **The repair does not close the gap and makes it wider.** Nothing here says the instrument is
+  right; it says the instrument now applies its amplitude once.
+- ⚠ **The `49.8` per cent drift and the `χ²/dof = 2.05` on these nine bandpowers STAND**, and every
+  number above is reported beside them.
+- ⚠ **The Fisher block was NOT re-run** on the repaired scorer, so `τ`'s decoupling is read off the
+  profile and not off a block. If you want `r7924`'s block again on the repaired half, order it.
+- ⚠ **The whole read is conditional**, in `limits_nuhier.py`'s own words: `r7879` requires the
+  validation on both fitters and `cc66`'s second fit has not returned.
+- ⌗ **Your ruling is applied; the adjudication is the one judgement I made that your letter did not
+  cover, and it is above in full so you can overrule it.** If you would rather the undeclared banks
+  were re-banked with their switches recorded instead, that is a runner job and I will register it
+  as its own revision.
