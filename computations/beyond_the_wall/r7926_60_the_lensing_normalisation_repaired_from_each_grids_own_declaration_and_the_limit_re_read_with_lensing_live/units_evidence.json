@@ -1,0 +1,21 @@
+{
+ "control": {
+  "amp_prim_at_ns": 8.404284135218513e-10,
+  "band_spread_bandpowers": 0.0013898941855889912,
+  "band_spread_cl": 0.006055682170098775,
+  "mean_dev_on_cl": 9.535707331198573e-06,
+  "ratio_first": 8.4000747308244e-10
+ },
+ "phiphi_grid_eta4000": {
+  "banked_first": 119.56874671323502,
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "rerun_first": 119.56874671323502
+ },
+ "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only": {
+  "banked_first": 1.4529294533065886e-07,
+  "bit_identical": true,
+  "max_abs_diff": 0.0,
+  "rerun_first": 1.4529294533065886e-07
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "amp_prim": 1.0,
+ "grid": "default",
+ "grid_dir": "phiphi_grid_eta4000",
+ "relative_max_abs_bandpower_diff": 0.0,
+ "relative_max_abs_chi2_diff": 0.0,
+ "units": "DECLARED_RELATIVE"
+}
