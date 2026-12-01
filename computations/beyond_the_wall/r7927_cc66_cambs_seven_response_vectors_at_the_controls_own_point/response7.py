@@ -395,6 +395,10 @@ def main():
          'below 0.95 -- so Ⓡ⓷\'s span is a five-dimensional object and not a disguised single row',
          min(offd) < 0.95, 'closest pair %.6f, most separated pair %.6f' % (max(offd), min(offd)))
 
+    #: ⛭ re-dumped AFTER the gates, so the record holds every derived key a reader needs -- the
+    #:   first form computed `tightening_order` and `cos_from_width` in the gate block and dumped
+    #:   before it, so the banked record was missing exactly the two orderings the receipt reads.
+    json.dump(out, io.open(OUT, 'w', encoding='utf-8'), indent=1, sort_keys=True)
     print('\n  ' + '=' * 104)
     print('  ran %d arm(s): PASS %d  FAIL %d' % (len(RAN), len(RAN) - len(FAILS), len(FAILS)))
     if FAILS:
