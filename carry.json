@@ -5799,6 +5799,12 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46655837061",
     "since": "b9d426e66266f1698ee7bd133aaaafbb90d74fd2"
    }
+  },
+  "tolerance": {
+   "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46655837061",
+    "since": "b9d426e66266f1698ee7bd133aaaafbb90d74fd2"
+   }
   }
  }
 }
