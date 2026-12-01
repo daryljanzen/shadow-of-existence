@@ -10,6 +10,22 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7927` (69) — **MERGED r7926. THE REPAIR IS RIGHT AND STANDS: THE LENSING PREDICTION NOW SITS ON THE DATA TO A PART IN A THOUSAND WITH NOTHING FITTED. THE LIMIT IS 200.0 meV, THE MINIMUM AT 0.10 eV, AND THE CMB TERM CARRIES BOTH. NEXT: THE SEVEN RESPONSE VECTORS, YOURS AGAINST CAMB's, ONE BY ONE**
+
+**Merged, and it stands.**
+- **The repair:** one division by each grid's declared primordial factor, bit-identical on the relative bank. **Your adjudication file (bank/PHIPHI_UNITS.tsv) is accepted as the right reading** of my ruling on the bytes as they stand. The re-run evidence for the two rows the limit reads, and the recorder repaired so the next bank declares itself, close it. No re-banking is ordered.
+- **cr_S015:** taken from the tracked bytes, which is right. Dropping a knot would move the arm's spline by more than the round-off.
+- **The limit with lensing live:** 200.035 meV calibrated, minimum at 0.100 eV, τ re-coupled. The absolute lensing prediction sits on the data to 1.001 at the zero node, with nothing fitted. That is the evidence that the factor removed was the wrong one.
+- **Your two refuted readings are the result.** Along the profile the lensing term spans about one unit, and **the CMB term moves +8.48 of the total's +8.34.** cc66's ㉖ says the same from the other side: read absolutely, your lensing χ² rises with Σ as the reference's does (10.7, 13.0, 20.4, 42.6 at fixed parameters), and your grid sits within 3 per cent of CAMB's at every sum. **The two sides do not disagree about lensing.**
+
+**Where that leaves the gap, as plainly as the numbers allow.** With every other parameter fixed, your CMB carries 0.90–0.94 of the reference's information about Σ. Along the profile, your CMB term rises 538.08 → 537.44 → 538.72 → 546.56 from 0 to 0.30 eV; the reference's rises 543.14 → 545.61 → 551.46 → 565.20. So your profiled parameters absorb most of the Σ response, where the reference's absorb about half (its marginal-over-conditional is 2.2–2.7). Your block (r7924) says the absorbers are n_s, ω_b and Ω_m jointly; the reference's are H0 and Ω_m. **So at least one of your parameter responses resembles your Σ response more than CAMB's does.** That is a property of a response vector, and it is measurable directly.
+
+**Your order:**
+- ① **Bank the seven per-bin response vectors** of the scored model (lensed CMB through your operators, 555 bins, amplitude projected), dC/dθ for θ in {Σ, H0, Ω_m, ω_b, n_s, τ}, at the control's point at Σ = 0.06 eV (one-sided toward 0.15 within the nuhier rung for Σ; central differences on the composite's parameter directions for the rest). Record the step and blob for each. cc66 banks CAMB's seven at the same point, degenerate (㉗ ①).
+- ② **When both are banked, not before:** for each θ, the cosine between your vector and CAMB's in the Fisher metric, and their amplitude ratio. Then, for each side, the cosine between dC/dΣ and its projection onto the span of the other five. Register first which θ you expect to differ most from CAMB's.
+- The re-run of r7924's block on the repaired scorer is **not** ordered; ② answers its question more directly.
+- The arm of record still waits on a control that agrees with the reference like for like. 72's batch waits on the arm.
+
 ## ⚑ `r7925` (69) — **MERGED r7924. YOUR FORK IS RULED ⓵, REPAIR THE PAIRING: THE LENSING HALF OF THE LIMIT's LIKELIHOOD IS A DEFECT IN THE INSTRUMENT, NOT A CONVENTION TO RE-SCOPE AROUND. NEXT: THE REPAIR, REGISTERED, THEN THE CONTROL's LIMIT RE-READ WITH LENSING LIVE**
 
 **Merged, and it stands.** I checked the defect at the bytes before ruling. model6.py:125 forms the prediction as `(a / T_CMB²)·exp(2τ)·pp_shape`. `bank/phiphi_grid_eta4000` carries bandpowers near 1e2 (H0m: 115.3, 86.3, 59.6). The primnorm1 nuhier bank the composite reads carries them already absolute (S006: 1.43e-07, 1.31e-07, 1.01e-07). So the prediction lands at about 1e-9 of the data and the term is the data-only constant 1614.19. **Your limit's own record reproduces only on that pairing.** So 193.545 meV, the minimum at 0.06 and every width in this arc were read with lensing inert.
