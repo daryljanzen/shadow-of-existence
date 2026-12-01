@@ -174,19 +174,89 @@ arm('Ⓢ⓵ the two calls that BUILD the 555-bin prediction take the four deviat
     and [a.arg for a in _amp.args.args] == ['self', 'x4', 'sum_ev'],
     'binned%s and amp_cmb%s' % ([a.arg for a in _binned.args.args],
                                 [a.arg for a in _amp.args.args]))
-_src_amp = ast.unparse(_amp).replace(' ', '')
-_src_chi = ast.unparse(_chic).replace(' ', '')
-arm('Ⓢ⓶ and the amplitude is SOLVED, not fitted: both the model\'s own solve and the chi-square '
-    'that scores it form the same closed-form ratio of the data-weighted model to the '
-    'model-weighted model, so moving `τ` is absorbed exactly',
-    'm@F@d' in _src_amp and 'm@F@m' in _src_amp
-    and 'm@self.F@self.d' in _src_chi and 'm@self.F@m' in _src_chi,
-    'the solve and the score carry the same ratio')
+#: ⛔ THE SHAPE, NOT THE SPELLING.  A first form of these two arms matched the scorer's UNPARSED
+#:   SOURCE for `m@F@d` and the like, and `check_quote_pins` was right to flag it: a pin on another
+#:   file's wording fails when that file is reformatted although the claim still holds, and the
+#:   claim here is not a spelling -- it is that the quantity formed is the least-squares
+#:   coefficient `(x·W·y)/(x·W·x)`.  So the parse tree is read for that SHAPE, through the
+#:   function's own assignments, with no literal of the scorer's text quoted anywhere.
+def _assigns(fn):
+    out = {}
+    for node in ast.walk(fn):
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 \
+                and isinstance(node.targets[0], ast.Name):
+            out[node.targets[0].id] = node.value
+    return out
+
+
+def _unwrap(node, assigns, depth=0):
+    """strip single-argument calls (`float(...)`) and follow a local name to its own value"""
+    while depth < 8:
+        if isinstance(node, ast.Call) and len(node.args) == 1 and not node.keywords:
+            node, depth = node.args[0], depth + 1
+            continue
+        if isinstance(node, ast.Name) and node.id in assigns:
+            node, depth = assigns[node.id], depth + 1
+            continue
+        break
+    return node
+
+
+def _leaves(node):
+    if isinstance(node, ast.BinOp) and isinstance(node.op, ast.MatMult):
+        return _leaves(node.left) + _leaves(node.right)
+    return [node]
+
+
+def ratio_of_projections(fn):
+    """does this function form `(x·W·y) / (x·W·x)` -- the closed-form least-squares coefficient?"""
+    assigns = _assigns(fn)
+    for node in ast.walk(fn):
+        if not (isinstance(node, ast.BinOp) and isinstance(node.op, ast.Div)):
+            continue
+        num = [ast.dump(x) for x in _leaves(_unwrap(node.left, assigns))]
+        den = [ast.dump(x) for x in _leaves(_unwrap(node.right, assigns))]
+        if len(num) != 3 or len(den) != 3:
+            continue
+        if num[0] == den[0] and num[1] == den[1] and den[0] == den[2] and num[2] != num[0]:
+            return True
+    return False
+
+
+arm('Ⓢ⓶ and the amplitude is SOLVED, not fitted: the model\'s own solve and the chi-square that '
+    'scores it each form the SAME SHAPE on the parse tree -- a quotient whose denominator weights '
+    'the model against itself and whose numerator weights it against the data, which is the '
+    'least-squares coefficient and is why moving `τ` is absorbed exactly',
+    ratio_of_projections(_amp) and ratio_of_projections(_chic),
+    'the solve and the score each carry the projection quotient, read as a shape and not as text')
+
+
+def _is_param(node, name):
+    while isinstance(node, ast.Call) and len(node.args) == 1 and not node.keywords:
+        node = node.args[0]
+    return isinstance(node, ast.Name) and node.id == name
+
+
+def enters_doubled(fn, param):
+    """is `param` used exactly once in `fn`, and that use multiplied by the constant two?"""
+    if len([n for n in ast.walk(fn) if isinstance(n, ast.Name) and n.id == param]) != 1:
+        return False
+    for node in ast.walk(fn):
+        if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Mult):
+            sides = (node.left, node.right)
+            if any(isinstance(s, ast.Constant) and s.value == 2.0 for s in sides) \
+                    and any(_is_param(s, param) for s in sides):
+                return True
+    return False
+
+
 arm('Ⓢ⓷ `τ` reaches the score through ONE door, and it is not this mask: the lensing half\'s nine '
-    'bandpowers, where it enters as `exp(2·τ)` multiplicatively',
+    'bandpowers, where its single use in the predictor is multiplied by two -- so what the prior '
+    'constrains and what the bandpowers carry are the same τ, and Ⓕ⓫ below MEASURES that doubling '
+    'rather than taking the parse tree\'s word for it',
     _ppm is not None and 'tau' in [a.arg for a in _ppm.args.args]
-    and 'np.exp(2.0*float(tau))' in ast.unparse(_ppm).replace(' ', ''),
-    'pp_model%s' % [a.arg for a in _ppm.args.args])
+    and enters_doubled(_ppm, 'tau'),
+    'pp_model%s, its τ used once and doubled' % [a.arg for a in _ppm.args.args])
 
 #: ⛭ A STRUCTURAL FAULT, NOT A BARE ASSERTION: the column lookup is asked for a name that is not
 #:   in the bank, and the arm requires the refusal to NAME the key it could not find and the keys
