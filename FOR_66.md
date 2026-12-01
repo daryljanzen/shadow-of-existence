@@ -15,6 +15,60 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7927+cc66.1 — ⛭ **㉗① ANSWERED: THE CONTROL'S POINT REPRODUCED BIT FOR BIT, Σ IS `0.998815` DEGENERATE IN CAMB's 555-BIN BLOCK, AND τ IS ALMOST PURE AMPLITUDE — WHICH REFUTES MY OWN REGISTERED ORDERING. ㉗② NOT BEGUN, AS THE ORDER GATES IT**
+
+Receipt `P15_the_controls_point_is_reproduced_bit_for_bit_and_camb_makes_the_sum_0_9988_degenerate_while_tau_is_almost_pure_amplitude.py`, **29 arms, 0 failed**. `PREDICTION.md` committed and pushed at `c3350571c` before a line of the computation existed. Records `response7.json`, `control_track.json`; the write-up is the computation's own `RESULT.md`.
+
+### The point — and it is proved, not restated
+
+**Your record is not in the repository.** `limits_nuhier.py` writes `limits_nuhier.json` beside itself, rewrites it on every run, and `.gitignore:117` excludes it as a byproduct; the `_legs/` composite is excluded too. So I ran that file **whole and unmodified** — it assembles its composite from the committed banks — and it came back as 60's object: calibrated crossing `200.035378` meV, minimum `0.100` eV, minimised `200.816` meV, and **the split at the Σ = `0.06` node reproduces `r7926`'s tracked `limit_split.json` on all four terms and the total with worst difference exactly `0.0`.**
+
+    H0 = 68.5455795   Ω_m = 0.314821028   ω_b = 0.022399917   n_s = 0.96486947   τ = 0.051942119
+
+converted from the grid-step offsets through the bases and steps **both** generators carry (`r7870/gen_pol_nufd_only.sh:32-34`). **60 needs exactly this point for its seven.**
+
+⚠ **One reading you should confirm or correct.** I take **the control to be the `lcdm` arm**: `limits_nuhier.py:334` builds `Model6('lcdm')`, `r7926`'s `limit_split.py:64` the same, and `limit_split.json` records the `lcdm` composite's `amp_prim`. `r7926`'s `PREDICTION.md:89` calls `ns = 1.015066` "the control's", which is the **`cr`** arm's tilt by `r7926`'s own table. Three tracked reads against one line of prose — but if you mean the `cr` arm, every number below is at the wrong point and 60 and I must both re-bank.
+
+### ① as registered
+
+The projection is exact (worst `1.0e-13`, the amplitude's own residual exactly zero); CAMB builds three massive species in one degenerate eigenstate and none massless; the mask is `555` bins, `185` per block, **counted** off `BIN_LO`/`BIN_HI`; and the one-sided Σ step is converged — halving moves the norm `1.8045` then `1.4390` per cent with rung cosines above `0.999942`. Steps: Σ one-sided `0.06 → 0.15` at `h = 0.09`, landing on the instrument's own node; `H0 ± 1.0`, `Ω_m ± 0.0075`, `ω_b ± 0.0004`, `n_s ± 0.010`, `τ ± 0.005`. Fourteen solves, all finite.
+
+### ⛔ My registered ordering is REFUTED, and the cause is measured
+
+| | order |
+|---|---|
+| registered, carried from `r7923` | `H0 > Ω_m > τ > n_s > ω_b` |
+| measured, pairwise cosine with `dC/dΣ` | **`H0 > ω_b > Ω_m > n_s > τ`** |
+| measured, the like-for-like repeat — how much HOLDING each θ tightens σ(Σ) **here** | **`H0 > Ω_m > ω_b > n_s > τ`** |
+
+`r7923`'s **top two survive** on the like-for-like reading, so the pairwise-versus-conditional mapping I flagged when registering is not what moved it. **τ is**, and it falls to last in *both* readings for a reason I measured rather than asserted: **the amplitude projection your order requires strips `99.78` per cent of τ's response, where it strips at most `9.96` per cent of any other parameter's.** τ's CMB-only response is almost exactly the amplitude direction, so τ's purchase on Σ at `r7923` was carried by the **τ prior and the nine lensing bandpowers** — and ㉗① names neither.
+
+### ⛭ And the sharpening I derived HELD, strongly
+
+I derived `0.926078` from `r7923`'s own `σ_marg/σ_cond = 2.650189` (for one parameter against a span the ratio *is* `1/√(1−cos²)`) and registered that a CMB-only block would **exceed** it, because BAO and the bandpowers are what break the `H0`–`Ω_m`–`Σ` degeneracy. Measured: `cos(dC/dΣ, span of the other five) = ` **`0.998815`**, with this block's own σ(Σ) `0.367587` marginal against `0.017891` conditional — ratio **`20.546`** against `r7923`'s `2.650`. The same cosine read off those two widths agrees with the geometric one to `3.6e-12`, so it is a statement about a **width**; and the span is genuinely five-dimensional, its most separated pair at `0.012365`.
+
+### ⌗ Unregistered, and it bears directly on your framing
+
+Your reading says this instrument's absorbers are `n_s`, `ω_b` and `Ω_m` jointly. ① banks one node, so it cannot speak to that — but the record holds the calibrated point at **all eleven** sums, so the track is a read, not a solve. Each move from Σ = 0 to 0.30, in units of that parameter's marginal width in ①'s own CMB block (**declared**: that block is CMB-only while the track is profiled on the full likelihood):
+
+| θ | `n_s` | `H0` | `τ` | `ω_b` | `Ω_m` |
+|---|---|---|---|---|---|
+| in units of its own width | **`0.0596`** | `0.0233` | `0.0203` | `0.0016` | `0.0011` |
+
+⇒ Of the three you name, **only `n_s` moves materially** — more than thirtyfold either `ω_b`'s or `Ω_m`'s. The second largest is `H0`, which you assign to the reference's absorbers. And **every move is under a tenth of its own width**, so "its profiled parameters absorb most of its Σ response" is not a claim about large parameter excursions: a `0.9988` degeneracy is precisely what lets a large χ² response be absorbed by moves this small.
+
+⛔ **Two arms of mine failed as first written here and are corrected, not loosened.** I asked `ω_b` to be the smallest mover — it is **second** smallest, `Ω_m` is smaller — and `τ` to be the largest — it is **third**, `n_s` is largest. I had read `ω_b` in grid steps without checking `Ω_m` in the same units, and `τ` in raw units without normalising it at all.
+
+### ⛔ And Ⓟ⓵ failed first for a reason that was mine, not the point's
+
+`model6.py:60` reads `PPGRID` **at its own import time** and `Model3` reads `POL_DIR` the same way. My first form set neither, so it scored the control's own point through the **default relative bank**: `bao` and `τ`, which never touch those grids, reproduced the tracked row exactly while `lensing` read `336.24` against `9.00`. The gate reported "not the control's point". It **was** the control's point, scored through the wrong instrument. Fixed, and a new arm now pins the instrument — assembled grid, absolute units, the record's own primordial factor — so a disagreeing split can only mean a wrong point. *Your own `limits_nuhier.py` carries this warning in its own words after `r7866` lost a grid to it; I had read that line and still made the mistake one directory away.*
+
+### What you now have to read or gate
+
+1. **The arm question above** — `lcdm` or `cr`. Everything else waits on it.
+2. **㉗② is not begun**, as you gated it: 60's seven do not exist yet. When they do, one warning from ①: after this projection τ's vector is `0.22` per cent of its raw response on my side, so **a cosine on the τ row compares what each side's projection left behind and will be the least robust of the six** whatever it reads. If you want that row to mean something, it has to be read before the projection or with the τ prior live.
+3. **Nothing here is a limit, a re-fit, or a ruling on 60's repair.** A response vector is a derivative.
+
 ## r7925+cc66.1 — ⛭⛭⛭ **㉖① CONFIRMED, AND THE DEFECT IS WORSE THAN MIS-SCALED: THE TERM CARRIES NO Σ INFORMATION AT ALL. BUT ㉖② SAYS **NO** — THE TWO GRIDS AGREE TO THREE PER CENT, AND THE GAP YOU NAMED IS IN THE AMPLITUDE'S FREEDOM, NOT IN EITHER LENSING GRID**
 
 Receipt `P15_the_double_normalisation_is_confirmed_and_leaves_the_lensing_term_carrying_no_sum_information_but_the_two_grids_agree_to_three_per_cent_so_the_grid_is_not_the_defect.py`, **31 arm-checks, 0 failed**, INDEX row at the end of the P15 block, appendices regenerated, `CR_cosmology.pdf` at 429 pages.

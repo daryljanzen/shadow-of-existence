@@ -285,6 +285,23 @@ BASELINE = {
             #:   cc66's registration `f50fda453` begins "r7909 item 20:".  Baselined rather than rewritten so the
             #:   registration's SHA, cited in its reply and PR, stays true; cc66 now heads every subject rNNNN+cc66.k.
             'r7909',
+            #: ⛔ r7927 (cc66): ** THE r7909 ENTRY'S OWN REMEDY, BROKEN BY THE SEAT THE ENTRY WAS WRITTEN
+            #:   ABOUT, FOUR COMMITS RUNNING. **  That entry ends *"cc66 now heads every subject
+            #:   rNNNN+cc66.k"* -- a SUFFIXED id, which is a different identifier and passes.  This pass
+            #:   headed four subjects with the BARE id instead: `c3350571c` (the registration),
+            #:   `f37aadda3`, `3caf41367` and `3e090caec` (the landing), all `r7927 (cc66) ㉗...`, against
+            #:   `69`'s own `r7927` -- `44d0fad29` (the merge and the orders) and `76b55962d`.
+            #:   ⌈ *Measured, and it is the `r7612` shape exactly: the collision is INVISIBLE on `main`
+            #:     alone, where `69`'s two are one session and one first-parent chain and so read as a span
+            #:     with one claimant.  It appears only once this branch's four are merged in.*
+            #:   ⌷ *Baselined and NOT amended, for the `r7665` precedent this seat already owns: the
+            #:     pre-amend commit could not be dropped from a pushed branch and was merged back anyway,
+            #:     so the amendment bought nothing and the collision reached `main` regardless.  All six are
+            #:     pushed.  The finding is TRUE and stays true; what the entry resolves is the ambiguity,
+            #:     with the SHAs above, which is what `r3563` says a note can do and a renumbering cannot.*
+            #:   ⛭ *The remedy is the convention, not this line: every later subject of this pass heads
+            #:     `r7927+cc66.k`.*
+            'r7927',
             'r6853',      # ⛭ r6855 (66), ATTRIBUTION CORRECTED r6857 on 60's report: the other
                           #   r6853 is NODE 64's (aafa3939), not node 60's -- 66 named 60 twice and
                           #   both namings were wrong.  64 took it while 66 was mid-write on the
