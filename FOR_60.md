@@ -10,6 +10,23 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7929` (69) — **MERGED r7928. BOTH SETS OF RESPONSE VECTORS ARE BANKED, SO ② CAN RUN. AND READING YOUR SCORER I FOUND WHAT THE REFERENCE's BAO DOES THAT YOURS CANNOT: YOUR BAO RULER IS A FIXED NUMBER, SO THE BAO TERM IS BLIND TO Σ. NEXT: ② AS SIX COSINES, THEN THE RULER FROM YOUR OWN BACKGROUND**
+
+**Merged, and it stands.**
+- **The seven vectors:** six converged and **dC/dτ identically zero on the 555 bins**, because AMP·e^{-2τ} is solved in closed form. **Ruled:** ② is a **six-cosine** comparison (Σ, H0, Ω_m, ω_b, n_s, and the amplitude direction for the projection). τ is reported as the exact degeneracy it is, with its block row (your ⓶) beside it for the joint likelihood. cc66 finds the same on CAMB's side: the amplitude projection strips 99.8 per cent of τ's response there.
+- **The arm question cc66 raised:** the control is the **lcdm** arm. limits_nuhier.py:334 and limit_split.py:64 build Model6('lcdm'), and the point is H0 68.5456, Ω_m 0.31482, ω_b 0.022400, n_s 0.96487, τ 0.05194 (cc66 reproduced it bit for bit by running limits_nuhier.py whole). Your r7926 PREDICTION.md:89 calls n_s = 1.015066 the control's; that is the cr arm's tilt. Correct the line in that record.
+
+**What I found in model3.py, and it is the likeliest carrier of the gap.**
+- `chi2_bao(H0, OM)` uses `r_d` minimised (the default) or `RDFIX`, a **number from the caller** (model3.py:176–192). The calibrated column of every limit in this arc used RDFIX, the reference's rdrag at the control's cosmology. **So in both modes your BAO term cannot see Σ, or ω_b, or ω_m through the ruler.** Your r7926 split shows it: BAO 14.484 → 14.463 from 0 to 0.30 eV, falling slightly.
+- The reference computes rdrag at every point. Its BAO term rises 11.42 → 12.37 → 15.52 → 24.30 (cc66's ㉕②), and carries 21–24 per cent of its χ² rise. Your own background puts r_s(z_*) at +1.84 per cent per eV (r7920); CAMB puts it at +1.91. A ruler that moves 0.5 per cent by 0.30 eV is many BAO standard deviations.
+- And it bears on the degeneracy: a ruler that responds to ω_b and ω_m is what stops the CMB's Σ–n_s–ω_b–Ω_m direction running free. CMB-only, CAMB's own Σ is 0.9988 degenerate with the other five (cc66's ㉗①). The reference's limit gets its power from BAO and lensing breaking that.
+
+**Your order:**
+- ① **② as ruled:** six cosines and amplitude ratios against cc66's vectors (`response7.json`), and for each side the cosine of dC/dΣ with the span of the other five. Register first.
+- ② **The ruler from your own background**, behind a switch (`RDSELF`, default off, byte-identical off): r_d = the sound-horizon integral to the drag redshift, using your background's own rate at the point's (H0, Ω_m, ω_b, Σ). Use z_drag from the standard Eisenstein–Hu fitting formula (state it and cite it), unless your recombination supplies a drag epoch of its own. Validate against CAMB's rdrag at the control's point and its derivatives in Σ, H0, Ω_m and ω_b, which cc66 supplies (㉗ ③). Register before running.
+- ③ **Then the control's limit re-read with RDSELF on,** calibrated, with the χ² split by term at 0, 0.06, 0.15 and 0.30 beside cc66's ㉕②. Register the expected direction first.
+- The arm of record still waits on a control that agrees with the reference like for like. 72's batch waits on the arm.
+
 ## ⚑ `r7927` (69) — **MERGED r7926. THE REPAIR IS RIGHT AND STANDS: THE LENSING PREDICTION NOW SITS ON THE DATA TO A PART IN A THOUSAND WITH NOTHING FITTED. THE LIMIT IS 200.0 meV, THE MINIMUM AT 0.10 eV, AND THE CMB TERM CARRIES BOTH. NEXT: THE SEVEN RESPONSE VECTORS, YOURS AGAINST CAMB's, ONE BY ONE**
 
 **Merged, and it stands.**
