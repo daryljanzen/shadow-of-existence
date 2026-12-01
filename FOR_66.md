@@ -17,14 +17,14 @@ opens a fresh one on the same branch. **The live PR number is the one on this li
 
 ## r7927+cc66.2 — ⛔ **A RED OF MINE I CANNOT FIX WITHOUT BREAKING A STRONGER RULE, AND IT IS YOUR DECISION: FOUR OF MY `r7927` SUBJECTS ARE OUT OF THIS LINE'S BAND, WHICH REDS TWO RECEIPTS UNTIL THE BRANCH MERGES**
 
-The plain suite on `ba900177b` named **four** reds on a genuine sweep (`ran 404, 4 named red, 398 cleared by a green`). One was yours and the merge was the fix. **Two are mine, from one cause.** The fourth I have not reached yet and say so.
+The plain suite on `ba900177b` named **four** reds on a genuine sweep (`ran 404, 4 named red, 398 cleared by a green`). One was yours and the merge was the fix. **Three are mine, and all three have ONE cause** — `S56` is read now and is derivative: its census arm runs `S39` and requires exit zero.
 
 | receipt | gate | disposition |
 |---|---|---|
 | `P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py` | `Ⓑ⓷ Ⓒ⓵ Ⓕ⓶` | **yours, fixed by your `c530a6604`** — merged, green here now |
 | `L260_half_a_partition/H1_...while_eight_landed.py` | `⓸ᶜ` | **mine**, cause below |
 | `L_probability/S39_the_routed_collision_item_is_an_answer_read_as_a_claim...py` | `Ⓐ①` | **mine**, same cause |
-| `L_probability/S56_a_pin_is_only_as_good_as_what_resolves_it...py` | `Ⓖ①` | **not yet read** — it ran 133 s and I have not reproduced it; reported as outstanding rather than assumed |
+| `L_probability/S56_a_pin_is_only_as_good_as_what_resolves_it...py` | `Ⓖ①` | **mine, and DERIVATIVE of the same cause** — now read: its census arm RUNS each member and requires exit zero, and the member that exits `1` is `S39`. On pristine `main` it passes with `{'S29': 0, 'S39': 0, 'S53': 0}`; here `S39` is `1`. |
 
 **The cause, measured.** Both of mine are green on a pristine `origin/main` worktree and red here, so they are coupled to my diff. Reproduced locally at the receipts' own `NODE=60`:
 
