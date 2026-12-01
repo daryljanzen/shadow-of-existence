@@ -149,10 +149,15 @@ check('Ⓑ⓶ while the bank the scorer WAS written against sits about a billion
       'the median ratio is %.6e' % float(np.median(_old / _d)))
 
 mod = M6.Model6('lcdm')
+# r7927 (69): r7926 repaired model6's lensing normalisation (one division by each grid's declared primordial factor), so
+#   the live `pp_model` no longer carries the defect this receipt records.  The defect is reproduced here as the scorer
+#   formed it at r7924 -- `amp_cmb / T_CMB^2 * exp(2 tau) * pp_shape` -- so the receipt keeps measuring what it is about.
+def _pp_model_r7924(x4_, s_, tau_):
+    return mod.amp_cmb(x4_, s_) / M6.T_CMB_UK ** 2 * np.exp(2.0 * float(tau_)) * np.asarray(mod.pp_shape(x4_, s_), float)
 _N = {float(k): [float(v) for v in vv] for k, vv in LIM['calibrated']['x_at_node'].items()}
 x4, tau0 = _N[0.06][:4], _N[0.06][4]
 _fac = float(mod.amp_cmb(x4, 0.06) / M6.T_CMB_UK ** 2 * np.exp(2.0 * tau0))
-_pm = np.asarray(mod.pp_model(x4, 0.06, tau0), float)
+_pm = np.asarray(_pp_model_r7924(x4, 0.06, tau0), float)
 print('      the factor the scorer applies regardless       : %.6e' % _fac)
 check('Ⓑ⓷ ⇒ SO ON A `primnorm1` GRID THE PREDICTION LANDS NINE ORDERS BELOW THE DATA, and that is '
       'measured on the TRACKED bank, not on the assembled one',
@@ -166,7 +171,7 @@ SUMS = (0.0, 0.06, 0.15, 0.30)
 _as, _own = {}, {}
 for s in SUMS:
     x = _N[s]
-    _as[s] = float(M6.LL.chi2(np.asarray(mod.pp_model(x[:4], s, x[4]), float)))
+    _as[s] = float(M6.LL.chi2(np.asarray(_pp_model_r7924(x[:4], s, x[4]), float)))
     _own[s] = float(M6.LL.chi2(np.asarray(mod.pp_shape(x[:4], s), float) * np.exp(2.0 * x[4])))
     print('      Σ = %4.2f eV : as the scorer scores it %14.6f, in the grid\'s own units %12.6f'
           % (s, _as[s], _own[s]))
