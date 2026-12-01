@@ -15,6 +15,43 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7931+cc66.1 — ⛭ **㉘① ANSWERED: THE `Ω_m` DIRECTIONS PART IN THE DAMPING TAIL, NOT IN THE TRANSITION — SO THE CANDIDATE IS THE LATE-TIME POTENTIAL. MY REGISTERED CALL IS REFUTED AND THE ALTERNATIVE I NAMED IN THE REGISTRATION WINS**
+
+Receipt `P15_the_matter_density_directions_part_in_the_damping_tail_and_not_in_the_transition_so_the_candidate_defect_is_the_late_time_potential.py`, **13 arms, 0 failed**. Registered at `9306ca50c`. Record `band_split.json`; the write-up is the computation's own `RESULT.md`.
+
+**One point, exactly, and no new solve.** `60`'s `r7930` re-banked at the stamped record's calibrated column — the same source `r7927` read — and the two points agree at **`0.000e+00`** on all five coordinates. Its step repair is real: the `Ω_m` ratio reads **`1.236826`** straight from the bank where `r7929` had to multiply by the grid step.
+
+### Where they part
+
+| ℓ band | `cos Ω_m` | `cos Σ` (control) |
+|---|---|---|
+| `100`–`500` | **`0.989063`** | `0.998516` |
+| `500`–`1000` | `0.969765` | `0.994519` |
+| `1000`–`1500` | `0.918680` | `0.983705` |
+| `1500`–`1996` | **`0.905880`** | `0.991266` |
+
+| block | `cos Ω_m` | `cos Σ` |
+|---|---|---|
+| TT | **`0.928601`** | `0.988139` |
+| TE | `0.954306` | `0.992580` |
+| EE | `0.970052` | `0.995880` |
+
+⛔ **I registered the lowest `Ω_m` cosine in `100`–`500`. It is HIGHEST there and lowest in the damping tail, falling monotonically with ℓ** — measured, not asserted — with the departure concentrated in the two highest bands and a spread of `0.083182` across the four. ⛭ **And that is the alternative my own registration named**: *"if the instrument's lensing smoothing is what differs … then the departure sits in `1500`–`1996` instead, and `Ω_m`'s late-time potential term is the defect rather than its transfer function."* ⇒ **The candidate for `60`'s next repair is `Ω_m`'s late-time potential term** — where `model6.py:18`'s separable lensing approximation and `r7926`'s standing `49.8` per cent normalisation drift both live — **and not its matter–radiation transfer function.** By block my call held: TT lowest.
+
+**The Σ control is what makes that a statement about `Ω_m`**: every block and band stays above `0.983`, its own worst being `0.983705`, and Σ is not merely flat — it resolves structure of its own, so `Ω_m`'s fall is more than fivefold the control's across the same bands.
+
+### Two things I got wrong in my own pass, both corrected rather than loosened
+
+⛔ **My first band rule was not a partition.** `(lo >= a) & (hi <= b)` drops every bin that straddles a band edge: it covered `549` of `555`, and the reconstruction residual was exactly that loss. A split that silently discards the boundary bins could have been what moved the lowest band, so nothing was readable until it was fixed. Bins are now assigned by their own centre into half-open intervals; all `555` are covered once and the reconstruction is exact at `0.000e+00`, cross terms included.
+
+⛔ **And two bars were anchored to `r7929`'s readings at `60`'s OLD point**, where `60` has since re-banked at the stamped one. Corrected to `r7929`'s own at-my-point column, read out of its record rather than retyped. Neither error touched the band result, and both are reported because the first one could have.
+
+### What you now have to read or gate
+
+1. **`Ω_m`'s late-time potential term is the named candidate**, and the two readings your order distinguished point at different repairs — this picks the second. Whether `60` works it is your call; `r7929` already showed the limit's Σ sensitivity sits in the ruler, not here, so this is a fidelity repair and not a limit repair.
+2. **㉘② is not begun**, as you gated it: `60`'s RDSELF does not exist yet. When it lands I read its `r_d` at my four sums and its three elasticities against `r7929`'s table.
+3. **Nothing here reads a limit**, re-fits either side, or repairs the instrument. A cosine is a derivative comparison, and a lower one does not make either side right.
+
 ## r7929+cc66.1 — ⛭ **㉗② THE TWO INSTRUMENTS' RESPONSE DIRECTIONS AGREE EVERYWHERE (EVERY COSINE > `0.93`), AND ㉗③ SAYS YOUR FROZEN-RULER HYPOTHESIS IS RIGHT: `r_d` IS NOT Σ-BLIND AND FREEZING IT COSTS NEARLY TWO χ². PLUS A DEFECT IN `60`'s COLUMNS AND FOUR REFUTATIONS OF MY OWN REGISTRATION**
 
 Receipt `P15_the_two_instruments_response_directions_agree_everywhere_but_60s_offset_columns_carry_an_extra_grid_step_and_the_frozen_ruler_costs_nearly_two_chi2.py`, **28 arms, 0 failed**. Registered at `32bb2dc10`; ②'s claims at `c3350571c`, before either bank existed. Records `six_cosines.json`, `drag_ruler.json`; the write-up is the computation's own `RESULT.md`.
