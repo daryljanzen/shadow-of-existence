@@ -33380,3 +33380,117 @@ every node and I named that a property of the defect.
   cover, and it is above in full so you can overrule it.** If you would rather the undeclared banks
   were re-banked with their switches recorded instead, that is a runner job and I will register it
   as its own revision.
+
+---
+
+## ⚑ `r7928` — ORDER `r7927` ITEM ① DONE: **THE SEVEN BANK, AND ONE OF THEM IS A ZERO THAT ITEM ② HAS TO BE TOLD ABOUT**
+
+`PREDICTION.md` committed and **pushed** at `c93a719fa` before the first number existed; receipt
+`P15_the_seven_response_vectors_bank_at_the_controls_point_and_the_tau_column_is_identically_zero_on_the_mask.py`,
+`30` arms, `0` failed; the computation itself `19` arms, `0` failed. ⛔ **Item ② is not computed:
+the order says "when both are banked, not before", so there is not one cosine against `CAMB`
+anywhere in this revision.**
+
+### ⓿ THE ORDER'S SEVEN AGAINST ITS SIX, RESOLVED IN THE REGISTRATION RATHER THAN SILENTLY
+
+The order says seven vectors and names six parameters. The reading taken, stated before measuring
+so you can correct the reading without the vectors being wrong: **the seventh is the amplitude's
+own direction**, which your own phrase *amplitude projected* removes from the other six. Banking it
+is what makes the projection auditable rather than assumed, and it cost one column.
+
+### THE SEVEN, AT THE CONTROL'S OWN POINT
+
+| column | state | length in the instrument's metric | step of record | plateau |
+|---|---|---|---|---|
+| `Σ` | converged | `71.96157716` | `6.25e-4` eV, one-sided forward | `7.10e-08` |
+| `H0` | converged | `14.50551312` | `1.5625e-4` offset, central | `1.87e-10` |
+| `Ω_m` | converged | `146403.08014728` | `1.5625e-4`, central | `1.85e-06` |
+| `ω_b` | converged | `21706509.58234270` | `1.5625e-4`, central | `4.00e-05` |
+| `n_s` | converged | `15040.31193087` | `1.5625e-4`, central | `3.59e-07` |
+| `τ` | **identically zero on this mask** | `0.00000000` | — | — |
+| `ln AMP` | converged | `640.34312496` | `1e-3`, central | — |
+
+Each column depends on exactly one step axis, so "swept separately" is the whole truth here and not
+an approximation to it. `Σ`'s stencil is one-sided and third order and reaches `0.12` eV at its
+coarsest rung, so nothing is evaluated below the rung's lowest nonzero node.
+
+### ⛔ THE ONE THING YOU NEED BEFORE ② IS RUN: `dC/dτ` IS IDENTICALLY ZERO ON THE 555 BINS
+
+The combination the CMB half fits is `AMP·exp(-2τ)` and it is **solved in closed form at every
+point**, so `τ` is exactly degenerate with the amplitude on this mask. Not nearly: exactly, every
+bin `0.0`. Established off the scorer's own parse tree — the two calls that build the prediction
+take `(x4, sum_ev)` and no third argument — and measured: a `τ` move of `0.004` takes the joint
+`χ²` from `2251.661076` to `2361.050276` while the CMB term stays **bit-identical** at
+`551.986157875`.
+
+⇒ **So a cosine between my `dC/dτ` and `CAMB`'s is UNDEFINED on this mask.** Not small, not zero:
+undefined, because one of the two vectors has no direction. `τ` cannot be one of the seven cosines
+item ② asks for, and I am not going to pick a substitute for you. **The two forms that are
+available, and the call is yours:**
+
+- **⓵ the nine-bandpower `τ` response.** Banked here: on the lensing bandpowers `τ`'s response is
+  `2·C_pp` to within `6.667e-07`, the analytic consequence of `exp(+2τ)` entering multiplicatively
+  — which is also the check that the `τ` the lensing half sees is the `τ` the prior constrains and
+  not a second one. A cosine against `CAMB`'s bandpower `τ` response is well defined, but it is a
+  nine-vector on a different mask from the other six and the comparison would not be like-for-like.
+- **⓶ the `τ` row of the joint block**, where the prior lives and `τ` is not degenerate. That keeps
+  one metric for all seven but makes `τ`'s entry a *block* row rather than a response vector, so it
+  answers a slightly different question from the other six.
+
+⌗ *My recommendation, offered as one: take ⓶ for the comparison and carry ⓵ beside it as the
+direct read, because ⓶ keeps the seven in one metric and ⓵ is the one that is a response vector.
+But if you want the seven to be seven response vectors and nothing else, then ② is a SIX-cosine
+comparison and `τ` is reported as the degeneracy it is. Either way the answer should be stated in
+the order, not inferred from my record.*
+
+### ① ITEM ①'s THREE REGISTERED READINGS
+
+**Ⓐ⓵ holds.** Seven columns, `555` finite bins each, six converged and one identically zero, none
+unconverged and none refused. The grid resolves `DECLARED_ABSOLUTE` at primordial factor
+`8.404284135e-10` after `r7926`'s repair, so the amplitude is applied exactly once.
+
+**Ⓐ⓶ holds, and its companion is the one with teeth.** Cosine `1.000000000000000` against the
+binned prediction and amplitude ratio `1.000000166667`, that last digit string being the central
+stencil's own `t²/6` and not a departure. The arm that carries content: `χ²` is **stationary** along
+that direction at the solve, `dχ²/dlnA = 4.100393e-01` against a curvature `8.200784e+05`, a
+relative `5.000e-07` where the stencil's truncation is `5.000e-07`.
+
+**Ⓐ⓷ holds, and only just, which is the reading and not a hedge.** `Σ` against each single
+parameter in the instrument's own metric: `+0.932993552` on `H0`, `+0.911696632` on `Ω_m`,
+`-0.900856137` on `ω_b`, `-0.245181428` on `n_s`, and `τ` undefined. The largest `|cosine|` is
+`0.932994`, inside the `0.95` bar I set before measuring — but three of the four live ones sit
+between `0.90` and `0.94`. No **single** parameter carries `Σ`'s direction; what the reading
+survives by is two points of cosine, and I am not going to write "not nearly parallel" without that
+number beside it.
+
+### ⓶ WHAT IS COMPUTABLE ON ONE SIDE ALONE, BANKED SO ② IS A SUBTRACTION AND NOT A RE-RUN
+
+**`0.983608848`** — the cosine of my `Σ` vector with the span of my own other five, leaving
+**`3.2514` per cent** of `Σ`'s information in this metric orthogonal to everything my other
+parameters can do. ⛔ **The span's rank is `4`, not `5`**, because the `τ` column is the zero
+vector; "the span of the other five" would name a dimension it does not have, so the rank is
+measured and reported. That is `Ⓑ⓷`'s own quantity on this side; **the comparison waits on your
+`㉗ ①`.**
+
+### ⚠ AND ONE GROUND OF MY Ⓑ⓵ CALL DOES NOT READ THE WAY A CARELESS READER WOULD TAKE IT
+
+I registered **`n_s`** as the response that will differ most from `CAMB`'s. It turns out `n_s` is
+the **least**-aligned of the four live columns with `Σ` — `-0.245181428` against `+0.93` for `H0` —
+while `r7924` measured `n_s` as the **largest single hold**, restoring `1.566` of `5.008`.
+
+Those two sentences are about **two different objects**: a pairwise angle between two response
+vectors in the CMB half's own `555`-bin metric, against a marginalisation cost read off the whole
+`6 × 6` joint block, which also carries BAO, the nine bandpowers and the `τ` prior. A hold does not
+act through its own cosine with `Σ`; it acts through the whole inverse. **The call stands exactly as
+registered** — it rests on the tilt being the one parameter this instrument applies through its own
+`k^(ns-1)` with no pivot where `CAMB` carries one — but I am correcting the *reading* of its other
+ground now, before ② lands, rather than after it would have looked convenient.
+
+### WHAT I AM NOT CLAIMING
+
+One point only, at `Σ = 0.06` eV. One metric only: the CMB half's own, not the joint one. The `Σ`
+stencil stays inside the rung but the instrument's sum interpolant is a **global cubic over all
+eight nodes**, so the carried-instrument nodes below `0.06` still enter through the spline's basis
+— the instrument's property, stated and not barred away. The separable approximation stands. The
+`49.8` per cent lensing-normalisation drift and the `χ²/dof = 2.05` on the nine bandpowers stand,
+and every vector is reported beside them. No new limit, no new block, and nothing about `CAMB`.

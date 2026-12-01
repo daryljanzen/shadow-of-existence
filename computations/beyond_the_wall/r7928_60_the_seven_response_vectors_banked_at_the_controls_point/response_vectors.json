@@ -1,0 +1,426 @@
+{
+ "arms": 19,
+ "at_sum_ev": 0.06,
+ "columns": {
+  "H0": {
+   "max_abs": 0.003977257522436162,
+   "norm_F": 14.5055131219338,
+   "plateau_move": 1.869109961418717e-10,
+   "pretty": "H0",
+   "state": "CONVERGED",
+   "step": 0.00015625,
+   "unit": "(km/s/Mpc)^-1"
+  },
+  "NS": {
+   "max_abs": 131.89644479226104,
+   "norm_F": 15040.31193087421,
+   "plateau_move": 3.5905992561245954e-07,
+   "pretty": "n_s",
+   "state": "CONVERGED",
+   "step": 0.00015625,
+   "unit": "dimensionless (n_s)"
+  },
+  "OM": {
+   "max_abs": 30.598139352176666,
+   "norm_F": 146403.0801472786,
+   "plateau_move": 1.8455003860768374e-06,
+   "pretty": "Ω_m",
+   "state": "CONVERGED",
+   "step": 0.00015625,
+   "unit": "dimensionless (Ω_m)"
+  },
+  "Sigma": {
+   "max_abs": 0.1021195430291518,
+   "norm_F": 71.9615771628927,
+   "plateau_move": 7.102248916387009e-08,
+   "pretty": "Σ",
+   "state": "CONVERGED",
+   "step": 0.000625,
+   "unit": "eV^-1"
+  },
+  "WB": {
+   "max_abs": 28697.69417005674,
+   "norm_F": 21706509.582342703,
+   "plateau_move": 4.003410214181932e-05,
+   "pretty": "ω_b",
+   "state": "CONVERGED",
+   "step": 0.00015625,
+   "unit": "dimensionless (ω_b)"
+  },
+  "lnAMP": {
+   "max_abs": 1.6331682251384816,
+   "norm_F": 640.3431249642189,
+   "plateau_move": null,
+   "pretty": "ln AMP",
+   "state": "CONVERGED",
+   "step": 0.001,
+   "unit": "dimensionless (ln AMP)"
+  },
+  "tau": {
+   "max_abs": 0.0,
+   "norm_F": 0.0,
+   "plateau_move": null,
+   "pretty": "τ",
+   "state": "IDENTICALLY_ZERO_ON_THIS_MASK",
+   "step": 0.0,
+   "unit": "dimensionless (τ)"
+  }
+ },
+ "cosines_in_the_instrument_metric": {
+  "H0|H0": 1.0000000000000002,
+  "H0|NS": -0.030936560545549767,
+  "H0|OM": 0.9692861031796749,
+  "H0|WB": -0.8723706563179374,
+  "H0|lnAMP": -0.00010744267867900054,
+  "H0|tau": null,
+  "NS|NS": 1.0,
+  "NS|lnAMP": -4.0191078858292895e-07,
+  "NS|tau": null,
+  "OM|NS": 0.038376525841388946,
+  "OM|OM": 1.0000000000000002,
+  "OM|WB": -0.8121245505923096,
+  "OM|lnAMP": 1.9055500742743622e-06,
+  "OM|tau": null,
+  "Sigma|H0": 0.932993552049684,
+  "Sigma|NS": -0.24518142782896138,
+  "Sigma|OM": 0.91169663227896,
+  "Sigma|Sigma": 1.0,
+  "Sigma|WB": -0.9008561369317563,
+  "Sigma|lnAMP": 2.0614188816321068e-05,
+  "Sigma|tau": null,
+  "WB|NS": 0.046675351615536674,
+  "WB|WB": 1.0,
+  "WB|lnAMP": -1.320800135094944e-06,
+  "WB|tau": null,
+  "lnAMP|lnAMP": 1.0000000000000002,
+  "tau|lnAMP": null,
+  "tau|tau": null
+ },
+ "failed": [],
+ "item": "①",
+ "limitations": [
+  "Σ is one-sided forward, so no evaluation reaches below this rung's lowest nonzero node; but the instrument's sum interpolant is a GLOBAL cubic over all eight nodes, so the carried-instrument nodes below 0.06 still enter through the spline's basis. The stencil is inside the rung; the interpolant is not, and that is the instrument's property.",
+  "the parameter response of the LENSING half is still carried Sum-independent (the separable approximation), and these are the CMB half's 555-bin columns",
+  "the instrument's 49.8 per cent lensing-normalisation drift and its chi2/dof = 2.05 on the nine bandpowers STAND; the vectors are reported beside them and not instead of them",
+  "one point only: every column is at Σ = 0.06 eV and nothing here says how any of them behaves at another sum",
+  "the cosines are taken in the CMB half's own Fisher metric on the 555 bins -- not in the joint metric r7924 built, which also carries BAO, the nine bandpowers and the τ prior"
+ ],
+ "mask": {
+  "bins": 555,
+  "blocks": [
+   0,
+   1,
+   2
+  ]
+ },
+ "node": 60,
+ "plumbing": {
+  "lensing_amp_prim": 8.404284135218513e-10,
+  "lensing_units": "DECLARED_ABSOLUTE",
+  "pol_dir": "pol_full",
+  "pp_grid": "pp_full",
+  "sum_arms": [
+   "cr",
+   "lcdm"
+  ],
+  "sums": [
+   -0.12,
+   -0.06,
+   0.0,
+   0.06,
+   0.15,
+   0.3,
+   0.45,
+   0.6
+  ]
+ },
+ "point": {
+  "dev4": [
+   0.6072317500056905,
+   -0.012286800772689566,
+   -9.118219277278428e-05,
+   -0.005717051336558908
+  ],
+  "located": "by value out of r7888/limit_on_runner_grid.json",
+  "tau": 0.05399857412588478
+ },
+ "provenance": {
+  "cr_S000": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12161,
+   "sha256": "c6062f100f7059e93e9f0d9a8ae0b0c170171cfc88daa383fe90108b6690da77"
+  },
+  "cr_S006": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12657,
+   "sha256": "9854e99bb8f52a4efb6857d30799f4f04b112062fed481f64eb5d047cdbad353"
+  },
+  "cr_S015": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12657,
+   "sha256": "f9a07dff5c90714fcf13615b308f24dbadd56d78230ec0b36453bf9555b6f756"
+  },
+  "cr_S030": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12653,
+   "sha256": "295802da44eae2a0fa7409b3ad1039db9b0068f0a4831192dc6677d6a60357f2"
+  },
+  "cr_S045": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12657,
+   "sha256": "86898d9ba021c8872b45b22ae54cd22645a6965c1f82e9ee9a0cdd3f493f6b3a"
+  },
+  "cr_S060": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12653,
+   "sha256": "43a44c807ac372ae33aa93e30ce22341efd0291fa436a5b8839085ae725aaa17"
+  },
+  "cr_Sm06": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12165,
+   "sha256": "70b0f8ad9db134fd4facc05c243f26a69df3475a93296a196c18332489463576"
+  },
+  "cr_Sm12": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12165,
+   "sha256": "a419a2fef25d5c588886820670453e87d0c686459795fcfd6ec716965af4bc38"
+  },
+  "lcdm_H0m": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "f3100d47d7e93f6d9f8fd60a5e2b59b6200df4cdef7c0ad4dad3a099d5d261fb"
+  },
+  "lcdm_H0p": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "d3f0d96919e9313301db751efc5a3c8ed7fcde448543d36832d6e4ca6137c8ba"
+  },
+  "lcdm_NSm": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "82b912e453b0ef5c20d1c9c791a0bf4de3599d9048886b8a8094e111ed0d81c9"
+  },
+  "lcdm_NSp": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "97179d6b6cd594eca5f6e039ba30020ef55d571352035dea141f8caa14ccb527"
+  },
+  "lcdm_OMm": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "b6dbcba5fc864d9e8dead7a4534e1da8f8acbc54ca0239c67b3a2bc55304c83a"
+  },
+  "lcdm_OMp": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "1710530ed45a6737008343278ad54fb2ebe6ec1fb065fbfa4bdd0ff57a3d87e9"
+  },
+  "lcdm_S000": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "7bdd86e8e90a6a3e2ff12167d7f6788a7cc612f0a070f7c5ffeeced74ee2b6d2"
+  },
+  "lcdm_S006": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12681,
+   "sha256": "6664ea95ff79d285df6d0ae87b9df065e7d9a92e1b3201615cd816ef17c650c5"
+  },
+  "lcdm_S015": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12681,
+   "sha256": "63e07c80b8677a8b752413e05f3c0a1618244b512c6e04baee5c953b3ed3cf29"
+  },
+  "lcdm_S030": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12677,
+   "sha256": "29dfec4091d09e676e75ae8e405ef7a203d83e5a78c2fe7534ff5c6ca0fce623"
+  },
+  "lcdm_S045": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12681,
+   "sha256": "69a7fdd34a8ee7dc13a4a0c77549e1ad57c6ae39c11964d54ea6709b67c7f6a5"
+  },
+  "lcdm_S060": {
+   "blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "bytes": 12677,
+   "sha256": "5190343387f60195dcf3e864ec64705fbdf38ec48c1c4759a1906f5fedc7bb54"
+  },
+  "lcdm_Sm06": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12189,
+   "sha256": "4eba60c40397b2c7f7c92af378de0480f57ba2755060d720460231240e580c73"
+  },
+  "lcdm_Sm12": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12189,
+   "sha256": "ed1fcef447ecad0b04bcc9fb09a167f3090a87203963ba013a80f41d8c7e1181"
+  },
+  "lcdm_WBm": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "a0f9cbbeab9a95fbb3e8faad8d5e76172c00a6a213b2f552070735cd4c231cec"
+  },
+  "lcdm_WBp": {
+   "blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "bytes": 12185,
+   "sha256": "dc2bd435eaa0a6e923c20a6ddab4f4c6608c85585c0821b04edeca6add1037f4"
+  }
+ },
+ "revision": "r7928",
+ "seventh_column": "the amplitude's own direction (the reading stated in PREDICTION.md ⓿)",
+ "sigma_against_singles": {
+  "H0": 0.932993552049684,
+  "NS": -0.24518142782896138,
+  "OM": 0.91169663227896,
+  "WB": -0.9008561369317563,
+  "tau": null
+ },
+ "sigma_projection_on_its_own_other_five": {
+  "cosine": 0.9836088476898347,
+  "orthogonal_fraction": 0.032513634746275555,
+  "span_rank": 4
+ },
+ "steps_of_record": {
+  "dSigma": 0.000625,
+  "ddev": 0.00015625,
+  "dlnAMP": 0.001
+ },
+ "sweeps": {
+  "dSigma": [
+   {
+    "move": null,
+    "norm_F": 71.9630220161549,
+    "step": 0.02
+   },
+   {
+    "move": 0.00020243594351893163,
+    "norm_F": 71.96175142706117,
+    "step": 0.01
+   },
+   {
+    "move": 3.0494373244310015e-05,
+    "norm_F": 71.96160529412072,
+    "step": 0.005
+   },
+   {
+    "move": 4.214051126947533e-06,
+    "norm_F": 71.96158106483695,
+    "step": 0.0025
+   },
+   {
+    "move": 5.541172782337699e-07,
+    "norm_F": 71.96157762084749,
+    "step": 0.00125
+   },
+   {
+    "move": 7.102248916387009e-08,
+    "norm_F": 71.9615771628927,
+    "step": 0.000625
+   }
+  ],
+  "ddev": [
+   {
+    "move": {
+     "H0": null,
+     "NS": null,
+     "OM": null,
+     "WB": null
+    },
+    "norm_F": {
+     "H0": 14.505510009611925,
+     "NS": 15033.0729201705,
+     "OM": 146144.63100647385,
+     "WB": 20249777.29386792
+    },
+    "step": 0.01
+   },
+   {
+    "move": {
+     "H0": 2.420585166437054e-07,
+     "NS": 0.00045972711280904086,
+     "OM": 0.002359200341425315,
+     "WB": 0.06425841381831474
+    },
+    "norm_F": {
+     "H0": 14.505512928151006,
+     "NS": 15039.86124735756,
+     "OM": 146386.98181321006,
+     "WB": 21632187.818804614
+    },
+    "step": 0.0025
+   },
+   {
+    "move": {
+     "H0": 1.5130788337699983e-08,
+     "NS": 2.872529892589122e-05,
+     "OM": 0.000147628272066732,
+     "WB": 0.0032579535373201195
+    },
+    "norm_F": {
+     "H0": 14.505513110557379,
+     "NS": 15040.285420438495,
+     "OM": 146402.13317025726,
+     "WB": 21702205.246864088
+    },
+    "step": 0.000625
+   },
+   {
+    "move": {
+     "H0": 7.554436416752157e-10,
+     "NS": 1.4362417038415974e-06,
+     "OM": 7.381973385500595e-06,
+     "WB": 0.00016029692424510115
+    },
+    "norm_F": {
+     "H0": 14.505513119686306,
+     "NS": 15040.306628791035,
+     "OM": 146402.89075171304,
+     "WB": 21705649.39461529
+    },
+    "step": 0.0003125
+   },
+   {
+    "move": {
+     "H0": 1.869109961418717e-10,
+     "NS": 3.5905992561245954e-07,
+     "OM": 1.8455003860768374e-06,
+     "WB": 4.003410214181932e-05
+    },
+    "norm_F": {
+     "H0": 14.5055131219338,
+     "NS": 15040.31193087421,
+     "OM": 146403.0801472786,
+     "WB": 21706509.582342703
+    },
+    "step": 0.00015625
+   }
+  ]
+ },
+ "tau": {
+  "bandpower_step": 0.001,
+  "bandpowers_at_the_point": [
+   2.8145166013801265e-07,
+   2.588766352940173e-07,
+   2.0072974103178363e-07,
+   1.53490514160536e-07,
+   1.2029997294824858e-07,
+   9.680910502483146e-08,
+   7.993490301051197e-08,
+   6.709239405176798e-08,
+   5.720822276111878e-08
+  ],
+  "on_the_mask": "identically zero",
+  "on_the_nine_bandpowers": [
+   5.629036955449646e-07,
+   5.177536157569098e-07,
+   4.0145974970325216e-07,
+   3.069812329751296e-07,
+   2.4060010629648084e-07,
+   1.9361833912848586e-07,
+   1.5986991260090483e-07,
+   1.3418487756007307e-07,
+   1.144165217998775e-07
+  ],
+  "why": "AMP·exp(-2τ) is solved in closed form, so τ is exactly degenerate with the amplitude on the 555 bins"
+ }
+}
