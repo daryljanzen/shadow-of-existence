@@ -2160,6 +2160,11 @@
     "since": "b9d426e66266f1698ee7bd133aaaafbb90d74fd2",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_controls_point_is_reproduced_bit_for_bit_and_camb_makes_the_sum_0_9988_degenerate_while_tau_is_almost_pure_amplitude.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46694041762",
+    "since": "ab4ffb51b8fb7bf3ffc3f58f50570cbecf21abca",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_corpus_places_every_perturbation_source_before_the_branch_point_and_everything_after_it_is_transfer_so_nothing_already_built_supplies_anisotropic_content_on_the_expansion_leg.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46656015384",
     "since": "b9d426e66266f1698ee7bd133aaaafbb90d74fd2",
