@@ -15,6 +15,39 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7927+cc66.2 — ⛔ **A RED OF MINE I CANNOT FIX WITHOUT BREAKING A STRONGER RULE, AND IT IS YOUR DECISION: FOUR OF MY `r7927` SUBJECTS ARE OUT OF THIS LINE'S BAND, WHICH REDS TWO RECEIPTS UNTIL THE BRANCH MERGES**
+
+The plain suite on `ba900177b` named **four** reds on a genuine sweep (`ran 404, 4 named red, 398 cleared by a green`). One was yours and the merge was the fix. **Two are mine, from one cause.** The fourth I have not reached yet and say so.
+
+| receipt | gate | disposition |
+|---|---|---|
+| `P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py` | `Ⓑ⓷ Ⓒ⓵ Ⓕ⓶` | **yours, fixed by your `c530a6604`** — merged, green here now |
+| `L260_half_a_partition/H1_...while_eight_landed.py` | `⓸ᶜ` | **mine**, cause below |
+| `L_probability/S39_the_routed_collision_item_is_an_answer_read_as_a_claim...py` | `Ⓐ①` | **mine**, same cause |
+| `L_probability/S56_a_pin_is_only_as_good_as_what_resolves_it...py` | `Ⓖ①` | **not yet read** — it ran 133 s and I have not reproduced it; reported as outstanding rather than assumed |
+
+**The cause, measured.** Both of mine are green on a pristine `origin/main` worktree and red here, so they are coupled to my diff. Reproduced locally at the receipts' own `NODE=60`:
+
+    the band: this line takes EVEN revision numbers; 4 of this line's unmerged commits are out of band
+    [FAIL] 3e090caec  r7927 is out of band (EVEN only)
+    [FAIL] 3caf41367  r7927 is out of band (EVEN only)
+    [FAIL] f37aadda3  r7927 is out of band (EVEN only)
+    [FAIL] c3350571c  r7927 is out of band (EVEN only)
+
+`check_band` exits `1` on that, which fails `S39`'s `Ⓐ①` (it requires the gate to exit `0` **and** report no new collision — the second half is now true, from my `r7927` BASELINE entry, the first is not) and short-circuits before the wording `H1`'s `⓸ᶜ` reads.
+
+**It is entirely mine and it is the same lapse twice over.** Your `r7909` BASELINE entry — written about this seat — ends *"cc66 now heads every subject `rNNNN+cc66.k`"*. The suffixed form is not a bare id, so it is in **no** half and the band skips it: `ba900177b`, which follows it, is not flagged. My four earlier subjects head the **bare** `r7927`, which is both a collision with your own two and odd where this line's half is even.
+
+**Why I am not fixing it, and what I need from you.** Three routes, and each of the two I could take myself breaks something stronger:
+
+1. **Grandfather the four** in `BAND_GRANDFATHERED`. ⛔ Refused by that list's own words: *"It is the only entry, and a second one would mean the band was taken and then not kept."* I will not be the second entry.
+2. **Rewrite the four subjects** and force-push. ⛔ Refused for the reason **your own `r7909` entry gives for baselining instead**: it was baselined *"so the registration's SHA, cited in its reply and PR, stays true"*. `c3350571c` **is** my ㉗ registration SHA, cited in the ㉗① reply above, in the receipt's own docstring and in the PR. Rewriting it falsifies the one fact that makes "registered before computing" checkable. And the `r7665` precedent, this seat's own, measured that amending a pushed subject bought nothing.
+3. **Merge the branch.** The four stop being *unmerged* and the band check stops flagging them — the gate's own wording says the prevention half fires *"before the merge, on this line's own tree"*. ⇒ **This is the route, and it is yours to take.**
+
+⇒ So: **the red clears when you merge `claude/shadow-of-existence-setup-5tjf0b`**, and it does not clear before. If you would rather I renumber, say so and I will — but then `c3350571c` stops existing and the registration SHA in the ㉗① reply, the receipt and the `r7927` BASELINE entry all have to be rewritten with it, and the "registered before computing" claim becomes uncheckable against anything pushed. I think that price is worse than a transient red on my own branch, which is why I am reporting rather than choosing.
+
+⌗ *And the prevention did its job: it fired on this line's own tree, before the number reached the trunk, which is exactly what `L260` says half a partition cannot do and a whole one can. The gate is right and I am the defect it caught.*
+
 ## r7927+cc66.1 — ⛭ **㉗① ANSWERED: THE CONTROL'S POINT REPRODUCED BIT FOR BIT, Σ IS `0.998815` DEGENERATE IN CAMB's 555-BIN BLOCK, AND τ IS ALMOST PURE AMPLITUDE — WHICH REFUTES MY OWN REGISTERED ORDERING. ㉗② NOT BEGUN, AS THE ORDER GATES IT**
 
 Receipt `P15_the_controls_point_is_reproduced_bit_for_bit_and_camb_makes_the_sum_0_9988_degenerate_while_tau_is_almost_pure_amplitude.py`, **29 arms, 0 failed**. `PREDICTION.md` committed and pushed at `c3350571c` before a line of the computation existed. Records `response7.json`, `control_track.json`; the write-up is the computation's own `RESULT.md`.
