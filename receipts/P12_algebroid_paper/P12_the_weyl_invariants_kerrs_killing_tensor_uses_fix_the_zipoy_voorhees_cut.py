@@ -18,7 +18,9 @@ Killing tensor at gamma = 2.  Claims:
       so(3)-fixed Schwarzschild cut, |X_{2,3,4}| = areal radius, stabiliser so(1,1) + so(3) (dimension 4).
   (4) As the mass goes to zero at fixed (rho, z), X4 -> z: the so(3)-equivariant cut of Minkowski space.
   (5) The other single-rod reading of Schwarzschild's r cos(theta), Erez--Rosen's z + m y (rod in place of mass), agrees
-      at gamma = 1 and is not Kerr's value: on Kerr z + sigma y != r cos(theta) for a != 0.  Kerr decides between them.
+      at gamma = 1 and is not Kerr's value as written: on Kerr z + sigma y != r cos(theta) for a != 0.  A coefficient built
+      from J that equals the mass on Kerr is the separate question of receipt
+      P12_the_large_distance_areal_behaviour_fixes_the_mass_in_the_two_killing_rule_and_the_tomimatsu_sato_cut.
   (6) Kerr's own cut with X4 = r cos(theta) exists (Lambda = 0), stabiliser exactly 2.
 
 COMPUTES: scope.  alpha = 1, kappa = 2.  (1) M = 1, a in {0.3, 0.6, 0.9}, 40 random (r, theta) outside the outer horizon
