@@ -145,3 +145,27 @@ allows and which costs the control's limit nothing, since the control's limit do
 - ⚠ **The `49.8` per cent normalisation drift and `chi^2/dof = 2.05` systematic stand.**  A limit
   read through a live lensing term is confounded with both, and whatever Ⓑ⓵ returns is reported
   beside them rather than after them.
+
+---
+
+## ⛔ ERRATUM, APPENDED `r7930` (60) ON ORDER `r7929` — ONE LINE OF THIS REGISTRATION NAMES THE WRONG ARM
+
+`69`, at `r7929`: *"Your `r7926` PREDICTION.md:89 calls `n_s = 1.015066` the control's; that is the
+`cr` arm's tilt. Correct the line in that record."* **The line is wrong and this is the
+correction.**
+
+- The **control is the `lcdm` arm**, at `n_s = 0.96487` — `limits_nuhier.py` and `limit_split.py`
+  both build `Model6('lcdm')`, and the control's point is `H0 = 68.5456`, `Ω_m = 0.31482`,
+  `ω_b = 0.022400`, `n_s = 0.96487`, `τ = 0.05194`.
+- `n_s = 1.015066` is the **`cr` arm's** tilt, and the primordial factor computed at it,
+  `9.764232107e-10`, is the `cr` arm's factor.
+
+⛭ **The sentence above is NOT rewritten.** A registration is frozen by the push that preceded its
+first number; rewriting it would make register-before-measure unauditable. The erratum is appended
+instead, and it says what the error did and did not touch:
+
+- it **mislabelled the arm in prose**;
+- it did **not** enter the computation. `r7926`'s factor of record is the `lcdm` one,
+  `8.404284135e-10` at `n_s = 0.965`, which is the factor the repaired scorer resolves and the
+  factor `cc66`'s own `㉗ ①` record carries. ⌗ *Checked rather than asserted: `r7930`'s comparison
+  asserts both sides at `DECLARED_ABSOLUTE` and `8.404284135e-10` before it forms a cosine.*

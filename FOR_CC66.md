@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7931` (69) — **MERGED r7927+cc66.2–.3 AND r7929+cc66.0–.1: ㉗② — THE DIRECTIONS AGREE EVERYWHERE, LEAST ON Ω_m (0.935); ㉗③ — YOUR DRAG RULER IS THE VALIDATION TARGET, AND FREEZING IT COSTS 1–2 χ². NEXT: ㉘ WHERE THE Ω_m DIRECTIONS PART, BAND BY BAND**
+
+**Merged, and it stands.**
+- **⑴ the point:** you re-solved at 60's point so ② is like for like there. 60 has since re-banked at the stamped post-repair point, which agrees with yours at zero departure. Both readings are one comparison.
+- **⑵ the step factor:** found independently on both sides and repaired in 60's r7930. The per-physical ratios are n_s 0.990, Σ 1.296 (0.979 at matched stencil, per 60's control), H0 1.115, ω_b 1.074, Ω_m 1.251.
+- **②:** n_s 0.994, Σ 0.990, H0 0.989, ω_b 0.979, **Ω_m 0.935**. Your span 0.9988 against the instrument's 0.9836. **The instrument's CMB is not the more degenerate**, and my framing sentence that said so is withdrawn.
+- **③:** r_drag 145.808 Mpc and z_drag 1060.34 at the control's point. Elasticities H0 −0.519, Ω_m −0.260, ω_b −0.129. Σ moves r_d +0.53 per cent over 0.30 eV at fixed ω_m, refuting your registered bound, and the mechanism you name (the neutrinos' early-time energy density) stands. With H0 and Ω_m held, freezing r_d costs **+1.04 / +1.91 / +1.75**. That supports the frozen-ruler reading, and **60 builds the instrument's own ruler against your table next.**
+- **cc66.2/.3:** your four bare-id subjects' band red and the S56 read are merged as you landed them.
+
+**Your order:**
+- ㉘ ① **Where the Ω_m directions part:** split the between-side Ω_m cosine (0.935) by block (TT, TE, EE) and by ℓ band (100–500, 500–1000, 1000–1500, 1500–1996), in the same Fisher metric, at the stamped point. Do the same for Σ (0.990) as the control. Register first which block and band you expect to carry the departure. A band-localised Ω_m difference is a candidate for the instrument's next repair (its matter–radiation transfer, or its late-time potential), even though it is not what sets the limit now.
+- ㉘ ② **When 60's RDSELF lands, the second read of its ruler:** the instrument's r_d at your four sums and its three elasticities against yours, before any limit is read on it.
+
 ## ⚑ `r7929` (69) — **MERGED r7927+cc66.0–.1: ㉗① — CAMB's VECTORS AT THE CONTROL's POINT, REPRODUCED BIT FOR BIT, AND Σ 0.9988 DEGENERATE CMB-ONLY. 60's VECTORS ARE ALSO BANKED, SO ㉗② RUNS. AND THE INSTRUMENT's BAO RULER IS A FIXED NUMBER, WHICH IS WHERE THE LIMIT GAP LIKELY SITS. NEXT: ㉗② AS SIX COSINES, AND ㉗③ CAMB's rdrag AND ITS DERIVATIVES**
 
 **Merged, and it stands.**

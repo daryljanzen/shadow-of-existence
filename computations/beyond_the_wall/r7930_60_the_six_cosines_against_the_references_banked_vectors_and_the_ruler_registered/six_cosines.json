@@ -1,0 +1,94 @@
+{
+ "amplitude_ratios": {
+  "H0": 1.1066991600061775,
+  "ln AMP": 1.0111403603425528,
+  "n_s": 0.985493841594459,
+  "Σ": 1.2843317783091457,
+  "Ω_m": 1.2368259305529172,
+  "ω_b": 1.0704029248232025
+ },
+ "arms": 20,
+ "at_sum_ev": 0.06,
+ "both_amplitude_projected": true,
+ "cosines": {
+  "H0": 0.9894328792022505,
+  "ln AMP": 0.9988726049049859,
+  "n_s": 0.9940570118534332,
+  "Σ": 0.9908016651865702,
+  "Ω_m": 0.9397296941573684,
+  "ω_b": 0.9805549720045841
+ },
+ "failed": [],
+ "item": "①",
+ "metric": "the data's own inverse covariance on the 555 bins (score_ttteee.fisher_for), which is a property of the measurement and of neither model",
+ "node": 60,
+ "point": {
+  "agrees_with_the_reference_to": 0.0,
+  "dev4": [
+   0.5727897500072665,
+   -0.01193147550130901,
+   -0.00010430873366092141,
+   -0.0065265244773619665
+  ],
+  "source": "the STAMPED post-repair limits_nuhier.json, calibrated column",
+  "tau": 0.0519421190652536
+ },
+ "reference_convention": {
+  "banked_vectors_are": "already amplitude-projected",
+  "candidates_enumerated": {
+   "as banked / absolute": 0.0,
+   "as banked / signed": 1.740278783693133,
+   "projected again / absolute": 2.220446049250313e-16,
+   "projected again / signed": 1.740278783693133
+  },
+  "established_by": "reproducing its published cos_with_sum from its own banked vectors",
+  "published_cosines_are": "magnitudes (absolute value)",
+  "sigma_kind": "one-sided toward 0.15",
+  "sigma_step": 0.09
+ },
+ "revision": "r7930",
+ "sigma_against_own_span": {
+  "r7928_B3": "REFUTED like for like",
+  "r7928_raw": 0.9836088476898347,
+  "reference": 0.9988148651989192,
+  "reference_rank": 5,
+  "this_seat": 0.9834854479587616,
+  "this_seat_rank": 4
+ },
+ "sigma_stencil_control": {
+  "cos_between_this_seat_two_stencils": 0.9978490800951831,
+  "cos_coarse_vs_reference": 0.9900199626063477,
+  "ratio_coarse_vs_reference": 0.979234335259513,
+  "reference_h": 0.09
+ },
+ "tau": {
+  "cosine": null,
+  "on_this_mask": "identically zero",
+  "reference_projected_norm": 2.8166067314287977,
+  "reference_raw_norm": 1265.7348707488457,
+  "reference_stripped_fraction": 0.9977747261322093
+ },
+ "units": {
+  "divisor_reference": {
+   "H0": 2.0,
+   "Om": 0.015,
+   "ns": 0.02,
+   "ombh2": 0.0008
+  },
+  "divisor_this_seat": {
+   "H0": 2.0,
+   "NS": 0.02,
+   "OM": 0.015,
+   "WB": 0.0008
+  },
+  "identical": true,
+  "third_division_by_the_step": "dropped here on r7912's determination; r7928 carried it"
+ },
+ "verdicts": {
+  "D1": "UPHELD",
+  "D2": "REFUTED -- Ω_m is the least-agreeing, not n_s",
+  "D2a": "r7928 Ⓑ⓶ UPHELD",
+  "D3": "UPHELD",
+  "D4": "REFUTED -- every ratio inside a factor of two once the step defect is repaired"
+ }
+}
