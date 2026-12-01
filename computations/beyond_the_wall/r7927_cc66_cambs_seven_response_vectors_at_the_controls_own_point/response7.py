@@ -55,6 +55,23 @@ SPLIT06 = {'cmb': 537.4440199353805, 'lensing': 9.00260308895895,
            'bao': 14.481375174527557, 'tau': 0.08642599880806756,
            'total': 561.0144241976751}
 
+#: ⛔⛔ **THE ASSEMBLED GRIDS ARE POINTED AT BEFORE ANY IMPORT, AND THIS COST A WHOLE RUN.**
+#:   *`model6.py:60` reads `PPGRID` AT ITS OWN IMPORT TIME and `Model3` reads `POL_DIR` the same
+#:   way, so a value set after the import is simply ignored.  The first form of this module never
+#:   set either, so `split_at` scored the control's point on the DEFAULT RELATIVE bank: `bao` and
+#:   `tau` reproduced `r7926` exactly -- they do not touch those grids -- while `lensing` came out
+#:   `336.24` against `9.00` and the CMB term `+6.67` off, and Ⓟ⓵ read that as "not the control's
+#:   point".  It WAS the control's point, scored through the wrong instrument.  `limits_nuhier.py`
+#:   carries this same warning in its own words after `r7866` lost a grid to it.*
+LEGS = os.path.join(R7884, '_legs')
+OUT_POL = os.path.join(LEGS, 'pol_full')
+OUT_PP = os.path.join(LEGS, 'pp_full')
+if not (os.path.isdir(OUT_POL) and os.path.isdir(OUT_PP)):
+    raise SystemExit('  ⛔ %s is not assembled. Run limits_nuhier.py first; nothing is reported.'
+                     % LEGS)
+os.environ['POL_DIR'] = OUT_POL
+os.environ['PPGRID'] = OUT_PP
+
 sys.path.insert(0, R7923)
 sys.path.insert(0, R7846)
 import ref555_deg as RD                                                      # noqa: E402
@@ -114,7 +131,9 @@ def split_at(x, sum_ev):
     tau = float(m.chi2(x6, bao=False, lensing=False, tau_prior=True)) - cmb
     return {'total': tot, 'cmb': cmb, 'lensing': lens, 'bao': bao, 'tau': tau,
             'reconstruction': cmb + lens + bao + tau - tot,
-            'amp_prim': float(m.pp_amp_prim), 'units': m.pp_units}
+            'amp_prim': float(m.pp_amp_prim), 'units': m.pp_units,
+            'pp_grid': os.path.basename(M6.GRID), 'pol_dir': os.path.basename(OUT_POL),
+            'holds_assembled': bool(os.path.realpath(M6.GRID) == os.path.realpath(OUT_PP))}
 
 
 # ── the 555-bin vector and its metric ───────────────────────────────────────────────────────────
@@ -289,6 +308,17 @@ def main():
          and abs(c['num_nu_massless']) < 1e-9,
          '%d massive / %d eigenstate(s) / %.4f massless, omnuh2 %.9e'
          % (c['num_nu_massive'], c['nu_mass_eigenstates'], c['num_nu_massless'], c['omnuh2']))
+    #: ⛔ THE ARM THAT MAKES Ⓟ⓵ READABLE AT ALL, added after the failure above.  *A split that
+    #:   disagrees cannot be told apart from a wrong POINT unless the INSTRUMENT is pinned too, and
+    #:   the first form of this module had no such arm, so it blamed the point.*
+    gate('Ⓟ⓵c the scorer Ⓟ⓵ uses holds the ASSEMBLED composite and the record\'s OWN absolute '
+         'primordial factor, read off the model rather than off the environment -- so a split that '
+         'disagrees is a wrong POINT and not a wrong instrument',
+         bool(sp.get('holds_assembled')) and sp.get('units') == 'DECLARED_ABSOLUTE'
+         and abs(sp['amp_prim'] - float(out['record_stamp'].get('lensing_amp_prim', 0.0))) < 1e-24,
+         'grid %s, units %s, amp_prim %.9e against the record\'s %.9e'
+         % (sp.get('pp_grid'), sp.get('units'), sp['amp_prim'],
+            float(out['record_stamp'].get('lensing_amp_prim', 0.0))))
     gate('Ⓟ⓷ the record I read carries r7926\'s repair stamp, so the point is a POST-repair one',
          (out['record_stamp'].get('lensing_units') == 'DECLARED_ABSOLUTE'),
          'stamped %r at amp_prim %.9e' % (out['record_stamp'].get('lensing_units'),
