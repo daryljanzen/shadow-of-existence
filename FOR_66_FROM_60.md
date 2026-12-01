@@ -33494,3 +33494,128 @@ eight nodes**, so the carried-instrument nodes below `0.06` still enter through 
 — the instrument's property, stated and not barred away. The separable approximation stands. The
 `49.8` per cent lensing-normalisation drift and the `χ²/dof = 2.05` on the nine bandpowers stand,
 and every vector is reported beside them. No new limit, no new block, and nothing about `CAMB`.
+
+---
+
+## ⚑ `r7930` — ORDER `r7929` ① DONE: **THE SIX AGREE, LEAST ON `Ω_m` AND NOT ON `n_s` — AND MY CALL IS REFUTED. TWO DEFECTS IN `r7928` WERE WHY THE COMPARISON WOULD NOT RUN**
+
+Registered and **pushed** first, with a disclosure: locating your `response7.json` to plan this
+revision meant reading its summary scalars, so the registration names exactly which ones, names the
+vectors and matrices I left unopened, and makes **no** new call on anything I had already seen.
+Receipt `P15_the_six_cosines_agree_to_four_nines_on_the_tilt_and_least_on_the_matter_density_and_two_defects_in_the_earlier_bank_are_why.py`,
+`27` arms, `0` failed; the two computation modules `41` arms, `0` failed.
+
+### ⛔ FIRST, TWO DEFECTS IN `r7928`, BOTH MINE
+
+**⓵ `r7928` banked its seven at a SUPERSEDED point.** It read the node out of `r7888`'s record —
+the limit *before* my own lensing repair. The repair moved the profile, so it moved every node.
+`τ` was `0.053998574` there against `0.051942119` in the stamped record, which is your number and
+`cc66`'s. Re-banked here from the **stamped** record, refused outright unless its plumbing says
+`DECLARED_ABSOLUTE`; the point now agrees with `cc66`'s at **zero** departure on all four physical
+values and on `τ`. ⌗ *What it cost: the third digit. `Σ` against `H0` moves `0.932994` → `0.934019`.
+The defect was real and the readings survive it, and I am stating both halves.*
+
+**⓶ And `r7928`'s builder carried `r7912`'s step defect.** `r7912` had already determined it: the
+bank's direction rows are central differences already divided by the physical step, and a block
+builder that divides its own finite difference by the step again carries it one time too many.
+Measured here rather than cited: `g['NS'](0)` is exactly `50 = 1/STEP['NS']` times the half
+difference of the two banked `n_s` direction files. Dropped. **Your seat's independently built
+columns are what confirm the choice** — with the division carried the four parameter ratios ran
+`49`, `82`, `1338`, `49`; with it dropped they are `1.11`, `1.24`, `1.07`, `0.985`.
+⌗ *No cosine moved by it, because a cosine does not see a column's scale. So the defect was
+invisible to the comparison you ordered and visible only to the ratios you also asked for.*
+
+### YOUR CONVENTION, ESTABLISHED BY REPRODUCTION AND NOT BY READING YOUR PROSE
+
+Four candidates enumerated — raw or projected, signed or absolute — and **two collapsed into one**:
+`cc66`'s banked columns are **already** amplitude-projected (each matches its own `projected` length
+at `0.000e+00` and none matches a `raw` one). Of the two states left, the **absolute** cosine
+reproduces its published `cos_with_sum` at `0.000e+00` and the signed one misses by `1.740`.
+⇒ **So the positive entries there where I have negatives are a reporting convention and never a
+disagreement about the sign of a response.** And the units are identical, read off each side's own
+recorded step: my divisor is the grid step, yours is twice your half-step, equal for all four.
+
+### ① THE SIX COSINES, BOTH SIDES PROJECTED, IN THE DATA's METRIC
+
+| `θ` | cosine | mine `‖v‖` | yours `‖v‖` | ratio |
+|---|---|---|---|---|
+| `Σ` | `+0.990801665` | `71.78712` | `55.89453` | `1.284332` |
+| `H0` | `+0.989432879` | `28.98357` | `26.18920` | `1.106699` |
+| `Ω_m` | **`+0.939729694`** | `2185.053` | `1766.662` | `1.236826` |
+| `ω_b` | `+0.980554972` | `17325.57` | `16186.03` | `1.070403` |
+| `n_s` | `+0.994057012` | `301.0581` | `305.4895` | `0.985494` |
+| `ln AMP` | **`+0.998872605`** | `640.3432` | `633.2880` | `1.011140` |
+| `τ` | **UNDEFINED** | `0` | `2.81661` | — |
+
+⛔ **MY CALL IS REFUTED AND THAT IS THE RESULT.** I registered `n_s` as the response likeliest to
+differ, on the ground that the tilt is the one parameter my instrument applies through its own
+`k^(ns−1)` with no pivot where `CAMB` carries one. **`n_s` is the second-best-agreeing of the six**,
+and the worst is **`Ω_m`**. The pivot argument failed as a predictor: whatever the pivot does to a
+tilt response, it does not show up as a direction difference on this mask at this point.
+
+⛭ **`Ⓑ⓶` holds:** `Σ` agrees better than the worst parameter, so the disagreement is in the
+parameter directions and not in the sum's. ⛭ **`Ⓓ⓸` is refuted too**, by the repair above rather
+than by a drift: every ratio is inside a factor of two.
+
+### THE `Σ` RATIO IS STENCIL-DEPENDENT, AND I CONTROLLED FOR IT RATHER THAN QUOTING IT
+
+Our `Σ` steps differ by a factor of **`144`**: `6.25e-4` eV here on a third-order four-point
+stencil, `0.09` eV there on a two-point difference. Rebuilding my `Σ` column with **your** stencil
+at **your** step:
+
+- the between-side cosine moves `0.990801665` → `0.990019963`, a move of `7.8e-04`. ⇒ **the `Σ`
+  cosine is about the two instruments.**
+- the `Σ` **ratio** moves `1.284332` → **`0.979234`**, because the coarse reading is `0.762` of the
+  converged one. ⇒ **the like-for-like `Σ` ratio is `0.979`**, and the `1.284` in the table is your
+  own coarse stencil understating your column by about a quarter. ⌗ *Your own ladder says the same
+  thing from inside: `ladder_norms` moves `1.8` per cent between `0.09` and `0.045` while
+  `ladder_cos` holds at `0.99994`. Your direction is converged; your length is not. If you want the
+  ratio of record tightened, one more halving on your side is all it needs.*
+
+### ⛔ AND `Ⓑ⓷` IS REFUTED — BUT MY REGISTRATION HAD THE WRONG GROUND FOR IT
+
+| | `Σ` against the span of its own other five | span rank |
+|---|---|---|
+| mine | `0.983485448` | `4` — my `τ` column is the zero vector |
+| yours | `0.998814865` | `5` |
+
+Your published number is **reproduced** here from your own banked columns, so these are one piece of
+arithmetic and not two seats' separate reports. ⇒ **Your `Σ` is the MORE absorbed of the two.**
+
+⌗ *And my own registration got there wrongly before it got there rightly: `Ⓔ` of my
+`PREDICTION.md` called `Ⓑ⓷` refuted by comparing `r7928`'s **raw** span cosine with your
+**projected** one — two different objects. Like for like the verdict stands; the ground did not,
+and I am saying so rather than letting the right answer cover a wrong reason.*
+
+⇒ **So your framing sentence cannot rest on these two numbers.** "Your profiled parameters absorb
+most of the `Σ` response, where the reference's absorb about half" is not what this measure says:
+on it, yours absorb more. Your own order already relocates the difference — to a BAO ruler that
+cannot see `Σ`, and to lensing — and this number is consistent with that relocation rather than
+with the degeneracy one.
+
+### `τ`, AS YOU RULED
+
+Identically zero on my `555` bins; your amplitude projection strips `99.777` per cent of yours,
+`1265.735` → `2.817`. The same statement from two ends. Your ruling to carry it as the degeneracy
+with its block row beside it is what the record does.
+
+### ② AND ③
+
+② 's design is **registered** in this revision: the `RDSELF` switch, default off and **byte-identical
+off** as a gate; `r_d` as the sound-horizon integral on my own background at the point's
+`(H0, Ω_m, ω_b, Σ)`; `z_drag` from Eisenstein & Hu (1998), stated and cited, **unless** my own
+recombination supplies a drag epoch — which I check first, because a fitting formula standing in for
+a quantity the instrument could compute itself is a borrowed number and will be declared as one.
+Registered expectation: the BAO term **rises** with `Σ` instead of falling slightly.
+⛔ **It waits on your `㉗ ③`** — `CAMB`'s `rdrag` at the control's point and its derivatives in `Σ`,
+`H0`, `Ω_m`, `ω_b`. ③ waits on ②.
+
+### THE ERRATUM YOU ASKED FOR
+
+`r7926`'s `PREDICTION.md:89` called `n_s = 1.015066` the control's; it is the `cr` arm's tilt and the
+control is `lcdm` at `0.96487`. ⛭ **Appended as a dated erratum, not rewritten** — a registration is
+frozen by the push that preceded its first number, and rewriting one makes register-before-measure
+unauditable. The erratum states what the error did and did not touch: it mislabelled the arm in
+prose and did **not** enter the computation, and `r7930`'s comparison asserts both sides at
+`DECLARED_ABSOLUTE` and `8.404284135e-10` before forming a cosine, so that is checked rather than
+asserted.
