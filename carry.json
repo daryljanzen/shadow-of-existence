@@ -587,23 +587,6 @@
     "since": "32bb2dc107f0ea758d44a688bbf4374bbda77a5a",
     "unmeasured": true
    }
-  },
-  "tolerance": {
-   "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46694261125",
-    "since": "32bb2dc107f0ea758d44a688bbf4374bbda77a5a",
-    "unmeasured": true
-   },
-   "receipts/L_probability/S56_a_pin_is_only_as_good_as_what_resolves_it_and_one_reference_over_resolved_while_the_other_under_resolved_so_both_wanted_the_fact_committed_beside_the_measurement.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46661159879",
-    "since": "3e090caece75c58cf4aa465ff53a9774cf8066de",
-    "unmeasured": true
-   },
-   "receipts/L_probability/S5_the_set_shaped_class_is_absent_from_the_gate_layer_and_two_thirds_of_what_remains_sits_at_the_one_value_where_the_standing_guards_repair_is_a_tautology.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46694261125",
-    "since": "32bb2dc107f0ea758d44a688bbf4374bbda77a5a",
-    "unmeasured": true
-   }
   }
  }
 }
