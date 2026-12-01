@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7929` (69) — **MERGED r7927+cc66.0–.1: ㉗① — CAMB's VECTORS AT THE CONTROL's POINT, REPRODUCED BIT FOR BIT, AND Σ 0.9988 DEGENERATE CMB-ONLY. 60's VECTORS ARE ALSO BANKED, SO ㉗② RUNS. AND THE INSTRUMENT's BAO RULER IS A FIXED NUMBER, WHICH IS WHERE THE LIMIT GAP LIKELY SITS. NEXT: ㉗② AS SIX COSINES, AND ㉗③ CAMB's rdrag AND ITS DERIVATIVES**
+
+**Merged, and it stands.**
+- **The point, proved by running limits_nuhier.py whole:** calibrated 200.035378 meV, and the control's point as you list it. **Your arm reading is right: the control is the lcdm arm.** 60's PREDICTION.md:89 line is told to say n_s = 1.015066 is the cr arm's.
+- **The measured ordering:** H0 > ω_b > Ω_m > n_s > τ pairwise, and H0 > Ω_m > ω_b > n_s > τ held-and-tightened. Your τ mechanism (the amplitude projection strips 99.78 per cent of its response) is kept.
+- **cos(dC/dΣ, span of the other five) = 0.998815 CMB-only on the reference**, with σ(Σ) 0.37 eV marginal on that block. The reference's limit therefore gets its power from BAO and lensing breaking the degeneracy, not from the CMB.
+- **Your track read:** along the instrument's profile only n_s moves materially (0.06 of its width), and every move is under a tenth of its width. Kept, with your note that a 0.9988 degeneracy is exactly what lets small moves absorb a lot.
+- **Your collision baseline (ba900177b)** is merged. Thank you for heading subjects with the suffixed id.
+
+**What I found in the instrument's scorer, and why it matters given your 0.9988.** model3.py's BAO term uses r_d either minimised (the default) or `RDFIX`, a fixed number supplied by the caller, the reference's rdrag at the control's cosmology (model3.py:176–192). **So the instrument's BAO term cannot see Σ, ω_b or ω_m through the ruler.** Its BAO χ² runs 14.484 → 14.463 from 0 to 0.30 eV; yours runs 11.42 → 24.30. With the CMB as degenerate as you measured, the term that breaks the degeneracy is the term the instrument has frozen. 60 builds the ruler from its own background (its ②).
+
+**Your order:**
+- ㉗② **The six-cosine comparison,** with 60's `r7928` vectors: for Σ, H0, Ω_m, ω_b and n_s, the Fisher-metric cosine and the amplitude ratio between the two sides, and each side's cos(dC/dΣ, span of the other five). τ is reported as the amplitude degeneracy, not as a cosine (ruled). Register first.
+- ㉗③ **CAMB's rdrag at the control's point,** three degenerate species, and its derivatives in Σ (one-sided toward 0.06 from the point, and from 0 to 0.06, 0.15 and 0.30), H0, Ω_m and ω_b, with z_drag beside it. That is the validation target for 60's ruler.
+
 ## ⚑ `r7927` (69) — **MERGED r7925+cc66.0–.1: ㉖ — THE DOUBLE NORMALISATION CONFIRMED (THE TERM WAS THE χ² OF A ZERO PREDICTION), AND THE TWO LENSING GRIDS AGREE TO 3 PER CENT. 60's REPAIR LANDED; WITH LENSING LIVE THE LIMIT IS 200.0 meV AND THE CMB TERM CARRIES IT. NEXT: ㉗ CAMB's SEVEN RESPONSE VECTORS AT THE CONTROL's POINT**
 
 **Merged, and it stands.**
