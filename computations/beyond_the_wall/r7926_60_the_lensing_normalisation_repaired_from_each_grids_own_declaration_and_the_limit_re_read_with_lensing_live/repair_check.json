@@ -1,0 +1,43 @@
+{
+ "amp_prim": 8.404284135218513e-10,
+ "grid": "composite",
+ "grid_dir": "pp_full",
+ "pre_repair_span": 4.6196169023460243e-07,
+ "pred_over_data_median_at_zero": 2.028822415492844,
+ "repaired_span": 547.035721562545,
+ "rows": [
+  {
+   "cmb": 538.2648620654442,
+   "lens_pre_repair": 1614.1871151471644,
+   "lens_repaired": 1851.6961714049476,
+   "pred_over_data_first": 1.9338051884414416,
+   "pred_over_data_median": 2.028822415492844,
+   "sum": 0.0
+  },
+  {
+   "cmb": 537.5071112913887,
+   "lens_pre_repair": 1614.1871152246763,
+   "lens_repaired": 1753.3955895152162,
+   "pred_over_data_first": 1.9151582752994873,
+   "pred_over_data_median": 2.001094018859372,
+   "sum": 0.06
+  },
+  {
+   "cmb": 538.720055121948,
+   "lens_pre_repair": 1614.187115369336,
+   "lens_repaired": 1576.704041929272,
+   "pred_over_data_first": 1.889909728382927,
+   "pred_over_data_median": 1.9482530908559017,
+   "sum": 0.15
+  },
+  {
+   "cmb": 546.5348802093476,
+   "lens_pre_repair": 1614.187115609126,
+   "lens_repaired": 1304.6604498424026,
+   "pred_over_data_first": 1.864096512013372,
+   "pred_over_data_median": 1.864096512013372,
+   "sum": 0.3
+  }
+ ],
+ "units": "DECLARED_ABSOLUTE"
+}

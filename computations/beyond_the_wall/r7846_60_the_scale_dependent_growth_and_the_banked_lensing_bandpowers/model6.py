@@ -49,6 +49,20 @@ sys.path.insert(0, _R44)
 import lensing_like as LL                                                # noqa: E402
 import model3 as M3                                                      # noqa: E402
 
+#: ⛭⛭ `r7926`+60, on order `r7925` ① after `69` RULED `r7924`'s fork ⓵ — the units resolver.
+#:   *`r7924` found this file's lensing half NORMALISED TWICE: the prediction below multiplies the
+#:   grid's bandpowers by the CMB's fitted amplitude, which is right for a grid carrying a SHAPE
+#:   and wrong for one already carrying `(4/9) A_s k_p^(1-ns)` — the form `phiphi.py` puts in at
+#:   `PRIMNORM=1`, and the form every bank the limit reads is in.  The prediction landed at
+#:   `1.7e-09` of the data and the term became the data-only constant `1614.187115`.*
+#:   ⇒ The repair is ONE DIVISION by the grid's own declared primordial factor, and `units.py`
+#:   is what says which grid is which — from the file's own `switches`, from a committed
+#:   adjudication, or by REFUSING.  ⚠ It never reads a bandpower's size to decide.
+sys.path.insert(0, os.path.join(_BTW, 'r7926_60_the_lensing_normalisation_repaired_from_each_'
+                                      'grids_own_declaration_and_the_limit_re_read_with_lensing_'
+                                      'live'))
+import units as UN                                                      # noqa: E402
+
 #: ⛔ ** THE BANK NO LONGER LIVES IN `/tmp`, AT `r7857`'s ORDER ③. **  *Three banks on this
 #:   line were lost to a `/tmp` default -- the `555`-bin mask, the Phi bandpowers and this
 #:   grid -- so what the scorers read is COMMITTED beside the instrument and this default
@@ -69,6 +83,32 @@ def _load(arm):
         j = json.load(open(p))
         out[j['tag']] = np.asarray(j['bandpowers'], float)
     return out
+
+
+def _units(arm):
+    """the ONE units resolution this arm's grid carries, or a refusal
+
+    ⛔ Every point of one arm's grid is resolved separately and they must AGREE.  A grid holding
+    both kinds would be splined across a factor of `1e+09`, and that is exactly the class of
+    silent error this repair exists to end -- so a mixed grid raises rather than taking a vote.
+    """
+    seen, amps = {}, {}
+    for p in sorted(glob.glob(os.path.join(GRID, f'{arm}_*.json'))):
+        r = UN.resolve(json.load(open(p)), GRID, path=p)
+        seen[os.path.basename(p)] = r['state']
+        amps[os.path.basename(p)] = r['amp_prim']
+    if not seen:
+        raise UN.UnitsRefused(f'{arm}: no grid point in {GRID}')
+    states = set(seen.values())
+    if len(states) != 1:
+        raise UN.UnitsRefused(f'{arm}: {GRID} mixes units {sorted(states)}')
+    #: ⌗ `ns` is each file's own, so the factor may differ across the parameter directions; the
+    #:   SUM nodes share one tilt and the base spline is built from those, so the base factor is
+    #:   taken from the sum nodes and must be single-valued across them.
+    base = {v for k, v in amps.items() if k.split('_')[-1][:-5].startswith('S')}
+    if len(base) != 1:
+        raise UN.UnitsRefused(f'{arm}: {GRID} sum nodes carry {len(base)} primordial factors')
+    return dict(state=sorted(states)[0], amp_prim=float(sorted(base)[0]), per_file=amps)
 
 
 class Model6:
@@ -99,6 +139,11 @@ class Model6:
                 self.pp_g[k] = np.zeros_like(b0)
                 self.pp_h[k] = np.zeros_like(b0)
         self.n_dirs = sum(1 for k in KEYS4 if f'{k}p' in g and f'{k}m' in g)
+        #: ⛭ `r7926`: resolved ONCE at construction, so a refusal is raised where the grid is
+        #:   chosen and not inside a likelihood call a minimiser is already thousands deep into.
+        u = _units(arm)
+        self.pp_units = u['state']
+        self.pp_amp_prim = u['amp_prim']
 
     # ── the lensing half ────────────────────────────────────────────────────────────────────────
     def pp_shape(self, x4, sum_ev):
@@ -118,11 +163,19 @@ class Model6:
         return (float(m @ F @ d) / den) if den > 0 else np.nan
 
     def pp_model(self, x4, sum_ev, tau):
-        """the nine bandpowers PREDICTED, absolutely: the CMB's amplitude, undone of exp(-2 tau)"""
+        """the nine bandpowers PREDICTED, absolutely: the CMB's amplitude, undone of exp(-2 tau)
+
+        ⛭ `r7926`, on order `r7925` ①: divided by the grid's OWN declared primordial factor, so
+        the amplitude is applied exactly ONCE.  For a grid carrying a shape that factor is exactly
+        `1.0` and this is `r7846`'s path unchanged, bit for bit; for a grid already carrying
+        `(4/9) A_s k_p^(1-ns)` it is the ratio of the fitted primordial amplitude to the one the
+        grid was computed at, which is what `r7924` found was being applied twice.
+        """
         a = self.amp_cmb(x4, sum_ev)
         if not np.isfinite(a):
             return None
-        return (a / T_CMB_UK ** 2) * np.exp(2.0 * float(tau)) * self.pp_shape(x4, sum_ev)
+        return ((a / T_CMB_UK ** 2) * np.exp(2.0 * float(tau)) / self.pp_amp_prim
+                * self.pp_shape(x4, sum_ev))
 
     # ── the joint chi^2 ─────────────────────────────────────────────────────────────────────────
     def chi2(self, x6, bao=True, lensing=True, tau_prior=True):
@@ -160,6 +213,7 @@ class Model6:
 
     def describe(self):
         return dict(arm=self.arm, cmb_bins=int(self.cmb.ok.sum()), lensing_bandpowers=int(LL.NBP),
+                    lensing_units=self.pp_units, lensing_amp_prim=self.pp_amp_prim,
                     lensing_sums=[float(v) for v in self.pp_sums],
                     lensing_directions=int(self.n_dirs),
                     parameter_response_is_sum_independent=True,

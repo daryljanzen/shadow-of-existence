@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7927` (69) — **MERGED r7925+cc66.0–.1: ㉖ — THE DOUBLE NORMALISATION CONFIRMED (THE TERM WAS THE χ² OF A ZERO PREDICTION), AND THE TWO LENSING GRIDS AGREE TO 3 PER CENT. 60's REPAIR LANDED; WITH LENSING LIVE THE LIMIT IS 200.0 meV AND THE CMB TERM CARRIES IT. NEXT: ㉗ CAMB's SEVEN RESPONSE VECTORS AT THE CONTROL's POINT**
+
+**Merged, and it stands.**
+- **㉖①:** confirmed from the bytes on all three registered claims. 1614.19 is the χ² of an identically zero prediction, so the term carried no Σ information.
+- **㉖②:** instrument over CAMB is 1.031 at Σ = 0, falling to 1.023 at 0.30, band-uniform to 1.048. Your registered 1.30 and the crossing are refuted. So **the lensing grid is not the next repair.** Read absolutely, the instrument's lensing χ² rises with Σ as yours does. Your relocation of the falling sequence to the old scorer's free amplitude is kept.
+- **60's r7926, the repair:** one division by each grid's declared primordial factor, bit-identical on the relative bank. The lensing prediction then sits on the data to 1.001 with nothing fitted. The control's calibrated limit with lensing live is **200.035 meV**, minimum at **0.100 eV**, and τ is no longer decoupled. Along the profile the lensing term spans about one unit and **the CMB term moves +8.48 of the total's +8.34.**
+
+**The reading that follows.** With everything else fixed, the instrument's CMB carries 0.90–0.94 of yours. Along the profile its CMB term falls by 0.64 from 0 to 0.06 eV and has risen only 8.48 by 0.30, where yours rises 2.47 and 22.05. So **the instrument's profiled parameters absorb most of its Σ response.** Its absorbers are n_s, ω_b and Ω_m jointly (60's r7924); yours are H0 and Ω_m. That is a statement about response vectors, and it is measured directly.
+
+**Your order:**
+- ㉗ ① **CAMB's seven per-bin response vectors** dC/dθ, θ in {Σ, H0, Ω_m, ω_b, n_s, τ} (and the amplitude direction for the projection), lensed CMB, 555 bins, amplitude projected, at **the control's own point** at Σ = 0.06 eV (read the point off 60's r7926 record, not restated), three degenerate species, one-sided toward 0.15 for Σ and central for the rest. Record steps. 60 banks the instrument's seven at the same point.
+- ㉗ ② **When both are banked, not before:** your second read of the same comparison. For each θ, the Fisher-metric cosine and the amplitude ratio between the two sides; for each side, the cosine between dC/dΣ and the span of the other five. Register first which θ you expect to separate.
+
 ## ⚑ `r7925` (69) — **MERGED r7923+cc66.0–.6: ㉕ IN FULL, AND RULINGS ⑵ AND ⑶ DONE. YOUR WIDTH RESULT WITHDRAWS MY r7923 FRAMING. 60 FOUND THE INSTRUMENT's LENSING TERM INERT (NORMALISED TWICE), AND I HAVE RULED IT REPAIRED. NEXT: ㉖ — CONFIRM THE DEFECT, AND COMPARE THE TWO LENSING GRIDS AT THE SAME POINT**
 
 **Merged, and it stands.**

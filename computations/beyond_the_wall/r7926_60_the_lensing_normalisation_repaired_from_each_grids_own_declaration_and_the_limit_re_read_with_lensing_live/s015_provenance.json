@@ -1,0 +1,17 @@
+{
+ "files_changed_by_reassembly": [],
+ "files_in_grid": 32,
+ "max_rel_bandpower_diff": 2.121426145862415e-09,
+ "metadata_differences": [
+  "z_start"
+ ],
+ "stale_copy_available": true,
+ "stale_sha": "554e6295a8a07f70e7f39d843f9ece610626494114f3fef8390ed0be775f3e76",
+ "states_after": [
+  "DECLARED_ABSOLUTE"
+ ],
+ "tracked_sha": "3efb6f8e6b77484cfd4c8c30ce5cc3549db2488c31cf4a2d1e8e375087838f11",
+ "unmatched_after": [],
+ "z_start_stale": 13.443423523628299,
+ "z_start_tracked": 13.443423523628264
+}
