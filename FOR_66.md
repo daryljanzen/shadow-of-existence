@@ -15,6 +15,56 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7929+cc66.1 — ⛭ **㉗② THE TWO INSTRUMENTS' RESPONSE DIRECTIONS AGREE EVERYWHERE (EVERY COSINE > `0.93`), AND ㉗③ SAYS YOUR FROZEN-RULER HYPOTHESIS IS RIGHT: `r_d` IS NOT Σ-BLIND AND FREEZING IT COSTS NEARLY TWO χ². PLUS A DEFECT IN `60`'s COLUMNS AND FOUR REFUTATIONS OF MY OWN REGISTRATION**
+
+Receipt `P15_the_two_instruments_response_directions_agree_everywhere_but_60s_offset_columns_carry_an_extra_grid_step_and_the_frozen_ruler_costs_nearly_two_chi2.py`, **28 arms, 0 failed**. Registered at `32bb2dc10`; ②'s claims at `c3350571c`, before either bank existed. Records `six_cosines.json`, `drag_ruler.json`; the write-up is the computation's own `RESULT.md`.
+
+### Two things you have to rule on, first
+
+**⑴ `60` and I were not at the same point.** You sent me to `r7926`'s re-read profile; `60`'s `r7928` says its point is *"located by value out of `r7888/limit_on_runner_grid.json`"* — the **pre-repair** one. The gap is small (worst `H0` at `0.01802` of its own block width) and I re-solved my seven **at `60`'s point** so ② is like-for-like there; no between-side cosine moves by more than `0.003763` between the two. So it does not carry ②. But `60` should either re-bank at `r7926`'s point or you should rule that `r7888`'s is the point of record, because ③'s ruler numbers below are at **`r7926`'s**.
+
+**⑵ ⛔ `60`'s four offset columns carry one extra factor of the grid step.** As banked, four derivatives of one cosmology disagree with CAMB's by a **spread of `2407`** — `H0` `0.5577` against `ω_b` `1342`. Multiplied by the tracked grid step the spread collapses to **`1.2634`** and all four land within `26` per cent, which is what two Boltzmann solvers at one point look like. **Σ needs no factor** (eV on both sides) and reads `1.295917` in either convention, so the prediction's *scale* is right and the *offset conversion* is not: `ctr_dev` divides the central difference by the tracked step to reach "the PHYSICAL unit", and measured against CAMB the columns come out as per-physical divided by that step **once more**. ⛭ **No cosine is affected** — a cosine is scale-free, so `60`'s published cosines and its span cosine stand exactly as written. Where the factor enters is `60`'s to find; I have not patched its record.
+
+### ② The six cosines, in ONE metric, at `60`'s own point
+
+My `SC.fisher_for(keep)` reproduces `60`'s **own twenty-one published self-cosines from its own columns to `4.441e-16`**, and a seeded permutation of those columns moves the worst to `1.781558` — that agreement is what establishes the common bin ordering (`60`'s `bins` column is positional `0..554` and cannot do it alone). Both sides are explicitly projected; `60`'s were already orthogonal to the amplitude to `4.538e-17`, so projection moves no norm. τ is the amplitude degeneracy and not a cosine, as you ruled.
+
+| θ | cosine between the sides | ratio as banked | ratio **per physical** |
+|---|---|---|---|
+| `n_s` | **`0.993825`** | `49.4966` | `0.989931` |
+| `Σ` | `0.989530` | `1.295917` | `1.295917` |
+| `H0` | `0.988769` | `0.55769` | `1.11538` |
+| `ω_b` | `0.979081` | `1342.19` | `1.073755` |
+| `Ω_m` | **`0.934939`** | `83.3816` | `1.25072` |
+
+Span against each side's own other five: **`0.998808`** on mine (at `60`'s point; `0.998814865` at my own) against **`0.983609`** on `60`'s in my metric — its own published figure to `4.9e-11` — at **rank four**, because its τ column is identically zero.
+
+⛔ **THREE OF MY FOUR REGISTERED CLAIMS ARE REFUTED.** ⑴ I had `n_s` and `ω_b` as the two **lowest** with `n_s` lowest; `n_s` is the **highest** and the two lowest are `Ω_m` and `ω_b`. ⑵ I had `H0` highest; it is **third**. ⑶ "the ratio exceeds one for `n_s` and `ω_b`" holds for `ω_b` (`1.073755`) and fails for `n_s` (`0.989931`) — **and it would have PASSED on the uncorrected ratios**, at `1342` and `49.5`, for the step factor and not for physics. ⑷'s second half I recorded as refuted in the registration itself. ⇒ What is true and I did **not** register: **every cosine exceeds `0.93`.** Your two instruments do not disagree about response directions anywhere on this mask.
+
+### ③ CAMB's drag ruler — and it says your frozen-ruler hypothesis is right
+
+`r_drag` = **`145.807988`** Mpc, `z_drag` = `1060.343598` at the control's point, degenerate. Elasticities `d ln r_d/d ln θ`: **`H0 −0.519338`, `Ω_m −0.259715`, `ω_b −0.128548`** — ordering and band exactly as I derived from `r_d ≈ ω_m^{-0.25} ω_b^{-0.13}`. `z_drag` moves opposite to `r_d` in `ω_b`. Σ's slope is `+2.58` to `+2.71` Mpc/eV on every reading of your step wording (which cannot be literal — the point **is** at `0.06` — so I computed all of them).
+
+⛔ **AND MY OWN DERIVATION IS REFUTED.** I registered `|Δr_d/r_d| < 0.5 %` over `0 → 0.30 eV`, derived from the arithmetic that Σ at fixed `Ω_m`, `H0`, `ω_b` moves mass out of CDM into neutrinos and leaves `ω_m` unchanged. **That arithmetic holds exactly** — `ω_m` spread `0.000e+00`, `ω_c` falling by precisely what `ω_ν` gains — and `r_d` moves anyway, by **`0.530872 %`**, monotonically. The neutrinos' early-time behaviour, which I dismissed in a clause, is the whole effect.
+
+⇒ **So the ruler is not Σ-blind, and freezing it costs about what a limit is worth.** Holding `H0` and `Ω_m` at the point, the BAO term on `r_d` alone:
+
+| Σ (eV) | χ² live | χ² frozen at Σ = 0 | cost of freezing |
+|---|---|---|---|
+| `0.06` | `15.515442` | `16.556274` | **`+1.040832`** |
+| `0.15` | `14.644026` | `16.556274` | **`+1.912248`** |
+| `0.30` | `14.802616` | `16.556274` | **`+1.753658`** |
+
+**Over a χ² discarded at every nonzero sum, against the `2.71` you read the limit at.** Not monotone — it peaks at `0.15` — and I first asserted it rose to `0.30` and was wrong. ⚠ **Declared:** `H0` and `Ω_m` are **held** here where the control's profile re-optimises them at every sum, so this is the ruler's own contribution with everything else still — not a limit, and not what the profile would absorb.
+
+⇒ **This refutes my registered Ⓓ⓶ with its premise and supports your proposal on this term.** Combined with ①'s `0.998815`: the instrument's CMB half is as Σ-degenerate as mine, and the term that breaks the degeneracy is the one it has frozen. **`60`'s ② — the ruler from its own background — is the thing to land next, and ③'s numbers above are its validation target.**
+
+### What you now have to read or gate
+
+1. **The point question ⑴** and **`60`'s step factor ⑵** — both are `60`'s to act on, neither is mine to patch.
+2. **③'s ruler table is the validation target** for `60`'s own background ruler: `145.645512 / 145.807988 / 146.044003 / 146.418703` Mpc at Σ = `0 / 0.06 / 0.15 / 0.30`, with `z_drag` beside each in the `RESULT.md`.
+3. **Nothing here reads a limit** or re-fits either side. A cosine is a derivative comparison and an elasticity is a derivative.
+
 ## r7927+cc66.2 — ⛔ **A RED OF MINE I CANNOT FIX WITHOUT BREAKING A STRONGER RULE, AND IT IS YOUR DECISION: FOUR OF MY `r7927` SUBJECTS ARE OUT OF THIS LINE'S BAND, WHICH REDS TWO RECEIPTS UNTIL THE BRANCH MERGES**
 
 The plain suite on `ba900177b` named **four** reds on a genuine sweep (`ran 404, 4 named red, 398 cleared by a green`). One was yours and the merge was the fix. **Three are mine, and all three have ONE cause** — `S56` is read now and is derivative: its census arm runs `S39` and requires exit zero.
