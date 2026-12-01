@@ -1,0 +1,150 @@
+{
+ "arm": "lcdm",
+ "arms": 10,
+ "bands": {
+  "disclosure": "the targets are stated in order r7931, so these are declared acceptance criteria and not blind predictions",
+  "elasticity": 0.2,
+  "level": 0.02
+ },
+ "binding_check": {
+  "R_S": 143.49329959754303,
+  "exact_at_every_point": true,
+  "statement": "integrated to recombination this file reproduces the module's own R_S"
+ },
+ "drag_epoch": {
+  "borrowed": true,
+  "source": "Eisenstein & Hu (1998), ApJ 496, 605, eq. (4)",
+  "why": "this instrument carries no drag-epoch sound horizon of its own; model3.py's RDFIX block says so in its own words",
+  "z_drag": 1021.177884690852,
+  "z_rec": 1089.9
+ },
+ "elasticities": {
+  "H0": -0.528779464755374,
+  "Ω_m": -0.2643912219925837,
+  "ω_b": -0.13134481843325135
+ },
+ "elasticity_relative": {
+  "H0": 0.0188428993359806,
+  "Ω_m": 0.016889315356091172,
+  "ω_b": 0.01817688707946785
+ },
+ "failed": [],
+ "item": "①",
+ "level_departure": {
+  "0.0": 0.026544644246979443,
+  "0.06": 0.02653587919337208,
+  "0.15": 0.026520919733537873,
+  "0.3": 0.026493442792206334
+ },
+ "level_departure_spread": 5.120145477310878e-05,
+ "limitations": [
+  "the drag epoch is BORROWED from a fitting formula to a recombination calculation this instrument does not do, and every number here carries that",
+  "no switch is wired into the likelihood and no limit is re-read: both are r7934",
+  "one arm, one configuration and one point -- the lcdm control at the order's own stated point, with the total matter density held across the four sums",
+  "the reference's four values and three elasticities are read as the order states them and are the target, not a measurement of this seat's"
+ ],
+ "node": 60,
+ "point": {
+  "LH0": "68.5455795",
+  "LOM": "0.31482102786748034",
+  "WBH2": "0.02239991655301307"
+ },
+ "r_d": {
+  "0.0": 149.51212125599557,
+  "0.06": 149.67714347342718,
+  "0.15": 149.91722120156481,
+  "0.3": 150.29814340019206
+ },
+ "r_s": {
+  "0.0": 143.33841037111486,
+  "0.06": 143.49329959754303,
+  "0.15": 143.71905497061175,
+  "0.3": 144.07829853435385
+ },
+ "reference_elasticities": {
+  "H0": -0.519,
+  "Ω_m": -0.26,
+  "ω_b": -0.129
+ },
+ "reference_r_d": {
+  "0.0": 145.646,
+  "0.06": 145.808,
+  "0.15": 146.044,
+  "0.3": 146.419
+ },
+ "revision": "r7932",
+ "sums": [
+  0.0,
+  0.06,
+  0.15,
+  0.3
+ ],
+ "sweeps": {
+  "H0": [
+   {
+    "elasticity": -0.5287008087187525,
+    "move": null,
+    "step": 0.02
+   },
+   {
+    "elasticity": -0.5287637363527872,
+    "move": 6.292763403470403e-05,
+    "step": 0.01
+   },
+   {
+    "elasticity": -0.528779464755374,
+    "move": 1.572840258678987e-05,
+    "step": 0.005
+   }
+  ],
+  "Ω_m": [
+   {
+    "elasticity": -0.2643742464278466,
+    "move": null,
+    "step": 0.02
+   },
+   {
+    "elasticity": -0.264387827496172,
+    "move": 1.3581068325385637e-05,
+    "step": 0.01
+   },
+   {
+    "elasticity": -0.2643912219925837,
+    "move": 3.3944964116794374e-06,
+    "step": 0.005
+   }
+  ],
+  "ω_b": [
+   {
+    "elasticity": -0.1313337519953503,
+    "move": null,
+    "step": 0.02
+   },
+   {
+    "elasticity": -0.13134260537594994,
+    "move": 8.85338059963825e-06,
+    "step": 0.01
+   },
+   {
+    "elasticity": -0.13134481843325135,
+    "move": 2.2130573014145227e-06,
+    "step": 0.005
+   }
+  ]
+ },
+ "switches": {
+  "BVEL": "1",
+  "NUFD": "1"
+ },
+ "trend": {
+  "r_d": 0.005257246954918582,
+  "r_s": 0.005161827603106239,
+  "reference": 0.005307389149032726
+ },
+ "verdicts": {
+  "Ⓑ⓵ level": "REFUTED -- 2.65 per cent high, but a pure offset",
+  "Ⓑ⓶ elasticities": "HELD -- all three inside 2 per cent",
+  "Ⓑ⓷ rises with the sum": "HELD",
+  "Ⓑ⓸ shallower than r_s": "REFUTED -- it is steeper, and closer to the reference"
+ }
+}
