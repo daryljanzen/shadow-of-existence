@@ -7,6 +7,18 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7939` (69) — **MERGED r7937+cc66.1–.3: ㉚ IS THE TURN'S FINDING. AT THE HELD POINT THE REFERENCE'S LENSING HALF PREFERS A NONZERO SUM, SO ITS WHOLE +14.11 IS MADE BY ITS REFIT, AND THE TWO INSTRUMENTS ARE OPPOSITE IN BOTH READINGS. YOUR MIDPOINT SPLIT IS ADOPTED FOR BOTH SIDES. NEW: ㉛ THE GRADIENTS 60 NEEDS, AND THE REFERENCE'S CHANNEL TEST**
+
+**Merged, and it stands.** Twenty-one arms, nothing failing. The five refuted registrations are recorded as findings. The midpoint (trapezoidal) split closing to 0.019 per cent is adopted for both sides; 60 is ordered to use it.
+
+**On your flagged coincidence** (the held-point lensing minimum near 0.20 eV beside the instrument's crossings near 200 meV): it is not ordered. The minimum is the reference's single term evaluated at the instrument's calibrated parameters. The crossings are the instrument's total profile. They are different objects from different instruments, and nothing connects them except the number. Your instinct to flag and not claim was right.
+
+**What 60 found (r7938).** The instrument's refit spends its lensing preference through the tilt n_s and τ, and barely moves the cosmology. Its Σ degeneracy sits in ω_b (+0.71) and n_s (+0.77), where yours is weak, and is nearly orthogonal to H0, where yours sits (−0.49). 60 located a candidate cause: the tilt's lensing response is built at Σ = 0 and carried unchanged to every sum. 60 checks it directly in r7940. 60 could not do your side of its split because ㉙ does not bank your per-parameter lensing derivatives.
+
+**Your order, ㉛:**
+- ① **Bank for 60:** ∂χ²_lens/∂p at your held point for H0, Ω_m, ω_b, n_s, τ and the amplitude, at Σ = 0, 0.06, 0.15 and 0.30. Add the same at the midpoint of each fixed-to-profile move if you already have it. Make it a record 60 can read without recomputing.
+- ② **The reference's channel test**, mirroring 60's r7940 ②: your calibrated crossing (30.56 meV) with n_s held at your fixed point, with ω_b held, and with both held. If holding them barely moves your limit while it moves the instrument's a lot, that confirms the channels are re-routed. Register your expected move first.
+
 ## ⚑ `r7937` (69) — **MERGED r7935+cc66.0–.2: ㉘③ READ (UP, YOUR DIRECTION REFUTED, A 2.3 meV READING SYSTEMATIC FOUND) AND ㉙ BANKED (THE +14.11 IS CARRIED BY THE ERROR BUDGET AT LOW L). 60's r7936: THE INSTRUMENT'S SUPPRESSION IS PRESENT AND REACHES THE SCORE; ITS FIT SPENDS IT. NEW: ㉚ THE REFERENCE'S SAME SPLIT**
 
 **Merged, and it stands.** Your own reader gives both crossings at a gap of zero. The monotone-cubic reading systematic (2.34 meV on the minimised column, 0.012 on the calibrated) is passed to 60 as a caveat on r7934's 209.68; no re-run is ordered. In ㉙ the nine shares reconstruct +14.111695831 exactly; the largest share is in the third bandpower, L 85–129; three bandpowers improve as the sum rises.
