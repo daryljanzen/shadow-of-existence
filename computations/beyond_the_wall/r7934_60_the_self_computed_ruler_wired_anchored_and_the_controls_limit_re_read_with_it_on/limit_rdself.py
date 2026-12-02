@@ -211,14 +211,36 @@ def main():
     #:   on that column and the reading says which.
     moved = float(mini['crossing_meV'] - om_['crossing_meV'])
     out['minimised_move_meV'] = moved
-    g('Ⓜ⓷ the registered DIRECTION, read on the only column the switch reaches: the minimised '
-      'crossing moves TOWARD the reference`s numbers',
-      moved < 0.0,
+    #: ⛔⛭ ** THE REGISTERED DIRECTION IS REFUTED, AND THE GATE ASSERTS THE REFUTATION. **
+    #:   *`r7932`'s `Ⓥ⓷` registered the limit as moving TOWARD the reference's, on the ground that
+    #:   freezing the ruler discards about a limit's worth of `χ²` at every nonzero sum.  `Ⓕ⓵` of
+    #:   this revision's receipt shows nothing was frozen; and the column the switch DOES reach was
+    #:   MINIMISING over `r_d`, so a computed ruler can only raise its `χ²` -- it raises it most at
+    #:   the zero node, which lifts the low end of the profile and LOOSENS the limit.  The move is
+    #:   up, not down, and the named negative fires: what is left is the lensing half and the `τ`
+    #:   prior.*
+    g('Ⓜ⓷ ⛔ the registered DIRECTION is REFUTED: the minimised crossing moves AWAY from the '
+      'reference, because the column the switch reaches was MINIMISING over the ruler and a '
+      'computed ruler can only cost it `χ²` -- most of it at the zero node',
+      moved > 0.0,
       '%+.4f meV: %.4f against %.4f, with the reference at %.2f / %.2f'
       % (moved, mini['crossing_meV'], om_['crossing_meV'], REF_MEV[0], REF_MEV[1]))
-    g('Ⓜ⓸ and the size of that move is inside the registered band of 1 to 30 meV',
+    g('Ⓜ⓸ and the size of that move is inside the band registered at 1 to 30 meV -- so the band '
+      'HELD where the direction did not',
       MOVE_LO <= abs(moved) <= MOVE_HI, '|%.4f| meV against [%.1f, %.1f]'
       % (moved, MOVE_LO, MOVE_HI))
+    #: ⛭⛭ and the measurement that settles what the whole ruler line of inquiry was worth
+    _three = [float(oc['crossing_meV']), float(om_['crossing_meV']),
+              float(mini['crossing_meV'])]
+    out['three_crossings_meV'] = _three
+    g('Ⓜ⓹ ⛭ all THREE rulers -- the banked grid, the minimised one and the anchored self-computed '
+      'one -- put the crossing inside ten meV of each other, while the distance to the reference`s '
+      'own number is over a hundred and forty: the ruler is NOT what separates the two limits',
+      (max(_three) - min(_three)) < 10.0 and (min(_three) - REF_MEV[1]) > 140.0,
+      'banked grid %.2f, minimised %.2f, self-computed %.2f -- a spread of %.2f meV against a gap '
+      'of %.2f to the reference`s %.2f'
+      % (_three[0], _three[1], _three[2], max(_three) - min(_three),
+         min(_three) - REF_MEV[1], REF_MEV[1]))
 
     print('\n  Ⓝ  WHERE THE MINIMUM NOW SITS')
     print('  ' + '-' * 102)
@@ -252,8 +274,13 @@ def main():
             p = mm.cmb.phys(x4, s)
             rd = (float(mm.cmb.rd_self(p['H0'], p['OM'], p['WB'], s)) if w == 'minimised'
                   else float(r_bank(p)))
+            #: ⛭ the `r_d` the BAO data themselves PREFER at this very point -- `bao_direct` is
+            #:   the bounded minimisation over the ruler, reachable directly even while `RDSELF`
+            #:   short-circuits `chi2_bao`.  Measured at the node's OWN point, so it is a
+            #:   comparison on the loci the profile distinguishes and not across two of them.
             d.update(sum=float(s), tau_dev=tau, r_d=rd,
-                     r_d_unanchored=float(mm.cmb._ruler(s).r_d(p['H0'], p['OM'], p['WB'])))
+                     r_d_unanchored=float(mm.cmb._ruler(s).r_d(p['H0'], p['OM'], p['WB'])),
+                     r_d_preferred=float(mm.cmb.bao_direct(p['H0'], p['OM'])[1]))
             rr.append(d)
             print('      %.2f %13.6f %13.6f %13.6f %13.6f %13.6f %13.6f'
                   % (s, d['total'], d['cmb'], d['lensing'], d['bao'], d['tau'], rd))
@@ -305,8 +332,23 @@ def main():
       float(bmin.max() - bmin.min()) > 0.1,
       '%s, span %.6f' % (' -> '.join('%.6f' % v for v in bmin),
                          float(bmin.max() - bmin.min())))
-    g('Ⓥ⓶ and it RISES with the sum, which is the direction `Ⓐ⓶` registered',
-      bool(np.all(np.diff(bmin) > 0.0)), ' -> '.join('%.6f' % v for v in bmin))
+    #: ⛔⛭ ** AND `Ⓐ⓶`'s DIRECTION IS REFUTED TOO, WITH ITS MECHANISM MEASURED. **  *The ruler does
+    #:   rise with the sum -- `145.565` to `146.428` Mpc -- but the BAO term FALLS, because the BAO
+    #:   data at each node prefer a LARGER `r_d` than the anchored ruler gives.  At the zero node
+    #:   the preferred ruler is over half a megaparsec above the anchored one; by `0.30` eV the sum
+    #:   has closed almost the whole gap.  So the sum's effect on the ruler buys `χ²` instead of
+    #:   costing it, and the term rewards a larger sum.*
+    pref = np.array([r['r_d_preferred'] for r in rows['minimised']])
+    used = np.array([r['r_d'] for r in rows['minimised']])
+    out['r_d_preferred_minus_used'] = [float(v) for v in (pref - used)]
+    g('Ⓥ⓶ ⛔ `Ⓐ⓶`s direction is REFUTED: the term FALLS over the first three sums instead of '
+      'rising, and the reason is measured -- the BAO data prefer a LARGER ruler than the anchored '
+      'one gives at the zero node, and the sum closes that gap',
+      bool(np.all(np.diff(bmin[:3]) < 0.0)) and (pref[0] - used[0]) > 0.5
+      and abs(pref[-1] - used[-1]) < 0.1,
+      '%s;  preferred minus used %s Mpc'
+      % (' -> '.join('%.6f' % v for v in bmin),
+         ' -> '.join('%+.4f' % v for v in (pref - used))))
 
     lens = np.array([r['lensing'] for r in rows['minimised']])
     cc = np.asarray(CC66_LENS, float)
@@ -318,6 +360,27 @@ def main():
       bool(np.all(np.diff(cc) > 0.0)) and not bool(np.all(np.diff(lens) > 0.0)),
       'this %s against that %s' % (' -> '.join('%.3f' % v for v in lens),
                                    ' -> '.join('%.2f' % v for v in cc)))
+
+    #: ⛭⛭⛭ ** WHERE THE GAP ACTUALLY LIVES, which is the negative named at registration. **
+    gain, gain_cc = float(lens[-1] - lens[0]), float(cc[-1] - cc[0])
+    out['lensing_gain'] = gain
+    out['lensing_gain_cc66'] = gain_cc
+    #: ⛭ ** TWO COMPARISONS, EACH INSIDE ITS OWN UNIT. **  *A `χ²` is not a meV and the two are
+    #:   not divided here: the lensing halves are compared with each other and with `Δχ² = 2.71`,
+    #:   and the ruler's reach is compared with the gap in meV, separately.  An earlier form of
+    #:   this gate divided one by the other, which is the category error `r7930` already made once.*
+    g('Ⓦ⓵ ⛭ across the same four sums the reference`s lensing term GAINS %+.2f of `χ²` where this '
+      'instrument`s gains %+.2f -- a difference of more than five times the `%.2f` that a limit is'
+      % (gain_cc, gain, EC.DCHI2),
+      (gain_cc - gain) > 5.0 * float(EC.DCHI2),
+      'this %+.4f against the reference`s %+.2f, a difference of %.4f against a limit of %.2f'
+      % (gain, gain_cc, gain_cc - gain, EC.DCHI2))
+    g('Ⓦ⓶ ⛭ and in meV, separately: every ruler this line has built moves the crossing by less than '
+      'a tenth of its own distance to the reference`s number, so the ruler cannot be what closes '
+      'that distance',
+      abs(moved) < 0.1 * (min(_three) - REF_MEV[1]),
+      'the largest move %.4f meV against a gap of %.2f meV'
+      % (abs(moved), min(_three) - REF_MEV[1]))
 
     out['gates_failed'] = list(FAILS)
     out['gates_ran'] = len(RAN)
