@@ -16,6 +16,8 @@
 \newcommand{\fh}{\mathfrak{h}}
 \newcommand{\fm}{\mathfrak{m}}
 \newcommand{\dS}{\mathrm{dS}}
+% Receipt markers trace each statement to its check in the companion repository; they print nothing.
+\newcommand{\rcpt}[1]{\relax}
 
 \begin{document}
 \fancyhead[R]{D Janzen\ }
@@ -33,11 +35,148 @@
 \keywords{hypersurface-deformation algebra, Lie algebroid, de Sitter space, structure functions, isotropy stratification, Killing tensors, Ernst potential}
 
 \begin{abstract}
-The hypersurface-deformation algebra of general relativity has structure functions: the normal--normal bracket closes with the inverse spatial metric as coefficient, so the algebra is a Lie algebroid rather than a Lie algebra. That algebroid has been constructed over bases built from the gravitational field's own data. We study it over a base of a different kind: the four-dimensional hypersurfaces, or \emph{cuts}, of five-dimensional de~Sitter space, on which the finite isometry algebra $\so(5,1)$ acts. Decomposing a Killing field along any cut into its normal and tangential parts is a morphism from the action of $\so(5,1)$ on parametrised cuts onto that cut's hypersurface-deformation bracket, with the cut's inverse induced metric as the structure function and the sign of its spacelike normal; restricted to the Killing deformations the brackets close with constant structure constants on every cut. At the totally geodesic cut the coset metric of $SO(5,1)/SO(4,1)$ is the structure function read on the coset lapses together with one radial direction, so its Lorentzian signature is the cut's own. The isotropy of a cut stratifies the base. Its symmetric pairs have isotropy dimension $6$, $7$ or $10$; the cuts generating four-geometries occupy $6$ and $10$, de~Sitter and Nariai, and $7$ is excluded because neither pair of that dimension embeds in $\so(4,1)$. Off those two strata the coset bracket leaks into the normal directions, which is the base-dependence of the structure function. The strata are realised by cuts. The Nariai product is itself a cut, with its isotropy and its metric. Schwarzschild--de~Sitter, Kerr--de~Sitter and the axisymmetric Bianchi~I solution have cuts with exactly their isotropy, each carrying the solution's Killing data and not its metric: by the Lorentzian form of Fialkow's classification, no solution whose Weyl invariants vary is the induced metric of a hypersurface of any de~Sitter space. The generic Bianchi~I solution and van~Stockum's have no such cut. Where the Killing data leave the cut free, on the strata with two Killing vectors, Carter's Killing tensor fixes it on Kerr--de~Sitter; on Zipoy--Voorhees and Tomimatsu--Sato, which have no Killing tensor, Carter's complex radius read from the Ernst potential fixes it, and only that reading continues to $\Lambda\neq0$.
+The hypersurface-deformation algebra of general relativity has structure functions: the normal--normal bracket closes with the inverse spatial metric as coefficient, so the algebra is a Lie algebroid rather than a Lie algebra. That algebroid has been constructed over bases built from the gravitational field's own data. We study it over a base of a different kind: the four-dimensional hypersurfaces, or \emph{cuts}, of five-dimensional de~Sitter space, on which the finite isometry algebra $\so(5,1)$ acts. Decomposing a Killing field along any cut into its normal and tangential parts is a morphism from the action of $\so(5,1)$ on parametrised cuts onto that cut's hypersurface-deformation bracket, with the cut's inverse induced metric as the structure function and the sign of its spacelike normal; restricted to the Killing deformations the brackets close with constant structure constants on every cut. At the totally geodesic cut the coset metric of $SO(5,1)/SO(4,1)$ is the structure function read on the coset lapses together with one radial direction, so its Lorentzian signature is the cut's own. The isotropy of a cut stratifies the base. Its symmetric pairs have isotropy dimension $6$, $7$ or $10$; the totally geodesic cut and the Nariai product hold $10$ and $6$, and $7$ is held by product cuts with a one-dimensional factor, which carry no solution of the field equations. Off those two strata the coset bracket leaks into the normal directions, which is the base-dependence of the structure function. The strata are realised by cuts. Nariai, Schwarzschild--de~Sitter, Kerr--de~Sitter and the axisymmetric Bianchi~I solution have cuts with exactly their isotropy, each carrying the solution's Killing data and not its metric: the Nariai metric is a cut only of a de~Sitter space of another radius, and by the Lorentzian form of Fialkow's classification no solution whose Weyl invariants vary is the induced metric of a hypersurface of any de~Sitter space. The generic Bianchi~I solution and van~Stockum's have no such cut. Where the Killing data leave the cut free, on the strata with two Killing vectors, Carter's Killing tensor fixes it on Kerr--de~Sitter; on Zipoy--Voorhees and Tomimatsu--Sato, which have no Killing tensor, Carter's complex radius read from the Ernst potential fixes it, and only that reading continues to $\Lambda\neq0$.
 \end{abstract}
 
+\section{Introduction}\label{sec:intro}
+
+In the canonical formulation of general relativity the deformations of a spacelike hypersurface, smeared with a lapse $N$ and a shift $N^{a}$, generate the brackets~\cite{Dirac1964,ADM1962,Teitelboim1973}
+\begin{align}
+\{\mathcal{H}_{a}[N^{a}],\mathcal{H}_{b}[M^{b}]\}&=\mathcal{H}_{a}\bigl[[N,M]^{a}\bigr],\label{eq:HDA1}\\
+\{\mathcal{H}_{a}[N^{a}],\mathcal{H}_{\perp}[M]\}&=\mathcal{H}_{\perp}\bigl[N^{a}\partial_{a}M\bigr],\label{eq:HDA2}\\
+\{\mathcal{H}_{\perp}[N],\mathcal{H}_{\perp}[M]\}&=\mathcal{H}_{a}\bigl[h^{ab}(N\partial_{b}M-M\partial_{b}N)\bigr],\label{eq:HDA3}
+\end{align}
+with $\mathcal{H}_{\perp}$ the normal (Hamiltonian) constraint, $\mathcal{H}_{a}$ the tangential (momentum) constraint and $h^{ab}$ the inverse metric of the hypersurface. Teitelboim read these brackets as the condition that the hypersurface be embeddable in a spacetime~\cite{Teitelboim1973}, and Hojman, Kucha\v{r} and Teitelboim showed that asking for a representation of them on the canonical data $(h_{ij},\pi^{ij})$ alone recovers the Einstein Hamiltonian~\cite{HKT1976}. The coefficient $h^{ab}$ in~\eqref{eq:HDA3} is a field, not a constant, so the brackets close with structure functions and the algebra is not a Lie algebra; it is a Lie algebroid~\cite{Mackenzie2005}. That the structure functions are fields is what makes the generator of normal deformations a constraint rather than a Hamiltonian, and it is the usual starting point of the problem of time~\cite{Kuchar1992,Isham1993,BojowaldHDA}.
+
+The algebroid has been constructed over several bases. Blohmann, Fernandes and Weinstein showed that the brackets are those of the Lie algebroid of a groupoid of diffeomorphisms between spacelike hypersurfaces, over a base of paths in the space of spatial metrics~\cite{BFW2013}. Bojowald, Brahma, B\"uy\"uk\c{c}am and D'Ambrosio formulated the hypersurface-deformation algebroid over the space of spatial embeddings and over the gravitational phase space~\cite{BBBD2016}. Blohmann, Schiavina and Weinstein built a Lie--Rinehart algebra over an infinitesimal extension of the space of initial data~\cite{BSW2022}; Blohmann and Weinstein's hamiltonian Lie algebroids relate such structures to the constraint surface~\cite{BW2018}; and the general case has been cast as an $L_{\infty}$-algebroid~\cite{BDS2024}. In each the base is built from the gravitational field's own data, and nothing finite-dimensional acts on it.
+
+This paper studies the algebroid over a base on which a finite algebra acts. The ambient space is five-dimensional de~Sitter space $\dS_{5}$, the base is its space of timelike hypersurfaces, which we call \emph{cuts}, and the acting algebra is the isometry algebra $\so(5,1)$. Each cut is a four-dimensional Lorentzian manifold, and the same brackets~\eqref{eq:HDA1}--\eqref{eq:HDA3} describe its deformations inside $\dS_{5}$, with $h^{ab}$ now the inverse of the cut's induced metric and the normal spacelike. The results are of three kinds.
+
+\emph{The algebra.} Splitting a Killing field of $\dS_{5}$ along a cut into its normal and tangential parts carries the Lie bracket of $\so(5,1)$ onto the deformation bracket of that cut, for every cut, with the cut's inverse induced metric as structure function (Theorem~\ref{thm:morphism}). It is a morphism of Lie algebroids from the action algebroid of $\so(5,1)$ on parametrised cuts to the hypersurface-deformation algebroid over the same space, the Killing-data case of the algebroid over embeddings~\cite{BBBD2016}; restricted to the Killing deformations the brackets close with the constant structure constants of $\so(5,1)$ on every cut. At the totally geodesic cut the splitting $\so(5,1)=\so(4,1)\oplus\fm$ is a symmetric-space grading~\cite{Helgason1978}, and the coset metric of $SO(5,1)/SO(4,1)$ is the structure function read on the coset lapses together with one radial direction (Proposition~\ref{prop:coset}), so its Lorentzian signature is the cut's own. As a statement about algebras the grading is Teitelboim's observation that on a maximally symmetric background the deformation algebra reduces to the isometry algebra~\cite{Teitelboim1973}, applied one dimension up.
+
+\emph{The base.} The stabiliser of a cut in $\so(5,1)$ stratifies the space of cuts. The symmetric pairs of $\so(5,1)$ have isotropy dimension $6$, $7$ or $10$. Ten is the totally geodesic cut and six the Nariai product; seven is held by products with a one-dimensional factor, which carry no solution of the field equations. Off the two symmetric strata no invariant complement of the stabiliser brackets into it, and that is the base-dependence of the structure function. The action is not transitive on cuts with the same stabiliser: the mass of a Schwarzschild--de~Sitter cut is a modulus transverse to the orbits.
+
+\emph{The strata realised.} A four-dimensional solution of $R_{ab}=\Lambda g_{ab}$ with a given Killing algebra need not be the induced metric of any cut, and generically is not: by the Lorentzian form of Fialkow's classification of Einstein hypersurfaces~\cite{Fialkow1938}, no solution whose Weyl invariants vary is the metric of a cut of any de~Sitter space, the de~Sitter counterpart of Kasner's theorem for flat five-space~\cite{Kasner1921}. What a cut can carry is the solution's Killing data. Nariai, Schwarzschild--de~Sitter, Kerr--de~Sitter and the axisymmetric Bianchi~I solution have cuts with exactly their isotropy that do so, the Nariai metric being a cut only of a de~Sitter space of another radius; the generic Bianchi~I solution and van~Stockum's have no cut with their isotropy. Where the Killing data leave the cut free, on the strata with two Killing vectors, a further datum is needed. Carter's Killing tensor~\cite{Carter1968} supplies it on Kerr--de~Sitter. On Zipoy--Voorhees~\cite{Zipoy1966,Voorhees1970} and Tomimatsu--Sato~\cite{TomimatsuSato1972}, which have no Killing tensor, Carter's complex radius read from the Ernst potential~\cite{Ernst1968} supplies it, and that reading, unlike the one through Weyl's canonical coordinates~\cite{Weyl1917}, continues to $\Lambda\neq0$.
+
+Everything here concerns the finite reduction: $\so(5,1)$ is fifteen-dimensional and the full deformation algebra is not, and nothing below is a statement about its infinite-dimensional representation theory. Section~\ref{sec:setting} fixes the setting, Section~\ref{sec:morphism} proves the morphism and the coset identity, Section~\ref{sec:strata} describes the stratification, Section~\ref{sec:realised} realises the strata by cuts, Section~\ref{sec:twokilling} fixes the cut on the two-Killing strata, Section~\ref{sec:skeleton} records the discrete symmetry of the Schwarzschild--de~Sitter horizon cubic, and Section~\ref{sec:scope} states the scope.
+
+\section{Setting}\label{sec:setting}
+
+Let $\mathbb{R}^{5,1}$ carry $\eta=\mathrm{diag}(-1,1,1,1,1,1)$ and let
+\begin{equation}
+\dS_{5}=\{X\in\mathbb{R}^{5,1}:\eta(X,X)=\alpha^{2}\},
+\end{equation}
+of radius $\alpha$ and cosmological constant $6/\alpha^{2}$. Its isometry algebra is $\so(5,1)$, spanned by the generators $M_{AB}=-M_{BA}$, $A,B=0,\dots,5$, whose Killing fields are $\xi_{AB}=X_{A}\partial_{B}-X_{B}\partial_{A}$. A \emph{cut} is a timelike hypersurface $\Sigma\subset\dS_{5}$: four-dimensional, with Lorentzian induced metric $h_{ab}$ and spacelike unit normal $n$, $\eta(n,n)=\epsilon=+1$, and extrinsic curvature $K_{ab}=\eta(\nabla_{a}n,e_{b})$, where $e_{a}=\partial_{a}X$. A \emph{parametrised} cut is an embedding $X:U\to\dS_{5}$ of a four-manifold $U$ whose image is a cut; the space of parametrised cuts is an open subset of the embeddings, on which the diffeomorphisms of $U$ act, with quotient the space $\mathcal{C}$ of cuts.
+
+A Killing field $\xi$ restricted to a cut splits as
+\begin{equation}\label{eq:split}
+\xi=N\,n+N^{a}e_{a},\qquad N=\epsilon\,\eta(\xi,n),\qquad N^{a}=h^{ab}\eta(\xi,e_{b}).
+\end{equation}
+The \emph{stabiliser} of a cut is the subalgebra of $\so(5,1)$ whose Killing fields are tangent to it, $N=0$; it acts on the cut by isometries of $h_{ab}$.
+
+The \emph{totally geodesic cut} is $\Sigma_{0}=\{X_{5}=0\}\cap\dS_{5}$, a copy of $\dS_{4}$ with stabiliser $\fh=\so(4,1)$, spanned by the $M_{ab}$ with $a,b\le4$. The five generators $M_{a5}$ span a complement $\fm$, and
+\begin{equation}\label{eq:split-alg}
+\so(5,1)=\fh\oplus\fm .
+\end{equation}
+On $\Sigma_{0}$ the unit normal is $n=\partial_{5}$, the Killing fields of $\fm$ are normal, $\xi_{a5}=X_{a}\partial_{5}$, with lapses $N_{a}=X_{a}$, and those of $\fh$ are tangent. Every plane section $\{\eta(m,X)=c\}$ with $m$ spacelike is a cut isometric to $\dS_{4}$ of radius $\sqrt{\alpha^{2}-c^{2}}$, umbilic for $c\ne0$, so the totally geodesic cuts form one orbit and the umbilic plane sections a one-parameter family of orbits.
+
+\section{The morphism and the coset metric}\label{sec:morphism}
+
+The splitting~\eqref{eq:split} of a Killing field depends on the cut, and the question is how the bracket of two Killing fields splits. Only the Killing equation is needed, so we state the result for any pseudo-Riemannian ambient space.
+
+\begin{lemma}\label{lem:split}
+Let $\Sigma$ be a non-null hypersurface of a pseudo-Riemannian manifold, with unit normal $n$, $\epsilon=\eta(n,n)=\pm1$, induced metric $h_{ab}$ and extrinsic curvature $K_{ab}$, and let $\xi_{1},\xi_{2}$ be Killing fields with splittings $(N_{i},N_{i}^{a})$ as in~\eqref{eq:split}. Then on $\Sigma$ the splitting of $[\xi_{1},\xi_{2}]$ is
+\begin{align}
+N_{[\xi_{1},\xi_{2}]}&=N_{1}^{a}\partial_{a}N_{2}-N_{2}^{a}\partial_{a}N_{1},\label{eq:lemN}\\
+N^{a}_{[\xi_{1},\xi_{2}]}&=[N_{1},N_{2}]^{a}-\epsilon\,h^{ab}\bigl(N_{1}\partial_{b}N_{2}-N_{2}\partial_{b}N_{1}\bigr).\label{eq:lemNa}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+Write $\nabla$ for the ambient Levi-Civita connection, so $[\xi_{1},\xi_{2}]=\nabla_{\xi_{1}}\xi_{2}-\nabla_{\xi_{2}}\xi_{1}$, and $\nabla_{\xi_{1}}\xi_{2}=N_{1}\nabla_{n}\xi_{2}+N_{1}^{a}\nabla_{a}\xi_{2}$. The only derivative off $\Sigma$ is $\nabla_{n}\xi_{2}$, and the Killing equation $\eta(Y,\nabla_{Z}\xi)=-\eta(Z,\nabla_{Y}\xi)$ fixes it from data on $\Sigma$:
+\[
+\eta(n,\nabla_{n}\xi)=0,\qquad
+\eta(e_{a},\nabla_{n}\xi)=-\eta(n,\nabla_{a}\xi)=-\partial_{a}\eta(n,\xi)+\eta(\nabla_{a}n,\xi)=-\epsilon\,\partial_{a}N+K_{ab}N^{b}.
+\]
+The normal component of $\nabla_{\xi_{1}}\xi_{2}$ is therefore $N_{1}^{a}\eta(n,\nabla_{a}\xi_{2})=N_{1}^{a}(\epsilon\,\partial_{a}N_{2}-K_{ab}N_{2}^{b})$; antisymmetrising removes the term in $K_{ab}$, which is symmetric, and multiplying by $\epsilon$ gives~\eqref{eq:lemN}. The tangential component, with the index lowered, is
+\[
+\eta(e_{c},\nabla_{\xi_{1}}\xi_{2})=N_{1}\bigl(-\epsilon\,\partial_{c}N_{2}+K_{cb}N_{2}^{b}\bigr)+N_{1}^{a}\bigl(N_{2}K_{ac}+h_{cb}D_{a}N_{2}^{b}\bigr),
+\]
+with $D$ the Levi-Civita connection of $h_{ab}$. On antisymmetrising, $N_{1}K_{cb}N_{2}^{b}$ cancels against $-N_{1}^{a}N_{2}K_{ac}$ with the labels exchanged, and likewise for the other pair, leaving $-\epsilon(N_{1}\partial_{c}N_{2}-N_{2}\partial_{c}N_{1})+h_{cb}[N_{1},N_{2}]^{b}$, which is~\eqref{eq:lemNa}.
+\end{proof}
+
+Equations~\eqref{eq:lemN}--\eqref{eq:lemNa} are the hypersurface-deformation brackets~\eqref{eq:HDA1}--\eqref{eq:HDA3} written on lapse and shift: the shift--shift bracket is the Lie bracket, the shift moves the lapse by its derivative, and two lapses bracket into a shift through the inverse metric, with the sign $-\epsilon$. In a Lorentzian spacetime with a spacelike hypersurface $\epsilon=-1$ and the coefficient is $+h^{ab}$, as in~\eqref{eq:HDA3}; for a cut of $\dS_{5}$ the normal is spacelike, $\epsilon=+1$, and the coefficient is $-h^{ab}$, the sign the canonical literature attaches to Euclidean signature, multiplying a structure function $h^{ab}$ that is Lorentzian. On $\dS_{5}$ the identities hold for all $105$ pairs of the fifteen generators $\xi_{AB}$ on the totally geodesic cut, on an umbilic plane section and on a generic curved cut\rcpt{P12_the_killing_data_of_every_cut_carry_the_bracket_onto_the_hypersurface_deformation_bracket}.
+
+\begin{theorem}\label{thm:morphism}
+Let $E$ be the space of parametrised cuts of $\dS_{5}$. The map $\Phi$ that sends $\xi\in\so(5,1)$ at the embedding $X$ to its splitting $(N,N^{a})$ along $X$ is a morphism of Lie algebroids over $E$, from the action algebroid $\so(5,1)\ltimes E$ to the hypersurface-deformation algebroid of~\cite{BBBD2016}, with structure function $-\epsilon h^{ab}=-h^{ab}$, the inverse induced metric of each cut. Restricted to Killing deformations, the brackets close with the structure constants of $\so(5,1)$ on every cut.
+\end{theorem}
+
+\begin{proof}
+The anchor of the action algebroid sends $\xi$ to the deformation $\delta X=\xi\circ X$, and the anchor of the deformation algebroid sends $(N,N^{a})$ to $\delta X=Nn+N^{a}e_{a}$; by~\eqref{eq:split} the map $\Phi$ intertwines them. The anchor of the deformation algebroid is injective, since $n$ and the $e_{a}$ are linearly independent, so its bracket is determined by the bracket of the vector fields its sections induce on $E$. The anchor of the action algebroid carries its bracket to that same bracket of vector fields. Hence $\Phi$ preserves brackets: the anchor of $\Phi[\sigma_{1},\sigma_{2}]$ and of $[\Phi\sigma_{1},\Phi\sigma_{2}]$ are the same vector field, and the anchor is injective. Lemma~\ref{lem:split} computes the bracket on the image explicitly and identifies its structure function as $-\epsilon h^{ab}$. The image of the constant sections is closed under the bracket, with the structure constants of $\so(5,1)$.
+\end{proof}
+
+Theorem~\ref{thm:morphism} lives over parametrised cuts, and this is forced. On the space $\mathcal{C}$ of unparametrised cuts the stabiliser of a cut has zero anchor, since its flow does not move the cut, while the anchor of a hypersurface-deformation algebroid is injective; a morphism into one would therefore send every stabiliser to zero. Over parametrised cuts the stabiliser acts by tangential deformations, $N=0$, $N^{a}\neq0$, reparametrising the cut. At the totally geodesic cut this is the grading~\eqref{eq:split-alg}: $\fh$ acts tangentially and $\fm$ normally.
+
+\begin{proposition}\label{prop:grading}
+At the totally geodesic cut, $[\fh,\fh]\subset\fh$, $[\fh,\fm]\subset\fm$ and $[\fm,\fm]\subset\fh$, and $\fm$ is not a subalgebra: $[M_{05},M_{15}]=-M_{01}$ with the convention $(M_{AB})^{C}{}_{D}=\delta^{C}_{A}\eta_{BD}-\delta^{C}_{B}\eta_{AD}$. Under $\fm\leftrightarrow\mathcal{H}_{\perp}$ and $\fh\leftrightarrow\mathcal{H}_{a}$ the three inclusions are the three brackets~\eqref{eq:HDA1}--\eqref{eq:HDA3}.
+\end{proposition}
+
+\begin{proof}
+The involution $\theta=\mathrm{Ad}\,\mathrm{diag}(1,1,1,1,1,-1)$ fixes $\fh$ and negates $\fm$, so $(\so(5,1),\fh)$ is a symmetric pair and the three inclusions follow. The bracket of two normal deformations, by~\eqref{eq:lemN} with $N_{i}^{a}=0$, has zero lapse, which is the third inclusion read on $\Sigma_{0}$; the other two are~\eqref{eq:lemN}--\eqref{eq:lemNa} with one or both lapses zero.
+\end{proof}
+
+The inclusions, the direct sum and the dimensions $15=10+5$ are also checked in Lean on the matrices above\rcpt{P12_bracket_closure}. The same shape holds one level down: on $\dS_{4}$ the deformations of the round slice generated by Killing data close on $\so(4,1)$, graded over the slice's $\so(4)$ by the four boosts normal to it, again a symmetric pair\rcpt{P12_the_level_below_is_a_symmetric_pair_with_a_definite_coset_metric}.
+
+Since the orbit $\mathcal{O}\subset\mathcal{C}$ of $\Sigma_{0}$ is homogeneous, $\mathcal{O}\cong SO(5,1)/SO(4,1)$, the action algebroid restricted to it is the Atiyah algebroid of the principal bundle $SO(5,1)\to\mathcal{O}$, and the sequence
+\begin{equation}\label{eq:atiyah}
+0\longrightarrow\fh\longrightarrow\so(5,1)\times\mathcal{O}\xrightarrow{\ \text{anchor}\ }T\mathcal{O}\longrightarrow0
+\end{equation}
+is exact, with kernel the ten-dimensional adjoint bundle of the stabilisers and image the five-dimensional tangent space. A splitting of~\eqref{eq:atiyah} is a connection on the bundle~\cite{Mackenzie2005}, and the $\mathrm{Ad}(\fh)$-invariant complement $\fm$ is the canonical one. Off this orbit the stabiliser's dimension changes, the orbits have other dimensions, and $10+5$ is not the count; that is the stratification of Section~\ref{sec:strata}.
+
+\begin{proposition}\label{prop:coset}
+At the totally geodesic cut, with the lapses of the coset generators $M_{a5}$ normalised as $N_{a}=X_{a}$, $a=0,\dots,4$,
+\begin{equation}\label{eq:coset}
+\eta_{ab}=h^{cd}\,\partial_{c}N_{a}\,\partial_{d}N_{b}+\frac{N_{a}N_{b}}{\alpha^{2}} .
+\end{equation}
+The coset metric of $SO(5,1)/SO(4,1)$, $\mathrm{diag}(-1,1,1,1,1)$ on $\fm$, is the structure function read on the coset lapses, of rank four and signature $(1,3)$, together with one positive radial direction.
+\end{proposition}
+
+\begin{proof}
+On $\Sigma_{0}$ the functions $X_{a}$ are the embedding coordinates of $\dS_{4}\subset\mathbb{R}^{4,1}$, so $h^{cd}\partial_{c}X_{a}\partial_{d}X_{b}$ is the projection of $\eta_{ab}$ tangent to $\dS_{4}$, and $X_{a}X_{b}/\alpha^{2}$ is the projection onto the unit radial vector $X/\alpha$, which is spacelike. The two projections sum to $\eta_{ab}$.
+\end{proof}
+
+The identity is checked at sampled points together with its analogue one level down, where the lapses $N_{i}=X_{i}$ of the four boosts normal to the round slice of $\dS_{4}$ give $\delta_{ij}=h^{cd}\partial_{c}N_{i}\partial_{d}N_{j}+N_{i}N_{j}/\alpha^{2}$, a definite coset metric because the slice is Riemannian\rcpt{P12_the_level_below_is_a_symmetric_pair_with_a_definite_coset_metric}. So the indefinite sign of the coset metric at the level of the cuts is the cut's own Lorentzian signature, supplied by the ambient geometry. It is a different object from the two signs the canonical literature names. One is the sign the normal--normal bracket carries, which records whether the normal is timelike or spacelike and is the $-\epsilon$ of Lemma~\ref{lem:split}~\cite{Teitelboim1973}. The deformed brackets of loop quantum gravity act on it: there the normal--normal coefficient is multiplied by a phase-space function, and where that function changes sign the effective signature changes~\cite{BBBD2016,BojowaldBrahma2020}. The other is the indefiniteness of the DeWitt supermetric on the space of three-metrics, whose single negative direction is the local scale $\sqrt{h}$~\cite{DeWitt1967,Kiefer2020}. The coset metric's sign is fixed by the ambient space and deforms no bracket, so the comparison with the first is of signs and not of mechanisms, and nothing here identifies it with the second.
+
+\section{The isotropy stratification}\label{sec:strata}
+
+The stabiliser $\fh_{\Sigma}$ of a cut changes as the cut moves, and its conjugacy class stratifies $\mathcal{C}$. The orbit of $\Sigma$ under $SO(5,1)$ has dimension $15-\dim\fh_{\Sigma}$, so the most symmetric cut, $\Sigma_{0}$ with $\dim\fh=10$, has the smallest orbit, of dimension five. The strata that carry the Killing data of exact solutions of $R_{ab}=\Lambda g_{ab}$, constructed in Section~\ref{sec:realised}, have stabilisers of dimension
+\begin{equation}\label{eq:dims}
+10>6>4>3>2>0,
+\end{equation}
+realised by the totally geodesic cut ($\so(4,1)$, de~Sitter space), the Nariai product cut ($\so(2,1)\oplus\so(3)$), the Schwarzschild--de~Sitter cut ($\so(1,1)\oplus\so(3)$) and the cut of the axisymmetric Bianchi~I solution ($\mathbb{R}\oplus\mathfrak{e}(2)$, also of dimension four), the cuts with a three-dimensional abelian stabiliser, the Kerr--de~Sitter, Zipoy--Voorhees and Tomimatsu--Sato cuts ($\so(1,1)\oplus\so(2)$), and cuts with trivial stabiliser. The orbits have dimensions $5,9,11,12,13,15$\rcpt{K8_orbit_type_filtration}.
+
+\emph{Symmetric pairs.} A stratum on which the grading of Proposition~\ref{prop:grading} survives is one whose stabiliser $\fh_{\Sigma}$ is the fixed algebra of an involution of $\so(5,1)$. By Berger's classification~\cite{Berger1957} the symmetric subalgebras of $\so(5,1)$ are the block subalgebras $\so(V)\oplus\so(V^{\perp})$ for a non-degenerate subspace $V\subset\mathbb{R}^{5,1}$, the fixed algebras of conjugation by the reflection in $V$. With $\dim V=1,2,3$ they are $\so(5)$ and $\so(4,1)$ in dimension ten, $\so(1,1)\oplus\so(4)$ and $\so(3,1)\oplus\so(2)$ in dimension seven, and $\so(2,1)\oplus\so(3)$ in dimension six\rcpt{A1_the_triple_is_an_algebra_fact}. The admissible dimensions are therefore $\{6,7,10\}$. Of~\eqref{eq:dims} only $10$ and $6$ are among them, so the grading survives exactly at the totally geodesic cut and the Nariai product. Dimension seven is also held by cuts:
+\begin{equation}\label{eq:seven}
+-X_{0}^{2}+X_{1}^{2}=c\quad(\mathbb{R}\times S^{3}),\qquad X_{4}^{2}+X_{5}^{2}=c\quad(\dS_{3}\times S^{1}),
+\end{equation}
+with stabilisers $\so(1,1)\oplus\so(4)$ and $\so(3,1)\oplus\so(2)$. Each is a product of a one-dimensional factor with a three-space of constant nonzero curvature. Its Ricci tensor vanishes along the one-dimensional factor and is $2/a^{2}$ times the metric across the three-space of radius $a$, so neither cut's metric is Einstein, and a four-dimensional homogeneous Lorentzian metric of either algebra with compact or $\so(2,1)$ isotropy is such a product. No solution of $R_{ab}=\Lambda g_{ab}$ considered here has a seven-dimensional isometry algebra, so these cuts carry none\rcpt{P12_the_dimension_seven_pairs_are_product_cuts_whose_metrics_are_not_einstein}. The line is not drawn by membership in $\so(4,1)$, the isometry algebra of the solutions' common $\Lambda$-vacuum: neither seven-dimensional pair lies in $\so(4,1)$\rcpt{K8b_dim_seven_empty}, and neither does the Nariai algebra $\so(2,1)\oplus\so(3)$, since a compact $\so(3)$ in $\so(4,1)$ is conjugate into the maximal compact $\so(4)=\mathfrak{su}(2)\oplus\mathfrak{su}(2)$, either as one factor, whose centraliser in $\so(4,1)$ is the other factor and compact, or as the diagonal $\so(3)$, whose centraliser is one-dimensional, and neither centraliser contains $\so(2,1)$\rcpt{P12_the_dimension_seven_pairs_are_product_cuts_whose_metrics_are_not_einstein}.
+
+\emph{The leak.} On a stratum whose pair is not symmetric, no $\fh_{\Sigma}$-invariant complement $\fm_{\Sigma}$ satisfies $[\fm_{\Sigma},\fm_{\Sigma}]\subset\fh_{\Sigma}$, since such a complement would define the involution: either no invariant complement exists, or for every one the bracket of two complementary directions has a component back in the complement. At the totally geodesic cut the complement is spanned by normal deformations and the third inclusion of Proposition~\ref{prop:grading} is~\eqref{eq:lemN} with zero shifts. On the Schwarzschild--de~Sitter cut constructed in Section~\ref{sec:realised} no Killing field of $\dS_{5}$ is normal to the cut at all, against five at $\Sigma_{0}$, so no complement can be chosen among normal deformations, and the brackets of the deformations that move the cut acquire lapses through the cut's own $h^{ab}$ by~\eqref{eq:lemNa}. The structure function changes as the cut moves through the strata, and the leak is that change seen in the algebra.
+
+\emph{The action is not transitive.} Cuts with the same stabiliser need not lie in one orbit. The Schwarzschild--de~Sitter cuts $X_{5}^{2}=2M\alpha^{2}/r$ of Section~\ref{sec:realised}, with $r=|(X_{2},X_{3},X_{4})|$, all have stabiliser $\so(1,1)\oplus\so(3)$ acting on $\mathbb{R}^{1,1}\oplus\mathbb{R}^{3}$ and fixing $X_{5}$. An isometry carrying one such cut to another conjugates the stabilisers, so it lies in the normaliser of $\so(1,1)\oplus\so(3)$, which preserves the three invariant subspaces $\mathbb{R}^{1,1}$, $\mathbb{R}^{3}$ and $\mathbb{R}$, since the algebra acts on them by inequivalent representations. It therefore preserves $r$ and $X_{5}^{2}$, and with them $M$. The mass is a modulus transverse to the orbits, and the space of cuts is not a homogeneous space even stratum by stratum.
+
+\emph{First integrals.} Each stratum's stabiliser is the Killing algebra the cut carries, and its count against the four integrals in involution that a four-dimensional geodesic flow needs says where a further integral is required. The Nariai stabiliser supplies the norm, $L^{2}$ and $L_{z}$ of its $\so(3)$ and an energy from its $\so(2,1)$, with that factor's Casimir to spare; Schwarzschild--de~Sitter supplies the norm, $E$, $L^{2}$ and $L_{z}$, exactly enough; the stabiliser $\so(1,1)\oplus\so(2)$ of the two-Killing strata supplies the norm, $E$ and $L_{z}$ and is short by one. On Kerr--de~Sitter Carter's Killing tensor~\cite{Carter1968} supplies the fourth. On Zipoy--Voorhees at $\gamma=2$ there is no fourth integral polynomial in the momenta up to degree six~\cite{KruglikovMatveev2012}, nor a meromorphic one~\cite{MaciejewskiPrzybylskaStachowiak2013}, and on the Tomimatsu--Sato member examined in~\cite{Vollmer2016} no Killing tensor up to valence seven. The stratum where the count first falls short is the stratum where, in Section~\ref{sec:twokilling}, the Killing data stop fixing the cut.
+
+\section{The strata realised by cuts}\label{sec:realised}
+
+\section{The two-Killing strata}\label{sec:twokilling}
+
+\section{The discrete symmetry of the horizon cubic}\label{sec:skeleton}
+
+\section{Scope}\label{sec:scope}
+
 % ---------------------------------------------------------------------------------------------
-% DRAFT PLAN (source: corpus/algebroid_paper.tex, P12).  Assumed: dS_5 as the hyperboloid in R^{1,5};
+% PLAN FOR THE SECTIONS NOT YET WRITTEN (source: corpus/algebroid_paper.tex, P12).  Assumed: dS_5 as the hyperboloid in R^{1,5};
 % a cut is a four-dimensional hypersurface; the named exact solutions.  No Cosmological Relativity premise.
 %  1 Introduction: the three brackets; the algebroid literature (BFW2013, BBBD2016, BSW2022, BW2018,
 %    BDS2024); Teitelboim's reduction on maximally symmetric backgrounds; HKT and the Lovelock remark;
@@ -62,5 +201,67 @@ The hypersurface-deformation algebra of general relativity has structure functio
 %    component as the mass reflection; the holonomy enlargement cited to the companion standalone.
 %  8 Scope: the finite reduction; what is and is not claimed.
 % ---------------------------------------------------------------------------------------------
+
+\begin{thebibliography}{99}
+
+\bibitem{Dirac1964} P.~A.~M.~Dirac, \emph{Lectures on Quantum Mechanics} (Yeshiva University, 1964).
+
+\bibitem{ADM1962} R.~Arnowitt, S.~Deser, C.~W.~Misner, \emph{The dynamics of general relativity}, in \emph{Gravitation: An Introduction to Current Research} (Wiley, 1962).
+
+\bibitem{Teitelboim1973} C.~Teitelboim, \emph{How commutators of constraints reflect the spacetime structure}, Ann.\ Phys.\ \textbf{79} (1973) 542.
+
+\bibitem{HKT1976} S.~A.~Hojman, K.~Kucha\v{r} and C.~Teitelboim, \emph{Geometrodynamics regained}, Ann.\ Phys.\ \textbf{96} (1976) 88.
+
+\bibitem{Mackenzie2005} K.~C.~H.~Mackenzie, \emph{General Theory of Lie Groupoids and Lie Algebroids}, London Mathematical Society Lecture Note Series \textbf{213} (Cambridge University Press, 2005).
+
+\bibitem{Kuchar1992} K.~V.~Kucha\v{r}, \emph{Time and interpretations of quantum gravity}, in \emph{Proc.\ 4th Canadian Conf.\ on General Relativity} (1992).
+
+\bibitem{Isham1993} C.~J.~Isham, \emph{Canonical quantum gravity and the problem of time}, in \emph{Integrable Systems, Quantum Groups, and Quantum Field Theories} (1993).
+
+\bibitem{BojowaldHDA} M.~Bojowald, \emph{Canonical Gravity and Applications} (Cambridge University Press, 2011).
+
+\bibitem{BFW2013} C.~Blohmann, M.~C.~B.~Fernandes and A.~Weinstein, \emph{Groupoid symmetry and constraints in general relativity}, Commun.\ Contemp.\ Math.\ \textbf{15} (2013) 1250061, arXiv:1003.2857.
+
+\bibitem{BBBD2016} M.~Bojowald, S.~Brahma, U.~B\"uy\"uk\c{c}am and F.~D'Ambrosio, \emph{Hypersurface-deformation algebroids and effective space-time models}, Phys.\ Rev.\ D \textbf{94} (2016) 104032, arXiv:1610.08355.
+
+\bibitem{BSW2022} C.~Blohmann, M.~Schiavina and A.~Weinstein, \emph{A Lie--Rinehart algebra in general relativity}, arXiv:2201.02883.
+
+\bibitem{BW2018} C.~Blohmann and A.~Weinstein, \emph{Hamiltonian Lie algebroids}, arXiv:1811.11109.
+
+\bibitem{BDS2024} M.~Bojowald, E.~I.~Duque and A.~Shah, \emph{Hypersurface deformations}, arXiv:2410.18807.
+
+\bibitem{Helgason1978} S.~Helgason, \emph{Differential Geometry, Lie Groups, and Symmetric Spaces} (Academic Press, New York, 1978).
+
+\bibitem{Fialkow1938} A.~Fialkow, \emph{Hypersurfaces of a space of constant curvature}, Ann.\ of Math.\ \textbf{39} (1938) 762.
+
+\bibitem{Kasner1921} E.~Kasner, \emph{The impossibility of Einstein fields immersed in flat space of five dimensions}, Amer.\ J.\ Math.\ \textbf{43} (1921) 126.
+
+\bibitem{Carter1968} B.~Carter, \emph{Hamilton--Jacobi and Schr\"odinger separable solutions of Einstein's equations}, Commun.\ Math.\ Phys.\ \textbf{10} (1968) 280--310.
+
+\bibitem{Zipoy1966} D.~M.~Zipoy, \emph{Topology of some spheroidal metrics}, J.\ Math.\ Phys.\ \textbf{7} (1966) 1137.
+
+\bibitem{Voorhees1970} B.~H.~Voorhees, \emph{Static axially symmetric gravitational fields}, Phys.\ Rev.\ D \textbf{2} (1970) 2119.
+
+\bibitem{TomimatsuSato1972} A.~Tomimatsu and H.~Sato, \emph{New exact solution for the gravitational field of a spinning mass}, Phys.\ Rev.\ Lett.\ \textbf{29} (1972) 1344.
+
+\bibitem{Ernst1968} F.~J.~Ernst, \emph{New formulation of the axially symmetric gravitational field problem}, Phys.\ Rev.\ \textbf{167} (1968) 1175.
+
+\bibitem{Weyl1917} H.~Weyl, \emph{Zur Gravitationstheorie}, Ann.\ Phys.\ \textbf{54} (1917) 117--145.
+
+\bibitem{BojowaldBrahma2020} M.~Bojowald and S.~Brahma, \emph{Loop quantum gravity, signature change, and the no-boundary proposal}, Phys.\ Rev.\ D \textbf{102} (2020) 106023.
+
+\bibitem{DeWitt1967} B.~S.~DeWitt, \emph{Quantum theory of gravity. I. The canonical theory}, Phys.\ Rev.\ \textbf{160} (1967) 1113.
+
+\bibitem{Kiefer2020} C.~Kiefer, \emph{Space, time, matter in quantum gravity}, arXiv:2004.03174.
+
+\bibitem{Berger1957} M.~Berger, \emph{Les espaces sym\'etriques noncompacts}, Ann.\ Sci.\ \'Ec.\ Norm.\ Sup\'er.\ (3) \textbf{74} (1957) 85--177.
+
+\bibitem{KruglikovMatveev2012} B.~S.~Kruglikov and V.~S.~Matveev, \emph{Nonexistence of an integral of the 6th degree in momenta for the Zipoy--Voorhees metric}, Phys.\ Rev.\ D \textbf{85} (2012) 124057.
+
+\bibitem{MaciejewskiPrzybylskaStachowiak2013} A.~J.~Maciejewski, M.~Przybylska and T.~Stachowiak, \emph{Nonexistence of the final first integral in the Zipoy--Voorhees space-time}, Phys.\ Rev.\ D \textbf{88} (2013) 064003.
+
+\bibitem{Vollmer2016} A.~Vollmer, \emph{Killing tensors in stationary and axially symmetric space-times}, arXiv:1602.08968 (2016).
+
+\end{thebibliography}
 
 \end{document}

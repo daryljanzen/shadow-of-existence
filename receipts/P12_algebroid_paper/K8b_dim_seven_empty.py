@@ -1,14 +1,15 @@
-"""K8b — SETTLING THE DIMENSION-SEVEN STRATUM, rather than leaving it dangling.
-P9's necessary bound is the constraint, and it is SHARPER than 'a subgroup of so(5,1)':
-   'a geometry swept by H <= SO(4,1) INHERITS H' -- THE SWEEP SUBGROUP LIES IN SO(4,1), not in the
-   whole of SO(5,1).  dim so(4,1) = 10.
-So the question is not 'does a dim-7 symmetric pair exist in so(5,1)' -- it does, twice -- but
-'does either EMBED IN so(4,1)'.  Checked directly.
+"""K8b -- NEITHER DIMENSION-SEVEN SYMMETRIC PAIR OF so(5,1) LIES INSIDE so(4,1).
+The two dim-7 symmetric pairs of so(5,1) are so(4)+so(1,1) and so(3,1)+so(2).  This receipt checks, on explicit
+matrices, that neither lies inside so(4,1): the centraliser in so(4,1) of its so(4) block, and of its standard so(3,1)
+block, is zero.  That fact does not by itself exclude dimension seven from the strata, since the Nariai isotropy
+so(2,1)+so(3) does not lie inside so(4,1) either.  The cuts realising both pairs are products with a one-dimensional
+factor, and no member has a seven-dimensional isometry algebra (receipt
+P12_the_dimension_seven_pairs_are_product_cuts_whose_metrics_are_not_einstein).
 ORIGIN: storyboard_receipts/K8b_dim_seven_empty.py -- registered r2376 (c54); edit the origin, not this copy."""
 import numpy as np, itertools
 def dso(n): return n*(n-1)//2
-print("="*80); print("K8b — IS THE DIMENSION-SEVEN STRATUM EMPTY, OR UNEXAMINED?"); print("="*80)
-print(f"\n  P9's bound: the sweep subgroup H satisfies H <= SO(4,1), dim = {dso(5)}.")
+print("="*80); print("K8b — DOES EITHER DIMENSION-SEVEN SYMMETRIC PAIR LIE INSIDE so(4,1)?"); print("="*80)
+print(f"\n  so(4,1) has dimension {dso(5)}.")
 print("  The two dim-7 symmetric pairs of so(5,1) are so(4)+so(1,1) and so(3,1)+so(2).")
 print("  Do they embed in so(4,1)?  so(4,1) has signature (4,1): four spacelike, one timelike.\n")
 print("  CANDIDATE A — so(4) + so(1,1), dim 6 + 1 = 7.")
@@ -31,18 +32,15 @@ for lab,need,have in [("so(4)+so(1,1)","4 spacelike for so(4), plus a boost on a
     print(f"    {lab:16s} needs {need}")
     print(f"    {'':16s} has   {have}   -> FAILS")
 print("""
-  *** SO THE DIMENSION-SEVEN STRATUM IS EMPTY IN THE REACHABLE CLASS, AND THE REASON IS P9's OWN
-      BOUND: the sweep subgroup lies in SO(4,1), and NEITHER dim-7 symmetric pair of so(5,1) fits
-      inside SO(4,1). ***
-  The pairs exist in so(5,1); they are not available to a SWEPT geometry.  P12's '{6,7,10}' is a
-  fact about the algebra and P12's 'exactly two strata' is a fact about the reachable class, and
-  they are consistent: the third admissible dimension is ruled out by the range paper's bound, not
-  merely untested.
+  *** NEITHER DIMENSION-SEVEN PAIR LIES INSIDE so(4,1). ***
+  This is a fact about the two algebras, not the reason the strata skip seven: the Nariai pair so(2,1)+so(3) does not
+  lie inside so(4,1) either.  Both dim-7 pairs are realised by product cuts, and no member has a seven-dimensional
+  isometry algebra (P12_the_dimension_seven_pairs_are_product_cuts_whose_metrics_are_not_einstein).
 """)
 
 # r2376+c54.158 -- this receipt argued in prose and computed nothing but two dimensions.  The block
 # below computes the steps it states and pins them.
-#   (1) P9's BOUND, as a number: dim so(4,1) = 10 inside dim so(5,1) = 15; and the dimension-7
+#   (1) The dimensions, as numbers: dim so(4,1) = 10 inside dim so(5,1) = 15; and the dimension-7
 #       symmetric pairs of so(5,1) are exactly the two the text names, so(1,1)+so(4) and
 #       so(2)+so(3,1) (K8's enumeration, redone here so this receipt does not merely quote it).
 #   (2) THE ARGUMENT ITSELF -- "a DIRECT SUM requires COMMUTING FACTORS".  Build so(4,1)
