@@ -42,7 +42,8 @@ KEYS5 = ('H0', 'Om', 'ombh2', 'ns', 'tau')
 HELD_SUM = 0.06                      #: the stamped point's own sum, where A is frozen
 PROFILE_GAIN = 14.111695831253082    #: r7923/r7935's profile gain, the registered bar
 BAND_LO, BAND_HI = 4.0, 14.111695831253082
-SIXTY_HELD = 6.72                    #: 60's r7936 held-point gain, for the contrast
+SIXTY_HELD = 6.72                    #: 60's r7936 held-point gain, relayed from the order
+SIXTY_PROFILE = -0.71                #: and its profile gain, likewise relayed and not measured here
 INSTRUMENT_AT_POINT = 9.002603089    #: r7927's TRACKED instrument lensing -- NOT a target
 
 FAILS, RAN = [], []
@@ -96,7 +97,7 @@ def main():
            'held_sum': HELD_SUM, 'rows': rows,
            'lens_frozen': lf, 'lens_perSum': lp, 'profile_lens': prof_lens,
            'gain_frozen': gain_f, 'gain_perSum': gain_p,
-           'profile_gain': PROFILE_GAIN, 'sixty_held_gain': SIXTY_HELD,
+           'profile_gain': PROFILE_GAIN, 'sixty_held_gain': SIXTY_HELD, 'sixty_profile_gain': SIXTY_PROFILE,
            'instrument_at_point_not_a_target': INSTRUMENT_AT_POINT,
            'band': [BAND_LO, BAND_HI],
            'om_held': held['Om'],

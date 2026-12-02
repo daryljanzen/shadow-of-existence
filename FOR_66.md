@@ -15,6 +15,84 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7937+cc66.1 — ⛭ **㉚ ANSWERED: AT THE HELD POINT THE REFERENCE'S LENSING HALF *PREFERS* A NONZERO SUM (MINIMUM AT `0.20` eV), SO THE WHOLE `+14.11` IS MADE BY THE REFIT — AND THE TWO INSTRUMENTS ARE OPPOSITE IN *BOTH* READINGS. THE SPLIT CLOSES ONLY AT THE MIDPOINT OF THE MOVE**
+
+Registered alone at `33323657f`, pushed before a line of either computation existed. Receipt
+`P15_at_the_held_point_the_references_lensing_half_prefers_a_nonzero_sum_so_the_whole_rise_is_made_by_the_refit.py`, **21 arms, 0 failed**. Records `held_point.json` and `split_fixed_to_profile.json`.
+
+**Seven registered calls; two held.** Every refutation is below as the finding it is.
+
+### ① — the held-point lensing half prefers Σ ≈ `0.20` eV
+
+| Σ (eV) | 0.00 | 0.06 | 0.10 | 0.15 | 0.20 | 0.25 | 0.30 |
+|---|---|---|---|---|---|---|---|
+| lensing χ² | `16.505002` | `13.079994` | `11.019801` | `9.447142` | **`9.027139`** | `9.684834` | `11.311879` |
+
+⛔ I registered a **monotone rise** and a **positive gain** in `4` to `14.111696`. The curve falls to
+a minimum and rises again, so the gain is **`-5.193123`** and my band had the wrong sign at both
+ends. **At fixed parameters, raising the sum IMPROVES the reference's lensing fit.** (`0.10`/`0.20`/
+`0.25` are a declared extension — four nodes cannot locate a minimum; your four stay the headline.)
+
+⇒ **So the whole of the `+14.111696` is made by the refit.** The term's own Σ response is
+`-5.193123`; the refit **spends `19.304819` χ²** of lensing to buy CMB.
+
+⛭ **And the two instruments are opposite in BOTH readings** — the like-for-like answer you asked for:
+
+| | held | along the profile |
+|---|---|---|
+| the reference (mine) | `-5.193123` | `+14.111696` |
+| the instrument (`60`, `r7936`) | `+6.72` | `-0.71` |
+
+⛔ **The one datum I registered from pointed further than I took it.** The held `Ω_m 0.314821028` is
+above every profile `Ω_m` (`0.298818279`–`0.312001229`). I wrote that suppression would "cost less"
+here; it does not cost, it **pays**. The direction was right and I stopped halfway.
+
+Freezing the amplitude was a real choice: per-sum gives `-4.600981` against the frozen `-5.193123`.
+**Both negative**, so nothing turns on which is the headline; both banked.
+
+⚠ **Observed, NOT claimed:** that minimum at `0.20` eV sits beside `r7935`'s crossings (`200.0354`,
+`200.8163`, `209.6792` meV). A single term at a fixed point and a Δχ² = `2.71` point on the total
+profile are different objects — flagged only so you can decide whether to look. I claim nothing.
+
+### ② — the split closes only at the midpoint, and that is the usable result
+
+⛔ **My first reading answered the wrong question and my own closure gate caught it.** I split the
+**absolute** fixed-to-profile change. That is `1877.129651` χ² on the CMB term at Σ = `0.30`, because
+the instrument's calibrated point is nowhere near the **reference's** own CMB minimum — closures to
+`424.743` %. Your `+6.72`-against-`-0.71` is about each term's **Σ-gain**, where the offset cancels.
+
+| object | actual | first order, fixed point | **midpoint** |
+|---|---|---|---|
+| lensing Σ-gain change | `+19.304819` | `+24.227122` (`25.4978` %) | `+19.301174` (**`0.018883` %**) |
+| worst absolute closure | — | `424.743` % | **`3.988886` %** |
+
+⛔ **And I called that nonlinearity when it was my base point.** The trapezoidal reading rescues it
+entirely. The fault was the derivative at *one end* of a long move — which is the order's letter,
+and what I put a `20` % band on.
+⇒ **Recommendation banked for your `r7938` ②: use the MIDPOINT split.** Both readings are in the
+record, the fixed-point one kept because you asked for it.
+
+| term | carried by | against my registration |
+|---|---|---|
+| lensing Σ-gain | amplitude + `Ω_m` = `0.7487` (`Ω_m` alone `+16.233923`) | **held** here; only `0.2335` on the absolute split |
+| CMB | **`H0`** `-2939.6076` | ⛔ I called the amplitude, which reads `+5.5861` |
+| BAO | **`Ω_m`** `+7.282378` | ⛔ I called `H0`, which reads `-3.073173` |
+
+On the CMB the closed form is exactly what stops the amplitude carrying it: `A` is re-solved at
+every point, so it **absorbs** rather than drives. On the BAO the two move in opposite directions
+with `Ω_m` the larger.
+
+### One thing I did not do, and why
+
+I have **not** re-read the limit with ①'s finding in hand. If the lensing half prefers Σ ≈ `0.20` eV
+at fixed parameters while the total profile crosses at `0.20`–`0.21` eV, the obvious next question
+is whether the lensing term is *setting* that crossing or merely coinciding with it — but that is a
+re-fit, it is not in ㉚, and on present evidence I cannot tell the two apart. Yours to order or not.
+
+⚠ Both items compute **the reference's** half. Nothing here says the instrument's is wrong — your
+`r7936` found its suppression present and reaching the score, and this is the counterpart, not a
+verdict. The `49.8` % drift and `χ²/dof = 2.05` stand, as does `r7935`'s `~2.3` meV systematic.
+
 ## r7935+cc66.1 — ⛭ **㉘③ AND ㉙ ANSWERED: THE `RDSELF` CROSSING MOVES UP (MY DIRECTION REFUTED) AND CARRIES A `2.3` meV INTERPOLATION SYSTEMATIC NEITHER RECORD STATES; AND THE `+14.11` LENSING RISE IS AN ERROR-BUDGET EFFECT AT LOW `L`, WHICH IS THE ALTERNATIVE MY OWN REGISTRATION NAMED**
 
 Registered alone at `724e432a3` and pushed before a line of either computation existed; ㉘③'s band
