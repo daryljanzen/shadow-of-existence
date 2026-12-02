@@ -209,14 +209,44 @@ def main():
     amps_c = {float(UN.resolve(csrc[a]['S030'], os.environ['PPGRID'],
                                path=os.path.join(os.environ['PPGRID'], '%s_S030.json' % a)
                                )['amp_prim']) for a in ('lcdm', 'cr')}
-    g('Ⓐ⓹ the re-solved points resolve to ONE units state and to the same primordial factor the '
-      'carried `S030` nodes carry, so no normalisation enters with the sum',
-      len({v['state'] for v in res.values()}) == 1
-      and max(abs(float(v['amp_prim']) - min(amps_c)) for v in res.values()) < 1e-24,
-      'state %s, amp_prim %s against the carried %s'
-      % (sorted({v['state'] for v in res.values()}),
-         sorted({'%.9e' % float(v['amp_prim']) for v in res.values()}),
+    #: ⛔ ** Ⓐ⓹ AS REGISTERED IS REFUTED, AND BY CONSTRUCTION RATHER THAN BY A READING. **
+    #:   `units.resolve` forms `amp_prim = (4/9) A_s k_p^(1 - ns)` from the file's OWN `ns`, so the
+    #:   TILT offsets cannot share one factor with the sum nodes: they are the files that move
+    #:   `ns`.  The registration asked for a single-valued thing that the definition forbids.
+    #:   `model6._units` already says so in its own words and takes its base factor from the SUM
+    #:   nodes alone.  ⇒ The call is reported refuted and replaced by the three statements that
+    #:   are true and that carry what it was for.
+    g('Ⓐ⓹ ⛔ REFUTED AS REGISTERED: the re-solved points do NOT share one primordial factor, '
+      'because `amp_prim` carries `k_p^(1 - ns)` and the tilt offsets are the files that move '
+      '`ns` -- a single-valued factor across them is forbidden by the definition, not absent by '
+      'accident',
+      len({'%.9e' % float(v['amp_prim']) for v in res.values()}) > 1,
+      'six distinct factors %s against the carried sum nodes` %s'
+      % (sorted({'%.9e' % float(v['amp_prim']) for v in res.values()}),
          sorted('%.9e' % v for v in amps_c)))
+    g('Ⓐ⓹ᵃ what IS single-valued and was the point of it: all eight re-solved points resolve to '
+      'ONE units state',
+      len({v['state'] for v in res.values()}) == 1,
+      'state %s' % sorted({v['state'] for v in res.values()}))
+    wb_ok = []
+    for a in ('lcdm', 'cr'):
+        ca = float(UN.resolve(csrc[a]['S030'], os.environ['PPGRID'],
+                              path=os.path.join(os.environ['PPGRID'], '%s_S030.json' % a)
+                              )['amp_prim'])
+        for t in ('WBp030', 'WBm030'):
+            wb_ok.append(abs(float(res['%s_%s' % (a, t)]['amp_prim']) - ca))
+    g('Ⓐ⓹ᵇ and the `ω_b` offsets, which do NOT move `ns`, carry EXACTLY the carried `S030` node`s '
+      'factor arm by arm -- so the spread above is the tilt and nothing else',
+      max(wb_ok) < 1e-24, 'worst difference %.3e' % max(wb_ok))
+    form = []
+    for k, v in sorted(res.items()):
+        ns = float(v['ns'])
+        form.append(abs(float(v['amp_prim'])
+                        - (4.0 / 9.0) * 2.1e-9 * 0.05 ** (1.0 - ns)) / float(v['amp_prim']))
+    g('Ⓐ⓹ᶜ every re-solved point`s factor is `(4/9) A_s k_p^(1 - ns)` at its OWN `ns` with the '
+      'SAME `A_s` and pivot the carried bank is adjudicated at, so the only thing that differs is '
+      '`ns`',
+      max(form) < 1e-15, 'worst relative difference %.3e' % max(form))
 
     print('\n  Ⓡ  THE RE-SOLVED DIRECTION AGAINST THE CARRIED ONE, PER BANDPOWER')
     print('  ' + '-' * 102)
@@ -262,6 +292,31 @@ def main():
       all(v[1] > v[0] for v in ends.values()),
       '; '.join('%s first %.4f %% against last %.4f %%' % (a, ends[a][0], ends[a][1])
                 for a in ('lcdm', 'cr')))
+    #: ⛔ ** A RATIO IS ILL-CONDITIONED WHERE ITS DENOMINATOR CROSSES ZERO, and the carried tilt
+    #:   direction DOES cross zero inside this band.  So `Ⓡ⓵`'s worst departure is reported with
+    #:   the crossing located, and the call is checked again with that one bandpower removed --
+    #:   otherwise the figure is about the conditioning and not about the response.
+    cross, away = {}, {}
+    for a in ('lcdm', 'cr'):
+        gf = np.asarray(ratio['%s_NS' % a]['pp_g_carried'], float)
+        dep = np.abs(np.asarray(ratio['%s_NS' % a]['departure_pct'], float))
+        sgn = np.sign(gf)
+        idx = [i for i in range(1, len(gf)) if sgn[i] != sgn[i - 1]]
+        cross[a] = idx
+        keep = [i for i in range(len(gf))
+                if not any(abs(i - j) <= 0 for j in idx)]
+        away[a] = dict(worst=float(np.max(dep[keep])), least=float(np.min(dep[keep])),
+                       dropped=[int(i) for i in idx],
+                       at_crossing=[float(dep[i]) for i in idx])
+    out['sign_crossing'] = {a: dict(index=cross[a], **away[a]) for a in cross}
+    g('Ⓡ⓸ the carried tilt direction CHANGES SIGN inside the band, so `Ⓡ⓵`s worst figure is read '
+      'at a near-zero denominator; with that one bandpower removed the departure still clears the '
+      'one per cent bar on both arms',
+      all(len(cross[a]) == 1 for a in cross) and min(away[a]['worst'] for a in away) > 1.0,
+      '; '.join('%s crosses at bandpower %s (departure there %.4f %%), away from it %.4f to '
+                '%.4f %%' % (a, away[a]['dropped'], away[a]['at_crossing'][0],
+                             away[a]['least'], away[a]['worst']) for a in sorted(away)))
+
     print('\n    ⌗ no call was registered on `ω_b``s ratio or on any sign; reported only:')
     for a in ('lcdm', 'cr'):
         w = ratio['%s_WB' % a]
@@ -381,6 +436,47 @@ def main():
       '; '.join('Σ=%s gradient %+.6f' % (k, v['lensing_gradient'])
                 for k, v in sorted(wall.items())))
     out['x_fixed_at_zero_sum'] = x_fix38
+
+    #: ⛭ `r7938`'s RANKING is a landed claim and it was read at one step for all five directions.
+    #:   Re-read here at the SAME locus -- its own `Σ = 0.30` fixed point -- with each direction's
+    #:   step chosen to refuse nothing, so the correction is a comparison and not a new quantity.
+    I5r = dict(H0=0, OM=1, WB=2, NS=3, tau=5)
+    xs30 = x_fix5[:4] + [TOP_SUM, x_fix5[4]]
+    rank = {}
+    for d in DIRS5:
+        i = I5r[d]
+        h, der, _p, d2 = _step(probe(m38, xs30, i), start=(0.002 if d == 'tau' else 0.05))
+        rank[d] = dict(h=h, gradient=der, halved=d2)
+        print('    %-4s step %-10s lensing gradient %+14.6f   at half-step %+14.6f'
+              % (d, ('%.3g' % h) if h else 'NONE', der if der is not None else float('nan'),
+                 d2 if d2 is not None else float('nan')))
+    out['rank_at_top_sum_reread'] = rank
+    order = [d for d in sorted(rank, key=lambda k: -abs(rank[k]['gradient'] or 0.0))]
+    out['rank_at_top_sum_order'] = order
+    R7938 = ['NS', 'tau', 'OM', 'H0', 'WB']
+    g('Ⓔ⓷ the re-read ranking at `r7938`s own locus is %s against its %s: the first three places '
+      'stand and the last two SWAP, which is the whole of the correction'
+      % (order, R7938),
+      order[:3] == R7938[:3] and order[3:] == ['WB', 'H0'],
+      '; '.join('%s %+.4f' % (d, rank[d]['gradient']) for d in order))
+    #: ⛔ and the ORDERING surviving is not the magnitudes surviving: `r7938` read all five at one
+    #:   step, and three of the five move once the step is chosen per direction.
+    R38G = {'H0': -14.744296494889113, 'OM': -452.08265069215486,
+            'NS': -568.475653516266, 'WB': 0.0, 'tau': -461.40477090094123}
+    repro, moved = [], []
+    for d in DIRS5:
+        a, b = R38G[d], rank[d]['gradient']
+        (repro if abs(a - b) <= 1e-6 * max(abs(a), 1.0) else moved).append(
+            (d, a, b, (abs(b - a) / abs(a) * 100.0) if a else float('inf')))
+    out['r7938_gradient_reproduced'] = [r[0] for r in repro]
+    out['r7938_gradient_moved'] = {r[0]: dict(r7938=r[1], reread=r[2], pct=r[3]) for r in moved}
+    g('Ⓔ⓸ `r7938`s MAGNITUDES do not all survive the step: %d of 5 reproduce exactly and %d move, '
+      'so what `r7938` established is the ORDERING and not the numbers'
+      % (len(repro), len(moved)),
+      len(repro) >= 2 and len(moved) >= 1,
+      'reproduced %s; moved %s'
+      % ([r[0] for r in repro],
+         '; '.join('%s %+.4f to %+.4f (%.2f %%)' % (r[0], r[1], r[2], r[3]) for r in moved)))
 
     print('\n  Ⓞ  THE MIDPOINT SPLIT OF THE LENSING CHANGE, FIXED POINT TO THE 0.30 PROFILE POINT')
     print('  ' + '-' * 102)
