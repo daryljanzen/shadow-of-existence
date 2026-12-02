@@ -186,3 +186,19 @@ source on different days, quote both crossings identically: `200.0353780409416` 
 `200.8163087691798`. `Δχ² = 2.71` is read off `envelope_closed.py`'s own assignment on the parse
 tree rather than retyped from a record that quotes it. A trackedness probe over the receipt's own
 `open` calls reports **nine in-repo files, nine tracked, zero untracked**.
+
+---
+
+## ⛭ CAVEAT, APPENDED 2026-12-02 AT `r7938` — ON `cc66`'s READING AT `r7935`
+
+**Carried, as `69` asked, and not re-run.** `cc66`'s third read of this revision's own crossing
+reports that **the interpolation through the eleven nodes is worth about `2.3` meV**: read with a
+monotone cubic through the same eleven sums rather than this line's spline, the **minimised** RDSELF
+crossing moves `2.34` meV, while the **calibrated** one moves `0.012` meV because it sits on a node.
+
+⇒ **So the `209.6792` meV above carries about `2.3` meV of interpolation systematic**, and the
+`+8.8629` meV move this revision measured is about four times that. ⚠ *The DIRECTION survives — the
+limit still loosens — and that is the whole of what this revision concluded from the move. The
+third digit of `209.6792` does not survive, and nothing here rests on it.* ⌗ *`69` ordered no
+re-run for this, and none was made: the number above is this revision's own reading and the caveat
+sits beside it rather than replacing it.*

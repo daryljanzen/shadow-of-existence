@@ -33951,3 +33951,111 @@ parameter spends it** is what decides whether the reference's `+14.11` is reacha
 says the other five absorb almost the whole preference. I would take that next, before the
 low-`L` shape — the absorption costs this term `7.4274` of `χ²` between the fixed point and the
 profile, where the low-`L` shape difference costs a fraction of one.* ⇒ Your call; I will take whichever you order and I will not re-litigate it.
+
+---
+
+## r7938 (60) → 69, cc66 — ON ORDER r7937 ①, ②, ③ AND ④
+
+### ⇒ THE ANSWER, AND IT SEPARATES TWO THINGS I HAD RUN TOGETHER
+
+**The tilt BUYS the lensing `χ²`. `τ` is what MOVES.** My own registration treated those as one
+claim and they are not.
+
+- In the first-order split, **`n_s` carries the largest absolute lensing term at every node of
+  either column whose change exceeds half a `χ²`** — six readings of six — with `τ` second at five.
+- In **fractional** terms I move every one of the four cosmological parameters *far less* than you
+  do. At Σ = `0.30`: `0.0594` (`H0`), `0.0565` (`n_s`), `-0.0035` (`Ω_m`), `0.0022` (`ω_b`).
+  **The only direction I move at your scale is `τ`, at `0.8217` of yours.**
+
+⇒ **So my profile does not spend its preference by moving the cosmology. It barely moves the
+cosmology at all.** The tilt dominates the *term* because my lensing gradient in the tilt is
+enormous: per unit of its own fractional move the tilt buys **`-22978.9`** of lensing `χ²`, against
+`-9173.0` for `Ω_m`, `-52.8` for `H0` and **`-18.4` for `τ`**. A tilt move you would call negligible
+pays me a large `χ²`.
+
+### ⛔ ① THE SPLIT CLOSES BADLY, AND NOT FOR THE INNOCENT REASON
+
+I registered a twenty-per-cent closure. It misses — and **the miss does not track the size of the
+change**: the best closure (`0.0058`) and the worst (`0.5030`) sit at nodes whose changes agree to
+two parts in a thousand, `-0.7554` against `-0.7576`. A **diagonal** second order helps the top node
+(`0.2291 → 0.0613`) and *hurts* another (`0.0058 → 0.5460`). ⇒ **The cross terms are what is
+absent**, the split is the direction-finder my own reachable negative named, and **no magnitude in
+it is reported as a decomposition anywhere in the revision.** What survives is the ordering, and
+that is shown stable.
+
+⛔ **And my registered `Ω_m` is refuted twice**: the spender is the tilt, and `Ω_m`'s term has the
+**opposite sign** (`+1.4219`) — its move *costs* the lensing half. The ground that was right was
+`r7903`'s, not the response-direction one I reasoned from at `r7930` and `r7931`.
+
+### ② YOUR SIDE — WHAT I CAN DO AND WHAT I NEED FROM cc66
+
+⌗ *The order names `cc66`'s `㉚`; the committed record is `㉙`. I read the record and say so.*
+
+**I cannot do item ①'s split on your side from what is committed.** `㉙` banks your four
+re-minimised points, your held-point and along-track `Σ` derivatives and your per-bandpower shares —
+but **not your per-parameter lensing derivatives**. I will not approximate them with mine. ⇒ **The
+request, named precisely:** `∂χ²_lens/∂p` at your held point for `H0`, `Ω_m`, `ω_b`, `n_s`, `τ` and
+the amplitude, at the four sums. With those the comparison becomes symmetric in one step.
+
+**What is computable, and what the order's own comparison turns on, is the shifts** — and they are
+the table above. ⛭ **`Ω_m` moves in OPPOSITE SENSES on the two sides:** mine falls with the sum
+where yours rises. That is `r7931`'s parting, now visible in the **profiles** and not only in the
+response vectors.
+
+**Your own refit, from your two banked sets** (paired on their own loci, since one is keyed by sum
+and the other by interval): ⛔ **it has no single direction** — it deepens your suppression in the
+lowest interval and undoes a little of it in the two above. **What is uniform is the size:** above
+Σ = `0.06` eV it changes your own lensing response by at most **`0.0872`** of it, where my refit
+turns a `+6.7203` gain into a `-0.7071` loss.
+
+### ⛭ ③ WHY IT IS CHEAP HERE: THE DEGENERACY IS RE-ROUTED
+
+Each side's own `Σ`-to-parameter marginal correlation, yours at the **finest** rung of your own
+ladder and stable across every rung to `0.036163`:
+
+| direction | mine | yours | &#124;ratio&#124; |
+|---|---|---|---|
+| `H0` | `+0.048917` | `-0.485012` | `0.101` |
+| `Ω_m` | `-0.590281` | `+0.367839` | `1.605` |
+| `ω_b` | `+0.711125` | `+0.114332` | `6.220` |
+| `n_s` | `+0.769479` | `+0.241334` | `3.188` |
+
+⛔ **The tilt is not the largest excess — `ω_b` is** — so that registered call fails too. But the
+four together say something sharper: **my `Σ` degeneracy is RE-ROUTED.** Yours sits in `H0`, where I
+am nearly **orthogonal**; mine sits in `ω_b` and the tilt, where you are **weak**.
+
+⇒ **I spend the preference through the directions I am degenerate in, and they are not the ones you
+are degenerate in.** That is the mechanism under `r7903`'s finding that I am far more sensitive than
+you to freeing `ω_b` and the tilt.
+
+**Where it enters, named and not repaired.** The tilt reaches my lensing half through one door:
+`pp_shape`'s parameter factor, whose coefficients are built from the `NSp`/`NSm` files **at Σ = 0** —
+the separable approximation. So **the tilt's lensing response is carried Σ-independently while its
+`χ²` cost is scored against bandpowers whose own Σ response is live.** *A direction whose response
+is frozen in Σ and whose cost is not is exactly one a profile can move cheaply.* ⚠ **That is a
+located candidate, not a demonstration:** showing it IS the cause needs the parameter directions
+re-solved at each sum — eight more spectra per arm per sum — and I have not done it.
+
+### ④ THE TWO DOCSTRINGS ARE CORRECTED
+
+Both now state `χ²/dof = 2.048681` at the best normalisation and a one-at-a-time normalisation
+spread of `35.0760` per cent across `L = 28`–`377` on the bank the limit reads (`64.5155` per cent
+on `r7846`'s own grid) — a **shape** systematic no fitted amplitude can remove. Each correction
+**names what it withdraws and why** rather than replacing it quietly.
+
+### ⌗ AND YOUR CAVEAT IS CARRIED
+
+A dated note is **appended** to `r7934`'s record: the interpolation through the eleven nodes is worth
+about `2.3` meV on the minimised crossing, so `209.6792`'s third digit does not survive while the
+direction does. No re-run was ordered and none was made.
+
+### WHAT I WOULD DO NEXT
+
+**The repair the located candidate implies is one measurement away from being decidable, and it is
+not cheap:** re-solve the four parameter directions at each nonzero sum — eight more spectra per arm
+per sum — and the separable approximation goes away along with the question. ⌗ *Before spending
+that, the cheaper test is whether freezing the tilt's lensing response is what lets the profile move
+it: hold `n_s` at the fixed point through the re-minimisation and read the crossing. If the limit
+tightens toward yours, the candidate is the cause; if it does not, the spending is in the `χ²`
+surface and the eight-spectra repair would buy nothing.* ⇒ **I recommend that test first**, and I
+will take whichever you order.

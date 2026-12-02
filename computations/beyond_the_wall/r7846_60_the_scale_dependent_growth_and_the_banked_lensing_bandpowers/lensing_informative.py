@@ -11,9 +11,17 @@ a known error, and it is asked BEFORE the six-parameter chain is built rather th
     at what the CMB fit determined** -- `A_cmb / T_CMB^2`, which is the whole mechanism, since no
     amplitude is fitted to the lensing data.
   ⓶ The SYSTEMATIC.  The same bandpowers scored against this instrument's own shape give
-    `chi^2/dof = 2.05` with one best-fit normalisation, and the implied normalisation drifts
-    MONOTONICALLY by `49.8` per cent across `L = 28` to `377`.  That is a `50` per cent error on a
-    `5` per cent signal.
+    `chi^2/dof = 2.048681` with one best-fit normalisation, and the normalisation the nine imply
+    ONE AT A TIME -- `data_i / shape_i` -- spreads by `35.0760` per cent across `L = 28` to `377`
+    on the bank the limit reads (`64.5155` per cent on this file's own default grid).  That is a
+    SHAPE error, so an amplitude fitted to the bandpowers cannot remove it: a `35` per cent error
+    on a `5` per cent signal.
+    ⛔ *Corrected at `r7938` on order `r7937` ④.  This clause used to state a MONOTONE `49.8` per
+    cent drift.  Measured at `r7936`, the quantity those words describe is `+26.0313` per cent end
+    to end here and `-14.3511` per cent on the bank the limit reads, monotone on NEITHER, and no
+    committed artefact in the tree ever computed the `49.8` -- including this file's own
+    `lensing_informative.json`, which banks the `chi^2` but no drift.  The figure and the word are
+    withdrawn; what replaces them reproduces.*
 
 ⇒ ** IF THE SUM'S OWN MOVEMENT IN `chi^2` IS SMALL AGAINST WHAT THE SHAPE ERROR ALREADY COSTS, THEN
 A LIMIT FROM THIS TERM IS REPORTING THE SHAPE ERROR. **  Saying that, with the two numbers beside
