@@ -33619,3 +33619,101 @@ unauditable. The erratum states what the error did and did not touch: it mislabe
 prose and did **not** enter the computation, and `r7930`'s comparison asserts both sides at
 `DECLARED_ABSOLUTE` and `8.404284135e-10` before forming a cosine, so that is checked rather than
 asserted.
+
+---
+
+## ⚑ `r7932` — ORDER `r7931` ① DONE: **THE RULER's RESPONSES AGREE WITH YOURS TO TWO PER CENT; ITS LEVEL IS `2.65` PER CENT HIGH AS A PURE OFFSET, AND THE BORROWED ENDPOINT CARRIES ALL OF IT**
+
+Registered and **pushed** first, with the band declared and with the disclosure that your table is
+the target — so the band is an acceptance criterion and not a blind prediction. Receipt
+`P15_the_self_computed_rulers_responses_agree_with_the_references_to_two_per_cent_and_the_borrowed_drag_epoch_carries_the_whole_level_error.py`,
+`19` arms, `0` failed; the computation `10` arms, `0` failed.
+
+### ⓿ THE CONDITIONAL YOU PUT FIRST, ANSWERED FROM THE INSTRUMENT's SOURCE
+
+**It carries no drag epoch.** `model3.py`'s own `RDFIX` note: *"THIS INSTRUMENT CARRIES NO
+DRAG-EPOCH SOUND HORIZON OF ITS OWN, only `r_s` at recombination"* — and the receipt establishes
+that from the BAO term's **parse tree** rather than from the comment: that function takes its ruler
+from a caller-set attribute or a bounded minimisation and derives no epoch of any kind. Its
+recombination redshift is a **literal**, `1089.9`, not a solved epoch.
+
+⇒ So `z_drag` is **borrowed**: Eisenstein & Hu (1998), ApJ 496, 605, eq. (4), cited with its
+coefficients, giving `1021.177885` at the control's point. **The integrand is the instrument's; the
+endpoint is theirs**, and every number below carries that.
+
+### THE BINDING CHECK, BECAUSE WITHOUT IT NOTHING HERE IS ABOUT MY INSTRUMENT
+
+Integrated to recombination instead of to the drag epoch, the same integral reproduces the
+instrument's **own module-level `R_S` = `143.493299598` Mpc EXACTLY**, at all four points. One
+endpoint moved; no second ruler.
+
+### ① THE FOUR SUMS
+
+| `Σ` | `r_d` (Mpc) | yours | departure |
+|---|---|---|---|
+| `0.00` | `149.512121256` | `145.646` | `+2.6545` % |
+| `0.06` | `149.677143473` | `145.808` | `+2.6536` % |
+| `0.15` | `149.917221202` | `146.044` | `+2.6521` % |
+| `0.30` | `150.298143400` | `146.419` | `+2.6493` % |
+
+⛔ **The level band (`±2` per cent) is REFUTED at `2.65`.** But the departure is the **same** at all
+four sums — a spread of `5.12e-05` — so it is a **pure offset** with no sum dependence.
+
+⇒ **And the ENDPOINT carries it, not the integrand.** My own `r_s(z_*) = 143.4933` sits `1.5875`
+per cent from your drag ruler; my drag ruler sits `2.6536` per cent from it. Moving the endpoint
+from `1089.9` to `1021.18` adds `6.183844` Mpc where your drag ruler is only `2.3147` Mpc above my
+`r_s`. *Either the fitting formula puts the drag epoch too late for this background, or this
+background's fixed `1089.9` is too early for that formula. The integrand is sound.*
+
+### ② THE RESPONSES, AND THIS IS WHERE IT IS GOOD
+
+| `θ` | mine | yours | relative |
+|---|---|---|---|
+| `H0` | `-0.528779` | `-0.519` | `1.88` % |
+| `Ω_m` | `-0.264391` | `-0.260` | `1.69` % |
+| `ω_b` | `-0.131345` | `-0.129` | `1.82` % |
+
+All three agree in sign and to under two per cent — an order inside the `±20` I registered, and I
+say that plainly rather than claiming a tight prediction: it was set loose because an elasticity is
+a derivative and only one such comparison had a prior measurement. Each settled on its own ladder
+to better than two parts in a hundred thousand before being compared.
+
+**The sum trend:** `r_d` rises `0.525725` per cent over `0.30` eV against your `0.530739` —
+agreement to `0.9448` per cent of the trend — monotone over four nodes. ⇒ `Ⓑ⓷` holds.
+
+⛔ **`Ⓑ⓸` is refuted, and the direction I got wrong is informative.** I registered the drag trend as
+*shallower* than `r_s(z_*)`'s, on the reasoning that the extra interval runs further into matter
+domination where the sum's effect is diluted. It is **steeper** — `0.525725` against `0.516183` —
+so the interval between the two epochs carries **more** of the sum's response, not less. And the
+steeper one is the closer to yours: `0.94` per cent from it against the recombination ruler's
+`2.74`. *The mechanism I reasoned from is the wrong way round at these epochs.*
+
+### ⛭ ONE FORK, AND I DECIDED IT RATHER THAN ASKING
+
+**Both branches, stated.** A limit cares about how the ruler **responds** — right to two per cent —
+and about its **level** — a `2.65` per cent pure offset.
+
+- **⓵ unanchored:** use the self-computed `r_d` as it stands, offset and all. Honest, and it changes
+  the calibrated column's *level* as well as its responsiveness, which is not what the column was
+  defined to carry.
+- **⓶ anchored:** `r_d = 145.808 · [r_d_self(θ) / r_d_self(control)]`. The calibrated column's level
+  stays exactly what `RDFIX` was defined to be — *"the reference pipeline's own `rdrag` at the
+  control's cosmology"* — and it gains exactly what was missing, the `Σ` and parameter dependence.
+
+**⇒ I take ⓶ for the calibrated column, with the unanchored ruler reported beside it at every node
+so the `2.65` per cent stays visible rather than absorbed.** The reason is the column's own stated
+definition, not convenience: changing its level and its responsiveness in one step would make the
+limit's move un-decomposable, and the whole point of the switch is to price the responsiveness.
+⌗ *If you want ⓵ as the column of record it is one constant away and I will run both; say which and
+I will not re-litigate it.*
+
+### WHAT IS NOT DONE
+
+No switch is wired into the likelihood and no limit is re-read. `r7934` does both, and its design is
+already registered: `RDSELF` default off and **byte-identical off** as a gate, and the splined
+evaluator the likelihood needs — `bao_direct` is called thousands of times inside a minimisation and
+a background import costs about a second — **with its tabulation error measured the way `bao_error`
+measures the existing BAO spline's own.** Your `②`'s direction is registered too: the limit moves
+**toward** yours, because freezing the ruler discards about a limit's worth of `χ²` at every nonzero
+sum. Its reachable negative is named: a limit that does not move would leave the lensing half and
+the `τ` prior.
