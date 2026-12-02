@@ -24,9 +24,17 @@ here rather than left for a reader to infer from the file layout, and the receip
 limitation and not as a detail.*
 
 ⚠ ** AND THE SHAPE SYSTEMATIC THIS TERM CARRIES. **  Scored against the nine bandpowers with one
-best-fit normalisation, this instrument's `phi-phi` gives `chi^2/dof = 2.05` with a MONOTONE
-`49.8` per cent drift in the implied normalisation across `L = 28`-`377`.  That is a `50` per cent
-systematic on a signal of about `5` per cent.  `r7846` measured that the sum still moves
+best-fit normalisation, this instrument's `phi-phi` gives `chi^2/dof = 2.048681`, and the
+normalisation the nine bandpowers imply ONE AT A TIME -- `data_i / shape_i`, which would agree up to
+noise if the shape were right -- spreads by `35.0760` per cent across `L = 28` to `377` on the bank
+the limit reads.  That is a SHAPE systematic, not an amplitude one, and an amplitude fitted to the
+bandpowers cannot remove it; it is a `35` per cent error on a signal of about `5` per cent.
+⛔ *Corrected at `r7938` on order `r7937` ④.  This sentence used to state a MONOTONE `49.8` per cent
+drift.  `r7936` measured the quantity those words describe: it is `+26.0313` per cent end to end on
+`r7846`'s own default grid and `-14.3511` per cent on the bank the limit reads, and it is NOT
+monotone on either -- while nothing committed anywhere in the tree ever computed the `49.8`.  The
+figure and the word are withdrawn; the systematic is real and is stated above in the terms that
+reproduce.*  `r7846` measured that the sum still moves
 `chi^2_lens` by `94.5` across the banked range, far more than the systematic costs -- so the term
 is informative -- but **any limit from it is confounded with that drift and with `tau`, and the
 receipt says so beside the number rather than after it.**
