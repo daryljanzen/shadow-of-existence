@@ -169,6 +169,8 @@ class Model3:
         self.d = SC.X_DATA[self.ok]
         self.pos = SC.POSITIVE[self.ok]
         self._bao, self._bao_spl = {}, None
+        #: ⛭ `r7934`: one cheap ruler per node, built on demand; empty and unused with RDSELF off
+        self._rdself, self._rd_ctrl = {}, None
 
     # ── the ruler, exactly as r7838 left it ─────────────────────────────────────────────────────
     RD_BOUNDS = (100.0, 220.0)
@@ -189,6 +191,73 @@ class Model3:
     # ⚠ DEFAULT UNSET: the ruler is minimised exactly as before, and the cached key carries the
     #   mode so the two treatments cannot share an entry.
     RDFIX = (float(os.environ['RDFIX']) if os.environ.get('RDFIX') else None)
+
+    # ⛭⛭ ** RDSELF: THE RULER FROM THIS INSTRUMENT'S OWN BACKGROUND, r7934 (60) ON ORDER r7933 ①. **
+    # *`RDFIX` above takes `r_d` as a NUMBER FROM THE CALLER, so in that mode -- and in the
+    # minimised mode too -- the BAO term cannot see `Sum`, `omega_b` or `omega_m` THROUGH THE RULER
+    # at all.  `69` found that at `r7929` and `cc66` priced it: freezing the ruler discards `+1.04`,
+    # `+1.91` and `+1.75` in chi^2 at `Sum` = 0.06, 0.15 and 0.30, about a limit's worth, at every
+    # nonzero sum.*
+    #   ⇒ ** With this set the ruler is the sound-horizon integral on THIS instrument's own rate to
+    #   the drag epoch, evaluated at each point's own `(H0, Omega_m, omega_b, Sum)`. **  The
+    #   integrand is the instrument's `rs_from`, unchanged; only the upper limit moves, and that
+    #   endpoint is BORROWED from Eisenstein & Hu (1998) eq. (4) because this instrument solves no
+    #   drag epoch of its own -- which is the limitation the note above already states about `r_s`.
+    # ⛔ ** ANCHORED, as `69` RULED at `r7933`. **  *`r_d = ANCHOR * r_d_self(theta) /
+    #   r_d_self(control)`, so the calibrated column's LEVEL stays what `RDFIX` was defined to carry
+    #   -- the reference's `rdrag` at the control's cosmology -- and what the switch adds is the
+    #   DEPENDENCE alone.  `r7932` measured the unanchored level `2.65` per cent high as a pure
+    #   offset carried by the borrowed endpoint, and the anchor removes it BY CONSTRUCTION rather
+    #   than repairing it.*
+    # ⚠ DEFAULT UNSET = BYTE-IDENTICAL: with this off nothing below runs and no module is imported.
+    RDSELF = (os.environ.get('RDSELF', '0') == '1')
+    #: the reference's drag ruler at the control's own point, `cc66`'s `㉗ ③` as `r7931` states it
+    RDSELF_ANCHOR = float(os.environ.get('RDSELF_ANCHOR', '145.808'))
+    #: the control's own point, which the anchor's denominator is taken at -- one constant, not one
+    #: per node, because `69`'s ruling names `r_d_self(control)` and the control is one point
+    RDSELF_AT = (68.5455795, 0.31482102786748034, 0.02239991655301307, 0.06)
+
+    def _ruler(self, sum_ev):
+        """the cheap exact evaluator for this node, built on one instrument import
+
+        ⛭ `r7934`'s `rd_fast`: the instrument's own integrand with the rate rebuilt from its own
+        closed forms and the one mass-dependent Fermi-Dirac shape tabulated per node from the
+        instrument itself.  Its three controls are `r7934`'s `wire_check.py` and the error of
+        record is measured there, not asserted here.
+        """
+        key = round(float(sum_ev), 6)
+        if key not in self._rdself:
+            import glob as _g
+            _d = _g.glob(os.path.join(os.path.dirname(HERE), 'r7934_60_*'))
+            if not _d:
+                raise RuntimeError('RDSELF is set but r7934\'s evaluator is not in the tree')
+            if _d[0] not in sys.path:
+                sys.path.insert(0, _d[0])
+            import rd_fast as _RF
+            _pt = dict(LH0=repr(self.RDSELF_AT[0]), LOM=repr(self.RDSELF_AT[1]),
+                       WBH2=repr(self.RDSELF_AT[2]))
+            self._rdself[key] = _RF.Ruler(_RF.tabulate(key, _pt))
+        return self._rdself[key]
+
+    def _rd_control(self):
+        """`r_d_self` at the control's own point -- the anchor's denominator, computed once"""
+        if self._rd_ctrl is None:
+            h0, om, wb, s0 = self.RDSELF_AT
+            self._rd_ctrl = float(self._ruler(s0).r_d(h0, om, wb))
+        return self._rd_ctrl
+
+    def rd_self(self, H0, OM, WB, sum_ev):
+        """the ANCHORED ruler at this point, in Mpc"""
+        raw = float(self._ruler(sum_ev).r_d(float(H0), float(OM), float(WB)))
+        return self.RDSELF_ANCHOR * raw / self._rd_control()
+
+    def bao_rdself(self, H0, OM, WB, sum_ev):
+        """the BAO term with the ruler this instrument computes -- `(chi2, r_d)`, cached"""
+        key = (round(H0, 6), round(OM, 7), round(float(WB), 8), round(float(sum_ev), 6), 'rdself')
+        if key not in self._bao:
+            rd = self.rd_self(H0, OM, WB, sum_ev)
+            self._bao[key] = (float(DI.chi2_bao(H0, OM, rd, ARMS[self.arm]['E'])), float(rd))
+        return self._bao[key]
 
     def bao_direct(self, H0, OM, bounds=None):
         b = self.RD_BOUNDS if bounds is None else tuple(bounds)
@@ -254,7 +323,16 @@ class Model3:
                     worst = max(worst, pin[0] - free[0])
         return dict(points=tot, bound=bound, fraction=bound / float(tot), worst_chi2_added=worst)
 
-    def chi2_bao(self, H0, OM):
+    def chi2_bao(self, H0, OM, WB=None, sum_ev=None):
+        # ⛭⛭ ** RDSELF FIRST, AND IT REFUSES RATHER THAN FALLING BACK, r7934. **  *A caller that
+        # cannot supply `omega_b` and the sum cannot be given a ruler that sees them, and silently
+        # handing it the frozen one would be the defect this switch exists to remove, wearing the
+        # switch's name.*
+        if self.RDSELF:
+            if WB is None or sum_ev is None:
+                raise RuntimeError('RDSELF is set but this caller supplied no omega_b or sum: '
+                                   'the ruler cannot be evaluated and will not be faked')
+            return self.bao_rdself(H0, OM, WB, sum_ev)
         # ⛭ ** WITH THE RULER FIXED THERE IS NOTHING TO TABULATE AWAY, r7854. **  *The spline exists
         # to avoid the inner minimisation over `r_d` at every likelihood call.  Under `RDFIX` there
         # is no inner minimisation -- one evaluation of the term -- so the EXACT value is as cheap
@@ -302,7 +380,9 @@ class Model3:
         c = self.chi2_cmb(x4, s)
         if bao:
             p = self.phys(x4, s)
-            c += self.chi2_bao(p['H0'], p['OM'])[0]
+            #: ⛭ `r7934`: the sum and `omega_b` are passed ALWAYS and ignored unless RDSELF is set,
+            #:   so the landed path takes the same numbers it always did.
+            c += self.chi2_bao(p['H0'], p['OM'], p['WB'], s)[0]
         return c
 
     def chi2_barrier(self, x5, lo=None):
@@ -324,4 +404,4 @@ class Model3:
         A = float((m @ self.F @ self.d) / (m @ self.F @ m))
         r = self.d - A * m
         p = self.phys(x4, s)
-        return float(r @ self.F @ r) + self.chi2_bao(p['H0'], p['OM'])[0]
+        return float(r @ self.F @ r) + self.chi2_bao(p['H0'], p['OM'], p['WB'], s)[0]
