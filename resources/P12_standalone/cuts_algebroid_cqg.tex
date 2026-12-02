@@ -169,38 +169,101 @@ with stabilisers $\so(1,1)\oplus\so(4)$ and $\so(3,1)\oplus\so(2)$. Each is a pr
 
 \section{The strata realised by cuts}\label{sec:realised}
 
+A plane section of $\dS_{5}$ has stabiliser $\so(4,1)$ whatever it is meant to describe, so the strata of~\eqref{eq:dims} are not stabilisers of plane sections. They are stabilisers of hypersurfaces adapted to a splitting of $\mathbb{R}^{5,1}$ into invariant subspaces of a solution's Killing algebra. A cut \emph{realises} a solution of $R_{ab}=\Lambda g_{ab}$ when its stabiliser is isomorphic to the solution's Killing algebra and the Killing fields of the stabiliser have, on the cut, the norms and inner products the solution's Killing fields have, up to constant normalisations such as the unit of time. By Theorem~\ref{thm:morphism} the structure function on such a stratum is the inverse induced metric of the realising cut, so what the cut is fixes what the structure function is. Throughout, $\Lambda=3/\alpha^{2}$, the value carried by the totally geodesic cut.
+
+\subsection{Schwarzschild--de~Sitter and Nariai}
+
+For Schwarzschild--de~Sitter, $f(r)=1-2M/r-r^{2}/\alpha^{2}$, the splitting is $\mathbb{R}^{1,1}\oplus\mathbb{R}^{3}\oplus\mathbb{R}$, with the boost $B_{01}$ for the static Killing field and the rotations of $\mathbb{R}^{3}$ for the spheres. Up to the reflection $X_{5}\mapsto-X_{5}$ there is exactly one invariant cut on which the boost has squared norm proportional to $f(r)$ at areal radius $r=|(X_{2},X_{3},X_{4})|$ and which reduces to $\Sigma_{0}$ at $M=0$:
+\begin{equation}\label{eq:sds-cut}
+X_{5}^{2}=\frac{2M\alpha^{2}}{r}.
+\end{equation}
+On it the boost has squared norm $-\alpha^{2}f$, so the cut's Killing horizons are the solution's horizons. Its stabiliser is exactly $\so(1,1)\oplus\so(3)$ for $M\ne0$, its offset from $\Sigma_{0}$ is the mass term, $X_{5}^{2}/\alpha^{2}=2M/r$, and no Killing field of $\dS_{5}$ is normal to it\rcpt{P12_the_schwarzschild_de_sitter_stratum_has_a_cut_with_its_isotropy_and_no_cut_carries_its_metric}. Its induced metric, the structure function's inverse on this stratum, is
+\begin{equation}\label{eq:sds-metric}
+-\alpha^{2}f\,\dd t^{2}+\Bigl[1+\frac{\alpha^{2}M}{2r^{3}}+\frac{\alpha^{2}f'^{2}}{4f}\Bigr]\dd r^{2}+r^{2}\dd\Omega^{2},
+\end{equation}
+which carries the solution's lapse, up to the unit of time, and its areal radius, but not its radial metric.
+
+The Nariai stratum is realised in the same way by the product cut $X_{3}^{2}+X_{4}^{2}+X_{5}^{2}=\alpha^{2}/3$, with stabiliser $\so(2,1)\oplus\so(3)$ and its two-sphere of radius $\alpha/\sqrt3=1/\sqrt\Lambda$, the merged horizon. Its other factor is $\dS_{2}$ of radius $\sqrt{2/3}\,\alpha$, so the cut carries the Nariai isotropy and two-sphere and not the Nariai metric, $\dS_{2}\times S^{2}$ with both radii $1/\sqrt\Lambda$. That metric is the product cut of the de~Sitter space of radius $\sqrt{2/\Lambda}$, not of the one of radius $\sqrt{3/\Lambda}$ used here.
+
+\subsection{No cut carries a metric whose Weyl invariants vary}
+
+That no cut carries the Schwarzschild--de~Sitter radial metric is not a feature of~\eqref{eq:sds-cut}. Gauss's equation for a hypersurface $\Sigma$ of a five-dimensional space of constant curvature $c'$ gives its curvature as $c'$ plus a quadratic in the second fundamental form. For the Schwarzschild--de~Sitter curvature at areal radius $r$ it is solvable only if $c'=1/\alpha^{2}+M/2r^{3}$, which varies with $r$, so for $M\ne0$ no hypersurface of any five-dimensional de~Sitter space carries the solution's metric on any open set. This is the de~Sitter counterpart of Kasner's theorem that no non-flat vacuum solution lies in flat five-space~\cite{Kasner1921}. The obstruction is general. If $\Sigma$ is Einstein, $R_{ab}=3c\,g_{ab}$, Gauss's equation makes its second fundamental form $K$, read as an endomorphism of the tangent space, satisfy
+\begin{equation}\label{eq:fialkow}
+K^{2}-(\operatorname{tr}K)\,K+3(c-c')=0 .
+\end{equation}
+The solutions are an umbilic, rank-one or null $K$, each of which leaves the Weyl tensor zero, or, when $c<c'$, a $K$ with eigenvalues $\pm s$ twice each, $s^{2}=3(c'-c)$, which makes every curvature invariant constant. This is the Lorentzian form of Fialkow's classification of Einstein hypersurfaces~\cite{Fialkow1938}. The Weyl invariants vary on Schwarzschild--de~Sitter and Kerr--de~Sitter, on both Bianchi~I solutions below, on Zipoy--Voorhees, and on van~Stockum's vacuum solutions, where $C_{abcd}C^{abcd}=3/(4\rho^{3})$ whatever $\Omega$. So none of them is the induced metric of a cut of any de~Sitter space\rcpt{P12_no_cut_carries_the_metric_of_a_member_whose_weyl_invariants_vary}, and what a cut can carry of them is their Killing data.
+
+\subsection{Kerr--de~Sitter}\label{sec:kds}
+
+Kerr--de~Sitter, in Carter's form with $\ell=\alpha$ and $\Xi=1+a^{2}/\ell^{2}$~\cite{Carter1968}, has Killing algebra $\so(1,1)\oplus\so(2)$. Continuity to $\Sigma_{0}$ at $M=0$ places the isotropy inside $\so(4,1)$, where the rotations commuting with the boost $B_{01}$ are, up to conjugacy, $J_{23}$. With the isotropy spanned by $T=B_{01}+AJ_{23}$ and $J_{23}$, the ratio $\langle T,J_{23}\rangle/\langle J_{23},J_{23}\rangle=A$ is constant on the cut. The solution's frame-dragging rate $\omega=-g_{t\phi}/g_{\phi\phi}$ is the constant $a/(a^{2}+\ell^{2})$ at $M=0$, the rotating frame of de~Sitter space, and depends on position for $M\ne0$. So no such cut carries the frame dragging the mass adds. Dropping continuity does not help. The closed generator is conjugate to $pJ_{23}+qJ_{45}$ with integers $p,q$. For a simple rotation the ratio above is again constant. For a double rotation the three entries of the isotropy's Gram matrix are affine functions of two quantities on $\dS_{5}$, so they satisfy a linear relation with constant coefficients, which Kerr--de~Sitter's entries satisfy at $M=0$ and not for $M\ne0$\rcpt{P12_in_the_two_killing_strata_the_killing_data_fix_no_cut}. No cut carries the frame dragging.
+
+What a cut can carry, one does. Match the lapse of the foliation orthogonal to the axial circles and the axial radius,
+\begin{equation}\label{eq:kds-cut}
+-X_{0}^{2}+X_{1}^{2}=\ell^{2}\Xi^{2}N^{2},\qquad X_{2}^{2}+X_{3}^{2}=g_{\phi\phi},\qquad N^{2}=-g_{tt}+\frac{g_{t\phi}^{2}}{g_{\phi\phi}},
+\end{equation}
+and keep $X_{4}=r\cos\theta$ at its $M=0$ value. Then $X_{5}^{2}$ is proportional to $M$, vanishes at $M=0$, equals $2M\ell^{2}/r$ at $a=0$, and is positive on the whole static region; the cut's stabiliser is exactly $\so(1,1)\oplus\so(2)$, and no Killing field of $\dS_{5}$ is normal to it\rcpt{P12_the_kerr_de_sitter_stratum_has_a_cut_with_its_isotropy_and_no_cut_carries_its_frame_dragging}. The construction makes one choice the spherical case did not need, the value of $X_{4}$, which the rotations of the two-sphere fix for Schwarzschild--de~Sitter. Continuity alone does not make it: $X_{4}=(1-2M)\,r\cos\theta$ agrees at $M=0$ and, with the same Killing data, gives a different cut with the same isotropy, vanishing $X_{5}$ at $M=0$ and positive $X_{5}^{2}$ on the static region. Carter's Killing tensor makes it. Its eigenvalues relative to the metric are $r^{2}$ and $-a^{2}\cos^{2}\theta$, each twice, on every member of the family, de~Sitter space included, so $r$ and $a\cos\theta$ are invariant functions there, and \emph{the value at $M=0$} means the same function of them at every mass\rcpt{P12_the_killing_tensor_fixes_the_kerr_de_sitter_cut}. The hidden symmetry that supplies the integral the two Killing vectors lack, counted in Section~\ref{sec:strata}, is also what fixes the cut.
+
+\subsection{Bianchi~I}
+
+The Bianchi~I solutions with $\Lambda>0$ have three commuting spacelike translations with Gram matrix $\mathrm{diag}(a_{1}^{2},a_{2}^{2},a_{3}^{2})$; in units $\alpha=1$ their mean scale factor is $(a_{1}a_{2}a_{3})^{1/3}=\sinh(3t)^{1/3}$. At late times the translations approach the three null translations of de~Sitter space in flat slicing, and on a cut invariant under those the three translations have equal norms, so the cut can carry the mean scale factor and not the shear. Matching the mean scale factor and proper time is a linear equation for $X_{5}$, whose one solution approaching $\Sigma_{0}$ at late times is
+\begin{equation}\label{eq:bianchi-cut}
+X_{5}=\sinh(3t)^{1/3}\int_{t}^{\infty}\sinh(3u)^{-4/3}\,\dd u .
+\end{equation}
+That cut carries the metric of the solution's volume average, $-\dd t^{2}+\sinh(3t)^{2/3}\dd\vec{x}^{\,2}$, exactly, and because it does not carry the shear its stabiliser is six-dimensional, the isotropic cosmology's, against the solution's three\rcpt{P12_the_bianchi_stratum_cut_carries_the_mean_expansion_exactly_and_not_the_shear}.
+
+No other cut does better. Every three-dimensional abelian subalgebra of $\so(5,1)$ with spacelike orbits is of one of three kinds: three null translations, as here; a simple rotation together with the two null translations orthogonal to its plane; or a boost with two rotations, the Cartan kind. (One containing a boost lies in that boost's centraliser, which leaves only the Cartan kind; one made only of rotations is a torus of at most two dimensions; the rest lie among the rotations and null translations fixing a null direction, where a rotation commutes only with the translations orthogonal to its plane.) The null translations have Gram matrix $V^{2}$ times a constant matrix and so carry no shear. In the mixed kind the two translations again have Gram matrix $V^{2}$ times a constant, which only a solution with two equal exponents matches. In the Cartan kind the three norms obey $-b^{2}+\rho_{1}^{2}+\rho_{2}^{2}=\alpha^{2}$, so the solution would need $\sum_{i}c_{i}a_{i}^{2}=\alpha^{2}$ for constants $c_{i}$; dividing by $\sinh(3t)^{2/3}$, with $T=\tanh(3t/2)$, this asks three powers of $T$ to sum to $2^{-2/3}T^{-2/3}(1-T^{2})^{2/3}$, whose expansion in powers of $T$ has infinitely many nonzero terms\rcpt{P12_no_cut_carries_the_killing_data_of_a_generic_bianchi_member}. Cuts with a three-dimensional abelian stabiliser exist (the Cartan kind has them), but none carries a generic Bianchi~I solution.
+
+The axisymmetric solution, whose two equal exponents give it a fourth Killing vector, does have a cut with exactly its isotropy, in the mixed kind. Its equal pair of translations goes to the two null translations and its third translation to the rotation. With $V=a_{2}$ and the flat-slicing distance from the rotation's fixed plane $\rho=m\,a_{1}/a_{2}$, for a constant $m>0$, the cut carries the Killing data exactly, and its stabiliser is the rotation, the two translations and the rotation of their plane, $\mathbb{R}\oplus\mathfrak{e}(2)$, the solution's own isometry algebra\rcpt{P12_the_axisymmetric_bianchi_member_has_a_cut_with_its_isotropy}. The third translation becomes a rotation, so the cut carries the solution with that direction closed into a circle of coordinate length $2\pi/m$. The cut is Lorentzian only after a time $t_{*}(m)$ at which its time direction turns null, with $t_{*}\to0$ as $m\to0$, so the solution's whole history is covered by the family of cuts rather than by one. Its extrinsic curvature decays at late times, so as the solution approaches de~Sitter space the cut becomes locally totally geodesic.
+
+\subsection{van~Stockum}
+
+The vacuum solutions of van~Stockum's class~\cite{vanStockum1937},
+\begin{equation}
+\rho\,\Omega\,\dd t^{2}-2\rho\,\dd t\,\dd\phi+\rho^{-1/2}(\dd\rho^{2}+\dd z^{2}),
+\end{equation}
+vacuum exactly when $\Omega$ is an axisymmetric harmonic function, have a Killing field $\partial_{\phi}$ that is null everywhere, so it cannot be realised by a rotation. A cut carrying it lies in the hypersurface on which the norm of the generator $Q$ realising $\partial_{\phi}$ vanishes and, being four-dimensional, is an open piece of it. Every element of $\so(5,1)$ commuting with $Q$ preserves the norm of $Q$ and so is tangent to the cut, and the centraliser of any element of $\so(5,1)$ has dimension at least the rank, three. So no cut has exactly the van~Stockum isotropy; with $Q=B_{01}+J_{23}$ the hypersurface is Lorentzian and its stabiliser five-dimensional\rcpt{P12_no_cut_has_the_van_stockum_isotropy}.
+
 \section{The two-Killing strata}\label{sec:twokilling}
+
+On the strata with two Killing vectors the Killing data fix less, because the orbit space is two-dimensional and the two Killing norms are generically independent functions on it: they serve as coordinates and carry no invariant information of their own. Kerr--de~Sitter needed its Killing tensor. The Zipoy--Voorhees solutions~\cite{Zipoy1966,Voorhees1970},
+\begin{equation}
+-e^{2U}\dd t^{2}+e^{-2U}\bigl[e^{2k}(\dd\rho^{2}+\dd z^{2})+\rho^{2}\dd\phi^{2}\bigr],
+\end{equation}
+have none, and show what is then left open. The cut
+\begin{equation}\label{eq:zv-cut}
+-X_{0}^{2}+X_{1}^{2}=\frac{e^{2U}}{\kappa^{2}},\qquad X_{2}^{2}+X_{3}^{2}=\rho^{2}e^{-2U},\qquad (X_{4},X_{5})=R\,(\cos\psi,\sin\psi),
+\end{equation}
+with $R^{2}=\alpha^{2}-e^{2U}/\kappa^{2}-\rho^{2}e^{-2U}$, carries both Killing norms exactly, the boost's up to the unit of time $1/\kappa$, for every constant $\kappa$ and every function $\psi(\rho,z)$, wherever $R^{2}>0$. With $\psi$ constant it is a region of $\Sigma_{0}$, stabiliser ten; with $\psi$ non-constant its stabiliser is exactly $\so(1,1)\oplus\so(2)$\rcpt{P12_in_the_two_killing_strata_the_killing_data_fix_no_cut}. As the mass goes to zero the cut tends to a region of $-X_{0}^{2}+X_{1}^{2}=1/\kappa^{2}$, the first of the dimension-seven product cuts~\eqref{eq:seven}, since these solutions have $\Lambda=0$ and their massless limit is Minkowski space. The free angle does not touch the bracket: on every cut of the family the Killing deformations close onto the deformation bracket with that cut's own $h^{ab}$. It does touch the structure function. Cuts with different $\psi$ carry the same Killing norms at each point of the orbit space and have different scalar curvatures there, so the Killing data alone designate a function's worth of structure functions\rcpt{P12_on_the_zipoy_voorhees_stratum_the_bracket_is_fixed_and_the_structure_function_is_not}.
+
+Several natural data do not fix the angle. The scalar curvature does not: the Schwarzschild--de~Sitter cut~\eqref{eq:sds-cut} does not carry the solution's. The four-volume does not: the Kerr--de~Sitter cut of Section~\ref{sec:kds} is not stationary for it among cuts with the same Killing data. Harmonicity in the angle does not: on the Schwarzschild--de~Sitter and Kerr--de~Sitter cuts, $\nabla\cdot(wR^{2}\nabla\psi)$ on the orbit space is nonzero both for $w=1$ and for $w$ the square root of minus the determinant of the Killing Gram matrix\rcpt{P12_neither_volume_nor_harmonicity_fixes_the_free_angle}.
+
+\emph{Carter's complex radius, read from the Ernst potential.} On Kerr--de~Sitter the Killing tensor gives $X_{4}=r\cos\theta$, and Carter's two eigenvalues are the real and imaginary parts of the complex radius $\zeta=r+ia\cos\theta$. Every stationary axisymmetric solution of $R_{ab}=\Lambda g_{ab}$ carries Ernst's potential $\mathcal{E}=f+i\chi$, with $f=-g(\partial_{t},\partial_{t})$ and $\chi$ the twist potential of $\partial_{t}$~\cite{Ernst1968}, which exists because the twist of a Killing vector is closed whenever $R_{ab}=\Lambda g_{ab}$. On Kerr--de~Sitter, in Carter's normalisation and with the orientation of $\chi$ fixed,
+\begin{equation}\label{eq:ernst-kds}
+\Xi^{2}\mathcal{E}+\frac{a^{2}}{\ell^{2}}=1-\frac{2M}{\zeta}-\frac{\zeta^{2}}{\ell^{2}},
+\end{equation}
+which on Kerr is $\mathcal{E}=1-2M/\zeta$, so that $\zeta=2M/(1-\mathcal{E})$ there\rcpt{P12_only_the_ernst_reading_of_carters_radius_continues_to_kerr_de_sitter}. Carter's radius is therefore read from the Ernst potential across $\Lambda$. On a static solution with $\Lambda=0$, $\operatorname{Re}\zeta=2M/(1-e^{2U})$ is the radius at which Schwarzschild of the same mass has the same lapse.
+
+The solutions with $\Lambda=0$ allow a second reading, and only they do. They carry Weyl's canonical coordinates~\cite{Weyl1917}: $\rho$, the square root of minus the determinant of the Killing Gram matrix, which the field equations make harmonic on the orbit space, and $z$, its harmonic conjugate. With $\sigma$ the half-length of a single rod on the axis and $R_{\pm}$ the distances from its ends in the $(\rho,z)$ half-plane, the prolate coordinates are $x=(R_{+}+R_{-})/2\sigma$ and $y=(R_{+}-R_{-})/2\sigma$. On Kerr, $\rho=\sqrt{\Delta}\sin\theta$, $z=(r-M)\cos\theta$, $\sigma=\sqrt{M^{2}-a^{2}}$, and Carter's radius is affine in $x$, $r=\sigma x+M$\rcpt{P12_the_weyl_invariants_kerrs_killing_tensor_uses_fix_the_zipoy_voorhees_cut}. The two readings agree on Kerr and Schwarzschild and part on Zipoy--Voorhees: $\operatorname{Re}\zeta=2\gamma m/\bigl(1-((x-1)/(x+1))^{\gamma}\bigr)$ differs from $m(x+\gamma)$ by $m(\gamma^{2}-1)/3x$ at large distance, so they agree only at $\gamma=1$\rcpt{P12_the_ernst_complex_radius_reads_carters_radius_off_kerr_and_designates_a_different_cut}. Within $\Lambda=0$ nothing tested separates them: the cut's existence, its isotropy, its regularity on the axis and Kerr's large-distance behaviour are kept by the affine reading and by corrections to it that vanish on every Kerr solution\rcpt{P12_the_large_distance_areal_behaviour_fixes_the_mass_in_the_two_killing_rule_and_the_tomimatsu_sato_cut}\rcpt{P12_a_correction_outside_the_rules_form_keeps_isotropy_axis_and_far_behaviour}. The strata separate them. For $\Lambda\ne0$ Weyl's $\rho$ is not harmonic, on Schwarzschild--de~Sitter or Kerr--de~Sitter, so there is no $z$, no rod coordinate and no affine reading, while the Ernst reading is defined and is exactly Carter's. A rule that reads Carter's radius on every stratum is the Ernst reading.
+
+The angular factor is the rod's $y$: on Kerr $\cos\theta=y$ at every point and for every rod length, so $y$ is the only function of the rod and the Weyl coordinates that is $\cos\theta$ on Kerr, and on a static solution the Ernst potential is real and carries no angle. The rule is
+\begin{equation}\label{eq:rule}
+X_{4}=(\operatorname{Re}\zeta)\,y .
+\end{equation}
+It agrees with Kerr's cut and with Schwarzschild's; it has Kerr's large-distance behaviour; as the mass goes to zero it tends to $X_{4}=z$, the cut of Minkowski space that carries its rotations; and on Zipoy--Voorhees at $\gamma=2$, where with $\sigma=m$ and mass $M=\gamma m$ it is $(\sigma x+M+m/x)\,y$, and on Tomimatsu and Sato's rotating $\delta=2$ solution~\cite{TomimatsuSato1972}, with mass $M$, prolate parameter $\sigma=Mp/2$ and angular momentum $M^{2}q$, it gives cuts that are Lorentzian and have exactly the solution's isotropy $\so(1,1)\oplus\so(2)$\rcpt{P12_the_ernst_complex_radius_reads_carters_radius_off_kerr_and_designates_a_different_cut}. Tomimatsu--Sato has no further Killing tensor up to valence seven at the solution examined, $p=3/5$~\cite{Vollmer2016}, and Zipoy--Voorhees none at $\gamma=2$, so neither supplies an independent value to test~\eqref{eq:rule} against. Two premises carry the rule: that one reading of Carter's radius serves every stratum, and that the angular factor uses no more than the rod and the Weyl coordinates. Given them, on the Zipoy--Voorhees and Tomimatsu--Sato strata the solution designates one cut, and with it one structure function.
 
 \section{The discrete symmetry of the horizon cubic}\label{sec:skeleton}
 
+The Schwarzschild--de~Sitter stratum meets the Nariai stratum where two horizons merge. The horizons are the roots of
+\begin{equation}\label{eq:cubic}
+r^{3}-\alpha^{2}r+2M\alpha^{2}=0,
+\end{equation}
+whose discriminant $-4\alpha^{4}(27M^{2}-\alpha^{2})$ vanishes at $\Lambda M^{2}=1/9$, the double root $r=1/\sqrt\Lambda$. There the geometry is $\dS_{2}\times S^{2}$ and the isotropy jumps from four to six, so the jump in the stratification and the degeneration of the metric's horizon structure occur at one place. The cubic has no quadratic term, so its roots sum to zero and form the $A_{2}$ root configuration~\cite{Humphreys1972}. Carried around the two points $2M=\pm2\alpha/(3\sqrt3)$ of the complex mass plane where two roots merge, the roots are permuted by the Weyl group $W(A_{2})=S_{3}$, and the map $(r,M)\mapsto(-r,-M)$, which sends the cubic to its negative, sends the root triple to its negative, the diagram automorphism; together they give $\mathrm{Aut}(A_{2})=S_{3}\times\mathbb{Z}_{2}$ of order twelve.
+
+A finer structure is carried by the residues. In units $\alpha=1$, with $p(r)=r^{3}-r+2M$, the pairing on functions over the root triple with entries $1/p'(r_{i})$, the residues of $1/p$, has signature $(2,1)$ and obeys the Euler--Jacobi identities $\sum_{i}1/p'(r_{i})=0$ and $\sum_{i}r_{i}/p'(r_{i})=0$. Since $f=-p/r$, the second is the vanishing of the sum of the signed inverse surface gravities over all three roots, the negative one included, a case of the general result that such sums over horizons are fixed by the asymptotic data~\cite{ZhaoLu2024}. The frame $e_{i}/\sqrt{p'(r_{i})}$ that makes the pairing the identity is not single-valued over the mass plane. Once around either merging point it returns as a quarter turn, the two merging roots exchanged and one of their frame vectors reversed, because $p'$ at the merging roots vanishes like the square root of the distance to the point. The two loops generate a holonomy group~\cite{AmbroseSinger1953} of order twenty-four whose elements are one identity, nine half-turns, eight three-fold and six four-fold rotations: the rotation group $O$ of the cube, abstractly $S_{4}\cong W(A_{3})$. Its image on the roots is $S_{3}$, and the elements fixing every root are the Klein four-group of even sign changes. Adjoining the central inversion $-1$, which lies outside $O$, gives the full octahedral group $O_{h}=W(B_{3})$ of order forty-eight, the signed permutations of three letters, which contains both $O$ and $\mathrm{Aut}(A_{2})$; it is the same extension by a central $\mathbb{Z}_{2}$ that carries $W(A_{2})$ to $\mathrm{Aut}(A_{2})$\rcpt{P12_the_transported_residue_frame_closes_the_cube_rotation_group}. The root system of $\so(6,\mathbb{C})$, the complexification of $\so(5,1)$, is $D_{3}\cong A_{3}$, so the holonomy group is isomorphic to the Weyl group of the complexified isometry algebra, with the $A_{2}$ of the cubic a sub-root-system. The correspondence is one of groups: the holonomy acts on the residue frame by rotations, where the Weyl group acts on its root space by reflections.
+
 \section{Scope}\label{sec:scope}
 
-% ---------------------------------------------------------------------------------------------
-% PLAN FOR THE SECTIONS NOT YET WRITTEN (source: corpus/algebroid_paper.tex, P12).  Assumed: dS_5 as the hyperboloid in R^{1,5};
-% a cut is a four-dimensional hypersurface; the named exact solutions.  No Cosmological Relativity premise.
-%  1 Introduction: the three brackets; the algebroid literature (BFW2013, BBBD2016, BSW2022, BW2018,
-%    BDS2024); Teitelboim's reduction on maximally symmetric backgrounds; HKT and the Lovelock remark;
-%    what is new: a base acted on by a finite algebra, and the strata of that base realised.
-%  2 Setting: dS_5, the cuts, the Killing decomposition xi = N n + N^a d_a; parametrised cuts; the symmetric
-%    cut and so(5,1) = h + m.
-%  3 The morphism (Theorem 1; receipt P12_the_killing_data_of_every_cut_carry_...): statement, proof;
-%    the zero anchor of the stabiliser on unparametrised cuts; the Atiyah sequence over the symmetric
-%    orbit and a splitting as a connection; Proposition (grading, Lean-checked); the coset identity
-%    eta_ab = h^cd d_c N_a d_d N_b + N_a N_b / alpha^2 and the level below (definite); the three signs
-%    (normal-normal sign, DeWitt supermetric, deformed brackets of loop quantum gravity).
-%  4 Isotropy stratification: dimensions 10,6,4,3,2,0; symmetric pairs {6,7,10}; seven excluded from
-%    so(4,1); orbit dimensions; the leak as base dependence; mass transverse (Kretschmann); the
-%    orientation-reversing component; first integrals per stratum (Kerr-de Sitter short by one).
-%  5 Strata realised as cuts: SdS cut and its metric; Nariai product cut; the Gauss-equation obstruction
-%    and Fialkow; Kerr-de Sitter (Carter fixes X4); Bianchi I (mean expansion; abelian subalgebras;
-%    axisymmetric member); van Stockum.
-%  6 The two-Killing strata: Zipoy-Voorhees family of cuts; what does not fix psi; the Ernst reading,
-%    Kerr-de Sitter identity, Weyl's rho not harmonic at Lambda != 0; the rule X4 = (Re zeta) y;
-%    Tomimatsu-Sato; the two premises.
-%  7 The horizon cubic's skeleton, briefly: Aut(A2) on the SdS roots, the orientation-reversing
-%    component as the mass reflection; the holonomy enlargement cited to the companion standalone.
-%  8 Scope: the finite reduction; what is and is not claimed.
-% ---------------------------------------------------------------------------------------------
+Everything here is a statement about the finite reduction. The algebra $\so(5,1)$ is fifteen-dimensional and the hypersurface-deformation algebra is not; Theorem~\ref{thm:morphism} identifies the Killing deformations of each cut with a subalgebra of its deformation algebroid, with the structure function computed rather than assumed, and says nothing about the representations of the full algebra or about deformations that are not Killing. The base is the space of cuts of one de~Sitter space. The isotropy strata, the symmetric pairs among them and the leak off them are properties of the action of $\so(5,1)$ on that base. The realisations of Section~\ref{sec:realised} carry Killing data and not metrics, as Fialkow's classification requires for every solution whose Weyl invariants vary, and on the strata where the Killing data leave the cut free the cut is fixed by Carter's Killing tensor on Kerr--de~Sitter and, under the two premises stated in Section~\ref{sec:twokilling}, by Carter's complex radius read from the Ernst potential on Zipoy--Voorhees and Tomimatsu--Sato. The discrete structure of Section~\ref{sec:skeleton} is a finite group; it is not a Lie algebra and implies none.
 
 \begin{thebibliography}{99}
 
@@ -261,6 +324,14 @@ with stabilisers $\so(1,1)\oplus\so(4)$ and $\so(3,1)\oplus\so(2)$. Each is a pr
 \bibitem{MaciejewskiPrzybylskaStachowiak2013} A.~J.~Maciejewski, M.~Przybylska and T.~Stachowiak, \emph{Nonexistence of the final first integral in the Zipoy--Voorhees space-time}, Phys.\ Rev.\ D \textbf{88} (2013) 064003.
 
 \bibitem{Vollmer2016} A.~Vollmer, \emph{Killing tensors in stationary and axially symmetric space-times}, arXiv:1602.08968 (2016).
+
+\bibitem{vanStockum1937} W.~J.~van~Stockum, \emph{The gravitational field of a distribution of particles rotating about an axis of symmetry}, Proc.\ R.\ Soc.\ Edinburgh \textbf{57} (1937) 135--154.
+
+\bibitem{Humphreys1972} J.~E.~Humphreys, \emph{Introduction to Lie Algebras and Representation Theory}, Graduate Texts in Mathematics \textbf{9} (Springer-Verlag, New York, 1972).
+
+\bibitem{ZhaoLu2024} P.~Zhao and H.~L\"u, \emph{Notes on sums over horizons}, Phys.\ Rev.\ D \textbf{110} (2024) 024028, arXiv:2407.13079.
+
+\bibitem{AmbroseSinger1953} W.~Ambrose and I.~M.~Singer, \emph{A theorem on holonomy}, Trans.\ Amer.\ Math.\ Soc.\ \textbf{75} (1953) 428--443.
 
 \end{thebibliography}
 
