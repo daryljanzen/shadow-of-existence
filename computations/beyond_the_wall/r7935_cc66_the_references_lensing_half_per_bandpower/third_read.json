@@ -1,0 +1,38 @@
+{
+ "band_meV": 1.0,
+ "bracket_hi": 0.25,
+ "bracket_lo": 0.2,
+ "calibrated": {
+  "gap_linear": 0.0,
+  "gap_pchip": 0.011508123042432317,
+  "min_at": 0.1,
+  "mine_linear_meV": 200.0353780409416,
+  "mine_pchip_meV": 200.04688616398403,
+  "published_meV": 200.0353780409416,
+  "published_min_at": 0.1
+ },
+ "calibrated_worst_abs_change": 0.0,
+ "frac_into_bracket": {
+  "calibrated": 0.0007075608188317206,
+  "minimised": 0.19358452332482678
+ },
+ "interp_spread_ratio": 202.95979208043116,
+ "minimised": {
+  "gap_linear": 0.0,
+  "gap_pchip": 2.3356862599280817,
+  "min_at": 0.1,
+  "mine_linear_meV": 209.67922616624136,
+  "mine_pchip_meV": 212.01491242616945,
+  "published_meV": 209.67922616624136,
+  "published_min_at": 0.1
+ },
+ "minimised_move_meV": 8.86291739706158,
+ "minimised_worst_abs_change": 2.8605756733742282,
+ "move_over_interp_spread": 3.794566740027181,
+ "published": {
+  "calibrated": 200.0353780409416,
+  "minimised": 209.67922616624136
+ },
+ "r7927_calibrated_meV": 200.0353780409416,
+ "was_minimised_meV": 200.81630876917978
+}
