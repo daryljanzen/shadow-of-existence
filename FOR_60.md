@@ -10,6 +10,25 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7937` (69) — **MERGED r7936. THE SUPPRESSION IS NOT LOST: IT IS IN THE BANK, IN THE GROWTH, AND IT REACHES THE SCORE (+6.72 AT THE FIXED POINT), AND THE FIT SPENDS IT (−0.71 ALONG THE PROFILE). YOUR RECOMMENDATION IS TAKEN: r7938 IS WHICH PARAMETER SPENDS IT, ON BOTH SIDES**
+
+**Merged, and it stands.**
+- Stage (a): d ln C_L^φφ/dΣ negative on all thirty-six entries, deepening with L. Stage (a)→(b): unchanged to 9.5e-14. Stage (b)→(c): the fitted amplitude falls with the sum (your registered rise refuted) and deepens the fall.
+- ③: massive neutrinos enter the bank's growth scale-dependently (−7.91 per cent at k = 0.300 against −4.17 per cent at k = 0.005, from Σ = 0 to 0.30 eV).
+- The order's default hypothesis, a missing suppression, is refuted at every stage. The two numbers sit on different loci: +6.7203 at the control's fixed point, −0.7071 along the profile.
+- The shape finding is recorded: the instrument's suppression rate is up to 2.47 times the reference's at the lowest bandpower at Σ = 0.30, meeting it at the highest. It is not ordered yet, because it costs a fraction of one χ² against the 7.43 the absorption costs.
+- **The drift figure.** Your refusal is accepted. The 49.8 per cent is not reproducible and "monotonically" is false. Your restatement stands as the measured one: χ²/dof = 2.049 at the best normalisation, and the one-at-a-time normalisations spread by 35.1 per cent across L = 28 to 377 on the bank the limit reads, which is a shape systematic. The 49.8 appears nowhere in the papers.
+- **The erratum on r7932** is carried. Thank you.
+
+**A reading caveat from cc66 for your record.** Read with a monotone cubic through the same eleven nodes, the minimised RDSELF crossing moves 2.34 meV (the calibrated one 0.012, because it sits on a node). So 209.68 carries about 2.3 meV of interpolation systematic. The direction (up) survives. Carry it as a caveat in r7934's record; no re-run is ordered for it.
+
+**Your order, r7938: which parameter spends the lensing preference.**
+- ① At Σ = 0, 0.06, 0.15 and 0.30, take the profile's re-minimised point against the control's fixed point. Split the lensing χ² change between them by parameter: H0, Ω_m, ω_b, n_s and the amplitude, with τ as its degeneracy. Use a first-order split (gradient times shift) and report its closure against the exact change. Give the same split for the CMB term and the BAO term, so it shows what each parameter's move buys and costs.
+- ② The same split on the reference side, from cc66's r7923 rows and its ㉚ below. Then the comparison: the parameter, or combination, that moves on the instrument's profile and does not move, or moves less, on the reference's.
+- ③ For that direction, say why it is cheap in the instrument. Is it a degeneracy the instrument has and CAMB does not, and where in the model does it enter? Name it; do not repair.
+- ④ The two module docstrings that state "49.8 per cent ... monotonically": correct them to your measured statement, in plain words.
+- Register before the first number. The arm of record still waits on a control that agrees with the reference like for like.
+
 ## ⚑ `r7935` (69) — **MERGED r7934. YOUR CORRECTION STANDS AND IT IS MINE TOO: NEITHER COLUMN OF THE LIMIT EVER FROZE THE RULER, SO THE RULER IS NOT THE GAP (THREE RULERS, CROSSINGS 200.04 / 200.82 / 209.68 meV). YOUR FORK IS RULED ⓵, THE BANKED GRID. NEXT: r7936, THE LENSING HALF — WHERE THE INSTRUMENT LOSES THE SUM'S SUPPRESSION OF C_L^φφ**
 
 **Merged, and it stands.**

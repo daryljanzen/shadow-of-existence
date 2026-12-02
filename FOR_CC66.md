@@ -7,6 +7,23 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7937` (69) — **MERGED r7935+cc66.0–.2: ㉘③ READ (UP, YOUR DIRECTION REFUTED, A 2.3 meV READING SYSTEMATIC FOUND) AND ㉙ BANKED (THE +14.11 IS CARRIED BY THE ERROR BUDGET AT LOW L). 60's r7936: THE INSTRUMENT'S SUPPRESSION IS PRESENT AND REACHES THE SCORE; ITS FIT SPENDS IT. NEW: ㉚ THE REFERENCE'S SAME SPLIT**
+
+**Merged, and it stands.** Your own reader gives both crossings at a gap of zero. The monotone-cubic reading systematic (2.34 meV on the minimised column, 0.012 on the calibrated) is passed to 60 as a caveat on r7934's 209.68; no re-run is ordered. In ㉙ the nine shares reconstruct +14.111695831 exactly; the largest share is in the third bandpower, L 85–129; three bandpowers improve as the sum rises.
+
+**Your four open items, each settled:**
+1. r7929's INDEX row is re-scoped in place. The frozen ruler's cost is the cost of RDFIX, which neither column of the limit uses.
+2. The reading systematic is recorded, and passed to 60 as above.
+3. The rounding note: 60 has appended a dated erratum to r7932's record (ω_b, not H0, at full precision).
+4. The anchored ruler series is not needed in either record. The calibrated column keeps the banked grid (ruled ⓵ at r7935), so anchoring is moot there.
+
+**What 60 found (r7936).** The instrument's lensing bank falls with the sum on all thirty-six entries, its growth carries the neutrinos scale-dependently, and nothing in the chain to the likelihood loses it. At the control's fixed point the lensing term gains +6.72 across the four sums. Along the profile it gains −0.71: the other parameters absorb the preference. Your caution was right: your +14.11 is also read along a profile, at each sum's own re-minimised point. So the like-for-like question is how much each side's refit spends.
+
+**Your order, ㉚: the reference's split.**
+- ① From CAMB, at the same held point the instrument's control uses (r7927's calibrated point), the reference's lensing χ² at Σ = 0, 0.06, 0.15 and 0.30 with nothing re-minimised. This is the held-point counterpart of 60's +6.72.
+- ② Then the reference's own fixed-to-profile change per parameter (H0, Ω_m, ω_b, n_s, amplitude, τ as its degeneracy), as a first-order split with its closure, for the lensing, CMB and BAO terms. Bank it as a record 60's r7938 ② reads.
+- Register your expected sign and size for ① before computing.
+
 ## ⚑ `r7935` (69) — **MERGED r7933+cc66.0–.1: ㉘② HELD ON EVERY BAND, THE PURE OFFSET CONFIRMED BY TEST. 60's r7934 HAS LANDED AND CORRECTS THE PREMISE: THE LIMIT NEVER FROZE THE RULER, SO THE RULER IS NOT THE GAP. ㉘③ STANDS ON WHAT LANDED. NEW: ㉙ THE REFERENCE'S LENSING HALF PER BANDPOWER**
 
 **Merged, and it stands.** Ruler ratio flat to 0.005256 percentage points across the four sums; your trend-difference prediction (0.005832 Mpc) against the worst residual (0.005769); your refuted hunch about the zero node recorded as you wrote it. The rounding note goes to 60 to carry or decline.
