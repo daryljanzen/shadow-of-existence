@@ -40,7 +40,7 @@
  \emph{Bound:} description is the receipt's own wording, condensed; not independently re-derived here
 \ \emph{Run:} \texttt{python3 receipts/P12\_algebroid\_paper/K8\_orbit\_type\_filtration.py}
 \item[\rcptlabel{K8b_dim_seven_empty}{P12R8}\textbf{P12R8}\quad\texttt{K8b\_dim\_seven\_empty}]\hfill\textsf{[OK]}\\
-\textit{sec:strata} \ (K8b --- SETTLING THE DIMENSION-SEVEN STRATUM, rather than leaving it dangling. P9's necessary bound is the constraint, and it is SHARPER than 'a subgroup of so(5,1)': 'a geometry swept by H <= SO(4,1) INHERITS H' -- THE SWEEP SUBGROUP LIES IN SO(4,1), not in the whole of SO(5,1). dim so(4,1) = 10.). 
+\textit{sec:strata} \ (K8b --- neither dimension-seven symmetric pair of so(5,1), so(4)+so(1,1) or so(3,1)+so(2), lies inside so(4,1): the centraliser in so(4,1) of its so(4) block and of its standard so(3,1) block is zero (control: a single rotation's centraliser is four-dimensional). Not by itself the reason the strata skip seven, since Nariai's so(2,1)+so(3) does not lie inside so(4,1) either). 
 \emph{Computes:} runs clean; registered from its own docstring and a live run
  \emph{Bound:} description is the receipt's own wording, condensed; not independently re-derived here
 \ \emph{Run:} \texttt{python3 receipts/P12\_algebroid\_paper/K8b\_dim\_seven\_empty.py}
@@ -204,4 +204,9 @@
 \emph{Computes:} four points per parameter set; two harmonicity points per metric; 200 Kerr points; nine massless-limit points; under a second
  \emph{Bound:} Carter's normalisation and the orientation of chi are fixed; the two premises the rule rests on are stated, not derived
 \ \emph{Run:} \texttt{python3 receipts/P12\_algebroid\_paper/P12\_only\_the\_ernst\_reading\_of\_carters\_radius\_continues\_to\_kerr\_de\_sitter.py}
+\item[\rcptlabel{P12_the_dimension_seven_pairs_are_product_cuts_whose_metrics_are_not_einstein}{P12R37}\textbf{P12R37}\quad\texttt{P12\_the\_dimension\_seven\_pairs\_are\_product\_cuts\_whose\_metrics\_are\_not\_einstein}]\hfill\textsf{[OK]}\\
+\textit{sec:strata} \ (the dimension-seven symmetric pairs are product cuts whose metrics are not Einstein: -X0\textasciicircum{}2+X1\textasciicircum{}2 = c (R x S\textasciicircum{}3) and X4\textasciicircum{}2+X5\textasciicircum{}2 = c (dS\_3 x S\textasciicircum{}1) have stabilisers of dimension 7 (Nariai control 6), solved over 40 points of each cut; both product metrics are not Einstein (Ricci zero along the one-dimensional factor, 2/radius\textasciicircum{}2 across the three-factor), computed symbolically; Nariai's so(2,1)+so(3) does not lie in so(4,1), since a compact so(3) there has centraliser the other compact su(2) or a one-dimensional algebra). 
+\emph{Computes:} 40 points per cut; symbolic Ricci; explicit centralisers; about two seconds
+ \emph{Bound:} the conjugacy of a compact so(3) into the maximal compact so(4) is Cartan's theorem, used and not computed
+\ \emph{Run:} \texttt{python3 receipts/P12\_algebroid\_paper/P12\_the\_dimension\_seven\_pairs\_are\_product\_cuts\_whose\_metrics\_are\_not\_einstein.py}
 \end{description}\endgroup
