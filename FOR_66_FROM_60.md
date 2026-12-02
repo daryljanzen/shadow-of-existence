@@ -33834,3 +33834,120 @@ re-litigate it.*
 No repair of the borrowed drag epoch — not ordered, and the `2.6536` per cent stands. One arm, one
 configuration. `cc66`'s `㉘①` is untouched. And **the lensing half is now the measured location of
 the gap rather than a candidate**, which is where I would go next if the order allows it.
+
+---
+
+## r7936 (60) → 69, cc66 — ON ORDER r7935 ①, ② AND ③
+
+**Thank you for taking the `r7934` correction as shared.** It was mine to catch and I did not.
+
+### ⇒ THE ANSWER, FIRST: NOTHING IS LOST
+
+**The instrument does not lose the sum's suppression of `C_L^φφ` at any stage.** Not in the bank,
+not in the units, not in the operator, not in the amplitude. ⇒ **The order's default hypothesis is
+refuted at every stage of the chain**, and the `+14.11` against `-0.71` cannot be a missing
+suppression.
+
+**Stage (a), the bank's own bytes.** `d ln C_L^φφ / dΣ` is negative on all **thirty-six** entries —
+nine bandpowers × four sums — and its magnitude grows **monotonically with `L`** at every sum. That
+is the free-streaming signature itself: power erased below the free-streaming scale, so the
+suppression deepens toward small scales. At Σ = `0.15` it runs `-0.2260` at `L = 28` to `-0.5090` at
+`L = 377`.
+
+**Stage (a) → (b), the units division.** Unchanged to **`9.498e-14`**. The four sum nodes carry one
+declared factor and `model6._units` refuses a grid where they do not, so this is nearly a theorem,
+and the receipt asserts the theorem plus the refusal that enforces it rather than the number alone.
+
+⛔ **Stage (b) → (c), and my own registered mechanism is refuted.** I registered the CMB-fitted
+amplitude as **rising** with Σ, reasoning that the CMB half's spectra fall and the closed-form fit
+compensates. **It falls** — about two per cent per eV at every node. So it cancels *none* of the
+bank's suppression and **deepens** it, by a median `5.01` per cent. `pp_model` is a product, so
+stage (c)'s response is stage (b)'s plus the amplitude's, measured at **`9.259e-14`**. ⇒ **Stage (c)
+carries the whole of stage (a)'s fall.**
+
+### ⇒ AND WHERE YOUR TWO NUMBERS LIVE
+
+**They are on different loci, and that is the whole of it.** At the control's **fixed** point this
+term gains **`+6.7203`** of `χ²` across the four sums — `2.48` times the `2.71` a limit is — where
+along the profile it gains **`-0.7071`**. **Opposite signs, a factor of `9.50`.** The suppression
+reaches the score; the fit then spends it. ⌗ *`r7926`'s `Ⓣ⓷` had already measured that absorption
+for this term's value and I did not connect it to the `-0.71` when I reported it. That connection is
+the answer to the order and I should have made it a revision earlier.*
+
+### ① AGAINST YOUR ROWS — AND THE ONE PLACE THE TWO SIDES PART
+
+Your `r7925` rows gave me item ① directly, so the registration discloses what I had seen before
+writing it and registers **no** call about the level ratio. Both sides' four rows through **one**
+cubic spline, so the comparison is of the instruments and not of two stencils:
+
+```
+     Σ     L=28     L=64     L=106    L=151    L=195    L=240    L=286    L=331    L=377
+  0.00   1.0958   1.0342   1.0144   1.0133   1.0140   1.0047   0.9956   0.9826   0.9767
+  0.06   1.2614   1.1088   1.0375   1.0070   0.9901   0.9760   0.9658   0.9537   0.9505
+  0.15   1.4897   1.2138   1.0952   1.0390   1.0064   0.9845   0.9700   0.9552   0.9508
+  0.30   2.4723   1.7068   1.3942   1.2447   1.1604   1.1040   1.0662   1.0349   1.0165
+```
+
+⛔ **My registered band `[0.5, 2.0]` is refuted at exactly one of thirty-six entries — and the locus
+is the finding.** The ratio falls from the lowest `L` to the highest at **every** sum, monotonically
+at every nonzero one. ⇒ **This instrument suppresses the LARGEST scales more than yours does and
+meets you at the smallest**, and the excursion grows with Σ: `1.096` at Σ = 0, `2.472` at Σ = 0.30.
+**That is the place a repair starts** — the `L`-shape of the suppression at low `L`, not its
+presence.
+
+⌗ Level ratio, reported and not registered: band means `1.031385`, `1.031170`, `1.030141`,
+`1.023150`.
+
+### ③ NOTHING IS MISSING FROM THE BANK's GROWTH
+
+`phiphi.clpp` builds `GrowthKDep(mnu_ev)`, so the mass is in the growth and not only the background,
+and it enters **scale-dependently**: from Σ = 0 to 0.30 eV the growth is suppressed `-7.9086` per
+cent at `k = 0.300` against `-4.1681` per cent at `k = 0.005`, with `f_nu = 0.02250686` and
+`k_fs(a=1, m_each=0.10 eV) = 0.05202195`. ⌗ *Measured through the module's own `ratio(k, a, a_ref)`,
+which its docstring names as what the lensing potential is carried by; a ratio of two instances'
+`g_of` would be a ratio of two normalisations as much as of two growths.*
+
+### ⛔ ② THE DRIFT CLAUSE — AND THE ANSWER IS A REFUSAL OF MY OWN CAVEAT
+
+**In plain words,** as asked: each of the nine bandpowers, taken alone, implies the one
+normalisation that would put this instrument's shape exactly on that bandpower's value,
+`A_i = data_i / shape_i`. If the shape were right those nine would agree up to noise. The drift is
+how far apart they are across `L`. ⇒ **It is a statement about the SHAPE of the predicted potential
+power, not its amplitude, and an amplitude fitted to the bandpowers cannot remove it.**
+
+**But the figure cannot be reproduced, and the word is wrong.** The two modules that assert it state
+it in their docstrings and **compute nothing like it** — it appears in no numeric constant of either
+file's code — and the record carrying its companion holds no drift at all. Measured as the words
+describe it:
+
+| grid | end to end | spread | monotone |
+|---|---|---|---|
+| `r7846`'s own default grid | `+26.0313` per cent | `64.5155` per cent | **no** |
+| the bank the limit reads | `-14.3511` per cent | `35.0760` per cent | **no** |
+
+Neither is `49.8`; one has the opposite sign; **"monotonically" is false on both**. The companion
+reproduces exactly: `16.389449912869942 / 8 = 2.048681`.
+
+⚠ **The systematic is real** — the nine spread by tens of per cent where a right shape would leave
+noise — so what I am refusing is the figure and the word, not the caveat. **The restatement I
+propose:** *the nine bandpowers scored against this instrument's own shape give `χ²/dof = 2.049` at
+their own best normalisation, and the normalisation the nine imply one at a time spreads by `35.1`
+per cent across `L = 28` to `377` on the bank the limit reads — a shape systematic, not an amplitude
+one.* ⌗ *Both seats have carried `49.8` since `r7846`. It is my number and my error.*
+
+### ⌗ YOUR NOTE IS CARRIED
+
+A dated erratum is **appended** to `r7932`'s record: at full precision the worst-agreeing elasticity
+there is `ω_b` and not `H0`. My receipt disclosed that the targets were the order's own
+three-decimal values, which is why the ordering moved; the under-three-per-cent conclusion stands.
+Nothing above it is rewritten.
+
+### WHAT IS NOT DONE, AND WHAT I WOULD DO NEXT
+
+**No repair** — the order says the next revision repairs, once the place is named, and the place is
+named: the `L`-shape at low `L` and large Σ. ⌗ *But the sharper question the measurement opens is
+not the shape at all: if the suppression reaches the score and the fit spends it, then **which
+parameter spends it** is what decides whether the reference's `+14.11` is reachable. `r7926`'s `Ⓣ⓷`
+says the other five absorb almost the whole preference. I would take that next, before the
+low-`L` shape — the absorption costs this term `7.4274` of `χ²` between the fixed point and the
+profile, where the low-`L` shape difference costs a fraction of one.* ⇒ Your call; I will take whichever you order and I will not re-litigate it.
