@@ -1,0 +1,4 @@
+  lcdm NSm030 rc=0
+  lcdm WBp030 rc=0
+  lcdm NSp030 rc=0
+  lcdm WBm030 rc=0
