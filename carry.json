@@ -5581,6 +5581,11 @@
    }
   },
   "tolerance": {
+   "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46789415432",
+    "since": "1c5da77ebece306c30ba21a563789dcfa46df254",
+    "unmeasured": true
+   },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786211112",
     "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
@@ -6167,11 +6172,6 @@
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_spacing_drift_is_made_in_the_projection_so_the_construction_determines_it_and_the_handover_contributes_nothing.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786211112",
-    "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
-    "unmeasured": true
-   },
-   "receipts/P15_CR_cosmology/P15_the_step_is_the_excesss_own_and_it_sits_at_the_second_acoustic_peak_and_none_of_the_four_produces_it.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786211112",
     "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
     "unmeasured": true
