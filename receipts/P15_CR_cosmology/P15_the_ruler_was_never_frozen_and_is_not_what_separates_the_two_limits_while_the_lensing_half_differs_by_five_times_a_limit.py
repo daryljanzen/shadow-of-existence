@@ -1,25 +1,35 @@
 # -*- coding: utf-8 -*-
-"""⛭⛭⛭ NEITHER COLUMN OF THE LIMIT OF RECORD CARRIED A FROZEN RULER, AND THE SELF-COMPUTED ONE
-REACHES ONLY THE MINISED COLUMN.
+"""⛭⛭⛭ THE RULER WAS NEVER FROZEN AND IS NOT WHAT SEPARATES THE TWO LIMITS -- THE LENSING HALF
+DIFFERS BY FIVE TIMES A LIMIT ACROSS THE SAME FOUR SUMS.
 
-COMPUTES: nothing physical, and it pins no model parameter.  The limit was read elsewhere; what is
-re-derived here is which ruler each column of it evaluates, read off the parse trees of the modules
-that build the columns, and a set of identities over three committed records.
+COMPUTES: nothing physical, and it pins no model parameter.  The limit was read elsewhere, twice,
+one closed envelope per column; what is re-derived here is which ruler each column evaluates -- read
+off the parse trees of the modules that build the columns -- and a set of identities over four
+committed records.
 ⛭ ** IT READS ONLY TRACKED BYTES. **
-** IT PINS AS RESULTS: ** that `RDFIX` -- the frozen-ruler mode -- is named in none of the three
-modules that assemble and read the limit, so the information the order priced as discarded was never
-discarded; that the calibrated column has carried a ruler which is already a function of the sum and
-of the parameters, whose BAO term spans `0.959285` of `χ²` across the four ordered sums where the
-minimised column's spans `0.021161`, a factor of `45`; that the split which made the term look flat
-makes `0` `attach` calls and so read a model with no ruler on it; that the banked ruler's own
-fixed-point sum trend sits `0.2717` per cent from the reference's where the self-computed one sits
-`0.9448` per cent from it, and that its level sits inside `0.1220` per cent of the reference's with
-no anchoring at all; and that `attach` ASSIGNS `chi2` on the model instance, so the calibrated
-column cannot reach `model3.chi2_bao` and cannot see the switch this revision wired.
-⚠ ** AND WHAT IS NOT CLAIMED: ** the drag epoch is still borrowed and the anchor removes its level
-error by construction rather than repairing it; one arm, one configuration; and the reference's
+** IT PINS AS RESULTS: ** that `RDFIX`, the frozen-ruler mode, is named in none of the three modules
+that assemble and read the limit, so the information the order priced as discarded was never
+discarded; that the calibrated column has carried a ruler already responsive in the sum and the
+parameters, whose BAO term spans `0.959285` of `chi2` across the four ordered sums where the
+minimised column`s spans `0.021161`, a factor of `45`; that the split which made the term look flat
+makes `0` `attach` calls and so read a model with no ruler on it; that `attach` ASSIGNS `chi2` on the
+model instance, so the calibrated column cannot reach `model3.chi2_bao` and comes back at
+`0.000e+00` node for node with the switch on, while the two rulers differ by `1.433658` Mpc at the
+control`s own point; that the column the switch DOES reach moves `+8.8629` meV -- inside the band
+registered at `1` to `30` and OPPOSITE to the registered direction -- because that column was
+minimising over `r_d` and a computed ruler can only cost it `chi2`; and that all three rulers put
+the crossing inside `9.6438` meV of each other against `146.0354` meV of distance to the
+reference`s, while the reference`s lensing term gains `+14.11` of `chi2` where this instrument`s
+gains `-0.707123`, a difference of more than five times the `2.71` that a limit is.
+⛔ ** AND THE THREE REGISTERED CALLS THAT FAILED ARE THE RESULT: ** the direction of the move, which
+is up and not down; the rise of the BAO term, which falls over the first three sums because the gap
+between the ruler the BAO data prefer and the one the anchored ruler supplies shrinks with the sum
+and changes sign; and the calibrated column`s move, which is exactly zero by construction.
+⚠ ** AND WHAT IS NOT CLAIMED: ** the drag epoch is still borrowed and the anchor removes its
+`2.6536` per cent level error by construction rather than repairing it; one arm, one configuration;
+a crossing on a closed envelope is an envelope crossing and never a limit; and the reference`s
 numbers are read as the order states them, so they are the target and not a measurement of this
-line's.
+line`s.
 
     python3 <this file>
 """
@@ -194,6 +204,101 @@ arm('Ⓗ⓷ at the control`s FIXED point the anchored self-computed ruler matche
 arm('Ⓗ⓸ the evaluator those readings come from failed none of its own fourteen wiring controls',
     not W.get('failed') and int(W.get('arms', 0)) >= 14,
     '%d arm(s), %s failed' % (int(W.get('arms', 0)), W.get('failed') or 'none'))
+
+# ── ⓶ the limit re-read, and the three registered calls that failed ──────────────────────────────
+L = json.loads(src(os.path.join(R7934, 'limit_rdself.json')))
+
+print('\n  ⓶  THE LIMIT RE-READ WITH THE SWITCH ON')
+print('  ' + '-' * 98)
+arm('Ⓘ⓵ the re-read`s own module failed no gate of its own, and it read the stamped control record '
+    'rather than a number retyped from it',
+    not L.get('gates_failed') and int(L.get('gates_ran', 0)) >= 20
+    and abs(float(L['control']['calibrated']['crossing_meV'])
+            - float(REC['calibrated']['crossing_meV'])) == 0.0,
+    '%d gate(s), %s failed; control crossing %.6f meV read back exactly'
+    % (int(L.get('gates_ran', 0)), L.get('gates_failed') or 'none',
+       float(L['control']['calibrated']['crossing_meV'])))
+
+#: ⛭ the inertness is a CONTROL and not a coincidence: the two rulers are shown to differ first
+_r = L['ruler_at_control']
+arm('Ⓘ⓶ with the switch ON the calibrated column comes back at `0.000e+00` node for node AND in its '
+    'crossing, while the two rulers differ by over a megaparsec at the control`s own point -- so '
+    'the zero is `attach`s doing and not a want of difference',
+    float(L['calibrated_worst_abs_change']) == 0.0
+    and abs(float(L['calibrated']['crossing_meV'])
+            - float(L['control']['calibrated']['crossing_meV'])) == 0.0
+    and abs(float(_r['banked_grid']) - float(_r['anchored'])) > 1.0,
+    'worst node %.3e, crossing %.6f against %.6f; rulers %.6f against %.6f Mpc'
+    % (float(L['calibrated_worst_abs_change']), float(L['calibrated']['crossing_meV']),
+       float(L['control']['calibrated']['crossing_meV']), float(_r['anchored']),
+       float(_r['banked_grid'])))
+
+_mv = float(L['minimised_move_meV'])
+arm('Ⓘ⓷ ⛔ the column the switch DOES reach moved, and UP: the registered direction is refuted and '
+    'the limit LOOSENS, while the minimum stays where it was',
+    _mv > 0.0 and float(L['minimised_worst_abs_change']) > 1e-3
+    and float(L['min_at']['minimised']) == float(L['min_at']['was_minimised']),
+    '%+.4f meV: %.4f against %.4f; minimum %.3f eV, unmoved'
+    % (_mv, float(L['minimised']['crossing_meV']),
+       float(L['control']['minimised']['crossing_meV']), float(L['min_at']['minimised'])))
+arm('Ⓘ⓸ and the registered BAND held where the direction did not -- the move is inside `1` to `30` '
+    'meV',
+    1.0 <= abs(_mv) <= 30.0, '|%.4f| meV' % _mv)
+
+#: ⛭ a split is a decomposition only if its parts RECONSTRUCT the total, and both columns` do
+_rec = max(abs(float(r['reconstruction'])) for w in ('minimised', 'calibrated')
+           for r in L['split'][w])
+arm('Ⓘ⓹ both columns` splits RECONSTRUCT their own totals exactly, so each is a decomposition and '
+    'not four differences that happen to land near a total',
+    _rec == 0.0, 'worst residual over both columns %.3e' % _rec)
+
+_gap = [float(v) for v in L['r_d_preferred_minus_used']]
+_bao = [float(r['bao']) for r in L['split']['minimised']]
+_kt = _bao.index(min(_bao))
+_kg = [abs(v) for v in _gap].index(min(abs(v) for v in _gap))
+arm('Ⓘ⓺ ⛔ the registered RISE of the BAO term is refuted, and the mechanism is an identity rather '
+    'than a story: the gap between the ruler the BAO data prefer at each node and the one the '
+    'anchored ruler supplies SHRINKS with the sum, CHANGES SIGN, and the term is least at exactly '
+    'the node where that gap is smallest',
+    all(b < a for a, b in zip(_gap, _gap[1:])) and _gap[0] > 0.0 and _gap[-1] < 0.0
+    and _kt == _kg,
+    'gap %s Mpc;  term %s;  both least at Σ = %s'
+    % (' '.join('%+.4f' % v for v in _gap), ' '.join('%.6f' % v for v in _bao), SUMS[_kt]))
+
+#: ⛭ the anchor must touch the LEVEL and nothing else, or the ruler's shape is partly the anchor's
+_rat = [float(v) for v in L['anchor_ratio']]
+arm('Ⓘ⓻ the anchor is a pure LEVEL shift: its ratio is ONE constant across the four nodes to the '
+    'last bit, so the ruler`s shape in the parameters is the unanchored integral`s',
+    (max(_rat) - min(_rat)) < 4.44e-16,
+    'ratio %.12f, spread %.3e' % (_rat[0], max(_rat) - min(_rat)))
+
+print('\n  ⇒  WHAT THE RULER WAS WORTH, AND WHERE THE GAP IS')
+print('  ' + '-' * 98)
+_three = [float(v) for v in L['three_crossings_meV']]
+_ref = float(L['reference_meV'][1])
+arm('Ⓙ⓵ ⛭ all three rulers -- banked grid, minimised, anchored self-computed -- put the crossing '
+    'inside ten meV of each other, against over a hundred and forty meV of distance to the '
+    'reference`s own number: the ruler is NOT what separates the two limits',
+    (max(_three) - min(_three)) < 10.0 and (min(_three) - _ref) > 140.0,
+    '%s meV, a spread of %.4f against a gap of %.4f to %.2f'
+    % (' / '.join('%.4f' % v for v in _three), max(_three) - min(_three),
+       min(_three) - _ref, _ref))
+_g, _gcc = float(L['lensing_gain']), float(L['lensing_gain_cc66'])
+arm('Ⓙ⓶ ⛭ and across the same four sums the reference`s lensing term GAINS where this instrument`s '
+    'LOSES, by a difference of more than five times the `2.71` that a limit is',
+    _gcc > 0.0 > _g and (_gcc - _g) > 5.0 * 2.71,
+    'this %+.6f against the reference`s %+.2f, a difference of %.4f against 2.71'
+    % (_g, _gcc, _gcc - _g))
+#: ⛭⛭ ⛔ ** AND THE TWO ARE NOT DIVIDED. **  *A `chi2` is not a meV.  `Ⓙ⓵` compares meV with meV and
+#:   `Ⓙ⓶` compares `chi2` with `chi2`; the receipt asserts that separation rather than leaving a
+#:   reader to notice it, because the one bar this line has set wrongly twice is a ratio between
+#:   two quantities that do not share a unit.
+arm('Ⓙ⓷ the two comparisons are kept inside their own units -- the rulers` reach in meV, the '
+    'lensing halves in `chi2` -- and the record carries both without a ratio between them',
+    'three_crossings_meV' in L and 'lensing_gain' in L
+    and 'lensing_gain_cc66' in L and not any(k.endswith('_per_chi2') or k.endswith('_per_meV')
+                                             for k in L),
+    'the record holds %d key(s) and none divides a chi2 by a meV' % len(L))
 
 print('\n  ran %d arm(s), %d failed' % (len(ARMS), len(FAILS)))
 if FAILS:

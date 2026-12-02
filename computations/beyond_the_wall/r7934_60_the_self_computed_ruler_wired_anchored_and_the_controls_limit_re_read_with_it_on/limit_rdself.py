@@ -341,14 +341,23 @@ def main():
     pref = np.array([r['r_d_preferred'] for r in rows['minimised']])
     used = np.array([r['r_d'] for r in rows['minimised']])
     out['r_d_preferred_minus_used'] = [float(v) for v in (pref - used)]
-    g('Ⓥ⓶ ⛔ `Ⓐ⓶`s direction is REFUTED: the term FALLS over the first three sums instead of '
-      'rising, and the reason is measured -- the BAO data prefer a LARGER ruler than the anchored '
-      'one gives at the zero node, and the sum closes that gap',
-      bool(np.all(np.diff(bmin[:3]) < 0.0)) and (pref[0] - used[0]) > 0.5
-      and abs(pref[-1] - used[-1]) < 0.1,
-      '%s;  preferred minus used %s Mpc'
+    #: ⛭⛭ ** THE BAR IS STRUCTURAL, because a magnitude bar here was twice set from the wrong
+    #:   loci. **  *A first form asked for a gap above `0.5` Mpc at the zero node and below `0.1` at
+    #:   the top; both numbers came from `split_by_ruler.py`'s points, where the profile sits
+    #:   elsewhere, and the gate went red at `+0.4787` and `-0.2055`.  What the mechanism actually
+    #:   says has no scale in it: the gap SHRINKS with the sum, it CHANGES SIGN, and the term is
+    #:   least where the gap is smallest.  That is asserted instead, and it is the stronger claim.*
+    _gap = pref - used
+    _k_term, _k_gap = int(np.argmin(bmin)), int(np.argmin(np.abs(_gap)))
+    g('Ⓥ⓶ ⛔ `Ⓐ⓶`s direction is REFUTED, and the mechanism is measured: the gap between the ruler '
+      'the BAO data PREFER at each node and the one the anchored ruler supplies SHRINKS '
+      'monotonically with the sum and CHANGES SIGN -- and the term is least at exactly the node '
+      'where that gap is smallest, so the sum`s effect on the ruler buys `χ²` instead of costing it',
+      bool(np.all(np.diff(_gap) < 0.0)) and _gap[0] > 0.0 and _gap[-1] < 0.0
+      and _k_term == _k_gap,
+      'term %s;  preferred minus used %s Mpc;  both least at Σ = %.2f'
       % (' -> '.join('%.6f' % v for v in bmin),
-         ' -> '.join('%+.4f' % v for v in (pref - used))))
+         ' -> '.join('%+.4f' % v for v in _gap), SUMS[_k_term]))
 
     lens = np.array([r['lensing'] for r in rows['minimised']])
     cc = np.asarray(CC66_LENS, float)

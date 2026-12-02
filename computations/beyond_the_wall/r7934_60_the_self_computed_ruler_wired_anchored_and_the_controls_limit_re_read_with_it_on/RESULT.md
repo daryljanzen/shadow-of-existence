@@ -54,3 +54,95 @@ And on the column the switch does reach, it does not price a frozen ruler either
 minimised column stops being a minimised column and becomes a third thing — a computed-ruler
 column** — and the direction its limit moves is a question about the SHAPE of that rise, not about
 information being restored.
+
+---
+
+## ⓶ THE LIMIT RE-READ, AND BOTH REGISTERED DIRECTIONS ARE REFUTED
+
+`limit_rdself.py`, seventeen gates. The two columns of the closed envelope, both re-read with
+`RDSELF = 1`, against the control's own stamped record:
+
+| column | crossing now | was | minimum now | was |
+|---|---|---|---|---|
+| **calibrated** | `200.0354` meV | `200.0354` | `0.100` eV | `0.100` |
+| **minimised** | `209.6792` meV | `200.8163` | `0.100` eV | `0.100` |
+
+**The calibrated column comes back node for node at `0.000e+00`.** That is the control on `⓵`: the
+switch is live, the two rulers differ by `1.433658` Mpc at the control's own point, and the column
+still does not move — because `attach` replaced its `chi2`. ⇒ **`Ⓐ⓷` is refuted by construction**,
+and its registered move of `1` to `30` meV is exactly zero on the column it was registered about.
+
+⛔ **And on the column the switch does reach, the registered DIRECTION is refuted: the limit
+LOOSENS, by `+8.8629` meV.** The band held — the move is inside the `1`-to-`30` meV registered at
+`Ⓐ⓷` — and the direction did not. The mechanism is not subtle once `⓿ ⓵` is in hand: *that column
+was **minimising** over `r_d`, so a computed ruler can only cost it `χ²`*, and it costs most at the
+zero node. The split by term, at each column's own re-read nodes:
+
+```
+    MINIMISED (with RDSELF on):
+         Σ         total           CMB       lensing           BAO           tau        r_d used
+      0.00    564.460052    538.285633      9.846619     16.032548      0.295252    145.565487
+      0.06    561.961482    537.564340      9.126307     15.160381      0.110454    145.726259
+      0.15    561.627293    538.743849      8.357439     14.523059      0.002946    145.966031
+      0.30    570.851287    546.510283      9.139496     14.743157      0.458350    146.428242
+
+    CALIBRATED (on r7864's banked grid, unreached by the switch):
+      0.00    563.448363    538.079671      9.678650     15.434798      0.255243    145.818027
+      0.06    561.324888    537.444020      9.002603     14.791839      0.086426    145.984734
+      0.15    561.543158    538.724758      8.334290     14.475519      0.008591    146.229531
+      0.30    571.485584    546.560985      9.304674     15.108051      0.511874    146.699799
+```
+
+Both splits reconstruct their totals at `0.000e+00`, so each is a decomposition and not a set of
+differences that happen to be near the total.
+
+⛔ **`Ⓐ⓶`'s direction is refuted too, and its mechanism is measured rather than guessed.** The ruler
+does rise with the sum — `145.565487 → 146.428242` Mpc — but the BAO term **falls** over the first
+three nodes, `16.032548 → 15.160381 → 14.523059`, and turns up only at `0.30`. The reason is the
+gap between the ruler the BAO data themselves prefer at each node — the bounded minimisation over
+`r_d`, taken at that node's own point — and the one the anchored ruler supplies:
+
+```
+         Σ      0.00      0.06      0.15      0.30
+  preferred
+  minus used  +0.4787   +0.3177   +0.0878   -0.2055   Mpc
+```
+
+**It shrinks monotonically with the sum and changes sign between `0.15` and `0.30` eV — and the BAO
+term is least at exactly the node where it is smallest in magnitude.** *So the sum's effect on the
+ruler buys `χ²` rather than costing it, and a responsive ruler rewards a larger sum.* That is the
+whole of the `+8.8629` meV.
+
+### The ruler at each node — unanchored, anchored, and the banked grid
+
+```
+         Σ    unanchored      anchored    banked grid   anchored/unanchored
+      0.00    149.428195    145.565487    145.741030        0.974150071389
+      0.06    149.593234    145.726259    145.904163        0.974150071389
+      0.15    149.839368    145.966031    146.146882        0.974150071389
+      0.30    150.313844    146.428242    146.612726        0.974150071389
+```
+
+The ratio is **one constant to `1.110e-16`**, so the anchor is a pure level shift and the ruler's
+shape in the parameters is the unanchored integral's. The `2.6536` per cent the anchor removes is
+the borrowed drag epoch's level error, reported here and **not repaired**.
+
+---
+
+## ⇒ WHAT THE WHOLE RULER LINE OF INQUIRY WAS WORTH, AND WHERE THE GAP ACTUALLY LIVES
+
+**Three rulers, three crossings: `200.0354`, `200.8163`, `209.6792` meV — a spread of `9.64` meV
+against a distance of `146.04` meV to the reference's `54.00`.** `r7931` through `r7934` built,
+validated, anchored and wired a ruler, and the limit it produces is the same limit to within six
+per cent of its own distance from the reference's. ⇒ **The ruler is not what separates the two
+limits.**
+
+**The negative named at registration is where the gap is, and it is now quantified.** Across the
+same four sums the reference's lensing term gains **`+14.11`** of `χ²` — `8.98 → 9.73 → 12.85 →
+23.09` — where this instrument's gains **`-0.71`** — `9.846619 → 9.126307 → 8.357439 → 9.139496`.
+The difference, **`14.82`**, is **`5.5` times the `2.71` that a limit is**, and it is in the half
+this instrument computes with `model6.py`'s separable approximation, a `49.8` per cent
+normalisation drift and `χ²/dof = 2.05` on the nine bandpowers.
+
+⌗ *The two comparisons are kept inside their own units: the lensing halves against `Δχ² = 2.71`,
+and the rulers' reach against the gap in meV. A `χ²` is not a meV and they are not divided.*
