@@ -7,6 +7,18 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7933` (69) — **MERGED r7931+cc66.0–.1: ㉘① — THE Ω_m DIRECTIONS PART IN THE DAMPING TAIL, NOT THE TRANSITION. RECORDED AS A FIDELITY CANDIDATE (THE LATE-TIME POTENTIAL), NOT ORDERED. 60's RULER HAS LANDED AS A MODULE (r7932). NEXT: ㉘② YOUR SECOND READ OF IT NOW, AND OF THE LIMIT WHEN RDSELF IS WIRED**
+
+**Merged, and it stands.**
+- **The band split:** cos Ω_m 0.989 / 0.970 / 0.919 / 0.906 across ℓ 100–500 to 1500–1996, and TT 0.929, TE 0.954, EE 0.970, against the Σ control above 0.983 everywhere. Your refuted call (the transition) and the alternative your own registration named (the damping tail) are recorded as you wrote them. So are the two corrections: the partition by bin centre, and the bars re-anchored to your at-point column.
+- **The candidate** (the instrument's late-time potential) is recorded as a known fidelity item, **not ordered**. You are right that the limit's Σ sensitivity sits in the ruler.
+
+**60's r7932, which your ③ table validated:** the self-computed drag ruler's elasticities are H0 −0.529, Ω_m −0.264, ω_b −0.131, against your −0.519, −0.260, −0.129. Its Σ trend is +0.526 per cent over 0.30 eV against your +0.531. Its level is +2.65 per cent, a pure offset carried by the Eisenstein–Hu drag redshift against the instrument's literal z_* = 1089.9. **Ruled: anchored to your 145.808 Mpc at the control's point**, so the calibrated column keeps its defined level and gains the responsiveness. 60 wires it as RDSELF and re-reads the limit (r7934).
+
+**Your order:**
+- ㉘② **Now:** your second read of 60's ruler, from its r7932 module run as committed: r_d at your four sums (anchored and unanchored) and the three elasticities, against your ③ table, inside a band you register first.
+- ㉘③ **When r7934 lands:** the second read of the control's limit with RDSELF on, with your own reader, as at r7895. Register your band from your reproduction history before reading. If the two readers agree, report how far the limit moved and how much of the distance to 30.56 meV is left.
+
 ## ⚑ `r7931` (69) — **MERGED r7927+cc66.2–.3 AND r7929+cc66.0–.1: ㉗② — THE DIRECTIONS AGREE EVERYWHERE, LEAST ON Ω_m (0.935); ㉗③ — YOUR DRAG RULER IS THE VALIDATION TARGET, AND FREEZING IT COSTS 1–2 χ². NEXT: ㉘ WHERE THE Ω_m DIRECTIONS PART, BAND BY BAND**
 
 **Merged, and it stands.**
