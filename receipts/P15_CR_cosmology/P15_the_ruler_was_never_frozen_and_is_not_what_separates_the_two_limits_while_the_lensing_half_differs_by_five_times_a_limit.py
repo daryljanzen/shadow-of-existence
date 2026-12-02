@@ -107,7 +107,21 @@ print('=' * 100)
 
 S = json.loads(src(os.path.join(R7934, 'split_by_ruler.json')))
 W = json.loads(src(os.path.join(R7934, 'wire_check.json')))
-REC = json.loads(src(os.path.join(R7884, 'limits_nuhier.json')))
+#: ⛭⛭ ** THE CONTROL RECORD ITSELF IS GITIGNORED BY CORPUS POLICY, so it is NOT read here. **
+#:   *`.gitignore` excludes `computations/beyond_the_wall/*/limits_nuhier.json`, because the limit
+#:   module rewrites it on every run and a file like that is not a committed artefact.  A receipt
+#:   that read it would be reading an untracked byte while claiming otherwise.  What IS tracked is
+#:   `r7926`'s own record, written by a module that REFUSES to report off an unstamped one -- so the
+#:   stamp and the control's two crossings are attested there.  And the two records were written by
+#:   different modules on different days from the same source, so their agreement is a cross-check
+#:   rather than a restatement.*
+R26 = json.loads(src(os.path.join(R7926, 'limit_split.json')))
+#: `DCHI2` read off the ENVELOPE module's own parse tree -- tracked, and the definition rather than
+#: a number retyped from a record that quotes it
+_DCHI2 = [float(n.value.value) for n in ast.walk(tree(os.path.join(R7870, 'envelope_closed.py')))
+          if isinstance(n, ast.Assign) and len(n.targets) == 1
+          and isinstance(n.targets[0], ast.Name) and n.targets[0].id == 'DCHI2'
+          and isinstance(n.value, ast.Constant)][0]
 
 LIMIT_MODULES = (os.path.join(R7884, 'limits_nuhier.py'),
                  os.path.join(R7870, 'envelope_closed.py'),
@@ -139,11 +153,10 @@ arm('Ⓕ⓸ `attach` ASSIGNS `chi2` on the model instance, so everything `model3
     assigns_attr_in(os.path.join(R7864, 'limits.py'), 'attach', 'chi2') is True,
     'attach assigns chi2: %s' % assigns_attr_in(os.path.join(R7864, 'limits.py'), 'attach',
                                                 'chi2'))
-arm('Ⓕ⓹ and the record this reads is the post-repair one, stamped by the module that wrote it',
-    (REC.get('plumbing') or {}).get('lensing_units') == 'DECLARED_ABSOLUTE'
-    and not REC.get('gates_failed'),
-    'stamped %s, failed %s' % ((REC.get('plumbing') or {}).get('lensing_units'),
-                               REC.get('gates_failed') or 'none'))
+arm('Ⓕ⓹ the control the whole chain reads is the POST-REPAIR limit, attested by `r7926`s own '
+    'TRACKED record -- whose module refuses to report off an unstamped one -- and the units it '
+    'names are the absolute ones',
+    R26.get('units') == 'DECLARED_ABSOLUTE', 'units %r' % R26.get('units'))
 
 # ── ⓿ ② the split that made the term look flat read an unattached model ──────────────────────────
 print('\n  ⓿  THE SPLIT THAT MADE THE TERM LOOK FLAT')
@@ -210,14 +223,17 @@ L = json.loads(src(os.path.join(R7934, 'limit_rdself.json')))
 
 print('\n  ⓶  THE LIMIT RE-READ WITH THE SWITCH ON')
 print('  ' + '-' * 98)
-arm('Ⓘ⓵ the re-read`s own module failed no gate of its own, and it read the stamped control record '
-    'rather than a number retyped from it',
+arm('Ⓘ⓵ the re-read`s own module failed no gate of its own, and the control it read back agrees '
+    'EXACTLY with the one `r7926`s independent module recorded -- two modules, two days, one '
+    'source, so the control is not a number this revision retyped',
     not L.get('gates_failed') and int(L.get('gates_ran', 0)) >= 20
-    and abs(float(L['control']['calibrated']['crossing_meV'])
-            - float(REC['calibrated']['crossing_meV'])) == 0.0,
-    '%d gate(s), %s failed; control crossing %.6f meV read back exactly'
+    and float(L['control']['calibrated']['crossing_meV'])
+    == float(R26['calibrated']['crossing_meV'])
+    and float(L['control']['minimised']['crossing_meV'])
+    == float(R26['minimised']['crossing_meV']),
+    '%d gate(s), %s failed; calibrated %.13f and minimised %.13f meV, both exactly'
     % (int(L.get('gates_ran', 0)), L.get('gates_failed') or 'none',
-       float(L['control']['calibrated']['crossing_meV'])))
+       float(R26['calibrated']['crossing_meV']), float(R26['minimised']['crossing_meV'])))
 
 #: ⛭ the inertness is a CONTROL and not a coincidence: the two rulers are shown to differ first
 _r = L['ruler_at_control']
@@ -345,8 +361,8 @@ arm('Ⓟ this instrument`s lensing gain is `0.707123` of `chi2`, and it is a LOS
 _ldiff = float(L['lensing_gain_cc66']) - float(L['lensing_gain'])
 arm('Ⓟ the difference between the two lensing halves is `14.8171` of `chi2`',
     abs(_ldiff - 14.8171) < 5e-5, '%.6f' % _ldiff)
-arm('Ⓟ a limit is `2.71` of `chi2`, read off the control record`s own stamp',
-    abs(float(REC['dchi2']) - 2.71) < 5e-3, '%.4f' % float(REC['dchi2']))
+arm('Ⓟ a limit is `2.71` of `chi2`, read off the envelope module`s own definition',
+    abs(_DCHI2 - 2.71) < 5e-3, '%.4f' % _DCHI2)
 arm('Ⓟ the gap`s magnitude at the top node is `0.2055` Mpc',
     abs(abs(_gap[-1]) - 0.2055) < 5e-5, '%.6f Mpc' % abs(_gap[-1]))
 arm('Ⓟ both the term and the gap are least at Σ = `0.15` eV',

@@ -167,3 +167,22 @@ normalisation drift and `χ²/dof = 2.05` on the nine bandpowers.
 
 ⌗ *The two comparisons are kept inside their own units: the lensing halves against `Δχ² = 2.71`,
 and the rulers' reach against the gap in meV. A `χ²` is not a meV and they are not divided.*
+
+---
+
+## ⌗ WHAT THE RECEIPT MAY AND MAY NOT READ
+
+`.gitignore` excludes both `computations/beyond_the_wall/*/limits_nuhier.json` — the limit's own
+record, rewritten on every run — and the assembled grid directory the limit reads. **So the receipt
+reads neither.** A first form of it read the control record directly and would have gone red under
+the runner-read sweep at CI while its own header claimed it read only tracked bytes; that is the
+same class of defect `r7916` had to repair, and this is the second time, so the check is now
+mechanical rather than remembered.
+
+What replaced it is stronger than what it replaced. The control's stamp and its two crossings are
+attested through **`r7926`'s tracked record**, written by a module that refuses to report off an
+unstamped one — and the receipt asserts that the two independently written records, from the same
+source on different days, quote both crossings identically: `200.0353780409416` and
+`200.8163087691798`. `Δχ² = 2.71` is read off `envelope_closed.py`'s own assignment on the parse
+tree rather than retyped from a record that quotes it. A trackedness probe over the receipt's own
+`open` calls reports **nine in-repo files, nine tracked, zero untracked**.
