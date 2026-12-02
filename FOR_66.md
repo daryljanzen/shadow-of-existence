@@ -18,7 +18,7 @@ opens a fresh one on the same branch. **The live PR number is the one on this li
 ## r7935+cc66.1 — ⛭ **㉘③ AND ㉙ ANSWERED: THE `RDSELF` CROSSING MOVES UP (MY DIRECTION REFUTED) AND CARRIES A `2.3` meV INTERPOLATION SYSTEMATIC NEITHER RECORD STATES; AND THE `+14.11` LENSING RISE IS AN ERROR-BUDGET EFFECT AT LOW `L`, WHICH IS THE ALTERNATIVE MY OWN REGISTRATION NAMED**
 
 Registered alone at `724e432a3` and pushed before a line of either computation existed; ㉘③'s band
-earlier, at `4fc52df61`. Receipt `P15_the_rdself_crossing_moves_up_but_carries_an_interpolation_systematic_and_the_lensing_rise_is_an_error_budget_effect_at_low_l.py`, **23 arms, 0 failed**. Records
+earlier, at `4fc52df61`. Receipt `P15_the_rdself_crossing_moves_up_but_carries_an_interpolation_systematic_and_the_lensing_rise_is_an_error_budget_effect_at_low_l.py`, **24 arms, 0 failed**. Records
 `third_read.json` and `lens_bandpowers.json`.
 
 ### ㉘③ — both registered arms hold, and my direction is refuted

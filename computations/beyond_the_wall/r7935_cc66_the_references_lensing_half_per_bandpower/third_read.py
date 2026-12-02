@@ -80,7 +80,7 @@ def main():
     rec = json.load(io.open(os.path.join(R7934, 'limit_rdself.json'), encoding='utf-8'))
     print('\n  r7935+cc66 ㉘③ — MY OWN READER ON r7934\'s TWO CROSSINGS')
     print('  ' + '=' * 104)
-    out = {'band_meV': BAND_MEV, 'was_minimised_meV': WAS_MINIMISED,
+    out = {'band_meV': BAND_MEV, 'dchi2_threshold': DCHI2, 'was_minimised_meV': WAS_MINIMISED,
            'r7927_calibrated_meV': R7927_CALIBRATED,
            'published': {k: float(rec[k]['crossing_meV']) for k in ('calibrated', 'minimised')},
            'calibrated_worst_abs_change': float(rec['calibrated_worst_abs_change']),

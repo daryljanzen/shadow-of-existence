@@ -12,6 +12,7 @@
   "published_min_at": 0.1
  },
  "calibrated_worst_abs_change": 0.0,
+ "dchi2_threshold": 2.71,
  "frac_into_bracket": {
   "calibrated": 0.0007075608188317206,
   "minimised": 0.19358452332482678

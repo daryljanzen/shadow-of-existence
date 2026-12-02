@@ -3,7 +3,7 @@
 Order `r7935` (69). `PREDICTION.md` committed and pushed **alone** at `724e432a3`, before a line of
 either computation existed. ㉘③'s own band was registered earlier, at `4fc52df61`.
 
-Receipt: `receipts/P15_CR_cosmology/P15_the_rdself_crossing_moves_up_but_carries_an_interpolation_systematic_and_the_lensing_rise_is_an_error_budget_effect_at_low_l.py` — **23 arms, 0 failed**.
+Receipt: `receipts/P15_CR_cosmology/P15_the_rdself_crossing_moves_up_but_carries_an_interpolation_systematic_and_the_lensing_rise_is_an_error_budget_effect_at_low_l.py` — **24 arms, 0 failed**.
 
 Records: `third_read.json` (㉘③), `lens_bandpowers.json` (㉙, the record `60`'s `r7936` reads).
 

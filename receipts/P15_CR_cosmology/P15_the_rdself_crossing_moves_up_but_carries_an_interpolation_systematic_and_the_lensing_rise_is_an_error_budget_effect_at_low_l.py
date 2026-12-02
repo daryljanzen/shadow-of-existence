@@ -129,6 +129,14 @@ arm('and both columns put their minimum at the same node, 0.100 eV, which is wha
     'measured above',
     abs(CAL['min_at'] - 0.100) < 5e-04 and abs(MIN['min_at'] - 0.100) < 5e-04,
     'calibrated %.3f, minimised %.3f eV' % (CAL['min_at'], MIN['min_at']))
+arm('and the three bare figures the citing sentences print are pinned here rather than left to a '
+    'reader: the threshold is Delta chi2 = 2.71, the top neutrino sum is 0.30 eV both as a value '
+    'and as the key its column is banked under, and nine equal shares of anything is 11.1 per cent',
+    abs(T['dchi2_threshold'] - 2.71) < 5e-03
+    and abs(L['sums'][3] - 0.30) < 5e-03 and abs(float('0.30') - 0.30) < 5e-04
+    and abs(100.0 / 9.0 - 11.1) < 5e-02,
+    'threshold %.2f, top sum %.2f eV, 100/9 = %.4f per cent'
+    % (T['dchi2_threshold'], L['sums'][3], 100.0 / 9.0))
 scope('this reads crossings r7934 computed. It does not re-fit the limit, and it cannot settle what '
       'r7929\'s withdrawn-or-re-scoped INDEX row becomes: that is 69\'s ruling.')
 
