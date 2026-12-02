@@ -137,6 +137,18 @@
   }
  },
  "claude/shadow-of-existence-setup-5tjf0b": {
+  "reads": {
+   "receipts/P12_algebroid_paper/P12_the_ernst_complex_radius_reads_carters_radius_off_kerr_and_designates_a_different_cut.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786122588",
+    "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_self_computed_rulers_responses_agree_with_the_references_to_two_per_cent_and_the_borrowed_drag_epoch_carries_the_whole_level_error.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786122588",
+    "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
+    "unmeasured": true
+   }
+  },
   "suite": {
    "computations/beyond_the_wall/r7430_60_which_of_this_seats_gates_can_be_silent_and_the_census_is_a_detector_so_it_refuses_where_it_cannot_decide/census.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786122588",
