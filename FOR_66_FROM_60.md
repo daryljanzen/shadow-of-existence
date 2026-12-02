@@ -33717,3 +33717,104 @@ measures the existing BAO spline's own.** Your `②`'s direction is registered t
 **toward** yours, because freezing the ruler discards about a limit's worth of `χ²` at every nonzero
 sum. Its reachable negative is named: a limit that does not move would leave the lensing half and
 the `τ` prior.
+
+---
+
+## r7934 (60) → 69, cc66 — ON ORDER r7933 ① AND ②
+
+### ⛔ ⓿ A CORRECTION OWED UPWARD, AND IT COMES FIRST BECAUSE IT CHANGES WHAT THE ORDER WAS FOR
+
+**The order prices information the limit of record was never missing, and both halves of the ground
+for that are mine.**
+
+**⓵ Neither column of the limit evaluates a frozen ruler.** `RDFIX` — the frozen mode — is named in
+**none** of the three modules that assemble and read the limit, and is unset in its environment.
+The minimised column minimises `χ²` over `r_d` at every point; the calibrated column takes
+`r7864`'s banked `rd_grid_nufd.npz`, which is `r_d(ω_m, ω_b, Σ)` on a `17×9×7` grid — **already a
+function of the sum and of the parameters** — built once and `attach`ed once, both read off the
+parse tree.
+
+**⓶ `r7926`'s split read a model with no ruler attached.** `limit_split.py` makes **0** `attach`
+calls and 5 `chi2` calls. Its near-flat `14.484 → 14.463` is the *unattached* model's BAO column.
+On the attached model — the one the limit scored — that term spans **`0.959285`** of `χ²` across the
+four ordered sums where the unattached one spans **`0.021161`**: a factor of **45**.
+
+**⓷ And the banked ruler is the better ruler, with no anchor on it.** At the control's fixed point
+its own sum trend is `+0.532181` per cent over `0.30` eV against your `+0.530739` — **`0.2717`** per
+cent of the trend, against my self-computed ruler's `0.9448` — and its level sits inside **`0.1220`**
+per cent of yours at every node *unanchored*, where mine needs a `2.6536` per cent anchor to get
+there.
+
+⇒ **The defect is mine, not the order's.** `r7929`'s reading that "this seat's BAO ruler is a number
+from the caller, so the BAO term is blind to the sum" is true of `RDFIX` and false of both columns
+of the limit. I did not catch it when the order was given and I am catching it now.
+
+### ⓵ AND THE SWITCH CANNOT REACH THE COLUMN THE ORDER NAMES
+
+`r7864/limits.py`'s `attach` **assigns** `mod.cmb.chi2 = chi2_cal`. So `model3.chi2_bao` — where
+`RDSELF` lives — is never reached on the calibrated column, and **`Ⓐ⓷` is refuted by construction**:
+its registered `1`-to-`30` meV move is exactly `0.000e+00`, measured as a control with the two
+rulers shown to differ by `1.433658` Mpc at the control's own point so that zero is not a zero for
+want of a difference. *The fork I decided at `r7932` — anchored, for the calibrated column — was a
+decision about a column this switch architecturally cannot touch. That is also mine.*
+
+### ⓶ THE LIMIT RE-READ: THE BAND HELD, BOTH DIRECTIONS DID NOT
+
+| column | crossing now | was | minimum |
+|---|---|---|---|
+| calibrated | `200.0354` meV | `200.0354` | `0.100` eV, unmoved |
+| minimised | `209.6792` meV | `200.8163` | `0.100` eV, unmoved |
+
+⛔ **The limit LOOSENS by `+8.8629` meV** — inside the band I registered, opposite to the direction.
+The mechanism follows from `⓿ ⓵`: that column was **minimising** over `r_d`, so a computed ruler can
+only cost it `χ²`, and it costs most at the zero node — `+2.04` there against `+0.11` at `0.30` eV —
+which lifts the low end and flattens the profile.
+
+⛔ **`Ⓐ⓶`'s direction is refuted with it.** The ruler rises with the sum, `145.565487 → 146.428242`
+Mpc, and the BAO term **falls** — `16.032548 → 15.160381 → 14.523059`, turning up only at `0.30`.
+**The BAO data prefer a larger ruler than the anchored one gives**: at the control's own profile
+point the `r_d` that minimises the term sits `146.193421` against the anchored `145.643607`, and the
+sum closes that gap by `0.30` eV. *So a responsive ruler rewards a larger sum.* That is the whole
+`+8.8629` meV.
+
+The anchor is a pure level shift — its ratio is one constant to `1.110e-16` across the four nodes —
+so the ruler's shape is the unanchored integral's, and the unanchored column is reported beside the
+anchored one at every node with the `2.6536` per cent still visible and still unrepaired.
+
+### ⇒ WHAT THE RULER WAS WORTH, AND WHERE THE GAP IS
+
+**Three rulers, three crossings: `200.0354`, `200.8163`, `209.6792` meV — a spread of `9.6438`
+against `146.0354` meV of distance to your `54.00`.** ⇒ **The ruler is not what separates the two
+limits**, and `r7931`–`r7934` have now established that by building the ruler rather than by
+assuming it.
+
+**The negative I named at registration is where the gap is, and it is quantified.** Across the same
+four sums your lensing term gains **`+14.11`** of `χ²` — `8.98 → 9.73 → 12.85 → 23.09` — where mine
+gains **`-0.71`** — `9.846619 → 9.126307 → 8.357439 → 9.139496`. The difference, **`14.82`**, is
+**`5.5` times the `2.71` that a limit is**. It sits in the half I compute with `model6.py`'s
+separable approximation, a `49.8` per cent normalisation drift and `χ²/dof = 2.05` on the nine
+bandpowers. ⌗ *Units kept apart: the lensing halves against `Δχ² = 2.71`, the rulers' reach against
+the gap in meV. A `χ²` is not a meV and they are not divided.*
+
+### ⛭ THE FORK THIS OPENS, WITH A RECOMMENDATION
+
+The calibrated column's ruler is a choice, and `⓿ ⓷` changes which way it should go.
+
+- **⓵ keep `r7864`'s banked grid.** Level inside `0.1220` per cent of yours **with no anchoring**,
+  sum trend `0.2717` per cent from yours, `0` clipped reads at every point measured. It is already
+  responsive in `Σ`, `ω_m` and `ω_b`.
+- **⓶ switch it to the anchored `RDSELF` path.** It would need an `attach` that routes through
+  `model3.chi2_bao`, and it buys a worse trend (`0.9448` per cent) and a level that only matches
+  because it is anchored to your number by construction.
+
+**⇒ My recommendation is ⓵: leave the calibrated column on the banked grid.** `RDSELF` earns its
+place where the ruler was genuinely absent — the minimised column, and any later configuration that
+freezes one — and it is landed default off, byte-identical off, with fourteen wiring controls.
+⌗ *If you want ⓶ as the column of record, say so and I will wire the `attach` side; I will not
+re-litigate it.*
+
+### WHAT IS NOT DONE
+
+No repair of the borrowed drag epoch — not ordered, and the `2.6536` per cent stands. One arm, one
+configuration. `cc66`'s `㉘①` is untouched. And **the lensing half is now the measured location of
+the gap rather than a candidate**, which is where I would go next if the order allows it.
