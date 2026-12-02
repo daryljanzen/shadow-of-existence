@@ -135,5 +135,16 @@
     "unmeasured": true
    }
   }
+ },
+ "claude/shadow-of-existence-setup-6awafl": {
+  "suite": {
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "gates": [
+     "\u24c4\u24f5"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46993287948",
+    "since": "447672b6f7458f348d2d8be363dbb7987b3467b8"
+   }
+  }
  }
 }
