@@ -2099,6 +2099,11 @@
     "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_ruler_was_never_frozen_and_is_not_what_separates_the_two_limits_while_the_lensing_half_differs_by_five_times_a_limit.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46804386285",
+    "since": "dee6d204d1a47782025ed9f1120ed9fb7485c13a",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_second_arm_actually_run.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46786211112",
     "since": "dfa451ede088b91a3019a0fb4b44300e225a6de3",
