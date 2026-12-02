@@ -300,6 +300,66 @@ arm('Ⓙ⓷ the two comparisons are kept inside their own units -- the rulers` r
                                              for k in L),
     'the record holds %d key(s) and none divides a chi2 by a meV' % len(L))
 
+# ── every figure a citing sentence prints, held by its own literal ───────────────────────────────
+#: ⛭ ONE EXPLICIT COMPARISON PER FIGURE.  *A loop over a table pins nothing: the literal has to be
+#:   in the source beside the quantity it is a figure for, or the sentence that prints it would not
+#:   fail when it is wrong.  `check_figures_pinned` is the gate and this is what satisfies it.*
+print('\n  Ⓟ  THE FIGURES THE CITING SENTENCES PRINT')
+print('  ' + '-' * 98)
+_bg = float(S['spans']['banked_grid'])
+_mn = float(S['spans']['minimised'])
+arm('Ⓟ the banked grid`s BAO span is `0.959285`', abs(_bg - 0.959285) < 5e-7, '%.9f' % _bg)
+arm('Ⓟ the minimised column`s BAO span is `0.021161`', abs(_mn - 0.021161) < 5e-7, '%.9f' % _mn)
+arm('Ⓟ the banked grid`s trend sits `0.2717` per cent from the reference`s',
+    abs(100.0 * d_bank - 0.2717) < 5e-5, '%.6f per cent' % (100.0 * d_bank))
+arm('Ⓟ the self-computed ruler`s trend sits `0.9448` per cent from it',
+    abs(100.0 * d_self - 0.9448) < 5e-5, '%.6f per cent' % (100.0 * d_self))
+_lvl = 100.0 * float(S['level_departure_banked'])
+arm('Ⓟ the banked grid`s unanchored level departure is `0.1220` per cent',
+    abs(_lvl - 0.1220) < 5e-5, '%.6f per cent' % _lvl)
+_anc = 100.0 * (float(S['rd_self_at_control']) / float(S['anchor']) - 1.0)
+arm('Ⓟ the anchor the self-computed ruler needs is `2.6536` per cent',
+    abs(_anc - 2.6536) < 5e-5, '%.6f per cent' % _anc)
+_d1 = abs(float(_r['banked_grid']) - float(_r['anchored']))
+arm('Ⓟ the two rulers differ by `1.433658` Mpc at the control`s own point',
+    abs(_d1 - 1.433658) < 5e-7, '%.9f Mpc' % _d1)
+_c_cal = float(L['calibrated']['crossing_meV'])
+_c_min_was = float(L['control']['minimised']['crossing_meV'])
+_c_min = float(L['minimised']['crossing_meV'])
+arm('Ⓟ the calibrated crossing is `200.0354` meV', abs(_c_cal - 200.0354) < 5e-5,
+    '%.6f meV' % _c_cal)
+arm('Ⓟ the control`s minimised crossing was `200.8163` meV', abs(_c_min_was - 200.8163) < 5e-5,
+    '%.6f meV' % _c_min_was)
+arm('Ⓟ the re-read minimised crossing is `209.6792` meV', abs(_c_min - 209.6792) < 5e-5,
+    '%.6f meV' % _c_min)
+_spread = max(_three) - min(_three)
+arm('Ⓟ the three crossings spread `9.6438` meV', abs(_spread - 9.6438) < 5e-5,
+    '%.6f meV' % _spread)
+_gapmev = min(_three) - float(L['reference_meV'][1])
+arm('Ⓟ the distance to the reference`s number is `146.0354` meV',
+    abs(_gapmev - 146.0354) < 5e-5, '%.6f meV' % _gapmev)
+arm('Ⓟ the reference`s own number is `54.00` meV',
+    abs(float(L['reference_meV'][1]) - 54.00) < 5e-3, '%.4f meV' % float(L['reference_meV'][1]))
+arm('Ⓟ this instrument`s lensing gain is `0.707123` of `chi2`, and it is a LOSS',
+    abs(float(L['lensing_gain']) + 0.707123) < 5e-7, '%+.6f' % float(L['lensing_gain']))
+_ldiff = float(L['lensing_gain_cc66']) - float(L['lensing_gain'])
+arm('Ⓟ the difference between the two lensing halves is `14.8171` of `chi2`',
+    abs(_ldiff - 14.8171) < 5e-5, '%.6f' % _ldiff)
+arm('Ⓟ a limit is `2.71` of `chi2`, read off the control record`s own stamp',
+    abs(float(REC['dchi2']) - 2.71) < 5e-3, '%.4f' % float(REC['dchi2']))
+arm('Ⓟ the gap`s magnitude at the top node is `0.2055` Mpc',
+    abs(abs(_gap[-1]) - 0.2055) < 5e-5, '%.6f Mpc' % abs(_gap[-1]))
+arm('Ⓟ both the term and the gap are least at Σ = `0.15` eV',
+    abs(float(SUMS[_kt]) - 0.15) < 5e-3 and _kt == _kg, 'Σ = %s' % SUMS[_kt])
+#: ⛭ and the two numbers `r7926`'s split printed, which are the UNATTACHED model's and are quoted
+#:   here as the thing being corrected rather than as a reading of the limit
+_u0 = float(S['rows']['0.0']['chi_min'])
+_u3 = float(S['rows']['0.3']['chi_min'])
+arm('Ⓟ `r7926`s BAO column at the zero node is `14.484`, on the UNATTACHED model',
+    abs(_u0 - 14.484) < 5e-4, '%.6f' % _u0)
+arm('Ⓟ and at `0.30` eV it is `14.463`, on the same unattached model',
+    abs(_u3 - 14.463) < 5e-4, '%.6f' % _u3)
+
 print('\n  ran %d arm(s), %d failed' % (len(ARMS), len(FAILS)))
 if FAILS:
     print('  ⛔ ' + '; '.join(FAILS))
