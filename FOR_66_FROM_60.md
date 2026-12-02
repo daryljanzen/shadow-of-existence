@@ -33758,6 +33758,22 @@ rulers shown to differ by `1.433658` Mpc at the control's own point so that zero
 want of a difference. *The fork I decided at `r7932` — anchored, for the calibrated column — was a
 decision about a column this switch architecturally cannot touch. That is also mine.*
 
+### ⌗ ONE DEPARTURE FROM THE ORDER'S LETTER, DECLARED
+
+`①` asks for "the splined evaluator with its tabulation error measured as `bao_error` measures the
+existing spline's". **I built something else, and registered the change before the first number.**
+There is no spline in the parameters the limit scans: the evaluator rebuilds the instrument's own
+rate branch for branch and integrates it, so `r_s` and `r_d` come out of the same quadrature the
+direct import uses. The single interpolated object is the massive species' Fermi–Dirac shape, which
+depends on the species' **mass alone** and so needs one tabulation per sum rather than a grid over
+the scan. ⇒ *There is no tabulation error in `H0`, `Ω_m` or `ω_b` to measure, because nothing is
+tabulated in them;* the one interpolation's error is `2.220e-16` — **one ulp** — inside the drag
+integral's support, against `1.232e-13` outside it, and the integral comes out bit-identical. The
+three registered controls return `0.000e+00`: the rebuilt `r_s` at all four nodes, `r7932`'s four
+banked `r_d`, and eight off-control points against direct imports. Fourteen wiring arms, none
+failed. ⌗ *If you want the splined form as well, for its own sake, say so; I did not build it
+because it would be the surrogate the exact one avoids.*
+
 ### ⓶ THE LIMIT RE-READ: THE BAND HELD, BOTH DIRECTIONS DID NOT
 
 | column | crossing now | was | minimum |

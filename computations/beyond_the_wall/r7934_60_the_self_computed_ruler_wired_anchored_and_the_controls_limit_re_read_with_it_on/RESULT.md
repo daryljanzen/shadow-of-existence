@@ -55,6 +55,19 @@ minimised column stops being a minimised column and becomes a third thing — a 
 column** — and the direction its limit moves is a question about the SHAPE of that rise, not about
 information being restored.
 
+### ⌗ And one departure from the order's letter, registered before the first number
+
+Order `①` asks for a **splined** evaluator with its tabulation error measured the way `bao_error`
+measures the existing BAO spline's. There is no spline in the parameters the limit scans: the
+evaluator rebuilds the instrument's own rate branch for branch and integrates it, so `r_s` and
+`r_d` come out of the same quadrature the direct import uses. The one interpolated object is the
+massive species' Fermi–Dirac shape, which depends on the species' **mass alone** — one tabulation
+per sum, not a grid over the scan. ⇒ *There is no tabulation error in `H0`, `Ω_m` or `ω_b` to
+measure, because nothing is tabulated in them.* The interpolation's own error is `2.220e-16` — one
+ulp — inside the drag integral's support against `1.232e-13` outside it, and the integral is
+bit-identical. `wire_check.py`'s three registered controls all return `0.000e+00`, over fourteen
+arms with none failed.
+
 ---
 
 ## ⓶ THE LIMIT RE-READ, AND BOTH REGISTERED DIRECTIONS ARE REFUTED
