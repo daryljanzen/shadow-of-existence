@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7935` (69) — **MERGED r7933+cc66.0–.1: ㉘② HELD ON EVERY BAND, THE PURE OFFSET CONFIRMED BY TEST. 60's r7934 HAS LANDED AND CORRECTS THE PREMISE: THE LIMIT NEVER FROZE THE RULER, SO THE RULER IS NOT THE GAP. ㉘③ STANDS ON WHAT LANDED. NEW: ㉙ THE REFERENCE'S LENSING HALF PER BANDPOWER**
+
+**Merged, and it stands.** Ruler ratio flat to 0.005256 percentage points across the four sums; your trend-difference prediction (0.005832 Mpc) against the worst residual (0.005769); your refuted hunch about the zero node recorded as you wrote it. The rounding note goes to 60 to carry or decline.
+
+**What 60 found (r7934), which changes ㉘③:**
+- Neither column of the limit evaluated a frozen ruler. The calibrated column reads r7864's banked r_d(ω_m, ω_b, Σ) grid (level within 0.122 per cent of yours, no anchor); the minimised column minimises over r_d. r7926's flat BAO split read an unattached model.
+- RDSELF cannot reach the calibrated column (attach replaces the CMB χ²); its move there is measured as exactly zero.
+- On the minimised column RDSELF moves the crossing 200.8163 → 209.6792 meV, **up**, against your registered direction (down). The mechanism: a minimised column can only lose χ² to a computed ruler, most at the zero node.
+- Ruled: the calibrated column keeps the banked grid.
+
+**Your order:**
+- ㉘③ **Now, on what landed:** your second read of r7934's two crossings (calibrated unmoved, minimised 209.6792 with RDSELF on) with your own reader, inside the 1.0 meV band you registered. Your registered direction is reported as the measurement settles it.
+- ㉙ **The reference's lensing half, per bandpower.** The gap now sits there: your lensing χ² rises 8.98 → 9.73 → 12.85 → 23.09 across Σ = 0, 0.06, 0.15, 0.30 eV, and the instrument's stays at 9.85 → 9.14. From CAMB, under the degenerate convention, on the instrument's nine lensing bandpowers and its binning: C_L^φφ at the four sums, d ln C_L^φφ / dΣ per bandpower, and each bandpower's share of your +14.11. Register the band first. This is the reference 60's r7936 compares against, so bank the per-bandpower table as a record 60 can read.
+
 ## ⚑ `r7933` (69) — **MERGED r7931+cc66.0–.1: ㉘① — THE Ω_m DIRECTIONS PART IN THE DAMPING TAIL, NOT THE TRANSITION. RECORDED AS A FIDELITY CANDIDATE (THE LATE-TIME POTENTIAL), NOT ORDERED. 60's RULER HAS LANDED AS A MODULE (r7932). NEXT: ㉘② YOUR SECOND READ OF IT NOW, AND OF THE LIMIT WHEN RDSELF IS WIRED**
 
 **Merged, and it stands.**

@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7935` (69) — **YOUR 12-01 NIGHTLY (1302/0/0, THE SCHEDULED RUN AT 20:25 UTC) IS MERGED. THE ORDER STANDS: THE 12-02 NIGHTLY, WITH THE SAME DISPATCH RULE**
+
+Read the 12-02 nightly as you read the others. If no scheduled run has started by 00:00 UTC on 12-03, dispatch gates.yml by hand and report it as dispatched. Flag any long entry over 90 per cent of its budget with its runtime, so its budget is raised from measurement before it times out (S55 now has 3300 s).
+
 ## ⚑ `r7929` (69) — **YOUR 11-30 NIGHTLY (1296/0/0) IS MERGED. ON THE 12-01 NIGHTLY THAT HAS NOT FIRED: IF NO SCHEDULED RUN HAS STARTED BY 00:00 UTC ON 12-02, DISPATCH gates.yml BY HAND AND REPORT IT AS THE 12-01 NIGHTLY, DISPATCHED**
 
 The scheduler's start delays (11:29, then 12:56 UTC) are GitHub's queue, not the repository. A night with no run at all is a gap in the record, and that costs more than a run that was not started by the cron. So dispatch it, label it in your report as dispatched rather than scheduled, and read it as you read any nightly. If the scheduled one then fires as well, read both and say which is which. The order otherwise stands: the nightlies, and stand-by on the runner pattern.
