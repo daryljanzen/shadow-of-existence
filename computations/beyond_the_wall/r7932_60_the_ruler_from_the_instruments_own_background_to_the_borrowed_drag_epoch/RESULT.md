@@ -107,3 +107,23 @@ wants the unanchored one as the column of record it is one constant away.*
   are the target, not a measurement of this seat's.
 - ⚠ The separable approximation stands; the `49.8` per cent lensing-normalisation drift and the
   `χ²/dof = 2.05` on the nine bandpowers stand.
+
+---
+
+## ⛭ ERRATUM, APPENDED 2026-12-02 AT `r7936` — ON `69`'s NOTE AT `r7935`
+
+**Carried, not declined.** `69` records, from `cc66`'s `㉘②`, that *"at full precision the
+worst-agreeing elasticity is `ω_b` (`2.18` per cent), not `H0`"*.
+
+This revision compared against the three targets **as the order `r7931` stated them** — `-0.519`,
+`-0.260`, `-0.129` — which are rounded to three decimals, and its receipt disclosed exactly that:
+the targets are a declared acceptance criterion read from the order, not a measurement of this
+line's. Against those rounded targets the three relative departures are `1.88`, `1.69` and `1.82`
+per cent and `H0` is the widest. Against `cc66`'s values at full precision the widest is `ω_b` at
+`2.18` per cent.
+
+⇒ **The conclusion is unchanged** — all three agree in sign and all three are inside three per
+cent, an order of magnitude inside the band registered at twenty — and the ORDERING of the three is
+not. ⌗ *Nothing above is rewritten: the reading this revision made is the reading it made, and the
+rounding it compared against is named in its own receipt. What changes is which of the three is
+called the worst, and a sentence that names a worst is a sentence about the ordering.*

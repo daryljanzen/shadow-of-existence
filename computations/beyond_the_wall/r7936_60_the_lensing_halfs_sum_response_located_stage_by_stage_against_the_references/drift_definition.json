@@ -1,0 +1,94 @@
+{
+ "chi2_dof_reproduced": 2.048681239108743,
+ "claimed_drift_per_cent": 49.8,
+ "files_naming_the_figure": [
+  "r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_informative.py",
+  "r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/model6.py",
+  "r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi_carry_compare.json",
+  "r7850_60_phi_carried_through_the_radiation_era/shape_sensitivity.py",
+  "r7928_60_the_seven_response_vectors_banked_at_the_controls_point/response_vectors.json",
+  "r7928_60_the_seven_response_vectors_banked_at_the_controls_point/response_vectors.py",
+  "r7930_60_the_six_cosines_against_the_references_banked_vectors_and_the_ruler_registered/vectors_at_the_repaired_point.json",
+  "r7930_60_the_six_cosines_against_the_references_banked_vectors_and_the_ruler_registered/vectors_at_the_repaired_point.py",
+  "r7936_60_the_lensing_halfs_sum_response_located_stage_by_stage_against_the_references/drift_definition.json"
+ ],
+ "gates_failed": [],
+ "gates_ran": 6,
+ "item": "\u2461, the drift clause",
+ "node": 60,
+ "other_files_containing_the_digits": [
+  "r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi_carry_compare.json",
+  "r7850_60_phi_carried_through_the_radiation_era/shape_sensitivity.py",
+  "r7928_60_the_seven_response_vectors_banked_at_the_controls_point/response_vectors.json",
+  "r7928_60_the_seven_response_vectors_banked_at_the_controls_point/response_vectors.py",
+  "r7930_60_the_six_cosines_against_the_references_banked_vectors_and_the_ruler_registered/vectors_at_the_repaired_point.json",
+  "r7930_60_the_six_cosines_against_the_references_banked_vectors_and_the_ruler_registered/vectors_at_the_repaired_point.py",
+  "r7936_60_the_lensing_halfs_sum_response_located_stage_by_stage_against_the_references/drift_definition.json"
+ ],
+ "proposed_restatement": "the nine bandpowers scored against this instrument own shape give chi2/dof = 2.049 at their own best normalisation, and the normalisation the nine imply one at a time spreads by 35.1 per cent across L = 28 to 377 on the bank the limit reads -- a shape systematic, not an amplitude one, and one an amplitude fitted to the bandpowers cannot remove",
+ "revision": "r7936",
+ "rows": {
+  "limit_bank": {
+   "L_av": [
+    28.07,
+    63.57,
+    106.31,
+    150.55,
+    195.27,
+    240.4,
+    285.88,
+    331.45,
+    377.28
+   ],
+   "end_to_end_per_cent": -14.351100457699072,
+   "grid": "pp",
+   "implied": [
+    1.0127482491430235,
+    0.991153393069317,
+    0.9701541970830865,
+    0.8904030349640439,
+    0.8544492551506199,
+    0.8441933754971664,
+    1.0444968632286258,
+    1.140302833414346,
+    0.8674077305249197
+   ],
+   "label": "\u24f6 on the bank the LIMIT reads, at the control`s own profile point",
+   "monotone": false,
+   "spread_per_cent": 35.07602245075583,
+   "sum": 0.06,
+   "units": "DECLARED_ABSOLUTE"
+  },
+  "r7846_grid": {
+   "L_av": [
+    28.07,
+    63.57,
+    106.31,
+    150.55,
+    195.27,
+    240.4,
+    285.88,
+    331.45,
+    377.28
+   ],
+   "end_to_end_per_cent": 26.03130144515642,
+   "grid": "phiphi_grid_eta4000",
+   "implied": [
+    1.2290837199494794e-09,
+    1.440532714648325e-09,
+    1.5514475908747847e-09,
+    1.4762887150870325e-09,
+    1.4436658221355415e-09,
+    1.447802192970607e-09,
+    1.8231184735865786e-09,
+    2.0220330641092607e-09,
+    1.5490302081028704e-09
+   ],
+   "label": "\u24f5 on `r7846`s OWN default grid, at the grid centre and the zero sum",
+   "monotone": false,
+   "spread_per_cent": 64.5154867230993,
+   "sum": 0.0,
+   "units": "DECLARED_RELATIVE"
+  }
+ }
+}
