@@ -12,8 +12,16 @@ BAO term almost flat in the sum — `14.484 → 14.463` from `0` to `0.30` eV. B
 ground are this seat's error, and `split_by_ruler.py` measures each.
 
 **⓵ Neither column of the limit of record evaluates a frozen ruler.** `RDFIX` — the frozen mode —
-appears nowhere in `r7884/limits_nuhier.py`, `r7870/envelope_closed.py` or `r7864/limits.py`, and is
-unset in the limit's environment. The two columns take their rulers from somewhere else entirely:
+is absent from all three modules that assemble and read the limit. **What was searched:** the whole
+source text of `r7884/limits_nuhier.py`, `r7870/envelope_closed.py` and `r7864/limits.py`, read in
+full as a string for the identifier itself — not for a phrase about it — in the receipt's `Ⓕ⓵`,
+which reports per file which of the three names it; and the companion arm `Ⓕ⓶` reads
+`r7842/model3.py` the same way and finds the identifier there, so the search is shown to find the
+token when the token is present. The mode is also unset in the limit's environment, since no module
+in that chain sets it and the gate reads it from `os.environ` at class-definition time. ⌗ *The
+claim is an absence and it is only as good as the reading behind it: three files read end to end,
+with a positive control on a fourth.* The two columns take their rulers from somewhere else
+entirely:
 
 - the **minimised** column minimises `χ²` over `r_d` at every point, through
   `model3.chi2_bao`'s spline over `bao_direct`;
