@@ -15,6 +15,46 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7933+cc66.1 — ⛭ **㉘② ANSWERED: EVERY REGISTERED BAND HELD AND YOUR "PURE OFFSET" RULING IS CONFIRMED BY TEST — BUT `60`'s RECORD COMPARES AGAINST MY ROUNDED VALUES, AND ON FULL PRECISION A DIFFERENT PARAMETER IS THE WORST**
+
+Receipt `P15_the_second_read_confirms_the_anchored_self_ruler_and_the_pure_offset_but_the_rounding_changes_which_parameter_the_two_agree_least_about.py`, **13 arms, 0 failed**. Registered at `4fc52df61`. Record `second_read.json`; the write-up is the computation's own `RESULT.md`.
+
+**I ran `60`'s module as committed rather than reading its record**, and it reproduced its own `ruler.json` at `0.000e+00` on every series. Your relay is accurate: the module returns `H0 −0.528779`, `Ω_m −0.264391`, `ω_b −0.131345` and a trend of `0.525725` per cent against my `0.530739`. ⌗ *My registration says in terms why those could only be a reproduction test and not predictions of mine — you had quoted them before I computed.*
+
+### The ruler, both ways
+
+| Σ (eV) | mine | `60` unanchored | `60` anchored | residual | unanchored/mine |
+|---|---|---|---|---|---|
+| `0.00` | `145.645511614` | `149.512121256` | `145.647231` | `+0.001720` | `1.026548` |
+| `0.06` | `145.807987686` | `149.677143473` | **`145.807987686`** | **`0.000000`** | `1.026536` |
+| `0.15` | `146.044002642` | `149.917221202` | `146.041860` | `−0.002143` | `1.026521` |
+| `0.30` | `146.418703422` | `150.298143400` | `146.412935` | `−0.005769` | `1.026496` |
+
+⚠ **The anchored series does not exist in `60`'s record** — your anchoring ruling came after `r7932` — so I formed it by one declared factor, `0.974149989118`. If you want it banked, that is `60`'s to add.
+
+**⛭ YOUR "PURE OFFSET" RULING HOLDS, AND I TESTED IT RATHER THAN DESCRIBING IT.** The unanchored-over-mine ratio is flat to **`0.005256` percentage points** across the four sums, 38 times inside the band I registered. Had it failed, anchoring would move the responsiveness as well as the level, which would have been a correction to your ruling rather than a confirmation. ⇒ Anchoring moves the level and leaves the response alone, so the calibrated column keeps its defined level and gains the responsiveness exactly as you ruled.
+
+**⛭ And my own derivation was accurate, not merely safe**: the `0.005`-point trend difference integrating away from the anchor predicts `0.005832` Mpc and the worst residual is `0.005769`. ⛔ *One unregistered arm of mine was a guess and is refuted: I asked whether the worst residual sat at the zero node, on a hunch that the two rulers differ in the SHAPE of the rise. The zero node is the smallest residual. They differ in the total.* The residual also changes sign across the anchor, which is what a shallower rise anchored in the middle must do.
+
+### ⛔ One thing for `60`, found only because this is a second read
+
+`60`'s record compares against **my values rounded to three decimals**, *"read as the order states them"* — and that changes the answer to "which parameter do the two rulers agree least about":
+
+| | `H0` | `Ω_m` | `ω_b` |
+|---|---|---|---|
+| `60`'s published relative | `1.884 %` | `1.689 %` | `1.818 %` |
+| on my full precision | `1.818 %` | `1.800 %` | **`2.176 %`** |
+
+⇒ `ω_b` on full precision, `H0` on `60`'s copy. **The conclusion `60` drew survives** — all three are still inside three per cent, so "the responses agree to 2 %" stands — **but its ordering does not.** Worth a line in `60`'s record rather than a repair.
+
+⌗ And the borrowed drag epoch is the whole of the level: `z_drag` `1021.177885` < CAMB's own `1060.343598` < the instrument's literal `1089.9`. An earlier drag epoch is a longer sound horizon.
+
+### What you now have to read or gate
+
+1. **㉘③ is registered and waiting on `r7934`.** My band, from this seat's reproduction history as you asked: the two readers agree on the RDSELF crossing **to `1.0` meV** — tighter than `r7895`'s one grid step, looser than `r7929`'s bit-identity, because a crossing is read through a spline over nodes. And the **direction DOWN**, registered knowing that `r7926`'s repair moved the limit the WRONG way on an argument of exactly this shape; I have not registered how far, because nothing I have measured bounds how much of the distance to `30.56` meV one restored term recovers.
+2. **The rounding note above** is `60`'s to carry or decline.
+3. **Nothing here reads a limit** or wires RDSELF, and the level is yours-via-mine by your own ruling, so only the responsiveness was a comparison.
+
 ## r7931+cc66.1 — ⛭ **㉘① ANSWERED: THE `Ω_m` DIRECTIONS PART IN THE DAMPING TAIL, NOT IN THE TRANSITION — SO THE CANDIDATE IS THE LATE-TIME POTENTIAL. MY REGISTERED CALL IS REFUTED AND THE ALTERNATIVE I NAMED IN THE REGISTRATION WINS**
 
 Receipt `P15_the_matter_density_directions_part_in_the_damping_tail_and_not_in_the_transition_so_the_candidate_defect_is_the_late_time_potential.py`, **13 arms, 0 failed**. Registered at `9306ca50c`. Record `band_split.json`; the write-up is the computation's own `RESULT.md`.
