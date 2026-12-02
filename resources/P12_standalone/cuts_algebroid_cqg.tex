@@ -1,0 +1,66 @@
+\documentclass{iopjournal}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\so}{\mathfrak{so}}
+\newcommand{\fh}{\mathfrak{h}}
+\newcommand{\fm}{\mathfrak{m}}
+\newcommand{\dS}{\mathrm{dS}}
+
+\begin{document}
+\fancyhead[R]{D Janzen\ }
+
+\articletype{Paper}
+
+\title{The hypersurface-deformation algebroid on the cuts of five-dimensional de Sitter space}
+
+\author{Daryl Janzen}
+
+\affil{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\email{daryl.janzen@usask.ca}
+
+\keywords{hypersurface-deformation algebra, Lie algebroid, de Sitter space, structure functions, isotropy stratification, Killing tensors, Ernst potential}
+
+\begin{abstract}
+The hypersurface-deformation algebra of general relativity has structure functions: the normal--normal bracket closes with the inverse spatial metric as coefficient, so the algebra is a Lie algebroid rather than a Lie algebra. That algebroid has been constructed over bases built from the gravitational field's own data. We study it over a base of a different kind: the four-dimensional hypersurfaces, or \emph{cuts}, of five-dimensional de~Sitter space, on which the finite isometry algebra $\so(5,1)$ acts. Decomposing a Killing field along any cut into its normal and tangential parts is a morphism from the action of $\so(5,1)$ on parametrised cuts onto that cut's hypersurface-deformation bracket, with the cut's inverse induced metric as the structure function and the sign of its spacelike normal; restricted to the Killing deformations the brackets close with constant structure constants on every cut. At the totally geodesic cut the coset metric of $SO(5,1)/SO(4,1)$ is the structure function read on the coset lapses together with one radial direction, so its Lorentzian signature is the cut's own. The isotropy of a cut stratifies the base. Its symmetric pairs have isotropy dimension $6$, $7$ or $10$; the cuts generating four-geometries occupy $6$ and $10$, de~Sitter and Nariai, and $7$ is excluded because neither pair of that dimension embeds in $\so(4,1)$. Off those two strata the coset bracket leaks into the normal directions, which is the base-dependence of the structure function. The strata are realised by cuts. The Nariai product is itself a cut, with its isotropy and its metric. Schwarzschild--de~Sitter, Kerr--de~Sitter and the axisymmetric Bianchi~I solution have cuts with exactly their isotropy, each carrying the solution's Killing data and not its metric: by the Lorentzian form of Fialkow's classification, no solution whose Weyl invariants vary is the induced metric of a hypersurface of any de~Sitter space. The generic Bianchi~I solution and van~Stockum's have no such cut. Where the Killing data leave the cut free, on the strata with two Killing vectors, Carter's Killing tensor fixes it on Kerr--de~Sitter; on Zipoy--Voorhees and Tomimatsu--Sato, which have no Killing tensor, Carter's complex radius read from the Ernst potential fixes it, and only that reading continues to $\Lambda\neq0$.
+\end{abstract}
+
+% ---------------------------------------------------------------------------------------------
+% DRAFT PLAN (source: corpus/algebroid_paper.tex, P12).  Assumed: dS_5 as the hyperboloid in R^{1,5};
+% a cut is a four-dimensional hypersurface; the named exact solutions.  No Cosmological Relativity premise.
+%  1 Introduction: the three brackets; the algebroid literature (BFW2013, BBBD2016, BSW2022, BW2018,
+%    BDS2024); Teitelboim's reduction on maximally symmetric backgrounds; HKT and the Lovelock remark;
+%    what is new: a base acted on by a finite algebra, and the strata of that base realised.
+%  2 Setting: dS_5, the cuts, the Killing decomposition xi = N n + N^a d_a; parametrised cuts; the symmetric
+%    cut and so(5,1) = h + m.
+%  3 The morphism (Theorem 1; receipt P12_the_killing_data_of_every_cut_carry_...): statement, proof;
+%    the zero anchor of the stabiliser on unparametrised cuts; the Atiyah sequence over the symmetric
+%    orbit and a splitting as a connection; Proposition (grading, Lean-checked); the coset identity
+%    eta_ab = h^cd d_c N_a d_d N_b + N_a N_b / alpha^2 and the level below (definite); the three signs
+%    (normal-normal sign, DeWitt supermetric, deformed brackets of loop quantum gravity).
+%  4 Isotropy stratification: dimensions 10,6,4,3,2,0; symmetric pairs {6,7,10}; seven excluded from
+%    so(4,1); orbit dimensions; the leak as base dependence; mass transverse (Kretschmann); the
+%    orientation-reversing component; first integrals per stratum (Kerr-de Sitter short by one).
+%  5 Strata realised as cuts: SdS cut and its metric; Nariai product cut; the Gauss-equation obstruction
+%    and Fialkow; Kerr-de Sitter (Carter fixes X4); Bianchi I (mean expansion; abelian subalgebras;
+%    axisymmetric member); van Stockum.
+%  6 The two-Killing strata: Zipoy-Voorhees family of cuts; what does not fix psi; the Ernst reading,
+%    Kerr-de Sitter identity, Weyl's rho not harmonic at Lambda != 0; the rule X4 = (Re zeta) y;
+%    Tomimatsu-Sato; the two premises.
+%  7 The horizon cubic's skeleton, briefly: Aut(A2) on the SdS roots, the orientation-reversing
+%    component as the mass reflection; the holonomy enlargement cited to the companion standalone.
+%  8 Scope: the finite reduction; what is and is not claimed.
+% ---------------------------------------------------------------------------------------------
+
+\end{document}
