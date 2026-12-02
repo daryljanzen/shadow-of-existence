@@ -82,6 +82,8 @@ good part of the planned work below has landed; nothing is submitted for the sak
    is fixed by Carter's Killing tensor on Kerr--de Sitter, and on Zipoy--Voorhees and Tomimatsu--Sato by the
    rule X4 = (sigma x + M) y given its form; the form is the stated premise, and whether it can be derived is
    the item's open part (existence, isotropy, axis regularity and the large-distance behaviour do not fix it).
+   Carter's radius has two readings off Kerr that agree on Kerr and Schwarzschild and differ on the other
+   Zipoy--Voorhees members: affine in the rod's prolate coordinate, and Re 2M/(1 - E) from the Ernst potential.
 3. Written whenever a long item is waiting: none is waiting; P2's, P4's, P3's and P17's short pieces are written.
 4. As their gates open: P11 (Gowdy--de Sitter), P8--P9 (the symmetric solutions as cuts), P12, P10, P1, P7,
    the cosmology paper, P14. P15, P16 and P18 are surveyed when the cosmology and collapse papers come up.
