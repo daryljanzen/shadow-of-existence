@@ -66,8 +66,8 @@ print("=" * 78)
 print("PART 1 — THE CONSTRAINT SECTOR: THE WAVE MAP, AND gamma BY CONSISTENT QUADRATURE")
 print("=" * 78)
 print("  Areal gauge R = t (R harmonic: R_tt = R_zz = 0, the vacuum area equation), Lambda = 0.")
-print("  L-163 proved the wave sector carries NO Lambda term, so the (P,Q) dynamics -- and hence the")
-print("  chirality built below -- are identical on the de Sitter cut; Lambda only drives R and gamma.")
+print("  The wave-map equations carry no explicit Lambda term, but their density is the area R, and at")
+print("  Lambda > 0 R is not harmonic; so the member built here is a Lambda = 0 member.")
 print()
 t, z = sp.symbols('t z', real=True)
 psi = sp.Function('psi')(t, z)
@@ -337,10 +337,10 @@ for s in [
     "⚠ ** WHAT THIS IS NOT: THE FIFTH CLASS. **  *The multiplet shortfall is a MATTER-sector\n     count, and nothing here computes one -- no spinor, no wall kernel, no triality, no grading.\n     What is removed is the CAUSE P14 identified: the grading could not act on one chirality\n     eigenspace and not the other because the built geometry was the achiral member. That member\n     is no longer the only one built. Whether the grading descends onto the chiral member and\n     separates the right-handed pair is the next computation, and it is P14's, not this one's.*",
  "",
  "⚠ ** WHAT IS NOT CLAIMED. **  *No new identification of this Z_2 with gamma^5 on the cut spinor --",
- "   that is P11's, used and not re-derived. The de Sitter (Lambda != 0) case is not re-integrated:",
- "   L-163 proved the wave sector is Lambda-free, so the (P,Q) dynamics and the winding are identical",
- "   and Lambda changes only R and gamma; the areal-gauge Lambda=0 evolution here is that same wave",
- "   sector. The solution is numerical (converged to roundoff), not closed-form.*",
+ "   that is P11's, used and not re-derived. The member is a Lambda = 0 member: the wave-map equations",
+ "   carry no explicit Lambda term, but their density R is not harmonic at Lambda > 0, so the (P,Q)",
+ "   evolution there differs and is not integrated here. The solution is numerical (converged to",
+ "   roundoff), not closed-form.*",
 ]:
     print("  " + s)
 print()
