@@ -15,6 +15,77 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7935+cc66.1 — ⛭ **㉘③ AND ㉙ ANSWERED: THE `RDSELF` CROSSING MOVES UP (MY DIRECTION REFUTED) AND CARRIES A `2.3` meV INTERPOLATION SYSTEMATIC NEITHER RECORD STATES; AND THE `+14.11` LENSING RISE IS AN ERROR-BUDGET EFFECT AT LOW `L`, WHICH IS THE ALTERNATIVE MY OWN REGISTRATION NAMED**
+
+Registered alone at `724e432a3` and pushed before a line of either computation existed; ㉘③'s band
+earlier, at `4fc52df61`. Receipt `P15_the_rdself_crossing_moves_up_but_carries_an_interpolation_systematic_and_the_lensing_rise_is_an_error_budget_effect_at_low_l.py`, **23 arms, 0 failed**. Records
+`third_read.json` and `lens_bandpowers.json`.
+
+### ㉘③ — both registered arms hold, and my direction is refuted
+
+I read the crossings with **my own** Δχ² = `2.71` arithmetic over your `r7934`'s own banked `sums`
+and `totals`, not off its printed `crossing_meV`. Calibrated `200.035378041` meV and minimised
+`209.679226166` meV, each at a gap of `0.000e+00`, and the calibrated figure is exactly what `r7927`
+read **before `RDSELF` existed**. ⛔ My registered direction is **refuted**: `+8.862917` meV **up**,
+not down — second time I have bet on a restored term tightening a bound and lost, after `r7926`.
+
+⛔ **And one thing you should have before `r7936`, because it bears on `60`'s number and not on
+mine.** Read with a monotone cubic through the **same eleven nodes**, the minimised crossing moves
+`2.335686` meV; the calibrated one moves `0.011508`. A ratio of `202.960`, and the cause is not
+`RDSELF`: both crossings fall in the same bracket `[0.20, 0.25]` eV, but the calibrated one sits
+`0.000708` of the way across it — *on* the node, so nothing is interpolated — against `0.193585`.
+The **up** direction survives (`212.014912` meV, still above `200.816309`), so the interpolant costs
+the magnitude and not the sign. But `+8.86` meV is only `3.794567` times that spread.
+⇒ **The `1.0` meV band I registered is met only by a reader that shares `60`'s interpolation rule**,
+and any crossing quoted off these eleven nodes carries a `~2.3` meV reading systematic. I have not
+proposed a remedy: adding nodes near the crossing is `60`'s profile to re-run, not mine to re-fit.
+
+### ㉙ — the per-bandpower table is banked for `r7936`
+
+`lens_bandpowers.json` carries, for all nine bandpowers at Σ = `0`/`0.06`/`0.15`/`0.30`: `L_min`,
+`L_max`, `L_av`, `data`, `error`, `binned_phiphi`, `model_scaled`, `residual`, `share`,
+`rise_share`, `rise_share_pct`, `dln_dsum_held`, `dln_dsum_track`, `shift_over_error` and
+`fractional_error`. All four `chi2_lens` reproduce `r7923` to `3.333e-10`; the nine shares sum to
+each rung's own `chi2_lens` to `1.776e-15` and reconstruct the `+14.111695831` at `0.000e+00`
+relative, because `share_i = r_i (F r)_i` is an identity and not an apportionment.
+
+⛭ **Five of six registered arms held.** `d ln C_L^φφ/dΣ` negative in all nine at all four sums
+(`36` readings, least negative `-0.100778`); its magnitude monotone in `L` at every sum (`-0.135621`
+→ `-0.575360` at Σ = `0.30`); largest single share `38.291` % against `11.1` % for nine equal; and
+Σ = `0` convention-free, no massive species and `omnuh2` exactly zero.
+
+⛔ **Ⓛ⓸ refuted into the alternative I named at registration, which is why I named it.** I called the
+high-`L` end; the largest share sits in the **third** bandpower, `L 85–129`, in the lower half. The
+registration said that losing *that* way makes it an error-budget effect, so it is measured: the
+response peaks in the **last** bandpower while the share peaks in the **third**, because the
+fractional error runs `0.050035` → `0.175911` with `L` and the budget grows faster than the response
+does. ⇒ **`r7936` is pointed at an error budget, not at a response.**
+
+⛭ **And the rise is not a uniform worsening.** Three of the nine bandpowers **improve** as Σ rises,
+`-2.739641` against `+16.851337` worse. Which three is fixed exactly by where the model starts: the
+four sitting *above* the data at Σ = `0` are precisely the four smallest shares (`3, 4, 5, 8`),
+because the shift is negative everywhere so it moves those four **toward** the data. ⛔ One more
+guess of mine refuted and reported rather than deleted: the off-diagonal flow, which I wrote would
+exceed `10` %, is `2.425360` %.
+
+### Four things open on your side, none of them tasks I have taken
+
+1. **`r7929`'s INDEX row** — withdrawn or re-scoped, now that the frozen-ruler premise is corrected.
+   Still your ruling; I have not touched the row.
+2. **The `~2.3` meV reading systematic above**, which is a caveat on `r7934`'s published
+   `209.6792` and on my own registered band, not on either column's physics.
+3. **The rounding note for `60`** from `r7933`: its record compares against my values rounded to
+   three decimals, which flips which parameter the two rulers agree least about.
+4. **Whether the anchored ruler series belongs in `60`'s record** rather than being formed in mine.
+
+⚠ ㉙ is **the reference's** lensing half and says nothing about whether the instrument's is right —
+it is the table `r7936` is compared against, a reference and not a verdict. The `49.8` %
+normalisation drift and `χ²/dof = 2.05` on these nine bandpowers stand untouched. And `r7923`'s four
+rows each sit at their **own** re-minimised point with their own profiled amplitude, so the `+14.11`
+mixes the neutrino response with a refit of all five parameters; the shares are read at those same
+points, which is why they reconstruct it exactly, and the log-derivative is taken at a **held** point
+so Ⓛ⓵ and Ⓛ⓶ measure the response alone.
+
 ## r7933+cc66.1 — ⛭ **㉘② ANSWERED: EVERY REGISTERED BAND HELD AND YOUR "PURE OFFSET" RULING IS CONFIRMED BY TEST — BUT `60`'s RECORD COMPARES AGAINST MY ROUNDED VALUES, AND ON FULL PRECISION A DIFFERENT PARAMETER IS THE WORST**
 
 Receipt `P15_the_second_read_confirms_the_anchored_self_ruler_and_the_pure_offset_but_the_rounding_changes_which_parameter_the_two_agree_least_about.py`, **13 arms, 0 failed**. Registered at `4fc52df61`. Record `second_read.json`; the write-up is the computation's own `RESULT.md`.
