@@ -2,3 +2,7 @@
   lcdm WBp030 rc=0
   lcdm NSp030 rc=0
   lcdm WBm030 rc=0
+  cr WBp030 rc=0
+  cr NSm030 rc=0
+  cr NSp030 rc=0
+  cr WBm030 rc=0
