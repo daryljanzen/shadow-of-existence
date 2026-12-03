@@ -4936,42 +4936,12 @@
    }
   },
   "tolerance": {
-   "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
    "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
    },
    "receipts/L259_the_distance_from_the_present/D1_a_check_pinned_to_a_distance_from_the_present_is_pinned_to_the_present.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/L270_the_table_that_carried_its_next_failure/V1_a_translation_table_validated_only_against_what_it_was_asked_to_render.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/L281_the_prior_art_hole/P1_a_bake_that_asks_the_papers_and_not_the_receipts_walks_into_a_settled_question.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/L282_the_scope_that_five_papers_carry/Q1_the_corpus_has_the_qualifier_as_a_labelled_proposition_and_P13_states_the_claim_without_it.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/L283_the_third_source_class/T1_the_papers_cite_the_receipts_decide_and_resources_is_where_the_proofs_live.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
@@ -5301,11 +5271,6 @@
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
    },
-   "receipts/P15_CR_cosmology/P15_the_driving_is_bought_by_decay_during_oscillation.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
    "receipts/P15_CR_cosmology/P15_the_early_isw_share_is_structured_across_the_band_and_the_sum_response_falls_with_it_by_a_factor_of_four.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
@@ -5376,11 +5341,6 @@
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
    },
-   "receipts/P15_CR_cosmology/P15_the_handover_at_the_crossing_and_what_it_costs.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
    "receipts/P15_CR_cosmology/P15_the_harmonic_expansion_in_the_proper_frame_is_not_bounded_because_no_slicing_of_it_carries_both_the_discrete_source_and_the_projection_distance.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
@@ -5436,11 +5396,6 @@
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
    },
-   "receipts/P15_CR_cosmology/P15_the_legs_closed_form_at_the_two_loci.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
    "receipts/P15_CR_cosmology/P15_the_lensing_amplitude_is_affordable_and_still_leaves_the_displacement_standing_and_the_optical_depth_is_the_free_amplitude_exactly.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
@@ -5467,11 +5422,6 @@
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_licensed_rebuild_leaves_all_three_rigidity_numbers_where_they_were_and_the_forbidden_one_puts_the_arm_on_the_controls_own_floor.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
-    "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
-    "unmeasured": true
-   },
-   "receipts/P15_CR_cosmology/P15_the_likelihood_pair_is_another_instruments_and_the_crossing_run_needed_a_missing_knob.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
     "unmeasured": true
@@ -5779,6 +5729,11 @@
    "receipts/P15_CR_cosmology/P15_the_two_channels_compose_multiplicatively_and_the_pair_is_flat_where_the_excess_grows.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47123220297",
     "since": "03da61acd46cf36cc09b2137e48763f81f0213f0",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_two_instruments_hold_the_same_basis_the_step_settles_and_the_h0_sign_difference_was_the_function_and_the_locus_while_the_matter_densitys_is_not_the_geometry.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47132005942",
+    "since": "26405fb923ed16e3e795171f18ba5d7ed8ddd80e",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_two_measures_of_the_separation_are_pinned_on_the_arm_of_record_and_the_identity_and_its_bound_hold_on_every_row.py": {
