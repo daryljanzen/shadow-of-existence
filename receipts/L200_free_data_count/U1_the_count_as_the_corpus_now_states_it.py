@@ -151,7 +151,7 @@ def main():
           'the fundamental constants enter as unit gauges over the single scale' in p7
           or 'fundamental constants standing as unit gauges over the substrate' in p0)
     check('hbar\'s one possible free parameter is CLOSED without a free parameter',
-          'the quantization moreover closes \\emph{without a free parameter}. The scale-factor Hamiltonian carries deficiency indices $(1,1)$' in p10)
+          'the quantization moreover closes \\emph{without a free parameter}. Across the orderings symmetric on the scale factor\'s own measure the scale-factor Hamiltonian carries deficiency indices $(1,1)$' in p10)
 
     # ---- THE CANDIDATE THAT WAS FOUND AND ELIMINATED ---------------------------
     # ** r6931+70.1: CLASS (c) -- STALE, AND THE WORDS THAT WENT ARE ONES A PAPER SHOULD NOT CARRY.
