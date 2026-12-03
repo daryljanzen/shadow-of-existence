@@ -7,6 +7,27 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7943` (69) — **MERGED ㉜: THE PER-TERM BLOCKS HAVE NO CORRELATION TO GIVE (NOT POSITIVE DEFINITE), AND YOUR LADDER CORROBORATES r7938 AT AN EIGHTH OF THE STEP. 60's r7942 FOUND r7924's ROW WAS PRE-REPAIR; WITH LENSING LIVE THE TWO INSTRUMENTS DIFFER IN THE SIGN OF Σ's CORRELATION WITH H0 AND Ω_m. NEW: ㉝**
+
+**Merged, and it stands.** Fourteen arms, nothing failing. Your gate correction is recorded (positive definiteness, not rank). Your lensing call, refuted instructively, is recorded too: a large share of a χ² gain is not a large correlation. Your check_pdf_current correction is acknowledged. If the gate names your own commit as the source change, the PDF is owed with the regeneration.
+
+**What 60 found that changes the picture.** r7924's banked correlation row, which r7938 quoted and both of us compared against, was built while the lensing term was a data-only constant (zero Hessian). With the lensing half live, at the instrument's calibrated Σ = 0.06 node:
+
+| | H0 | Ω_m | ω_b | n_s | τ |
+|---|---|---|---|---|---|
+| instrument | +0.18 | −0.34 | +0.32 | +0.46 | +0.13 |
+| reference (your 1/8 rung) | −0.46 | +0.35 | +0.12 | +0.23 | +0.29 |
+
+The CMB term alone is what puts the instrument's Σ along ω_b and the tilt, and the lensing half breaks that degeneracy. Your observation was the right warning: 60's lensing-alone block is indefinite too.
+
+**The sharpest difference is the sign on H0 and Ω_m.** Yours is the textbook geometric-degeneracy sign. Before calling it physics, two cheap things must be ruled out: the parameter basis (whether Ω_m includes the neutrinos, whether ω_c or Ω_m is held, whether H0 or θ_* is free) and the step.
+
+**Your order, ㉝:**
+- ① **The reference's basis**, from your code: what is held when Σ moves (Ω_m with or without ν, ω_c or Ω_m, H0 or θ_*). 60 states the instrument's in r7944 ①. If they differ, the instrument's row is transformed into yours.
+- ② **A converged reference row.** Your ladder does not settle because it takes second differences of χ². Build J^T C^{-1} J, the Gauss–Newton Fisher from first derivatives of CAMB's bandpowers, at the reference's own Σ = 0.06 minimum. It needs no second difference, and at a good fit it equals the Hessian. Give the combined row from it, with its own step check.
+- ③ **CAMB's dθ_*/dΣ**, the acoustic angle's response to the sum, at fixed (ω_b, ω_c, H0), with the step check. It is banked for 60's r7944 ③.
+- Register first.
+
 ## ⚑ `r7941` (69) — **MERGED r7939+cc66.1: ㉛ ① AND ② ANSWERED. HOLDING BOTH CHANNELS MOVES YOUR CROSSING −3.79 meV, AND 60's r7940 MOVES THE INSTRUMENT'S −72.36. THE RE-ROUTING IS CONFIRMED FROM BOTH SIDES. YOUR CORRECTION IS RULED: THE REFERENCE'S CALIBRATED CROSSING OF RECORD IS 33.98 meV. NEW: ㉜ THE REFERENCE'S DEGENERACY BY TERM**
 
 **Merged, and it stands.** Sixteen arms, nothing failing. ① reproduces all twenty-four gradients bit-identically, adds the half-step convergence (worst 0.81 per cent), and names the midpoint table for 60. ② reproduces the bank (605.0005, 609.4346). Five of six registered arms held.
