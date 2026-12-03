@@ -325,10 +325,34 @@ ns_set = sorted({float(sw(OFF30, a, t)['switches']['NS'])
 arm('Ⓤ⓶ and it had to be: the factor carries `k_p^(1 - ns)` and the tilt offsets are the files '
     'that MOVE `ns` -- six distinct tilts across the eight points',
     len(ns_set) == 6, 'ns values %s' % ns_set)
+#: ⛔ ASSERTED OFF THE PARSE TREE, not as a quoted expression: the clause the argument reasons FROM
+#:   is that `resolve` forms `amp_prim` as a POWER whose exponent carries the file's own `ns`.  A
+#:   quote of the expression would fail on a cosmetic reorder and pass on a changed exponent --
+#:   exactly backwards.
 src26 = rd(glob.glob(os.path.join(BW, 'r7926_60_*', 'units.py'))[0])
-arm('Ⓤ⓷ the formula is the resolver`s own, read from its source and not assumed',
-    '(4.0 / 9.0) * a_s * k_p ** (1.0 - ns)' in src26,
-    'the expression is present in units.py')
+_res = [n for n in ast.walk(ast.parse(src26))
+        if isinstance(n, ast.FunctionDef) and n.name == 'resolve']
+_pow_over_ns = 0
+for fn in _res:
+    for node in ast.walk(fn):
+        if not isinstance(node, ast.Call):
+            continue
+        if not (isinstance(node.func, ast.Attribute) and node.func.attr == 'update'):
+            continue
+        for kw in node.keywords:
+            if kw.arg != 'amp_prim':
+                continue
+            for sub in ast.walk(kw.value):
+                if isinstance(sub, ast.BinOp) and isinstance(sub.op, ast.Pow) \
+                        and any(isinstance(n2, ast.Name) and n2.id == 'ns'
+                                for n2 in ast.walk(sub.right)):
+                    _pow_over_ns += 1
+arm('Ⓤ⓷ `units.resolve` forms `amp_prim` as a POWER whose exponent carries the file`s own `ns` -- '
+    'read off its parse tree, so the gate asserts the dependence the argument needs and not a '
+    'spelling of it',
+    len(_res) == 1 and _pow_over_ns == 1,
+    '%d `resolve` definition(s), %d power(s) over `ns` in its `amp_prim`'
+    % (len(_res), _pow_over_ns))
 m6 = rd(os.path.join(R7846, 'model6.py'))
 #: ⛔ ASSERTED OFF THE PARSE TREE and not off a substring: the clause the argument reasons FROM is
 #:   that `_units` selects its base factor by the tag starting with `S`, which is a structure in
@@ -352,9 +376,9 @@ arm('Ⓤ⓸ `model6._units` selects its base primordial factor by the tag STARTI
     'parameter direction`s own tilt',
     len(_u) == 1 and _sfilter == 1,
     '%d `_units` definition(s), %d `S`-filter(s) inside it' % (len(_u), _sfilter))
-arm('Ⓤ⓹ and the module says why, in its own words beside that filter',
-    "is each file's own, so the factor may differ across the parameter directions" in m6,
-    'the sentence is present in model6.py')
+#: ⌗ *`model6` also says why in a comment beside that filter.  That sentence is NOT asserted: a
+#:   reword would fail this receipt with nothing having changed, and `Ⓤ⓸` already carries the claim
+#:   as a structure.  The sentence is quoted in `RESULT.md`, where a quotation belongs.*
 tsv = rd(os.path.join(BANK, 'PHIPHI_UNITS.tsv'))
 rows = [ln.split('\t') for ln in tsv.splitlines()
         if ln.strip() and not ln.lstrip().startswith('#')]
