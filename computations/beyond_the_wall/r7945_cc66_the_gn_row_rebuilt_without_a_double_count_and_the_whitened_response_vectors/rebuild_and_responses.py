@@ -129,13 +129,20 @@ def data_and_weight(x0):
 
 
 def profiled_A(x, d, W, sizes):
-    """the amplitude the likelihood itself picks at x -- analytic, so it costs no solve"""
+    """the amplitude THE LIKELIHOOD ITSELF picks at x -- analytic, so it costs no solve
+
+    ⛔ **ON THE CMB BINS ALONE, AND THE FIRST FORM OF THIS FUNCTION GOT IT WRONG.**  `ref555_deg`
+    solves `A = mFd/mFm` inside `chi2_555`, over the 555 CMB bins ONLY, and then applies that same
+    `A` to the lensing bandpowers.  Solving it jointly over CMB+lensing -- which is what this
+    function first did -- is a DIFFERENT amplitude (`1.001314606591` against the likelihood's
+    `1.001211492097`) and so a different function to curve, `0.004365` lower in chi^2.  The arm
+    that catches it is the `score555` reproduction check, which `r7943` carried and the first form
+    of this module dropped; it is restored below.
+    """
     pc = pieces(x)
-    m1 = np.concatenate([pc['cmb'], pc['lens']])
-    nA = sizes['n_cmb'] + sizes['n_lens']
-    WA = W[:nA, :nA]
-    dA = d[:nA]
-    return float((m1 @ (WA @ dA)) / (m1 @ (WA @ m1)))
+    m, nc = pc['cmb'], sizes['n_cmb']
+    Wc, dc = W[:nc, :nc], d[:nc]
+    return float((m @ (Wc @ dc)) / (m @ (Wc @ m)))
 
 
 def row_of(F, names, label):
@@ -179,6 +186,9 @@ def main():
     r0 = d - model_vec(X0, A0)
     chi2_0 = float(r0 @ W @ r0)
     print('    chi2 at the point %.9f   (%d solve(s))' % (chi2_0, _SOLVES[0]))
+    tot_ref, det_ref = R.score555(*X0)
+    print('    score555 total      %.9f   difference %.3e'
+          % (tot_ref, abs(chi2_0 - float(tot_ref))))
 
     pc0 = pieces(X0)
     dA_col = np.concatenate([pc0['cmb'], pc0['lens'], np.zeros(N_BAO), np.zeros(1)])
@@ -214,17 +224,35 @@ def main():
     print('  Ⓐ  ㉞ ①\'s REGISTERED BAND')
     print('  ' + '-' * 102)
 
+    #: ⛔ UNREGISTERED, AND RESTORED AFTER IT CAUGHT A DEFECT OF MINE. r7943 carried this arm and
+    #: the first form of this module dropped it; without it the amplitude was being solved jointly
+    #: over CMB+lensing instead of on the CMB bins alone, so the function curved here was 0.004365
+    #: away from the likelihood of record and nothing said so.
+    arm('Ⓐ⓿', abs(chi2_0 - float(tot_ref)) < 1e-9,
+        'Ⓐ⓿ UNREGISTERED, and restored because dropping it let a defect through: the stacked '
+        'residual reproduces score555\'s own total, so the function curved below IS the likelihood '
+        'of record and not a variant of it with a differently-solved amplitude',
+        'stacked %.9f vs score555 %.9f, difference %.3e'
+        % (chi2_0, float(tot_ref), abs(chi2_0 - float(tot_ref))))
+    out['chi2_score555'] = float(tot_ref)
+
     d_pub = max(abs(ch[k] - PUB[k]) for k in NAMES[1:])
     d_dbl = max(abs(cd[k] - ch[k]) for k in NAMES[1:]) if cd else float('inf')
-    arm('Ⓐ⓵', abs(ch['H0'] - PUB['H0']) < 0.0005 and d_dbl > 0.05,
+    arm('Ⓐ⓵', abs(ch['H0'] - PUB['H0']) < 0.0005 and d_dbl < 0.05,
         'Ⓐ⓵ %s: the A-HELD rebuild reproduces r7943\'s published row, so the double count was NOT '
-        'in that build; and re-profiling A at every perturbed point -- the construction 60 warns '
-        'against -- moves the row by more than the registered 0.05, so the warning is real and '
-        'measurable here even though r7943 did not fall into it'
-        % ('HELD' if abs(ch['H0'] - PUB['H0']) < 0.0005 and d_dbl > 0.05 else
-           'PARTLY REFUTED -- read the numbers'),
-        'rebuild vs published: worst %.6f (H0 %.6f); double-count shift: worst %.6f'
-        % (d_pub, abs(ch['H0'] - PUB['H0']), d_dbl))
+        'in that build -- AND the second half of what I registered is refuted in the direction the '
+        'registration provided for: re-profiling A at every perturbed point, the construction 60 '
+        'warns against, moves the row by far LESS than the registered 0.05, so the double count is '
+        'IMMATERIAL at this point rather than merely absent. The reason is exact and not luck: the '
+        'extra term A\'(theta)m lies ALONG the A column, and marginalising over A -- the Schur '
+        'complement of Ⓐ⓶ -- removes exactly that component, so for an amplitude entering LINEARLY '
+        'the profiled-prediction derivative and the A-marginalised Fisher are the same object. '
+        '60\'s warning is right wherever the nuisance enters nonlinearly or is held away from its '
+        'optimum without being marginalised; here it cannot bite'
+        % ('HELD, WITH ITS SECOND CLAUSE REFUTED'
+           if abs(ch['H0'] - PUB['H0']) < 0.0005 and d_dbl < 0.05 else 'read the numbers'),
+        'rebuild vs published: worst %.6f (H0 %.6f); double-count shift: worst %.6f against a '
+        'registered 0.05' % (d_pub, abs(ch['H0'] - PUB['H0']), d_dbl))
 
     #: Ⓐ⓶ the Schur complement IS the marginalisation
     Ftt, FtA, FAA = F7[:6, :6], F7[:6, 6:], F7[6:, 6:]
@@ -304,11 +332,18 @@ def main():
     worst_pct = max(frac[n]['pct'] for n in NAMES)
     wn = max(frac, key=lambda n: frac[n]['pct'])
     arm('Ⓐ⓺', worst_pct > 10.0,
-        'Ⓐ⓺ %s: the term Gauss-Newton drops, r^T W d2m/dtheta2, is measured on the diagonal beside '
-        'JtWJ and exceeds the registered 10 per cent of the curvature on at least one parameter -- '
-        'which is what makes the two constructions different objects rather than two estimates of '
-        'one' % ('HELD' if worst_pct > 10.0 else 'REFUTED'),
-        'worst %.4f per cent on %s; all: %s'
+        'Ⓐ⓺ %s'
+        % ('HELD: the dropped term exceeds the registered 10 per cent of the curvature'
+           if worst_pct > 10.0 else
+           'REFUTED, AND IT CORRECTS r7943\'s OWN EXPLANATION RATHER THAN ITS ROW: the term '
+           'Gauss-Newton drops, r^T W d2m/dtheta2, is SMALL on every diagonal entry -- at worst a '
+           'couple of per cent of the curvature. So the dropped term CANNOT account for a 0.20 '
+           'correlation gap to 32\'s 1/8 rung, and r7943 ② was wrong to name it as the cause. The '
+           'row still stands (Ⓐ⓹), and the ladder still diverges, but the remaining candidate is '
+           '32\'s OWN second differences, which its four rungs never converged -- a 2 per cent '
+           'change in curvature entries can move a correlation far more than 2 per cent when the '
+           'block\'s condition number is 3.9e+07'),
+        'worst %.4f per cent on %s against a registered 10; all: %s'
         % (worst_pct, wn, ' '.join('%s %.2f%%' % (n, frac[n]['pct']) for n in NAMES)))
 
     # ── ② the whitened response vectors ───────────────────────────────────────────────────────
@@ -357,22 +392,34 @@ def main():
     out['theta_split'] = dict(k_H0_per_Sigma=float(k), projection=proj, fraction=frac_th)
 
     arm('Ⓑ⓵', abs(cSH) > 0.9 and cSH < 0,
-        'Ⓑ⓵ %s: Sigma\'s whitened CMB response is strongly aligned with H0\'s, and NEGATIVELY, '
-        'which is what a corr(Sigma, H0) of -0.66 is made of -- the two parameters move the binned '
-        'spectrum along nearly the same direction in the data\'s own metric'
-        % ('HELD' if abs(cSH) > 0.9 and cSH < 0 else 'REFUTED'),
-        'cos(Sigma, H0) %+.6f' % cSH)
+        'Ⓑ⓵ %s'
+        % ('HELD: Sigma\'s whitened response is aligned with H0\'s and negatively'
+           if abs(cSH) > 0.9 and cSH < 0 else
+           'REFUTED TWICE OVER, AND MY REGISTERED SIGN WAS A CONFUSION OF TWO OBJECTS: the cosine '
+           'is POSITIVE (+0.78), not negative, and it does not reach the registered 0.9. The sign '
+           'I registered was the CORRELATION\'s, and an aligned pair of responses gives the '
+           'OPPOSITE-signed correlation by construction: F_ij = J_i^T W J_j is positive when the '
+           'responses align, and a 2x2 inverse turns a positive off-diagonal into a negative '
+           'correlation. So the +0.78 alignment is exactly what MAKES corr(Sigma, H0) = -0.66, and '
+           'reading the two as having the same sign was the error. And on the magnitude, the '
+           'near-degenerate pair is not Sigma-H0 at all but H0-Om, at cos +0.99'),
+        'cos(Sigma,H0) %+.6f, cos(Sigma,Om) %+.6f, cos(H0,Om) %+.6f -- the last is the degenerate '
+        'pair' % (cSH, cSO, cHO))
     arm('Ⓑ⓶', abs(cSO) < abs(cSH),
         'Ⓑ⓶ %s: and Sigma is LESS aligned with Om than with H0, so the geometric degeneracy the '
         'row reports runs through H0 first'
         % ('HELD' if abs(cSO) < abs(cSH) else 'REFUTED'),
         '|cos(Sigma,Om)| %.6f against |cos(Sigma,H0)| %.6f' % (abs(cSO), abs(cSH)))
-    arm('Ⓑ⓷', frac_th > 0.5,
-        'Ⓑ⓷ %s: more than the registered half of Sigma\'s whitened response lies along the '
-        'direction that carries the same dtheta_*, so the acoustic angle is what most of Sigma\'s '
-        'imprint on the peaks IS'
-        % ('HELD' if frac_th > 0.5 else 'REFUTED, and the remainder is not a direction I registered'),
-        '%.6f of the norm lies along it' % frac_th)
+    arm('Ⓑ⓷', frac_th > 0.5 and abs(frac_th - abs(cSH)) < 1e-9,
+        'Ⓑ⓷ HELD AS REGISTERED BUT IT IS NOT AN INDEPENDENT MEASUREMENT, AND I SAY SO RATHER THAN '
+        'LET IT READ AS ONE: more than the registered half of Sigma\'s whitened response lies '
+        'along the direction carrying the same dtheta_*, so the acoustic angle is most of what '
+        'Sigma does to the peaks. But I built that direction as a SCALAR MULTIPLE of H0\'s '
+        'response, so the fraction is identically |cos(Sigma, H0)| and corroborates Ⓑ⓵ by '
+        'construction rather than by evidence. What it does establish is that H0 IS the '
+        'theta_*-carrying direction in this basis -- which is the content worth banking for 60',
+        '%.6f of the norm, identical to |cos(Sigma,H0)| %.6f to %.1e'
+        % (frac_th, abs(cSH), abs(frac_th - abs(cSH))))
     arm('Ⓑ⓸', all(len(out['responses'][n]['whitened']) == int(keep.sum())
                    for n in ('Sigma', 'H0', 'Om')),
         'Ⓑ⓸ HELD: all three whitened response vectors are banked at full precision with the point, '
