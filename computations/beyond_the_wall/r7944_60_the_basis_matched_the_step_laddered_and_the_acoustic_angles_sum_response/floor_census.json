@@ -1,0 +1,323 @@
+{
+ "at": 0.06,
+ "between_optimistic_and_worst": [
+  "dlnC_dsum_stage_a (least |value|)",
+  "dlnC_ratio (least end-to-end fall)"
+ ],
+ "census": [
+  {
+   "key": "dlnC_dsum_stage_a (least |value|)",
+   "kind": "dlnC",
+   "note": "the margin by which the bank`s own \u03a3 response is distinguishable from zero",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "0.3",
+   "value": 0.10142928444626174
+  },
+  {
+   "key": "dlnC_dsum_stage_a (least adjacent step)",
+   "kind": "dlnC",
+   "note": "the margin of the MONOTONE GROWTH with L -- the finest ordering this line has published",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "0",
+   "value": 0.003130872274519636
+  },
+  {
+   "key": "dlnC_ratio (least adjacent step, nonzero sums)",
+   "kind": "dlnC_ratio",
+   "note": "the margin of the ratio`s MONOTONE FALL with L at the nonzero sums",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "0.06",
+   "value": 0.003148384599278131
+  },
+  {
+   "key": "dlnC_ratio (least end-to-end fall)",
+   "kind": "dlnC_ratio",
+   "note": "the margin of the END-TO-END fall, which is the form the finding was restated in",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "0",
+   "value": 0.11915738778002338
+  },
+  {
+   "key": "dlnC_ratio_zero_row_worst_rise",
+   "kind": "dlnC_ratio",
+   "note": "ALREADY EXCLUDED from the conclusion by r7936 itself, which restated it as end-to-end at every sum and monotone at every NONZERO one",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "0",
+   "value": 0.0007168317302492788
+  },
+  {
+   "key": "level_ratio_band_mean (least departure from 1)",
+   "kind": "relative",
+   "note": "a LEVEL comparison, so the floor enters it directly and at its own size",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "band mean",
+   "value": 0.023149828191045163
+  },
+  {
+   "key": "ratio.departure_pct (least |departure|)",
+   "kind": "relative",
+   "note": "a LEVEL comparison between two banked directions, so the floor enters directly",
+   "record": "frozen_check.json",
+   "revision": "r7940",
+   "sum_the_margin_is_read_at": "0.30",
+   "value": 0.006647875127065328
+  },
+  {
+   "key": "chi2_moved.NS",
+   "kind": "chi2",
+   "note": "the score move the frozen direction costs -- compared against the floor`s own \u03c7\u00b2 footprint and not against a per-bandpower number",
+   "record": "frozen_check.json",
+   "revision": "r7940",
+   "sum_the_margin_is_read_at": "0.30",
+   "value": 0.0002538716065539084
+  },
+  {
+   "key": "chi2_moved.WB",
+   "kind": "chi2",
+   "note": "the score move the frozen direction costs -- compared against the floor`s own \u03c7\u00b2 footprint and not against a per-bandpower number",
+   "record": "frozen_check.json",
+   "revision": "r7940",
+   "sum_the_margin_is_read_at": "0.30",
+   "value": 7.354949036893607e-06
+  },
+  {
+   "key": "lensing_gain_fixed",
+   "kind": "chi2",
+   "note": "a lensing \u03c7\u00b2 of record",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "profile",
+   "value": 6.720297972724854
+  },
+  {
+   "key": "lensing_gain_profile",
+   "kind": "chi2",
+   "note": "a lensing \u03c7\u00b2 of record",
+   "record": "stages.json",
+   "revision": "r7936",
+   "sum_the_margin_is_read_at": "profile",
+   "value": -0.7071228548509225
+  },
+  {
+   "key": "repaired_span",
+   "kind": "relative",
+   "note": "the repair`s own span, which the floor cannot reach",
+   "record": "repair_check.json",
+   "revision": "r7926",
+   "sum_the_margin_is_read_at": "zero",
+   "value": 547.035721562545
+  },
+  {
+   "key": "relative_max_abs_bandpower_diff",
+   "kind": "identity",
+   "note": "EXCLUDED: a byte-identity control between two runs of the SAME integration, so the floor is present in both and cancels EXACTLY -- it is not a physical lensing difference",
+   "record": "repair_check_default.json",
+   "revision": "r7926",
+   "sum_the_margin_is_read_at": "n/a",
+   "value": 0.0
+  },
+  {
+   "key": "max_rel_bandpower_diff",
+   "kind": "identity",
+   "note": "EXCLUDED: two copies of the SAME banked file compared to each other, same reason",
+   "record": "s015_provenance.json",
+   "revision": "r7926",
+   "sum_the_margin_is_read_at": "n/a",
+   "value": 2.121426145862415e-09
+  },
+  {
+   "key": "lensing_span",
+   "kind": "chi2",
+   "note": "the lensing term`s span along the profile",
+   "record": "limit_split.json",
+   "revision": "r7926",
+   "sum_the_margin_is_read_at": "profile",
+   "value": 1.3443599469486571
+  }
+ ],
+ "chi2_footprint": {
+  "bandpowers": [
+   1.3972901653349502e-07,
+   1.2846300771227165e-07,
+   9.956172753630664e-08,
+   7.610091516188239e-08,
+   5.962665494092025e-08,
+   4.797514417629097e-08,
+   3.960464207210344e-08,
+   3.3237155303989366e-08,
+   2.8341085908339014e-08
+  ],
+  "coherent": 0.08315729034369213,
+  "lensing_chi2_at_node": 9.002603088959006,
+  "worst_over_sign_patterns": 0.3459533405600226,
+  "worst_sign_pattern": [
+   -1.0,
+   -1.0,
+   -1.0,
+   1.0,
+   1.0,
+   1.0,
+   -1.0,
+   -1.0,
+   1.0
+  ]
+ },
+ "chi2_inside_footprint": [
+  "chi2_moved.NS",
+  "chi2_moved.WB"
+ ],
+ "dln_bounds": {
+  "0": {
+   "coherent": 0.0,
+   "optimistic": 0.014478854563798734,
+   "worst_case": 0.13119236022944852
+  },
+  "0.06": {
+   "coherent": 0.0,
+   "optimistic": 0.003461351169158132,
+   "worst_case": 0.03136317361735251
+  },
+  "0.15": {
+   "coherent": 0.0,
+   "optimistic": 0.0070697532049798445,
+   "worst_case": 0.06405876964328536
+  },
+  "0.3": {
+   "coherent": 0.0,
+   "optimistic": 0.019908425025223244,
+   "worst_case": 0.1803894953154916
+  }
+ },
+ "floor": {
+  "per_tag": {
+   "NSp": 0.001844892565726619,
+   "S000": 0.0018018642086830017
+  },
+  "source": "r7942/tilt_factor.json:banked_against_tightened",
+  "worst": 0.001844892565726619
+ },
+ "gates_failed": [],
+ "gates_ran": [
+  "\u24c9\u24ff the floor is read from `r7942`s record and not typed, and both its points sit at `\u03a3 = 0` -- `S000` and the tilt offset `NSp` -- so what it bounds is incoherence across the TILT and not across the SUM",
+  "\u24c9\u24f5 the floor is largely COHERENT between `r7942`s two points: their per-bandpower patterns differ by at most a fifth of the floor, which is what makes \u249d worth computing at all",
+  "\u24bb\u24f5 in a `\u03c7\u00b2` the floor does NOT cancel, and its footprint is of order a tenth of a `\u03c7\u00b2` rather than of order the `1e-04` this line has reported lensing `\u03c7\u00b2` moves at",
+  "\u24cc\u24f5 the derivative weights SUM TO ZERO at every sum, so a PERFECTLY COHERENT level error in the bandpowers cancels EXACTLY in `d ln C / d\u03a3` -- this is arithmetic, not an assumption",
+  "\u24c9\u24f6 \u26d4 `PREDICTION.md`s `\u24c9\u24f5` IS REFUTED, and this gate asserts the refutation: landed conclusions of this line DO rest on lensing differences smaller than the floor`s propagated size, so the census does NOT come back empty and ** \u24f5 IS OWED **",
+  "\u24c9\u24f7 what DOES stand: no LEVEL comparison is inside the floor -- every per-bandpower level difference this line has published clears `1.845e-03` outright",
+  "\u24c9\u24f7\u1d47 \u26d4 but `PREDICTION.md`s `\u24c9\u24f6` -- a margin of at least TEN on the smallest of them -- is refuted too, and this gate asserts that: the smallest level margin is a factor of 3.6, so the pass is a narrow one and is reported as narrow",
+  "\u24c9\u24f8 \u26ed and \u24f5 as 69 framed it -- re-bank EVERY lensing grid -- is not what the arithmetic calls for: the three bounds differ only through the floor`s incoherence ACROSS SUMS, which ONE tightened point at a nonzero sum measures"
+ ],
+ "inside_optimistic": [
+  "dlnC_dsum_stage_a (least adjacent step)",
+  "dlnC_ratio (least adjacent step, nonzero sums)",
+  "dlnC_ratio_zero_row_worst_rise"
+ ],
+ "item": 4,
+ "least_level_reading": 0.006647875127065328,
+ "level_inside_floor": [],
+ "node": 60,
+ "revision": "r7944",
+ "seconds": 0.5745832920074463,
+ "spline_weight_abs_sums": {
+  "0": 71.11111111111114,
+  "0.06": 16.999999999999993,
+  "0.15": 34.72222222222221,
+  "0.3": 97.77777777777774
+ },
+ "spline_weight_sums": {
+  "0": -8.659739592076221e-15,
+  "0.06": 4.9960036108132044e-15,
+  "0.15": -6.661338147750939e-15,
+  "0.3": 1.2434497875801753e-14
+ },
+ "spline_weights": {
+  "0": [
+   -26.666666666666682,
+   34.722222222222236,
+   -8.888888888888895,
+   0.8333333333333324
+  ],
+  "0.06": [
+   -7.999999999999996,
+   1.3888888888888855,
+   7.111111111111114,
+   -0.49999999999999944
+  ],
+  "0.15": [
+   4.9999999999999964,
+   -17.361111111111107,
+   11.111111111111105,
+   1.2499999999999987
+  ],
+  "0.3": [
+   -13.333333333333323,
+   34.72222222222221,
+   -35.55555555555554,
+   14.16666666666667
+  ]
+ },
+ "sums": [
+  0.0,
+  0.06,
+  0.15,
+  0.3
+ ],
+ "tilt_incoherence": {
+  "pattern_NSp": [
+   -0.0005205117190497655,
+   0.00011266661258346744,
+   -5.632014000489516e-05,
+   0.00019126517133782883,
+   0.0003528652877888838,
+   -0.0009568516635943825,
+   0.0003828351838390809,
+   0.0002575698798770176,
+   -0.0008901314898205337
+  ],
+  "pattern_S000": [
+   -0.0005008641234027778,
+   0.00010807378625843356,
+   -5.1483759709425314e-05,
+   0.00018840447198020804,
+   0.00034729593040427886,
+   -0.0009249873140808607,
+   0.00017922629153566128,
+   0.0002998950404689005,
+   -0.0010411511653035666
+  ],
+  "worst": 0.0002036088923034196
+ },
+ "verdicts": {
+  "chi2_moved.NS": "INSIDE the footprint",
+  "chi2_moved.WB": "INSIDE the footprint",
+  "dlnC_dsum_stage_a (least adjacent step)": "INSIDE even the optimistic bound",
+  "dlnC_dsum_stage_a (least |value|)": "between the optimistic bound and the worst case",
+  "dlnC_ratio (least adjacent step, nonzero sums)": "INSIDE even the optimistic bound",
+  "dlnC_ratio (least end-to-end fall)": "between the optimistic bound and the worst case",
+  "dlnC_ratio_zero_row_worst_rise": "INSIDE even the optimistic bound",
+  "lensing_gain_fixed": "clear of the footprint (x19.4)",
+  "lensing_gain_profile": "clear of the footprint (x2.0)",
+  "lensing_span": "clear of the footprint (x3.9)",
+  "level_ratio_band_mean (least departure from 1)": "clear of the floor (x12.5)",
+  "max_rel_bandpower_diff": "excluded",
+  "ratio.departure_pct (least |departure|)": "clear of the floor (x3.6)",
+  "relative_max_abs_bandpower_diff": "excluded",
+  "repaired_span": "clear of the floor (x296513.6)"
+ },
+ "what_discharges_it": {
+  "cost_points": 1,
+  "settles": [
+   "the monotone growth of |d ln C/d\u03a3| with L",
+   "the ratio`s monotone fall with L at the nonzero sums",
+   "every lensing \u03c7\u00b2 move this line has reported below 0.346"
+  ],
+  "what": "ONE tightened point at a NONZERO sum, against its banked twin",
+  "why": "the three bounds differ only through the floor`s INCOHERENCE ACROSS SUMS, and r7942 measured incoherence across the TILT at zero sum only"
+ }
+}
