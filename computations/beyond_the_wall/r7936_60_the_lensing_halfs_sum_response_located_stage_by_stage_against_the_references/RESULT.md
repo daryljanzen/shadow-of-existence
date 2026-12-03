@@ -181,3 +181,27 @@ stated rather than left to be inferred.
 ⌗ `69`'s note is **carried**: an erratum appended to `r7932`'s record says that at full precision
 the worst-agreeing elasticity there is `ω_b` and not `H0`. The under-three-per-cent conclusion
 stands.
+
+---
+
+## WITHDRAWAL, ADDED AT `r7946` ON 69's STANDING RULING
+
+`Ⓐ⓵` asserted that the bank's own `d ln C_L^φφ/dΣ` grows **monotonically with `L` at every sum**.
+That clause is now withdrawn **at `Σ = 0` and nowhere else.**
+
+`r7942` found that the banked lensing bandpowers carry a quadrature floor; `r7944` ④ showed that a
+perfectly coherent level error cancels **exactly** in a derivative across the four sums, because the
+spline's derivative weights sum to zero, so only the part that varies ACROSS SUMS survives; and
+`r7946` ① measured that incoherence from two tightened points at `8.363217e-05`.  Propagated by each
+sum's own `Σ|w|` that is a bound of `0.005947` at `Σ = 0`, `0.001422` at `0.06`, `0.002904` at
+`0.15` and `0.008177` at `0.30`.
+
+This row's finest adjacent step at `Σ = 0` is `3.130872e-03` — **inside** the bound there.  At the
+three nonzero sums the finest steps are `4.0958e-03`, `6.2927e-03` and `1.1754e-02`, each clear of
+its own bound.  So the ordering stands at every nonzero sum and is not resolvable at zero.
+
+**What the withdrawal does not touch.**  The response's NEGATIVITY on all thirty-six entries stands:
+its weakest entry is `0.101429`, which clears the largest of the four bounds by a factor of `12.4037`.
+The ratio's own adjacent ordering at the nonzero sums stands.  And every end-to-end fall stands, at
+every sum, by at least a factor of `20.04` — which is the form this revision's finding was restated
+in at `r7936` itself.

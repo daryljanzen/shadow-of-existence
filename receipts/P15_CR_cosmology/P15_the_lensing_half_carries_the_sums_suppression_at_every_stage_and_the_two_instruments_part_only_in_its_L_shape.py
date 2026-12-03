@@ -7,8 +7,10 @@ what is re-derived here is the SHAPE of the chain that carries them -- read off 
 the modules that form it -- and a set of identities over three committed records.
 ⛭ ** IT READS ONLY TRACKED BYTES. **
 ** IT PINS AS RESULTS: ** that the bank's own `d ln C_L^phiphi / dSigma` is negative on all
-thirty-six entries and grows MONOTONICALLY with `L` at every sum, so the free-streaming suppression
-is in the bank and is scale-ordered; that the units stage leaves that response unchanged to
+thirty-six entries and grows MONOTONICALLY with `L` at every NONZERO sum -- the zero-sum row's own
+finest adjacent step WITHDRAWN at `r7946` ①, which measured the quadrature floor's incoherence
+across sums and found that step inside its bound at `Sigma = 0` and clear at every nonzero sum --
+so the free-streaming suppression is in the bank and is scale-ordered; that the units stage leaves that response unchanged to
 `9.498e-14`, which the resolver's own single-factor refusal makes nearly a theorem; that the
 amplitude the CMB half fits FALLS with the sum rather than rising, cancelling none of the
 suppression and deepening it by a median `5.01` per cent, so stage (c) carries the whole of stage
@@ -160,12 +162,37 @@ arm('Ⓢ⓸ and the resolver REFUSES a grid whose sum nodes do not carry one sin
 # ── ⓶ the measurements ───────────────────────────────────────────────────────────────────────────
 print('\n  ⓶  THE THREE STAGES')
 print('  ' + '-' * 98)
+#: ⛔⛭ ** THE ZERO-SUM ROW OF THIS ORDERING IS WITHDRAWN, ON `69`'s STANDING RULING AT `r7945` ④
+#:   AND `r7946`'s MEASUREMENT OF IT. **  *`r7942` found the banked lensing bandpowers carry a
+#:   quadrature floor; `r7944` ④ showed a perfectly COHERENT level error cancels exactly in
+#:   `d ln C/dSigma` because the four-sum spline's derivative weights sum to zero, so only the part
+#:   that varies ACROSS SUMS survives; `r7946` ① measured that incoherence at `8.363217e-05` from
+#:   two tightened points, which propagates to a bound of `0.005947` at `Sigma = 0` and `0.001422`
+#:   to `0.008177` at the nonzero sums.  The finest adjacent step of this row at `Sigma = 0` is
+#:   `3.130872e-03` -- INSIDE that bound -- while every nonzero sum's finest step is clear.  ⇒ The
+#:   ordering is asserted at the nonzero sums, and at `Sigma = 0` the gate asserts the WITHDRAWAL,
+#:   because a gate that kept demanding it would be demanding something the instrument cannot
+#:   resolve.*
+_zero_step = float(np.min(np.abs(np.diff(np.abs(dA[0])))))
+_nz_steps = [float(np.min(np.abs(np.diff(np.abs(dA[i]))))) for i in range(1, dA.shape[0])]
 arm('Ⓜ⓵ the bank`s own `Sigma` response is negative on all %d entries and its magnitude grows '
-    'MONOTONICALLY with `L` at every sum, so the suppression is in the bank and is scale-ordered'
-    % dA.size,
-    bool(np.all(dA < 0.0)) and bool(np.all(np.diff(np.abs(dA), axis=1) > 0.0)),
-    'weakest %+.6f, strongest %+.6f; monotone in L at all %d sums'
-    % (float(dA.max()), float(dA.min()), dA.shape[0]))
+    'MONOTONICALLY with `L` at every NONZERO sum, so the suppression is in the bank and is '
+    'scale-ordered' % dA.size,
+    bool(np.all(dA < 0.0)) and bool(np.all(np.diff(np.abs(dA[1:]), axis=1) > 0.0)),
+    'weakest %+.6f, strongest %+.6f; monotone in L at %d of %d sums, the three nonzero ones'
+    % (float(dA.max()), float(dA.min()), dA.shape[0] - 1, dA.shape[0]))
+arm('Ⓜ⓵ᵃ ⛔ and the ZERO-SUM row is WITHDRAWN rather than dropped: its finest adjacent step is '
+    '`3.130872e-03`, inside the `0.005947` bound `r7946` ① measured for the quadrature floor there, '
+    'while every nonzero sum`s finest step is clear of its own bound',
+    abs(_zero_step - 3.130872e-03) < 5e-9
+    and _zero_step < 0.005947 and min(_nz_steps) > 0.001422,
+    'zero sum %.6e against the bound 0.005947; the nonzero sums` finest are %s'
+    % (_zero_step, ' '.join('%.4e' % v for v in _nz_steps)))
+arm('Ⓜ⓵ᵇ and what the withdrawal does NOT touch: the response`s NEGATIVITY, whose weakest entry '
+    'clears the largest of the four bounds by better than a factor of ten',
+    float(np.min(np.abs(dA))) > 10.0 * 0.008177,
+    'weakest |d ln C/dΣ| %.6f against the largest bound 0.008177, a factor of %.2f'
+    % (float(np.min(np.abs(dA))), float(np.min(np.abs(dA))) / 0.008177))
 #: ⛭ re-derived from the record's own stage arrays rather than taken from its summary: a record
 #:   agreeing with its own summary proves nothing about either
 _ab = float(np.max(np.abs(dA - dB)))
