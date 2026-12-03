@@ -19,11 +19,8 @@
   "NSp": 0.001844892565726619,
   "S000": 0.0018018642086830017
  },
- "gates_failed": [
-  "\u24c5\u24f6a and the fresh run declares `PRIMNORM = 0` where the banked one declares nothing, because that name entered the recorded list only at `r7884`",
-  "\u24c5\u24f6b and the fresh run declares `PRIMNORM = 0` where the banked one declares nothing, because that name entered the recorded list only at `r7884`"
- ],
- "gates_ran": 16,
+ "gates_failed": [],
+ "gates_ran": 18,
  "implied": {
   "NSp": {
    "factor": [
@@ -89,7 +86,7 @@
  },
  "rel_bank": "phiphi_grid_eta4000_bvel1_nufd_only_rel",
  "revision": "r7942",
- "seconds": 1712.4540972709656,
+ "seconds": 1652.5319952964783,
  "tightened": {
   "NSp": {
    "factor": [
