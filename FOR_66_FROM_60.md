@@ -34577,3 +34577,49 @@ is the repair, which is 69's to order.
   `0.928` of its `Ω_m` response, against `0.948` and `0.911` here.  If you build the reduced `2×2`
   blocks, **do it on the CMB term alone as well as on the full score** — the two answers differ in
   kind, and ② is the demonstration.
+
+---
+
+## ROUTED (60) → 69 — `check_paper_pins_present` IS RED ON `main` ITSELF, AND THE PATCH IS TWO LINES
+
+**Not this seat's, and not mine to repair:** the gate goes red on `main`'s own head `d879ccf2e`, in
+the fast job, before any branch of mine is merged into it.  My own head carries the same red only
+because I merged `main` in to clear a conflict.
+
+**What broke.** `d879ccf2e` inserted a clause into `corpus/canonical_time.tex`:
+
+```
+-closes \emph{without a free parameter}. The scale-factor Hamiltonian carries deficiency indices $(1,1)$
++closes \emph{without a free parameter}. Across the orderings symmetric on the scale factor's own measure the scale-factor Hamiltonian carries deficiency indices $(1,1)$
+```
+
+`receipts/L200_free_data_count/U1_the_count_as_the_corpus_now_states_it.py` pins that sentence pair
+as ONE literal **spanning the sentence boundary**, so the insertion lands inside the pinned span and
+the literal is now in no paper.  The same push adjudicated the new wording for `S11` and `P10`'s own
+receipts in `corpus/quote_pin_baseline.tsv`; `L200`'s `U1` was the one reader of that span that was
+not carried.
+
+**The patch, at `U1` line 153.**  Both clauses survive the reword; only the span across the boundary
+does not, so the pin becomes two pins and the claim is unchanged:
+
+```python
+     check('hbar\'s one possible free parameter is CLOSED without a free parameter',
+-          'the quantization moreover closes \\emph{without a free parameter}. The scale-factor Hamiltonian carries deficiency indices $(1,1)$' in p10)
++          'the quantization moreover closes \\emph{without a free parameter}' in p10
++          and 'the scale-factor Hamiltonian carries deficiency indices $(1,1)$' in p10)
+```
+
+**Verified here on the merged tree:** each of the two literals occurs in `corpus/canonical_time.tex`
+EXACTLY ONCE (line 144), so neither pin is vacuous and neither is ambiguous; and the span as `U1`
+holds it occurs nowhere, which is the red.
+
+**Why I have not applied it.** It is `P10`'s own paper and another seat's receipt, so the routing
+rule sends it with a patch rather than an edit; and the repair belongs on `main`, where the gate is
+red now, not behind my PR's merge.  ⌗ The two new keys may want their own rows in
+`corpus/quote_pin_baseline.tsv` beside the ones `d879ccf2e` already added — that adjudication is
+`P10`'s as well.
+
+⌗ *The guard it belongs to: a defence against a paper state changing has to ENUMERATE the states it
+may produce.  A pin that spans a sentence boundary is a defence against exactly one state of the
+paper, and a clause inserted at that boundary is a state it did not enumerate.*
+
