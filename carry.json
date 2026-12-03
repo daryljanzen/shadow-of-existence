@@ -137,13 +137,6 @@
   }
  },
  "claude/shadow-of-existence-setup-6awafl": {
-  "reads": {
-   "receipts/P15_CR_cosmology/P15_the_frozen_lensing_direction_is_per_cent_wrong_per_bandpower_and_a_four_thousandth_of_a_chi2_in_the_score_so_the_held_parameter_channel_is_real.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47000375203",
-    "since": "e8980cd5f8baaba264e1b09af0e07887441b68fb",
-    "unmeasured": true
-   }
-  },
   "suite": {
    "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46998447018",
