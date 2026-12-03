@@ -168,19 +168,36 @@ def main():
     print('\n  Ⓣ  THE TWO TIGHTENED RUNS, AT THE BANKED POINTS` OWN SWITCHES')
     print('  ' + '-' * 102)
     out['quad_default'] = dict(epsabs=1.49e-8, note='scipy.integrate.quad default')
-    runs, patt, bg = {}, {}, {}
+    #: ⛭ RESUME: a point already in the record is NOT re-run.  Each tightened run costs about eight
+    #:   minutes, this container is reclaimed when the session idles, and re-running a point whose
+    #:   bytes are already banked would be re-running a long job on an unchanged tree.
+    prev = {}
+    if os.path.exists(OUT):
+        try:
+            prev = rj(OUT)
+        except Exception:                                        # pragma: no cover
+            prev = {}
+    have = prev.get('tightened', {}) if isinstance(prev.get('tightened'), dict) else {}
+    runs, patt, bg = {}, {}, dict(prev.get('backgrounds', {}))
     for tag, mnu in POINTS:
         sw = dict(banked(tag)['switches'])
         row = {}
-        for mode, prim in (('abs', True), ('rel', False)):
-            t0 = time.time()
-            r = run_point(seg, tag, mnu, prim, sw)
-            row[mode] = np.asarray(r['bandpowers'], float)
-            bg['%s|%s' % (tag, mode)] = {k: r[k] for k in
-                                         ('A_MNU', 'A_ONU', 'A_OCDM', 'f_nu')}
-            print('    %-5s Σ = %.2f  %-3s  %6.1f s   %.6e .. %.6e   (background MNU %.2f, '
-                  'Ω_ν %.6e)' % (tag, mnu, mode, time.time() - t0, row[mode][0], row[mode][-1],
-                                 r['A_MNU'], r['A_ONU']))
+        done = have.get(tag) or {}
+        if all(k in done for k in ('abs', 'rel')) and len(done.get('abs', [])) == 9:
+            for mode in ('abs', 'rel'):
+                row[mode] = np.asarray(done[mode], float)
+            print('    %-5s Σ = %.2f  [resumed from the record]   %.6e .. %.6e'
+                  % (tag, mnu, row['abs'][0], row['abs'][-1]))
+        else:
+            for mode, prim in (('abs', True), ('rel', False)):
+                t0 = time.time()
+                r = run_point(seg, tag, mnu, prim, sw)
+                row[mode] = np.asarray(r['bandpowers'], float)
+                bg['%s|%s' % (tag, mode)] = {k: r[k] for k in
+                                             ('A_MNU', 'A_ONU', 'A_OCDM', 'f_nu')}
+                print('    %-5s Σ = %.2f  %-3s  %6.1f s   %.6e .. %.6e   (background MNU %.2f, '
+                      'Ω_ν %.6e)' % (tag, mnu, mode, time.time() - t0, row[mode][0],
+                                     row[mode][-1], r['A_MNU'], r['A_ONU']))
         runs[tag] = row
         out['backgrounds'] = bg
         bk = np.asarray(banked(tag)['bandpowers'], float)
@@ -275,6 +292,53 @@ def main():
       'ordering STANDS and nothing is withdrawn',
       adj_ratio >= bound[at_sum],
       'margin %.6e at Σ = %s against the bound %.6f there' % (adj_ratio, at_sum, bound[at_sum]))
+
+    #: ⛔⛭ ** AND THE VERDICT IS READ PER SUM, BECAUSE THE BOUND IS PER SUM. **  *`Σ|w|` runs from
+    #:   `17.0` at `Σ = 0.06` to `97.8` at `Σ = 0.30`, so one ordering can stand at one sum and
+    #:   fall at another.  A global verdict would withdraw more than the measurement supports or
+    #:   less; 69's ruling is applied where it bites and nowhere else.*
+    per_sum = {}
+    for i, s_ in enumerate(SUMS):
+        k_ = '%g' % s_
+        row_dA = float(np.min(np.abs(np.diff(dA[i])))) if dA.shape[1] > 1 else float('inf')
+        row_r = (float(np.min(np.abs(np.diff(ratio[i])))) if i > 0 else None)
+        per_sum[k_] = dict(
+            bound=bound[k_],
+            dlnC_adjacent=row_dA, dlnC_stands=bool(row_dA >= bound[k_]),
+            ratio_adjacent=row_r,
+            ratio_stands=(None if row_r is None else bool(row_r >= bound[k_])),
+            end_to_end=float(abs(ratio[i, 0] - ratio[i, -1])),
+            end_to_end_stands=bool(abs(ratio[i, 0] - ratio[i, -1]) >= bound[k_]))
+    out['per_sum_verdict'] = per_sum
+    print('\n    the verdict PER SUM, because the bound is per sum:')
+    print('      %-6s %-10s %-24s %-24s %-14s' % ('Σ', 'bound', '|d ln C/dΣ| adjacent',
+                                                  'ratio adjacent', 'end to end'))
+    for k_ in ('%g' % v for v in SUMS):
+        r_ = per_sum[k_]
+        print('      %-6s %-10.6f %-10.4e %-13s %-10s %-13s %-10.4e %s'
+              % (k_, r_['bound'], r_['dlnC_adjacent'],
+                 'STANDS' if r_['dlnC_stands'] else 'WITHDRAWN',
+                 ('%.4e' % r_['ratio_adjacent']) if r_['ratio_adjacent'] is not None else '-',
+                 ('STANDS' if r_['ratio_stands'] else 'WITHDRAWN')
+                 if r_['ratio_stands'] is not None else '-',
+                 r_['end_to_end'], 'STANDS' if r_['end_to_end_stands'] else 'WITHDRAWN'))
+    withdrawn = sorted(k_ for k_ in per_sum if not per_sum[k_]['dlnC_stands'])
+    wr = sorted(k_ for k_ in per_sum
+                if per_sum[k_]['ratio_stands'] is False)
+    out['withdrawn_dlnC_adjacent_at'] = withdrawn
+    out['withdrawn_ratio_adjacent_at'] = wr
+    g('Ⓕ⓺ ⛭ 69s RULING APPLIED, AND IT BITES AT ONE SUM AND NOT THE OTHERS: `r7936`s adjacent '
+      'ordering of `|d ln C/dΣ|` is inside the bound at `Σ = 0` alone and clear at every nonzero '
+      'sum, so it is withdrawn THERE and stands elsewhere',
+      withdrawn == ['0'],
+      'inside at %s; the ratio`s own adjacent ordering is inside at %s'
+      % (withdrawn or 'no sum', wr or 'no sum'))
+    g('Ⓕ⓻ and EVERY end-to-end fall stands, at every sum, by at least a factor of twenty -- the '
+      'form `r7936` restated its finding in is untouched',
+      all(per_sum[k_]['end_to_end_stands'] for k_ in per_sum)
+      and min(per_sum[k_]['end_to_end'] / per_sum[k_]['bound'] for k_ in per_sum) > 20.0,
+      'worst margin a factor of %.2f'
+      % min(per_sum[k_]['end_to_end'] / per_sum[k_]['bound'] for k_ in per_sum))
     g('Ⓕ⓹ and the end-to-end fall -- the form `r7936` restated its finding in -- is clear of the '
       'bound at its own sum whatever the adjacent steps do',
       ee >= bound[at_sum_ee],
