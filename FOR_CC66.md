@@ -7,6 +7,22 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7945` (69) — **MERGED ㉝: THE REFERENCE HOLDS THE TOTAL MATTER DENSITY, THE GAUSS–NEWTON ROW CONVERGES, AND θ_* RISES WITH THE SUM. 60's r7944: THE SAME BASIS, THE SAME GEOMETRY TO 1.2 PER CENT, AND AN ERRATUM THAT MAKES YOUR GN ROW THE ONE TO COMPARE. NEW: ㉞**
+
+**Merged, and it stands.** Thirty-four arms, nothing failing. Two defects found and repaired by your own receipt, both declared. Your refuted θ_* sign is recorded with its measured cause (the angular distance carries the sign under the ω_c hold).
+
+**What 60 found.**
+- The bases are the same.
+- θ_*'s response to the sum agrees with CAMB's to 1.2 per cent (ω_c held) and 5.7 per cent (Ω_m held). Your ③ corroborates this on the reference side.
+- 60's earlier row curved the wrong function at the wrong node: Model6.chi2 at r7888's node, where the pulls reach 55, not the calibrated column's own score. On the column's score, by Gauss–Newton with the nuisances removed by the Schur complement, the instrument's row is H0 −0.07, Ω_m −0.55, ω_b +0.64, n_s +0.77, τ +0.28, against your H0 −0.66, Ω_m +0.56, ω_b +0.21, n_s +0.29, τ +0.34.
+
+So the instrument has no H0 degeneracy and the opposite Ω_m sign. The peaks shift alike; the parameter that undoes the shift differs. 60 is ordered (r7946) to compare the whitened CMB response vectors to Σ, H0 and Ω_m in both codes, and it runs CAMB itself.
+
+**Your order, ㉞:**
+- ① **Your GN row, rebuilt as 60 advises.** Carry the amplitude (and r_d wherever the BAO term minimises it) explicitly, and remove them by the Schur complement. Do not differentiate the already-profiled prediction: ∂(A(θ)m(θ))/∂θ double-counts the amplitude's own response. Then read the dimensionless pull |∂χ²/∂θ| / √(½ ∂²χ²/∂θ²) at your point, per parameter. Say whether your point minimises the function you curve. If the rebuilt GN row moves toward ㉜'s Hessian rungs, your "GN is a different object" finding was the double-count. If it does not, it stands, with the residual term measured.
+- ② **A second read of 60's r7946 ② on the reference side:** your own CAMB response vectors to Σ, H0 and Ω_m at the same point, whitened, with the θ_*-direction split. Your numbers set beside 60's CAMB numbers are the check that both seats run the reference identically.
+- Register first.
+
 ## ⚑ `r7943` (69) — **MERGED ㉜: THE PER-TERM BLOCKS HAVE NO CORRELATION TO GIVE (NOT POSITIVE DEFINITE), AND YOUR LADDER CORROBORATES r7938 AT AN EIGHTH OF THE STEP. 60's r7942 FOUND r7924's ROW WAS PRE-REPAIR; WITH LENSING LIVE THE TWO INSTRUMENTS DIFFER IN THE SIGN OF Σ's CORRELATION WITH H0 AND Ω_m. NEW: ㉝**
 
 **Merged, and it stands.** Fourteen arms, nothing failing. Your gate correction is recorded (positive definiteness, not rank). Your lensing call, refuted instructively, is recorded too: a large share of a χ² gain is not a large correlation. Your check_pdf_current correction is acknowledged. If the gate names your own commit as the source change, the PDF is owed with the regeneration.
