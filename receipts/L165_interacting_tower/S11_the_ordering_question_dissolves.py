@@ -4,10 +4,11 @@ the threshold across the whole ordering family, and names what actually remains.
 
 ** ⛔ ⓵ r2728 ASKED WHICH ORDERING THE CORPUS COMMITS TO.  P10 SAYS THE QUESTION DOES NOT BEAR. **
 
-  *** "The scale-factor Hamiltonian carries deficiency indices $(1,1)$ ** INDEPENDENTLY OF OPERATOR
-  ORDERING ** --- the inverse-square coefficient at the origin attaining $\\le1/4$ ** ACROSS THE NATURAL
-  ORDERING FAMILY **, strictly below the essential-self-adjointness threshold $3/4$ --- so a single
-  boundary condition at $a=0$ remains." ***
+  *** "Across the orderings symmetric on the scale factor's own measure the scale-factor Hamiltonian
+  carries deficiency indices $(1,1)$ --- the inverse-square coefficient at the origin reaching at most
+  $\\gamma=1/4$, strictly below the essential-self-adjointness threshold $3/4$ --- so a single boundary
+  condition at $a=0$ remains, while orderings on other measures can reach the threshold and need none." ***
+  (Those other orderings are Demaerel-Struyve's, Phys. Rev. D 100 (2019) 046008.)
 
   ⇒ ** The coefficient does not cross the threshold under ANY member of the family. **  *** r2728
       computed normal-ordered $1/4$ against symmetric $3/4$ and concluded the row "owes an ORDERING".
@@ -75,9 +76,11 @@ def main():
     print()
     p10 = re.sub(r'\s+', ' ', body(os.path.join(ROOT, 'corpus', 'canonical_time.tex')))
 
-    check('⛔ ⓵ P10: the Hamiltonian carries deficiency indices (1,1) "independently of operator '
-          'ordering"',
-          '1)$ independently of operator ordering' in p10)
+    check('⛔ ⓵ P10: the Hamiltonian carries deficiency indices (1,1) across the orderings symmetric '
+          'on the scale factor\'s own measure, and no ordering leaves a free parameter',
+          'Across the orderings symmetric on the scale factor\'s own measure the scale-factor '
+          'Hamiltonian carries deficiency indices $(1,1)$' in p10
+          and 'no free parameter survives at the origin' in p10)
     # ⛭⛭ r7338+60, PO-78's repair stride, the middle -- EDITED ON `r7337` ④'s order.  ** TWO OF
     #   THIS CHECK'S ARMS WERE OWED: `across the natural ordering family`, a leading preposition
     #   carrying the family but not what attains the value across it, and `strictly below the
@@ -85,18 +88,17 @@ def main():
     #   needs and occurs twice. **
     #   ⇒ *** One span: the coefficient, the value it attains, the family it attains it across, and
     #     the threshold it is strictly below -- all four pieces of the one claim.  ONE site. ***
-    _ORDERING = ('the inverse-square coefficient at the origin attaining $\\gamma=\\tfrac14$ across '
-                 'the natural ordering family, strictly below the essential-self-adjointness '
-                 'threshold $\\tfrac34$')
+    _ORDERING = ('the inverse-square coefficient at the origin reaching at most $\\gamma=\\tfrac14$, '
+                 'strictly below the essential-self-adjointness threshold $\\tfrac34$')
     check('with the coefficient bounded across the whole family: "the inverse-square coefficient at '
-          'the origin attaining $\\gamma=\\tfrac14$ across the natural ordering family, strictly '
-          'below the essential-self-adjointness threshold $\\tfrac34$" -- one span carrying the '
-          'value AND the threshold, in place of two spans that carried neither',
+          'the origin reaching at most $\\gamma=\\tfrac14$, strictly below the '
+          'essential-self-adjointness threshold $\\tfrac34$" -- one span carrying the value AND the '
+          'threshold',
           _ORDERING in p10)
-    check('⓶ and the consequence stated outright: "The ordering ambiguity cannot render the '
-          'quantization unique; the residual reduces to the physical choice of that boundary '
-          'condition"',
-          'ordering ambiguity cannot render the quantization unique' in p10)
+    check('⓶ and the consequence stated outright: "The ordering ambiguity cannot by itself make the '
+          'quantization unique; on the limit-circle orderings the residual reduces to the physical '
+          'choice of that boundary condition"',
+          'ordering ambiguity cannot by itself make the quantization unique' in p10)
 
     # ⛭⛭ r7338+60: ** `closed without a free parameter` stands at FIVE sites across four files, so
     #   it cannot discriminate which closure is meant. **  ⇒ *Replaced by the sentence that says
@@ -146,9 +148,9 @@ def main():
         print(f'  {len(FAILED)} check(s) FAILED')
         return 1
     print('  VERDICT: ** the corpus commits to no ordering, and needs none. **')
-    print('  ⛔ ⓵ ** The deficiency indices are (1,1) INDEPENDENTLY of ordering, ** with the')
-    print('     coefficient "attaining ≤1/4 across the natural ordering family, strictly below the')
-    print('     threshold 3/4".')
+    print('  ⛔ ⓵ ** The deficiency indices are (1,1) across the orderings symmetric on L^2(da), ** the')
+    print('     coefficient "reaching at most 1/4, strictly below the threshold 3/4"; orderings on other')
+    print('     measures reach the threshold and need no condition, so no ordering leaves a free parameter.')
     print('     ⇒ *** r2728 computed normal-ordered 1/4 against symmetric 3/4 and concluded the row')
     print('     "owes an ORDERING".  P10 gives the family\'s bound as ≤1/4 — 3/4 is its exclusive')
     print('     upper limit, not an attained value. ***')

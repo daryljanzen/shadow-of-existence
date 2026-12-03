@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """P10_gamma_is_one_quarter_and_is_the_maximum.py -- sec:lock's ordering-family claim, reproduced.
 
-** WHAT P10 CLAIMS. **  "The scale-factor Hamiltonian carries deficiency indices (1,1) independently of
-operator ordering---the inverse-square coefficient at the origin attaining gamma = 1/4 across the natural
-ordering family, strictly below the essential-self-adjointness threshold 3/4---so a single boundary
-condition at a=0 remains."
+** WHAT P10 CLAIMS. **  "Across the orderings symmetric on the scale factor's own measure the
+scale-factor Hamiltonian carries deficiency indices (1,1)---the inverse-square coefficient at the origin
+reaching at most gamma = 1/4, strictly below the essential-self-adjointness threshold 3/4---so a single
+boundary condition at a=0 remains, while orderings on other measures can reach the threshold and need none."
 
 PROVENANCE.  Node 17's study of the corpus marked this the ONE of sixteen load-bearing checks it could
 not fully reproduce: it obtained gamma = 0 and -1/4, not 1/4, and flagged it.  ** It then found its own
@@ -25,10 +25,12 @@ THE REDUCTION, exact:
 
         Gamma(s) = -(4/9) s^2 + (8/9) s - 7/36,     max at s = 1,     Gamma(1) = 1/4 exactly.
 
-⇒ ** The paper's phrasing is exact, including "attaining" -- 1/4 is the MAXIMUM of the family, reached
-   at s=1, and Gamma <= 1/4 < 3/4 for EVERY ordering. **  So the origin is limit-circle for every
-   ordering, the deficiency indices are (1,1) independently of ordering, one boundary condition remains,
-   and it is closed by the horizon's thermal state without a free parameter.
+⇒ ** 1/4 is the MAXIMUM of this family, reached at s=1, and Gamma <= 1/4 < 3/4 for every ordering IN
+   THE FAMILY. **  So across the orderings symmetric on L^2(da) the origin is limit-circle, the deficiency
+   indices are (1,1), and one boundary condition remains, closed by the horizon's thermal state without a
+   free parameter.  The family is not every ordering: orderings symmetric on other measures,
+   a^{-(m+1)} d a^m d (Demaerel-Struyve, Phys. Rev. D 100 (2019) 046008), reach c >= 3/4 and are
+   essentially self-adjoint, so they leave nothing to choose either.
 
 WHAT THIS DOES NOT CLAIM.  It does not verify the (1,1) index itself or the Friedrichs selection -- only
 that the coefficient the index argument rests on is what the paper says it is, and that no ordering in
@@ -62,9 +64,11 @@ def main():
                                    encoding='utf-8', errors='replace').read())
     check('the kinetic power is p_a^2/a, from eq:Hphys at source',
           '\\frac{2\\pi}{3}\\,\\frac{p_a^2}{a}' in p10)
-    check('and the paper states gamma = 1/4 across the family, threshold 3/4',
-          '$\\gamma=\\tfrac14$ across the natural ordering family, strictly below the '
+    check('and the paper states gamma <= 1/4 across the family on L^2(da), threshold 3/4',
+          'reaching at most $\\gamma=\\tfrac14$, strictly below the '
           'essential-self-adjointness threshold $\\tfrac34$' in p10)
+    check('and names the orderings on other measures (Demaerel-Struyve) that reach the threshold',
+          'DemaerelStruyve2019' in p10)
 
     # the ordering family reduces exactly
     def T(e):
@@ -99,8 +103,26 @@ def main():
           sp.simplify(Gamma.subs(s, 1) - sp.Rational(1, 4)) == 0)
     check('the parabola opens downward, so 1/4 is a MAXIMUM, not a sample',
           sp.diff(Gamma, s, 2) < 0)
-    check('⇒ Gamma <= 1/4 < 3/4 for EVERY ordering: sub-threshold, limit-circle, (1,1)',
+    check('⇒ Gamma <= 1/4 < 3/4 for every ordering IN THE FAMILY: sub-threshold, limit-circle, (1,1)',
           sp.simplify(sp.Rational(3, 4) - Gamma.subs(s, 1)) > 0)
+
+    # orderings symmetric on another measure: a^{-(m+1)} d/da a^m d/da on L^2(a^{m+1} da)
+    m = sp.symbols('m', real=True)
+    v = sp.Function('v')
+    Am = A
+    Psi = Am**(-(m+sp.Rational(1, 2))/2)*v(x)           # flattens a^{m+1} da = a^{m+1/2} dx
+    inner = Am**m*dda(Psi)
+    opm = sp.expand(sp.simplify(Am**(-(m+1))*dda(inner)/Am**(-(m+sp.Rational(1, 2))/2)))
+    d2 = sp.simplify(opm.coeff(sp.Derivative(v(x), (x, 2))))
+    d1 = sp.simplify(opm.coeff(sp.Derivative(v(x), x)))
+    cm = sp.simplify(-(opm.coeff(v(x))/d2)*x**2)       # -v'' + c v/x^2 form
+    n_ = (2*m+1)/3
+    check('on L^2(a^{m+1} da) the family a^{-(m+1)} d a^m d also loses its first-derivative term',
+          sp.simplify(d1) == 0)
+    check('and carries c = (n/2-1)(n/2), n = (2m+1)/3 -- Demaerel-Struyve, Phys. Rev. D 100 (2019) 046008',
+          sp.simplify(cm - (n_/2-1)*(n_/2)) == 0)
+    check('which reaches the 3/4 threshold (at m = 4): so the L^2(da) family is not every ordering',
+          sp.simplify(cm.subs(m, 4) - sp.Rational(3, 4)) == 0)
 
     # the node's original samples, to show WHERE its error was
     check("CONTROL: the node's reported 0 and -1/4 are NOT in this family at any s",
@@ -111,11 +133,11 @@ def main():
     if FAILED:
         print(f'  {len(FAILED)} check(s) FAILED')
         return 1
-    print('  VERDICT: the paper is exact, including the word "attaining".')
-    print('  ** Gamma(s) = -(4/9)s^2 + (8/9)s - 7/36 is a downward parabola peaking at s = 1 with')
-    print('     Gamma = 1/4 exactly, so no ordering in the family reaches the 3/4 threshold. **')
-    print('  ⇒ The deficiency indices are (1,1) INDEPENDENTLY OF ORDERING, one boundary condition')
-    print('    remains, and the horizon\'s thermal state closes it without a free parameter.')
+    print('  VERDICT: Gamma(s) = -(4/9)s^2 + (8/9)s - 7/36 is a downward parabola peaking at s = 1')
+    print('  with Gamma = 1/4 exactly, so no ordering symmetric on L^2(da) reaches the 3/4 threshold:')
+    print('  across that family the deficiency indices are (1,1) and one boundary condition remains.')
+    print('  Orderings symmetric on a^{m+1} da reach 3/4 at m = 4 and are essentially self-adjoint,')
+    print('  so no ordering leaves a free parameter at the origin.')
     print('  ⌗ The caveat that stood against this was the reading node\'s, not the paper\'s: it had')
     print('    reduced the graviton power p^2/a^3 instead of the scale-factor operator p_a^2/a.')
     print()
