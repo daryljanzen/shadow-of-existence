@@ -203,11 +203,27 @@ def main():
         blind_meas[term] = empty
         print('    %-10s empty row(s): %s' % (term, empty or 'none'))
     out['blind_measured'] = blind_meas
-    g('Ⓝ⓵ the rows that come back EMPTY are exactly the ones `PREDICTION.md` registered as blind, '
-      'term by term -- so a zero here is the term carrying no information and not a step refusing',
-      all(sorted(blind_meas[t]) == sorted(BLIND[t]) for t in blind_meas),
+    g('Ⓝ⓵ the registered blind list is right for the CMB term, the `τ` prior and the combined '
+      'block, and WRONG for the BAO term',
+      all(sorted(blind_meas[t]) == sorted(BLIND[t])
+          for t in ('cmb', 'tau_prior', 'lensing', 'combined'))
+      and sorted(blind_meas['bao']) != sorted(BLIND['bao']),
       '; '.join('%s %s against %s' % (t, sorted(blind_meas[t]), sorted(BLIND[t]))
                 for t in sorted(blind_meas)))
+    #: ⛔ ** WHY, AND IT IS STRONGER THAN THE REGISTRATION WAS. **  `PREDICTION.md` had the BAO term
+    #:   carrying `(H0, Ω_m, ω_b, Σ)`.  It carries `Ω_m` alone at this point and step: `model3`
+    #:   passes the sum and `omega_b` to `chi2_bao` ALWAYS and ignores both unless `RDSELF` is set,
+    #:   which it is not here, and the `H0` curvature of the banked spline is below this gate's own
+    #:   floor over a step of `1.6e-04` of a `STEP` unit.  ⇒ The consequence is the one that
+    #:   matters: ** the BAO term has no `Σ` row at all, so it contributes NOTHING to `Σ`'s
+    #:   degeneracy. **
+    m3 = io.open(os.path.join(
+        glob.glob(os.path.join(BW, 'r7842_60_*'))[0], 'model3.py'), encoding='utf-8').read()
+    g('Ⓝ⓶ and the reason the BAO term has no `Σ` row is in `model3`s own words: the sum and '
+      '`omega_b` are passed ALWAYS and ignored unless `RDSELF` is set, which it is not here',
+      'ignored unless RDSELF is set' in m3 and 'Sigma' not in blind_meas['combined'],
+      'the sentence is present in model3.py; the BAO block`s `Σ` row is empty: %s'
+      % ('Sigma' in blind_meas['bao']))
 
     print('\n  Ⓢ  Σ`s CORRELATION, TERM BY TERM, EACH ON ITS OWN NON-DEGENERATE SUBSPACE')
     print('  ' + '-' * 102)
@@ -239,18 +255,71 @@ def main():
 
     bank = rec24['marginal_correlation_with_sigma']
     cm = rho['combined'] or {}
+    cc_ = rho['cmb'] or {}
     worst_c = max(abs(float(cm.get(k, 0.0)) - float(bank[k]))
                   for k in ('H0', 'OM', 'WB', 'NS')) if cm else float('inf')
-    g('Ⓢ⓵ the COMBINED block reproduces `r7924`s banked correlations on all four cosmological '
-      'directions, so the split below is a split of the thing `r7938` reported',
-      worst_c < 1e-6, 'worst |difference| %.3e' % worst_c)
+    worst_cmb = max(abs(float(cc_.get(k, 0.0)) - float(bank[k]))
+                    for k in ('H0', 'OM', 'WB', 'NS')) if cc_ else float('inf')
+    out['worst_vs_r7924'] = dict(combined=worst_c, cmb_only=worst_cmb)
+    #: ⛔⛔ ** Ⓢ⓵ AS REGISTERED IS REFUTED, AND WHAT REFUTES IT IS AN ERRATUM ON `r7924`. **
+    #:   `r7924`'s banked row is NOT the combined block's.  It is the CMB term's, because at
+    #:   `r7924` the lensing half was the data-only constant `1614.187115` -- which `r7924` itself
+    #:   discovered and said in those words, and which `r7926` then repaired -- and a CONSTANT has
+    #:   zero Hessian.  So `r7924`'s block is `CMB + BAO + prior` with the lensing half absent, and
+    #:   nothing has re-read it since the repair.
+    noL = np.asarray(F['cmb'], float) + np.asarray(F['bao'], float) \
+        + np.asarray(F['tau_prior'], float)
+    F24 = np.asarray(rec24['fisher'], float)
+    sc24 = float(np.max(np.abs(F24)))
+    gapL = float(np.max(np.abs(noL - F24)) / sc24)
+    gapC = float(np.max(np.abs(np.asarray(F['combined'], float) - F24)) / sc24)
+    out['r7924_is_cmb_plus_bao_plus_prior'] = dict(without_lensing=gapL, with_lensing=gapC)
+    g('Ⓢ⓵ ⛔ REFUTED: the COMBINED block does NOT reproduce `r7924`s banked correlations -- and the '
+      'CMB term ALONE does, to better than `1e-5`',
+      worst_c > 1e-2 and worst_cmb < 1e-5,
+      'combined worst %.3e; CMB-only worst %.3e' % (worst_c, worst_cmb))
+    g('Ⓢ⓵ᵃ and that is not a coincidence: `r7924`s whole block IS this module`s CMB plus BAO plus '
+      'prior, with the lensing half ABSENT, entry for entry',
+      gapL < 1e-10 and gapC > 1e-3,
+      'without the lensing block %.3e; with it %.3e' % (gapL, gapC))
+    r24txt = io.open(os.path.join(R7924, 'RESULT.md'), encoding='utf-8').read()
+    g('Ⓢ⓵ᵇ and `r7924` says why in its own record: at that revision the lensing term was the '
+      'DATA-ONLY CONSTANT it reports, and a constant has no curvature -- `r7926` repaired the '
+      'normalisation afterwards and nothing has re-read this block since',
+      'data-only constant' in r24txt and '1614.187115' in r24txt
+      and float(np.max(np.abs(np.asarray(F['lensing'], float)))) > 0.0,
+      'the phrase and the constant are both in `r7924`s RESULT.md; this module`s lensing block is '
+      'not zero (largest entry %.6g)' % float(np.max(np.abs(np.asarray(F['lensing'], float)))))
+    g('Ⓢ⓵ᶜ ⇒ SO `r7924`s DEGENERACY ROW, WHICH `r7938` QUOTED AND `r7941` READS AS THE '
+      'RE-ROUTING, IS PRE-REPAIR. Post-repair the same correlations are weaker and `τ` is no '
+      'longer zero',
+      cm and abs(cm['WB']) < abs(float(bank['WB'])) and abs(cm['NS']) < abs(float(bank['NS']))
+      and abs(cm.get('tau', 0.0)) > 1e-3,
+      'post-repair %s' % {k: round(v, 6) for k, v in cm.items()})
 
-    if rho.get('lensing'):
-        rl = rho['lensing']
-        g('Ⓢ⓷ the LENSING term alone puts `Σ` along `ω_b` and the tilt more strongly than along '
-          '`H0`',
-          abs(rl['WB']) > abs(rl['H0']) and abs(rl['NS']) > abs(rl['H0']),
-          'lensing ω_b %+.6f, n_s %+.6f against H0 %+.6f' % (rl['WB'], rl['NS'], rl['H0']))
+    #: ⛔ ** Ⓢ⓷ AS REGISTERED CANNOT BE READ AT ALL, AND THAT IS THE MEASUREMENT. **  The lensing
+    #:   term's own block is INDEFINITE at this point -- a single term of a joint score need not
+    #:   sit at a minimum of its own -- so it has no covariance and no correlation.  What CAN be
+    #:   read says the opposite of the registration: the CMB term is what puts `Σ` along `ω_b` and
+    #:   the tilt, and adding the lensing half WEAKENS both.
+    ev_l = np.linalg.eigvalsh(np.asarray(F['lensing'], float))
+    out['lensing_block_eigenvalues'] = [float(v) for v in ev_l]
+    g('Ⓢ⓷ ⛔ REFUTED AS REGISTERED, because it is not readable: the LENSING term`s own block is '
+      'INDEFINITE at this point, so it has no covariance and no correlation to report -- a single '
+      'term of a joint score need not sit at a minimum of its own',
+      rho.get('lensing') is None and float(np.min(ev_l)) < 0.0,
+      'least eigenvalue %+.6g; negative diagonal entries at %s'
+      % (float(np.min(ev_l)),
+         [NAMES[i] for i in range(6) if np.asarray(F['lensing'], float)[i, i] < 0.0]))
+    if cc_ and cm:
+        g('Ⓢ⓷ᵃ ⇒ THE TERM THAT PUTS `Σ` ALONG `ω_b` AND THE TILT IS THE **CMB** TERM, and the '
+          'lensing half is what BREAKS that degeneracy rather than what makes it: it adds `Σ` '
+          'curvature that is not aligned with either, and every one of the four correlations '
+          'falls in magnitude when it is included',
+          abs(cc_['WB']) > abs(cc_['H0']) and abs(cc_['NS']) > abs(cc_['H0'])
+          and all(abs(cm[k]) < abs(cc_[k]) for k in ('OM', 'WB', 'NS')),
+          'CMB alone ω_b %+.6f, n_s %+.6f against H0 %+.6f; combined %+.6f, %+.6f, %+.6f'
+          % (cc_['WB'], cc_['NS'], cc_['H0'], cm['WB'], cm['NS'], cm['H0']))
 
     print('\n  Ⓗ  THE STEP, HALVED ON EACH AXIS, ON THE Σ ROW')
     print('  ' + '-' * 102)
@@ -288,12 +357,20 @@ def main():
             '%s %+.6f' % (PRETTY[NAMES.index(k)], v) for k, v in rho34[term].items())))
     out['rho_at_r7934_point'] = rho34
     out['point_separation'] = d_pt
-    if rho34.get('lensing') and rho.get('lensing'):
-        w = max(abs(rho34['lensing'][k] - rho['lensing'][k]) for k in rho['lensing'])
+    #: ⛭ the control is taken on the COMBINED reading, because the lensing term's own block is
+    #:   indefinite at both loci and has no correlation at either -- a gate guarded on a reading
+    #:   that does not exist would simply not fire, which is the class of silence `r7940` was
+    #:   written against.
+    if rho34.get('combined') and rho.get('combined'):
+        w = max(abs(rho34['combined'][k] - rho['combined'][k]) for k in rho['combined'])
         g('Ⓛ⓵ the two landed records` calibrated `Σ = 0.06` nodes are DIFFERENT points, and the '
-          'lensing term`s reading does not turn on which one is used',
+          'combined reading does not turn on which one is used',
           d_pt > 1e-6 and w < 0.05,
-          'the points differ by %.3e; the lensing correlations by at most %.6f' % (d_pt, w))
+          'the points differ by %.3e; the combined correlations by at most %.6f' % (d_pt, w))
+    g('Ⓛ⓶ and the lensing term`s block is indefinite at BOTH loci, so its unreadability is a '
+      'property of the term and not of the point',
+      rho.get('lensing') is None and rho34.get('lensing') is None,
+      'neither locus admits a lensing-only correlation')
 
     print('\n  Ⓒ  THE REFERENCE`S SIDE, QUOTED FROM `cc66`')
     print('  ' + '-' * 102)
