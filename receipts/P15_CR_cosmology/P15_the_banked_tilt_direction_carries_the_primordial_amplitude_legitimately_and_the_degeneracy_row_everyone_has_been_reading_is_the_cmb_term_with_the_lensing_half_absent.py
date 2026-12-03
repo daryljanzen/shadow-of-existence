@@ -332,6 +332,8 @@ arm('Ⓟ and its tilt correlation is `+0.769480`',
     abs(float(cmb['NS']) - 0.769480) < 5e-7, '%+.6f' % float(cmb['NS']))
 arm('Ⓟ and its `H0` correlation is `+0.048924`',
     abs(float(cmb['H0']) - 0.048924) < 5e-7, '%+.6f' % float(cmb['H0']))
+arm('Ⓟ and its matter-density correlation is `-0.590284`',
+    abs(float(cmb['OM']) + 0.590284) < 5e-7, '%+.6f' % float(cmb['OM']))
 arm('Ⓟ the combined `omega_b` correlation is `+0.321749`',
     abs(float(comb['WB']) - 0.321749) < 5e-7, '%+.6f' % float(comb['WB']))
 arm('Ⓟ the combined tilt correlation is `+0.460132`',
