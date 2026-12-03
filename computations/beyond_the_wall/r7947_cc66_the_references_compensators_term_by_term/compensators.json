@@ -1,0 +1,368 @@
+{
+ "amplitude": 1.0012114920973518,
+ "arms": [
+  {
+   "ok": true,
+   "shown": "diff 1.137e-13",
+   "tag": "\u24b6\u24ff",
+   "text": "\u24b6\u24ff UNREGISTERED and kept from \u325e because dropping it once already let a defect through: the stacked residual reproduces score555, so the six blocks below are sub-blocks of the likelihood of record"
+  },
+  {
+   "ok": true,
+   "shown": "H0 1.964088e-03 vs Om 1.277573e-03, ratio 1.5374",
+   "tag": "\u24b6\u24f5",
+   "text": "\u24b6\u24f5 HELD: on the CMB ALONE, H0 is the cheaper compensator -- Sigma's conditional variance is larger with H0 free than with Om free, so H0 absorbs a move in Sigma more cheaply. This agrees with 60's r7946 in BOTH codes"
+  },
+  {
+   "ok": true,
+   "shown": "H0 pairing -40.3408 %, Om pairing -35.2444 %",
+   "tag": "\u24b6\u24f6",
+   "text": "\u24b6\u24f6 HELD: adding the lensing term cuts Sigma's conditional variance by more than the registered 20 per cent in BOTH pairings, so lensing is the term that breaks the degeneracy whichever compensator is free"
+  },
+  {
+   "ok": true,
+   "shown": "H0 pairing -0.5928 %, Om pairing -5.4545 %",
+   "tag": "\u24b6\u24f7",
+   "text": "\u24b6\u24f7 HELD: adding BAO cuts it further in both, and by MORE in the Om pairing -- DESI's D_M/r_d and D_H/r_d constrain Om directly while H0 enters only through the ruler"
+  },
+  {
+   "ok": true,
+   "shown": "cmb H0 cmb+lensing H0 cmb+lensing+bao H0",
+   "tag": "\u24b6\u24f8",
+   "text": "\u24b6\u24f8 HELD: the ranking does not flip -- H0 stays the cheaper compensator on all three subsets"
+  },
+  {
+   "ok": true,
+   "shown": "12 of 12 positive definite",
+   "tag": "\u24b6\u24f9",
+   "text": "\u24b6\u24f9 HELD: all six blocks are positive definite in both amplitude treatments -- each is a 2x2 Gram matrix restricted to two columns, so it cannot be otherwise beyond round-off"
+  },
+  {
+   "ok": true,
+   "shown": "F_SigmaH0 +1.359515e+03",
+   "tag": "\u24b6\u24fa",
+   "text": "\u24b6\u24fa HELD: F_SigmaH0 is POSITIVE on the full subset, which is the sign that makes corr(Sigma, H0) NEGATIVE in the marginal row -- \u325e \u24b7\u24f5's lesson holding in the reduced block as it must"
+  },
+  {
+   "ok": true,
+   "shown": "raw unit vector (+0.0307, +0.0148, +0.9994), overlap with Om 1.000000",
+   "tag": "\u24b7\u24ff",
+   "text": "\u24b7\u24ff UNREGISTERED, AND IT IS A DEFECT OF MINE CAUGHT BY ITS OWN NUMBERS: normalising the RAW gradient is unit-blind, because Sigma is in eV, H0 in km/s/Mpc and Om is dimensionless. The \"unit vector\" came out essentially pure Om and its overlap with Om's response is 1.000000 by construction -- the same degeneracy \u325e \u24b7\u24f7 declared, in different clothes. It is kept here as the demonstration rather than deleted, and the direction read from is F^-1 grad theta_* normalised in the F metric, whose units cancel"
+  },
+  {
+   "ok": true,
+   "shown": "H0 0.961233 against Om 0.907527",
+   "tag": "\u24b7\u24f5",
+   "text": "\u24b7\u24f5 HELD: the dimensionally consistent \u03b8_* direction overlaps H0's whitened response more than Om's"
+  },
+  {
+   "ok": true,
+   "shown": "Sigma 0.920765  H0 0.961233  Om 0.907527",
+   "tag": "\u24b7\u24f6",
+   "text": "\u24b7\u24f6 HELD: both overlaps exceed the registered 0.85, so the acoustic angle is most of what each does to the peaks -- the claim \u325e \u24b7\u24f7 could only make degenerately, because that direction was a multiple of H0's response and its overlap with H0 was 1 by construction"
+  },
+  {
+   "ok": true,
+   "shown": "mine H0 0.961233, Om 0.907527; nearest of 60's two H0 numbers differs by 0.000767",
+   "tag": "\u24b7\u24f7",
+   "text": "\u24b7\u24f7 REPORTED, NOT CLAIMED: these overlaps are given beside 60's four numbers without asserting they are the same construction. \u325e's direction was H0-colinear, so its overlap with H0 is 1 by construction and CANNOT be 60's 0.962 -- which means at least two \u03b8_* definitions are already in play, and whether this \u2207\u03b8_* one is the common definition is 69's to settle"
+  }
+ ],
+ "bao_cut_pct": {
+  "H0": 0.5928173397564129,
+  "Om": 5.454537742200416
+ },
+ "blocks": {
+  "cmb": {
+   "H0": {
+    "held": {
+     "F": [
+      [
+       3144.1822991202207,
+       1263.2811176369714
+      ],
+      [
+       1263.2811176369714,
+       839.2558864318828
+      ]
+     ],
+     "eigen_min": 281.7335302185202,
+     "pd": true,
+     "sigma_Sigma": 0.028367890825316638,
+     "var_Sigma": 0.0008047372298770839
+    },
+    "marginalised": {
+     "F": [
+      [
+       3037.389713332841,
+       1366.8007894605544
+      ],
+      [
+       1366.8007894605544,
+       738.9088223033103
+      ]
+     ],
+     "eigen_min": 102.40068538073513,
+     "pd": true,
+     "sigma_Sigma": 0.044318030880904295,
+     "var_Sigma": 0.001964087861160787
+    }
+   },
+   "Om": {
+    "held": {
+     "F": [
+      [
+       3144.1822991202207,
+       80748.89083332222
+      ],
+      [
+       80748.89083332222,
+       4595346.088960603
+      ]
+     ],
+     "eigen_min": 1724.7393641067501,
+     "pd": true,
+     "sigma_Sigma": 0.02407527178968824,
+     "var_Sigma": 0.0005796187117473584
+    },
+    "marginalised": {
+     "F": [
+      [
+       3037.389713332841,
+       90772.58000867393
+      ],
+      [
+       90772.58000867393,
+       3654509.7570816865
+      ]
+     ],
+     "eigen_min": 782.2512914408676,
+     "pd": true,
+     "sigma_Sigma": 0.03574315618927996,
+     "var_Sigma": 0.0012775732143712622
+    }
+   }
+  },
+  "cmb+lensing": {
+   "H0": {
+    "held": {
+     "F": [
+      [
+       3362.2206456512613,
+       1246.3592188076038
+      ],
+      [
+       1246.3592188076038,
+       840.6074171994875
+      ]
+     ],
+     "eigen_min": 328.5506354519438,
+     "pd": true,
+     "sigma_Sigma": 0.025698045575022192,
+     "var_Sigma": 0.0006603895463759176
+    },
+    "marginalised": {
+     "F": [
+      [
+       3273.3631938206427,
+       1339.9768470794206
+      ],
+      [
+       1339.9768470794206,
+       741.9746054017036
+      ]
+     ],
+     "eigen_min": 164.43261603185073,
+     "pd": true,
+     "sigma_Sigma": 0.0342309636132687,
+     "var_Sigma": 0.0011717588698929259
+    }
+   },
+   "Om": {
+    "held": {
+     "F": [
+      [
+       3362.2206456512613,
+       78390.00797061277
+      ],
+      [
+       78390.00797061277,
+       4621321.52373085
+      ]
+     ],
+     "eigen_min": 2031.9309493231951,
+     "pd": true,
+     "sigma_Sigma": 0.02218109738156307,
+     "var_Sigma": 0.0004920010810503841
+    },
+    "marginalised": {
+     "F": [
+      [
+       3273.3631938206427,
+       87427.35777275992
+      ],
+      [
+       87427.35777275992,
+       3702167.4205718227
+      ]
+     ],
+     "eigen_min": 1208.076284110684,
+     "pd": true,
+     "sigma_Sigma": 0.02876283678674423,
+     "var_Sigma": 0.0008273007800208871
+    }
+   }
+  },
+  "cmb+lensing+bao": {
+   "H0": {
+    "held": {
+     "F": [
+      [
+       3413.787272170603,
+       1265.8978191907904
+      ],
+      [
+       1265.8978191907904,
+       848.0105950046262
+      ]
+     ],
+     "eigen_min": 328.5949143100069,
+     "pd": true,
+     "sigma_Sigma": 0.025615158182118777,
+     "var_Sigma": 0.0006561363286949666
+    },
+    "marginalised": {
+     "F": [
+      [
+       3324.9298203399844,
+       1359.5154474626072
+      ],
+      [
+       1359.5154474626072,
+       749.3777832068423
+      ]
+     ],
+     "eigen_min": 164.54884453213162,
+     "pd": true,
+     "sigma_Sigma": 0.0341293492485876,
+     "var_Sigma": 0.0011648124801320668
+    }
+   },
+   "Om": {
+    "held": {
+     "F": [
+      [
+       3413.787272170603,
+       78174.57247213092
+      ],
+      [
+       78174.57247213092,
+       4635805.504315709
+      ]
+     ],
+     "eigen_min": 2094.916862407007,
+     "pd": true,
+     "sigma_Sigma": 0.021845140129265656,
+     "var_Sigma": 0.0004772101472672528
+    },
+    "marginalised": {
+     "F": [
+      [
+       3324.9298203399844,
+       87211.92227427807
+      ],
+      [
+       87211.92227427807,
+       3716651.4011566816
+      ]
+     ],
+     "eigen_min": 1277.781897625407,
+     "pd": true,
+     "sigma_Sigma": 0.027967397925676415,
+     "var_Sigma": 0.0007821753467331294
+    }
+   }
+  }
+ },
+ "chi2_at_point": 568.0602928051953,
+ "chi2_score555": 568.0602928051952,
+ "lensing_cut_pct": {
+  "H0": 40.34081198381778,
+  "Om": 35.24435463152456
+ },
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "r7946_note": {
+  "60_own_direction": {
+   "H0": 0.948,
+   "Om": 0.911
+  },
+  "mine_as_60_read_it": {
+   "H0": 0.962,
+   "Om": 0.928
+  }
+ },
+ "sizes": {
+  "n": 578,
+  "n_bao": 13,
+  "n_cmb": 555,
+  "n_lens": 9,
+  "n_tau": 1
+ },
+ "solves": 13,
+ "step": {
+  "H0": 0.2,
+  "Om": 0.002,
+  "Sigma": 0.01,
+  "n_s": 0.004,
+  "omega_b": 0.0001,
+  "tau": 0.002
+ },
+ "theta_direction": {
+  "dthetastar_dp": {
+   "H0": 0.007361837861507015,
+   "Om": 0.4982446014228925,
+   "Sigma": 0.015281674959943814
+  },
+  "fisher_natural": [
+   0.009937317074164415,
+   0.001733091539092789,
+   0.00022609452216082105
+  ],
+  "overlaps": {
+   "H0": 0.9612325753004037,
+   "Om": 0.9075274053892146,
+   "Sigma": 0.9207652908179693
+  },
+  "raw_grad_unit": [
+   0.030653270814048738,
+   0.014766994472098212,
+   0.9994209888043484
+  ],
+  "raw_overlaps": {
+   "H0": 0.9880315751539226,
+   "Om": 0.9999998049557305,
+   "Sigma": 0.6722371392128044
+  }
+ },
+ "variances": {
+  "cmb": {
+   "H0": 0.001964087861160787,
+   "Om": 0.0012775732143712622
+  },
+  "cmb+lensing": {
+   "H0": 0.0011717588698929259,
+   "Om": 0.0008273007800208871
+  },
+  "cmb+lensing+bao": {
+   "H0": 0.0011648124801320668,
+   "Om": 0.0007821753467331294
+  }
+ }
+}

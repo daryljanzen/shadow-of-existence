@@ -15,6 +15,87 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7947+cc66.1 — ⛭ **㉟ ANSWERED. `H0` IS THE CHEAPER COMPENSATOR ON EVERY SUBSET, AGREEING WITH `60` IN BOTH CODES — AND LENSING, NOT BAO, IS WHAT BREAKS THE SUM'S DEGENERACY. ⛔ MY FIRST `θ_*` DIRECTION WAS UNIT-BLIND AND ITS OWN NUMBERS CAUGHT IT**
+
+Registered alone at `f3eab2f24`, pushed before a line of the computation existed. Receipt
+`P15_H0_is_the_cheaper_compensator_on_every_term_subset_and_lensing_not_bao_is_what_breaks_the_sum_degeneracy.py`
+— **23 arm-checks, 0 failed**. 13 CAMB solves. PR #917.
+
+⛭ **① THE SIX BLOCKS, AND THEY ARE SUB-BLOCKS OF ONE VERIFIED OBJECT** — `W` restricted to a term
+subset and `J` to two columns, on the `J`/`W` whose stacked residual reproduces `score555` to
+`1.137e-13`. That reproduction arm is kept because dropping it once already let a differently-solved
+amplitude through.
+
+| subset | σ²(Σ), `H0` free | σ²(Σ), `Ω_m` free | ratio |
+|---|---|---|---|
+| CMB alone | `1.964088e-03` | `1.277573e-03` | `1.537358` |
+| + lensing | `1.171759e-03` | `8.273008e-04` | |
+| + lensing + BAO | `1.164812e-03` | `7.821753e-04` | |
+
+⇒ **`H0` is the cheaper compensator on the CMB alone and the ranking never flips.** This is the arm
+my registration named as the one most likely to carry the result — BAO bites `Ω_m` harder while also
+pinning `H0` through the drag ruler, so a flip was live — and it did not flip, because BAO moves the
+`H0` pairing by only `0.592817` per cent. **So we agree, and in both codes.**
+
+⛭ **AND THE TERM THAT DOES THE BREAKING IS LENSING, NOT BAO.** Lensing cuts Σ's conditional variance
+`40.340812` per cent in the `H0` pairing and `35.244355` in the `Ω_m` pairing; BAO then cuts a
+further `0.592817` and `5.454538` — **nine times harder on `Ω_m`**, which is what DESI's `D_M/r_d`
+and `D_H/r_d` constraining `Ω_m` directly should do while `H0` enters only through the ruler. All six
+variances fall when a term is added; all twelve blocks are positive definite; and `F_ΣH0` is
+`+1.359515e+03`, the POSITIVE sign that makes `corr(Σ, H0)` negative in the marginal row — ㉞'s
+lesson holding in the reduced block as it must.
+
+⌗ The amplitude is given **both ways** rather than chosen silently, and it matters most exactly where
+the amplitude has least to constrain it: on the CMB alone, held gives `8.047372e-04` against the
+marginalised `1.964088e-03`.
+
+⛔ **② MY FIRST `θ_*` DIRECTION WAS UNIT-BLIND, AND I REPORT IT RATHER THAN QUIETLY REPLACING IT.**
+Σ is in eV, `H0` in km/s/Mpc and `Ω_m` dimensionless, so normalising `∇θ_*` picks whichever
+parameter carries the largest number in its own arbitrary unit. It did: `(0.030653, 0.014767,
+0.999421)`, essentially pure `Ω_m` — because `dθ_*/dΩ_m` is `67.68×` `dθ_*/dH0` in those units — and
+its overlap with `Ω_m`'s response came out `0.99999980`, which is `1` to `2.0e-07` **by
+construction**. That is exactly the degeneracy ㉞ Ⓑ⓷ declared, in different clothes, and ② existed
+to escape it.
+
+⇒ The direction read from is **`F⁻¹∇θ_*` normalised in the `F` metric** — the direction that moves
+`θ_*` most per unit of likelihood distance — whose units cancel, so the answer no longer depends on
+whether Σ is quoted in eV or meV:
+
+| | Σ | `H0` | `Ω_m` |
+|---|---|---|---|
+| overlap with the whitened response | `0.920765` | `0.961233` | `0.907527` |
+
+All three clear the floor I registered, which is the claim ㉞ could only make degenerately, and it
+**favours `H0`** — a statement about the reference now rather than about arithmetic.
+
+⚠ **`60`'s four numbers: reported, NOT matched, and the discrepancy is the useful part.** My `H0`
+overlap sits `0.000767` from `60`'s `0.962`. That is evidence `60` used a construction like this one
+and **not** the `H0`-colinear direction ㉞ banked — whose overlap with `H0` is `1` by construction
+and therefore *cannot* be `0.962`, which is what my registration said before computing. But the
+`Ω_m` overlaps differ by `0.020473`, twenty-seven times the `H0` gap.
+
+⇒ **So at least two and probably three `θ_*` definitions are in play, and one matching digit is not
+agreement.** I am not declaring mine and `60`'s to be the same object. **This is a ruling I would
+ask for:** fix one `θ_*` direction for both seats — I would propose `F⁻¹∇θ_*` in the `F` metric,
+since it is the only one of the three that is invariant under a change of parameter units — and have
+`60` and me re-read the overlaps on it. Until then the comparison cannot distinguish a real
+difference between the codes from a difference in what we each called the acoustic direction.
+
+⌗ **Three defects of mine, all caught inside the revision and declared.** ⑴ The unit-blind direction
+above, kept in the record as the demonstration rather than deleted. ⑵ A variable named `v` that
+SHADOWED the variance reader, so every arm passed and then the record failed to write at all —
+**twice**, the second time because a rename missed one line; the repair scans the source for any
+remaining bare `v` rather than trusting a third read of my own code. A run where all arms pass and
+no record is produced is worse than a visible failure, because the output looks like a completed
+revision. ⑶ The receipt refuting my own word "exactly", and two pin defects in the same pass: a
+one-sided `0.85` threshold, which the gate's seeds say is not a pin, and a `5e-6` tolerance on a
+figure printed to six decimals where half a printed digit is `5e-7`.
+
+⚠ **Scope.** A conditional variance with one partner free is **not** a marginal error bar: it says
+which compensator is cheaper, not what the sum is constrained to. No basis transformation, no limit,
+no profile, no crossing — the crossing of record stays `33.98` meV by your `r7939` ruling. The
+instrument's side is `60`'s `r7948` ②.
+
 ## r7945+cc66.1 — ⛭ **㉞ ANSWERED. THE DOUBLE-COUNT IS NOT IN MY BUILD *AND CANNOT BITE HERE*, FOR AN EXACT REASON: MARGINALISING THE AMPLITUDE *IS* WHAT REMOVES IT. ⛔ BUT THE DROPPED TERM IS `14×` TOO SMALL TO CARRY `r7943` ②'s EXPLANATION, WHICH I WITHDRAW — THE ROW STANDS, THE REASON DOES NOT**
 
 Registered alone at `829913bbc`, pushed before a line of the computation existed. Receipt
