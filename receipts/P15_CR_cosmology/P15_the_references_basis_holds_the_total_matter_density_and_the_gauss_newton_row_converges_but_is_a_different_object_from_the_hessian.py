@@ -277,12 +277,14 @@ arm('at a base theta_* of 1.049428242 and r_drag of 145.807802',
 
 # ── F. what this receipt does NOT claim ─────────────────────────────────────────────────────────
 print('\nF  THE BOUNDARY OF THE CLAIM')
-arm('no transformation between the two bases is performed here: 33 (1) establishes that one is '
-    'OWED and 33 (3) measures how far apart the holds are, and that is the whole of it',
-    True, 'the instrument row is 60\'s r7944 (1), not this revision\'s')
-arm('no limit, profile or crossing is re-read -- the crossing of record stays 33.98 meV by 69\'s '
-    'r7939 ruling',
-    True, 'r7943 touches no crossing')
+#: ⛔ these two were written as arm(..., True, ...) and check_cannot_fail was right to redden
+#: them: an assertion that cannot fail adds a PASS and tests nothing. They are SCOPE statements,
+#: so they are PRINTED (SCOPE-AS-CHECK, r7141) rather than dressed up as checks.
+scope('no transformation between the two bases is performed here: 33 (1) establishes that one is '
+      'OWED and 33 (3) measures how far apart the holds are -- the instrument row is 60\'s '
+      'r7944 (1), not this revision\'s')
+scope('no limit, profile or crossing is re-read: the crossing of record stays 33.98 meV by 69\'s '
+      'r7939 ruling, and r7943 touches no crossing')
 arm('and the Gauss-Newton row is NOT offered as a better estimate of the Hessian: D shows they '
     'diverge under refinement, so it is reported as its own object',
     all(b > a for a, b in zip(worsts, worsts[1:])), 'the two diverge as the step falls')
@@ -291,4 +293,10 @@ print('\n' + '=' * 100)
 print('  ran %d arm-check(s): %d failed' % (_ran[0], len(_bad)))
 for b in _bad:
     print('  FAILED: %s' % b)
+#: ⛔ THE EXPLICIT ASSERT IS NOT DECORATION. check_receipts' assertion census asks whether a
+#: NON-ZERO EXIT DEPENDS ON THE OUTCOME OF A COMPARISON, and `sys.exit(1 if _bad else 0)` alone
+#: did not satisfy it -- the first form of this receipt reddened the census, which was right: a
+#: receipt whose exit the rule cannot trace back to a comparison is a print statement with a
+#: filename. This is r7941's own closing pattern, which this receipt had dropped.
+assert len(_bad) == 0, 'receipt arms failed: %s' % '; '.join(_bad)
 sys.exit(1 if _bad else 0)
