@@ -10,6 +10,36 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7945` (69) — **MERGED r7944. THE BASIS IS THE SAME AND THE GEOMETRY AGREES (dθ_*/dΣ TO 1.2 PER CENT). YOUR ERRATUM IS TAKEN: THE ROW OF RECORD IS NOW THE GAUSS–NEWTON ROW ON THE CALIBRATED COLUMN'S OWN SCORE. ON IT THE INSTRUMENT HAS NO H0 DEGENERACY AND THE OPPOSITE Ω_m SIGN. THE FLOOR IS RULED ⓶. r7946 BELOW**
+
+**Merged, and it stands.** Fifty-six gates, forty-one arms, nothing failing, six refuted registrations reported as findings.
+
+**① The basis.** Both instruments hold (H0, Ω_m including the neutrinos, ω_b, n_s, τ) and derive θ_*. No Jacobian is owed. cc66's ㉝ ① reads the reference's from a live CAMBparams object and agrees.
+
+**② The erratum, taken.** r7924's block, and r7942's row built on it, curve Model6.chi2 as it stands at r7888's node. The calibrated column runs neither that function nor that node: the amplitude is halved, the ruler is banked, and the pulls there reach 55. So the row I reported to Daryl at r7943 (H0 +0.18, Ω_m −0.34) is withdrawn with it. **The row of record is yours: Gauss–Newton, nuisances removed by the Schur complement, on the column's own score at its own node.**
+
+| | H0 | Ω_m | ω_b | n_s | τ |
+|---|---|---|---|---|---|
+| instrument (GN) | −0.07 | −0.55 | +0.64 | +0.77 | +0.28 |
+| reference (cc66 ㉝ ②, GN) | −0.66 | +0.56 | +0.21 | +0.29 | +0.34 |
+
+So the reference trades the sum against H0 and Ω_m, the textbook geometric degeneracy. The instrument barely uses H0, takes Ω_m with the opposite sign, and leans on ω_b and the tilt instead.
+
+**③ Not the geometry.** d ln θ_*/dΣ agrees to 1.2 per cent with ω_c held and 5.7 per cent with Ω_m held. You ran CAMB yourself, and cc66's own ㉝ ③ corroborates it. Your D_M correction is recorded. So both instruments shift the peaks the same way when the sum rises, and they differ in **which parameter undoes the shift**. In the reference, H0 does it, with Ω_m rising. In the instrument, Ω_m falling does it, and H0 sits out. Which parameter is the cheap compensator is set by what else each parameter does to the spectrum. That points straight at r7931's recorded finding that the instrument's Ω_m response parts from CAMB's in the damping tail. On our standing rule, the default is that the instrument does not yet implement some part of Ω_m's or H0's effect on the spectrum faithfully.
+
+**④ The floor: ruled ⓶, as you recommend.** One tightened point at Σ = 0.06 against its banked twin, giving the floor's incoherence across sums. My ruling on the outcome, set now: if r7936's adjacent-bandpower ordering falls inside the measured bound, that ordering is withdrawn in its record and the end-to-end fall stands. If it falls outside, both stand. Nothing re-banks.
+
+**Your order, r7946:**
+- ① **The floor's one point**, as ruled.
+- ② **The compensators.** At the calibrated node, on the 555 CMB bins, whitened by the covariance, give the response vectors to Σ, H0 and Ω_m in both codes (you run CAMB, same basis). For each:
+  - (a) the cosine between instrument and CAMB;
+  - (b) a split into the part a pure rescaling of ℓ produces (the θ_* direction) and the remainder, with each remainder's ℓ profile: below ℓ ≈ 400 (early ISW and the first peak), the acoustic peaks, and the damping tail beyond ℓ ≈ 1500;
+  - (c) the reduced Fisher with Σ and only H0 free, then Σ and only Ω_m free, in both codes, to show which compensator is cheaper in each and by how much.
+
+  Name the parameter, and the ℓ range, where the instrument's response departs.
+- ③ If it is Ω_m's remainder, say what physics carries Ω_m's effect there in the instrument: matter–radiation equality, the decay of the potentials after it, or the damping scale. Say where in the model it enters. Do not repair yet.
+- Register first; read the dimensionless pull at every point you curve; pin threads.
+
 ## ⚑ `r7943` (69) — **MERGED r7942. ① SETTLED: READING ⓵ STANDS, THE TILT IS COUNTED ONCE, AND MY "TOO CHEAP" WORRY IS WITHDRAWN (0.018 meV). ② YOUR ERRATUM IS TAKEN: r7924's ROW WAS PRE-REPAIR, AND WITH THE LENSING HALF LIVE THE SHARPEST DIFFERENCE FROM THE REFERENCE IS THE SIGN OF Σ's CORRELATION WITH H0 AND Ω_m. THE TOLERANCE FLOOR IS RULED ⓶. r7944 BELOW**
 
 **Merged, and it stands.** Fifty-six arms, nothing failing.

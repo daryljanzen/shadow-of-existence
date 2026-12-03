@@ -1,0 +1,215 @@
+{
+ "acoustic_assignments": {
+  "OCDM": [
+   "OB",
+   "OM",
+   "ONU"
+  ],
+  "ONU": [
+   "H0",
+   "MNU"
+  ],
+  "Om_of": [
+   "CubicSpline",
+   "OM",
+   "ONU",
+   "_rt",
+   "ag",
+   "eg"
+  ]
+ },
+ "at": 0.06,
+ "background": {
+  "Sigma=0.06": {
+   "D_M": 13871.723554036615,
+   "FNU": 0.4052,
+   "H0": 67.4,
+   "Hphys_001": 38308.17077606246,
+   "Hphys_01": 1198.6450171686847,
+   "Hphys_1": 67.40129010203546,
+   "L_A": 301.19595315073633,
+   "OB": 0.049309230511847414,
+   "OCDM": 0.26427270747383136,
+   "OL": 0.685,
+   "OM": 0.315,
+   "ONU": 0.0014180620143212045,
+   "ONU_EARLY": 0.0014180620143212045,
+   "ONU_FD": 0.0014020068889662122,
+   "OR": 9.13541547429316e-05,
+   "R_S": 144.68755092529497,
+   "a_grid": [
+    1e-09,
+    1.0
+   ],
+   "dust_at_1": 0.314983944874645
+  },
+  "Sigma=0.12": {
+   "D_M": 13874.623242308222,
+   "FNU": 0.4052,
+   "H0": 67.4,
+   "Hphys_001": 38269.31224662918,
+   "Hphys_01": 1198.55779251714,
+   "Hphys_1": 67.4007168750035,
+   "L_A": 300.93475697369394,
+   "OB": 0.049309230511847414,
+   "OCDM": 0.26285464545951015,
+   "OL": 0.685,
+   "OM": 0.315,
+   "ONU": 0.002836124028642409,
+   "ONU_EARLY": 0.002836124028642409,
+   "ONU_FD": 0.0028030589458249836,
+   "OR": 9.13541547429316e-05,
+   "R_S": 144.8434035593036,
+   "a_grid": [
+    1e-09,
+    1.0
+   ],
+   "dust_at_1": 0.3149669349171826
+  }
+ },
+ "centre_lcdm": {
+  "H0": 67.4,
+  "NS": 0.965,
+  "OM": 0.315,
+  "WB": 0.0224
+ },
+ "centre_refit": {
+  "H0": 68.57073,
+  "NS": 1.015066,
+  "OM": 0.291246,
+  "WB": 0.021643
+ },
+ "gates_failed": [],
+ "gates_ran": [
+  "\u24b7\u24f5\u1d43 the step registry names exactly the four `(H0, \u03a9_m, \u03c9_b, n_s)` and no fifth -- so the matter parameter is `\u03a9_m` and not `\u03c9_c` or `\u03c9_m`, and `\u03b8_*` is not among them",
+  "\u24b7\u24f5\u1d47 and the `lcdm` arm's centre carries the same four keys",
+  "\u24b7\u24f5\u1d9c `Model6.chi2` splits its six-vector as the four step offsets, then `\u03a3`, then `\u03c4` -- read off the unpacking itself, not off the docstring that describes it",
+  "\u24b7\u24f5\u1d48 `\u03b8_*` is never held: `L_A` is assigned FROM the background's own `D_M` and `R_S`, and no environment knob sets it",
+  "\u24b7\u24f6\u1d43 `ONU` is formed from `MNU` and `H0` alone -- the `93.14` rule -- so a sum is a density in this file and not a knob with its own fraction",
+  "\u24b7\u24f6\u1d47 `OCDM` SUBTRACTS the neutrinos from `\u03a9_m`: it reads exactly `OM`, `OB` and `ONU`, so `\u03c9_cb = \u03a9_m h\u00b2 - \u03c9_\u03bd` and `\u03a9_m` is the total",
+  "\u24b7\u24f6\u1d9c and the clustering source carries `(OM - ONU)`, not `OM`",
+  "\u24b7\u24f6\u1d48 MEASURED, not read: doubling the sum at fixed `\u03a9_m` moves the cold sector by exactly minus the neutrinos' gain, to machine precision -- the budget closes",
+  "\u24b7\u24f6\u1d49 \u26d4 REFUTED AS REGISTERED, and this gate asserts the refutation: the dust total at `a = 1` is NOT `\u03a9_m` but `\u03a9_m + (\u03a9_\u03bd,FD - \u03a9_\u03bd,93.14)`, so it DOES move with the sum -- by the file's own convention gap and by nothing else",
+  "\u24b7\u24f6\u1da0 what survives is the claim the basis question needs: the cold sector carries the WHOLE of the clustering budget's change, and the residual background motion is a stated convention systematic of relative size below one part in ten thousand, not a basis difference",
+  "\u24b7\u24f7\u1d43 the reference passes `H0` to `set_cosmology` and passes NO acoustic angle -- neither `cosmomc_theta` nor `thetastar` is among its keywords, so `H0` is free there too",
+  "\u24b7\u24f7\u1d47 its `omch2` is `om_m` LESS `wb` AND `onu`, so the reference's `\u03a9_m` includes the neutrinos exactly as the instrument's does",
+  "\u24b7\u24f7\u1d9c and its matter parameter is the dimensionless `\u03a9_m`, converted by `h\u00b2` inside the wrapper -- `om_m = om * (h0/100)\u00b2` -- so the two instruments vary the same quantity",
+  "\u24b7\u24f7\u1d48 \u21d2 ** THE TWO BASES ARE THE SAME AND NO JACOBIAN TRANSFORM IS OWED. **  The sign difference 69 asks about is not a basis artefact.",
+  "\u24b7\u24f8 the two `\u03c9_\u03bd` at `\u03a3 = 0.06` eV differ by under one per cent -- the `93.14` rule against CAMB's own integral",
+  "\u24b7\u24f9 and the derived `\u03c9_cb` the two instruments reach from the SAME `(H0, \u03a9_m, \u03c9_b)` differs by that much and no more"
+ ],
+ "item": 1,
+ "measured": {
+  "Hphys": [
+   {
+    "001": 38308.17077606246,
+    "01": 1198.6450171686847,
+    "1": 67.40129010203546
+   },
+   {
+    "001": 38269.31224662918,
+    "01": 1198.55779251714,
+    "1": 67.4007168750035
+   }
+  ],
+  "Hphys_worst_relative_move": 0.0010143666128157314,
+  "ONU_FD_minus_ONU_EARLY": [
+   -1.605512535499229e-05,
+   -3.306508281742532e-05
+  ],
+  "d_OB": 0.0,
+  "d_OCDM": -0.0014180620143212086,
+  "d_OM": 0.0,
+  "d_ONU": 0.0014180620143212045,
+  "dust_total_at_a1_relative_move": 5.4002617400607245e-05,
+  "dust_total_identity_residual": [
+   6.938893903907228e-18,
+   -2.667137344314341e-17
+  ],
+  "sum_of_the_two": -4.119968255444917e-18
+ },
+ "node": 60,
+ "nu_density": {
+  "camb": {
+   "DAstar": 13.871089791919733,
+   "num_nu_massive": 3,
+   "om_m": 0.14309694000000003,
+   "ombh2": 0.0224,
+   "omch2": 0.12005177832845676,
+   "omnuh2": 0.0006451616715432691,
+   "rdrag": 147.06040673107194,
+   "rstar": 144.41140444244417,
+   "thetastar": 1.0410963133305324
+  },
+  "camb_omcbh2": 0.14245177832845676,
+  "camb_omnuh2": 0.0006451616715432691,
+  "mine_ONU_FD": 0.0014020068889662122,
+  "mine_ONU_FD_omega": 0.0006368980814920151,
+  "mine_omcbh2": 0.14245274846038225,
+  "mine_omnuh2": 0.0006441915396177796,
+  "relative": 0.0015037035959821754,
+  "relative_cb": 6.81024790893936e-06
+ },
+ "point": {
+  "H0": 67.4,
+  "NS": 0.965,
+  "OM": 0.315,
+  "WB": 0.0224
+ },
+ "reference_basis": {
+  "om_m_reads": [
+   "h0",
+   "om"
+  ],
+  "omch2_reads": [
+   "max",
+   "om_m",
+   "onu",
+   "wb"
+  ],
+  "params_signature": [
+   "sum_ev",
+   "h0",
+   "om_m",
+   "wb",
+   "ns",
+   "tau",
+   "onu"
+  ],
+  "set_cosmology_keywords": [
+   "H0",
+   "mnu",
+   "num_massive_neutrinos",
+   "ombh2",
+   "omch2",
+   "tau"
+  ],
+  "spectra_signature": [
+   "sum_ev",
+   "h0",
+   "om",
+   "wb",
+   "ns",
+   "tau"
+  ]
+ },
+ "revision": "r7944",
+ "seconds": 3.8623478412628174,
+ "step_registry": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "x6_unpacking": {
+  "scalar_indices": [
+   4,
+   5
+  ],
+  "targets": [
+   "x4",
+   "s",
+   "tau"
+  ]
+ }
+}
