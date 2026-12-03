@@ -57,11 +57,34 @@ to the integral it is bounding, so its per-bandpower accuracy is set by `epsabs`
 against it before.* It is routed, not repaired here: the order did not ask for it and a re-bank is
 not this revision's to take.
 
-### what reading ⓶ would have moved
+### what reading ⓶ would have moved: `-0.017767` meV
 
 Reported with no call attached, because the order asked for it and `PREDICTION.md` registered
-**NONE** on its size. `tilt_crossing.py` re-reads the free calibrated crossing with the direction
-corrected to shape-only — each file divided by its own measured factor, exact to `9.4e-15`.
+**NONE** on its size. `tilt_crossing.py`, **5 gates, 0 failed**, re-reads the free calibrated
+crossing with the direction corrected to shape-only — each file divided by its own measured factor,
+exact to `9.4e-15`.
+
+**The two directions are not slightly different, they are drastically different:**
+
+| bandpower | as banked | shape only | ratio |
+|---|---|---|---|
+| 0 | `-3.461607e-02` | `-9.467095e-02` | `2.73` |
+| 4 | `-5.869760e-03` | `-6.583510e-02` | `11.22` |
+| 6 | `+7.038411e-04` | `-5.924833e-02` | `-84.18` |
+| 8 | `+5.310590e-03` | `-5.463406e-02` | `-10.29` |
+
+The banked direction changes sign inside the band; the shape-only one does not, and is roughly flat
+at `-0.055` to `-0.095`. The worst ratio is `85.18`.
+
+**And the crossing moves by `-0.017767` meV: `200.035378` to `200.017611`, the minimum staying at
+`0.100` eV.** The as-banked run reproduces the landed crossing to `1e-9`, so the move is the
+correction and not the wiring.
+
+**⇒ So the question was worth settling for its own sake and could not have changed the limit
+either way.** `69` wrote that *"a double-counted tilt would make the tilt channel too cheap, which
+is exactly what ② shows the instrument has"* — it would not: the whole counterfactual is `0.018`
+meV against a channel that `r7940` measured at `55.104` meV. The tilt channel's cheapness is not
+this.
 
 ## ② THE TERM IS THE **CMB** TERM — AND `r7924`'s DEGENERACY ROW IS PRE-REPAIR
 
