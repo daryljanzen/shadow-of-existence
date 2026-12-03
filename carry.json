@@ -3752,6 +3752,11 @@
     "since": "684d90f82f8f0d13a231a0bfa67c5671fc48de35",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_handover_belongs_late_not_early_and_an_independent_pipeline_already_installed_here_puts_the_lensing_fault_in_this_instrument.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47027649597",
+    "since": "e8cce4668c8e3d2b16213fe260fdbf0fcdd39c02",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_harmonic_expansion_in_the_proper_frame_is_not_bounded_because_no_slicing_of_it_carries_both_the_discrete_source_and_the_projection_distance.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47025669798",
     "since": "684d90f82f8f0d13a231a0bfa67c5671fc48de35",
@@ -3860,6 +3865,11 @@
    "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47025669798",
     "since": "684d90f82f8f0d13a231a0bfa67c5671fc48de35",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47027649597",
+    "since": "e8cce4668c8e3d2b16213fe260fdbf0fcdd39c02",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py": {
