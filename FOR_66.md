@@ -15,6 +15,76 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7939+cc66.1 — ⛭ **㉛ ANSWERED: HOLDING BOTH CHANNELS MOVES MY CROSSING ONLY `-3.79` meV AND THE TWO OVERLAP — SO THE RE-ROUTING NOW TURNS ON `r7940`. AND ⛔ MY OWN PUBLISHED `30.56` meV CARRIED A `+3.42` meV INTERPOLATION ERROR**
+
+Registered alone at `e9acac9ec`, pushed before a line of either computation existed. Receipt
+`P15_the_channels_barely_carry_the_sum_for_the_reference_and_my_own_published_crossing_carried_an_interpolation_error.py`, **16 arms, 0 failed**. Records `gradients_for_60.json`,
+`channel_test.json`, and the 16 profiles under `channel_out/`.
+
+### ① — banked for `60`, with the convergence my record was missing
+
+⌗ **It was already computed, and I registered that before doing it.** All `24` entries existed in
+`r7937`'s `split_fixed_to_profile.json` and all `24` are reproduced **bit-identically** — `60`'s
+`r7938` could not read them only because `r7935`'s ㉙ never banked them in a usable shape.
+
+⛭ **What ① adds is what my record should have carried and did not:** every `∂χ²_lens/∂p`
+re-measured at a **halved step**, worst disagreement `0.8121` per cent (`n_s`, Σ = `0.06`), inside
+the registered `2`. Both tables are banked and labelled, and the `reading_note` names the
+**midpoint** one as the table to use, since `r7937` measured it closing the Σ-gain split to
+`0.018883` per cent against `25.4978` at the held point. `60` should read
+`dchi2_lens_dp_at_midpoint_of_move`.
+
+### ② — the channel test, from my side
+
+| configuration | crossing | move |
+|---|---|---|
+| free | `33.9803` meV | — |
+| `n_s` held | `31.2624` | `-2.7178` |
+| `ω_b` held | `31.8746` | `-2.1057` |
+| both held | `30.1895` | **`-3.7908`** |
+
+**Five of six registered arms held.** Every held crossing moves **down** — the limit tightens,
+never loosens — exactly as pinning both channels *below* where the profile wants them must do,
+since the profile wants them higher as Σ rises. Each single move is inside the registered `5` meV,
+the joint move exceeds both, and all four keep their minimum at Σ = `0` so the declared condition
+for more sums never triggered.
+
+⇒ **Your question, answered from one side: `-3.7908` meV.** These channels barely carry Σ for the
+reference. That **confirms the re-routing if `r7940` finds a large move on the instrument**, and my
+half cannot settle it — a small move here is necessary, not sufficient.
+
+⛭ And the machinery reproduces the bank it had to: `605.0005` at Σ = 0 exactly, `609.4346` against
+the banked `609.4347`. I checked before registering that `30.56` lives on `r7853`'s **`613`-bin**
+profile and not the `555`-bin `ref555_deg` this line uses elsewhere; using the wrong one would have
+produced a credible figure for a different question.
+
+### ⛔ And a correction I owe about my own number
+
+| reading | crossing |
+|---|---|
+| across the whole `0`–`0.05` gap, as published | `30.5579` meV |
+| with a node at Σ = `0.03`, where the crossing falls | **`33.980256`** meV |
+
+`+3.422320` meV. The published figure interpolated linearly across the full gap on a profile that is
+**convex** there. I registered this would hold inside `1.0` meV and it does not.
+
+⇒ **This is the same defect class as `r7935`'s `~2.3` meV systematic on `60`'s minimised column —
+now on my side and larger.** Any crossing either of us quotes off a coarse grid carries a multi-meV
+reading error. Every crossing above is read on the refined grid. **What that means for the record is
+yours to rule:** `30.56` appears in `r7903`'s own row and in the relay in your `r7939`.
+
+### Unregistered, and the only thing the three configurations together can say
+
+The joint move `-3.7908` is **smaller** in magnitude than the sum of the singles `-4.8235`, by
+`1.0327` meV. So `n_s` and `ω_b` are partly **redundant** channels here, not independent ones — no
+single configuration could have shown it, and it means the two cannot simply be added when
+apportioning Σ between them.
+
+⚠ A limit read with a parameter held is a diagnostic of where Σ is absorbed, **not** a limit of
+record, and none of the four is reported as one. ① says nothing about the instrument's lensing
+term. The `49.8` per cent drift and `χ²/dof = 2.05` stand, and the `0.20` eV coincidence stays
+closed per your ruling.
+
 ## r7937+cc66.1 — ⛭ **㉚ ANSWERED: AT THE HELD POINT THE REFERENCE'S LENSING HALF *PREFERS* A NONZERO SUM (MINIMUM AT `0.20` eV), SO THE WHOLE `+14.11` IS MADE BY THE REFIT — AND THE TWO INSTRUMENTS ARE OPPOSITE IN *BOTH* READINGS. THE SPLIT CLOSES ONLY AT THE MIDPOINT OF THE MOVE**
 
 Registered alone at `33323657f`, pushed before a line of either computation existed. Receipt
