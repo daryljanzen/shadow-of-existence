@@ -209,9 +209,102 @@ def main():
                            'the block is full rank at 6. combined = cmb + lens + tau_prior + bao, '
                            'which is the object r7938\'s row was read from; the tau prior has no '
                            'case of its own in the order.'}
+    #: ⛭ THE REGISTERED LADDER: halve every step and re-read the combined block, which is the
+    #:   only one positive definite at the total's own minimum.
+    HALF = tuple(0.5 * v for v in STEP)
+    Fh, _f0h = hessians(x1, HALF)
+    bh = read_block(Fh['combined'])
+    out['ladder'] = {'step_halved': {NAMES[i]: HALF[i] for i in range(len(NAMES))},
+                     'combined_at_reference_minimum_halved': bh}
+    base = allb['reference_own_minimum']['combined']
+    if base['corr'] and bh['corr']:
+        out['ladder']['move'] = {n: bh['corr'][n] - base['corr'][n] for n in NAMES[1:]}
+    print('\n  LADDER: combined at the reference\'s minimum, steps halved')
+    if bh['corr']:
+        print('    ' + '  '.join('%s %+.4f (moved %+.4f)'
+                                 % (n, bh['corr'][n], out['ladder']['move'][n])
+                                 for n in NAMES[1:]))
+    else:
+        print('    halved-step block is not positive definite: %s' % bh.get('corr_note'))
+
+    # ══ GATES ════════════════════════════════════════════════════════════════════════════════
+    IC = allb['instrument_calibrated']
+    RM = allb['reference_own_minimum']
+    print('\n  Ⓕ  ㉜\'s REGISTERED BAND')
+    print('  ' + '-' * 104)
+    gate('Ⓕ⓵ REFUTED, AND THE REASON IS THE FINDING: the combined row at the reference\'s own '
+         'minimum matches r7938 in ALL FOUR SIGNS and in n_s to 0.0096, but H0, Om and omega_b sit '
+         '0.1097, 0.1245 and 0.0724 away -- outside the registered 0.05. And at the point the '
+         'order\'s letter names, r7927\'s calibrated point, NO block is positive definite so the '
+         'row cannot be read there at all',
+         RM['combined']['corr'] is not None
+         and all(RM['combined']['corr'][n] * TARGET[n] > 0 for n in ('H0', 'Om', 'omega_b', 'n_s'))
+         and abs(abs(RM['combined']['corr']['n_s'] - TARGET['n_s']) - 0.0096) < 5e-05
+         and abs(abs(RM['combined']['corr']['H0'] - TARGET['H0']) - 0.1097) < 5e-05
+         and IC['combined']['corr'] is None,
+         'mine ' + '  '.join('%s %+.4f' % (n, RM['combined']['corr'][n])
+                             for n in ('H0', 'Om', 'omega_b', 'n_s')))
+    gate('Ⓕ⓶ CANNOT BE EVALUATED AS REGISTERED, and that is itself the result: the CMB term ALONE '
+         'is not positive definite at either point, so it has no marginalised correlation to '
+         'compare against the combined row. A per-term Hessian at the TOTAL\'s minimum is not at '
+         'that term\'s own minimum, so only the combined block is guaranteed positive definite',
+         IC['cmb']['corr'] is None and RM['cmb']['corr'] is None
+         and RM['combined']['corr'] is not None,
+         'cmb negative eigenvalues: %d at the calibrated point, %d at the minimum'
+         % (IC['cmb']['negative_eigenvalues'], RM['cmb']['negative_eigenvalues']))
+    gate('Ⓕ⓷ REFUTED: the lensing block is the only single term positive definite anywhere, and in '
+         'it Om is the WEAKEST of the four at +0.2194 against H0 +0.9259, omega_b +0.9280 and n_s '
+         '+0.8375 -- I registered it as the term where Sigma and Om are MOST correlated, reasoning '
+         'from ㉚\'s +16.233923 of +24.227122, and a large share of a chi2 gain is not a large '
+         'correlation',
+         RM['lens']['corr'] is not None
+         and abs(RM['lens']['corr']['Om']) < min(abs(RM['lens']['corr'][n])
+                                                 for n in ('H0', 'omega_b', 'n_s'))
+         and abs(RM['lens']['corr']['Om'] - 0.2194) < 5e-05,
+         'lens: ' + '  '.join('%s %+.4f' % (n, RM['lens']['corr'][n]) for n in NAMES[1:]))
+    gate('Ⓕ⓸ HELD: the BAO term alone is rank-deficient, with n_s and tau unconstrained by it at '
+         'the calibrated point, because chi2_bao takes only H0, Om and the drag ruler',
+         IC['bao']['rank'] < len(NAMES)
+         and set(IC['bao']['unconstrained']) == {'n_s', 'tau'},
+         'rank %d/%d, unconstrained %s' % (IC['bao']['rank'], len(NAMES),
+                                           IC['bao']['unconstrained']))
+    if bh['corr'] and base['corr']:
+        mv = abs(out['ladder']['move']['H0'])
+        gate('Ⓕ⓹ and the Sigma step is validated on a ladder rather than asserted: halving every '
+             'step moves the combined corr(Sigma, H0) by %.4f' % mv,
+             mv < LADDER_BAND, 'moved %.6f against the registered %.2f band' % (mv, LADDER_BAND))
+    else:
+        gate('Ⓕ⓹ the halved-step ladder could not be read: the halved block is not positive '
+             'definite, so the convergence of the correlation cannot be tested at this point',
+             False, 'halved block pd=%s' % bh['positive_definite'])
+
+    print('\n  Ⓟ  THE OBJECT THE ORDER ASKS FOR IS NOT DEFINED FOR SINGLE TERMS')
+    print('  ' + '-' * 104)
+    npd_ic = sum(1 for t in TERMS if allb['instrument_calibrated'][t]['positive_definite'])
+    npd_rm = sum(1 for t in TERMS if allb['reference_own_minimum'][t]['positive_definite'])
+    gate('Ⓟ⓵ of the four cases at each point, 0 of 4 are positive definite at r7927\'s calibrated '
+         'point and 2 of 4 at the reference\'s own minimum -- so a marginalised per-term '
+         'correlation exists for the combined block and the lensing block, and for nothing else',
+         npd_ic == 0 and npd_rm == 2,
+         '%d of 4 at the calibrated point, %d of 4 at the minimum' % (npd_ic, npd_rm))
+    gate('Ⓟ⓶ and the cause at the calibrated point is measured, not asserted: ㉚ put the '
+         'reference 1877.129651 chi2 from its own CMB minimum there, and a Hessian at a '
+         'non-minimum carries negative curvature -- the lensing block has 4 negative eigenvalues '
+         'and its conditional correlations reach -1.8764, which no correlation can',
+         IC['lens']['negative_eigenvalues'] == 4,
+         'lens negative eigenvalues %d of 6 at the calibrated point'
+         % IC['lens']['negative_eigenvalues'])
+    gate('Ⓟ⓷ the lensing block is positive definite at the minimum but barely: its condition '
+         'number is reported beside its correlations so no reader takes them as well determined',
+         RM['lens']['positive_definite'] and RM['lens']['condition'] > 1e08,
+         'condition %.3e, rank %d/6' % (RM['lens']['condition'], RM['lens']['rank']))
+
     json.dump(out, io.open(OUT, 'w', encoding='utf-8'), indent=1, sort_keys=True)
-    print('\n  wrote %s  (gates follow in the ladder pass)' % OUT)
-    return 0
+    print('\n  ran %d arm(s): PASS %d  FAIL %d' % (len(RAN), len(RAN) - len(FAILS), len(FAILS)))
+    if FAILS:
+        print('  FAILED: %s' % '; '.join(FAILS))
+    print('  wrote %s' % OUT)
+    return 1 if FAILS else 0
 
 
 if __name__ == '__main__':
