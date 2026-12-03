@@ -86,7 +86,7 @@ SCOPE = {
      'distinct members',                              'the de Sitter-invariant vacua'),
  1: ('a one-parameter family of self-adjoint extensions fixed by a single boundary condition at $a=0$',
                                                       'the half-line extensions at the origin'),
- 2: ('across the natural ordering family',            'the natural ordering family'),
+ 2: ('across the one-parameter family of orderings', 'the ordering family symmetric on L^2(da)'),
  3: ('a coefficient of the Hamiltonian rather than an observable of it',
                                                       'a coefficient, not an observable'),
  4: ('its representation follows the state',          'the GNS representation of the state'),
