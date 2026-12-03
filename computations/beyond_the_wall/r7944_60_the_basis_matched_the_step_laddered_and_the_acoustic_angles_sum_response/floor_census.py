@@ -160,9 +160,15 @@ def main():
         if abs(c - c0) > worst:
             worst, worst_s = abs(c - c0), list(s)
     coh = max(abs(float((d - m0 * (1 + e)) @ Fm @ (d - m0 * (1 + e))) - c0) for e in (F, -F))
+    #: ⛭ the data and the precision are COMMITTED here so the receipt can re-derive this
+    #:   footprint from tracked bytes alone -- the composite the model reads is `.gitignore`d, and
+    #:   `r7916`'s bite was exactly a receipt reaching into that farm.
     out['chi2_footprint'] = dict(lensing_chi2_at_node=c0, worst_over_sign_patterns=worst,
                                  worst_sign_pattern=worst_s, coherent=coh,
-                                 bandpowers=[float(v) for v in m0])
+                                 bandpowers=[float(v) for v in m0],
+                                 data=[float(v) for v in d],
+                                 fisher=[[float(v) for v in r] for r in Fm],
+                                 point=[float(v) for v in X])
     print('    lensing χ² at the calibrated node %.9f' % c0)
     print('    the floor`s worst footprint over the 512 sign patterns: %.6f χ²' % worst)
     print('    and taken fully coherent (one sign for all nine):        %.6f χ²' % coh)
