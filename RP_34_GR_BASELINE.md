@@ -66,6 +66,8 @@ three instruments built to probe it were withdrawn by this line rather than by t
 
 ### ✔ CARTER CONSTANT — **worked, receipted, and CLAIMED AS EXPLAINED**
 
+> **Current statement.** The claim that general relativity carries the Carter constant without explanation is withdrawn from P7, P9, P17 and P18: general relativity generates it from the principal tensor (Frolov–Kubizňák 2007; Houri–Oota–Yasui 2007; Krtouš–Frolov–Kubizňák 2008), and the papers now state the construction's part as locating that structure on the substrate's null rulings and, on the massless member, its Killing vectors. The quotations below record the earlier wording.
+
 *P7 §recovered-features:* ***"The hidden symmetry of the Type-D family — the Killing tensor and Carter constant
 that render Kerr geodesics integrable, which general relativity carries without explanation — is the substrate's
 own maximal symmetry surfacing in the separable corner."***
