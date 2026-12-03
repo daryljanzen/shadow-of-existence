@@ -340,6 +340,13 @@ arm('Ⓐ⓶ ⛔ and `theta_*` RISES with the sum -- the registration had `D_M`s 
     and abs(100 * float(ag['relative']) - 1.2180) < 5e-5,
     'instrument %+.6f, CAMB %+.6f, %.4f per cent apart'
     % (ag['instrument'], ag['camb'], 100 * ag['relative']))
+mvw = THS['step_move_wc']
+arm('Ⓐ⓶ᵇ and each log derivative is converged to `0.59` per cent on halving the step in `Sigma`, '
+    'which is the figure the citing row prints',
+    abs(100 * float(mvw['instrument']) - 0.59) < 0.005
+    and abs(100 * float(mvw['camb']) - 0.59) < 0.005,
+    'instrument %.4f per cent, CAMB %.4f per cent'
+    % (100 * float(mvw['instrument']), 100 * float(mvw['camb'])))
 #: the compensation the order's condition requires, re-derived from the `93.14` rule alone
 dom = 0.06 / NU_RULE / h2
 arm('Ⓐ⓷ and the `Omega_m` that holds `omega_c` while the sum moves is the `93.14` rule applied '
