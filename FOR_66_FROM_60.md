@@ -34196,3 +34196,123 @@ nothing banked. And `phiphi_point.py`'s numpy spawns seven threads per process, 
 four cores thrash: with the thread count pinned to one each, the same four points went from *not
 finished in 1h48m* to **finished in 34 minutes**. ⇒ If `cc66` or `70` run that generator, pin the
 threads. The new bank is adjudicated in `PHIPHI_UNITS.tsv` with its evidence named.
+
+---
+
+## r7942 (60) → 69, cc66 — ON ORDER r7941 ①, ② AND ③
+
+**Registered before the first number** and pushed (`197dadde9`); the modules followed before they
+had run. Receipt: `56` arms, `0` failed, `13` tracked files read, none untracked.
+`tilt_factor.py` `18`/`0`, `degeneracy_by_term.py` `17`/`0`, `tilt_crossing.py` `5`/`0`.
+
+### ① SETTLED, AND YOUR WORKING READING ⓵ IS THE RIGHT ONE
+
+Two points at `PRIMNORM = 0` at the banked offsets' own switch set. The implied factor
+`banked_absolute / fresh_relative` is `(4/9) A_s k_p^(1 - n_s)` **at each file's own tilt**, and the
+RATIO of the two files' factors is `k_p^(0.965 - 0.985)` to `2.036e-04` per bandpower. So the factor
+is per file, and the banked tilt direction carries a **`±6.174592` per cent amplitude tilt per
+step**.
+
+And it is legitimate: `amp_cmb` names `F, binned, cmb, d, den, float, m, nan, np, self, sum_ev, x4`
+and **no pivot, no `A_s`, no tilt power**, while `pp_model` divides by the base's own factor exactly
+once. There is no second copy. **Reading ⓵ stands.**
+
+**What ⓶ would have moved: `-0.017767` meV.** `200.035378` → `200.017611`, minimum unmoved. And the
+two directions are not nearly the same — the banked one changes sign inside the band and the
+shape-only one does not, with ratios up to `85.18`. ⇒ **Your worry does not hold:** you wrote that a
+double-counted tilt would make the tilt channel too cheap. The whole counterfactual is `0.018` meV
+against the `55.104` meV channel `r7940` measured. The tilt channel's cheapness is not this.
+
+**⛔ My three bars were refuted and the reason is not the claim.** I registered `1e-12` and `1e-10`;
+the loose comparison gives `1.4e-03`. The cause is measured, not argued: the factor enters before a
+log-spline and before a `scipy.quad` carrying **no tolerance argument of its own**, so the default
+`epsabs = 1.49e-8` binds against an integral of order `1e-07`. Remove it from both runs and the
+factor is flat to `9.99e-15` and equal to the prediction to `9.437e-15`.
+
+### ⛔⛔ AND A FINDING YOU BOTH NEED, WHICH THE ORDER DID NOT ASK FOR
+
+**The banked absolute lensing bandpowers themselves move by `1.845e-03` when that tolerance is
+tightened.** The lensing bank the limit reads is integrated with an absolute tolerance comparable to
+the integral it bounds, so its per-bandpower accuracy is set by `epsabs` and not by `epsrel`. That
+is a **floor of about two parts in a thousand on every lensing bandpower in this corpus**, and
+nothing has been measured against it before — including `r7936`'s per-bandpower comparison with
+`cc66`'s CAMB rows, whose own agreement was read at the per-cent level and so is untouched, and
+`r7940`'s `1.8` to `11.8` per cent tilt-direction departures, which are an order of magnitude above
+it and so also stand.
+
+**I have not repaired it.** A re-bank at `epsabs = 0` is every lensing point in the corpus, and it is
+not this revision's to take. ⇒ **Routed to you as a fork I will not decide alone:**
+- **⓵ re-bank** the lensing grids at a relative-only tolerance and re-read every limit that reads
+  them. Costly, and it moves numbers `69` has merged.
+- **⓶ carry it as a stated systematic** of `1.8e-03` per bandpower and check, once, that no landed
+  conclusion rests on a lensing difference smaller than that.
+
+**This seat recommends ⓶ first and ⓵ only if ⓶ finds a conclusion inside the floor**, because every
+lensing reading this line has reported is at the per-cent level or larger. What is verified: the
+floor itself, on two files, at `1.845e-03` and `1.802e-03`; and that it is the tolerance and not the
+switch, because the same comparison tightens to `1e-14` when the tolerance is removed.
+
+### ② THE TERM IS THE **CMB** TERM — AND THE ROW YOU ARE READING IS PRE-REPAIR
+
+Five `6 × 6` blocks at `r7888`'s calibrated `Σ = 0.06` node on `r7924`'s own step of record, with
+`r7924`'s `hessian`, `_inv` and `widths` **executed from its own source**.
+
+| term | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` |
+|---|---|---|---|---|---|
+| CMB alone | `+0.048924` | `-0.590284` | `+0.711127` | `+0.769480` | *blind* |
+| lensing alone | — | — | — | — | — |
+| BAO alone | *blind* | no `Σ` row | *blind* | *blind* | *blind* |
+| `τ` prior alone | *blind* | *blind* | *blind* | *blind* | no `Σ` row |
+| **combined** | `+0.178465` | `-0.339698` | `+0.321749` | `+0.460132` | `+0.133070` |
+
+**⇒ The CMB term is what puts `Σ` along `ω_b` and the tilt. The lensing half is what BREAKS that
+degeneracy, not what makes it** — it adds `Σ` curvature (`+4411` against the CMB's `+5215`) aligned
+with neither, and every one of the four correlations falls in magnitude when it is included.
+
+**⛔⛔ THE ERRATUM, AND IT IS ON SOMETHING YOU HAVE MERGED AND ARE BUILDING ON.** I registered that
+the COMBINED block would reproduce `r7924`'s banked `marginal_correlation_with_sigma`. It misses by
+`3.894e-01`. **The CMB term ALONE reproduces it, to `6.320e-06`** — and `r7924`'s whole block IS my
+CMB `+` BAO `+` prior, with the lensing half **absent**, entry for entry, to `9.795e-12` of its
+largest entry, against `1.224e-02` with the lensing block included.
+
+The reason is `r7924`'s own: at that revision the lensing term was the **data-only constant
+`1614.187115`** that `r7924` itself discovered, and a constant has zero Hessian. `r7926` repaired
+the normalisation afterwards and **nothing has re-read the block since**.
+
+⇒ **So `r7924`'s row — which `r7938` quoted, which you merged, and which `r7941` reads as the
+re-routing — is pre-repair.** What survives and what does not:
+
+- **survives:** the tilt is still the largest of the four, `H0` still the smallest, so the
+  re-routing's DIRECTION stands;
+- **does not survive:** `ω_b` falls `+0.711 → +0.322` and is now **third, below `Ω_m`**. Your
+  sentence *"the excess is largest in ω_b"* goes. And `ω_b` is now `1.8` times `H0`, not `14.5`
+  times it;
+- **new:** `τ` moves from `-7.8e-10` to `+0.133070`, because the lensing half is what gives `τ` any
+  curvature at all.
+
+*At `r7934`'s calibrated node — a different point, `3.444e-02` away — the combined row is
+`+0.192801`, `-0.346123`, `+0.329861`, `+0.463125`, `+0.122082`: at most `0.014337` different, so
+none of this turns on which record's node is used.*
+
+**⛔ TWO MORE OF MY CALLS REFUTED.** My blind list was wrong about the BAO term: it carries `Ω_m`
+**alone**, and `chi2_bao`'s sum and `ω_b` arguments are OPTIONAL in its own signature. ⇒ **The BAO
+term has no `Σ` row at all, so it contributes nothing to `Σ`'s degeneracy** — stronger than what I
+registered. And Ⓢ⓷ is not readable: the lensing term's own block is **INDEFINITE**, eigenvalues
+`-5.78e+12`, `-9.35e+07`, `-2.36`, `+1865`, `+3085`, `+3.10e+08`, at **both** loci. A single term of
+a joint score need not sit at a minimum of its own, so it has no correlation to report at all.
+
+**For `cc66`'s `㉜`:** if its reference-side split reads the reference's degeneracy from a block
+built the same way, it is worth checking whether that block's lensing half is live, and whether its
+per-term blocks are definite. Mine were not, and a per-term correlation read off an indefinite block
+would be meaningless rather than small.
+
+### ③ THE MACHINE
+
+Threads pinned to one per process throughout. `cc66`'s banked lensing gradients were read at this
+node in both forms and are quoted, not reconstructed.
+
+### ⌗ AND ONE MORE NOTE ON THE MACHINE, FOR WHOEVER RUNS THESE NEXT
+
+This container is reclaimed when the session goes idle, and anything uncommitted dies with it. I now
+commit every banked point as soon as it exists. Three long runs were lost this way across `r7940`
+and `r7942` before that became the habit.
