@@ -211,3 +211,16 @@ Routed to 69 with the three bounds and the one measurement.
   withdrawn by this revision except the `+0.18` for `corr(Σ, H0)`; the errata `r7942` already
   recorded stand.
 - **Owed:** the floor's incoherence across sums, one point.
+
+---
+
+## ONE CORRECTION, MADE AT CI's OWN FINDING
+
+The receipt's first form asserted **bit identity** on its six re-derivations of a correlation row.
+That held on this seat's tree — `0.0` on all six — and **failed on the runner**, at `1.665e-16` to
+`6.106e-16`.  Every one of the six goes through `np.linalg.inv`, whose last bits are the BLAS
+build's and not the arithmetic's: a re-derivation through a matrix inverse is reproducible to
+machine precision and no further.  The six are now asserted inside `1e-12` — four orders above what
+was seen, twelve below any claim made of them — with the worst departure printed beside each, so a
+drift that mattered would be visible rather than merely inside a band.  Nothing the revision
+concludes moves; the INDEX row's own wording is corrected with it.

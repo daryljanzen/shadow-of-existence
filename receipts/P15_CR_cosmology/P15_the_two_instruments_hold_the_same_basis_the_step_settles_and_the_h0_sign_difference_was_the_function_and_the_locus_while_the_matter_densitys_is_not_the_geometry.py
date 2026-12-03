@@ -207,12 +207,22 @@ arm('Ⓒ⓸ ⛔ and the dust total at `a = 1` is NOT `Omega_m`: it is `Omega_m` 
 # ══ ⒞ THE LADDER, RE-DERIVED FROM ITS OWN COMMITTED MATRICES ════════════════════════════════════
 print('\n⒞  EVERY CORRELATION ROW RE-DERIVED FROM `r7944`s OWN COMMITTED FISHER MATRICES')
 lad = SGN['ladder_record']
+#: ⛔⛭ ** THE BAND HERE IS `1e-12` AND NOT ZERO, AND THE REASON IS MEASURED RATHER THAN ASSUMED. **
+#:   *A first form of this receipt asserted BIT IDENTITY on these six re-derivations.  It held on
+#:   this seat's tree (`0.0` on all six) and FAILED on the runner at `1.665e-16` to `6.106e-16`,
+#:   because every one of them goes through `np.linalg.inv`, whose last bits are the BLAS build's
+#:   and not the arithmetic's.  A re-derivation through a matrix inverse is reproducible to machine
+#:   precision and no further; the correlations are of order one, so `1e-12` is four orders above
+#:   what was seen and twelve below any claim made of them.  The worst departure is PRINTED, so a
+#:   drift that mattered would be visible rather than merely inside a band.*
+LA_BAND = 1e-12
 for k in ('1', '0.5', '0.25', '0.125'):
     here = corr_row(np.asarray(lad[k]['fisher'], float))
-    arm('Ⓛ⓵%s rung `%s`s row re-derived from its committed matrix reproduces the record BIT FOR BIT'
-        % ('abcd'[('1', '0.5', '0.25', '0.125').index(k)], k),
-        max(abs(here[n] - float(lad[k]['corr'][n])) for n in NAMES[1:]) == 0.0,
-        'worst |diff| %.3e' % max(abs(here[n] - float(lad[k]['corr'][n])) for n in NAMES[1:]))
+    arm('Ⓛ⓵%s rung `%s`s row re-derived from its committed matrix reproduces the record to machine '
+        'precision' % ('abcd'[('1', '0.5', '0.25', '0.125').index(k)], k),
+        max(abs(here[n] - float(lad[k]['corr'][n])) for n in NAMES[1:]) < LA_BAND,
+        'worst |diff| %.3e against a band of %.0e'
+        % (max(abs(here[n] - float(lad[k]['corr'][n])) for n in NAMES[1:]), LA_BAND))
 rows = [lad[k]['corr'] for k in ('1', '0.5', '0.25', '0.125')]
 mv = max(abs(float(rows[-1][n]) - float(rows[-2][n])) for n in FOUR)
 arm('Ⓛ⓶ the ladder SETTLES: all four signs hold on all four rungs and the worst last-halving move '
@@ -248,10 +258,11 @@ for key in ('record', 'calibrated'):
         % (float(np.max(np.abs(S - F6)) / np.max(np.abs(F6))), len(nu_),
            G['parameter_names'][6:]))
     here = corr_row(F6)
-    arm('Ⓖ⓶%s and its correlation row re-derived from that block reproduces the record BIT FOR BIT'
-        % ('ab'[key == 'calibrated'],),
-        max(abs(here[n] - float(G['corr'][n])) for n in NAMES[1:]) == 0.0,
-        ' '.join('%s %+.6f' % (n, here[n]) for n in NAMES[1:]))
+    arm('Ⓖ⓶%s and its correlation row re-derived from that block reproduces the record to machine '
+        'precision' % ('ab'[key == 'calibrated'],),
+        max(abs(here[n] - float(G['corr'][n])) for n in NAMES[1:]) < LA_BAND,
+        '%s;  worst |diff| %.3e' % (' '.join('%s %+.6f' % (n, here[n]) for n in NAMES[1:]),
+                                    max(abs(here[n] - float(G['corr'][n])) for n in NAMES[1:])))
     arm('Ⓖ⓷%s and it is POSITIVE DEFINITE both before and after the complement'
         % ('ab'[key == 'calibrated'],),
         float(np.min(np.linalg.eigvalsh(Ff))) > 0.0
