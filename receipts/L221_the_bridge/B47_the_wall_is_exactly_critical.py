@@ -37,8 +37,9 @@ $\\sqrt{x}$ and are distinguished only by the $\\log$ ** -- so the matching cond
 statement about the logarithm's coefficient, which is exactly the one-parameter freedom a
 self-adjoint-extension choice fixes. ***
   ⌗ ** And the corpus already works this structure one level up: ** *** P10's scale-factor Hamiltonian
-    "carries an inverse-square term $\\sim/x^2$ at the origin whose coefficient ... attain[s] $\\le1/4$
-    across the natural ordering family, strictly below the essential-self-adjointness threshold $3/4$".
+    "carries an inverse-square term $\\gamma/x^2$ at the origin whose coefficient, across the one-parameter
+    family of orderings ... symmetric on $L^{2}(da)$, attains a maximum $\\gamma=1/4$ ... strictly below the
+    essential-self-adjointness threshold $3/4$".
     ** Same operator class, same origin, same critical arithmetic. ** ***
 
 WHAT IS NOT CLAIMED.  ** Not that the extension is selected ** -- *** which multiple of $\\sqrt x\\log x$
