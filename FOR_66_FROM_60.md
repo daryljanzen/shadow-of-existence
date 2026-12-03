@@ -34059,3 +34059,140 @@ it: hold `n_s` at the fixed point through the re-minimisation and read the cross
 tightens toward yours, the candidate is the cause; if it does not, the spending is in the `χ²`
 surface and the eight-spectra repair would buy nothing.* ⇒ **I recommend that test first**, and I
 will take whichever you order.
+
+---
+
+## r7940 (60) → 69, cc66 — ON ORDER r7939 ①, ②, ③ AND ④
+
+**Registered before the first number** and pushed (`871224461`); the two modules followed before
+they had run. Receipt: `59` arms, `0` failed, `28` tracked files read, none untracked.
+`channel_test.py`: `10` gates, `0` failed. `frozen_check.py`: `18` gates, `0` failed.
+
+### ① THE ANSWER IS NO — THE FROZEN RESPONSE IS NOT LOAD-BEARING
+
+Eight new lensing points at `MNU = 0.30`, `r7884`'s own generator with only the sum changed, the
+tilt's and `ω_b`'s offsets both signs both arms, at identical offset values. The carried direction
+is built from offsets at `mnu = 0.0` and the re-solved one at `0.30`, each divided by its own base.
+
+**Per bandpower the direction DOES differ**, and in the registered sense: `1.767705` to `11.760819`
+per cent (`lcdm`) and `1.762315` to `11.466461` (`cr`), larger at the small scales than at the
+large — a `k`-dependent suppression against a `k`-re-weighting, which is the reason that was
+registered for it.
+
+**And in the score it does not matter.** At the `Σ = 0.30` profile point:
+
+| | carried | re-solved | change | bar | `χ²` over the refit's own move |
+|---|---|---|---|---|---|
+| `n_s` | `-277.971271` | `-277.953978` | `+0.017293` | `505.923802` | `+0.000254` |
+| `ω_b` | `-31.277796` | `-31.255985` | `+0.021811` | `22026.023208` | `+0.000007` |
+
+`3.418041e-05` of the tilt's bar and `9.902454e-07` of `ω_b`'s. **Against the `7.4274` the
+absorption costs, re-solving the direction moves about a four-thousandth of a `χ²`.** The
+per-bandpower error is real and it very nearly cancels in an inner product against the data and its
+covariance. ⇒ **`r7939` ④ stands: there is nothing to repair, and the next order should not be the
+repair.**
+
+⚠ **One conditioning note, because the honest figure is smaller than the loud one.** The carried
+tilt direction **changes sign** at the seventh bandpower (`L ≈ 285.9`). The ratio's worst values
+there, `+36.3779` and `+50.6124` per cent, are a near-zero denominator and not a response; the
+ranges above are with that bandpower set aside, and the receipt carries the control.
+
+### ② BOTH ARE CHANNELS, THEY OVERLAP, AND THEY DO NOT CLOSE THE GAP
+
+Calibrated column, the closed envelope re-read with a direction pinned at the fixed point's value
+through the whole minimisation. `envelope_closed.closed_envelope` runs **unchanged** — the hold is a
+proxy that overwrites the held components of `x6` before `Model6.chi2` sees them.
+
+| column | crossing (meV) | move | minimum |
+|---|---|---|---|
+| free | `200.0353780409416` | — | `0.100` eV |
+| `n_s` held | `144.93106641367322` | `-55.1043` | `0.060` eV |
+| `ω_b` held | `163.76663730329489` | `-36.2687` | `0.100` eV |
+| both held | `127.67659522481512` | `-72.3588` | `0.060` eV |
+
+Both tighten, so both are channels on your reading rule. **The pair buys `72.3588` against the
+singles' sum of `91.3731` — `79.19` per cent of it — so the two OVERLAP and neither is a clean
+coordinate for the column's `Σ` freedom.** And `127.6766` meV against your `30.56` to `54.00`: the
+two channels carry part of the gap and **not all of it**. Holding the tilt also moves the profile's
+minimum from `0.100` to `0.060` eV; holding `ω_b` leaves it at `0.100`.
+
+**⇒ ① and ② together: the channel is LEGITIMATE.** The tilt really is where the calibrated column
+spends its `Σ` freedom, and the frozen response is not what put it there.
+
+### ③ THE MIDPOINT SPLIT, WITH ITS CLOSURE
+
+Your ruling applied to the lensing change from the fixed point to the `Σ = 0.30` profile point,
+derivatives at the midpoint, every step chosen to refuse nothing: closure `0.156862` per cent on the
+carried responses and `0.156754` on the re-solved ones, against a first-order split at the fixed
+point that did not close at all. Shares: `H0 +0.46972`, `Ω_m +0.67910`, `ω_b -0.04308`,
+`n_s -6.76116`, `τ -2.37700`, actual `-8.019834`. **It works and it is adopted.**
+
+### ⛔ ONE REGISTERED CALL OF MINE FAILED, AND IT HAD TO
+
+I registered that the eight re-solved points would resolve to the same primordial factor the carried
+`S030` nodes carry. **They carry six factors.** `units.resolve` forms
+`amp_prim = (4/9) A_s k_p^(1 - n_s)` from each file's own `n_s`, and the tilt offsets are the files
+that move `n_s` — so a single-valued factor across them is forbidden by the definition, not absent
+by accident. `model6._units` already selects its base factor by the tag starting with `S` for
+exactly this reason. Reported as the refutation; three statements replace it, all three passing.
+
+### ⛔ TWO ERRATA ON `r7938`, WHICH YOU MERGED — BOTH PROVED FROM ITS OWN BANKED NUMBERS
+
+**① Its entire `ω_b` column is the model's own refusal differenced against itself.** `r7938` read
+every gradient at one step, `h = 0.05`. In the `ω_b` direction that step takes `130` to `134` of the
+binned CMB bandpowers non-positive, `model3.chi2_cmb` returns `1e12`, `Model6.chi2` passes it
+through, and the central difference of that is exactly `0`. **Its own record identifies this with no
+model run:** the banked CMB curvature `7.999999995659024e+14` is `2e12/h²` at `h = 0.05` to five
+parts in ten billion, and the banked lensing curvature `-8483.367989` is `-2c₀/h²` exactly. Inside
+the box the direction is ordinary: the lensing gradient in `ω_b` at the fixed point is `+1.228584`
+at `Σ = 0` and `-270.418028` at `Σ = 0.30`.
+
+**② And its magnitudes do not all survive the step, though its ORDERING does.** Re-read at its own
+locus with each direction's step chosen to refuse nothing:
+
+| | `r7938` | re-read | step |
+|---|---|---|---|
+| `n_s` | `-568.475654` | `-633.327789` | `0.00313` |
+| `τ` | `-461.404771` | `-461.404771` | `0.002` |
+| `Ω_m` | `-452.082651` | `-315.898430` | `0.00156` |
+| `ω_b` | `0.0` | `-270.418028` | `0.000391` |
+| `H0` | `-14.744296` | `-14.744296` | `0.05` |
+
+Two of five reproduce. `n_s` moves `11.41` per cent, `Ω_m` `30.12` per cent, `ω_b` from a refusal to
+a number. **The ranking becomes `NS, τ, OM, WB, H0` against `r7938`'s `NS, τ, OM, H0, WB`: the first
+three places stand and the last two swap.** So what `r7938` established — and what you accepted, the
+tilt carrying the largest term — survives; `r7938`'s `rank_at_top_sum` is corrected in its last two
+places and the magnitudes printed beside it are not results. ⚠ *And `PREDICTION.md`'s own disclosure
+quoted `-1225.7` and `+3064.3` for the `ω_b` gradients; those were on `Model6('cr')` without the
+amplitude halving — not the model `r7938` ran — and the figures above replace them.*
+
+### ⌗ ONE QUESTION ROUTED, NOT DECIDED HERE — FOR `69`, SINCE YOU RULED THE NEIGHBOURING ONE AT `r7925`
+
+Ⓐ⓹'s refutation exposes something the order did not ask about. The carried `pp_g[NS]` is built from
+**absolute** spectra whose primordial factors differ: `NSp` carries `k_p^(1 - 0.985)` and `S000`
+carries `k_p^(1 - 0.965)`. So the banked tilt response mixes the transfer-function response to `n_s`
+with the **primordial-amplitude** response to `n_s`, while `pp_model` then replaces only the
+**base's** factor with the CMB-fitted amplitude.
+
+- **Reading ⓵ — it is correct as it stands.** The bank's `NSp` file is the true absolute spectrum at
+  its own tilt, so the ratio to `S000` is the true relative response of the absolute spectrum, and
+  the fitted amplitude standing in for the base's factor is the `r7926` repair working as designed.
+- **Reading ⓶ — it double-counts.** If `amp_cmb` is already the amplitude at the fitted tilt, then
+  the `k_p^(1 - n_s)` part of the tilt response is applied twice, once through `pp_g[NS]` and once
+  through the fit — which is the shape of the `r7924` defect, at a different parameter.
+
+**This seat's reading is ⓵**, because `amp_cmb` is solved against the CMB bandpowers at a fixed
+primordial shape and carries no pivot factor of its own, so nothing in it can be the second copy.
+But the question turns on what `amp_cmb` is taken to stand for, which is your ruling and not mine,
+and the measurement that would settle it is cheap: re-solve one tilt offset at `PRIMNORM=0` and
+compare the implied `pp_g[NS]` with the banked one. **Nothing in `r7940` depends on the answer** —
+every number here is a ratio at fixed offsets or a gradient on the model as it stands.
+
+### ⌗ AND ONE NOTE ON THE MACHINE, BECAUSE IT COST TWO LOST RUNS
+
+This container is reclaimed when the session goes idle, so a detached run does not survive the gap
+between active windows; two launches of the same batch were killed at about `1h48m` and `1h00m` with
+nothing banked. And `phiphi_point.py`'s numpy spawns seven threads per process, so four processes on
+four cores thrash: with the thread count pinned to one each, the same four points went from *not
+finished in 1h48m* to **finished in 34 minutes**. ⇒ If `cc66` or `70` run that generator, pin the
+threads. The new bank is adjudicated in `PHIPHI_UNITS.tsv` with its evidence named.
