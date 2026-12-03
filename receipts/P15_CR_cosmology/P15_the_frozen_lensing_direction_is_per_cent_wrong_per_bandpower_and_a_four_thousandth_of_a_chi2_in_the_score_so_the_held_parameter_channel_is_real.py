@@ -440,8 +440,12 @@ arm('Ⓟ with `omega_b` held it is `163.766637`',
 arm('Ⓟ with both held it is `127.676595`',
     abs(float(CT['crossings']['both_held']) - 127.676595) < 5e-6,
     '%.6f' % float(CT['crossings']['both_held']))
-arm('Ⓟ the reference`s band runs to `54.00` meV',
+arm('Ⓟ the reference`s band runs from `30.56` meV',
+    abs(float(CT['reference_meV'][0]) - 30.56) < 5e-3, '%.2f' % float(CT['reference_meV'][0]))
+arm('Ⓟ to `54.00` meV',
     abs(float(CT['reference_meV'][1]) - 54.00) < 5e-3, '%.2f' % float(CT['reference_meV'][1]))
+arm('Ⓟ the top sum the direction is re-solved at is `0.30` eV',
+    abs(float(FC['top_sum']) - 0.30) < 5e-3, '%.6f eV' % float(FC['top_sum']))
 arm('Ⓟ the midpoint closure on the carried responses is `0.156862` per cent',
     abs(cl['carried'] - 0.156862) < 5e-6, '%.6f' % cl['carried'])
 arm('Ⓟ `r7938`s banked `omega_b` CMB curvature is `7.999999995659024e+14`',
