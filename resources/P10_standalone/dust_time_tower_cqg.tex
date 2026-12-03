@@ -1,0 +1,211 @@
+\documentclass{iopjournal}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Hphys}{H_{\mathrm{phys}}}
+
+\begin{document}
+\fancyhead[R]{D Janzen\ }
+
+\articletype{Paper}
+
+\title{The graviton tower of the closed de~Sitter slicing in dust time: self-adjointness without a free parameter, and the tower's zero-point data}
+
+\author{Daryl Janzen}
+
+\affil{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\email{daryl.janzen@usask.ca}
+
+\keywords{quantum cosmology, problem of time, Brown--Kucha\v{r} dust, self-adjoint extensions, operator ordering, de~Sitter gravitons, zeta-function regularisation}
+
+\begin{abstract}
+We quantise the transverse-traceless graviton sector of the closed slicing of de~Sitter space together with its scale factor, using a Brown--Kucha\v{r} dust fluid as the clock. The constraint deparametrises, and the graviton modes become a discrete tower of unitary, time-dependent oscillators with frequencies $\mu^{2}=m^{2}-1$ and degeneracies $2(m^{2}-4)$, $m\ge3$. The scale-factor operator is the one place where the quantisation could leave a free parameter, and we show that it leaves none. Across the one-parameter family of orderings symmetric on the scale factor's own measure, the inverse-square coefficient at the origin is at most $\tfrac14$, below the essential-self-adjointness threshold $\tfrac34$, so the deficiency indices are $(1,1)$; orderings symmetric on other measures reach the threshold and need no condition at all. On the limit-circle orderings, finite energy in the quadratic-form sense, with the form closed from functions supported away from the origin, selects the Friedrichs extension. With the tower coupled, the boundary coefficient becomes an operator whose spectrum straddles $\tfrac34$; it decomposes as a direct integral, essentially self-adjoint above the threshold and closed fibre by fibre by the same energy condition below it. What the coupled sector leaves undetermined is one datum, the ordering of the graviton momenta at the boundary, which is the question whether the tower's zero-point energy gravitates there. Finally we give the tower's zero-point data: the quartic divergence's constant is the propagating-component count, the spectral zeta function at the origin is exactly $10$, the logarithmic coefficient is $\tfrac{15}{4}$, no rescaling of the frequencies removes it, and the one mass shift that does is the curvature offset itself.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+In the canonical formulation of general relativity the Hamiltonian is a sum of constraints, and its quantisation, the Wheeler--DeWitt equation $\hat{\mathcal H}\Psi=0$~\cite{DeWitt1967}, carries no time parameter. This is the problem of time~\cite{Kuchar1992,Isham1993}. One standard response is to couple a reference fluid whose momentum enters the scalar constraint linearly, so that the constraint can be solved for a true Hamiltonian generating evolution in the fluid's proper time. Brown and Kucha\v{r}'s dust is the cleanest such clock~\cite{BrownKuchar1995,HusainPawlowski2012}, and in homogeneous cosmology it gives a Schr\"odinger equation on the half-line of the scale factor~\cite{AliHassanHusain2018,DemaerelStruyve2019}. Two questions then decide whether the quantisation is fixed. The scale-factor operator has to be self-adjoint, and on a half-line that can require a boundary condition at the origin, a one-parameter family of inequivalent theories~\cite{GotayDemaret1983,FeinbergPeleg1995}; and the choice of clock itself matters, different clocks giving different unitary theories~\cite{GielenMenendezPidal2022}.
+
+This paper takes the dust clock as given and asks what it does to the graviton sector of the closed slicing of de~Sitter space, the evolving round three-sphere $a(T)=\alpha\cosh(T/\alpha)$, $\alpha^{2}=3/\Lambda$. We work under two assumptions, stated as such: the foliation is that of the dust, which we identify with a preferred cosmic rest frame; and the background is the closed de~Sitter slicing, perturbed by transverse-traceless shear. A third, used only to motivate the boundary condition of section~\ref{sec:scale}, is that the origin $a=0$ of the scale-factor half-line plays the role of the de~Sitter cosmological horizon.
+
+The results are four. Section~\ref{sec:tower} gives the deparametrised tower: one unitary time-dependent oscillator per tensor harmonic, with the curvature term shifting the Laplace eigenvalue to the frequency $\mu^{2}=m^{2}-1$. Section~\ref{sec:scale} treats the scale-factor operator and shows that no ordering leaves a free parameter at the origin. Section~\ref{sec:coupled} couples the tower and shows that the boundary freedom is closed fibre by fibre, leaving one physical datum. Section~\ref{sec:zeropoint} gives the tower's zero-point data, two of whose values we have not found in the literature on vacuum energy in the Einstein universe~\cite{Ford1976,Dowker1983,Elizalde1994}. Section~\ref{sec:scope} places the results.
+
+We use units $G=\hbar=c=1$ and set the fiducial comoving volume to one.
+
+\section{The model and its deparametrisation}\label{sec:model}
+
+The homogeneous sector is the closed Friedmann--Lema\^itre minisuperspace with a cosmological constant and Brown--Kucha\v{r} dust. Its reduced Hamiltonian, written for the scale factor $a$ and its momentum $p_{a}$, is
+\begin{equation}\label{eq:Hscale}
+\Hphys^{(0)}(a,p_{a})=\frac{2\pi}{3}\,\frac{p_{a}^{2}}{a}-\frac{\Lambda}{8\pi}\,a^{3},
+\end{equation}
+with the spatial-curvature term omitted, as it does not affect the behaviour at either end of the half-line used below. On the constraint surface $\Hphys^{(0)}$ equals the conserved dust energy, and Hamilton's equations reproduce the Friedmann equation with dust and $\Lambda$; on the flat member they give the $\sinh^{2/3}$ scale factor. The dust momentum enters the scalar constraint linearly, $p_{T}+\Hphys=0$, whatever the gravitational content~\cite{BrownKuchar1995}, so the constraint solves for a true Hamiltonian at every order in the perturbations, and the quantum theory is the Schr\"odinger equation
+\begin{equation}\label{eq:schrodinger}
+i\,\partial_{T}\Psi=\hat\Hphys\Psi .
+\end{equation}
+
+\section{The deparametrised graviton tower}\label{sec:tower}
+
+Perturb the spatial metric of the closed slicing by a transverse-traceless shear and expand it in the rank-two transverse-traceless harmonics of the unit three-sphere, $h_{ij}(T,x)=\sum_{m}\phi_{m}(T)\,Y^{(m)}_{ij}(x)$. With the label $m\ge3$, the Laplace eigenvalue of $Y^{(m)}_{ij}$ is $m^{2}-3$ and its degeneracy is
+\begin{equation}\label{eq:degeneracy}
+d(m)=2(m^{2}-4),
+\end{equation}
+ten at the lowest level~\cite{RubinOrdonez1984}. The frequency in the reduced action is not the Laplace eigenvalue. On a maximally symmetric section of curvature $K$ the second variation of the spatial curvature carries the non-derivative contraction $R_{ikjl}h^{kl}=-Kh_{ij}$, which shifts every eigenvalue by $+2K$; on the unit sphere the frequencies are therefore
+\begin{equation}\label{eq:frequency}
+\mu^{2}=m^{2}-1 ,
+\end{equation}
+the familiar tensor-mode frequencies of a closed universe. The second-order Einstein--Hilbert action reduces, mode by mode and with the normalisation absorbed into $\phi_{m}$, to
+\begin{equation}\label{eq:ttaction}
+S_{m}=\frac12\int\dd T\,a^{3}\Big[\dot\phi_{m}^{2}-\frac{\mu^{2}}{a^{2}}\phi_{m}^{2}\Big],\qquad \pi_{m}=a^{3}\dot\phi_{m},
+\end{equation}
+and on the dust foliation the evolution~\eqref{eq:schrodinger} of the tower on the background $a(T)$ is generated by
+\begin{equation}\label{eq:tower}
+\hat\Hphys=\sum_{m}\Big[\frac{\hat\pi_{m}^{2}}{2\,a(T)^{3}}+\tfrac12\,a(T)\,\mu^{2}\,\hat\phi_{m}^{2}\Big].
+\end{equation}
+
+\begin{proposition}\label{prop:tower}
+On the background $a(T)=\alpha\cosh(T/\alpha)$ the generator~\eqref{eq:tower} is, for each $T$, a sum of essentially self-adjoint oscillator Hamiltonians on $L^{2}(\mathbb{R})$, one for each of the $d(m)$ harmonics at level $m\ge3$, and the evolution it generates in dust time is unitary.
+\end{proposition}
+
+\begin{proof}
+Each summand is a harmonic oscillator with positive time-dependent mass $a^{3}$ and frequency $\mu/a$, essentially self-adjoint on the Schwartz functions. The evolution of a time-dependent harmonic oscillator with smooth positive coefficients is unitary and known in closed form through its quadratic invariant~\cite{LewisRiesenfeld1969}, and the modes evolve independently.
+\end{proof}
+
+The closed topology enters as the discreteness of the tower. There is no zero mode and no soft region, the lowest frequency being $\mu=\sqrt8$, so the infrared is regulated by the compactness of the slice; the ultraviolet is not, and section~\ref{sec:zeropoint} takes it up.
+
+\section{The scale-factor operator: no free parameter at the origin}\label{sec:scale}
+
+The kinetic term of~\eqref{eq:Hscale} defines a one-dimensional metric $\propto a\,\dd a^{2}$ on the half-line, and its geodesic coordinate is $x\propto a^{3/2}$. Each operator ordering of $p_{a}^{2}/a$ becomes, in $x$ and after the measure is flattened, a half-line operator $-\partial_{x}^{2}+\Gamma/x^{2}$ near the origin. By Weyl's alternative~\cite{Weyl1910,ReedSimon1975} the origin is limit-point, and no boundary condition is needed there, exactly when $\Gamma\ge\tfrac34$; for $-\tfrac14\le\Gamma<\tfrac34$ it is limit-circle, the two solutions near the origin behaving as $x^{1/2\pm\nu}$ with $\nu=\sqrt{\Gamma+\tfrac14}<1$, both square-integrable. The $\Lambda$ term maps to $-x^{2}$, an inverted oscillator~\cite{AliHassanHusain2018}, which is limit-point at infinity and requires nothing there.
+
+\begin{proposition}\label{prop:orderings}
+(i) For the orderings $T_{s}=a^{-s}\partial_{a}\,a^{2s-1}\partial_{a}\,a^{-s}$, $s\in\mathbb{R}$, which are symmetric on $L^{2}(\dd a)$ and all have classical symbol $p_{a}^{2}/a$, the reduction gives no first-derivative term and
+\begin{equation}\label{eq:Gamma-s}
+\Gamma(s)=-\tfrac49\,s^{2}+\tfrac89\,s-\tfrac{7}{36},
+\end{equation}
+whose maximum is $\Gamma(1)=\tfrac14$. Every member of this family is limit-circle at the origin, and the scale-factor Hamiltonian has deficiency indices $(1,1)$.
+
+(ii) For the orderings $a^{-(m+1)}\partial_{a}\,a^{m}\partial_{a}$, symmetric on $L^{2}(a^{m+1}\dd a)$, the reduction gives
+\begin{equation}\label{eq:Gamma-m}
+\Gamma=\Big(\frac{n}{2}-1\Big)\frac{n}{2},\qquad n=\frac{2m+1}{3},
+\end{equation}
+which reaches $\tfrac34$ at $m=4$; for $\Gamma\ge\tfrac34$ the operator is essentially self-adjoint~\cite{DemaerelStruyve2019}.
+\end{proposition}
+
+\begin{proof}
+For (i), $T_{s}u=u''/a-u'/a^{2}-s(s-2)u/a^{3}$ exactly. With $x=\tfrac23a^{3/2}$ one has $L^{2}(\dd a)=L^{2}(a^{-1/2}\dd x)$, flattened by $u=a^{1/4}w$; substituting, the coefficient of $w'$ vanishes identically and the coefficient of $w/x^{2}$ is~\eqref{eq:Gamma-s}. For (ii) the measure $a^{m+1}\dd a=a^{m+1/2}\dd x$ is flattened by $\psi=a^{-(2m+1)/4}v$, and the same computation gives~\eqref{eq:Gamma-m}, which is the coefficient found by Demaerel and Struyve. In both cases the limit-point or limit-circle classification at the origin follows from Weyl's alternative, and at infinity from the inverted-oscillator potential.
+\end{proof}
+
+So the ordering ambiguity does not by itself fix the quantisation, but it cannot leave a free parameter either. Where the origin is limit-point there is nothing to choose. Where it is limit-circle there is one real parameter, the self-adjoint extensions forming a one-parameter family; at the member of~(i) with $\Gamma=0$ it is the Robin family $w'(0)=\lambda w(0)$ of~\cite{AliHassanHusain2018}. The next result closes it.
+
+\begin{proposition}\label{prop:friedrichs}
+Let $Q$ be the domain of the closure of the energy form $q[w]=\int_{0}^{\infty}\big(|w'|^{2}+\Gamma|w|^{2}/x^{2}\big)\dd x$ from smooth functions of compact support in $(0,\infty)$. On every limit-circle ordering exactly one self-adjoint extension has its domain inside $Q$, namely the Friedrichs extension, and its domain retains the branch $x^{1/2+\nu}$ at the origin and excludes $x^{1/2-\nu}$ (for $\nu=0$, it retains $x^{1/2}$ and excludes $x^{1/2}\ln x$).
+\end{proposition}
+
+\begin{proof}
+For $\Gamma\ge-\tfrac14$ the form is bounded below by Hardy's inequality, so the Friedrichs extension exists, and it is the unique self-adjoint extension whose domain lies in $Q$~\cite{ReedSimon1975}. On a function behaving as $x^{1/2-\nu}$ near the origin the integrand of $q$ behaves as $\nu(2\nu-1)\,x^{-1-2\nu}$, which is not integrable for $\nu\neq\tfrac12$; for $x^{1/2}\ln x$ at $\nu=0$ it behaves as $x^{-1}(\ln x+1)$, not integrable either. At $\nu=\tfrac12$, which is $\Gamma=0$, the irregular branch is a constant near the origin and its energy is finite, but it does not vanish there and so is not in $Q$, every element of which does. The branch $x^{1/2+\nu}$ lies in $Q$.
+\end{proof}
+
+The condition is therefore finite energy in the quadratic-form sense, closed from functions supported away from the origin, and it involves no further constant. Away from $\Gamma=0$ it is finite energy outright: the irregular branch has infinite energy. Under the third assumption of the introduction it has a physical reading. If the origin $a=0$ is the de~Sitter cosmological horizon, of surface gravity $\kappa=1/\alpha$, then the Hartle--Hawking state at that horizon, the state regular in the Euclidean continuation at period $2\pi\alpha$~\cite{HartleHawking1976,GibbonsHawking1977}, is the natural candidate for the boundary state, and its regularity is the condition that excludes the irregular branch. We do not derive that identification here; Proposition~\ref{prop:friedrichs} is the statement that does not need it.
+
+\section{The coupled sector: a boundary operator closed fibre by fibre}\label{sec:coupled}
+
+Once the scale factor is quantised together with the tower, each mode's kinetic term $\pi_{m}^{2}/2a^{3}$ is, in the geodesic coordinate, also an inverse-square term at the origin, since $a^{3}\propto x^{2}$. The boundary coefficient becomes an operator on the tower,
+\begin{equation}\label{eq:Gammahat}
+\hat\Gamma=\gamma+c\sum_{m,i}\hat\pi_{m,i}^{2},\qquad c>0,
+\end{equation}
+with $\gamma$ the free coefficient of section~\ref{sec:scale}, $c$ fixed by the normalisation of the modes, and $\hat\pi_{m,i}^{2}$ the plain square of each mode momentum. At leading order $\hat\Gamma$ commutes with the radial part of the scale-factor operator.
+
+\begin{proposition}\label{prop:directintegral}
+The spectrum of $\hat\Gamma$ is $[\gamma,\infty)$, with $\gamma\le\tfrac14$ on the orderings of Proposition~\ref{prop:orderings}(i), so it occupies both sides of the threshold $\tfrac34$. The part of the coupled scale-factor operator that is singular at the origin, $-\partial_{x}^{2}+\hat\Gamma/x^{2}$, decomposes as a direct integral over the spectrum of $\hat\Gamma$; it is essentially self-adjoint on the fibres with $\Gamma\ge\tfrac34$, limit-circle on those with $\Gamma<\tfrac34$, and on each of the latter the form condition of Proposition~\ref{prop:friedrichs} selects one extension. The resulting operator is self-adjoint and involves no free parameter.
+\end{proposition}
+
+\begin{proof}
+Each $\hat\pi_{m,i}^{2}$ has spectrum $[0,\infty)$ and they commute, so the spectrum of~\eqref{eq:Gammahat} is $[\gamma,\infty)$. Since $\hat\Gamma$ commutes with the radial operator, the spectral theorem decomposes the whole as a direct integral of half-line operators $-\partial_{x}^{2}+\Gamma/x^{2}$, $\Gamma\in[\gamma,\infty)$, and a direct integral of self-adjoint operators is self-adjoint. On each fibre Weyl's alternative applies as in section~\ref{sec:scale}, and on the limit-circle fibres Proposition~\ref{prop:friedrichs} gives the extension.
+\end{proof}
+
+Two remarks fix what the proposition does and does not reach. First, the floor of $\hat\Gamma$ is not an artefact of the expansion. The cubic and higher self-interactions enter at the same inverse-square order at the origin, and a truncated term such as $-\lambda\phi\pi^{2}$ is unbounded below on its own; but it is the expansion of $\pi^{2}/(1+\lambda\phi)$, and on transverse-traceless momenta the DeWitt kinetic form is $\mathrm{tr}\big((g\pi)^{2}\big)=\mathrm{tr}(S^{2})$ with $S=L^{\mathsf T}\pi L$ and $L$ the Cholesky factor of $g$, which is positive for every non-degenerate spatial metric. Removing the conformal direction, which is what the deparametrisation does, is also what makes the kinetic form positive.
+
+Second, the ordering of the graviton momenta is not fixed by the construction, and it is the one datum left. Proposition~\ref{prop:directintegral} uses the plain squares $\hat\pi_{m,i}^{2}$. Normal ordering relative to the instantaneous vacuum subtracts from each the c-number $\langle\hat\pi_{m,i}^{2}\rangle$, the mode's zero-point contribution. In the bulk the subtraction from~\eqref{eq:tower} is a c-number, a global phase under~\eqref{eq:schrodinger}, and changes nothing. At the boundary it is a shift of the whole spectrum of $\hat\Gamma$ by $c$ times the tower's zero-point sum, which is divergent until the sum is regularised, and it decides how much of the tower lies below $\tfrac34$ and whether the spectrum stays above $-\tfrac14$, where a regular branch exists. Which ordering is physical is therefore the question whether the tower's zero-point energy gravitates at the boundary. The construction does not answer it, and we leave it as that question.
+
+\section{The tower's zero-point data}\label{sec:zeropoint}
+
+The ultraviolet of the free tower is a discrete sum. With $\mu\sim m$, a ground-state expectation $\langle\hat\pi_{m}^{2}\rangle\sim m$ and the degeneracy~\eqref{eq:degeneracy}, the shell contribution grows as $2m^{3}$, and the zero-point sum diverges quartically, the ordinary degree for a field in four dimensions. Its leading constant is the component count. Since $S^{3}=\mathrm{SU}(2)$ is parallelisable, a field of frame-spin $s$ is $L^{2}(\mathrm{SU}(2))\otimes V_{s}$, and the Peter--Weyl decomposition gives level totals $1$, $3$ and $5$ times $(2j+1)^{2}$ for $s=0,1,2$; the transverse-traceless part is the two extreme summands, two fifths of the symmetric-tracefree total. The counting function of the tensor tower therefore grows with leading coefficient $\tfrac23$ against the scalar tower's $\tfrac13$: the growth is per propagating component, not per tensor rank. The quartic term is independent of mass and of field, so it is a constant vacuum energy, and its counterterm is a cosmological-constant term.
+
+\begin{proposition}\label{prop:zeta}
+For the tower~\eqref{eq:degeneracy}--\eqref{eq:frequency}, the spectral zeta function $\zeta(s)=\sum_{m\ge3}2(m^{2}-4)(m^{2}-1)^{-s}$ satisfies
+\begin{equation}\label{eq:zeta0}
+\zeta(0)=10
+\end{equation}
+exactly, and the logarithmic coefficient of the zero-point sum $\tfrac12\sum d(m)\mu(m)$ is the coefficient of $m^{-1}$ in
+\begin{equation}\label{eq:dmu}
+d\,\mu=2m^{3}-9m+\tfrac{15}{4}m^{-1}+\tfrac78m^{-3}+O(m^{-5}),
+\end{equation}
+namely $L=\tfrac{15}{4}$. The scale factor does not enter $L$: the frequencies are $\mu/a$, so $a$ factors out of the sum identically.
+\end{proposition}
+
+\begin{proof}
+Expand $(m^{2}-1)^{-s}=\sum_{k\ge0}\frac{(s)_{k}}{k!}m^{-2s-2k}$, so that $\zeta(s)=2\sum_{k}\frac{(s)_{k}}{k!}\big[\hat\zeta(2s+2k-2)-4\hat\zeta(2s+2k)\big]$ with $\hat\zeta(z)=\zeta_{R}(z)-1-2^{-z}$. For $k\ge1$ the prefactor vanishes at $s=0$ and neither Riemann zeta function has a pole there, so only $k=0$ contributes: $\zeta(0)=2\big[\hat\zeta(-2)-4\hat\zeta(0)\big]=2\big[-5-4(-\tfrac52)\big]=10$. The binomial expansion terminates at $s=0$, so the value is an identity and depends on the degeneracy alone. For~\eqref{eq:dmu}, $\sqrt{m^{2}-1}=m-\tfrac{1}{2m}-\tfrac{1}{8m^{3}}-\dots$, and multiplying by $2(m^{2}-4)$ gives the $m^{-1}$ coefficient $-\tfrac14+4=\tfrac{15}{4}$.
+\end{proof}
+
+The method is standard: zero-point sums on the Einstein universe for scalar, electromagnetic and neutrino fields are in~\cite{Ford1976}, the conformally invariant fields of every spin, whose frequencies are the label itself, in~\cite{Dowker1983}, and the Epstein--Hurwitz continuation in~\cite{Elizalde1994}. The graviton tower's frequency carries the curvature shift, $\mu^{2}=m^{2}-1$, and the two values~\eqref{eq:zeta0} and $L=\tfrac{15}{4}$ are not given in that literature as far as we have found.
+
+The logarithmic coefficient is an exact functional of the spectrum, so the deformations that could remove it can be enumerated without solving any coupling.
+
+\begin{proposition}\label{prop:deform}
+(i) Under a uniform rescaling $\mu^{2}\to(1+\epsilon)(m^{2}-1)$ the coefficient becomes $L=\tfrac{15}{4}\sqrt{1+\epsilon}$, which vanishes only where every frequency does. (ii) Under a mass-like shift $\mu^{2}\to m^{2}-1+\delta$ it becomes
+\begin{equation}\label{eq:Ldelta}
+L(\delta)=-\tfrac14(\delta-1)(\delta+15),
+\end{equation}
+which vanishes at $\delta=1$, where $\mu=m$ and $d\,\mu=2m^{3}-8m$ is a polynomial, and at $\delta=-15$.
+\end{proposition}
+
+\begin{proof}
+With $b=1-\delta$, $\sqrt{m^{2}-b}=m-\tfrac{b}{2m}-\tfrac{b^{2}}{8m^{3}}-\dots$, and the $m^{-1}$ coefficient of $2(m^{2}-4)\sqrt{m^{2}-b}$ is $-\tfrac{b^{2}}{4}+4b=\tfrac14(1-\delta)(15+\delta)$. A uniform rescaling multiplies $\mu$ by $\sqrt{1+\epsilon}$.
+\end{proof}
+
+So no multiplicative renormalisation of the frequencies discharges the logarithm, and the one mass shift that does is $\delta=1$, the offset between the frequencies~\eqref{eq:frequency} and the integers: the net of the Laplacian's $-3$ and the curvature term's $+2$. The logarithm is therefore carried by the curvature shift itself. It is also observable as a trace. The zero-point energy is $E=\tfrac{1}{2a}\sum d\mu$; once its quartic and quadratic divergences are absorbed into the cosmological constant and Newton's constant, the $m^{-1}$ term of~\eqref{eq:dmu} leaves $E(a)=\big(C+\tfrac12L\ln(a/\ell)\big)/a$, with $C$ a constant and $\ell$ a reference length. The energy density $\rho=E/(2\pi^{2}a^{3})$ and the pressure from $\dd E=-p\,\dd(2\pi^{2}a^{3})$ give
+\begin{equation}\label{eq:trace}
+\Theta=\rho-3p=\frac{L}{4\pi^{2}a^{4}} ,
+\end{equation}
+independent of $C$ and of $\ell$: a change of renormalisation scale moves the radiation-like part $C$ and leaves the trace fixed. The scale-dependence of the free tower is thus a single number, $\tfrac{15}{4}$, carried by the trace.
+
+\section{Relation to other work, and scope}\label{sec:scope}
+
+The deparametrisation by dust is Brown and Kucha\v{r}'s~\cite{BrownKuchar1995}, it gives a physical Hamiltonian for the full theory~\cite{HusainPawlowski2012}, and its use in homogeneous quantum cosmology, with its half-line and its family of extensions, is established~\cite{AliHassanHusain2018}; the role of ordering in whether the origin needs a condition is Demaerel and Struyve's~\cite{DemaerelStruyve2019}, and the older half-line analyses are~\cite{GotayDemaret1983,FeinbergPeleg1995}. What this paper adds on that side is the statement that across both families of orderings no free parameter survives, with the finite-energy condition doing the closing on the limit-circle orderings, and its extension to the coupled graviton sector, where the boundary freedom is a direct integral closed fibre by fibre. Gielen and Men\'endez-Pidal show that different clocks give different unitary theories~\cite{GielenMenendezPidal2022}; the present construction fixes the clock by assumption, as the dust frame, and its results are statements about that clock's quantisation. Gravitons on de~Sitter space are usually treated covariantly~\cite{AllenTuryn1987}, and the one-loop structure with a cosmological constant is Christensen and Duff's~\cite{ChristensenDuff1980}; the tower here is the canonical, closed-slicing face of the same sector, and its zero-point data are computed on its own discrete spectrum.
+
+The paper does not quantise the beyond-quadratic couplings of the tower to the scale factor, beyond establishing that they leave the kinetic form positive and the boundary operator bounded below; it does not derive the identification of the origin with the de~Sitter horizon; and it does not decide the ordering of the graviton momenta at the boundary, which section~\ref{sec:coupled} reduces to the physical question whether zero-point energy gravitates there.
+
+\begin{thebibliography}{99}
+
+\bibitem{DeWitt1967} B.~S.~DeWitt, \emph{Quantum theory of gravity. I. The canonical theory}, Phys.\ Rev.\ \textbf{160} (1967) 1113--1148.
+\bibitem{Kuchar1992} K.~V.~Kucha\v{r}, \emph{Time and interpretations of quantum gravity}, in \emph{Proc.\ 4th Canadian Conf.\ on General Relativity and Relativistic Astrophysics}, eds G.~Kunstatter, D.~Vincent and J.~Williams, World Scientific, Singapore (1992); reprinted Int.\ J.\ Mod.\ Phys.\ D \textbf{20} (2011) 3--86.
+\bibitem{Isham1993} C.~J.~Isham, \emph{Canonical quantum gravity and the problem of time}, in \emph{Integrable Systems, Quantum Groups, and Quantum Field Theories}, Kluwer, London (1993) 157--287, arXiv:gr-qc/9210011.
+\bibitem{BrownKuchar1995} J.~D.~Brown and K.~V.~Kucha\v{r}, \emph{Dust as a standard of space and time in canonical quantum gravity}, Phys.\ Rev.\ D \textbf{51} (1995) 5600--5629.
+\bibitem{HusainPawlowski2012} V.~Husain and T.~Paw{\l}owski, \emph{Time and a physical Hamiltonian for quantum gravity}, Phys.\ Rev.\ Lett.\ \textbf{108} (2012) 141301.
+\bibitem{AliHassanHusain2018} M.~Ali, S.~M.~Hassan and V.~Husain, \emph{Universe as an oscillator}, Phys.\ Rev.\ D \textbf{98} (2018) 086002.
+\bibitem{DemaerelStruyve2019} T.~Demaerel and W.~Struyve, \emph{Elimination of cosmological singularities in quantum cosmology by suitable operator orderings}, Phys.\ Rev.\ D \textbf{100} (2019) 046008.
+\bibitem{GotayDemaret1983} M.~J.~Gotay and J.~Demaret, \emph{Quantum cosmological singularities}, Phys.\ Rev.\ D \textbf{28} (1983) 2402--2413.
+\bibitem{FeinbergPeleg1995} J.~Feinberg and Y.~Peleg, \emph{Self-adjoint Wheeler--DeWitt operators, the problem of time, and the wave function of the Universe}, Phys.\ Rev.\ D \textbf{52} (1995) 1988--2000.
+\bibitem{GielenMenendezPidal2022} S.~Gielen and L.~Men\'endez-Pidal, \emph{Unitarity, clock dependence and quantum recollapse in quantum cosmology}, Class.\ Quantum Grav.\ \textbf{39} (2022) 075011.
+\bibitem{Ford1976} L.~H.~Ford, \emph{Quantum vacuum energy in a closed universe}, Phys.\ Rev.\ D \textbf{14} (1976) 3304.
+\bibitem{Dowker1983} J.~S.~Dowker, \emph{Arbitrary spin theory in the Einstein universe}, Phys.\ Rev.\ D \textbf{28} (1983) 3013.
+\bibitem{Elizalde1994} E.~Elizalde, \emph{The vacuum energy density for spherical and cylindrical universes}, J.\ Math.\ Phys.\ \textbf{35} (1994) 3308.
+\bibitem{RubinOrdonez1984} M.~A.~Rubin and C.~R.~Ord\'o\~nez, \emph{Eigenvalues and degeneracies for $n$-dimensional tensor spherical harmonics}, J.\ Math.\ Phys.\ \textbf{25} (1984) 2888.
+\bibitem{Weyl1910} H.~Weyl, \emph{\"Uber gew\"ohnliche Differentialgleichungen mit Singularit\"aten und die zugeh\"origen Entwicklungen willk\"urlicher Funktionen}, Math.\ Ann.\ \textbf{68} (1910) 220--269.
+\bibitem{ReedSimon1975} M.~Reed and B.~Simon, \emph{Methods of Modern Mathematical Physics II: Fourier Analysis, Self-Adjointness}, Academic Press, New York (1975).
+\bibitem{HartleHawking1976} J.~B.~Hartle and S.~W.~Hawking, \emph{Path-integral derivation of black-hole radiance}, Phys.\ Rev.\ D \textbf{13} (1976) 2188--2203.
+\bibitem{GibbonsHawking1977} G.~W.~Gibbons and S.~W.~Hawking, \emph{Cosmological event horizons, thermodynamics, and particle creation}, Phys.\ Rev.\ D \textbf{15} (1977) 2738--2751.
+\bibitem{LewisRiesenfeld1969} H.~R.~Lewis and W.~B.~Riesenfeld, \emph{An exact quantum theory of the time-dependent harmonic oscillator and of a charged particle in a time-dependent electromagnetic field}, J.\ Math.\ Phys.\ \textbf{10} (1969) 1458--1473.
+\bibitem{AllenTuryn1987} B.~Allen and M.~Turyn, \emph{An evaluation of the graviton propagator in de~Sitter space}, Nucl.\ Phys.\ B \textbf{292} (1987) 813--852.
+\bibitem{ChristensenDuff1980} S.~M.~Christensen and M.~J.~Duff, \emph{Quantizing gravity with a cosmological constant}, Nucl.\ Phys.\ B \textbf{170} (1980) 480.
+
+\end{thebibliography}
+
+\end{document}
