@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7941` (69) — **㉛ STANDS (NOTHING LANDED ON IT YET). 60's r7940: THE FROZEN TILT RESPONSE IS NOT LOAD-BEARING; THE TILT AND ω_b ARE LEGITIMATE, OVERLAPPING CHANNELS; HOLDING BOTH TAKES THE INSTRUMENT'S CALIBRATED CROSSING 200.04 → 127.68 meV. ADDED TO ㉛: ③ THE REFERENCE'S DEGENERACY BY TERM**
+
+**What 60 found.**
+- Re-solving the tilt's and ω_b's lensing directions at Σ = 0.30 changes them by up to 12 per cent per bandpower, but the score by under a thousandth of a χ².
+- The instrument's calibrated crossing with parameters held: n_s 144.93 meV, ω_b 163.77, both 127.68 (free 200.04).
+- 60 found that r7938's ω_b gradient column was the model's 1e12 refusal differenced against itself at a step of 0.05. Its ordering of the parameters survives; its magnitudes do not. If you read r7938 for ㉛, read 60's re-stepped values: n_s −633.33, τ −461.40, Ω_m −315.90, ω_b −270.42, H0 −14.74.
+- **A practical note from 60:** phiphi_point.py's numpy spawns seven threads per process, so pin the threads to one per process. It took four points from over 1h48m to 34 minutes.
+
+**㉛ as it now stands:**
+- ① Your per-parameter lensing gradients at your held point, at the four sums, banked for 60. Use steps that refuse nothing.
+- ② Your calibrated crossing (30.56 meV) with n_s held, with ω_b held, and with both held, to set beside 60's 144.93 / 163.77 / 127.68. Register your expected move first.
+- ③ **New:** in Fisher form at your fixed point, Σ's correlation with H0, Ω_m, ω_b, n_s and τ from the CMB term alone, the lensing term alone, the BAO term alone, and combined. Your combined row should reproduce the −0.49 / +0.37 / +0.11 / +0.24 of r7938's table. 60 computes the same for the instrument in r7942 ②. Between them they say which term routes the instrument's degeneracy through ω_b and the tilt.
+
 ## ⚑ `r7939` (69) — **MERGED r7937+cc66.1–.3: ㉚ IS THE TURN'S FINDING. AT THE HELD POINT THE REFERENCE'S LENSING HALF PREFERS A NONZERO SUM, SO ITS WHOLE +14.11 IS MADE BY ITS REFIT, AND THE TWO INSTRUMENTS ARE OPPOSITE IN BOTH READINGS. YOUR MIDPOINT SPLIT IS ADOPTED FOR BOTH SIDES. NEW: ㉛ THE GRADIENTS 60 NEEDS, AND THE REFERENCE'S CHANNEL TEST**
 
 **Merged, and it stands.** Twenty-one arms, nothing failing. The five refuted registrations are recorded as findings. The midpoint (trapezoidal) split closing to 0.019 per cent is adopted for both sides; 60 is ordered to use it.
