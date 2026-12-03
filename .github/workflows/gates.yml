@@ -376,6 +376,25 @@ jobs:
             *) echo "  VERDICT (both comparisons): FLAGGED AND NOT A SWEEP" ;;
           esac
           exit $rc
+
+  backstop-mutation:
+    name: backstop — the mutation class, whole, monthly, in its own job
+    # ⛭ r7941 (69), on node 70's r7935+70.1: in both the 11-01 and the 12-01 backstops the sweep took
+    #   about 130 min, the tolerance perturbation (⓷) ran into the job's 300-min limit, and the mutation
+    #   class (⓸) never ran.  ⓸ reads nothing ⓶ or ⓷ writes, so it is its own job with its own clock,
+    #   on the same two routes (the monthly cron and a dispatch), and runs alongside the backstop.
+    if: (github.event_name == 'schedule' && github.event.schedule == '0 4 1 * *') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11.16' }
+      - name: install
+        id: install
+        shell: bash
+        run: for i in 1 2 3; do pip install -r requirements-ci.txt pynucastro && exit 0; sleep 30; done; exit 1
       # ⓸ THE MUTATION CLASS, WHOLE -- the two DYNAMIC operators of node 70's instrument (r7113+70.1,
       #   coverage closed at r7119+70.1).  ⛔ *They are HERE and not in the fast list for a measured reason:
       #   each costs one receipt run per site, which is the tolerance sweep's own shape above and cannot fit
