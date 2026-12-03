@@ -1,0 +1,81 @@
+{
+ "arms": [
+  {
+   "ok": true,
+   "shown": "d(Om*h^2) 0.000e+00, d(omega_c)+d(omega_nu) 1.735e-18",
+   "tag": "\u24b6\u24f5",
+   "text": "\u24b6\u24f5 HELD: Om INCLUDES the neutrinos -- omega_c is the RESIDUAL Om*h^2 - omega_b - omega_nu, so the held quantity is the TOTAL matter density and a rise in Sigma is paid for by cold dark matter exactly"
+  },
+  {
+   "ok": true,
+   "shown": "omega_c moves 0.001074593 between the two sums",
+   "tag": "\u24b6\u24f6",
+   "text": "\u24b6\u24f6 HELD: omega_c FLOATS -- it is derived from (H0, Om, omega_b, Sigma), not fitted, so the five parameters beside Sigma are H0, Om, omega_b, n_s and tau"
+  },
+  {
+   "ok": true,
+   "shown": "H0 identical to 0.000e+00, theta_* moves 0.001595508",
+   "tag": "\u24b6\u24f7",
+   "text": "\u24b6\u24f7 HELD: H0 is FREE and theta_* FLOATS -- nothing in the reference fixes cosmomc_theta, so the row is in an H0 basis, not a theta_* basis"
+  },
+  {
+   "ok": true,
+   "shown": "pass2 -> pass3 moves omnuh2 by 0.000e+00 (passes ['0.001719755', '0.001719755', '0.001719755'])",
+   "tag": "\u24b6\u24f8",
+   "text": "\u24b6\u24f8 HELD: the two-pass omega_nu solve is AT its fixed point, not merely iterated once -- a third pass does not move it"
+  },
+  {
+   "ok": true,
+   "shown": "omega_c under the two holds differs by 0.001074593 at Sigma = 0.16",
+   "tag": "\u24b6\u24f9",
+   "text": "\u24b6\u24f9 HELD, AND IT IS THE WARNING THE ORDER ASKED FOR: \u325d \u2462's hold (omega_b, omega_c, H0) is NOT the basis this row is in (omega_b, Om, H0). At the same Sigma the two holds give different omega_c, so the instrument row and this row are not directly comparable and a transformation is owed before any sign is called physics"
+  }
+ ],
+ "at": {
+  "0.06": {
+   "H0": 68.5455795,
+   "om_m_held": 0.147918548842206,
+   "ombh2": 0.022399917,
+   "omch2": 0.12487347017066275,
+   "omnuh2": 0.0006451616715432691,
+   "onu_passes": [
+    0.0006451616715432691,
+    0.0006451616715432691
+   ],
+   "rdrag": 145.80780222376137,
+   "sum": 0.06,
+   "thetastar": 1.0494282415190803
+  },
+  "0.16": {
+   "H0": 68.5455795,
+   "om_m_held": 0.147918548842206,
+   "ombh2": 0.022399917,
+   "omch2": 0.12379887693945958,
+   "omnuh2": 0.0017197549027464373,
+   "onu_passes": [
+    0.0017197549027464373,
+    0.0017197549027464373
+   ],
+   "rdrag": 146.0697025520732,
+   "sum": 0.16,
+   "thetastar": 1.051023749956913
+  }
+ },
+ "omch2_under_omegac_hold": 0.12487347017066276,
+ "point": {
+  "h0": 68.5455795,
+  "ns": 0.96486947,
+  "om": 0.314821028,
+  "tau": 0.051942119,
+  "wb": 0.022399917
+ },
+ "sums": [
+  0.06,
+  0.16
+ ],
+ "third_pass": [
+  0.0017197549027464373,
+  0.0017197549027464373,
+  0.0017197549027464373
+ ]
+}
