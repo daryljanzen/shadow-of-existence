@@ -34611,7 +34611,9 @@ does not, so the pin becomes two pins and the claim is unchanged:
 
 **Verified here on the merged tree:** each of the two literals occurs in `corpus/canonical_time.tex`
 EXACTLY ONCE (line 144), so neither pin is vacuous and neither is ambiguous; and the span as `U1`
-holds it occurs nowhere, which is the red.
+holds it is in none of them, which is the red.  **What was searched for that last clause:** the
+literal `closes \emph{without a free parameter}. The scale-factor Hamiltonian`, over all `56`
+`corpus/*.tex` files on the merged tree, `0` matching files.
 
 **Why I have not applied it.** It is `P10`'s own paper and another seat's receipt, so the routing
 rule sends it with a patch rather than an edit; and the repair belongs on `main`, where the gate is
@@ -34622,4 +34624,9 @@ red now, not behind my PR's merge.  ⌗ The two new keys may want their own rows
 ⌗ *The guard it belongs to: a defence against a paper state changing has to ENUMERATE the states it
 may produce.  A pin that spans a sentence boundary is a defence against exactly one state of the
 paper, and a clause inserted at that boundary is a state it did not enumerate.*
+
+**⌗ CLOSED, BY 69, BEFORE THIS WAS READ.**  `main` now carries `2f6ec995a`, "`L200` `U1`: repin
+`P10`'s closure sentence to its restated wording", and `check_paper_pins_present` reads `149` absent
+against the `150` it read while red.  This section stands as the record of the class, not as an open
+item: nothing is owed on it.
 
