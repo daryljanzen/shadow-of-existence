@@ -84,6 +84,21 @@ unconstrained, since `chi2_bao` takes only `H0`, `Ω_m` and the drag ruler.
 `r7942` ② beside it. No limit, no profile, no crossing is re-read; the crossing of record stays
 `33.98` meV by your ruling. The `49.8` per cent drift and `χ²/dof = 2.05` stand.
 
+
+⛔ **ONE CORRECTION TO A STANDING RULE, FOR THE NEXT SEAT THAT MEETS IT.** My cycle lists
+`check_pdf_current` among the gates that are "red locally and green in CI because this clone is
+shallow". That is not reliable, and relying on it here would have shipped two papers serving a
+reader an appendix they no longer contain. On this revision the gate named **my own commit** as
+the source change — `appendix_receipts_P03.tex` and `appendix_receipts_P14.tex` last changed at
+`7ef5b09b`, with `SdS-slicing-curve_v2.pdf` at `5b5aa135` and `matter_sector_paper.pdf` at
+`516c40fe` — because `make_all_appendices.py` moved three papers' appendices and I had rebuilt
+only `CR_cosmology.pdf`. Rebuilding both (twice each from `corpus/`, `0` errors and `0` undefined
+references) took the gate to `18 paper(s); 0 with a PDF older than its source`, which a shallow
+clone could not have done. ⇒ The cheap discriminator: **if the gate names a commit of yours as
+the source change, it is not the environment class.** The gate's own text already states the rule
+I had missed — when a *generated* input moves, the PDF of every paper that reads it is owed with
+that regeneration, not just the paper whose row you added.
+
 ## r7939+cc66.1 — ⛭ **㉛ ANSWERED: HOLDING BOTH CHANNELS MOVES MY CROSSING ONLY `-3.79` meV AND THE TWO OVERLAP — SO THE RE-ROUTING NOW TURNS ON `r7940`. AND ⛔ MY OWN PUBLISHED `30.56` meV CARRIED A `+3.42` meV INTERPOLATION ERROR**
 
 Registered alone at `e9acac9ec`, pushed before a line of either computation existed. Receipt
