@@ -62,7 +62,7 @@ which is the opposite of what I registered as the risk.  Propagated by each sum'
 is withdrawn in `r7936`'s own `RESULT.md`, in its receipt — whose gate now asserts the withdrawal
 and the clearance as two separate statements — and in both `INDEX` rows that printed it.  The
 ratio's own adjacent ordering is clear at every sum; every end-to-end fall stands by at least
-`20.04`; and the response's NEGATIVITY clears the largest of the four bounds by `12.41`.  **A global
+`20.04`; and the response's NEGATIVITY clears the largest of the four bounds by `12.4037`.  **A global
 verdict would have withdrawn more than the measurement supports.**
 
 ⌗ The module now RESUMES from its own record rather than re-running a banked point.

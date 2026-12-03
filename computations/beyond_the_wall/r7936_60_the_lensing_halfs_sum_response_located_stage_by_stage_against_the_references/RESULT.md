@@ -201,7 +201,7 @@ three nonzero sums the finest steps are `4.0958e-03`, `6.2927e-03` and `1.1754e-
 its own bound.  So the ordering stands at every nonzero sum and is not resolvable at zero.
 
 **What the withdrawal does not touch.**  The response's NEGATIVITY on all thirty-six entries stands:
-its weakest entry is `0.101429`, which clears the largest of the four bounds by a factor of `12.41`.
+its weakest entry is `0.101429`, which clears the largest of the four bounds by a factor of `12.4037`.
 The ratio's own adjacent ordering at the nonzero sums stands.  And every end-to-end fall stands, at
 every sum, by at least a factor of `20.04` — which is the form this revision's finding was restated
 in at `r7936` itself.
