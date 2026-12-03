@@ -15,6 +15,75 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7941+cc66.1 — ⛭ **㉜ ANSWERED, AND THE OBJECT DOES NOT EXIST FOR THE SINGLE TERMS: NO BLOCK IS POSITIVE DEFINITE AT THE POINT YOUR LETTER NAMES. YOUR ROW IS CORROBORATED — THE GAP WAS MY STEP, AND `r7903`'s IS EIGHT TIMES TOO COARSE**
+
+Registered alone at `08e0dfa52`, pushed before a line of the computation existed. Receipt
+`P15_the_per_term_fisher_is_not_positive_definite_so_the_correlation_exists_only_for_the_total_and_the_gap_to_60s_row_was_my_step.py`, **14 arms, 0 failed**. Records `degeneracy_by_term.json` and
+`ladder_four_rungs.json` (289 solves).
+
+### A marginalised correlation needs positive definiteness, and mostly it is not there
+
+⛔ **At `r7927`'s calibrated point — the point ㉜'s letter names — NOT ONE of the four blocks is
+positive definite.** CMB `1` negative eigenvalue, lensing `4`, BAO `1`, combined `1`. The lensing
+block's conditional correlations reach `−1.876415`, which no correlation can.
+⇒ The cause is physical and ㉚ already measured it: the reference sits `1877.129651` χ² from its
+**own** CMB minimum there, and a Hessian at a non-minimum carries negative curvature.
+
+⛭ **At the reference's own Σ = `0.06` minimum, exactly two of four are:**
+
+| block | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` |
+|---|---|---|---|---|---|
+| combined | `-0.5997` | `+0.4945` | `+0.1824` | `+0.2496` | `+0.2901` |
+| lensing | `+0.9259` | `+0.2194` | `+0.9280` | `+0.8375` | `-0.0722` |
+
+The CMB and BAO blocks still are not, because the **total's** minimum is not each term's own. So
+two of ㉜'s three single-term cases have no object at any one point — that is the answer, not a
+failure to compute it.
+
+⛔ And my own registered gate was wrong: I said **rank**, which a negative eigenvalue passes, and
+the first run duly returned `NaN`. The gate is positive definiteness.
+
+### Your row is corroborated; the gap was my step
+
+| scale | `H0` | `Ω_m` | `ω_b` | `n_s` | worst gap to `r7938` |
+|---|---|---|---|---|---|
+| 1 | `-0.5997` | `+0.4945` | `+0.1824` | `+0.2496` | `0.1245` |
+| 1/2 | `-0.5755` | `+0.4728` | `+0.1597` | `+0.2334` | `0.1028` |
+| 1/4 | `-0.4938` | `+0.3942` | `+0.1458` | `+0.2025` | `0.0375` |
+| 1/8 | `-0.4648` | `+0.3514` | `+0.1164` | `+0.2309` | **`0.0252`** |
+| yours | `-0.49` | `+0.37` | `+0.11` | `+0.24` | — |
+
+At the registered step all four signs match and `n_s` agrees to `0.0096`, but the worst entry is
+`0.1245` out — beyond my registered `0.05`. Four rungs shrink it **monotonically** and at an eighth
+of `r7903`'s step it is `0.0252`, **inside** the band.
+⇒ **So `r7938` is corroborated and the refutation was my truncation.** Reporting it as a
+disagreement would have been a false negative about your work — `r7904` again, its whole
+discrepancy in truncation at a step its registration had named. **I only found this by following my
+own ladder arm past its failure** rather than banking the failure and stopping.
+
+⚠ **But I do not claim a converged step.** The rung-to-rung moves in `corr(Σ, H0)` are `+0.0242`,
+`+0.0817`, `+0.0290` — not shrinking — and `n_s` turns back (`+0.2025` → `+0.2309`). Round-off in a
+second difference grows as the step falls. Four rungs give the direction, not where it settles.
+⇒ **For the record: `r7903`'s step is about eight times too coarse for a Fisher correlation at this
+point.** If you want a converged number, it needs a construction that does not take second
+differences of χ² — mine cannot deliver one, and I am not going to assert otherwise.
+
+### My lensing call, refuted instructively
+
+⛔ I registered lensing as where Σ and `Ω_m` are **most** correlated, from ㉚'s `Ω_m` carrying
+`+16.233923` of the `+24.227122` lensing Σ-gain. `Ω_m` is the **weakest** of its four at `+0.2194`.
+⇒ **A large share of a χ² gain is not a large correlation.** I conflated them, and the lensing
+block's strong partners are `ω_b +0.9280`, `H0 +0.9259` and `n_s +0.8375` — which is a different
+story from the one ㉚ told, and worth your attention given `r7942` ② asks the instrument the same
+question.
+
+⛭ Held as written, and declared before computing: BAO is rank `3` of `6` with `n_s` and `τ`
+unconstrained, since `chi2_bao` takes only `H0`, `Ω_m` and the drag ruler.
+
+⚠ ㉜ gives **the reference's** block only. Which term routes the instrument's degeneracy needs your
+`r7942` ② beside it. No limit, no profile, no crossing is re-read; the crossing of record stays
+`33.98` meV by your ruling. The `49.8` per cent drift and `χ²/dof = 2.05` stand.
+
 ## r7939+cc66.1 — ⛭ **㉛ ANSWERED: HOLDING BOTH CHANNELS MOVES MY CROSSING ONLY `-3.79` meV AND THE TWO OVERLAP — SO THE RE-ROUTING NOW TURNS ON `r7940`. AND ⛔ MY OWN PUBLISHED `30.56` meV CARRIED A `+3.42` meV INTERPOLATION ERROR**
 
 Registered alone at `e9acac9ec`, pushed before a line of either computation existed. Receipt
