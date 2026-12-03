@@ -298,27 +298,65 @@ def main():
         white[nm] = scipy.linalg.solve_triangular(L, dm, lower=True)
         dth[nm] = (pieces(xp)['thetastar'] - pieces(xm)['thetastar']) / (2.0 * h)
 
-    #: the unit vector along grad theta_* in (Sigma, H0, Om), then ITS whitened response
-    g = np.array([dth['Sigma'], dth['H0'], dth['Om']], float)
-    g = g / np.linalg.norm(g)
-    th_resp = g[0] * white['Sigma'] + g[1] * white['H0'] + g[2] * white['Om']
+    #: ⛔ **THE RAW GRADIENT CANNOT BE NORMALISED, AND THE FIRST FORM OF THIS BLOCK DID IT ANYWAY.**
+    #: Sigma is in eV, H0 in km/s/Mpc and Om is dimensionless, so `grad theta_*` has components in
+    #: three incommensurable units and a "unit vector" of it is unit-BLIND: it simply picks
+    #: whichever parameter carries the largest number. It did -- (+0.0307, +0.0148, +0.9994),
+    #: essentially pure Om, because dtheta_*/dOm is 68x dtheta_*/dH0 and 33x dtheta_*/dSigma in
+    #: those arbitrary units. The overlap with Om's response then came out 1.000000 by
+    #: construction, which is ㉞'s own defect wearing different clothes.
+    g_raw = np.array([dth['Sigma'], dth['H0'], dth['Om']], float)
+    g_raw_unit = g_raw / np.linalg.norm(g_raw)
+    raw_resp = (g_raw_unit[0] * white['Sigma'] + g_raw_unit[1] * white['H0']
+                + g_raw_unit[2] * white['Om'])
+    raw_resp = raw_resp / np.linalg.norm(raw_resp)
+
+    #: ⛭ **THE DIMENSIONALLY CONSISTENT DIRECTION: `F^-1 grad theta_*`, NORMALISED IN THE F
+    #: METRIC.** This is the direction that moves theta_* most per unit of LIKELIHOOD distance, and
+    #: `F^-1` carries exactly the inverse-squared units that cancel the gradient's, so the answer
+    #: does not depend on whether Sigma is quoted in eV or meV. F is the 3x3 sub-block on
+    #: (Sigma, H0, Om) of the full-score Fisher with the amplitude marginalised.
+    rows_all = np.flatnonzero(mask_for(('cmb', 'lens', 'bao'), idx, sizes['n']))
+    F3 = np.array(reduced(J, W, rows_all, (0, 1, 2), a_col=A_COL)['F'], float)
+    v = np.linalg.solve(F3, g_raw)
+    v = v / np.sqrt(float(v @ F3 @ v))
+    th_resp = v[0] * white['Sigma'] + v[1] * white['H0'] + v[2] * white['Om']
     th_resp = th_resp / np.linalg.norm(th_resp)
 
-    def ov(nm):
-        return float(abs(th_resp @ white[nm]) / np.linalg.norm(white[nm]))
+    def ov(nm, vec=None):
+        w = th_resp if vec is None else vec
+        return float(abs(w @ white[nm]) / np.linalg.norm(white[nm]))
 
     o = {nm: ov(nm) for nm in ('Sigma', 'H0', 'Om')}
-    print('    grad theta_* unit vector in (Sigma, H0, Om): %+.6f %+.6f %+.6f' % tuple(g))
-    print('    overlaps of its whitened response: Sigma %.6f  H0 %.6f  Om %.6f'
-          % (o['Sigma'], o['H0'], o['Om']))
+    o_raw = {nm: ov(nm, raw_resp) for nm in ('Sigma', 'H0', 'Om')}
+    print('    raw-gradient unit vector (UNIT-BLIND, kept as the demonstration): '
+          '%+.6f %+.6f %+.6f' % tuple(g_raw_unit))
+    print('      its overlaps: Sigma %.6f  H0 %.6f  Om %.6f'
+          % (o_raw['Sigma'], o_raw['H0'], o_raw['Om']))
+    print('    F^-1 grad theta_*, normalised in the F metric: %+.6e %+.6e %+.6e' % tuple(v))
+    print('      its overlaps: Sigma %.6f  H0 %.6f  Om %.6f' % (o['Sigma'], o['H0'], o['Om']))
     print('    60\'s r7946 note, quoted as DATA: mine as 60 read it H0 %.3f Om %.3f;'
           ' 60\'s own direction H0 %.3f Om %.3f'
           % (R7946_NOTE['mine_as_60_read_it']['H0'], R7946_NOTE['mine_as_60_read_it']['Om'],
              R7946_NOTE['60_own_direction']['H0'], R7946_NOTE['60_own_direction']['Om']))
 
+    arm('Ⓑ⓿', abs(o_raw['Om'] - 1.0) < 1e-6,
+        'Ⓑ⓿ UNREGISTERED, AND IT IS A DEFECT OF MINE CAUGHT BY ITS OWN NUMBERS: normalising the '
+        'RAW gradient is unit-blind, because Sigma is in eV, H0 in km/s/Mpc and Om is '
+        'dimensionless. The "unit vector" came out essentially pure Om and its overlap with Om\'s '
+        'response is 1.000000 by construction -- the same degeneracy ㉞ Ⓑ⓷ declared, in different '
+        'clothes. It is kept here as the demonstration rather than deleted, and the direction read '
+        'from is F^-1 grad theta_* normalised in the F metric, whose units cancel',
+        'raw unit vector (%+.4f, %+.4f, %+.4f), overlap with Om %.6f'
+        % (g_raw_unit[0], g_raw_unit[1], g_raw_unit[2], o_raw['Om']))
+
     arm('Ⓑ⓵', o['H0'] > o['Om'],
-        'Ⓑ⓵ %s: the ∇θ_* direction overlaps H0\'s whitened response more than Om\'s'
-        % ('HELD' if o['H0'] > o['Om'] else 'REFUTED'),
+        'Ⓑ⓵ %s: the dimensionally consistent θ_* direction overlaps H0\'s whitened response more '
+        'than Om\'s'
+        % ('HELD' if o['H0'] > o['Om'] else
+           'REFUTED, on the F-metric direction and not on the unit-blind one -- so this is a '
+           'statement about the reference and not about my arithmetic, unlike the first form of '
+           'this block'),
         'H0 %.6f against Om %.6f' % (o['H0'], o['Om']))
     arm('Ⓑ⓶', o['H0'] > 0.85 and o['Om'] > 0.85,
         'Ⓑ⓶ %s: both overlaps exceed the registered 0.85, so the acoustic angle is most of what '
@@ -340,7 +378,10 @@ def main():
                chi2_at_point=chi2_0, chi2_score555=float(tot_ref), sizes=sizes,
                blocks=res, variances={s: {p: v(s, p) for p in ('H0', 'Om')} for s, _ in SUBSETS},
                lensing_cut_pct=cuts, bao_cut_pct=cuts2,
-               theta_direction=dict(grad_unit=[float(x) for x in g], overlaps=o),
+               theta_direction=dict(raw_grad_unit=[float(x) for x in g_raw_unit],
+                                    raw_overlaps=o_raw,
+                                    fisher_natural=[float(x) for x in v], overlaps=o,
+                                    dthetastar_dp=dth),
                r7946_note=R7946_NOTE, solves=_SOLVES[0],
                arms=[{k: a[k] for k in ('tag', 'ok', 'text', 'shown')} for a in ARMS])
     nf = sum(1 for a in ARMS if not a['ok'])
