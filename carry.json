@@ -2730,6 +2730,11 @@
    }
   },
   "tolerance": {
+   "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
    "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47180105374",
     "since": "9c434c9099e63ab8c7aaae5182fe115100984d08",
@@ -2738,6 +2743,36 @@
    "receipts/L259_the_distance_from_the_present/D1_a_check_pinned_to_a_distance_from_the_present_is_pinned_to_the_present.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47188363599",
     "since": "a511eb944677a17ff56de0266e98afd2f3cec743",
+    "unmeasured": true
+   },
+   "receipts/L270_the_table_that_carried_its_next_failure/V1_a_translation_table_validated_only_against_what_it_was_asked_to_render.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
+   "receipts/L275_the_functional_analysis_bake/U1_the_field_bounces_and_the_corpus_asks_its_self_adjointness_question_at_one_boundary_only.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
+   "receipts/L281_the_prior_art_hole/P1_a_bake_that_asks_the_papers_and_not_the_receipts_walks_into_a_settled_question.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
+   "receipts/L282_the_scope_that_five_papers_carry/Q1_the_corpus_has_the_qualifier_as_a_labelled_proposition_and_P13_states_the_claim_without_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
+   "receipts/L283_the_third_source_class/T1_the_papers_cite_the_receipts_decide_and_resources_is_where_the_proofs_live.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
+    "unmeasured": true
+   },
+   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
     "unmeasured": true
    },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
@@ -3058,6 +3093,11 @@
    "receipts/P15_CR_cosmology/P15_an_independent_camb_reference_gives_a_looser_limit_than_60s_harness_on_the_same_data_so_the_gap_is_the_subset_and_not_the_instrument.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47166646385",
     "since": "5baae03540f73c5df63ef312f4341354e0558dfb",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_at_its_own_preferred_H0_the_crossing_arm_predicts_the_acoustic_comb_with_no_fitted_number.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_at_plancks_point_the_control_returns_p1_p2_2_203_against_cambs_2_212_through_one_locator_so_the_agreement_is_0_44_per_cent_and_the_cutoff_moves_nothing.py": {
@@ -3438,6 +3478,11 @@
    "receipts/P15_CR_cosmology/P15_the_null_harness_survives_its_one_assumption_except_for_the_misplaced_part_and_floors_a_phase_at_the_excess_but_not_at_the_spectrum.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47188363599",
     "since": "a511eb944677a17ff56de0266e98afd2f3cec743",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_onset_bracket_family_is_latent_everywhere_and_was_live_in_one_place.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
+    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_rate_and_the_visibility_ruling_is_withdrawn.py": {
