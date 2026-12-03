@@ -76,12 +76,28 @@ def main():
           'value' % ('ab'[('S000', 'NSp').index(tag)], tag), same,
           'absolute %s; relative %s'
           % ({k: a['switches'].get(k) for k in phys}, {k: r['switches'].get(k) for k in phys}))
-        g('Ⓟ⓶%s and the fresh run declares `PRIMNORM = 0` where the banked one declares nothing, '
-          'because that name entered the recorded list only at `r7884`'
+        #: ⛔ ** Ⓟ⓶ AS REGISTERED WAS WRONG ABOUT THIS REVISION'S OWN GENERATOR. **  It expected
+        #:   the fresh run to DECLARE `PRIMNORM = 0`.  It declares nothing: `phiphi_point.py`
+        #:   writes a switch only `if k in os.environ`, and the generator does not export
+        #:   `PRIMNORM` at all -- which is precisely how the default-off path is taken.  ⇒ So
+        #:   NEITHER file declares it, the relative bank's units rest on the generator and on this
+        #:   revision's adjudication rather than on a self-declaration, and that is the statement
+        #:   made here instead.
+        g('Ⓟ⓶%s NEITHER file declares `PRIMNORM`: the banked one because the name entered the '
+          'recorded list only at `r7884`, and the fresh one because the generator does not export '
+          'it, which IS how the default-off path is taken'
           % 'ab'[('S000', 'NSp').index(tag)],
-          r['switches'].get('PRIMNORM') == '0' and 'PRIMNORM' not in a['switches'],
-          'fresh %r, banked %r' % (r['switches'].get('PRIMNORM'),
-                                   a['switches'].get('PRIMNORM')))
+          'PRIMNORM' not in r['switches'] and 'PRIMNORM' not in a['switches'],
+          'fresh %r, banked %r; the fresh run does record `BVEL` and `NUFD`, which the banked one '
+          'predates' % (r['switches'].get('PRIMNORM'), a['switches'].get('PRIMNORM')))
+        g('Ⓟ⓶%s` and the relative bank is ADJUDICATED `relative` in the committed units table, with '
+          'this revision`s own measured ratio as its evidence'
+          % 'ab'[('S000', 'NSp').index(tag)],
+          any(ln.split('\t')[0].strip() == REL_BANK and ln.split('\t')[1].strip() == 'relative'
+              for ln in io.open(os.path.join(BANK, 'PHIPHI_UNITS.tsv'),
+                                encoding='utf-8').read().splitlines()
+              if ln.strip() and not ln.lstrip().startswith('#') and ln.count('\t') >= 4),
+          'the row is present and says relative')
         g('Ⓟ⓷%s and the two agree on the thirty-six multipoles they are evaluated at'
           % 'ab'[('S000', 'NSp').index(tag)],
           list(a['ls']) == list(r['ls']), '%d multipole(s)' % len(a['ls']))
