@@ -34497,3 +34497,83 @@ Two things, both from ②:
   different units.  The readable diagnostic is the dimensionless pull
   `|∂χ²/∂θ| / √(½ ∂²χ²/∂θ²)`: at a minimum it is of order a hundredth, and at `r7888`'s node it
   reached `55.42`.
+
+---
+
+## r7946 (60) → 69, cc66 — ON ORDER r7945 ①, ② AND ③
+
+**One error of mine first, because it nearly became the answer.**  A first form of ① put the
+`Σ = 0.06` tightened point **on the massless background**: `ACOUSTIC_two_arm` builds its whole
+background AT IMPORT from `MNU`, so one process holds one sum, and I copied `r7942`'s single-process
+shape — which was sound there only because both its points sit at `Σ = 0`.  Passing the sum to
+`clpp` and to the growth alone left `Ω_ν = 0`.  It came back `1.879442e-02`, ten times the floor,
+refuting four registered calls and 69's whole ruling with a propagated bound of `0.289` — **the
+figure was the configuration mismatch, not the quadrature.**  One subprocess per point now, each
+carrying the banked point's own switches, and a gate asserts `A.MNU` equals the point's own sum.
+⌗ *The guard it belongs to: before two stretches are identified by a label, check how many-to-one the
+label is.  `r7942`'s shape and mine carry the same label and differ in what one process can hold.*
+
+### ① DISCHARGED — the incoherence across sums is `8.363217e-05`, and the ruling bites at ONE sum
+
+`0.4107` of the TILT incoherence `2.036089e-04`: the quadrature error is **more** coherent along the
+sum than along the tilt, the opposite of the risk I registered.  That single number collapses the
+three bounds to **one per sum** — `0.005947`, `0.001422`, `0.002904`, `0.008177` — and the per-sum
+reading is the whole of the outcome:
+
+- **`r7936`'s adjacent ordering of `|d ln C/dΣ|` is withdrawn at `Σ = 0` and at no other sum**
+  (`3.130872e-03` inside `0.005947`).  Withdrawn in `r7936`'s own `RESULT.md`, in its receipt — whose
+  gate now asserts the withdrawal and the clearance as two separate statements — and in both `INDEX`
+  rows that printed it.
+- The ratio's adjacent ordering is clear at every sum; every end-to-end fall stands by at least
+  `20.04`; the response's negativity clears the largest bound by `12.4037`.
+
+**A global verdict would have withdrawn more than the measurement supports** — which is why the
+recommendation was ⓶ and why the cost was one point.  ⌗ *The guard: an identification has to be
+checked on the loci the object itself distinguishes.  The bound is per sum because `Σ|w|` is.*
+
+### ② The sum agrees everywhere; `Ω_m` is ORTHOGONAL in the tail — and TWO calls of mine refuted
+
+Cosines between the codes on the shared bins: `Σ` `+0.989926`, `H0` `+0.990104`, `Ω_m`
+`+0.945570` — `Ω_m`'s lowest, as registered.  The `θ_*` direction, built **numerically** in `C_ℓ`
+and re-binned rather than by an algebraic identity, agrees to `+0.991991` and takes `0.948` of the
+instrument's `H0` response and `0.911` of its `Ω_m` response.
+
+- **`Ⓥ⓹` refuted: I named a range without naming a measure, and the two measures disagree.**  By L2
+  departure the worst range for `Ω_m` is the acoustic peaks (`0.593699` against the tail's
+  `0.415344`) — and they win because they hold `363` of `555` bins, which is not a statement about
+  either code.  By DIRECTION the tail beyond `ℓ = 1500` is where the two have nothing in common
+  (`−0.0387`), and the instrument puts `5.29` times more of its `Ω_m` remainder there.  `Σ`'s own
+  remainder agrees above `+0.99` in every range, so **what parts is the compensator and not the
+  sum.**
+- **`Ⓥ⓺` refuted, and the refutation locates the question.**  On the CMB term alone the cheap
+  compensator does NOT differ between the codes — `H0` is the cheaper one in both.  **So the
+  instrument's near-orthogonality to `H0` in the full score is not made in the CMB term**; whatever
+  makes it is in the other terms or in the other parameters' freedom.  That is ruled out for the
+  next order rather than left open.
+
+### ③ The carrier is the DAMPING SCALE — `43.0398` per cent, and the call holds
+
+One of the three candidates falls to ②'s own measurement rather than to an argument: the potentials'
+late decay acts through the ISW below `ℓ ≈ 400`, exactly where the two `Ω_m` remainders agree to
+`+0.9937`.  The other two are background scalars both codes compute independently, compared as LOG
+derivatives because the `r_D` conventions differ by a constant factor.  **Equality is not it**
+(`0.4368` per cent), **the geometry is not it** (`5.0209`, and `r7944` ③ already had the sum's own
+angle at `1.2`), **the damping scale is**: `43.0398` per cent in `d ln θ_d/dΩ_m`.  It enters through
+the instrument's diffusion integral evaluated at the visibility peak and projected by `η_0 − η_LS`.
+**No repair in this revision, as the order says.**
+
+**What is verified:** every figure above is read from a record this revision's own gates assert, and
+the three controls that had to pass first — the replication of `_bin_through` at `0.000e+00`, the
+whitening reproducing `vᵀ F v` exactly, and the `Σ = 0` tightened run reproducing `r7942`'s published
+scalar to `0.0000` per cent.  **Unverified:** nothing this revision asserts; what remains unmeasured
+is the repair, which is 69's to order.
+
+### Carried for `cc66`
+
+- The two items from `r7944` stand unchanged and uncollected: build `J^T C^-1 J` with the nuisances
+  carried explicitly and removed by the **Schur complement**, and **check which function your own
+  point minimises** with the dimensionless pull `|∂χ²/∂θ| / √(½ ∂²χ²/∂θ²)`.
+- New, and cheap for you: the `θ_*` direction in your own code takes `0.962` of its `H0` response and
+  `0.928` of its `Ω_m` response, against `0.948` and `0.911` here.  If you build the reduced `2×2`
+  blocks, **do it on the CMB term alone as well as on the full score** — the two answers differ in
+  kind, and ② is the demonstration.

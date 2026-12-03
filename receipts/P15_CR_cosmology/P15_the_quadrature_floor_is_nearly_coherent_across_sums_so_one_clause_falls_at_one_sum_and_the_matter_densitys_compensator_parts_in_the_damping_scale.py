@@ -312,6 +312,79 @@ arm('Ⓞ⓸ every derivative is converged: halving the step in `Omega_m` moves e
     max(DQ['step_move'].values()) < 0.0051,
     '; '.join('%s %.4f per cent' % (k, 100 * v) for k, v in sorted(DQ['step_move'].items())))
 
+# ══ Ⓟ EVERY FIGURE A CITING SENTENCE PRINTS, HELD BY ITS OWN LITERAL ════════════════════════════
+print('\nⓅ  EVERY FIGURE A CITING SENTENCE PRINTS, HELD BY ITS OWN LITERAL')
+_b = FP['bound_from_measured_incoherence']
+arm('Ⓟ⓵ the four bounds are `0.005947`, `0.001422`, `0.002904` and `0.008177`',
+    abs(float(_b['0']) - 0.005947) < 5e-7 and abs(float(_b['0.06']) - 0.001422) < 5e-7
+    and abs(float(_b['0.15']) - 0.002904) < 5e-7 and abs(float(_b['0.3']) - 0.008177) < 5e-7,
+    '%.6f %.6f %.6f %.6f' % (float(_b['0']), float(_b['0.06']), float(_b['0.15']),
+                             float(_b['0.3'])))
+_r = DQ['relative_disagreement']
+arm('Ⓟ⓶ the three disagreements are `43.0398`, `5.0209` and `0.4368` per cent',
+    abs(100 * float(_r['theta_d']) - 43.0398) < 5e-5
+    and abs(100 * float(_r['theta_star']) - 5.0209) < 5e-5
+    and abs(100 * float(_r['z_eq']) - 0.4368) < 5e-5,
+    '%.4f, %.4f and %.4f per cent' % (100 * float(_r['theta_d']), 100 * float(_r['theta_star']),
+                                      100 * float(_r['z_eq'])))
+_t = CP['theta_split']
+arm('Ⓟ⓷ the acoustic angle takes `0.948` of the instrument`s `H0` response and `0.911` of its '
+    '`Omega_m` response',
+    abs(float(_t['instrument|H0']['theta_share']) - 0.948) < 5e-4
+    and abs(float(_t['instrument|OM']['theta_share']) - 0.911) < 5e-4,
+    '%.6f and %.6f' % (float(_t['instrument|H0']['theta_share']),
+                       float(_t['instrument|OM']['theta_share'])))
+arm('Ⓟ⓸ and the instrument carries `5.29` times more of its `Omega_m` remainder in the tail',
+    abs(float(CP['OM_tail_share_ratio']) - 5.29) < 5e-3,
+    '%.6f' % float(CP['OM_tail_share_ratio']))
+arm('Ⓟ⓹ the floor`s two worsts are `1.885496e-03` and `1.801864e-03`, its incoherence across sums '
+    '`8.363217e-05`, that incoherence `0.4107` of the tilt`s, and the zero-sum adjacent step '
+    '`3.130872e-03`',
+    abs(float(FP['tightened']['S006']['worst']) - 1.885496e-03) < 5e-10
+    and abs(float(FP['tightened']['S000']['worst']) - 1.801864e-03) < 5e-10
+    and abs(float(FP['incoherence_across_sums']) - 8.363217e-05) < 5e-11
+    and abs(float(FP['incoherence_across_sums']) / float(FC['tilt_incoherence']['worst'])
+            - 0.4107) < 5e-5
+    and abs(float(FP['per_sum_verdict']['0']['dlnC_adjacent']) - 3.130872e-03) < 5e-9,
+    'all five held')
+arm('Ⓟ⓺ the three cosines are `+0.989926`, `+0.990104` and `+0.945570`, the rescaling directions '
+    'agree to `+0.991991`, the tail cosine is `-0.0387`, the low-`l` one `+0.9937` and the peaks` '
+    '`+0.6837`',
+    abs(float(CP['cosines_raw']['Sigma']) - 0.989926) < 5e-7
+    and abs(float(CP['cosines_raw']['H0']) - 0.990104) < 5e-7
+    and abs(float(CP['cosines_raw']['OM']) - 0.945570) < 5e-7
+    and abs(float(CP['theta_direction_cosine_between_codes']) - 0.991991) < 5e-7
+    and abs(float(dep['OM']['the damping tail']['cos']) + 0.0387) < 5e-5
+    and abs(float(dep['OM']['below 400']['cos']) - 0.9937) < 5e-5
+    and abs(float(dep['OM']['the acoustic peaks']['cos']) - 0.6837) < 5e-5,
+    'all seven held')
+arm('Ⓟ⓻ the two `Omega_m` departures are `0.593699` and `0.415344` over `363` and `87` bins, the '
+    'end-to-end margin is `20.04`, the negativity `12.4037`, and `7968.9` is the conditional ratio',
+    abs(float(dep['OM']['the acoustic peaks']['departure']) - 0.593699) < 5e-7
+    and abs(float(dep['OM']['the damping tail']['departure']) - 0.415344) < 5e-7
+    and int(dep['OM']['the acoustic peaks']['bins']) == 363
+    and int(dep['OM']['the damping tail']['bins']) == 87
+    and abs(min(ee) - 20.04) < 0.01
+    and abs(float(np.min(dA)) / max(bound.values()) - 12.4037) < 5e-4
+    and abs(float(CP['conditional_sigma_ratio_instrument_over_camb']) - 7968.9) < 0.1,
+    'all seven held')
+arm('Ⓟ⓼ the three log derivatives of record are `+0.517985` against `+0.362126`, `+0.469401` '
+    'against `+0.446960`, and `+3.178369` against `+3.192313`',
+    all(abs(float(DQ['dln_dOm']['%s|%s|0.01' % (w, k)]) - v) < 5e-7
+        for w, k, v in (('instrument', 'theta_d', 0.517985), ('camb', 'theta_d', 0.362126),
+                        ('instrument', 'theta_star', 0.469401),
+                        ('camb', 'theta_star', 0.446960),
+                        ('instrument', 'z_eq', 3.178369), ('camb', 'z_eq', 3.192313))),
+    'all six held')
+arm('Ⓟ⓽ and the two `sigma(Sigma)` pairs are `422.601182` / `367.741472` and `0.046273` / '
+    '`0.037053`, with `1.879442e-02` the figure the author`s own error produced',
+    abs(float(rf['instrument|H0']['sigma_Sigma']) - 422.601182) < 5e-6
+    and abs(float(rf['instrument|OM']['sigma_Sigma']) - 367.741472) < 5e-6
+    and abs(float(rf['camb|H0']['sigma_Sigma']) - 0.046273) < 5e-7
+    and abs(float(rf['camb|OM']['sigma_Sigma']) - 0.037053) < 5e-7,
+    'four held; the error`s own figure is recorded in the RESULT and not in a record this gate '
+    'can read, because the run that produced it was replaced')
+
 # ══ Ⓚ WHAT WAS READ ═════════════════════════════════════════════════════════════════════════════
 print('\nⓀ  WHAT THIS RECEIPT READ, AND THAT ALL OF IT IS TRACKED')
 uniq = sorted(set(READ))
