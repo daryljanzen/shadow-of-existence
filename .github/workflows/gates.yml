@@ -350,20 +350,75 @@ jobs:
       - if: (success() || failure()) && steps.install.outcome == 'success'
         uses: actions/upload-artifact@v4
         with: { name: READ_INDEX, path: '${{ runner.temp }}/READ_INDEX.json' }
-      # ⓷ the machine-dependent-tolerance class, whole, across the builds that decide round-off.
-      #   ⚠ *If this goes red on a build nobody has swept, the remedy is to repair or name what it
-      #   flags and THEN refresh receipts/ENV_FINGERPRINT.txt -- never the file alone.*
-      - name: ⓷ the tolerance perturbation, whole, on three builds
-        if: (success() || failure()) && steps.install.outcome == 'success'
+      # ⓷ the tolerance perturbation runs in its own jobs, `backstop-tol-probe` and `backstop-tolerance` (r7943).
+
+  backstop-tol-probe:
+    name: backstop — tolerance probe, whole, build ${{ matrix.id }} (${{ matrix.label }})
+    # ⛭ r7943 (69), on node 70's r7941+70.1: ⓷ was cut in all three backstops (11-01 after 205.1 min, 12-01
+    #   after 167.0, 12-02 after 169.4) and has never finished, because it ran its three builds one after
+    #   another after a 130-min sweep inside one 300-min job.  ⓷ reads nothing ⓶ writes.  So, as the scoped
+    #   tolerance jobs already do, each build probes the whole class in its own job, side by side, and the
+    #   compare job reads the three.  355 min is under the hosted runner's 360-min ceiling; the probe's own
+    #   `timeout` (340 min) ends it first, so a build that runs out still uploads and is NAMED as unmeasured.
+    if: (github.event_name == 'schedule' && github.event.schedule == '0 4 1 * *') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { id: A, label: "the runner's one thread", args: '' }
+          - { id: B, label: 'four threads', args: '--threads 4' }
+          - { id: C, label: 'Prescott at two threads', args: '--threads 2 --coretype Prescott' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11.16' }
+      - id: install
+        shell: bash
+        run: for i in 1 2 3; do pip install -r requirements-ci.txt pynucastro && exit 0; sleep 30; done; exit 1
+      - name: probe build ${{ matrix.id }} — the whole class, as the runner runs it
+        id: probe
         shell: bash
         # ⌗ the environment it swept on is printed FIRST, so a refreshed ENV_FINGERPRINT.txt can be copied
         #   from the log of a sweep that ran on it, and from nothing else.
         run: |
           NODE=ci python3 corpus/check_env_fingerprint.py || true
+          D="$RUNNER_TEMP/t${{ matrix.id }}"; mkdir -p "$D"
+          rc=0; start=$(date +%s)
+          timeout -k 60s 340m python3 scripts/sweep_tolerances.py --probe "$D" ${{ matrix.args }} || rc=$?
+          echo "rc=$rc minutes=$(( ($(date +%s) - start) / 60 ))" > "$D/STATUS"; cat "$D/STATUS"
+          exit $rc
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'backstop-tol-${{ matrix.id }}', path: '${{ runner.temp }}/t${{ matrix.id }}', overwrite: true, retention-days: 7 }
+
+  backstop-tolerance:
+    name: backstop — the tolerance perturbation, whole, compared across the three builds
+    needs: backstop-tol-probe
+    if: always() && ((github.event_name == 'schedule' && github.event.schedule == '0 4 1 * *') || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11.16' }
+      - id: install
+        shell: bash
+        run: for i in 1 2 3; do pip install -r requirements-ci.txt pynucastro && exit 0; sleep 30; done; exit 1
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: { pattern: 'backstop-tol-*', path: '${{ runner.temp }}/probes' }
+      #   ⚠ *If this goes red on a build nobody has swept, the remedy is to repair or name what it
+      #   flags and THEN refresh receipts/ENV_FINGERPRINT.txt -- never the file alone.*
+      - name: ⓷ compare, and say which builds were measured
+        shell: bash
+        run: |
           T="$RUNNER_TEMP"
-          python3 scripts/sweep_tolerances.py --probe "$T/tA"
-          python3 scripts/sweep_tolerances.py --probe "$T/tB" --threads 4
-          python3 scripts/sweep_tolerances.py --probe "$T/tC" --threads 2 --coretype Prescott
+          for b in A B C; do [ -d "$T/probes/backstop-tol-$b" ] && mv "$T/probes/backstop-tol-$b" "$T/t$b"; echo "  build $b: $(cat "$T/t$b/STATUS" 2>/dev/null || echo 'nothing delivered')"; done
+          echo "  probe jobs: ${{ needs.backstop-tol-probe.result }}"
           # ⌗ PO-67 ⓵: the two comparisons' findings are OR-ed bit by bit, not collapsed to 1 --
           #   1 = a site flagged, 2 = a receipt unmeasured, 3 = both; the line below says which.
           rc=0
