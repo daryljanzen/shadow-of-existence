@@ -1,0 +1,127 @@
+{
+ "arms": [
+  {
+   "ok": false,
+   "shown": "dtheta_*/dSigma +0.025741210 per eV, r_drag 145.808514 -> 145.806968",
+   "tag": "\u24b8\u24f5",
+   "text": "\u24b8\u24f5 REFUTED, AND \u24b8\u24f8 SAYS WHY: it is POSITIVE. The two shrinkages do compete, as the registration said, but the sound horizon barely moves at all under this hold, so the ANGULAR DISTANCE decides the sign on its own: dtheta_*/dSigma at fixed (omega_b, omega_c, H0) is NEGATIVE, as registered -- adding omega_nu on top of a held omega_c raises the pre-recombination density, and the sound horizon shrinks faster than the angular distance does"
+  },
+  {
+   "ok": true,
+   "shown": "order hold: r_s share 2.0716 % (dln r_s/dSigma -5.301137e-04, dln D_A/dSigma -2.505891e-02); reference hold: r_s share 82.0201 %",
+   "tag": "\u24b8\u24f8",
+   "text": "\u24b8\u24f8 UNREGISTERED, and it is the content of \u24b8\u24f5's refutation: theta_* = r_s / D_A, so the response splits, and under the ORDER's hold the sound horizon carries almost none of it -- the angular diameter distance carries the rest and sets the sign"
+  },
+  {
+   "ok": true,
+   "shown": "moves 0.092233 % on halving (+0.025741210 -> +0.025764952)",
+   "tag": "\u24b8\u24f6",
+   "text": "\u24b8\u24f6 HELD: halving the Sigma step moves dtheta_*/dSigma by less than the registered 2 per cent, so the response is read off a converged difference and not off truncation"
+  },
+  {
+   "ok": true,
+   "shown": "order hold +0.025741210 vs reference hold +0.015020782 -- 41.6469 % apart in magnitude, signs agree",
+   "tag": "\u24b8\u24f7",
+   "text": "\u24b8\u24f7 HELD: the SAME response under the reference's own hold differs in magnitude by more than the registered 5 per cent, so \u2460 \u24b6\u24f9's warning is quantitative -- the order's hold and the basis this seat's row is in are different objects, and they AGREE in sign"
+  }
+ ],
+ "base": {
+  "om_m": 0.147918548842206,
+  "omch2": 0.12487347017066275,
+  "omnuh2": 0.0006451616715432691,
+  "rdrag": 145.80780222376137,
+  "thetastar": 1.0494282415190803
+ },
+ "holds": {
+  "Om": {
+   "at_minus": {
+    "om_m": 0.147918548842206,
+    "omch2": 0.12498088899673979,
+    "omnuh2": 0.0005377428454662318,
+    "rdrag": 145.78102120386654,
+    "thetastar": 1.049279904941011
+   },
+   "at_minus_half": {
+    "om_m": 0.147918548842206,
+    "omch2": 0.1249271822573739,
+    "omnuh2": 0.0005914495848321219,
+    "rdrag": 145.7944381324497,
+    "thetastar": 1.0493534541686742
+   },
+   "at_plus": {
+    "om_m": 0.147918548842206,
+    "omch2": 0.12476603452977686,
+    "omnuh2": 0.0007525973124291666,
+    "rdrag": 145.83447992646947,
+    "thetastar": 1.0495803205811283
+   },
+   "at_plus_half": {
+    "om_m": 0.147918548842206,
+    "omch2": 0.12481975396799744,
+    "omnuh2": 0.000698877874208581,
+    "rdrag": 145.8211663177329,
+    "thetastar": 1.0495038830078625
+   },
+   "d_full": 0.01502078200585899,
+   "d_half": 0.015042883918825467,
+   "dln_DA_dSigma": 0.004018613548307329,
+   "dln_rs_dSigma": 0.018331914269198866,
+   "dln_theta_dSigma": 0.014313300720891537,
+   "label": "omega_b, Om, H0 held      (the REFERENCE's own hold)",
+   "move_pct": 0.14714222573668762,
+   "om_m_minus": 0.147918548842206,
+   "om_m_plus": 0.147918548842206,
+   "rs_share_pct": 82.02005079647505
+  },
+  "omegac": {
+   "at_minus": {
+    "om_m": 0.14781113001612897,
+    "omch2": 0.12487347017066275,
+    "omnuh2": 0.0005377428454662318,
+    "rdrag": 145.80851417807432,
+    "thetastar": 1.0491725736000002
+   },
+   "at_minus_half": {
+    "om_m": 0.14786483675549486,
+    "omch2": 0.12487347017066275,
+    "omnuh2": 0.0005914495848321219,
+    "rdrag": 145.80818268993383,
+    "thetastar": 1.0492998330857197
+   },
+   "at_plus": {
+    "om_m": 0.1480259844830919,
+    "omch2": 0.12487347017066275,
+    "omnuh2": 0.0007525973124291666,
+    "rdrag": 145.80696828381093,
+    "thetastar": 1.0496873977952024
+   },
+   "at_plus_half": {
+    "om_m": 0.14797226504487132,
+    "omch2": 0.12487347017066275,
+    "omnuh2": 0.000698877874208581,
+    "rdrag": 145.8074162215359,
+    "thetastar": 1.0495574826023808
+   },
+   "d_full": 0.025741209760110628,
+   "d_half": 0.025764951666107372,
+   "dln_DA_dSigma": -0.025058908275115123,
+   "dln_rs_dSigma": -0.0005301136975559947,
+   "dln_theta_dSigma": 0.02452879457755913,
+   "label": "omega_b, omega_c, H0 held  (the ORDER's hold)",
+   "move_pct": 0.09223306215209368,
+   "om_m_minus": 0.14781113001612897,
+   "om_m_plus": 0.1480259844830919,
+   "rs_share_pct": 2.0716450129362194
+  }
+ },
+ "point": {
+  "h0": 68.5455795,
+  "ns": 0.96486947,
+  "om": 0.314821028,
+  "tau": 0.051942119,
+  "wb": 0.022399917
+ },
+ "solves": 9,
+ "step_full": 0.01,
+ "sum": 0.06
+}

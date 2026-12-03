@@ -1,0 +1,159 @@
+{
+ "amplitude": 1.0012114920973518,
+ "arms": [
+  {
+   "ok": true,
+   "shown": "7 of 7 positive, smallest 7.116148e+00, condition 3.891e+07",
+   "tag": "\u24b7\u24f5",
+   "text": "\u24b7\u24f5 HELD: Jt C^-1 J is positive definite where \u325c's chi^2 Hessian was not -- a Gram matrix cannot carry a negative eigenvalue beyond round-off, and none of the seven is even zero, so no parameter is invisible to the stacked data"
+  },
+  {
+   "ok": true,
+   "shown": "agreeing signs 5 of 5: H0= Om= omega_b= n_s= tau=",
+   "tag": "\u24b7\u24f6",
+   "text": "\u24b7\u24f6 HELD: the Gauss-Newton row agrees with r7941's 1/8 rung in ALL FIVE SIGNS, so the textbook geometric-degeneracy sign on H0 survives a construction that takes no second difference"
+  },
+  {
+   "ok": false,
+   "shown": "worst gap 0.2041 on Om; all: H0 0.1955 Om 0.2041 omega_b 0.0944 n_s 0.0545 tau 0.1032",
+   "tag": "\u24b7\u24f7",
+   "text": "\u24b7\u24f7 REFUTED, WHICH THE REGISTRATION NAMED AS THE LIKELY OUTCOME -- Gauss-Newton drops the residual-times-second-derivative term, which vanishes only at a perfect fit, and this fit is chi^2/dof = 2.05, so the ladder's TREND was right and its LEVEL is not what this construction gives: and it agrees in VALUE with the 1/8 rung within the registered 0.05 on all five"
+  },
+  {
+   "ok": true,
+   "shown": "corr(Sigma, H0) moves 0.000844 on halving (-0.6603 -> -0.6612)",
+   "tag": "\u24b7\u24f8",
+   "text": "\u24b7\u24f8 HELD: halving every derivative step moves corr(Sigma, H0) by less than the registered 0.01 -- a FIRST difference converges where \u325c's four-rung ladder of second differences never did (its rung-to-rung moves were +0.0242, +0.0817, +0.0290, not shrinking)"
+  },
+  {
+   "ok": true,
+   "shown": "worst method gap at full step 0.0610; all: H0 0.0606 Om 0.0610 omega_b 0.0284 n_s 0.0358 tau 0.0485",
+   "tag": "\u24b7\u24f9",
+   "text": "\u24b7\u24f9 HELD: the two METHODS are compared at the same point and the same step rather than one being assumed to stand in for the other, and the gap is the size of the term Gauss-Newton drops"
+  },
+  {
+   "ok": true,
+   "shown": "1 distinct mask(s) across 25 solve(s)",
+   "tag": "\u24b7\u24fa",
+   "text": "\u24b7\u24fa UNREGISTERED, and I add it because without it J is not a derivative: the 555-bin mask is IDENTICAL at every perturbed point, so each column differences the same rows of the same data vector"
+  }
+ ],
+ "blocks": {
+  "0.5000": {
+   "condition": 38937101.91645914,
+   "corr": {
+    "A": 0.2520022923336758,
+    "H0": -0.6611840742246857,
+    "Om": 0.5565346961934899,
+    "n_s": 0.2903119120143966,
+    "omega_b": 0.20903934097984417,
+    "tau": 0.33830695773765196
+   },
+   "corr_A_held": {
+    "H0": -0.6582448561455568,
+    "Om": 0.5543369615262784,
+    "n_s": 0.27351482042570513,
+    "omega_b": 0.18584191974023184,
+    "tau": 0.4592058272782718
+   },
+   "eigen_max": 276916043.01123154,
+   "eigen_min": 7.1118811976649985,
+   "n_positive": 7,
+   "pd": true
+  },
+  "1.0000": {
+   "condition": 38909692.98120052,
+   "corr": {
+    "A": 0.25308844128291785,
+    "H0": -0.660340221213566,
+    "Om": 0.5554959690083976,
+    "n_s": 0.28539477249311584,
+    "omega_b": 0.21079707158325964,
+    "tau": 0.33858900142570725
+   },
+   "corr_A_held": {
+    "H0": -0.6573099249185744,
+    "Om": 0.5532062830957126,
+    "n_s": 0.26858597260857603,
+    "omega_b": 0.18744638630841343,
+    "tau": 0.4561854777029489
+   },
+   "eigen_max": 276887145.87103,
+   "eigen_min": 7.116148307950151,
+   "n_positive": 7,
+   "pd": true
+  }
+ },
+ "chi2_score555": 568.0602928051952,
+ "chi2_stacked": 568.0602928051953,
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "r7941_rows": {
+  "0.1250": {
+   "H0": -0.4648,
+   "Om": 0.3514,
+   "n_s": 0.2309,
+   "omega_b": 0.1164,
+   "tau": 0.2354
+  },
+  "1.0000": {
+   "H0": -0.5997,
+   "Om": 0.4945,
+   "n_s": 0.2496,
+   "omega_b": 0.1824,
+   "tau": 0.2901
+  }
+ },
+ "score555_detail": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "amplitude": 1.0012114920973518,
+  "amplitude_fixed": false,
+  "chi2_bao": 12.371744317464485,
+  "chi2_cmb": 545.6101294808362,
+  "chi2_lens": 9.734088287685463,
+  "chi2_tau": 0.344330719209,
+  "mFd": 409534.9296601276,
+  "mFm": 409039.3816817145,
+  "nb": 555,
+  "ns": 0.968718454,
+  "nu_mass_eigenstates": 1,
+  "num_nu_massive": 3,
+  "num_nu_massless": 0.0,
+  "om_m_total": 0.14096705460017453,
+  "ombh2": 0.022526822,
+  "omch2": 0.11779507092863126,
+  "omnuh2": 0.0006451616715432691,
+  "per_block": {
+   "0": 185,
+   "1": 185,
+   "2": 185
+  },
+  "rd_used": 147.5180152014086,
+  "sum": 0.06,
+  "tau": 0.058107579,
+  "total": 568.0602928051952
+ },
+ "sizes": {
+  "n": 578,
+  "n_bao": 13,
+  "n_cmb": 555,
+  "n_lens": 9,
+  "n_tau": 1
+ },
+ "solves": 25,
+ "step": {
+  "H0": 0.2,
+  "Om": 0.002,
+  "Sigma": 0.01,
+  "n_s": 0.004,
+  "omega_b": 0.0001,
+  "tau": 0.002
+ }
+}
