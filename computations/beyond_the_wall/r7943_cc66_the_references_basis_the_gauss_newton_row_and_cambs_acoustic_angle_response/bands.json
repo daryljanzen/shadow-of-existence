@@ -1,0 +1,14 @@
+{
+ "bands": {
+  "basis_tol": 1e-12,
+  "gn_step_band": 0.01,
+  "gn_value_band": 0.05,
+  "hold_gap_pct": 5.0,
+  "omegac_float_tol": 1e-06,
+  "onu_fixed_point_tol": 1e-12,
+  "theta_step_pct": 2.0,
+  "thetastar_float_tol": 1e-09
+ },
+ "registered_at": "cab443d49",
+ "source": "PREDICTION.md"
+}

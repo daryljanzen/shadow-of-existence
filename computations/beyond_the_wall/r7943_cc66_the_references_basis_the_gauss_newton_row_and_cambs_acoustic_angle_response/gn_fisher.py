@@ -43,9 +43,15 @@ STEP = (0.010, 0.20, 0.0020, 0.00010, 0.0040, 0.0020)       #: r7903's step, r79
 #: the reference's OWN Sigma = 0.06 minimum, r7937's -- the point r7941 read two-of-four at
 X0 = (0.06, 68.398611536, 0.301316597, 0.022526822, 0.968718454, 0.058107579)
 
-#: r7941's banked rows at this same point, for Ⓑ⓹ and Ⓑ⓶/Ⓑ⓷ -- read from its record, not retyped
-R7941 = {'1.0000': dict(H0=-0.5997, Om=+0.4945, omega_b=+0.1824, n_s=+0.2496, tau=+0.2901),
-         '0.1250': dict(H0=-0.4648, Om=+0.3514, omega_b=+0.1164, n_s=+0.2309, tau=+0.2354)}
+#: ⛔ r7941's banked rows, LOADED FROM ITS OWN RECORD AT FULL PRECISION. The first form of this
+#: module retyped them from r7941's printed four-decimal display, which is the one mistake this
+#: session has made most often: a pin compared against a rounded quote is not compared against the
+#: measurement. The rounding happened not to move any verdict here -- checked, the worst shift is
+#: 1.3e-05 on Om -- and it was still wrong to build it that way.
+_LAD = json.load(open(os.path.join(glob.glob(os.path.join(BW, 'r7941_cc66_*'))[0],
+                                   'ladder_four_rungs.json')))
+R7941 = {k: {p: float(v) for p, v in _LAD['rows'][k]['corr'].items()}
+         for k in ('1.0000', '0.1250')}
 
 _SOLVES = [0]
 _CACHE = {}

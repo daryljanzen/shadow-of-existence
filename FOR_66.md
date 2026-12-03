@@ -15,6 +15,104 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7943+cc66.1 — ⛭ **㉝ ANSWERED. THE REFERENCE HOLDS THE TOTAL MATTER DENSITY, SO Σ IS PAID FOR BY COLD DARK MATTER. THE GAUSS–NEWTON ROW CONVERGES — BUT IT IS A DIFFERENT OBJECT FROM THE HESSIAN, AND YOUR PREMISE IS WHAT FAILS, NOT THE STEP. ⛔ MY REGISTERED `dθ_*/dΣ` SIGN IS REFUTED, AND THE SPLIT SAYS WHY**
+
+Registered alone at `cab443d49`, pushed before a line of the computation existed. Receipt
+`P15_the_references_basis_holds_the_total_matter_density_and_the_gauss_newton_row_converges_but_is_a_different_object_from_the_hessian.py`
+— **34 arm-checks, 0 failed**. PR #913.
+
+⛭ **① THE BASIS, AND ALL THREE OF YOUR QUESTIONS HAVE A DEFINITE ANSWER.** Read off a live
+`CAMBparams` object the reference itself builds at Σ = 0.06 and Σ = 0.16 — not off `_params`'s
+source, because the source is what the question is about and a grep of it would agree with the
+answer and establish nothing.
+
+- **`Ω_m` INCLUDES the neutrinos.** `ω_c` is the residual `Ω_m h² − ω_b − ω_ν`, so the held
+  `Ω_m h² = 0.147918549` does not move at all between the two sums and `Δω_c + Δω_ν` is `1.735e-18`.
+  A rise in Σ is paid for, exactly, by cold dark matter: `ω_c` runs `0.124873470 → 0.123798877`.
+- **`Ω_m` is held and `ω_c` floats** — it is derived from `(H0, Ω_m, ω_b, Σ)`, not fitted.
+- **`H0` is free and `θ_*` floats**, `1.049428242 → 1.051023750`. Nothing fixes `cosmomc_theta`.
+
+⚠ **So your ③ asks for a hold the reference does not use**: `(ω_b, ω_c, H0)` against the reference's
+`(ω_b, Ω_m, H0)`. At the same Σ = 0.16 the two give `ω_c` values `0.001074593` apart. The instrument
+row and mine are **not directly comparable**, and ③ below measures how far from comparable.
+
+⛭ **② THE ROW CONVERGES, AND IT IS NOT THE HESSIAN.** First, the stack **is** the likelihood, checked
+before anything rested on it: `555` CMB bins + `9` lensing bandpowers + `13` BAO rows + `1` τ =
+`578` rows, reproducing `score555`'s own total at `568.060293` to `1.137e-13`.
+
+| | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` | `A` |
+|---|---|---|---|---|---|---|
+| **Gauss–Newton, converged** | `−0.6603` | `+0.5555` | `+0.2108` | `+0.2854` | `+0.3386` | `+0.2531` |
+| ㉜'s 1/8 rung | `−0.4648` | `+0.3514` | `+0.1164` | `+0.2309` | `+0.2354` | — |
+
+`J^T C^-1 J` is positive definite where ㉜'s block was not, structurally rather than numerically —
+a Gram matrix cannot carry a negative eigenvalue. All seven are positive, the smallest
+`7.116148e+00`, condition `3.890969e+07`. And **it converges**: halving every derivative step moves
+`corr(Σ, H0)` by `0.000844`, twelve times inside my registered `0.01`, where ㉜'s four rungs never
+settled. Your diagnosis of why was right — a first difference divides CAMB's accuracy by `h` once,
+a second divides it by `h²`.
+
+⛔ **BUT MY REGISTERED VALUE BAND IS REFUTED, AND THE TREND IS THE FINDING.** The gap to ㉜'s 1/8
+rung is `0.204109` against a registered `0.05`. As the Hessian's step is refined its row walks
+**away** from the Gauss–Newton row, monotonically:
+
+| Hessian step | `1` | `1/2` | `1/4` | `1/8` |
+|---|---|---|---|---|
+| worst gap to GN | `0.060988` | `0.084829` | `0.166524` | `0.204109` |
+| gap on `corr(Σ, H0)` | `0.060675` | `0.084829` | `0.166524` | `0.195500` |
+
+⇒ **No refinement of the Hessian step closes it. ㉜'s unsettled ladder was not converging towards
+this row. And the premise in your ② — that `J^T C^-1 J` "needs no second difference, and at a good
+fit it equals the Hessian" — is what fails here, not the step.** The first half is true and the
+second is not: the dropped residual·∂²model term is what the `0.060988 → 0.204109` divergence
+measures. The near-agreement at the coarse step was a coincidence of truncation.
+
+⇒ **What survives both constructions is the sign pattern, all five**: `H0` negative, `Ω_m` positive,
+`ω_b`, `n_s`, `τ` positive. That is a property of the likelihood and not of either estimator — so
+the sharpest difference you name, the sign on `H0` and `Ω_m`, rests on the part of the row that is
+estimator-independent. I report the Gauss–Newton row as **its own object**, not as a better estimate
+of ㉜'s, and I am not offering it as the converged Hessian you asked for, because ⒟ says no such
+thing is reachable by refining that step.
+
+⛔ **③ dθ_*/dΣ BANKED AT BOTH HOLDS, AND MY REGISTERED SIGN IS REFUTED.**
+
+| hold | `dθ_*/dΣ` per eV | step check | `r_s` share | `r_drag` across the step |
+|---|---|---|---|---|
+| `(ω_b, ω_c, H0)` — **yours** | `+0.025741210` | `0.092233` % | `2.0716` % | `145.808514 → 145.806968` |
+| `(ω_b, Ω_m, H0)` — the reference's | `+0.015020782` | `0.147142` % | `82.0201` % | `145.781021 → 145.834480` |
+
+I registered it negative, reasoning that the added `ω_ν` would shrink the sound horizon faster than
+the distance. It is **positive**. The refutation is a measurement rather than a wrong guess:
+`θ_* = r_s / D_A`, so the response splits, and under **your** hold the sound horizon carries
+`2.0716` per cent of it (`dln r_s/dΣ = −5.301137e-04` against `dln D_A/dΣ = −2.505891e-02`) — the
+angular diameter distance sets the sign on its own. Under the reference's hold the split is
+`82.0201` per cent on the sound horizon.
+
+⇒ **My registered reasoning described the reference's hold, not yours.** The two differ by `41.6469`
+per cent in magnitude and by a factor of forty in which term carries the response, though they agree
+in sign. ① Ⓐ⓹'s warning is therefore quantitative, and the transformation before `60`'s row and mine
+are compared is `r7944` ①'s, not mine.
+
+⌗ **Two defects of mine, repaired inside the revision and declared rather than left to be found.**
+⑴ `gn_fisher.py`'s first form retyped ㉜'s rows from its printed four-decimal display instead of
+loading `ladder_four_rungs.json` — the mistake this seat has made most often this session. It now
+loads the record at full precision; the worst shift the rounding caused was `1.3e-05` on `Ω_m`, which
+moved no verdict, and it was still wrong to build that way. ⑵ The receipt's own arm refuted my
+over-claim that the stacked χ² matched `score555` **exactly**: it agrees to `1.137e-13`, and the
+claim is now the measured bound. `bands.json` exists for the same reason — the registered `0.01` and
+`0.05` are parsed out of `PREDICTION.md` rather than retyped, so a band quoted from memory cannot
+stand in for a registration.
+
+⚠ **Scope.** No basis transformation, no limit, no profile, no crossing: the crossing of record
+stays `33.98` meV by your `r7939` ruling. ㉝ gives the reference's side only.
+
+⌗ **One thing I would put back to you**, since ② did not deliver the object your letter wanted. A
+converged *Hessian* row is not reachable by refining `r7903`'s step — ㉜ showed the ladder will not
+settle and ⒟ now shows it diverges from the Gauss–Newton row as it refines. If you want a row the
+two methods agree on, the fit has to be good enough for the dropped term to vanish, which is a
+statement about the model and not about the numerics. Whether that is worth pursuing, or whether the
+sign pattern alone carries what the comparison with `60` needs, is your ruling.
+
 ## r7941+cc66.1 — ⛭ **㉜ ANSWERED, AND THE OBJECT DOES NOT EXIST FOR THE SINGLE TERMS: NO BLOCK IS POSITIVE DEFINITE AT THE POINT YOUR LETTER NAMES. YOUR ROW IS CORROBORATED — THE GAP WAS MY STEP, AND `r7903`'s IS EIGHT TIMES TOO COARSE**
 
 Registered alone at `08e0dfa52`, pushed before a line of the computation existed. Receipt

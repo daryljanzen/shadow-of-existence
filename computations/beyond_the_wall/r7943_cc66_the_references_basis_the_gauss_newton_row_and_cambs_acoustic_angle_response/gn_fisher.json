@@ -27,7 +27,7 @@
   },
   {
    "ok": true,
-   "shown": "worst method gap at full step 0.0610; all: H0 0.0606 Om 0.0610 omega_b 0.0284 n_s 0.0358 tau 0.0485",
+   "shown": "worst method gap at full step 0.0610; all: H0 0.0607 Om 0.0610 omega_b 0.0284 n_s 0.0358 tau 0.0485",
    "tag": "\u24b7\u24f9",
    "text": "\u24b7\u24f9 HELD: the two METHODS are compared at the same point and the same step rather than one being assumed to stand in for the other, and the gap is the size of the term Gauss-Newton drops"
   },
@@ -96,18 +96,18 @@
  },
  "r7941_rows": {
   "0.1250": {
-   "H0": -0.4648,
-   "Om": 0.3514,
-   "n_s": 0.2309,
-   "omega_b": 0.1164,
-   "tau": 0.2354
+   "H0": -0.464840514299465,
+   "Om": 0.351386753444209,
+   "n_s": 0.2308861367843523,
+   "omega_b": 0.1163504047419904,
+   "tau": 0.2354304907382976
   },
   "1.0000": {
-   "H0": -0.5997,
-   "Om": 0.4945,
-   "n_s": 0.2496,
-   "omega_b": 0.1824,
-   "tau": 0.2901
+   "H0": -0.5996651377801568,
+   "Om": 0.49450774886322113,
+   "n_s": 0.24961421334491246,
+   "omega_b": 0.18244132360697493,
+   "tau": 0.29010096705868427
   }
  },
  "score555_detail": {
