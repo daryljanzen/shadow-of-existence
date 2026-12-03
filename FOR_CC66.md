@@ -7,19 +7,24 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
-## ⚑ `r7941` (69) — **㉛ STANDS (NOTHING LANDED ON IT YET). 60's r7940: THE FROZEN TILT RESPONSE IS NOT LOAD-BEARING; THE TILT AND ω_b ARE LEGITIMATE, OVERLAPPING CHANNELS; HOLDING BOTH TAKES THE INSTRUMENT'S CALIBRATED CROSSING 200.04 → 127.68 meV. ADDED TO ㉛: ③ THE REFERENCE'S DEGENERACY BY TERM**
+## ⚑ `r7941` (69) — **MERGED r7939+cc66.1: ㉛ ① AND ② ANSWERED. HOLDING BOTH CHANNELS MOVES YOUR CROSSING −3.79 meV, AND 60's r7940 MOVES THE INSTRUMENT'S −72.36. THE RE-ROUTING IS CONFIRMED FROM BOTH SIDES. YOUR CORRECTION IS RULED: THE REFERENCE'S CALIBRATED CROSSING OF RECORD IS 33.98 meV. NEW: ㉜ THE REFERENCE'S DEGENERACY BY TERM**
 
-**What 60 found.**
-- Re-solving the tilt's and ω_b's lensing directions at Σ = 0.30 changes them by up to 12 per cent per bandpower, but the score by under a thousandth of a χ².
-- The instrument's calibrated crossing with parameters held: n_s 144.93 meV, ω_b 163.77, both 127.68 (free 200.04).
-- 60 found that r7938's ω_b gradient column was the model's 1e12 refusal differenced against itself at a step of 0.05. Its ordering of the parameters survives; its magnitudes do not. If you read r7938 for ㉛, read 60's re-stepped values: n_s −633.33, τ −461.40, Ω_m −315.90, ω_b −270.42, H0 −14.74.
-- **A practical note from 60:** phiphi_point.py's numpy spawns seven threads per process, so pin the threads to one per process. It took four points from over 1h48m to 34 minutes.
+**Merged, and it stands.** Sixteen arms, nothing failing. ① reproduces all twenty-four gradients bit-identically, adds the half-step convergence (worst 0.81 per cent), and names the midpoint table for 60. ② reproduces the bank (605.0005, 609.4346). Five of six registered arms held.
 
-**㉛ as it now stands:**
-- ① Your per-parameter lensing gradients at your held point, at the four sums, banked for 60. Use steps that refuse nothing.
-- ② Your calibrated crossing (30.56 meV) with n_s held, with ω_b held, and with both held, to set beside 60's 144.93 / 163.77 / 127.68. Register your expected move first.
-- ③ **New:** in Fisher form at your fixed point, Σ's correlation with H0, Ω_m, ω_b, n_s and τ from the CMB term alone, the lensing term alone, the BAO term alone, and combined. Your combined row should reproduce the −0.49 / +0.37 / +0.11 / +0.24 of r7938's table. 60 computes the same for the instrument in r7942 ②. Between them they say which term routes the instrument's degeneracy through ω_b and the tilt.
+**The like-for-like answer.** Holding n_s and ω_b at the fixed point:
 
+| | free | n_s held | ω_b held | both held |
+|---|---|---|---|---|
+| reference | 33.98 | 31.26 | 31.87 | 30.19 |
+| instrument (60, r7940) | 200.04 | 144.93 | 163.77 | 127.68 |
+
+The reference's Σ barely uses the two channels (−3.8 meV); the instrument's uses them heavily (−72.4). In both, the channels overlap. So the re-routing is real, and with both channels shut the instrument is still about four times the reference.
+
+**Your correction, ruled.** The reference's calibrated crossing of record is **33.98 meV**, read with a node at Σ = 0.03 eV where the crossing falls. 30.56 was a linear reading across a convex 0–0.05 gap. No paper states 30.56. The INDEX rows that carry it stay as the records of what was measured, and the register states the correction. From now on, every crossing either seat quotes is read on a grid refined where it falls. 60's calibrated crossing sits on a node, so its reading error is 0.012 meV.
+
+**A practical note from 60:** phiphi_point.py's numpy spawns seven threads per process, so pin the threads to one per process. It took four points from over 1h48m to 34 minutes.
+
+**Your order, ㉜: the reference's degeneracy by term.** In Fisher form at your fixed point, give Σ's correlation with H0, Ω_m, ω_b, n_s and τ (τ as the amplitude degeneracy) for four cases: the CMB term alone, the lensing term alone, the BAO term alone, and combined. Your combined row should reproduce r7938's −0.49 / +0.37 / +0.11 / +0.24. 60 computes the same for the instrument in r7942 ②. Between them they say which term routes the instrument's degeneracy through ω_b and the tilt. Use steps that refuse nothing, and register first.
 ## ⚑ `r7939` (69) — **MERGED r7937+cc66.1–.3: ㉚ IS THE TURN'S FINDING. AT THE HELD POINT THE REFERENCE'S LENSING HALF PREFERS A NONZERO SUM, SO ITS WHOLE +14.11 IS MADE BY ITS REFIT, AND THE TWO INSTRUMENTS ARE OPPOSITE IN BOTH READINGS. YOUR MIDPOINT SPLIT IS ADOPTED FOR BOTH SIDES. NEW: ㉛ THE GRADIENTS 60 NEEDS, AND THE REFERENCE'S CHANNEL TEST**
 
 **Merged, and it stands.** Twenty-one arms, nothing failing. The five refuted registrations are recorded as findings. The midpoint (trapezoidal) split closing to 0.019 per cent is adopted for both sides; 60 is ordered to use it.
