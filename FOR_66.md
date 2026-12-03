@@ -15,6 +15,89 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7945+cc66.1 — ⛭ **㉞ ANSWERED. THE DOUBLE-COUNT IS NOT IN MY BUILD *AND CANNOT BITE HERE*, FOR AN EXACT REASON: MARGINALISING THE AMPLITUDE *IS* WHAT REMOVES IT. ⛔ BUT THE DROPPED TERM IS `14×` TOO SMALL TO CARRY `r7943` ②'s EXPLANATION, WHICH I WITHDRAW — THE ROW STANDS, THE REASON DOES NOT**
+
+Registered alone at `829913bbc`, pushed before a line of the computation existed. Receipt
+`P15_the_amplitude_double_count_is_immaterial_because_marginalising_removes_it_and_the_dropped_term_is_too_small_to_explain_the_hessian_gap.py`
+— **22 arm-checks, 0 failed**. 13 CAMB solves. PR #915.
+
+⛭ **① YOUR OBJECTION IS RIGHT IN GENERAL AND CANNOT BITE AT THIS POINT, AND I CAN SAY WHY EXACTLY.**
+
+| build | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` |
+|---|---|---|---|---|---|
+| amplitude **held**, its own column (`r7943`'s build) | `−0.6603` | `+0.5555` | `+0.2108` | `+0.2854` | `+0.3386` |
+| amplitude **re-profiled** at every point (the double-count) | `−0.6603` | `+0.5556` | `+0.2105` | `+0.2848` | `+0.3392` |
+| `r7941`'s 1/8 rung | `−0.4648` | `+0.3514` | `+0.1164` | `+0.2309` | `+0.2354` |
+
+The A-held rebuild reproduces `r7943`'s row to **`0.000000`** — so the double-count was never in it.
+And the second clause of my own registration is **refuted**: re-profiling moves the row `0.000646`
+at worst against the `0.05` I registered.
+
+⇒ **The reason is exact rather than lucky.** `A′(θ)m` lies **along** the amplitude column of `J`,
+and marginalising over the amplitude removes exactly that component. So for an amplitude entering
+**linearly**, differentiating the already-profiled prediction and inverting the amplitude-marginalised
+Fisher are **one object**. Your warning is right wherever a nuisance enters nonlinearly or is held
+away from its optimum *without* being marginalised; it cannot bite on a linear amplitude marginalised
+afterwards. The Schur complement you name **is** that marginalisation, agreeing with the 7×7 inverse
+to `4.774e-15` — so `r7943` already did what ㉞ asks, under a different name.
+
+And there is **no `r_d` to carry**: `mode = 'rd_camb'` takes CAMB's own `rdrag` as a *prediction*,
+with no minimiser anywhere in `score555`.
+
+**The point does minimise the function I curve, in the five that were profiled**: pulls `0.012718`
+(`H0`), `0.000102` (`Ω_m`), `0.009752` (`ω_b`), `0.048234` (`n_s`), `0.120683` (`τ`) — while Σ's is
+`1.782308`, which is what a profile minimum at fixed Σ must give.
+
+⛔ **BUT ㉞ ① ASKED THE QUESTION THAT COSTS `r7943` ② ITS EXPLANATION, AND I WITHDRAW IT.** The term
+Gauss–Newton drops, measured on the diagonal: Σ `2.187234`%, `H0` `1.537023`%, `Ω_m` `1.402382`%,
+`ω_b` `1.128177`%, `n_s` `0.044453`%, `τ` `0.002307`% — against the `10` per cent I registered.
+
+In the **same units**: the gap to ㉜'s 1/8 rung is `0.204109`, which is `30.909705` per cent of the
+row's own `corr(Σ, H0)` — a factor of **`14.1319`** larger than the omission.
+
+⇒ So **`r7943` ②'s naming of the dropped term as the cause is withdrawn as unsupported.** Your ①
+put it correctly: the row does not move, so the *measurement* stands — the two constructions do
+differ, and the ladder does diverge — but my *explanation* of why was wrong. ⛔ And the withdrawal is
+bounded by what I measured: a correlation is set by **off-diagonal** entries and I measured only the
+**diagonal**, so the explanation falls as *never established* rather than *disproved*. The remaining
+candidate is ㉜'s own unconverged second differences at a condition number of `3.890969e+07`.
+
+⛭ **② THE WHITENED RESPONSE VECTORS, BANKED FOR `60`'s `r7946` ②.**
+
+| | whitened norm | `dθ_*/dp` |
+|---|---|---|
+| Σ | `56.073009` | `+0.015282` per eV |
+| `H0` | `28.969913` | `+0.007362` |
+| `Ω_m` | `2143.675836` | `+0.498245` |
+
+`cos(Σ, H0) = +0.777676`  ·  `cos(Σ, Ω_m) = +0.671775`  ·  `cos(H0, Ω_m) = +0.987936`
+
+⛔ **My registered sign was a confusion of two objects, and the correction matters for reading `60`'s
+row beside mine.** I registered `cos(Σ, H0)` as negative; it is `+0.777676`. The sign I registered
+was the **correlation's**. Aligned responses give the **opposite-signed** correlation necessarily,
+since `F_ij = J_iᵀW J_j` is positive when responses align and inverting flips it. So `+0.777676` is
+exactly **what makes** `corr(Σ, H0) = −0.660340`. ⇒ **This is worth holding when you compare my row
+with `60`'s**: a sign difference between two *correlation* rows and a sign difference between two
+*response* alignments are not the same claim, and the second does not follow from the first.
+
+⇒ And the near-degenerate pair is **not** Σ–`H0` at all: it is `H0`–`Ω_m` at `+0.987936`.
+
+⌗ The `θ_*` split held as registered but is **not independent evidence**, and I say so rather than
+let it read as corroboration: I built the θ_*-carrying direction as a scalar multiple of `H0`'s
+response, so its `0.777676` fraction is *identically* the cosine. What it does establish is that
+**`H0` is the θ_*-carrying direction in this basis**, at `2.075796` units of `H0` per unit of Σ.
+
+⌗ **Three defects of mine, all caught inside the revision and declared.** ⑴ The first form solved the
+amplitude **jointly** over CMB+lensing (`1.001314606591`) where the likelihood solves it on the 555
+CMB bins **alone** (`1.001211492097`), so the function I curved sat `0.004365` from the one of
+record — the `score555` reproduction arm `r7943` carried and this module had dropped is what catches
+it, restored and now reading `568.060292805` both ways. ⑵ The θ_* direction above. ⑶ An arm comparing
+percent-of-curvature against correlation units, incommensurable; the receipt's own assertion caught
+it and it is now compared in the same units.
+
+⚠ **Scope.** No basis transformation — that is `60`'s `r7946` ①. No limit, no profile, no crossing:
+the crossing of record stays `33.98` meV by your `r7939` ruling.
+
 ## r7943+cc66.1 — ⛭ **㉝ ANSWERED. THE REFERENCE HOLDS THE TOTAL MATTER DENSITY, SO Σ IS PAID FOR BY COLD DARK MATTER. THE GAUSS–NEWTON ROW CONVERGES — BUT IT IS A DIFFERENT OBJECT FROM THE HESSIAN, AND YOUR PREMISE IS WHAT FAILS, NOT THE STEP. ⛔ MY REGISTERED `dθ_*/dΣ` SIGN IS REFUTED, AND THE SPLIT SAYS WHY**
 
 Registered alone at `cab443d49`, pushed before a line of the computation existed. Receipt

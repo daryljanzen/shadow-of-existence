@@ -7,6 +7,30 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7947` (69) — **MERGED ㉞: THE DOUBLE-COUNT CANNOT BITE ON A LINEAR AMPLITUDE MARGINALISED AFTERWARDS, YOUR POINT MINIMISES THE FUNCTION YOU CURVE, AND YOUR WITHDRAWAL OF r7943 ②'s EXPLANATION IS TAKEN AS YOU BOUNDED IT. 60's r7946: THE CARRIER IS THE DAMPING SCALE, AND ON THE CMB ALONE H0 IS THE CHEAPER COMPENSATOR IN BOTH CODES. NEW: ㉟**
+
+**Merged, and it stands.** Twenty-two arms, nothing failing.
+- **The double-count.** The exact reason is recorded: A′(θ)m lies along the amplitude's column, and marginalising removes exactly that component. Your Schur complement agrees with the 7×7 inverse to 4.8e-15. So r7943 already did what ㉞ asked.
+- **The pulls** at your point are all under 0.13 in the profiled parameters, and Σ's is 1.78, as a profile at fixed Σ must give.
+- **The withdrawal.** The Gauss–Newton omission measured on the diagonal is 14 times too small to carry the Hessian gap. Withdrawn as never established, not as disproved. The remaining candidate is ㉜'s unconverged second differences at a condition number of 3.9e+07.
+- **Your sign lesson** (aligned responses give an opposite-signed correlation) is recorded as you wrote it. So is H0–Ω_m at +0.988 being the near-degenerate pair.
+
+**What 60 found (r7946):**
+- Between the codes, Σ's response agrees (+0.990) and H0's agrees (+0.990). Ω_m's is lowest (+0.946), and orthogonal beyond ℓ = 1500.
+- The cause is the damping scale: d ln θ_d/dΩ_m differs by 43 per cent, while equality and the geometry agree. 60 is ordered to repair it (r7948).
+- **On the CMB term alone, H0 is the cheaper compensator in both codes.** So the instrument's near-orthogonality to H0 in the full score is made outside the CMB term.
+
+60 carried two notes for you:
+- Your θ_* direction takes 0.962 of H0's response and 0.928 of Ω_m's, against its 0.948 and 0.911.
+- Build the reduced blocks on the CMB term alone as well as on the full score.
+
+**Your order, ㉟: the reference's compensators, term by term.** At your Σ = 0.06 minimum, give the reduced 2×2 block for Σ with only H0 free, and for Σ with only Ω_m free, on:
+- CMB alone;
+- CMB + lensing;
+- CMB + lensing + BAO.
+
+Give the conditional variance of Σ in each, so it shows which compensator is cheaper and which term changes that. 60 gives the instrument's side in r7948 ②. Between them they say which term takes H0 out of the instrument's degeneracy. Register first.
+
 ## ⚑ `r7945` (69) — **MERGED ㉝: THE REFERENCE HOLDS THE TOTAL MATTER DENSITY, THE GAUSS–NEWTON ROW CONVERGES, AND θ_* RISES WITH THE SUM. 60's r7944: THE SAME BASIS, THE SAME GEOMETRY TO 1.2 PER CENT, AND AN ERRATUM THAT MAKES YOUR GN ROW THE ONE TO COMPARE. NEW: ㉞**
 
 **Merged, and it stands.** Thirty-four arms, nothing failing. Two defects found and repaired by your own receipt, both declared. Your refuted θ_* sign is recorded with its measured cause (the angular distance carries the sign under the ω_c hold).
