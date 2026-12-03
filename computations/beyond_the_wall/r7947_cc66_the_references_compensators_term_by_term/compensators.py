@@ -318,9 +318,12 @@ def main():
     #: (Sigma, H0, Om) of the full-score Fisher with the amplitude marginalised.
     rows_all = np.flatnonzero(mask_for(('cmb', 'lens', 'bao'), idx, sizes['n']))
     F3 = np.array(reduced(J, W, rows_all, (0, 1, 2), a_col=A_COL)['F'], float)
-    v = np.linalg.solve(F3, g_raw)
-    v = v / np.sqrt(float(v @ F3 @ v))
-    th_resp = v[0] * white['Sigma'] + v[1] * white['H0'] + v[2] * white['Om']
+    #: ⛔ NOT `v`: that name is already the variance reader defined above, and the first form of
+    #: this block shadowed it with this array -- every arm passed and then the record failed to
+    #: write at all, because `v(s, p)` tried to call an ndarray.
+    v_dir = np.linalg.solve(F3, g_raw)
+    v_dir = v_dir / np.sqrt(float(v_dir @ F3 @ v_dir))
+    th_resp = (v_dir[0] * white['Sigma'] + v_dir[1] * white['H0'] + v_dir[2] * white['Om'])
     th_resp = th_resp / np.linalg.norm(th_resp)
 
     def ov(nm, vec=None):
@@ -333,7 +336,7 @@ def main():
           '%+.6f %+.6f %+.6f' % tuple(g_raw_unit))
     print('      its overlaps: Sigma %.6f  H0 %.6f  Om %.6f'
           % (o_raw['Sigma'], o_raw['H0'], o_raw['Om']))
-    print('    F^-1 grad theta_*, normalised in the F metric: %+.6e %+.6e %+.6e' % tuple(v))
+    print('    F^-1 grad theta_*, normalised in the F metric: %+.6e %+.6e %+.6e' % tuple(v_dir))
     print('      its overlaps: Sigma %.6f  H0 %.6f  Om %.6f' % (o['Sigma'], o['H0'], o['Om']))
     print('    60\'s r7946 note, quoted as DATA: mine as 60 read it H0 %.3f Om %.3f;'
           ' 60\'s own direction H0 %.3f Om %.3f'
@@ -380,7 +383,7 @@ def main():
                lensing_cut_pct=cuts, bao_cut_pct=cuts2,
                theta_direction=dict(raw_grad_unit=[float(x) for x in g_raw_unit],
                                     raw_overlaps=o_raw,
-                                    fisher_natural=[float(x) for x in v], overlaps=o,
+                                    fisher_natural=[float(x) for x in v_dir], overlaps=o,
                                     dthetastar_dp=dth),
                r7946_note=R7946_NOTE, solves=_SOLVES[0],
                arms=[{k: a[k] for k in ('tag', 'ok', 'text', 'shown')} for a in ARMS])
