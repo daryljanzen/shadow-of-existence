@@ -398,6 +398,31 @@
     "since": "7c6dcf8ed294b8226dbd4e4918378963f438ddfb",
     "unmeasured": true
    },
+   "receipts/L_probability/S11_a_sweep_can_contain_its_own_gates_by_scoping_the_assertion_to_its_own_push_and_the_population_it_would_have_swept_is_mostly_another_seats.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S54_a_ledger_change_scopes_five_receipts_and_none_of_the_forty_four_that_read_the_ledger_because_the_read_index_is_a_list_of_spellings_without_tsv_on_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S55_the_previous_repairs_own_written_safety_argument_was_the_defect_because_a_shrinking_population_is_safe_for_a_restraint_and_fatal_for_the_non_vacuity_read_off_the_same_range.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S56_a_pin_is_only_as_good_as_what_resolves_it_and_one_reference_over_resolved_while_the_other_under_resolved_so_both_wanted_the_fact_committed_beside_the_measurement.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
    "receipts/L_probability/S58_the_repair_was_right_and_the_reason_written_beside_it_was_false_because_a_pin_keyed_by_an_abbreviation_is_keyed_by_a_length_the_environment_picks.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47000544983",
     "since": "df6fefcaca35353a1e87e08cd6a2176d6167bfff",
@@ -418,9 +443,19 @@
     "since": "7c6dcf8ed294b8226dbd4e4918378963f438ddfb",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_baryons_never_clustered_so_the_potential_decayed_and_repairing_it_costs_the_banked_calibration_nothing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_equality_redshift_carries_the_whole_clustering_matter_drop_so_it_separates_ninety_two_times_the_recombination_redshift_and_camb_has_no_background_only_neutrino_switch.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46998447018",
     "since": "7c6dcf8ed294b8226dbd4e4918378963f438ddfb",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_frozen_lensing_direction_is_per_cent_wrong_per_bandpower_and_a_four_thousandth_of_a_chi2_in_the_score_so_the_held_parameter_channel_is_real.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47003260642",
+    "since": "2c1d29983418ccf97e11a9172f2ef75c77bada41",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_halving_at_the_lowest_sum_was_my_own_camb_denominator_in_a_different_neutrino_configuration_and_the_deficit_is_uniform.py": {
@@ -430,7 +465,8 @@
    },
    "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46993287948",
-    "since": "447672b6f7458f348d2d8be363dbb7987b3467b8"
+    "since": "447672b6f7458f348d2d8be363dbb7987b3467b8",
+    "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_potential_decay_term_carries_this_band_and_responds_more_sharply_than_the_monopole_but_it_is_the_early_isw_because_the_solve_ends_at_redshift_fifty_three.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/46998447018",
