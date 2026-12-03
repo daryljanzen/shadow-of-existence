@@ -156,10 +156,16 @@ arm('Ⓑ⓷ `phiphi` calls `quad` with NO absolute or relative tolerance of its 
     '%d `quad` call(s), %d without a tolerance argument' % (len(quad_calls), len(bare)))
 spl = [n for n in ast.walk(pp_tree)
        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == 'CubicSpline']
+#: ⌗ the switch itself is located as an ASSIGNMENT in the parse tree, not as a quoted word: a
+#:   substring test on another module's text is a pin on its spelling, and `r7942` removed two of
+#:   those from its own receipt for exactly that reason.
+prim = [n for n in ast.walk(pp_tree)
+        if isinstance(n, ast.Assign) and len(n.targets) == 1
+        and isinstance(n.targets[0], ast.Name) and n.targets[0].id == 'PRIMNORM']
 arm('Ⓑ⓸ and the factor is applied BEFORE a `CubicSpline`, so the switch is a multiplication in '
     'exact arithmetic and not bit-exact through the path',
-    len(spl) >= 1 and 'PRIMNORM' in pp_src,
-    '%d `CubicSpline` construction(s) in the module' % len(spl))
+    len(spl) >= 1 and len(prim) == 1,
+    '%d `CubicSpline` construction(s), and the switch is assigned once at module level' % len(spl))
 arm('Ⓑ⓹ ⛔ AND THE BANKED ABSOLUTE BANDPOWERS THEMSELVES MOVE when that tolerance is tightened: '
     'the lensing bank the limit reads carries a quadrature floor of about two parts in a thousand',
     min(float(v) for v in TF['banked_against_tightened'].values()) > 1e-4,
