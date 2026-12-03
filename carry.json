@@ -3727,51 +3727,5 @@
     "unmeasured": true
    }
   }
- },
- "main": {
-  "suite": {
-   "receipts/L200_free_data_count/U1_the_count_as_the_corpus_now_states_it.py": {
-    "gates": [
-     "hbar's one possible free parameter is CL"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   },
-   "receipts/L258_the_pin_and_the_thing_that_moves/M1_five_checks_pinned_to_things_that_move_and_one_that_no_control_could_separate.py": {
-    "gates": [
-     "\u24f8"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   },
-   "receipts/L560_pins_into_moving_prose/P1_the_last_five_failures_were_pins_into_prose_that_later_correct_work_moved.py": {
-    "gates": [
-     "\u24f5"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   },
-   "receipts/L_probability/S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py": {
-    "gates": [
-     "\u24b9\u2460"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   },
-   "receipts/L_probability/S55_the_previous_repairs_own_written_safety_argument_was_the_defect_because_a_shrinking_population_is_safe_for_a_restraint_and_fatal_for_the_non_vacuity_read_off_the_same_range.py": {
-    "gates": [
-     "\u24bc\u2460"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   },
-   "receipts/P13_boundary/P13_the_catalogue_needs_the_fields_own_mass_as_a_ninth_entry_and_on_the_nine_no_freedom_the_face_could_close_is_left_to_it_alone.py": {
-    "gates": [
-     "the voiding control does not void; all #"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198126768",
-    "since": "d879ccf2ebc3bf386e079f0438223128ead8fdad"
-   }
-  }
  }
 }
