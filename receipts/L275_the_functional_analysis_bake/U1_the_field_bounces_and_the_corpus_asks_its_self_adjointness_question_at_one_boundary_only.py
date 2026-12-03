@@ -113,7 +113,7 @@ def main():
     p10 = B['P10']
     probes = [
         ('self-adjoint or merely symmetric?', 'deficiency indices'),
-        ('ordering-independent?', 'independently of the ordering'),
+        ('does the ordering leave a free parameter?', 'no free parameter survives at the origin'),
         ('is a family of extensions a family of theories?',
          'not a single world but a family'),
         ('which extension?', 'Friedrichs extension'),
