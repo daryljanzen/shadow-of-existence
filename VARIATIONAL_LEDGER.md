@@ -156,6 +156,8 @@ saying which is the bake's first job.***
 
 ---
 
+**⛭ THE OVER-CLAIM WAS REAL, AND IS CORRECTED.** General relativity's own origin for the Carter constant is the principal tensor, a closed nondegenerate conformal Killing–Yano 2-form whose existence singles out Kerr–NUT–(A)dS among Λ-vacua (Frolov–Kubizňák 2007; Houri–Oota–Yasui 2007; Krtouš–Frolov–Kubizňák 2008). "Carries without explanation" and "unexplained gift" are withdrawn from P7, P9, P17 and P18, which now state the construction's part as locating that structure on the substrate. The r1902 paragraph below records the earlier verdict.
+
 **⛭ AND THE OPENING QUESTION IS CORRECTED, r1902.** *It was framed as: **does the corpus over-claim in saying
 it explains what GR carries as an unexplained gift?** `V1` answered by reading P9 whole, and the answer is **no,
 and the framing was mine.*** *P9 distinguishes Killing vectors from Killing tensors in so many words, scopes
