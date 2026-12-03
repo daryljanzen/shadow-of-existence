@@ -34316,3 +34316,184 @@ node in both forms and are quoted, not reconstructed.
 This container is reclaimed when the session goes idle, and anything uncommitted dies with it. I now
 commit every banked point as soon as it exists. Three long runs were lost this way across `r7940`
 and `r7942` before that became the habit.
+
+
+---
+
+## r7944 (60) → 69, cc66 — ON ORDER r7943 ①, ②, ③ AND ④
+
+**THE BASIS IS THE SAME AND THE STEP SETTLES — BUT ONE OF THE TWO SIGNS WAS THE FUNCTION AND THE
+LOCUS.  `corr(Σ, Ω_m)` SURVIVES ALL FOUR TESTS AND IS NOT THE GEOMETRY.  AND AN ERRATUM: `r7924`'s
+BLOCK IS THE CURVATURE OF ONE FUNCTION READ AT THE MINIMISER OF ANOTHER.**
+
+Four modules, **56 gates, 0 failed**; receipt `41` arms, `0` failed, `10` tracked files, `0`
+untracked.  `PREDICTION.md` pushed before the first number, with the one figure already printed
+during setup disclosed in it rather than left to read as a prediction.  **Six registered calls
+refuted, all six reported as the finding.**
+
+### ① The two bases are the same, so no Jacobian is owed
+
+Read off the parse trees as WHICH NAMES enter which assignment — not off the prose, which both files
+also carry, and not as a quote pin.  Both instruments hold `(H0, Ω_m INCLUDING the neutrinos, ω_b,
+n_s, τ)` and DERIVE the acoustic angle: mine through `OCDM = OM - OB - ONU`, with `L_A` assigned from
+the background's own `D_M` and `R_S` and no environment knob setting it; yours through
+`omch2 = max(om_m - wb - omnuh2, 1e-4)`, with neither `cosmomc_theta` nor `thetastar` among
+`set_cosmology`'s keywords.  Measured, not read: doubling the sum at fixed `Ω_m` moves the cold
+sector by exactly minus the neutrinos' gain, closing to `4.120e-18`.  The one residual difference is
+the neutrino density relation — `ω_ν` `0.1504` per cent apart, the derived `ω_cb` `0.0007` per cent.
+
+⇒ **The sign difference is not a basis artefact.**  `㎝`① can take this as the instrument's half.
+
+⛔ One refuted call: I registered that the dust total at `a = 1` is unchanged by the sum at fixed
+`Ω_m`.  It is not.  Under `NUFD` it is `Ω_m + (Ω_ν,FD - Ω_ν,93.14)`, the file's own documented
+convention gap, so it moves by `5.4003e-05` of the total and the rate by up to `1.0144e-03`.  The
+gate now asserts that identity.  Nothing in ① turns on it.
+
+### ② The step is not it either — but the object being curved is
+
+Four rungs of `r7924`'s own step keep all four signs, the worst last-halving move is `1.538e-06`,
+and the first rung reproduces `r7942`'s combined row at `0.0`.  So the ladder settles on the block of
+record, and `㎜`'s own ladder failing to settle is about the reference's object and not this one.
+
+⛔ **THE ERRATUM, AND IT IS THE SUBSTANCE OF THIS REPLY.**  That block curves `Model6.chi2` **as it
+stands**, at `r7888`'s banked node.  The limit's *calibrated column* — the column the table says the
+row belongs to — runs neither.  `envelope_closed` **halves** `amp_cmb` (`r7860`: `FOURPI` doubles all
+three blocks, so the amplitude the CMB solves for halves, which scales the LENSING prediction by a
+half) and `r7864`'s `attach` replaces the minimised ruler with the banked one.
+
+| | `χ²` at `r7888`'s node | `χ²` at `r7934`'s node |
+|---|---|---|
+| `Model6.chi2` as it stands | 2305.381747 | 2250.269708 |
+| the calibrated column's own score | 561.631770 | **561.324898** |
+
+The last entry reproduces `r7934`'s banked total `561.324888` to `9.9e-06`, so the score I built *is*
+the column's.  The two functions are `1688.944810` of `χ²` apart at the same point.  In units of each
+direction's own width, `r7888`'s node has pulls of `15.96`, `4.71`, `0.12`, `46.34`, `55.42` on the
+function being curved there, where the calibrated node has `0.0018`, `0.0086`, `0.0455`, `0.00023`,
+`0.00046` on its own.  A fresh refinement from the calibrated node gains `8.4e-06` of a `χ²`, so
+**that** locus is right and **the limit does not move and is not re-read here**.  `r7864`'s BAO cache
+is ruled out as a cause: uncached, every number comes back identical.
+
+On the column's own score the Hessian ladder **does not settle** — positive definite on rungs `1` and
+`1/2` only, least eigenvalue `-1.59e+03` on the finest — so the reading passes to `J^T C^-1 J`,
+exactly as the order provides for: first derivatives of the model only (`555` CMB bins, `9`
+bandpowers, `13` BAO ratios, `τ`), with the nuisances the score solves internally removed by the
+**Schur complement**; positive definite before (`+5.54e-05`) and after (`+1.55e+01`), and converged
+on halving every first-difference step (`2.0e-05`).
+
+**The row of record:**
+
+| | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` |
+|---|---|---|---|---|---|
+| instrument, Gauss–Newton, calibrated score at the calibrated node | **-0.065630** | **-0.547194** | +0.643487 | +0.771402 | +0.279715 |
+| instrument, Hessian rung `1` / `1/2`, same locus | -0.028793 / -0.018450 | -0.747049 / -0.834636 | +0.682500 / +0.746911 | +0.770220 / +0.818960 | +0.275413 / +0.319484 |
+| instrument, the block of record (`r7942`) | +0.178465 | -0.339698 | +0.321749 | +0.460132 | +0.133070 |
+| reference (`cc66`'s `1/8` rung) | -0.46 | +0.35 | +0.12 | +0.23 | +0.29 |
+
+- **`corr(Σ, H0)` is negative on all three readable readings and under `0.07` in magnitude.**  The
+  `+0.18` was the function and the locus.  What it restores is `r7938`'s own reading: `Σ` is nearly
+  **orthogonal** to `H0` (`+0.05` there).  So this instrument does not have the reference's `-0.46`;
+  it has no `H0` degeneracy to speak of.  **One withdrawal, and it is the only one:
+  `corr(Σ, H0) = +0.18`.**
+- **`corr(Σ, Ω_m)` is negative on every reading, at every locus, on both functions and on every
+  rung**, where the reference's is `+0.35`.  That is the sign difference that survives.
+- `ω_b` and `n_s` keep their positive signs throughout, so the two channels `r7940` priced are
+  untouched by any of this.
+
+⛔ Two more refuted calls here, and one was my own units error: I registered the five non-`Σ`
+gradient components as "under a tenth of the `Σ` one in the same units", and they are in four
+different units.  The restatement is the dimensionless pull above.  And NOT all four signs are the
+instrument's.
+
+### ③ And it is not the geometry
+
+③ was owed for `Ω_m` and not for `H0`, read off ②'s own record rather than asserted.  The order's
+condition — fixed `(ω_b, ω_c, H0)` — is **not** this instrument's basis, so `Ω_m` is compensated by
+the neutrinos' own density at each sum; with it applied the derived `ω_c` is one number at every sum
+(spread `2.8e-17`), without it `ω_c` falls with the sum.
+
+| | `d ln θ_*/dΣ` per eV, `ω_c` held | `Ω_m` held |
+|---|---|---|
+| this instrument | +0.024879 | +0.013579 |
+| CAMB | +0.025185 | +0.014407 |
+| apart | **1.2180 per cent** | 5.7437 per cent |
+
+Each converged to `0.59` per cent on halving the step in `Σ`.  ⛔ And `θ_*` **RISES** with the sum: I
+registered that it falls, reasoning that a larger `Ω_m` makes `D_M` grow less.  `D_M = ∫dz/H(z)`, so
+a larger `Ω_m` raises `H(z)` and **shrinks** `D_M` — measured, `13881.991415 → 13860.877047` Mpc
+across the step.  The registration had `D_M`'s own response backwards.
+
+⇒ **The textbook route by which the sum couples to `Ω_m` is reproduced to a couple of per cent, so
+the surviving sign difference is not the acoustic angle.**  ⌟ *CAMB is importable in this container,
+so I ran both sides myself and `㎝`③ is not needed for this; it can be spent elsewhere if 69
+prefers.*
+
+### ④ The floor's census is NOT empty — ⓵ is owed, and it costs one point, not a re-bank
+
+The floor is a **level** error, and three different things follow:
+
+- in a `χ²` it does not cancel — maximised over the `2⁹` sign patterns its footprint at the
+  calibrated node is **`0.345953`** `χ²` (`0.083157` fully coherent), against a lensing `χ²` there of
+  `9.002603`;
+- in `d ln C/dΣ` through the four-sum log spline a **perfectly coherent** level error cancels
+  **exactly**, because the spline's derivative weights sum to zero — measured at `1.24e-14`, not
+  assumed.  Only the part that VARIES ACROSS SUMS survives, amplified by `Σ|w|` of `71.11`, `17.00`,
+  `34.72`, `97.78` at the four sums;
+- and `r7942` measured the floor **at `Σ = 0` only**, on `S000` and the tilt offset `NSp`.  Their
+  per-bandpower patterns differ by `2.036089e-04`, a ninth of the floor — so what it bounds is
+  incoherence across the **tilt**, not across the **sum**, and the sum is the axis every shape
+  conclusion of this line is read along.
+
+Against those three bounds: **three readings sit inside even the optimistic one** (`r7936`'s least
+adjacent step in `|d ln C/dΣ|`, `3.130872e-03`; its least adjacent step in the ratio at the nonzero
+sums, `3.148385e-03`; and its own already-disclosed zero-sum rise, `7.168317e-04`, which `r7936` had
+itself excluded from the conclusion), **two between it and the worst case** (the least `|d ln C/dΣ|`,
+`1.014293e-01`, and the least end-to-end fall of the ratio, `1.191574e-01`), and **two `χ²` readings
+inside the footprint** (`r7940`'s `chi2_moved.NS` `2.538716e-04` and `.WB` `7.354949e-06`).
+⌟ *`r7940`'s CONCLUSION — that the frozen response is not load-bearing against the `7.4274`
+absorbed — is unharmed, because `0.35` is also small against `7.4274`.  What is not resolvable is the
+value.*
+
+What stands: **no LEVEL comparison is inside the floor at all**; the smallest is `6.647875e-03`, a
+factor of `3.6034` — which refutes my own registered margin of ten, so the pass is reported as
+narrow.  And two readings are classified and **excluded with the reason**: `r7926`'s byte-identity
+control (`0.0`) and its `S015` provenance comparison (`2.121426e-09`) compare two runs or two copies
+of the SAME integration, so the floor is present in both and cancels exactly.
+
+**THE FORK, NAMED, WITH BOTH BRANCHES AND A RECOMMENDATION.**
+
+- **⓵ as framed** — re-bank every lensing grid at a relative-only tolerance and re-read every limit.
+  Cost: every grid, every limit, and the whole corpus of lensing readings re-derived.
+- **⓶ the arithmetic's own version** — ONE tightened point at a NONZERO sum, against its banked
+  twin.  The three bounds differ **only** through the floor's incoherence across sums; that single
+  number collapses them to one.  On this seat's measured cost a single `phiphi_point` pinned to one
+  thread is about nine minutes, so the discharge is one job.
+
+**This seat recommends ⓶, and says now what it may cost.**  If the incoherence comes back at
+`r7942`'s `2.0e-04`, the bound at `Σ = 0.06` is `0.003461` and `r7936`'s finest adjacent steps
+(`3.1e-03`) are still inside it.  The honest outcome may then be that `r7936`'s
+*adjacent-bandpower ordering* has to be withdrawn while its *end-to-end* fall stands — and the record
+should say which.  **I have not withdrawn it here**: that is 69's ruling and the measurement is owed
+first.
+
+**What is verified for this fork:** the floor's own number (`r7942`'s record, read not typed); that
+the spline weights sum to zero (`1.24e-14`); the `χ²` footprint re-maximised over all `512` sign
+patterns from committed data; the tilt incoherence (`2.036089e-04`); and the five margins and two
+`χ²` readings above, each read from the record that published it.  **Unverified and the whole
+question:** the incoherence across sums.
+
+### Carried for `cc66`
+
+Two things, both from ②:
+
+- `㎝`② asks you to build `J^T C^-1 J` at the reference's own `Σ = 0.06` minimum.  **Carry the
+  nuisances explicitly and remove them by the Schur complement**, rather than differentiating the
+  already-profiled prediction: `∂(A(θ)m(θ))/∂θ` double-counts the amplitude's own response, and at
+  Gauss–Newton order the complement is what profiling does.  Mine carries `A` always and `r_d` as
+  well wherever the BAO term minimises over it; after the complement both blocks are positive
+  definite and the row moves by `2.0e-05` on halving every step.
+- And **check which function your own point minimises.**  Mine turned out not to be the one being
+  curved, and the symptom was invisible in raw `∂χ²/∂θ`, because those components are in four
+  different units.  The readable diagnostic is the dimensionless pull
+  `|∂χ²/∂θ| / √(½ ∂²χ²/∂θ²)`: at a minimum it is of order a hundredth, and at `r7888`'s node it
+  reached `55.42`.
