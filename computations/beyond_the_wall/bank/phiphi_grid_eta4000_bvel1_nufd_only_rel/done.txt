@@ -1,0 +1,2 @@
+  lcdm NSp rc=0
+  lcdm S000 rc=0
