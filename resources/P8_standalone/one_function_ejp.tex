@@ -1,0 +1,239 @@
+\documentclass{iopjournal}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+
+\theoremstyle{remark}
+\newtheorem{problem}{Problem}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Tud}[2]{T^{#1}{}_{#2}}
+
+\begin{document}
+\fancyhead[R]{D Janzen\ }
+
+\articletype{Paper}
+
+\title{Vacuum, matter and cosmology from one function: the Schwarzschild--de~Sitter field in the gauge $g_{tt}g_{rr}=-1$}
+
+\author{Daryl Janzen}
+
+\affil{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\email{daryl.janzen@usask.ca}
+
+\keywords{Schwarzschild--de~Sitter, Misner--Sharp mass, Tolman--Oppenheimer--Volkoff, Friedmann equation, de~Sitter slicings, general relativity education}
+
+\begin{abstract}
+A first course in general relativity usually meets the Schwarzschild exterior, the interior of a star and the expanding universe as three separate solutions, each with its own ansatz. We show that all three can be read off a single function $f(r)$ in the static line element $\dd s^{2}=-f\,\dd t^{2}+\dd r^{2}/f+r^{2}\dd\Omega^{2}$ with a cosmological constant. In this gauge the vacuum field equation is a first-order linear equation whose one constant of integration is the mass; promoting that constant to a function $m(r)$ gives the energy density as $m'/4\pi r^{2}$; freeing the lapse from $f$ gives the radial pressure as the logarithmic rate at which the two part; and the radial geodesics of the vacuum member, labelled by their conserved energy $E$, are the closed, flat and open dust cosmologies with spatial curvature $k=1-E^{2}$, the marginal member $E=1$ tracing the flat $\Lambda$CDM scale factor $a\propto\sinh^{2/3}(3H_{\Lambda}t/2)$. Along the way the zero-gravity radius $(GM/H_{\Lambda}^{2})^{1/3}$ appears three times, as the maximum of $f$, as the turnaround limit of bound structures and as the epoch at which the expansion begins to accelerate; and the three cosmologies reappear as the closed, flat and open sections of the de~Sitter hyperboloid. Every step is a short calculation suitable for a senior undergraduate or first graduate course, and problems are included.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Students who meet general relativity through the standard texts~\cite{Schutz2009,Hartle2003} learn the Schwarzschild solution by imposing staticity and spherical symmetry on the vacuum equations, learn the interior of a star by adding a perfect fluid and deriving the Tolman--Oppenheimer--Volkoff equation~\cite{Tolman1939,OppenheimerVolkoff1939}, and learn cosmology by imposing homogeneity and isotropy and deriving the Friedmann equation. The three are usually presented as separate problems, and the connections among them---that the mass of a star is the integral of a density read off one metric function, that a dust ball collapses along a Friedmann scale factor~\cite{Oppenheimer1939}, that the edge of a vacuole in an expanding universe moves on a Schwarzschild geodesic~\cite{EinsteinStraus1945}---arrive as separate surprises, if at all.
+
+This paper collects those connections around a single object. With a cosmological constant $\Lambda$ and in units $G=c=1$, consider the static, spherically symmetric line element
+\begin{equation}\label{eq:gauge}
+\dd s^{2}=-f(r)\,\dd t^{2}+\frac{\dd r^{2}}{f(r)}+r^{2}\,\dd\Omega^{2},\qquad g_{tt}\,g_{rr}=-1 ,
+\end{equation}
+in which one function fills both the temporal and the radial slot. Jacobson has shown exactly when a static spherically symmetric field can be put in this form: when the radial null--null component of its stress-energy vanishes~\cite{Jacobson2007}. We use the form not as a restriction but as a starting point, and ask what $f$ carries. The answer, assembled in sections~\ref{sec:vacuum}--\ref{sec:slicings}, is that it carries everything a first course needs:
+\begin{itemize}
+\item the vacuum (section~\ref{sec:vacuum}), as a first-order \emph{linear} equation for $f$ whose single constant of integration is the mass;
+\item the energy density (section~\ref{sec:density}), as the radial rate at which a promoted mass function $m(r)$ grows---the Misner--Sharp mass~\cite{MisnerSharp1964};
+\item the radial pressure (section~\ref{sec:pressure}), once the lapse is allowed to differ from $f$, as the rate at which the two part;
+\item the expanding universe (section~\ref{sec:cosmology}), as the family of radial geodesics of the vacuum member, labelled by their energy $E$, with spatial curvature $k=1-E^{2}$;
+\item and the geometry behind that family (section~\ref{sec:slicings}), as the closed, flat and open sections of the de~Sitter hyperboloid.
+\end{itemize}
+None of the results is new, and each is credited where it appears. What the arrangement offers is economy: one line element, one geodesic equation and one embedding carry the exterior, the interior and the cosmology, and the student sees them as faces of one calculation. Section~\ref{sec:zerog} adds a small result that the arrangement makes easy to see---that one radius, the zero-gravity radius of the Schwarzschild--de~Sitter field~\cite{StuchlikHledik1999,Chernin2001,PavlidouTomaras2014}, is at once the maximum of $f$, the largest radius at which a bound structure can turn around, and the epoch at which a flat $\Lambda$CDM universe stops decelerating. Problems are collected in section~\ref{sec:problems}.
+
+We write $\alpha^{2}=3/\Lambda$, so that $\alpha$ is the de~Sitter radius and $H_{\Lambda}=1/\alpha$ the asymptotic Hubble rate; signature $(-,+,+,+)$; field equations $G^{\mu}{}_{\nu}+\Lambda\delta^{\mu}{}_{\nu}=8\pi\Tud{\mu}{\nu}$; and for a static fluid $\Tud{t}{t}=-\rho$, $\Tud{r}{r}=p_{r}$, $\Tud{\theta}{\theta}=\Tud{\phi}{\phi}=p_{t}$.
+
+\section{The vacuum as a linear equation}\label{sec:vacuum}
+
+The Einstein tensor of~\eqref{eq:gauge} is short enough to compute by hand (problem~\ref{pr:einstein}). The field equations give
+\begin{align}
+8\pi\,\Tud{t}{t}=8\pi\,\Tud{r}{r}&=\frac{r f'+f-1}{r^{2}}+\Lambda,\label{eq:Ttt}\\
+8\pi\,\Tud{\theta}{\theta}=8\pi\,\Tud{\phi}{\phi}&=\frac{f''}{2}+\frac{f'}{r}+\Lambda,\label{eq:Tthth}
+\end{align}
+and every off-diagonal component vanishes. Two features are visible at once. First, $\Tud{t}{t}=\Tud{r}{r}$ for every $f$: the form~\eqref{eq:gauge} carries only matter with $p_{r}=-\rho$, which is Jacobson's condition read the other way round~\cite{Jacobson2007}. Second, the angular component is not independent: the $r$-component of $\nabla_{\mu}T^{\mu}{}_{\nu}=0$ fixes it from the radial pair.
+
+Setting $T_{\mu\nu}=0$ therefore leaves one equation,
+\begin{equation}\label{eq:vacode}
+r f'+f=1-\Lambda r^{2}\qquad\Longleftrightarrow\qquad \frac{\dd}{\dd r}\bigl(rf\bigr)=1-\Lambda r^{2},
+\end{equation}
+which is first order and \emph{linear} in $f$. It integrates in one line:
+\begin{equation}\label{eq:sds}
+rf=r-\frac{\Lambda}{3}r^{3}-2M,\qquad f(r)=1-\frac{2M}{r}-\frac{r^{2}}{\alpha^{2}} .
+\end{equation}
+This is the Schwarzschild--de~Sitter (Kottler) solution~\cite{Kottler1918}, and the mass enters as nothing more than the constant of integration. Direct substitution confirms that~\eqref{eq:Tthth} vanishes on~\eqref{eq:sds} as well. That~\eqref{eq:sds} exhausts the spherically symmetric vacua with a cosmological constant, without assuming staticity, is the Jebsen--Birkhoff theorem~\cite{Jebsen1921,Birkhoff1923}; what the gauge~\eqref{eq:gauge} adds is that the static vacuum condition is a linear first-order equation, so the student meets the mass as an integration constant rather than as a parameter chosen to match the Newtonian limit.
+
+The familiar special cases are the members of~\eqref{eq:sds}: $M=0$ is de~Sitter space in static coordinates, $\Lambda=0$ is Schwarzschild, and the member with $9\Lambda M^{2}=1$, at which the black-hole and cosmological horizons merge, is the Nariai limit~\cite{Nariai1951}. The horizons are the positive roots of the cubic $r^{3}-\alpha^{2}r+2M\alpha^{2}=0$, which has two of them for $0<27M^{2}<\alpha^{2}$.
+
+\section{Density as the growth of the mass}\label{sec:density}
+
+A non-vacuum $f$ can always be written by promoting the integration constant of~\eqref{eq:sds} to a function,
+\begin{equation}\label{eq:massfn}
+f(r)=1-\frac{2m(r)}{r}-\frac{r^{2}}{\alpha^{2}} .
+\end{equation}
+Substituting into~\eqref{eq:Ttt} gives $rf'+f-1=-2m'-\Lambda r^{2}$, and so
+\begin{equation}\label{eq:rho}
+\rho(r)=\frac{m'(r)}{4\pi r^{2}},\qquad m(r)=M_{0}+\int^{r}4\pi\bar r^{2}\rho(\bar r)\,\dd\bar r .
+\end{equation}
+The energy density is the radial rate at which the mass function grows. This is the first of the Tolman--Oppenheimer--Volkoff pair~\cite{Tolman1939,OppenheimerVolkoff1939}, and $m(r)$ is the Misner--Sharp mass~\cite{MisnerSharp1964}; in the present form it says that the vacuum is the case $m'=0$, and any departure of $f$ from the $1/r$ profile of~\eqref{eq:sds} is matter, in exactly the amount of the departure.
+
+A check that exercises the angular equation as well: the Reissner--Nordstr\"om--de~Sitter profile $f=1-2M/r+q^{2}/r^{2}-r^{2}/\alpha^{2}$ is~\eqref{eq:massfn} with $m(r)=M-q^{2}/2r$, so $m'=q^{2}/2r^{2}$ and~\eqref{eq:rho} returns $\rho=q^{2}/8\pi r^{4}$, while~\eqref{eq:Tthth} returns $p_{t}=+q^{2}/8\pi r^{4}$: the energy density and tangential pressure of a radial electric field, whose radial stress is the tension $p_{r}=-\rho$ that the form~\eqref{eq:gauge} carries. Problem~\ref{pr:star} runs the same machinery on a star of uniform density.
+
+For a leaf that is not spherically symmetric the same statement is the Hamiltonian constraint, $16\pi\rho={}^{3}\!R+K^{2}-K_{ij}K^{ij}-2\Lambda$, of which~\eqref{eq:rho} is the static spherical case (problem~\ref{pr:hamiltonian}).
+
+\section{Pressure as the parting of lapse and profile}\label{sec:pressure}
+
+Because~\eqref{eq:gauge} forces $p_{r}=-\rho$, an ordinary fluid needs the temporal slot freed from the radial one. Write
+\begin{equation}\label{eq:twofn}
+\dd s^{2}=-A(r)\,\dd t^{2}+\frac{\dd r^{2}}{f(r)}+r^{2}\,\dd\Omega^{2},
+\end{equation}
+with $f$ still of the form~\eqref{eq:massfn}. The two relevant components of the Einstein tensor, with $\Lambda$ carried inside $f$, are
+\begin{equation}
+G^{t}{}_{t}=\frac{r f'+f-1}{r^{2}},\qquad
+G^{r}{}_{r}=\frac{r f\,A'/A+f-1}{r^{2}} .
+\end{equation}
+The first does not involve $A$: the energy density is fixed by the spatial profile alone, and~\eqref{eq:rho} holds unchanged. The difference of the two is
+\begin{equation}\label{eq:prho}
+8\pi\,(p_{r}+\rho)=\frac{f}{r}\,\frac{\dd}{\dd r}\ln\frac{A}{f} .
+\end{equation}
+So the radial pressure, measured from the value $-\rho$ that the single-function form forces, is carried entirely by the logarithmic rate at which the lapse parts from the profile: $A=f$ gives $p_{r}=-\rho$, and any other $A$ gives a general radial pressure. Combined with the conservation equation, \eqref{eq:prho} is the second Tolman--Oppenheimer--Volkoff equation (problem~\ref{pr:tov}).
+
+The split is worth stating to students in words. The spatial geometry of a static slice---the function $f$---fixes how much matter there is. How the slices are stacked in time---the lapse $A$---fixes how hard that matter pushes radially. The two data are independent, and the single-function form~\eqref{eq:gauge} is the special case in which they coincide.
+
+\section{The radial geodesics are the dust cosmologies}\label{sec:cosmology}
+
+Return to the vacuum member~\eqref{eq:sds} and follow its radial timelike geodesics. Because $\partial_{t}$ is a Killing vector, $E=f\,\dd t/\dd\tau$ is conserved, and the normalisation $g_{\mu\nu}\dot x^{\mu}\dot x^{\nu}=-1$ gives
+\begin{equation}\label{eq:radial}
+\left(\frac{\dd r}{\dd\tau}\right)^{2}=E^{2}-f=(E^{2}-1)+\frac{2M}{r}+\frac{r^{2}}{\alpha^{2}} .
+\end{equation}
+Divide by $r^{2}$ and write $H=\dot r/r$:
+\begin{equation}\label{eq:friedmann}
+H^{2}=\frac{2M}{r^{3}}+\frac{1}{\alpha^{2}}-\frac{1-E^{2}}{r^{2}}=\frac{8\pi}{3}\rho+\frac{\Lambda}{3}-\frac{k}{r^{2}},\qquad
+\rho=\frac{M}{\tfrac{4}{3}\pi r^{3}},\qquad k=1-E^{2} .
+\end{equation}
+This is the Friedmann equation for pressureless dust of total mass $M$ inside the radius $r$, with $r$ playing the scale factor and the spatial curvature fixed by the energy of the geodesic. The identification is the one behind the Einstein--Straus vacuole, whose boundary in a flat $\Lambda$-dust universe moves on exactly such a geodesic~\cite{EinsteinStraus1945,BalbinotBergaminiComastri1988}, and behind Oppenheimer and Snyder's collapsing dust ball, whose surface follows the same equation run inward~\cite{Oppenheimer1939}; $\tfrac12(E^{2}-1)$ is the energy function of the Lema\^itre--Tolman--Bondi solutions~\cite{Bondi1947}, here the same for every shell. The three cases are:
+\begin{itemize}
+\item \emph{marginal}, $E=1$, $k=0$: the flat universe;
+\item \emph{bound}, $E<1$, $k=+1$: the closed universe, which at $\Lambda=0$ is the cycloid $r=\tfrac{M}{1-E^{2}}(1-\cos\eta)$, the recollapsing dust ball;
+\item \emph{unbound}, $E>1$, $k=-1$: the open universe.
+\end{itemize}
+
+The marginal member integrates in closed form. With $E=1$, \eqref{eq:radial} reads $\dot r^{2}=2M/r+r^{2}/\alpha^{2}$, and the substitution $u=r^{3/2}$ turns it into $\dot u^{2}=\tfrac94(2M+u^{2}/\alpha^{2})$, whose solution vanishing at $\tau=0$ is $u=\sqrt{2M}\,\alpha\sinh(3\tau/2\alpha)$. Hence
+\begin{equation}\label{eq:sinh}
+r(\tau)=\bigl(2M\alpha^{2}\bigr)^{1/3}\sinh^{2/3}\!\left(\frac{3\tau}{2\alpha}\right),
+\end{equation}
+the scale factor of the flat $\Lambda$CDM universe. Its Hubble rate is $H=\alpha^{-1}\coth(3\tau/2\alpha)$, and the identity $\coth^{2}=1+\operatorname{csch}^{2}$ splits $H^{2}$ into its two sources: the constant $1/\alpha^{2}=\Lambda/3$, and the dust term $\operatorname{csch}^{2}(3\tau/2\alpha)/\alpha^{2}=8\pi\rho/3$. At $\Lambda=0$ the same geodesic is $r=(9M/2)^{1/3}\tau^{2/3}$, the Einstein--de~Sitter law and Oppenheimer--Snyder's marginally bound collapse read backwards. With both $M$ and $\Lambda$ nonzero, the proper time of a non-marginal member is an elliptic integral of $r$ (problem~\ref{pr:elliptic}); the flat member is the one that integrates in elementary functions.
+
+Two further facts make good discussion points. The first is that $E=1$ is the energy of the Painlev\'e--Gullstrand observers~\cite{Painleve1921,Gullstrand1922}, whose constant-time slices are flat and who fall through the horizon at speed $\sqrt{1-f}$, the ``river'' picture of Hamilton and Lisle~\cite{HamiltonLisle2008}; the flat $\Lambda$CDM universe and the river frame are the same congruence. The second is that along~\eqref{eq:sinh} the Kretschmann scalar of~\eqref{eq:sds},
+\begin{equation}\label{eq:kretschmann}
+R_{\mu\nu\rho\sigma}R^{\mu\nu\rho\sigma}=\frac{48M^{2}}{r^{6}}+\frac{8\Lambda^{2}}{3}
+=\frac{12}{\alpha^{4}}\operatorname{csch}^{4}\!\left(\frac{3\tau}{2\alpha}\right)+\frac{24}{\alpha^{4}},
+\end{equation}
+does not depend on $M$, because $r^{6}\propto M^{2}$ exactly cancels the $M^{2}$ in the numerator: two marginal shells of different mass reach the same curvature at the same proper time from $r=0$.
+
+\section{One radius, three roles}\label{sec:zerog}
+
+The function $f$ of~\eqref{eq:sds} has a single maximum, where $f'=2M/r^{2}-2r/\alpha^{2}$ vanishes:
+\begin{equation}\label{eq:rzg}
+r_{\mathrm{zg}}=\bigl(M\alpha^{2}\bigr)^{1/3}=\left(\frac{3M}{\Lambda}\right)^{1/3} .
+\end{equation}
+This radius has been found independently several times: as the static radius of the Schwarzschild--de~Sitter field~\cite{StuchlikHledik1999}, as the zero-gravity radius at which the attraction of a mass balances the repulsion of the vacuum~\cite{Chernin2001}, and as the maximum turnaround radius of a bound structure in $\Lambda$CDM~\cite{PavlidouTomaras2014}. The radial equation makes all three one fact. Differentiating~\eqref{eq:radial} with respect to $\tau$ gives, for every $E$,
+\begin{equation}\label{eq:accel}
+\frac{\dd^{2}r}{\dd\tau^{2}}=-\frac{f'(r)}{2}=-\frac{M}{r^{2}}+\frac{r}{\alpha^{2}} ,
+\end{equation}
+the Newtonian attraction of $M$ against the repulsion of $\Lambda$, and the two balance at $r_{\mathrm{zg}}$ whatever the energy.
+\begin{itemize}
+\item As a \emph{potential}: $f$ plays the role of the effective potential in~\eqref{eq:radial}, and $r_{\mathrm{zg}}$ is its maximum, the unstable static orbit.
+\item As a \emph{structure} boundary: a shell that turns around ($\dot r=0$) and then falls back needs $\ddot r<0$ at turnaround, which by~\eqref{eq:accel} requires $r<r_{\mathrm{zg}}$; beyond it, any momentarily stationary shell is carried outward. This is the turnaround bound used to test $\Lambda$ with the largest bound structures~\cite{PavlidouTomaras2014}.
+\item As an \emph{epoch}: on the marginal member~\eqref{eq:sinh}, read as the universe, $\ddot r$ changes sign when $r$ passes $r_{\mathrm{zg}}$. With $r^{3}=2M\alpha^{2}\sinh^{2}(3\tau/2\alpha)$ this is $\sinh^{2}(3\tau/2\alpha)=\tfrac12$, at which $8\pi\rho/3=\operatorname{csch}^{2}(3\tau/2\alpha)/\alpha^{2}=2\Lambda/3$: the familiar onset of acceleration at $\Omega_{m}=2\Omega_{\Lambda}$, where the dust density has fallen to twice the vacuum density.
+\end{itemize}
+So the radius at which a galaxy group can no longer hold its outermost members and the moment at which the universe as a whole begins to accelerate are fixed by the same balance in the same equation.
+
+The energy label also organises the turning points. A radial geodesic is momentarily at rest where $E^{2}=f$, that is on the cubic
+\begin{equation}\label{eq:turning}
+r^{3}+(E^{2}-1)\,\alpha^{2}r+2M\alpha^{2}=0 .
+\end{equation}
+At $E=0$ this is the horizon cubic of section~\ref{sec:vacuum}; at $E=1$ the linear term drops out and the three roots are $-(2M\alpha^{2})^{1/3}$ times the three cube roots of unity, the one cubic of the family whose roots form an equilateral triangle in the complex plane. Its real root is negative, so on the physical branch $r>0$ the marginal geodesic never comes to rest: read outward it expands forever, which is the statement of~\eqref{eq:sinh}, and read inward it collapses without pause.
+
+\section{The three cosmologies as sections of one hyperboloid}\label{sec:slicings}
+
+At $M=0$ the three cosmologies of section~\ref{sec:cosmology} reduce to the three classical coordinate systems on de~Sitter space~\cite{HawkingEllis1973}, and it helps students to see them as sections of one surface. Embed de~Sitter space as the hyperboloid
+\begin{equation}\label{eq:hyperboloid}
+-X_{0}^{2}+X_{1}^{2}+X_{2}^{2}+X_{3}^{2}+X_{4}^{2}=\alpha^{2}
+\end{equation}
+in five-dimensional Minkowski space, and hold one direction fixed. The character of that direction decides the curvature of the slice:
+\begin{itemize}
+\item a \emph{timelike} direction, $X_{0}=c$: the slice $X_{1}^{2}+\dots+X_{4}^{2}=\alpha^{2}+c^{2}$ is a round three-sphere, curvature $+1/(\alpha^{2}+c^{2})$, and stacking these slices gives the closed universe $\dd s^{2}=-\dd\tau^{2}+\alpha^{2}\cosh^{2}(\tau/\alpha)\,\dd\Omega_{3}^{2}$;
+\item a \emph{null} direction, $\eta(X,B)=c$ for a fixed null vector $B$: the slice is flat, and stacking gives the flat universe $\dd s^{2}=-\dd\tau^{2}+e^{2\tau/\alpha}\dd\vec x^{2}$;
+\item a \emph{spacelike} direction beyond the throat, $X_{1}=b>\alpha$: the slice $X_{0}^{2}-X_{2}^{2}-X_{3}^{2}-X_{4}^{2}=b^{2}-\alpha^{2}$ is a hyperbolic three-space, curvature $-1/(b^{2}-\alpha^{2})$, and stacking gives the open universe $\dd s^{2}=-\dd\tau^{2}+\alpha^{2}\sinh^{2}(\tau/\alpha)\,\dd\Omega_{H^{3}}^{2}$.
+\end{itemize}
+The flat case is the least familiar and the most instructive. The comoving worldline $X(\tau)=e^{\tau/\alpha}A+e^{-\tau/\alpha}B$, with $A$ and $B$ null and $\eta(A,B)=\alpha^{2}/2$, is a unit-speed timelike geodesic of~\eqref{eq:hyperboloid} strung between two null directions; one computes $\eta(X,B)=\tfrac12\alpha^{2}e^{\tau/\alpha}$, so the flat slices are the level sets of $\eta(X,B)$, the horospheres normal to the null direction $B$ that every worldline of the congruence approaches as $\tau\to-\infty$ (problem~\ref{pr:horosphere}). So the three spatial curvatures $k=+1,0,-1$ of section~\ref{sec:cosmology} correspond to holding a timelike, null or spacelike direction fixed in the embedding, and adding mass bends each slice to carry dust, by~\eqref{eq:friedmann}, without changing which of the three it is.
+
+\section{Problems}\label{sec:problems}
+
+\begin{problem}\label{pr:einstein}
+Compute the Christoffel symbols and the Einstein tensor of~\eqref{eq:twofn}, and verify~\eqref{eq:Ttt}--\eqref{eq:Tthth} in the case $A=f$. Show that $\Tud{t}{t}=\Tud{r}{r}$ for every $f$ when $A=f$.
+\end{problem}
+
+\begin{problem}\label{pr:star}
+A star of uniform density $\rho_{0}$ and radius $R$ has $m(r)=\tfrac43\pi\rho_{0}r^{3}$ inside and $m=M$ outside. Write down $f(r)$ everywhere (take $\Lambda=0$), and show that it is continuous at $r=R$ and that $f'$ jumps there by $8\pi\rho_{0}R$, in proportion to the jump in density.
+\end{problem}
+
+\begin{problem}\label{pr:hamiltonian}
+For the static slice of~\eqref{eq:twofn}, show that the extrinsic curvature vanishes and that the scalar curvature of $\dd r^{2}/f+r^{2}\dd\Omega^{2}$ is ${}^{3}\!R=2(1-f-rf')/r^{2}$. Hence derive~\eqref{eq:rho} from the Hamiltonian constraint.
+\end{problem}
+
+\begin{problem}\label{pr:tov}
+Using $\nabla_{\mu}T^{\mu}{}_{r}=0$ for an isotropic fluid ($p_{r}=p_{t}=p$) together with~\eqref{eq:rho} and~\eqref{eq:prho}, derive the Tolman--Oppenheimer--Volkoff equation $\dd p/\dd r=-(\rho+p)(m+4\pi r^{3}p-\Lambda r^{3}/3)/(r^{2}f)$.
+\end{problem}
+
+\begin{problem}\label{pr:elliptic}
+Show that~\eqref{eq:radial} gives $\tau=\int r\,\dd r/\sqrt{r^{4}/\alpha^{2}+(E^{2}-1)r^{2}+2Mr}$, an elliptic integral, and that at $E=1$ the substitution $u=r^{3/2}$ makes it elementary. Show that at $\Lambda=0$ the bound member is the cycloid $r=\tfrac{M}{1-E^{2}}(1-\cos\eta)$, $\tau=\tfrac{M}{(1-E^{2})^{3/2}}(\eta-\sin\eta)$.
+\end{problem}
+
+\begin{problem}\label{pr:horosphere}
+Verify that $X(\tau)$ of section~\ref{sec:slicings} lies on~\eqref{eq:hyperboloid} and has unit timelike tangent. With $A$ and $B$ completed to a null frame, construct coordinates $(\tau,\vec x)$ in which the level sets of $\eta(X,B)$ carry the flat metric $e^{2\tau/\alpha}\dd\vec x^{2}$.
+\end{problem}
+
+\begin{problem}
+Using~\eqref{eq:sinh} with the present-day value $\Omega_{\Lambda}\approx0.7$, estimate the redshift at which the expansion began to accelerate, and compare it with the value $z\approx0.6$--$0.7$ usually quoted.
+\end{problem}
+
+\section{Summary}\label{sec:summary}
+
+In the gauge $g_{tt}g_{rr}=-1$ the static vacuum equation with a cosmological constant is the linear equation $(rf)'=1-\Lambda r^{2}$, whose one constant of integration is the mass. Promoting the constant to a function gives the density as its radial growth; freeing the lapse gives the radial pressure as the rate at which lapse and profile part; and the radial geodesics of the vacuum member, labelled by their energy, are the closed, flat and open dust cosmologies, with the flat member tracing the $\Lambda$CDM scale factor in closed form. One radius governs the potential's maximum, the turnaround of bound structures and the onset of cosmic acceleration, and the three cosmologies are the three ways of slicing the de~Sitter hyperboloid. All of it is a few lines of calculation from one line element.
+
+\ack
+The identities of sections~\ref{sec:vacuum}--\ref{sec:slicings} were checked by computer algebra, and the vacuum, density, pressure, marginal-geodesic and slicing results also in the Lean proof assistant; the files are in the author's public repository at \texttt{github.com/daryljanzen/shadow-of-existence}.
+
+\begin{thebibliography}{99}
+
+\bibitem{Schutz2009} B.~F.~Schutz, \emph{A First Course in General Relativity}, 2nd edn, Cambridge University Press (2009).
+\bibitem{Hartle2003} J.~B.~Hartle, \emph{Gravity: An Introduction to Einstein's General Relativity}, Addison-Wesley, San Francisco (2003).
+\bibitem{Tolman1939} R.~C.~Tolman, \emph{Static solutions of Einstein's field equations for spheres of fluid}, Phys.\ Rev.\ \textbf{55} (1939) 364.
+\bibitem{OppenheimerVolkoff1939} J.~R.~Oppenheimer and G.~M.~Volkoff, \emph{On massive neutron cores}, Phys.\ Rev.\ \textbf{55} (1939) 374.
+\bibitem{Oppenheimer1939} J.~R.~Oppenheimer and H.~Snyder, \emph{On continued gravitational contraction}, Phys.\ Rev.\ \textbf{56} (1939) 455--459.
+\bibitem{EinsteinStraus1945} A.~Einstein and E.~G.~Straus, \emph{The influence of the expansion of space on the gravitation fields surrounding the individual stars}, Rev.\ Mod.\ Phys.\ \textbf{17} (1945) 120.
+\bibitem{Jacobson2007} T.~Jacobson, \emph{When is $g_{tt}g_{rr}=-1$?}, Class.\ Quantum Grav.\ \textbf{24} (2007) 5717.
+\bibitem{MisnerSharp1964} C.~W.~Misner and D.~H.~Sharp, \emph{Relativistic equations for adiabatic, spherically symmetric gravitational collapse}, Phys.\ Rev.\ \textbf{136} (1964) B571.
+\bibitem{StuchlikHledik1999} Z.~Stuchl\'ik and S.~Hled\'ik, \emph{Some properties of the Schwarzschild--de~Sitter and Schwarzschild--anti-de~Sitter spacetimes}, Phys.\ Rev.\ D \textbf{60} (1999) 044006.
+\bibitem{Chernin2001} A.~D.~Chernin, \emph{Cosmic vacuum}, Phys.\ Usp.\ \textbf{44} (2001) 1099.
+\bibitem{PavlidouTomaras2014} V.~Pavlidou and T.~N.~Tomaras, \emph{Where the world stands still: turnaround as a strong test of $\Lambda$CDM cosmology}, JCAP \textbf{09} (2014) 020.
+\bibitem{Kottler1918} F.~Kottler, \emph{\"Uber die physikalischen Grundlagen der Einsteinschen Gravitationstheorie}, Ann.\ Phys.\ (Leipzig) \textbf{361} (1918) 401.
+\bibitem{Jebsen1921} J.~T.~Jebsen, \emph{\"Uber die allgemeinen kugelsymmetrischen L\"osungen der Einsteinschen Gravitationsgleichungen im Vakuum}, Ark.\ Mat.\ Astron.\ Fys.\ \textbf{15} (1921) no.~18; translated in Gen.\ Rel.\ Grav.\ \textbf{37} (2005) 2253.
+\bibitem{Birkhoff1923} G.~D.~Birkhoff, \emph{Relativity and Modern Physics}, Harvard University Press, Cambridge MA (1923).
+\bibitem{Nariai1951} H.~Nariai, \emph{On a new cosmological solution of Einstein's field equations of gravitation}, Sci.\ Rep.\ Tohoku Univ.\ Ser.~1 \textbf{35} (1951) 62.
+\bibitem{BalbinotBergaminiComastri1988} R.~Balbinot, R.~Bergamini and A.~Comastri, \emph{Solution of the Einstein--Strauss problem with a $\Lambda$ term}, Phys.\ Rev.\ D \textbf{38} (1988) 2415.
+\bibitem{Bondi1947} H.~Bondi, \emph{Spherically symmetrical models in general relativity}, Mon.\ Not.\ R.\ Astron.\ Soc.\ \textbf{107} (1947) 410.
+\bibitem{Painleve1921} P.~Painlev\'e, \emph{La m\'ecanique classique et la th\'eorie de la relativit\'e}, C.\ R.\ Acad.\ Sci.\ (Paris) \textbf{173} (1921) 677.
+\bibitem{Gullstrand1922} A.~Gullstrand, \emph{Allgemeine L\"osung des statischen Eink\"orperproblems in der Einsteinschen Gravitationstheorie}, Ark.\ Mat.\ Astron.\ Fys.\ \textbf{16} (1922) 1.
+\bibitem{HamiltonLisle2008} A.~J.~S.~Hamilton and J.~P.~Lisle, \emph{The river model of black holes}, Am.\ J.\ Phys.\ \textbf{76} (2008) 519.
+\bibitem{HawkingEllis1973} S.~W.~Hawking and G.~F.~R.~Ellis, \emph{The Large Scale Structure of Space-Time}, Cambridge University Press (1973), \S5.2.
+
+\end{thebibliography}
+
+\end{document}
