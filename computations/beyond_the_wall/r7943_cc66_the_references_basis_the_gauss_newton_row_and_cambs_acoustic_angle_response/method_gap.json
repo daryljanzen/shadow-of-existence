@@ -1,0 +1,116 @@
+{
+ "arms": [
+  {
+   "ok": true,
+   "shown": "worst gap by rung 0.0610 -> 0.0848 -> 0.1665 -> 0.2041; monotone GROWING",
+   "tag": "\u24b9\u24f5",
+   "text": "\u24b9\u24f5 the Hessian ladder walks AWAY from the Gauss-Newton row, monotonically, as its step is refined -- so the two are DIFFERENT OBJECTS and no refinement of the Hessian step will close the gap. \u325c's unsettled ladder was therefore not a ladder converging towards this row, and the order's premise that Gauss-Newton equals the Hessian \"at a good fit\" is what fails at chi^2/dof = 2.05, not the step"
+  },
+  {
+   "ok": true,
+   "shown": "gap on H0 by rung 0.0607 -> 0.0848 -> 0.1665 -> 0.1955",
+   "tag": "\u24b9\u24f6",
+   "text": "\u24b9\u24f6 and on corr(Sigma, H0) specifically -- the row whose SIGN the order calls the sharpest difference from the instrument -- the finest Hessian rung is FURTHER from Gauss-Newton than the coarsest is, so the agreement at the coarse step was a coincidence of truncation"
+  },
+  {
+   "ok": true,
+   "shown": "signs agree on 5 of 5 between GN and the 1/8 rung",
+   "tag": "\u24b9\u24f7",
+   "text": "\u24b9\u24f7 WHAT SURVIVES BOTH CONSTRUCTIONS: every one of the five SIGNS is the same in the converged Gauss-Newton row and in the finest Hessian rung, so the reference's sign pattern -- H0 negative, Om positive, the rest positive -- is a property of the likelihood and not of either estimator"
+  }
+ ],
+ "gauss_newton": {
+  "A": 0.25308844128291785,
+  "H0": -0.660340221213566,
+  "Om": 0.5554959690083976,
+  "n_s": 0.28539477249311584,
+  "omega_b": 0.21079707158325964,
+  "tau": 0.33858900142570725
+ },
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "trend": [
+  {
+   "corr": {
+    "H0": -0.5996651377801568,
+    "Om": 0.49450774886322113,
+    "n_s": 0.24961421334491246,
+    "omega_b": 0.18244132360697493,
+    "tau": 0.29010096705868427
+   },
+   "gap_H0": 0.060675083433409105,
+   "gaps": {
+    "H0": 0.060675083433409105,
+    "Om": 0.060988220145176464,
+    "n_s": 0.035780559148203384,
+    "omega_b": 0.028355747976284706,
+    "tau": 0.04848803436702298
+   },
+   "scale": 1.0,
+   "worst": 0.060988220145176464
+  },
+  {
+   "corr": {
+    "H0": -0.5755112706504398,
+    "Om": 0.4728111399121694,
+    "n_s": 0.23342242218794101,
+    "omega_b": 0.15965308288287597,
+    "tau": 0.26729074531725355
+   },
+   "gap_H0": 0.08482895056312612,
+   "gaps": {
+    "H0": 0.08482895056312612,
+    "Om": 0.08268482909622821,
+    "n_s": 0.05197235030517483,
+    "omega_b": 0.05114398870038367,
+    "tau": 0.0712982561084537
+   },
+   "scale": 0.5,
+   "worst": 0.08482895056312612
+  },
+  {
+   "corr": {
+    "H0": -0.4938162668890492,
+    "Om": 0.3942485642513507,
+    "n_s": 0.2025127490687947,
+    "omega_b": 0.14583032902230375,
+    "tau": 0.23436280828585093
+   },
+   "gap_H0": 0.16652395432451672,
+   "gaps": {
+    "H0": 0.16652395432451672,
+    "Om": 0.1612474047570469,
+    "n_s": 0.08288202342432113,
+    "omega_b": 0.06496674256095589,
+    "tau": 0.10422619313985632
+   },
+   "scale": 0.25,
+   "worst": 0.16652395432451672
+  },
+  {
+   "corr": {
+    "H0": -0.464840514299465,
+    "Om": 0.351386753444209,
+    "n_s": 0.2308861367843523,
+    "omega_b": 0.1163504047419904,
+    "tau": 0.2354304907382976
+   },
+   "gap_H0": 0.19549970691410096,
+   "gaps": {
+    "H0": 0.19549970691410096,
+    "Om": 0.2041092155641886,
+    "n_s": 0.05450863570876355,
+    "omega_b": 0.09444666684126923,
+    "tau": 0.10315851068740964
+   },
+   "scale": 0.125,
+   "worst": 0.2041092155641886
+  }
+ ]
+}
