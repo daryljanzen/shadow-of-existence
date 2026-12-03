@@ -18,6 +18,17 @@ maximum.  That is a new measurement, not a re-run.*
 default `epsabs = 1.49e-8` is asked of an integral of order `1e-10`, so the absolute tolerance binds
 and the answer is less accurate than the tolerance.  With `epsabs = 0` the relative tolerance binds.
 
+⛔⛔ ** AND EACH POINT RUNS IN ITS OWN PROCESS, WHICH A FIRST FORM OF THIS MODULE GOT WRONG AND
+   WHICH IS THE WHOLE DIFFERENCE BETWEEN A FLOOR AND AN ARTEFACT. **  *`ACOUSTIC_two_arm` builds its
+   background AT IMPORT from `MNU`, so one process holds one sum's background.  `r7942` ran two
+   points that both sit at `Σ = 0`, so a single process served them.  A first form of this module
+   copied that shape and passed the sum only to `clpp` and to the growth -- which left the
+   `Σ = 0.06` point on the MASSLESS background, with `ONU = 0` and the Fermi-Dirac treatment inert.
+   It came back `1.879e-02` from its banked twin, ten times the floor at zero sum, and that figure
+   was the mismatch and not the quadrature.  ⇒ One subprocess per point, with the banked point's own
+   switches in its environment, and a gate that the `Σ = 0` subprocess reproduces the in-process
+   number `r7942` published.*
+
 ⌗ Threads pinned to one per process.  Each point is written to the record as soon as it exists, so
 a container reclaimed mid-run loses at most the point in flight.
 """
@@ -32,6 +43,7 @@ import glob                                                                  # n
 import hashlib                                                               # noqa: E402
 import io                                                                    # noqa: E402
 import json                                                                  # noqa: E402
+import subprocess                                                            # noqa: E402
 import sys                                                                   # noqa: E402
 import time                                                                  # noqa: E402
 
@@ -90,6 +102,50 @@ def tighten_segment():
     raise RuntimeError('r7942/tilt_factor.py has no `PP.quad = ...` assignment')
 
 
+WORKER = """
+import json, os, sys
+import numpy as np
+sys.path.insert(0, %(r7846)r)
+import phiphi as PP
+import growth_kdep as GK
+from scipy.integrate import quad as _quad
+%(seg)s
+lb, cov, wins = PP.bandpowers()
+Lg = np.unique(np.concatenate([L for L, _ in wins]))
+ls = np.unique(np.round(np.logspace(np.log10(max(2, Lg.min())), np.log10(Lg.max()), 36)).astype(int))
+a_ref = float(PP.A.a_of_eta(%(etaref)r))
+kk = np.logspace(np.log10(PP.KMIN), np.log10(PP.KMAX), 48)
+PP.NS = %(ns)r
+PP.PRIMNORM = %(prim)r
+gr = GK.GrowthKDep(%(mnu)r, kk=kk, a_start=a_ref)
+cl = PP.clpp(ls, %(mnu)r, etaref=%(etaref)r, growth=gr)
+bp = [float(v) for v in PP.bin_through(ls, cl, wins)]
+print("@@" + json.dumps(dict(bandpowers=bp, mnu=%(mnu)r, prim=%(prim)r,
+                             A_ONU=float(PP.A.ONU), A_OCDM=float(PP.A.OCDM),
+                             A_MNU=float(PP.A.MNU), f_nu=float(gr.f_nu))))
+"""
+
+
+def run_point(seg, tag, mnu, prim, switches):
+    """ONE tightened run, in its OWN process, with the banked point`s own switches
+
+    ⛔ The subprocess is not tidiness: `ACOUSTIC_two_arm` reads `MNU` at import, so the sum has to
+    be in the ENVIRONMENT and not only in the call.  The worker reports the background`s own
+    `ONU`, `OCDM` and `MNU` back, and the caller gates them against the sum it asked for.
+    """
+    env = dict(os.environ)
+    env.update(NOPROJ='1', NK='4', ETAREF=repr(ETAREF), BVEL='1', NUFD='1')
+    env.update({k: str(v) for k, v in switches.items()})
+    env['MNU'] = repr(float(mnu))
+    code = WORKER % dict(r7846=R7846, seg=seg, etaref=ETAREF, ns=float(switches.get('NS', NS)),
+                         prim=bool(prim), mnu=float(mnu))
+    p = subprocess.run([sys.executable, '-c', code], cwd=R7846, env=env,
+                       capture_output=True, text=True, timeout=7200)
+    if p.returncode != 0:
+        raise RuntimeError('run_point(%r, %r): %s' % (tag, prim, p.stderr[-3000:]))
+    return json.loads([l for l in p.stdout.splitlines() if l.startswith('@@')][-1][2:])
+
+
 def main():
     t0all = time.time()
     print(__doc__)
@@ -111,43 +167,22 @@ def main():
     # ── the two tightened runs ────────────────────────────────────────────────────────────────
     print('\n  Ⓣ  THE TWO TIGHTENED RUNS, AT THE BANKED POINTS` OWN SWITCHES')
     print('  ' + '-' * 102)
-    sys.path.insert(0, R7846)
-    os.environ.setdefault('NOPROJ', '1')
-    os.environ.setdefault('NK', '4')
-    os.environ['ETAREF'] = repr(ETAREF)
-    for k, v in (('BVEL', '1'), ('NUFD', '1'), ('ARM', 'lcdm'), ('LH0', '67.40'),
-                 ('LOM', '0.3150'), ('WBH2', '0.0224'), ('HIER', '1'), ('LMAXL', '2000'),
-                 ('LSTEP', '8'), ('MNU', '0.00'), ('NS', repr(NS))):
-        os.environ[k] = v
-    import phiphi as PP                                                      # noqa: E402
-    import growth_kdep as GK                                                 # noqa: E402
-    from scipy.integrate import quad as _quad                                # noqa: E402
-
-    ns_ = dict(PP=PP, _quad=_quad)
-    exec(seg, ns_)                                        # noqa: S102 -- this line IS the reuse
     out['quad_default'] = dict(epsabs=1.49e-8, note='scipy.integrate.quad default')
-
-    lb, cov, wins = PP.bandpowers()
-    Lg = np.unique(np.concatenate([L for L, _ in wins]))
-    ls = np.unique(np.round(np.logspace(np.log10(max(2, Lg.min())),
-                                        np.log10(Lg.max()), 36)).astype(int))
-    a_ref = float(PP.A.a_of_eta(ETAREF))
-    kk = np.logspace(np.log10(PP.KMIN), np.log10(PP.KMAX), 48)
-    PP.NS = NS
-
-    runs, patt = {}, {}
+    runs, patt, bg = {}, {}, {}
     for tag, mnu in POINTS:
-        gr = GK.GrowthKDep(float(mnu), kk=kk, a_start=a_ref)
+        sw = dict(banked(tag)['switches'])
         row = {}
         for mode, prim in (('abs', True), ('rel', False)):
-            PP.PRIMNORM = prim
             t0 = time.time()
-            cl = PP.clpp(ls, float(mnu), etaref=ETAREF, growth=gr)
-            bp = np.asarray(PP.bin_through(ls, cl, wins), float)
-            row[mode] = bp
-            print('    %-5s Σ = %.2f  %-3s  %6.1f s   %.6e .. %.6e'
-                  % (tag, mnu, mode, time.time() - t0, bp[0], bp[-1]))
+            r = run_point(seg, tag, mnu, prim, sw)
+            row[mode] = np.asarray(r['bandpowers'], float)
+            bg['%s|%s' % (tag, mode)] = {k: r[k] for k in
+                                         ('A_MNU', 'A_ONU', 'A_OCDM', 'f_nu')}
+            print('    %-5s Σ = %.2f  %-3s  %6.1f s   %.6e .. %.6e   (background MNU %.2f, '
+                  'Ω_ν %.6e)' % (tag, mnu, mode, time.time() - t0, row[mode][0], row[mode][-1],
+                                 r['A_MNU'], r['A_ONU']))
         runs[tag] = row
+        out['backgrounds'] = bg
         bk = np.asarray(banked(tag)['bandpowers'], float)
         patt[tag] = row['abs'] / bk - 1.0
         #: ⛔ written as soon as it exists -- the container is reclaimed when the session idles
@@ -165,6 +200,14 @@ def main():
     # ── Ⓕ⓸ the control: the relative tolerance binds in both runs ─────────────────────────────
     print('\n  Ⓕ  THE FLOOR, ITS INCOHERENCE ACROSS SUMS, AND WHAT IT SETTLES')
     print('  ' + '-' * 102)
+    g('Ⓡ⓶ ⛔ each run`s BACKGROUND carries the sum it was asked for -- the mistake a first form of '
+      'this module made, now gated: `A.MNU` equals the point`s own sum and `Ω_ν` is zero only at '
+      'zero sum',
+      all(abs(bg['%s|%s' % (t, m)]['A_MNU'] - float(s_)) < 1e-12
+          and ((bg['%s|%s' % (t, m)]['A_ONU'] > 0.0) == (float(s_) > 0.0))
+          for t, s_ in POINTS for m in ('abs', 'rel')),
+      '; '.join('%s %s MNU %.2f Ω_ν %.6e' % (k.split('|')[0], k.split('|')[1], v['A_MNU'],
+                                             v['A_ONU']) for k, v in sorted(bg.items())))
     spreads = {t: out['tightened'][t]['implied_spread'] for t, _ in POINTS}
     g('Ⓕ⓸ the control: in BOTH tightened runs the relative tolerance binds -- the implied '
       'primordial factor is flat to machine level, not to `1e-03`',

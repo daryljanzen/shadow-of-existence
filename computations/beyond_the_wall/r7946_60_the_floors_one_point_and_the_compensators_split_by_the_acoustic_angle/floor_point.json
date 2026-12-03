@@ -1,0 +1,191 @@
+{
+ "abs_bank": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+ "bound_from_measured_incoherence": {
+  "0": 1.2083592916113484,
+  "0.06": 0.2888733931508377,
+  "0.15": 0.5900191853571032,
+  "0.3": 1.6614940259656026
+ },
+ "gates_failed": [
+  "\u24bb\u24f5 the floor at `\u03a3 = 0.06` is the same SIZE as at `\u03a3 = 0`: the worst relative move is within a factor of three of `r7942`s `1.801864e-03`",
+  "\u24bb\u24f6 the incoherence ACROSS SUMS is at or below the tilt incoherence within a factor of three",
+  "\u24bb\u24f7 the propagated bound at `\u03a3 = 0.06` is BELOW `r7936`s finest adjacent margin, so that ordering STANDS and nothing is withdrawn",
+  "\u24bb\u24f9 and the end-to-end fall -- the form `r7936` restated its finding in -- is clear of the bound at its own sum whatever the adjacent steps do"
+ ],
+ "gates_ran": [
+  "\u24c7\u24f5 the tightening is `r7942`s own `PP.quad` assignment, taken off its source and executed here, and it removes the ABSOLUTE tolerance while setting a relative one",
+  "\u24bb\u24f8 the control: in BOTH tightened runs the relative tolerance binds -- the implied primordial factor is flat to machine level, not to `1e-03`",
+  "\u24bb\u24f5 the floor at `\u03a3 = 0.06` is the same SIZE as at `\u03a3 = 0`: the worst relative move is within a factor of three of `r7942`s `1.801864e-03`",
+  "\u24bb\u24f5\u1d47 and this module`s own `\u03a3 = 0` run reproduces `r7942`s scalar, so the two measurements are of the same object",
+  "\u24bb\u24f6 the incoherence ACROSS SUMS is at or below the tilt incoherence within a factor of three",
+  "\u24bb\u24f7 the propagated bound at `\u03a3 = 0.06` is BELOW `r7936`s finest adjacent margin, so that ordering STANDS and nothing is withdrawn",
+  "\u24bb\u24f9 and the end-to-end fall -- the form `r7936` restated its finding in -- is clear of the bound at its own sum whatever the adjacent steps do"
+ ],
+ "incoherence_across_sums": 0.016992552538284578,
+ "item": 1,
+ "node": 60,
+ "points": [
+  [
+   "S000",
+   0.0
+  ],
+  [
+   "S006",
+   0.06
+  ]
+ ],
+ "quad_default": {
+  "epsabs": 1.49e-08,
+  "note": "scipy.integrate.quad default"
+ },
+ "r7936_inside_the_measured_bound": [
+  "adjacent_dlnC",
+  "adjacent_ratio",
+  "end_to_end"
+ ],
+ "r7936_margins": {
+  "adjacent_dlnC": 0.003130872274519636,
+  "adjacent_dlnC_at": "0",
+  "adjacent_ratio": 0.003148384599278131,
+  "adjacent_ratio_at": "0.06",
+  "end_to_end": 0.11915738778002338,
+  "end_to_end_at": "0"
+ },
+ "r7942_S000_worst": 0.0018018642086830017,
+ "revision": "r7946",
+ "seconds": 1843.6326620578766,
+ "sums": [
+  0.0,
+  0.06,
+  0.15,
+  0.3
+ ],
+ "tightened": {
+  "S000": {
+   "abs": [
+    1.453656703169854e-07,
+    1.328297590600528e-07,
+    1.0231322810828654e-07,
+    7.779022728981549e-08,
+    6.068914377908833e-08,
+    4.876113982596272e-08,
+    4.0124667631907966e-08,
+    3.3596385956997404e-08,
+    2.8714869424664373e-08
+   ],
+   "banked": [
+    1.4529294533065886e-07,
+    1.3288199629992886e-07,
+    1.0234640891094651e-07,
+    7.780782638133681e-08,
+    6.070475047877866e-08,
+    4.8719603961693506e-08,
+    4.0110378921685866e-08,
+    3.359352988027139e-08,
+    2.8663222190493794e-08
+   ],
+   "implied_factor": [
+    8.404284135218511e-10,
+    8.404284135218514e-10,
+    8.404284135218516e-10,
+    8.404284135218508e-10,
+    8.404284135218512e-10,
+    8.404284135218518e-10,
+    8.404284135218497e-10,
+    8.404284135218434e-10,
+    8.404284135218486e-10
+   ],
+   "implied_spread": 9.992007221626409e-15,
+   "mnu": 0.0,
+   "pattern": [
+    0.0005005403817854859,
+    -0.0003931099872864774,
+    -0.0003242009466970508,
+    -0.00022618664907914088,
+    -0.00025709190083533784,
+    0.0008525493003159745,
+    0.0003562347354035822,
+    8.501865496701733e-05,
+    0.0018018642086830017
+   ],
+   "rel": [
+    172.9661539021799,
+    158.0500574741684,
+    121.73937299375508,
+    92.56020624508903,
+    72.21215132978176,
+    58.019385162892156,
+    47.74311171104259,
+    39.975309516500786,
+    34.16694267193272
+   ],
+   "worst": 0.0018018642086830017
+  },
+  "S006": {
+   "abs": [
+    1.4438937221125818e-07,
+    1.320044664469792e-07,
+    1.0173365395599562e-07,
+    7.737375317750435e-08,
+    6.037461712787995e-08,
+    4.8514752884276246e-08,
+    3.992731177496211e-08,
+    3.3435937666282865e-08,
+    2.8581487164052867e-08
+   ],
+   "banked": [
+    1.4305743234412126e-07,
+    1.3063389907664595e-07,
+    1.0049342261866811e-07,
+    7.632095762788537e-08,
+    5.949849387654669e-08,
+    4.7726340739819596e-08,
+    3.927807558923993e-08,
+    3.289003321902627e-08,
+    2.8054224379550656e-08
+   ],
+   "implied_factor": [
+    8.404284135218511e-10,
+    8.404284135218519e-10,
+    8.404284135218512e-10,
+    8.404284135218516e-10,
+    8.404284135218524e-10,
+    8.404284135218514e-10,
+    8.404284135218511e-10,
+    8.404284135218484e-10,
+    8.404284135218688e-10
+   ],
+   "implied_spread": 2.4202861936828413e-14,
+   "mnu": 0.06,
+   "pattern": [
+    0.009310525467372877,
+    0.010491667017678896,
+    0.012341418025274109,
+    0.013794317869438188,
+    0.01472513326389624,
+    0.016519434179014247,
+    0.01652922593539774,
+    0.016597868528171578,
+    0.01879441674696758
+   ],
+   "rel": [
+    171.80448672146667,
+    157.0680670990272,
+    121.04975548087005,
+    92.06465646879582,
+    71.83790571153759,
+    57.72621689570571,
+    47.50828402819582,
+    39.784397015051226,
+    34.00823520980249
+   ],
+   "worst": 0.01879441674696758
+  }
+ },
+ "tightening": {
+  "segment": "PP.quad = lambda f, a, b, **kw: _quad(f, a, b, epsabs=0.0, epsrel=1.49e-10,\n                                          **{k: v for k, v in kw.items()\n                                             if k not in ('epsabs', 'epsrel')})",
+  "sha256_16": "0b2bdfe0d7c896ad",
+  "source": "r7942/tilt_factor.py"
+ },
+ "tilt_incoherence_r7944": 0.0002036088923034196
+}
