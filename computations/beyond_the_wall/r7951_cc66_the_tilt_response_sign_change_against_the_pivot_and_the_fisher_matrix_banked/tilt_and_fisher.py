@@ -315,13 +315,13 @@ def main():
     shift_meas = float(np.mean(shift_all))
     shift_spread = float(np.max(np.abs(shift_all - shift_pred)))
 
-    arm('Ⓒ⓵', abs(pcB['pivot'] - PIVOT_B) < 5e-12,
-        'Ⓒ⓵ the second configuration really does carry the second pivot, read back from its own '
+    arm('Ⓔ⓵', abs(pcB['pivot'] - PIVOT_B) < 5e-12,
+        'Ⓔ⓵ the second configuration really does carry the second pivot, read back from its own '
         'live object rather than assumed from the argument',
         'pivot_scalar %.6f (asked %.6f)' % (pcB['pivot'], PIVOT_B))
-    arm('Ⓒ⓶', abs(shift_meas - shift_pred) < 0.01 and 0.02 < shift_spread < 0.10
+    arm('Ⓔ⓶', abs(shift_meas - shift_pred) < 0.01 and 0.02 < shift_spread < 0.10
         and abs(shift_spread - 0.053088) < 5e-7,
-        'Ⓒ⓶ ⛔ REFUTED AS REGISTERED AND THE DEPARTURE IS THE INTERESTING PART: the ratio shifts '
+        'Ⓔ⓶ ⛔ REFUTED AS REGISTERED AND THE DEPARTURE IS THE INTERESTING PART: the ratio shifts '
         'by ln(k_p/k_p\') ON AVERAGE to better than 0.01, but NOT in every bin -- the worst '
         'per-bin departure is 0.053088, about 5.8 per cent of the shift. So the pivot move is '
         'nearly, but not exactly, a pure multiple of the amplitude. The registered argument is '
@@ -330,16 +330,16 @@ def main():
         'mean shift %+.6f vs ln(%.3f/%.3f) = %+.6f; worst per-bin departure %.6f'
         % (shift_meas, piv, PIVOT_B, shift_pred, shift_spread))
     lz_ratio = l_zero / l_zeroB if cr_rawB else float('nan')
-    arm('Ⓒ⓸', bool(cr_rawB) and abs(lz_ratio - 2.390045) < 5e-6
+    arm('Ⓔ⓸', bool(cr_rawB) and abs(lz_ratio - 2.390045) < 5e-6
         and abs(lz_ratio - piv / PIVOT_B) / (piv / PIVOT_B) < 0.05,
-        'Ⓒ⓸ and the crossing SCALES with the pivot even though Ⓐ⓶\'s coefficient is not 1: the '
+        'Ⓔ⓸ and the crossing SCALES with the pivot even though Ⓐ⓶\'s coefficient is not 1: the '
         'two crossings are in the ratio 2.390045 against the pivots\' 2.5, within 5 per cent. So '
         'the pivot sets the scale of the crossing -- what Ⓐ⓶ refutes is only the claim that the '
         'constant of proportionality is unity',
         'l_zero ratio %.6f vs pivot ratio %.6f; alpha %.6f at %.3f and %.6f at %.3f'
         % (lz_ratio, piv / PIVOT_B, alpha, piv, l_zeroB / (PIVOT_B * DA_Mpc), PIVOT_B))
-    arm('Ⓒ⓷', bool(cr_rawB) and l_zeroB < l_zero * 0.75,
-        'Ⓒ⓷ SO THE RAW CROSSING IS A CONVENTION: it moves a long way down when the pivot moves '
+    arm('Ⓔ⓷', bool(cr_rawB) and l_zeroB < l_zero * 0.75,
+        'Ⓔ⓷ SO THE RAW CROSSING IS A CONVENTION: it moves a long way down when the pivot moves '
         'down, which is what makes a raw tilt comparison between two codes meaningless unless they '
         'share a pivot',
         'l_zero %.3f at pivot %.3f against %.3f at pivot %.3f' % (l_zeroB, PIVOT_B, l_zero, piv))
@@ -476,15 +476,15 @@ def main():
           % (o['Sigma'], o['H0'], o['Om']))
     dH0 = abs(o['H0'] - R7947_OVERLAPS['H0'])
     dOm = abs(o['Om'] - R7947_OVERLAPS['Om'])
-    arm('Ⓒ⓸', dH0 < 1e-6 and dOm < 1e-6,
-        'Ⓒ⓸ HELD as registered: the overlaps reproduce ㉟\'s 0.961233 / 0.907527 to better than '
+    arm('Ⓒ⓵', dH0 < 1e-6 and dOm < 1e-6,
+        'Ⓒ⓵ HELD as registered: the overlaps reproduce ㉟\'s 0.961233 / 0.907527 to better than '
         '1e-6, so this is the same object read again and not a re-derivation that happens to agree',
         'H0 differs by %.3e, Om by %.3e' % (dH0, dOm))
 
     ev3 = np.linalg.eigvalsh(F3)
     asym = float(np.max(np.abs(F3 - F3.T)) / np.max(np.abs(F3)))
-    arm('Ⓒ⓹', asym < 1e-12 and bool(np.all(ev3 > 0.0)),
-        'Ⓒ⓹ HELD as registered: the banked F is symmetric to round-off and POSITIVE DEFINITE, '
+    arm('Ⓒ⓶', asym < 1e-12 and bool(np.all(ev3 > 0.0)),
+        'Ⓒ⓶ HELD as registered: the banked F is symmetric to round-off and POSITIVE DEFINITE, '
         'which a Gram J\'WJ is by construction (㉝) -- so a failure here would mean the build is '
         'wrong, not that the reference is odd',
         'relative asymmetry %.3e; eigenvalues %.6e .. %.6e; condition %.6e'
@@ -495,8 +495,8 @@ def main():
     F3_bank = np.array([[float(c) for c in row] for row in F3], float)
     v_re = np.linalg.solve(F3_bank, g)
     v_re = v_re / np.sqrt(float(v_re @ F3_bank @ v_re))
-    arm('Ⓒ⓺', float(np.max(np.abs(v_re - v_dir))) < 1e-12,
-        'Ⓒ⓺ and the bank is DEMONSTRATED sufficient rather than asserted: solving F v = grad '
+    arm('Ⓒ⓷', float(np.max(np.abs(v_re - v_dir))) < 1e-12,
+        'Ⓒ⓷ and the bank is DEMONSTRATED sufficient rather than asserted: solving F v = grad '
         'theta_* from the banked matrix alone returns the same direction, so another seat can '
         're-read any direction without rebuilding J',
         'worst component difference %.3e' % float(np.max(np.abs(v_re - v_dir))))
@@ -511,8 +511,8 @@ def main():
     #: wrong eigenvector or a mis-ordered bank would break.
     resid_eig = float(np.max(np.abs(F3_bank @ w_soft - ev3.min() * w_soft))
                       / float(np.max(np.abs(F3_bank))))
-    arm('Ⓒ⓻', resid_eig < 1e-12 and abs(float(np.linalg.norm(w_soft)) - 1.0) < 1e-12,
-        'Ⓒ⓻ a direction ㉟ NEVER REPORTED, read off the bank alone to show it serves a question '
+    arm('Ⓒ⓸', resid_eig < 1e-12 and abs(float(np.linalg.norm(w_soft)) - 1.0) < 1e-12,
+        'Ⓒ⓸ a direction ㉟ NEVER REPORTED, read off the bank alone to show it serves a question '
         'asked later: F\'s softest eigendirection, the least-constrained combination of the three '
         '-- and the arm checks F w = lambda w rather than that an |cos| lies in [0, 1], which it '
         'always would',
