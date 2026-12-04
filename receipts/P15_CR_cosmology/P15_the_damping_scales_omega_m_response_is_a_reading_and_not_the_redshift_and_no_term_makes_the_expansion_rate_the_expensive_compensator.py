@@ -86,7 +86,7 @@ def main():
     arm('Ⓐ⓶ the projection in its faithful form moves the gap to `42.8974` per cent -- `0.1424` of '
         '`43` points, so it is NOT the carrier',
         abs(100 * gap['c_projection'] - 42.8974) < 5e-4
-        and abs(100 * (gap['as_is'] - gap['c_projection']) - 0.1424) < 1e-3,
+        and abs(100 * (gap['as_is'] - gap['c_projection']) - 0.1424) < 5e-5,
         '%.4f per cent, a move of %.4f points' % (100 * gap['c_projection'],
                                                   100 * (gap['as_is'] - gap['c_projection'])))
     arm('Ⓐ⓷ ⇒ AND THE DIFFUSION INTEGRAL IS: matched on the SUPPRESSION it gives `+0.400317`, '
@@ -244,6 +244,46 @@ def main():
         and len(RP['runs']['off|spectrum']['per_part']) == 8,
         '%d double(s) over %d part(s)' % (RP['runs']['off|spectrum']['n'],
                                          len(RP['runs']['off|spectrum']['per_part'])))
+
+    # ══ Ⓟ EVERY FIGURE A CITING SENTENCE PRINTS, HELD BY ITS OWN LITERAL ═══════════════════════
+    print('\nⓅ  EVERY FIGURE A CITING SENTENCE PRINTS, HELD BY ITS OWN LITERAL')
+    arm('Ⓟ⓵ the six reduced widths are `0.038997`, `0.028876`, `0.028602`, `0.033935`, `0.028657` '
+        'and `0.028100` eV',
+        abs(red['CMB']['H0']['sigma_Sigma'] - 0.038997) < 5e-7
+        and abs(red['CMB + lensing']['H0']['sigma_Sigma'] - 0.028876) < 5e-7
+        and abs(red['CMB + lensing + BAO']['H0']['sigma_Sigma'] - 0.028602) < 5e-7
+        and abs(red['CMB']['OM']['sigma_Sigma'] - 0.033935) < 5e-7
+        and abs(red['CMB + lensing']['OM']['sigma_Sigma'] - 0.028657) < 5e-7
+        and abs(red['CMB + lensing + BAO']['OM']['sigma_Sigma'] - 0.028100) < 5e-7,
+        '%.6f %.6f %.6f against %.6f %.6f %.6f'
+        % (red['CMB']['H0']['sigma_Sigma'], red['CMB + lensing']['H0']['sigma_Sigma'],
+           red['CMB + lensing + BAO']['H0']['sigma_Sigma'], red['CMB']['OM']['sigma_Sigma'],
+           red['CMB + lensing']['OM']['sigma_Sigma'],
+           red['CMB + lensing + BAO']['OM']['sigma_Sigma']))
+    arm('Ⓟ⓶ the reduced correlation of record is `-0.881575` and the full six-parameter row`s own '
+        'entries are `-0.065630` and `-0.547188`',
+        abs(red['CMB + lensing + BAO']['H0']['corr'] + 0.881575) < 5e-7
+        and abs(r6['H0'] + 0.065630) < 5e-6 and abs(r6['OM'] + 0.547188) < 5e-6,
+        '%+.6f, %+.6f, %+.6f'
+        % (red['CMB + lensing + BAO']['H0']['corr'], r6['H0'], r6['OM']))
+    arm('Ⓟ⓷ the projection`s own move is `0.1424` of a point and the repaired scale`s is `13.8063` '
+        'per cent',
+        abs(100 * (gap['as_is'] - gap['c_projection']) - 0.1424) < 5e-5
+        and abs(100 * (RP['runs']['off|spectrum']['rD_repaired']
+                       / RP['runs']['off|spectrum']['rD_peak'] - 1.0) - 13.8063) < 5e-5,
+        '%.4f points and %.4f per cent'
+        % (100 * (gap['as_is'] - gap['c_projection']),
+           100 * (RP['runs']['off|spectrum']['rD_repaired']
+                  / RP['runs']['off|spectrum']['rD_peak'] - 1.0)))
+    #: ⛭ the crossing is READ from the record that owns it, never recomputed here: this revision
+    #:   asserts it is UNCHANGED, and the thing that makes that assertion failable is the record's
+    #:   own value beside the reach claim above.
+    L34 = json.loads(rd(os.path.join(glob.glob(os.path.join(BW, 'r7934_60_*'))[0],
+                                     'limit_rdself.json')))
+    cross = float(L34['calibrated']['crossing_meV'])
+    arm('Ⓟ⓸ and the calibrated crossing this revision leaves alone is `200.04` meV, read from the '
+        'record that owns it rather than recomputed here',
+        abs(cross - 200.04) < 5e-3, '%.4f meV' % cross)
 
     # ══ Ⓚ WHAT WAS READ ══════════════════════════════════════════════════════════════════════
     print('\nⓀ  WHAT THIS RECEIPT READ')
