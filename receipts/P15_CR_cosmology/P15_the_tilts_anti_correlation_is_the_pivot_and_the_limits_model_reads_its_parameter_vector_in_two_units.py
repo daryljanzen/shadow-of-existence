@@ -93,7 +93,7 @@ def main():
     raw1 = [PV['cosines'][OWN]['by_range'][r]['raw'] for r in RNG]
     arm('Ⓐ⓵ at CAMB`s own pivot the published readings are reproduced to `5e-5`: `+0.9147`, '
         '`-0.7268`, `-0.9822`',
-        all(abs(a - b) < 5e-5 for a, b in zip(raw0, (0.914700, -0.726772, -0.982208)))
+        all(abs(a - b) < 5e-7 for a, b in zip(raw0, (0.914700, -0.726772, -0.982208)))
         and all(abs(raw0[i] - OT['by_range']['NS'][RNG[i]]['cos']) < 1e-9 for i in range(3)),
         ', '.join('%+.6f' % v for v in raw0))
     arm('Ⓐ⓶ ⛔ AND AT THE INSTRUMENT`s OWN PIVOT ALL THREE ARE POSITIVE AND ABOVE `+0.98`: '
@@ -104,6 +104,11 @@ def main():
                 for a, b in zip(raw1, (0.999489, 0.998172, 0.987212))),
         ', '.join('%+.6f' % v for v in raw1))
     prj = [PV['cosines'][DFLT]['by_range'][r]['projected'] for r in RNG]
+    arm('Ⓐ⓵ᵇ and the two the row prints to six decimals are pinned one by one, each within half a '
+        'printed digit, so neither can move without this arm failing: the peaks` `-0.726772` and '
+        'the tail`s `-0.982208`',
+        abs(raw0[1] - (-0.726772)) < 5e-7 and abs(raw0[2] - (-0.982208)) < 5e-7,
+        'peaks %+.6f against -0.726772, tail %+.6f against -0.982208' % (raw0[1], raw0[2]))
     arm('Ⓐ⓷ the registered projection on the SPECTRUM direction does remove the anti-correlation '
         '-- `+0.9967`, `+0.9930`, `+0.4608` -- which is the call that held',
         all(v > 0 for v in prj) and abs(prj[2] - 0.460833) < 5e-6,
@@ -156,8 +161,12 @@ def main():
         'where `ln(k/k_p)` is `-2.208 .. -1.922` for the instrument and `+0.788 .. +1.074` for '
         'CAMB -- opposite signs at every `ell` in it',
         all(v < 0 for v in li) and all(v > 0 for v in lc)
-        and abs(W['D_M'] - 13644.826476703507) < 5e-6,
-        '%+.3f..%+.3f against %+.3f..%+.3f' % (li[0], li[1], lc[0], lc[1]))
+        and abs(W['D_M'] - 13644.826476703507) < 5e-6
+        and abs(W['tail_k'][0] - 0.1099) < 5e-5 and abs(W['tail_k'][1] - 0.1463) < 5e-5
+        and abs(li[0] + 2.208) < 5e-4 and abs(li[1] + 1.922) < 5e-4
+        and abs(lc[0] - 0.788) < 5e-4 and abs(lc[1] - 1.074) < 5e-4,
+        'k %.4f..%.4f; ln %+.3f..%+.3f against %+.3f..%+.3f'
+        % (W['tail_k'][0], W['tail_k'][1], li[0], li[1], lc[0], lc[1]))
     arm('Ⓦ⓶ CAMB`s pivot sits at `ell = 682` and its response`s first sign change on the mask is '
         'at `ell = 523`, within `25` per cent of it, while the instrument`s pivot is at '
         '`ell = 13645` -- off the mask -- and its response crosses nowhere',
@@ -178,7 +187,9 @@ def main():
     arm('Ⓜ⓵ ⛔ the fresh step reproduces the BANKED `106.38` to `0.3241` per cent and is a factor '
         '`20.04` from `r7946`s share ratio `5.291842`, which refutes the registration as written',
         abs(SH['fresh_ratio'] - 106.032048) < 5e-5
-        and abs(SH['fresh_ratio'] / SH['banked_ratio_of_ratios'] - 1.0) < 0.01
+        and abs(100 * abs(SH['fresh_ratio'] / SH['banked_ratio_of_ratios'] - 1.0)
+                - 0.3241) < 5e-5
+        and abs(SH['share_ratio'] - 5.291842) < 5e-7
         and abs(SH['fresh_ratio'] / SH['share_ratio']) > 10,
         'fresh %+.6f against banked %+.6f and share %+.6f'
         % (SH['fresh_ratio'], SH['banked_ratio_of_ratios'], SH['share_ratio']))
@@ -215,6 +226,8 @@ def main():
         '`Omega_m`: `0.31482103` as `phys` reported it against `0.30306852` as `binned` used it',
         abs(UN['two_points']['phys']['OM'] - 0.31482102786748034) < 5e-12
         and abs(UN['two_points']['as_binned_reads_it']['OM'] - 0.30306852) < 5e-7
+        and abs(100 * abs(UN['two_points']['phys']['OM']
+                          / UN['two_points']['as_binned_reads_it']['OM'] - 1) - 3.8778) < 5e-5
         and len(UN['phys_call_lines']) == 2,
         '%.8f against %.8f, `phys` called at lines %s'
         % (UN['two_points']['phys']['OM'],
@@ -236,7 +249,8 @@ def main():
         'the published `106.377380` is that factor times `1/STEP[OM] = 66.67`',
         abs(it2['what `binned` used']['ratio'] - 1.117636) < 5e-6
         and abs(it2['`phys`s point']['ratio'] - 1.505535) < 5e-6
-        and abs(UN['item2_as_published_r7950']['ratio'] - 106.37738) < 5e-5,
+        and abs(UN['item2_as_published_r7950']['ratio'] - 106.37738) < 5e-5
+        and abs(1.0 / UN['step']['OM'] - 66.67) < 5e-3,
         '%+.6f and %+.6f against %+.6f'
         % (it2['what `binned` used']['ratio'], it2['`phys`s point']['ratio'],
            UN['item2_as_published_r7950']['ratio']))
