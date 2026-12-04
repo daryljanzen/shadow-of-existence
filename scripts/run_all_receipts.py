@@ -129,6 +129,7 @@ SLOW = (
 #   The global cap stays where it is; this buys the one receipt that needs it the room to finish,
 #   and the number is the measurement plus headroom rather than a round figure chosen to feel safe.
 LONG = {
+    'S24_a_gate_on_a_repair_has_a_subject_another_seat_may_rewrite_so_all_three_of_mine_went_red_and_the_selector_two_of_them_were_about_was_still_reading_the_commit_body.py': 2400,  # r7949 (69): over the 1200s cap in the 12-03 heavy tier (run 47232673745), unrun; measured 517s alone on this container. It runs S21/S22/S23/P03 as subprocesses and walks `git log --grep` over the whole history, so its cost grows with the history and with contention: 1200+ at four jobs -> the next step, 2400.
     'E1_an_exemption_is_a_claim_and_all_three_were_false.py': 900,  # r7895 (69): measured 238s alone, one thread; over 600 in the four-job scoped suite of 393 receipts (run 46104336875)
     # ⛭ ADDED r7661 (cc66), on the scoped suite's own report at `d5ecbddcd`: `86 pass, 0 fail, 1 over
     # timeout`, the one being `F1_a_table_that_covers_half_a_family...`, KILLED MID-PART-3 after every
