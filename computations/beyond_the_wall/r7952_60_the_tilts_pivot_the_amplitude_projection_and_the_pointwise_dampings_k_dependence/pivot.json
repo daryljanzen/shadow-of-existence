@@ -1,0 +1,197 @@
+{
+ "P_loads": [
+  2004,
+  2613,
+  2638,
+  2649,
+  2665,
+  2667,
+  2695,
+  2698,
+  2699,
+  2711,
+  2727,
+  2964
+ ],
+ "P_loads_inside_evolve": [],
+ "P_nonlinear_loads": [],
+ "amp_direction_cos_against_spectrum": {
+  "camb default": {
+   "by_range": {
+    "below 400": 0.999963793874646,
+    "the acoustic peaks": 0.9996119414712334,
+    "the damping tail": 0.9971151365112689
+   },
+   "whole": 0.9994346428366597
+  },
+  "the instrument`s own": {
+   "by_range": {
+    "below 400": 0.9999581866302043,
+    "the acoustic peaks": 0.9995386690773623,
+    "the damping tail": 0.9967180485025583
+   },
+   "whole": 0.999332539884516
+  }
+ },
+ "amplitude": {
+  "A_fitted": 1.0099995153927208,
+  "bins": 555,
+  "chi2": 1462.196547900164,
+  "mFd": 405064.047395611,
+  "mFm": 401053.7047021343,
+  "mFr": -4.425422043330709e-11,
+  "mFr_over_mFd": -1.092524027196263e-16
+ },
+ "at": 0.06,
+ "banked_raw_r7950": {
+  "below 400": 0.914699683883646,
+  "the acoustic peaks": -0.7267716162372606,
+  "the damping tail": -0.9822080842099968
+ },
+ "cosines": {
+  "camb default": {
+   "by_range": {
+    "below 400": {
+     "bins": 102,
+     "projected": 0.9966637359242134,
+     "raw": 0.9146996838835988
+    },
+    "the acoustic peaks": {
+     "bins": 366,
+     "projected": 0.9929725261956375,
+     "raw": -0.7267716162376265
+    },
+    "the damping tail": {
+     "bins": 87,
+     "projected": 0.4608328465268786,
+     "raw": -0.9822080842103218
+    }
+   },
+   "whole": {
+    "projected": 0.9925651077678087,
+    "raw": -0.2483049087245568
+   }
+  },
+  "the instrument`s own": {
+   "by_range": {
+    "below 400": {
+     "bins": 102,
+     "projected": 0.9928812420038309,
+     "raw": 0.9994890498280199
+    },
+    "the acoustic peaks": {
+     "bins": 366,
+     "projected": 0.9308442799331546,
+     "raw": 0.9981716522410543
+    },
+    "the damping tail": {
+     "bins": 87,
+     "projected": -0.14061014134985614,
+     "raw": 0.9872122342044656
+    }
+   },
+   "whole": {
+    "projected": 0.9505841557375821,
+    "raw": 0.9978926244923565
+   }
+  }
+ },
+ "cosines_projected_on_measured": {
+  "camb default": {
+   "below 400": 0.9968133559182357,
+   "the acoustic peaks": 0.9884644014084986,
+   "the damping tail": 0.15869286956305592
+  },
+  "the instrument`s own": {
+   "below 400": 0.9967997594669247,
+   "the acoustic peaks": 0.987160243442837,
+   "the damping tail": 0.13302101778466358
+  }
+ },
+ "ell_of_camb_pivot": 682.2413238351754,
+ "gates_failed": 0,
+ "gates_ran": 15,
+ "item": 1,
+ "model3_mentions_lensing": false,
+ "n_bins": 555,
+ "node": 60,
+ "physical_point": {
+  "H0": 68.54557950001454,
+  "MNU": 0.06,
+  "NS": 0.9648694695104527,
+  "OM": 0.31482102786748034,
+  "WB": 0.02239991655301307
+ },
+ "pivot": {
+  "As_camb": 2.1e-09,
+  "camb": 0.05,
+  "instrument": 1.0,
+  "instrument_weight_forms": [
+   "P = kk ** (NS - 1) / kk * dk",
+   "P = kb ** (NS - 1) / kb * dk",
+   "P = kk ** (NS - 1) / kk * dk"
+  ],
+  "instrument_weight_sites": [
+   1979,
+   2611,
+   2954
+  ],
+  "ln_ratio": 2.995732273553991
+ },
+ "pivot_identity_cos": 0.9999752041842015,
+ "pivot_move": {
+  "projected_worst": 0.6014429878767348,
+  "raw_worst": 1.9694203184147874
+ },
+ "pivot_move_on_measured": 0.025671851778392346,
+ "point": [
+  0.5727897500072665,
+  -0.01193147550130901,
+  -0.00010430873366092141,
+  -0.0065265244773619665,
+  0.0519421190652536
+ ],
+ "projected_tail": 0.4608328465268786,
+ "replica_bit_for_bit": true,
+ "revision": "r7952",
+ "seconds": 42.2,
+ "sign_crossings_ell": {
+  "camb default": [
+   523.0
+  ],
+  "instrument": [],
+  "the instrument`s own": []
+ },
+ "where": {
+  "D_M": 13644.826476703507,
+  "P_multiplies_a_k_sum_at": [
+   2004,
+   2649,
+   2695,
+   2698,
+   2964
+  ],
+  "ell_of_pivot": {
+   "camb": 682.2413238351754,
+   "instrument": 13644.826476703507
+  },
+  "ln_k_over_kp": {
+   "camb k_p = 0.05": [
+    0.7878369445703656,
+    1.0735170143514736
+   ],
+   "instrument k_p = 1": [
+    -2.2078953289836254,
+    -1.9222152592025175
+   ]
+  },
+  "tail_ell": [
+   1500,
+   1996
+  ],
+  "tail_k": [
+   0.1099317754286597,
+   0.14628254917040318
+  ]
+ }
+}
