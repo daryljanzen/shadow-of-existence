@@ -5231,9 +5231,34 @@
    }
   },
   "tolerance": {
+   "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
+    "unmeasured": true
+   },
    "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47339659857",
     "since": "2e8f313ae3dfb12e7f901d0948afc83f10d3a0cc",
+    "unmeasured": true
+   },
+   "receipts/L281_the_prior_art_hole/P1_a_bake_that_asks_the_papers_and_not_the_receipts_walks_into_a_settled_question.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
+    "unmeasured": true
+   },
+   "receipts/L282_the_scope_that_five_papers_carry/Q1_the_corpus_has_the_qualifier_as_a_labelled_proposition_and_P13_states_the_claim_without_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
+    "unmeasured": true
+   },
+   "receipts/L283_the_third_source_class/T1_the_papers_cite_the_receipts_decide_and_resources_is_where_the_proofs_live.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
+    "unmeasured": true
+   },
+   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
     "unmeasured": true
    },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
@@ -5751,6 +5776,11 @@
     "since": "2e8f313ae3dfb12e7f901d0948afc83f10d3a0cc",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_onset_bracket_family_is_latent_everywhere_and_was_live_in_one_place.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_rate_and_the_visibility_ruling_is_withdrawn.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47339659857",
     "since": "2e8f313ae3dfb12e7f901d0948afc83f10d3a0cc",
@@ -5939,6 +5969,11 @@
    "receipts/P15_CR_cosmology/P15_the_three_parameter_comb_fails_its_validation_because_the_peak_spacing_DRIFTS_and_the_missing_parameter_is_the_one_the_sector_is_about.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47339659857",
     "since": "2e8f313ae3dfb12e7f901d0948afc83f10d3a0cc",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_tilts_anti_correlation_is_the_pivot_and_the_limits_model_reads_its_parameter_vector_in_two_units.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47347395693",
+    "since": "4a3d5fe31eab0b230e55c07fe9f9ad51169a3329",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_transfer_is_the_same_object_as_the_vacuum_spectrum_and_the_crossing_carries_no_wavenumber.py": {
