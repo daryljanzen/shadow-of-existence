@@ -145,6 +145,11 @@ jobs:
     name: compile — 17 papers through LaTeX
     if: github.ref == 'refs/heads/main' || github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    # r7953 (69), on node 70's r7951+70.1: the 12-03 dispatch ran WITH the per-connection timeouts below and
+    #   still sat in apt for the full 360-min default -- a trickling mirror never trips a connection timeout.
+    #   So each apt call now also has a wall clock (update 10 min, install 90 min, killed if it ignores the
+    #   signal), and the job has a ceiling: compile itself takes about 6 min once texlive is in.
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
         with: { lfs: true }
@@ -157,9 +162,9 @@ jobs:
       # in it for an hour); the per-connection timeout turns a stall into a failed fetch that the retries cover.
       - run: |
           APT="-o Acquire::Retries=5 -o Acquire::http::Timeout=60 -o Acquire::https::Timeout=60"
-          sudo apt-get $APT update
-          sudo apt-get $APT install -y texlive-full latexmk \
-            || { sudo apt-get $APT update && sudo apt-get $APT install -y --fix-missing texlive-full latexmk; }
+          upd() { sudo timeout -k 30s 10m apt-get $APT update; }
+          ins() { sudo timeout -k 60s 90m apt-get $APT install -y "$@" texlive-full latexmk; }
+          { upd || upd; } && ins || { upd; ins --fix-missing; }
       - run: python3 corpus/check_compile.py
 
   receipts:
