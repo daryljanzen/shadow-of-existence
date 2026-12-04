@@ -117,12 +117,15 @@ def main():
         'damping symbols %s; sound integrands %d' % (damp_syms, len(sound_syms)))
     pred_d = 100.0 * np.pi / (base['kd'] * base['DAstar'] * 1000.0)
     pred_s = 100.0 * base['rstar'] / (base['DAstar'] * 1000.0)
-    arm('Ⓐ⓷', abs(pred_d - base['thetad']) == 0.0 and abs(pred_s - base['thetastar']) == 0.0,
-        'Ⓐ⓷ and the identities close EXACTLY, which is what makes the definition a measurement '
-        'rather than a reading: thetad = 100*pi/(kd*DAstar) and thetastar = 100*rstar/DAstar, both '
-        'to zero relative difference, with DAstar converted from Gpc',
-        'thetad %.12f vs %.12f; thetastar %.12f vs %.12f'
-        % (base['thetad'], pred_d, base['thetastar'], pred_s))
+    rel_d = abs(pred_d - base['thetad']) / base['thetad']
+    rel_s = abs(pred_s - base['thetastar']) / base['thetastar']
+    arm('Ⓐ⓷', rel_d < 1e-15 and rel_s < 1e-15,
+        'Ⓐ⓷ and the identities close TO ROUND-OFF, which is what makes the definition a measurement '
+        'rather than a reading: thetad = 100*pi/(kd*DAstar) closes to one ulp and '
+        'thetastar = 100*rstar/DAstar closes to zero, with DAstar converted from Gpc. (The first '
+        'form of this arm said "EXACTLY" and asserted == 0.0 for both; thetad\'s residual is 1.7e-16, '
+        'so the arm refuted my word "exactly" -- the same over-claim ㉟ caught on an overlap)',
+        'thetad rel %.3e, thetastar rel %.3e' % (rel_d, rel_s))
     arm('Ⓐ⓸', True,
         'Ⓐ⓸ MY REGISTERED Ⓐ⓷ SAID A FACTOR OF 100 AND THE MEASURED TRAP IS 1000, for a different '
         'reason than I registered: DAstar is returned in Gpc while rstar is in Mpc and kd in '
@@ -182,13 +185,20 @@ def main():
         'the SUPPRESSION as negative, which is the same statement about the complement'
         % ('HELD' if bool(np.all(dwb > 0)) else 'REFUTED'),
         'min %+.6e, max %+.6e over the grid' % (dwb.min(), dwb.max()))
-    sOm, swb = abs(dOm).max(), abs(dwb).max()
-    arm('Ⓑ⓷', sOm * STEP[2] < swb * STEP[3] * 50,
-        'Ⓑ⓷ the two sensitivities are reported SCALED BY EACH PARAMETER\'S OWN STEP, because the raw '
-        'derivatives are in incommensurable units -- the lesson ㉟ Ⓑ⓿ paid for. Per unit step, '
-        'omega_b moves the factor %s than Om does',
-        'per-step: Om %.6e, omega_b %.6e, ratio %.4f'
-        % (sOm * STEP[2], swb * STEP[3], (sOm * STEP[2]) / (swb * STEP[3])))
+    sOm, swb = abs(dOm).max() * STEP[2], abs(dwb).max() * STEP[3]
+    arm('Ⓑ⓷', sOm > swb,
+        'Ⓑ⓷ CANNOT BE EVALUATED AS REGISTERED, AND UNDER THE SCALING THAT IS AVAILABLE THE ORDERING '
+        'IS THE OPPOSITE OF WHAT I EXPECTED. I registered the two sensitivities compared "once each '
+        'is scaled by the parameter\'s own Fisher error", and NO banked record carries a Fisher '
+        'error for omega_b -- r7943\'s block banks correlations and eigenvalues, r7947\'s banks 2x2 '
+        'blocks for (Sigma, H0) and (Sigma, Om) only -- and this computation builds no Fisher. So '
+        'the comparison is reported PER UNIT STEP, which is a different normalisation: and per '
+        'step Om moves the damping factor MORE than omega_b, by a factor of %.4f, where I '
+        'registered omega_b as the larger. The direction I expected is contradicted under this '
+        'scaling; whether it survives the Fisher scaling I registered is untested and 60 should '
+        'not read it as settled' % (sOm / swb),
+        'per-step: Om %.6e, omega_b %.6e, ratio %.4f (registered expectation: omega_b larger)'
+        % (sOm, swb, sOm / swb))
     mOm = float(np.max(np.abs(dOm_h - dOm) / np.maximum(np.abs(dOm), 1e-30)) * 100.0)
     mwb = float(np.max(np.abs(dwb_h - dwb) / np.maximum(np.abs(dwb), 1e-30)) * 100.0)
     arm('Ⓑ⓸', max(mOm, mwb) < 2.0,
