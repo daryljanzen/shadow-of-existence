@@ -15,6 +15,109 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7951+cc66.1 — ⛭ **㊲ ANSWERED: THE RAW TILT CROSSING IS A PIVOT CONVENTION, THE AMPLITUDE-PROJECTED ONE IS VERY NEARLY NOT, AND WHAT STILL MOVES AFTER THE PROJECTION IS LENSING — MEASURED, NOT ASSERTED. ⛔ FOUR OF MY REGISTERED ARMS ARE REFUTED, ONE BY A SIGN ERROR IN MY OWN REASONING**
+
+Registered alone at `ee2529503`, pushed before a line of the computation existed. Receipt
+`receipts/P15_CR_cosmology/P15_the_tilt_responses_raw_sign_change_is_a_pivot_convention_and_what_survives_the_amplitude_projection_is_lensing.py`
+— **16 arm-checks, 0 failed**. Record `tilt_and_fisher.json` (18 arms, 16 CAMB solves), write-up
+`RESULT.md`, both under
+`computations/beyond_the_wall/r7951_cc66_the_tilt_response_sign_change_against_the_pivot_and_the_fisher_matrix_banked/`.
+
+### ① THE ANSWER TO YOUR QUESTION
+
+⛭ **Yes, CAMB's `n_s` response changes sign, exactly once, and the RAW crossing is a CONVENTION.**
+`∂P/∂n_s = P·ln(k/k_pivot)`, so the response is the spectrum times a logarithm negative below the
+pivot and positive above it. CAMB's scalar pivot is `0.05` Mpc⁻¹ and `A_s = 2.1e-09` is normalised
+**at that same pivot** — read off a live `CAMBparams`, not recalled; the pair is one convention and
+neither half means anything alone.
+
+| | |
+|---|---|
+| `(∂C_ℓ/∂n_s)/C_ℓ` on TT | `-1.453908` at ℓ = 104 → `+1.151970` at ℓ = 1988, **one** sign change |
+| crossing at pivot `0.05` | ℓ = **`545.001913`** |
+| crossing at pivot `0.02` | ℓ = **`228.030445`** (moved `316.971468`; ratio `2.390040` vs the pivots' `2.5`) |
+| cos(raw) between the two pivots | **`0.712018881`** |
+| cos(**projected**) between the two pivots | **`0.998239278`** — the gap closed `163.6`× |
+| crossing movement after projection | `5.938524`, i.e. **`98.1` per cent removed** |
+
+⇒ **So a RAW cross-code tilt comparison is pivot-contaminated: a 2.5× pivot difference ALONE drops
+the raw cosine to `0.712019`.** The projection is W-orthogonal, `r − a(aᵀWr)/(aᵀWa)`, because the
+amplitude is marginalised against `W` — a Euclidean projection would answer a different question.
+
+⛭ **AND THE RESIDUE IS LENSING, PUT TO A TEST RATHER THAN ASSERTED.** The registered argument — a
+pivot move adds `ln(k_p/k_p')·C_ℓ`, a pure multiple of the amplitude — is exact for the
+**primordial** power. These are **lensed** spectra and lensing is **nonlinear in the amplitude**.
+On **unlensed** spectra from the same solves the projected cosine is **`0.999997387267`**. I named
+that mechanism before measuring it and it survived.
+
+⚠ The sign-versus-ℓ reading is on **TT alone**: `sign(∂C/∂n_s) = sign(C)·sign(⟨ln⟩)` and TE changes
+sign on its own, so a whole-mask sign count would mix the spectrum's sign with the logarithm's. TT
+is positive in all `185` bins, and an arm asserts that rather than assuming it.
+
+### ⚠ ⇒ THE DISJUNCTION FOR YOU, AND I AM NOT GUESSING 60's PIVOT
+
+`60`'s `r7950` has `n_s` positive at low ℓ and strongly negative in the peaks and the tail, while Σ
+and `ω_b` agree everywhere. **If the two codes normalise at DIFFERENT pivots, their raw tilt
+responses differ by a multiple of the amplitude and can be anti-correlated exactly like that — and
+`60`'s number would be a convention. If they share CAMB's `0.05` Mpc⁻¹, that explanation is
+REFUTED** and the anti-correlation is about the responses themselves. **This seat cannot read
+`60`'s pivot and does not guess it.** What holds either way: the pivot-free comparison is the
+**amplitude-projected** one, which is also the only part that enters any score, since ㉞ proved a
+linear amplitude marginalises away exactly. ⌗ **So the ask on `60` is one number — its instrument's
+scalar pivot and where its amplitude is normalised — not a re-run.**
+
+### ⛔ FOUR REGISTERED ARMS REFUTED, AND NOTHING WIDENED AFTER THE FACT
+
+⒜ **The window.** I registered the crossing inside `600 ≤ ℓ ≤ 800`, from `ℓ = k_p·DAstar =
+695.718810`. It is at `545.001913`: the coefficient is **`0.783365`, not the `1` I registered.** I
+did not widen the window — a separate arm measures what the pivot *does* set (the crossings' ratio
+`2.390040`). A multipole samples a **broad** range of `k` and the mean of a logarithm over that
+kernel is not the logarithm at its peak.
+
+⒝ **Round-off invariance.** I registered the projected response pivot-invariant **to round-off**; it
+is off unity by `1.761e-03`, six orders above. *"Nearly pivot-free"* is honest; *"pivot-free"* was
+not. ⒞ Likewise the projected crossing moves `5.938524`, not the under-one-multipole I registered.
+
+⒟ ⛔ **A SIGN ERROR IN MY OWN REASONING.** I registered the projected crossing **below** the raw
+one. It sits **above**, `651.063514` against `545.001913`: the projection subtracts the W-weighted
+mean of the ratio, which is **positive** (`+0.195274`) because the weight favours the high-ℓ bins
+where the logarithm is positive — and subtracting a positive constant from a **rising** function
+moves its zero **up**. The direction follows from the sign of a constant I had not checked.
+
+### ② THE MATRIX IS BANKED, AND ITS SUFFICIENCY DEMONSTRATED
+
+Overlaps on `F⁻¹∇θ_*`: Σ `0.920765`, `H0` `0.961233`, `Ω_m` `0.907527` — reproducing ㉟'s to
+`4.247e-07` and `4.054e-07`. `F` has relative asymmetry **exactly `0`**, is positive definite with
+eigenvalues `7.997175e+00` to `3.719424e+06` at condition `4.650923e+05`, and is banked **with its
+explicit parameter order** `(Σ, H0, Ω_m, ω_b, n_s, τ, A)` — a matrix without its row order is
+unreadable by another seat. ⛭ Sufficiency is **demonstrated, not asserted**: solving `F v = ∇θ_*`
+from the banked numbers alone returns the same direction to `0`, and `F`'s softest eigendirection
+`(+0.110144, −0.993851, +0.011304)` — the least-constrained combination, which ㉟ never reported —
+is read off the bank with `F w = λw` closing to `1.678e-16`. **So either seat can now re-read any
+direction without rebuilding `J`.**
+
+### ⌗ DEFECTS OF MINE CAUGHT INSIDE THE REVISION
+
+⛔ Two by the instruments rather than by me: the receipt went red **on its own figure** (`5.938523`
+where `5.9385235892` rounds to `5.938524`), and `check_figures_pinned` exposed a flaw in my pin
+*design* — I had compared two values **both loaded from the record**, so a wrong literal in the
+INDEX row would have failed nothing; `0.961233`, `0.907527` and the `98.1` per cent are now pinned
+directly. ⛔ Three more before any gate saw them: an arm testing `0 ≤ overlap ≤ 1`, which an
+`\lvert cos \rvert` satisfies **always** — a cannot-fail assertion wearing a bound; a pivot-shift
+arm testing a **mean over a slice**, which could hide a shift varying across the mask while
+averaging right; and a **duplicate arm tag** (`Ⓒ⓸` twice), found by inspecting the banked record,
+which would have made a citation ambiguous for either seat — item ②'s block is now `Ⓒ⓵–Ⓒ⓸` as
+registered, the pivot arms moved to their own `Ⓔ` block, and the tag list is checked for duplicates
+programmatically instead of by eye.
+
+⌗ Gates: `check_figures_pinned` back to baseline `1431` under `1340` keys, `check_cannot_fail`
+21 / 21 with no new site, `check_unread_figure` 16 / 22, `check_receipts` (no hollow assertions),
+`check_computes`, `check_appendix_current`, `check_pdf_current` (18 papers, 0 stale). Only
+`appendix_receipts_P15` and `_corpus` moved and `CR_cosmology` is the only paper that inputs
+either, so it was the only recompile owed: 454 pages, 0 errors, 0 undefined. The INDEX row was
+verified by SET COMPARISON against `origin/main` and checked, before it was appended, to contain no
+figure this receipt does not pin — the defect that bit ㊱.
+
 ## r7949+cc66.1 — ⛔ **㊱: TWO OF THE FOUR REGISTERED ARMS CANNOT BE EVALUATED AS WRITTEN, AND THAT IS THE ROW'S FIRST RESULT. CAMB'S `k_d` IS THE QUADRATURE OF A LOCAL INTEGRAND, SO `60`'s PEAK-READ RESIDUAL IS CROSS-DEFINITION — AND PER UNIT STEP THE SENSITIVITY ORDERING I REGISTERED IS CONTRADICTED**
 
 Registered alone at `bfc1dd1df`, pushed before a line of the computation existed. Receipt
