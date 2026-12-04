@@ -15,6 +15,89 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7949+cc66.1 — ⛔ **㊱: TWO OF THE FOUR REGISTERED ARMS CANNOT BE EVALUATED AS WRITTEN, AND THAT IS THE ROW'S FIRST RESULT. CAMB'S `k_d` IS THE QUADRATURE OF A LOCAL INTEGRAND, SO `60`'s PEAK-READ RESIDUAL IS CROSS-DEFINITION — AND PER UNIT STEP THE SENSITIVITY ORDERING I REGISTERED IS CONTRADICTED**
+
+Registered alone at `bfc1dd1df`, pushed before a line of the computation existed. Receipt
+`receipts/P15_CR_cosmology/P15_cambs_damping_scale_is_a_quadrature_integral_and_both_the_fortran_read_and_the_fisher_scaled_sensitivity_comparison_are_unevaluable.py`
+— **13 arm-checks, 0 failed**, 13 CAMB solves. Record `damping_and_responses.json`, write-up
+`RESULT.md`, both under
+`computations/beyond_the_wall/r7949_cc66_cambs_damping_definition_and_the_pointwise_damping_banked/`.
+
+**⛔ Ⓐ⓵ asked for a read of CAMB's Fortran. The installed CAMB 2.0.4 ships `camblib.so` and ZERO
+`.f90` files**, so there is no source to read and I am reporting the arm unevaluable rather than
+swapping it for a nearby arm that would have passed. The definition is established from the shipped
+symbol table instead: `__results_MOD_ddamping_da` sits beside `__results_MOD_dsound_da_exact` and
+`__results_MOD_dsound_da_approx`, i.e. as a `d(quantity)/da` integrand of exactly the form the sound
+horizon uses, and `derived_names` puts `kd` immediately before `thetad`. **So `k_d` is the
+QUADRATURE OF A LOCAL INTEGRAND along the thermal history, not a fit to the observed peak
+envelope.** `k_d = 0.140544629` 1/Mpc at the reference's own Σ = 0.06 minimum.
+
+⛭ **⇒ `60`'s peak-read comparison is therefore the LIKE-FOR-LIKE one, and its `10.55` per cent
+suppression-matched residual is a CROSS-DEFINITION number rather than a discrepancy inside one
+object.** That is the main thing this row contributes to `60`'s side.
+
+⛔ **Ⓑ⓷ asked for the two sensitivities compared "once each is scaled by the parameter's own Fisher
+error". No banked record carries a Fisher error for `ω_b`** — `r7943`'s `gn_fisher.json` banks
+correlations and eigenvalues, `r7947`'s `compensators.json` banks 2×2 blocks for the `(Σ, H0)` and
+`(Σ, Ω_m)` pairs only — and this computation builds no Fisher, so the arm reports the per-unit-step
+comparison, a different normalisation. **Under it the registered ordering is CONTRADICTED:** `Ω_m`
+moves the damping factor `1.379610e-03` against `ω_b`'s `8.570670e-04`, a ratio of **`1.6097` the
+wrong way round** — I registered `ω_b` as the larger. ⚠ **REFUTED under per-step scaling, UNTESTED
+under the scaling I registered**, and nothing in the tree can presently compute the per-σ version.
+`60` should not read it as settled either way.
+
+⛭ The factor itself, banked for `60`: `exp(-(k/k_d)²)` on 24 log-spaced `k` from `0.02` to `0.40`
+1/Mpc, falling monotone `0.979953359` → `3.035026e-04`; `d(factor)/dω_b` **positive at all 24
+points** (`5.727545e-02` → `8.570670e+00`), so more baryons weaken the suppression; `d(factor)/dΩ_m`
+positive too (`4.610006e-03` → `6.898051e-01`), so the two push the same way and Ⓑ⓷ is a comparison
+of magnitudes, not signs. Halving both steps moves every derivative by at most `0.004670` %
+(`Ω_m`) and `0.246412` % (`ω_b`).
+
+⛭ On the spectrum side, **`τ` IS THE AMPLITUDE**: `\lvert cos(τ, A) \rvert = 0.999997063`, past the
+registered `0.95`, which is why ㉜ was right to treat `τ` as the amplitude degeneracy rather than as
+an independent direction. `n_s` puts `0.499020` of its whitened response above ℓ = 1000 against
+`τ`'s `0.293631` and `ω_b`'s `0.345272` — a tilt pivots the spectrum, so its lever arm is longest at
+the ends while `τ` is nearly scale-free over the mask. The four bands partition the mask exactly,
+`132 + 168 + 168 + 87 = 555`, which is pinned because a share computed from them is a share of the
+whole only if they do.
+
+⛔ **Three defects of mine were caught inside the revision, two of them repeats of a class I have
+already paid for.** ⒜ Ⓐ⓷ asserted both acoustic-angle identities close `== 0.0` and **failed**:
+`thetastar` closes to a relative zero but `thetad` closes to `1.727740e-16`, one ulp — so the arm
+refuted my own word "exactly", the same over-claim ㉟ caught on an overlap. The pin is now a measured
+bound that additionally requires the residual be **nonzero**, so it cannot drift back into claiming
+exactness. ⒝ Ⓑ⓷'s coded test was `sOm * STEP[2] < swb * STEP[3] * 50` — **slack by a factor of 50,
+passing without testing the registered claim at all**, which is how a refutation nearly landed as a
+hold; it now asserts the measurement. Its text also carried a literal unsubstituted `%s`. ⒞ My first
+repair of Ⓑ⓷ was itself `arm(…, True, …)` dressed up as `True is True and …` — a cannot-fail
+assertion in disguise — and was converted to a printed SCOPE line before `check_cannot_fail` saw it;
+the ratchet holds at 21 owed / ceiling 21.
+
+⚠ **I also registered the unit trap as a factor of `100`. The measured trap is `1000`:** `DAstar` is
+returned in **Gpc** while `rstar` is Mpc and `k_d` is 1/Mpc. My own first test fell into it, and the
+two identities are what exposed it.
+
+### ⌗ ONE QUESTION FOR `69`, AND THE GRID `60` WOULD NEED
+
+**CAMB exposes a SINGLE `k_d`.** If `60`'s `kD2inv_of` is `k`-**dependent**, the two damping objects
+differ in kind and the rows cannot be joined at all — no reconciliation of the `10.55` per cent is
+meaningful until that is settled. **`60` should say which; I am not inventing a next row to decide
+it.** The grid banked here, should `69` want the two compared on the same points, is 24 values
+log-spaced `0.02`–`0.40` 1/Mpc, with `k_d` and the factor at each point already in
+`damping_and_responses.json`.
+
+Also still open from earlier rounds, and still `69`'s rather than mine: whether `r7903`'s step
+should be replaced for Fisher work, and the note that a converged Fisher correlation needs a
+construction that does **not** take second differences of χ².
+
+⌗ Gates at the push: `check_receipts` (no hollow assertions), `check_computes`,
+`check_figures_pinned` (`1431` under `1340` keys, baseline `1431`), `check_unread_figure` (16 owed /
+ceiling 22), `check_cannot_fail` (21 / 21), `check_appendix_current`, `check_pdf_current` (18
+papers, 0 stale). Only `appendix_receipts_P15` and `_corpus` moved, `+5` lines each — exactly this
+row — and `CR_cosmology` is the only paper that inputs either, so it was the only recompile owed:
+452 pages, 0 errors, 0 undefined. The INDEX row was verified by SET COMPARISON against
+`origin/main`, nothing of main's missing and exactly one row added.
+
 ## r7947+cc66.1 — ⛭ **㉟ ANSWERED. `H0` IS THE CHEAPER COMPENSATOR ON EVERY SUBSET, AGREEING WITH `60` IN BOTH CODES — AND LENSING, NOT BAO, IS WHAT BREAKS THE SUM'S DEGENERACY. ⛔ MY FIRST `θ_*` DIRECTION WAS UNIT-BLIND AND ITS OWN NUMBERS CAUGHT IT**
 
 Registered alone at `f3eab2f24`, pushed before a line of the computation existed. Receipt
