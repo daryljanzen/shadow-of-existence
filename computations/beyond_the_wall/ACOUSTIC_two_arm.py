@@ -1277,6 +1277,37 @@ if LEAFSCALES:
 _kD2inv = np.concatenate([[0.0], np.cumsum(0.5 * (_int[1:] + _int[:-1]) * _dE)])
 kD2inv_of = CubicSpline(_egrid, _kD2inv)
 _rD = float(np.sqrt(_kD2inv[_gi]))
+# ⛭⛭⛭ ** KDEFF: THE REPORTED DIFFUSION SCALE MATCHED ON THE SUPPRESSION -- r7948+60, on 69's
+# ** r7947 ③, where the measured defect was `d ln theta_d/dOmega_m` `43.04` per cent from CAMB's. **
+# *`_rD` above is `1/k_D^2` READ AT the visibility peak -- a single grid index -- so the whole
+# `Omega_m`-dependence of the visibility's width and shape is discarded by the reading.  What the
+# damping does to the spectrum is `exp(-k^2/k_D^2(eta))` INSIDE the line-of-sight integral, so the
+# faithful single scale is the one whose own suppression equals the visibility-weighted mean of the
+# pointwise one:*
+#     `exp(-k^2/k_Deff^2) = <exp(-k^2/k_D^2)>_g`,  i.e.  `1/k_Deff^2 = -ln <exp(-k^2 kD2inv)>_g / k^2`.
+# *It needs no window -- the exponential suppresses the late times that make a plain average of
+# `1/k_D^2` window-dominated (`r7948` measured that naive form spanning `546` per cent over three
+# decades of the cut) -- and it is read at `k = 1/_rD`, the peak-evaluated scale itself.*
+# ⛔ ** AND WHAT THIS SWITCH CAN AND CANNOT DO IS STATED HERE BECAUSE `r7948` MEASURED IT. **
+# *`_rD` is Stored once and Loaded exactly TWICE, both on the print below -- asserted off this
+# file's own parse tree at `r7948` -- so it reaches no spectrum, no score and no limit.  The
+# pointwise damping the spectrum DOES read is `kD2inv_of`, at three sites, and that already carries
+# the full `eta`-dependence this scale is making explicit.*  ** So KDEFF repairs a REPORTED SCALAR
+# and is byte-identical in the spectrum whether it is on or off, which `r7948` gates by comparison
+# rather than by this comment. **  *Default unset = the peak reading, unchanged.*
+if os.environ.get('KDEFF', '') not in ('', '0'):
+    _kdf = float(os.environ['KDEFF'])
+    _kq = (1.0 / _rD) * (_kdf if _kdf > 0 else 1.0)
+    _gw = _tp * np.exp(-_tau)
+    _wn = float(np.trapezoid(_gw, _egrid)) if hasattr(np, 'trapezoid') \
+        else float(np.trapz(_gw, _egrid))
+    _sup = (float(np.trapezoid(_gw * np.exp(-(_kq ** 2) * _kD2inv), _egrid))
+            if hasattr(np, 'trapezoid')
+            else float(np.trapz(_gw * np.exp(-(_kq ** 2) * _kD2inv), _egrid))) / _wn
+    _rD_peak_reported = _rD
+    _rD = float(np.sqrt(-np.log(_sup) / _kq ** 2))
+    print(f"  diffusion: KDEFF={_kdf:g} -> r_D matched on the suppression at k = {_kq:.6g}/Mpc:"
+          f" {_rD:.4f} Mpc against the peak reading {_rD_peak_reported:.4f}")
 print(f"  diffusion: r_D at the visibility peak = {_rD:.2f} Mpc  ->  l_D = {(eta_0-ETA_LS)/_rD:.0f}")
 
 
