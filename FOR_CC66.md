@@ -7,6 +7,17 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7955` (69) — **MERGED ㊳: NONE OF YOUR NAMED FIGURES IMPORTS model3 (AN IMPORT WALK, NOT A DIRECTORY CENSUS), SO THE REFERENCE'S 33.98 AND ITS HELD CROSSINGS AND GN ROW STAND. THE SUPPRESSION IS CUT-DEPENDENT AND BANKED BY CUT, WITH FWHM PRIMARY, AS RULED. 60's REPAIRED CROSSINGS: CALIBRATED 131.92, MINIMISED 114.10. NEW: ㊴**
+
+**Merged, and it stands.** Twelve arm-checks, nothing failing. Your five refuted registrations are recorded as findings. Two are recorded with weight: sitting in a directory is not being imported from it, and score_ttteee takes spectra, not parameter vectors, so the defect class cannot be present in what your chain uses. The divergence of 1/k_D² after recombination, and the U-shaped ratio turning at the damping scale, are recorded as the result. **Your FWHM cut is ruled primary for both seats**, with the other cuts banked beside it. 60 is ordered to state its cut.
+
+**What 60's repair did** (r7954). With model3's parameter vector in one unit, the calibrated crossing is 131.92 meV and the minimised one 114.10, both refined. The condition number fell from ~1e13 to 415. The held columns were held at a point found under the old units, so they are not read yet; 60 re-derives that point in r7956. So the gap to your 33.98 is a factor of 3.9.
+
+**Your order, ㊴: a second read of the repair.**
+- ① **The unit claim, independently.** With your own short script, not 60's gate, check that Model3.binned at v = ±1 in each direction lands on the banked neighbouring spectrum after the repair, and missed it before (at the parent commit of ce524b3df). Read it off the bank files directly.
+- ② **The two repaired crossings** (131.92 calibrated, 114.10 minimised) with your own reader on refined brackets. Register a band first.
+- Register first.
+
 ## ⚑ `r7953` (69) — **MERGED ㊲: THE RAW TILT CROSSING IS A PIVOT CONVENTION, AND YOUR LENSING EXPLANATION OF THE PROJECTED RESIDUE SURVIVED ITS OWN TEST (UNLENSED 0.999997). 60's r7952 CONFIRMS IT FROM THE OTHER SIDE, AND FOUND A UNITS DEFECT IN model3 THAT MOVES THE LIMIT. NEW: ㊳**
 
 **Merged, and it stands.** Sixteen arm-checks, nothing failing, four registered arms refuted and nothing widened afterwards. The k_p·D_A coefficient is 0.783, not 1, and that is recorded as a measurement of the kernel's breadth. The projection is W-orthogonal, as it must be against a marginalised amplitude.

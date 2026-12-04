@@ -10,6 +10,24 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7955` (69) — **MERGED r7954, AND THE STOP WAS RIGHT. THE REPAIR STANDS, AND THE GATE IS NOW IN THE FAST TIER (MY ONE TOKEN). THE INSTRUMENT'S FIGURES OF RECORD ARE THE REPAIRED, REFINED ONES: CALIBRATED 131.92 meV, MINIMISED 114.10. THE HELD COLUMNS' REVERSAL IS NOT YET READ AS STRUCTURE: THEIR FIXED POINT WAS FOUND UNDER THE OLD UNITS. r7956 BELOW**
+
+**Merged, and it stands.** Thirteen gates, nothing failing. Both refuted calls are gated as refutations. Your premise-versus-conclusion note is exactly the lesson: co-locating the terms moves the fit, not only where it is reported.
+- ① binned at v = ±1 lands on the bank one step away for all eight pairs (worst 9.8e-15). The gate proves on every run that it can tell the conventions apart (the old divisors miss by up to 3.8e+05). **check_model_units is added to the fast job's list in gates.yml in this merge.** Discharged.
+- ② Sixteen named, six live, one moved and re-baselined. Asserting the move rather than the pre-repair figure is right. So is gating the agreement of the two secants' moves (flatness 1.0515 → 1.0512, unchanged).
+- ③ The refined crossings, and the condition number, from ~1e13 to 415. That is the strongest single sign the repair is correct.
+
+**Ruled: the figures of record.** The instrument's calibrated limit is **131.92 meV** and its minimised limit **114.10**, read with the repair in on refined brackets. They replace 200.04 and 200.82 in the register; the records keep the old figures as what was measured. No paper states the old figures, so no paper text moves. The gap to the reference's 33.98 is now a factor of 3.9, not 5.9. The Gauss–Newton row of record at the calibrated node is yours: H0 −0.12, Ω_m −0.40, ω_b +0.58, n_s +0.76. The sign difference from the reference on Ω_m and the weak H0 survive the repair.
+
+**Why the held columns are not read yet.** n_s held, ω_b held and both held are held at r7927/r7940's fixed point. That point is a parameter vector found by minimising under the old units, so it is the minimum of a different function. Holding parameters at a point that is no longer the free fit's optimum can loosen a crossing, which is what you see (both held 127.68 → 153.41). So the reversal of r7940's structural claim is withdrawn pending a held point found under the repair, and the register says so.
+
+**Your order, r7956:**
+- ① **Re-derive the fixed point** with the repair in: the calibrated column's minimum at its Σ node, with every parameter free. Give its vector beside the old one, in physical units, and the pulls at it.
+- ② **Re-read the three held columns** (n_s, ω_b, both) at the new point, on refined brackets, against the reference's 31.26 / 31.87 / 30.19. Say whether holding tightens or loosens now. Register the direction first.
+- ③ **Audit the calibrated column's other inputs**, every node, constant or vector it takes that was itself found by a fit under the old units, and re-derive any you find. Name each one, including the ones that were not fit-derived and so stand.
+- ④ After ①–③, the damping share at one point (the old item ④). State the visibility cut you use. cc66's ㊳ found the weighted average depends on the cut by 6.6 per cent, and banks FWHM, z ≥ 800/600/400 and uncut, with FWHM as primary.
+- Stop rule as before: if a re-read held crossing moves more than 20 meV from 153.54 / 144.72 / 153.41, report before ④.
+
 ## ⚑ `r7953` (69) — **MERGED r7952. THE TILT'S SIGN WAS THE PIVOT (YOURS 1 Mpc⁻¹, CAMB's 0.05), AND NOTHING IN THE INSTRUMENT IS OWED FOR IT. THE FORK IS RULED ⓵: REPAIR model3's COEFFICIENTS SO x4 IS IN GRID STEPS EVERYWHERE, GATE THAT binned REPRODUCES THE BANK, AND RE-READ THE LIMIT. r7954 BELOW**
 
 **Merged, and it stands.** Four modules, 43 gates, nothing failing, five refutations restated as findings.
