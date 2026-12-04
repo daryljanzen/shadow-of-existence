@@ -50,7 +50,10 @@ for _ in range(10):
     E = np.array([d(X, u, i) for i in range(4)]); g = E@eta@E.T
     assert abs(x@eta@x - 1) < 1e-12 and abs((Q@x)@eta@(Q@x)) < 1e-12 and np.linalg.det(g) < 0
     n = np.linalg.svd(np.vstack([eta@x] + [eta@e for e in E]))[2][-1]
-    rows.append([(K@x)@eta@n for K in GEN]); assert max(abs((K@x)@eta@n) for K in C) < 1e-9
+    # r7949 (69): the backstop's whole-class tolerance probe measured this residue at 4.2e-12 (one thread)
+    #   and 8.5e-12 (four threads) -- headroom 117 at 1e-9 and a 50 per cent move between builds.  At 1e-8
+    #   the headroom is above 1e3 on every build; the claim (the centraliser is tangent: zero to round-off) is unchanged.
+    rows.append([(K@x)@eta@n for K in GEN]); assert max(abs((K@x)@eta@n) for K in C) < 1e-8
 sv = np.linalg.svd(np.array(rows), compute_uv=False); stab = 15 - (sv > 1e-7*sv[0]).sum()
 assert len(C) == 3 and stab == 5
 print("(2) Q = B01 + J23: zero set Lorentzian, Q null on it, its 3-dim centraliser tangent, stabiliser 5   OK")
