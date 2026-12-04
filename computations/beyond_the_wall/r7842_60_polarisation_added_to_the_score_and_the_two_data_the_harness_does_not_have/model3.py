@@ -160,8 +160,23 @@ class Model3:
             for k in KEYS4:
                 mp = _bin_through(ops, *raw[k]['p'])[self.ok]
                 mm = _bin_through(ops, *raw[k]['m'])[self.ok]
-                g[k].append((mp - mm) / (2 * R.STEP[k]))
-                h[k].append((mp - 2 * b + mm) / R.STEP[k] ** 2)
+                # ⛔⛭⛭ r7954 (60), ON ORDER r7953's RULING ⓵ OF THE r7952 FORK -- THE UNITS REPAIR.
+                #   ** `binned` expands this series in `x4`, and `phys`, `chi2_barrier` and the BAO
+                #   term `chi2` adds all read that SAME `x4` as an offset in GRID STEPS.  The two
+                #   divisors below made the series a Taylor expansion in PHYSICAL units instead, so
+                #   the CMB term and the BAO term of one `chi^2` sat at two cosmologies -- `3.8778`
+                #   per cent apart in `Omega_m` at the calibrated node -- and `chi2_barrier`'s
+                #   `|x4| <= 6` bounded nothing. **
+                #   ⇒ *For `v` in steps the coefficients ARE these differences, undivided: then
+                #   `b + g + h/2` at `v = +1` is exactly `mp`, which is the bank's own point.  That
+                #   identity is now a gate (`corpus/check_model_units.py`), because `r7952` showed
+                #   no cosine test can catch this class: a cosine is invariant under a positive
+                #   rescaling of either vector, and `1/STEP` is one positive number per parameter.*
+                #   ⌗ The CMB model as a function of PHYSICAL `Omega_m` is the SAME function before
+                #   and after -- `(mp - mm)/(2 STEP)` IS `dm/dOmega` -- so every cosine, share and
+                #   condition number this line published stands.  What moves is the POINT.
+                g[k].append((mp - mm) / 2.0)
+                h[k].append(mp - 2 * b + mm)
             b0[k] = b
         self.g = {k: CubicSpline(_SG, np.asarray(g[k]), axis=0) for k in KEYS4}
         self.h = {k: CubicSpline(_SG, np.asarray(h[k]), axis=0) for k in KEYS4}
