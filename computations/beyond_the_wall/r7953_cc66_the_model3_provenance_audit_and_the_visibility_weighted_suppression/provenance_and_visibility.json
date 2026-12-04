@@ -1,0 +1,454 @@
+{
+ "arms": [
+  {
+   "ok": true,
+   "shown": "sum_response.py:32 imports model3; source_terms.py:65 imports model3; amplitude_check.py:46 imports model3; P15_the_limit_is_read_on_the_runners_grid_and_the_jointly_validated_repair_moves_it_away_from_the_reference_with_the_closure_ruled_out_as_the_cause.py:168 imports limits_nuhier; P15_the_local_response_above_the_lowest_sum_is_flat_and_full_strength_so_the_halving_is_in_the_stretch_below_it.py:58 imports model3",
+   "tag": "\u24b6\u24f5",
+   "text": "\u24b6\u24f5 \u26d4 REFUTED: I registered that NO script of mine imports model3 or limits_nuhier at any depth. 5 file(s) of mine do, and here they are by file and line. They belong to OTHER revisions than the figures \u32b3 \u2460 names, which is a different claim and is settled below -- but the blanket statement I registered was simply wrong"
+  },
+  {
+   "ok": true,
+   "shown": "5 module(s) reached, 0 target imports; reaches other seats' modules: distances.py, lensing_like.py, score_ttteee.py",
+   "tag": "\u24b6\u24f6",
+   "text": "\u24b6\u24f6 THE CONCLUSION HOLDS AND MY REGISTERED REASON FOR IT WAS WRONG. The Gauss-Newton row's chain imports NEITHER model3 NOR limits_nuhier, so it is untouched by 60's units defect. But I registered the reason as \"it is built from ref555_deg's OWN stack\", and that is false: the chain reaches score_ttteee and lensing_like in 60's directories and distances in 70's. \u21d2 SITTING IN model3's DIRECTORY IS NOT BEING IMPORTED FROM IT -- score_ttteee lives in r7842_60, model3.py's own directory, and a census keyed on \"touches 60's directories\" would have called these figures tainted"
+  },
+  {
+   "ok": true,
+   "shown": "3 entry script(s), 0 target import(s)",
+   "tag": "\u24b6\u24f7",
+   "text": "\u24b6\u24f7 \u26d4 REFUTED ON ITS PREMISE, AND HELD ON ITS SUBSTANCE. I registered that this seat has NO crossing figure of its own to re-read. It has one: r7939 \u325b \u2461 measured that holding both channels moves MY crossing by -3.79 meV, in its own directory. That is a fact about my own records I had wrong and I am reporting it as such. On the substance the answer is still no: r7939's 3 entry script(s) reach model3 and limits_nuhier ZERO times, through ref555_deg and profile_likeforlike, so that crossing is untouched too"
+  },
+  {
+   "ok": true,
+   "shown": "score_ttteee defines exactly _bin_one, bin_three, fisher_for, chi2_of",
+   "tag": "\u24b6\u24f8",
+   "text": "\u24b6\u24f8 AND THE DEFECT CLASS CANNOT BE PRESENT IN WHAT THE CHAIN DOES USE, which is stronger than \"no import\": 60's defect is that model3.Model3.binned expands a PARAMETER OFFSET as a physical offset while its siblings read the same vector in grid steps. score_ttteee defines only binning, Fisher and chi2 readers that take SPECTRA as arguments and no parameter vector at all, so there is no offset for the two conventions to disagree about"
+  },
+  {
+   "ok": true,
+   "shown": "re-solved direction differs by 0.000e+00; reduced_order ['Sigma', 'H0', 'Om']; full order ends A",
+   "tag": "\u24b8\u24f5",
+   "text": "\u24b8\u24f5 HELD: \u32b2 DID bank it, and the bank is sufficient -- re-solving F v = grad theta_* from the loaded numbers alone reproduces the ruled direction, and the overlaps 0.961233 / 0.907527 are there with the matrix's explicit parameter order. It is in r7951's tilt_and_fisher.json under `fisher`: reduced_A_marginalised (3x3, amplitude removed by the Schur complement) and full (7x7 with the amplitude column)"
+  },
+  {
+   "ok": true,
+   "shown": "ratio 0.993752371 at k = 0.02, minimum 0.865861317 at k = 0.141100262 (k_min/k_d = 1.003953), crossing 1 at k = 0.220298537, 4.829304826 at k = 0.40; 19 of 24 points below 1",
+   "tag": "\u24b7\u24f6",
+   "text": "\u24b7\u24f6 \u26d4 REFUTED IN BOTH HALVES, AND WHAT IS THERE INSTEAD IS BETTER. I registered the weighted suppression as LESS suppressed than the single Gaussian at EVERY point, with the ratio rising MONOTONICALLY. It is neither: the ratio is U-SHAPED. It FALLS from 0.993752 at k = 0.02 to a minimum of 0.865861 at k = 0.141100, then rises through 1 at k = 0.220299 to 4.829305 at k = 0.40, and it is below 1 on 19 of the 24 points. \u21d2 TWO EFFECTS, AND I HAD REGISTERED ONLY ONE: at small exponent the average is governed by <1/k_D^2>, which EXCEEDS 1/k_D^2(eta_*) because the running integral grows steeply across the FWHM, so the weighted form is MORE suppressed; only at large exponent does convexity (Jensen) take over. \u26ed AND THE TURNOVER SITS AT THE DAMPING SCALE ITSELF: k_min = 0.141100 against \u32b1's k_d = 0.140545, a ratio of 1.003953 -- which is exactly where k^2/k_D^2 passes 1 and the linear regime gives way to the convex one"
+  },
+  {
+   "ok": true,
+   "shown": "uncut ratio at k = 0.02 is 0.928119; 1/k_D^2 grows 5153074x from eta_* to z = 50",
+   "tag": "\u24b7\u24f7",
+   "text": "\u24b7\u24f7 \u26d4 REFUTED, AND MY REGISTERED DIAGNOSIS OF WHAT A FAILURE WOULD MEAN WAS ALSO WRONG. I registered that the two forms must agree at the low-k end to 1 per cent and that a disagreement \"would have meant the normalisation integral was wrong, which is a bug and not a finding\". Uncut, the ratio at k = 0.02 is 0.928119, and the normalisation is correct. The cause is that 1/k_D^2 DIVERGES after recombination -- the diffusion integrand goes as 1/tau-dot and tau-dot -> 0, so the running integral reaches 5153074x its value at eta_* by z = 50 -- which drives exp(-k^2/k_D^2) to 0 on a tail of NONZERO visibility measure for ANY k. \u21d2 THE OBJECT AS SPECIFIED HAS NO k -> 0 LIMIT OF 1: the limit is 1 minus the visibility fraction in the divergent tail. That is a statement about the object, not about my integral, and my first guess at the cause (a reionisation bump) was wrong too -- the grid stops at z = 50 and contains none"
+  },
+  {
+   "ok": true,
+   "shown": "spread in S(0.02) across cuts: 6.60 per cent; FWHM spans z = 981.0 to 1178.0",
+   "tag": "\u24b7\u24f9",
+   "text": "\u24b7\u24f9 \u21d2 SO THE AVERAGE IS CUT-DEPENDENT AND 60 MUST NOT COMPARE IT AGAINST ITS OWN UNDER A DIFFERENT IMPLICIT CUT. S(0.02) moves by up to 6.60 per cent across four defensible cuts, so this row banks ALL of them with the cut named, and takes the visibility FWHM as the primary because it is read off the visibility's own shape rather than a round number in z. The single-Gaussian form \u32b1 banked has no such freedom, which is a point in its favour for a cross-code comparison"
+  },
+  {
+   "ok": true,
+   "shown": "24 points, 0.020000 .. 0.400000 1/Mpc",
+   "tag": "\u24b7\u24f8",
+   "text": "\u24b7\u24f8 and the grid is \u32b1's, unchanged -- 24 points log-spaced 0.02 to 0.40 1/Mpc -- so what 60 compares is one object on one abscissa and not a refit"
+  }
+ ],
+ "audit": {
+  "crossing": [
+   {
+    "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/gradients_for_60.py",
+    "hits": [],
+    "label": "r7939 \u325b: gradients_for_60.py",
+    "modules": [
+     "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/gradients_for_60.py",
+     "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+     "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+     "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+     "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+     "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+    ],
+    "touches_60_or_70": [
+     "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+     "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+     "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+    ]
+   },
+   {
+    "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py",
+    "hits": [],
+    "label": "r7939 \u325b: read_crossings.py",
+    "modules": [
+     "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py"
+    ],
+    "touches_60_or_70": []
+   },
+   {
+    "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py",
+    "hits": [],
+    "label": "r7939 \u325b: run_channel_test.py",
+    "modules": [
+     "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py",
+     "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+     "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+     "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+     "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+    ],
+    "touches_60_or_70": [
+     "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+     "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+     "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+    ]
+   }
+  ],
+  "gauss_newton": {
+   "entry": "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+   "hits": [],
+   "label": "the Gauss-Newton row at \u325d/\u325e (and \u325f/\u32b1/\u32b2, same chain)",
+   "modules": [
+    "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+    "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+    "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+    "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+   ],
+   "touches_60_or_70": [
+    "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+    "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+   ]
+  },
+  "my_importers": [
+   {
+    "file": "computations/beyond_the_wall/r7871_cc66_cambs_sum_response_at_the_spectrum_level/sum_response.py",
+    "line": 32,
+    "module": "model3",
+    "text": "import model3 as M3                                                         # noqa: E402"
+   },
+   {
+    "file": "computations/beyond_the_wall/r7873_cc66_the_two_start_basin_test_and_cambs_response_by_source_term/source_terms.py",
+    "line": 65,
+    "module": "model3",
+    "text": "import model3 as M3                                                         # noqa: E402"
+   },
+   {
+    "file": "computations/beyond_the_wall/r7875_cc66_the_independent_check_of_the_amplitude_and_the_branch_scan_across_the_sums/amplitude_check.py",
+    "line": 46,
+    "module": "model3",
+    "text": "import model3 as M3                                                         # noqa: E402"
+   },
+   {
+    "file": "receipts/P15_CR_cosmology/P15_the_limit_is_read_on_the_runners_grid_and_the_jointly_validated_repair_moves_it_away_from_the_reference_with_the_closure_ruled_out_as_the_cause.py",
+    "line": 168,
+    "module": "limits_nuhier",
+    "text": "import limits_nuhier as L                                                           # noqa: E402"
+   },
+   {
+    "file": "receipts/P15_CR_cosmology/P15_the_local_response_above_the_lowest_sum_is_flat_and_full_strength_so_the_halving_is_in_the_stretch_below_it.py",
+    "line": 58,
+    "module": "model3",
+    "text": "import model3 as M3                                                         # noqa: E402"
+   }
+  ],
+  "score_ttteee_defs": [
+   "_bin_one",
+   "bin_three",
+   "fisher_for",
+   "chi2_of"
+  ]
+ },
+ "damping": {
+  "endpoint_rel_error": 0.00029349307203534864,
+  "eta_star": 281.5941058646116,
+  "form": "hu_sugiyama (one form; see the note in damping_history)",
+  "kd_camb": 0.1405445325760431,
+  "kd_r7949": 0.140544629,
+  "kd_running": 0.14058578142266662,
+  "samples_total": 2200,
+  "z_visibility_peak": 1088.0,
+  "zstar": 1089.515843854006
+ },
+ "divergence": {
+  "fwhm_z": [
+   981.0,
+   1178.0
+  ],
+  "growth": 5153074.403145513,
+  "inv_at_eta_star": 50.59611856561508,
+  "inv_at_z50": 260725563.47898653
+ },
+ "fisher_bank": {
+  "order": [
+   "Sigma",
+   "H0",
+   "Om",
+   "omega_b",
+   "n_s",
+   "tau",
+   "A"
+  ],
+  "overlaps": {
+   "H0": 0.9612325753004037,
+   "Om": 0.9075274053892146,
+   "Sigma": 0.9207652908179693
+  },
+  "path": "computations/beyond_the_wall/r7951_cc66_the_tilt_response_sign_change_against_the_pivot_and_the_fisher_matrix_banked/tilt_and_fisher.json",
+  "reduced_order": [
+   "Sigma",
+   "H0",
+   "Om"
+  ],
+  "resolved_direction_diff": 0.0
+ },
+ "grid": [
+  0.020000000000000004,
+  0.02278224496161043,
+  0.02595153427454119,
+  0.029561710548611304,
+  0.03367410656013429,
+  0.0383585872258176,
+  0.043694736527993855,
+  0.04977320955568916,
+  0.05669727263116394,
+  0.06458455768691937,
+  0.07356906069803285,
+  0.0838034181209085,
+  0.09546150001254003,
+  0.10874136388442314,
+  0.12386861947372727,
+  0.14110026159534808,
+  0.16072903619062662,
+  0.18308841374692017,
+  0.2085582545807508,
+  0.23757126223122876,
+  0.27062033459954205,
+  0.3082669377219871,
+  0.3511506444373908,
+  0.4
+ ],
+ "k_crossover": 0.2202985371951423,
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "ratio": [
+  0.9937523712820183,
+  0.9919338399840374,
+  0.9896015037552447,
+  0.986620672167572,
+  0.9828284553429778,
+  0.9780328541476421,
+  0.9720159861749982,
+  0.9645449398786454,
+  0.9553955930009529,
+  0.9443970317539636,
+  0.9315066273054916,
+  0.9169275811546337,
+  0.9012806784631558,
+  0.885839512458587,
+  0.8728366987047665,
+  0.8658613172281407,
+  0.8704307396706495,
+  0.8950069316695414,
+  0.9531849868345161,
+  1.0688759271413912,
+  1.2892540269978527,
+  1.719649253906146,
+  2.6294610877244087,
+  4.8293048263064176
+ ],
+ "ratio_minimum": {
+  "k": 0.14110026159534808,
+  "k_over_kd": 1.0039534246118227,
+  "value": 0.8658613172281407
+ },
+ "suppression_single": [
+  0.9799533592311652,
+  0.9740658993908805,
+  0.9664791629931803,
+  0.9567228058967724,
+  0.9442098469570634,
+  0.9282169590571907,
+  0.9078680722656327,
+  0.8821273533180475,
+  0.849811627564133,
+  0.8096377348296938,
+  0.7603266293384617,
+  0.70079118805413,
+  0.6304336774252735,
+  0.549562078512987,
+  0.4598877044812579,
+  0.3649764387730779,
+  0.27039897169606986,
+  0.18322425343551768,
+  0.11057675789768272,
+  0.05742228683941361,
+  0.024536450267217534,
+  0.008140614698101109,
+  0.0019449902802761846,
+  0.0003035025855053816
+ ],
+ "suppression_weighted_FWHM": [
+  0.9738309744817499,
+  0.9662089279803011,
+  0.9564292330461615,
+  0.9439224978319191,
+  0.9279963054044401,
+  0.9078266817349493,
+  0.8824622795800735,
+  0.8508514749714647,
+  0.8119062838557397,
+  0.7646194735691655,
+  0.7082492941456231,
+  0.6425747689569554,
+  0.5681976925158728,
+  0.48682380369567213,
+  0.4014068657543344,
+  0.3160189800332931,
+  0.23536357693959312,
+  0.1639869768747651,
+  0.10540010552090617,
+  0.06137730008405713,
+  0.03163371731524275,
+  0.013999001991926979,
+  0.005114276257988419,
+  0.0014657065009776155
+ ],
+ "suppression_weighted_by_cut": {
+  "no cut (as specified)": [
+   0.9095132657230202,
+   0.8953148097697265,
+   0.878511580860575,
+   0.8586531571659243,
+   0.8352486766133158,
+   0.8077813644263395,
+   0.7757330584612403,
+   0.7386216545289209,
+   0.6960541994646305,
+   0.647797344046045,
+   0.593864524990593,
+   0.5346150113145915,
+   0.47085340758989547,
+   0.4039095016446568,
+   0.3356688633170649,
+   0.2685177916722616,
+   0.20516808171118864,
+   0.1483453761399196,
+   0.10036542191275385,
+   0.06268205592158345,
+   0.035548158726078596,
+   0.017945735362130497,
+   0.007872012704867929,
+   0.002913692942387082
+  ],
+  "visibility FWHM": [
+   0.9738309744817499,
+   0.9662089279803011,
+   0.9564292330461615,
+   0.9439224978319191,
+   0.9279963054044401,
+   0.9078266817349493,
+   0.8824622795800735,
+   0.8508514749714647,
+   0.8119062838557397,
+   0.7646194735691655,
+   0.7082492941456231,
+   0.6425747689569554,
+   0.5681976925158728,
+   0.48682380369567213,
+   0.4014068657543344,
+   0.3160189800332931,
+   0.23536357693959312,
+   0.1639869768747651,
+   0.10540010552090617,
+   0.06137730008405713,
+   0.03163371731524275,
+   0.013999001991926979,
+   0.005114276257988419,
+   0.0014657065009776155
+  ],
+  "z >= 400": [
+   0.9148219063911015,
+   0.9005405769894064,
+   0.8836392711112824,
+   0.863664937908104,
+   0.8401238502471009,
+   0.8124962170444627,
+   0.7802608517512578,
+   0.7429328362360298,
+   0.7001169237477443,
+   0.6515784030529681,
+   0.5973307892964683,
+   0.5377354484734441,
+   0.4736016814660872,
+   0.40626703779884454,
+   0.3376280929907487,
+   0.2700850744406351,
+   0.20636560533554002,
+   0.1492112373938203,
+   0.10095123410540137,
+   0.06304791810717758,
+   0.03575564597030109,
+   0.018050480904776654,
+   0.007917960013565506,
+   0.002930699564974342
+  ],
+  "z >= 600": [
+   0.923235586326745,
+   0.9088229105676604,
+   0.8917661622178433,
+   0.8716081236994132,
+   0.8478505270372761,
+   0.8199688005933005,
+   0.7874369644300441,
+   0.7497656405906683,
+   0.7065559472126055,
+   0.6575710144070775,
+   0.6028244816185668,
+   0.5426810383501657,
+   0.4779574286799009,
+   0.41000350366712146,
+   0.34073328176625545,
+   0.27256906543248643,
+   0.20826356399076407,
+   0.1505835433990183,
+   0.10187968954357557,
+   0.06362777414312312,
+   0.036084493103679345,
+   0.018216492418218894,
+   0.007990782035990364,
+   0.002957653410292511
+  ],
+  "z >= 800": [
+   0.9460277324053934,
+   0.932180039081593,
+   0.9153329197425843,
+   0.89504762982276,
+   0.870869390452986,
+   0.8423275628593371,
+   0.8089422534014156,
+   0.7702506071649633,
+   0.725861783424542,
+   0.6755385385632224,
+   0.6192961146789427,
+   0.5575093064613094,
+   0.49101718274918,
+   0.42120647825049745,
+   0.35004351024283165,
+   0.2800167684031759,
+   0.2139541773469029,
+   0.15469810240713733,
+   0.1046634598340987,
+   0.06536634547274994,
+   0.03707046921236825,
+   0.018714241583126658,
+   0.008209122921494552,
+   0.0030384686123226972
+  ]
+ }
+}
