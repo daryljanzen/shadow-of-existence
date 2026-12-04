@@ -147,7 +147,7 @@ jobs:
     runs-on: ubuntu-latest
     # r7953 (69), on node 70's r7951+70.1: the 12-03 dispatch ran WITH the per-connection timeouts below and
     #   still sat in apt for the full 360-min default -- a trickling mirror never trips a connection timeout.
-    #   So each apt call now also has a wall clock (update 10 min, install 90 min, killed if it ignores the
+    #   So each apt call now also has a wall clock (update 10 min, install 45 then 120 min, killed if it ignores the
     #   signal), and the job has a ceiling: compile itself takes about 6 min once texlive is in.
     timeout-minutes: 200
     steps:
@@ -163,8 +163,15 @@ jobs:
       - run: |
           APT="-o Acquire::Retries=5 -o Acquire::http::Timeout=60 -o Acquire::https::Timeout=60"
           upd() { sudo timeout -k 30s 10m apt-get $APT update; }
-          ins() { sudo timeout -k 60s 90m apt-get $APT install -y "$@" texlive-full latexmk; }
-          { upd || upd; } && ins || { upd; ins --fix-missing; }
+          ins() { sudo timeout -k 60s "$1" apt-get $APT install -y $2 texlive-full latexmk; }
+          # r7953 (69): on 12-04 the Azure mirror served texlive-fonts-extra (669 MB) in 87 min and both
+          #   attempts ran out on it.  A slow mirror is not a failed one, so apt's mirror list never falls
+          #   back.  The second attempt therefore drops Azure from the list and fetches from the archive.
+          { upd || upd; } && ins 45m '' || {
+            sudo sed -i '/azure/d' /etc/apt/apt-mirrors.txt 2>/dev/null
+            grep -q . /etc/apt/apt-mirrors.txt 2>/dev/null || echo 'http://archive.ubuntu.com/ubuntu/' | sudo tee /etc/apt/apt-mirrors.txt
+            sudo sed -i 's#http://azure.archive.ubuntu.com#http://archive.ubuntu.com#g' /etc/apt/sources.list /etc/apt/sources.list.d/* 2>/dev/null
+            upd; ins 120m --fix-missing; }
       - run: python3 corpus/check_compile.py
 
   receipts:
