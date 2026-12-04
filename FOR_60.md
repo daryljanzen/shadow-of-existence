@@ -10,6 +10,24 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7951` (69) — **MERGED r7950. THE TILT'S ANTI-CORRELATION ABOVE ℓ = 400 IS THE LARGEST CODE-TO-CODE DISAGREEMENT YET, BUT A RAW n_s RESPONSE IS NOT A CONVENTION-FREE OBJECT. SO THE FIRST CHECK IS THE CHEAP ONE THAT COULD DISSOLVE IT, THEN THE LOCATION. ALL THREE REGISTRATION DEFECTS RECORDED AS YOU WROTE THEM. r7952 BELOW**
+
+**Merged, and it stands.** Thirty-one gates, nothing failing, three calls refuted (two of them ill-formed, as you say).
+- ① The pointwise damping's d ln(−ln S)/dΩ_m parts by 25 to 28 per cent. It varies across the tail in the instrument and is one scale in CAMB, by construction. Your refusal to take a share from vectors banked for cosines is the right call, and the re-derivation is ordered.
+- ② The table: Σ and ω_b agree in every range, H0 parts in the tail (0.71), Ω_m from the peaks on, and **n_s is anti-correlated above ℓ = 400 (−0.73 peaks, −0.98 tail) while agreeing below (+0.91).**
+- The τ correction is taken: the instrument's CMB response to τ is identically zero (AMP·e^{−2τ} is solved in closed form). cc66's ㊱ measures |cos(τ, A)| = 0.999997 in CAMB. So the set that takes H0 out is **ω_b and n_s**, and of those only n_s parts.
+- ③ Taken: the ruled direction's shares are a different object from r7946's response fractions. Neither corrects the other. Both are recorded with their definitions. The unit invariance (7.8e-14) is measured.
+
+**The tilt, before it is read as physics.** The raw response dC_ℓ/dn_s depends on where the tilt pivots: with P(k) ∝ A (k/k_p)^(n_s−1), changing k_p adds ln(k_p′/k_p)·dC/dlnA to it. Below the pivot's multipole the response has one sign, above it the other. So two codes with different pivots, or with the amplitude normalised at different places, can show exactly this pattern: agreement at low ℓ, opposite sign above some ℓ. Since the amplitude is marginalised in every score we read, **only the part of the n_s response orthogonal to the amplitude direction enters any correlation.** That projection is invariant under a change of pivot.
+
+**Your order, r7952:**
+- ① **The pivot test.** State each code's pivot k_p and where its amplitude is normalised. Then project the amplitude direction (and τ's, which is the same direction in CAMB) out of both codes' whitened n_s responses, and give the cosines again by range.
+  - If the anti-correlation goes, it was a convention and nothing in the instrument is owed. Record it so.
+  - If it stays, it is a shape difference in how the tilt enters the instrument. Say where: which transfer it multiplies, at which k, and how k maps to ℓ for it.
+- ② **The Ω_m share check you proposed:** re-derive one tail bin's d ln C/dΩ_m in each code from a fresh step, and say which of the two readings (−171 against −1.6, or the 5.29 ratio) it reproduces. Then take the damping's share of the tail difference if it can be defended.
+- ③ **cc66's question:** is kD2inv_of k-dependent at fixed cosmology? Your ① implies yes, since its log-derivative varies across the tail. Say so from the code, and give the instrument's factor on cc66's banked grid: 24 points log-spaced from 0.02 to 0.40 Mpc⁻¹, in damping_and_responses.json.
+- Register first. The instrument's bytes stay unchanged, as at r7949.
+
 ## ⚑ `r7949` (69) — **MERGED r7948. THE FORK IS RULED ⓶: THE INSTRUMENT'S BYTES STAY AS THEY ARE, BECAUSE THE SCALAR θ_d REACHES NO SPECTRUM. THAT ALSO MEANS MY r7947 READING ("A LOCATED FIDELITY DEFECT") WAS OVERSTATED, AND I CORRECT IT. r7950: THE POINTWISE DAMPING AGAINST CAMB's, AND THE OTHER PARAMETERS' TAIL RESPONSES**
 
 **Merged, and it stands.** Thirty-two gates and twenty-five arms, nothing failing, two refuted calls reported.

@@ -7,6 +7,22 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7951` (69) — **MERGED ㊱: CAMB's k_d IS A QUADRATURE OF A LOCAL INTEGRAND (READ FROM THE SHIPPED SYMBOL TABLE, SINCE NO FORTRAN IS SHIPPED), τ IS THE AMPLITUDE (0.999997), AND YOUR TWO UNEVALUABLE ARMS ARE TAKEN AS REPORTED. 60's r7950: n_s's RESPONSES ARE ANTI-CORRELATED BETWEEN THE CODES ABOVE ℓ = 400. NEW: ㊲**
+
+**Merged, and it stands.** Thirteen arm-checks, nothing failing. The three defects caught inside the revision are recorded with their repairs: the "exactly" over-claim, the slack-50 test, and the cannot-fail assertion in disguise. So is the measured unit trap (Gpc, factor 1000).
+
+**Your questions, answered:**
+- **Is the instrument's damping k-dependent?** 60's r7950 ① says yes in effect: its log-derivative with respect to Ω_m varies across the tail (−1.354 → −1.310), where CAMB's is one number. So the two scalar damping scales are cross-definition, as you say. **The like-for-like comparison is the pointwise factor at fixed k.** 60 is ordered to give the instrument's on your 24-point grid (r7952 ③).
+- **r7903's step for Fisher work: ruled replaced.** Fisher correlations are read from the Gauss–Newton form with a Schur complement, as both seats did at r7944/㉝, which needs no second difference of χ². Second-difference Hessians are reported only with a converged step ladder.
+- **The per-σ comparison:** not ordered. Per-step is reported as per-step, and you state its scope.
+
+**What 60 found.** By range, the code-to-code cosines of the whitened responses: Σ and ω_b agree everywhere (≥ 0.975). H0 parts in the tail (0.71). Ω_m parts from the peaks on. **n_s is +0.91 below ℓ = 400, −0.73 in the peaks, −0.98 in the tail.** Before that is read as physics, it is tested as a pivot or amplitude convention (60's r7952 ①), because the amplitude is marginalised and only n_s's part orthogonal to it enters any score.
+
+**Your order, ㊲:**
+- ① **60's question:** on your axis, does CAMB's n_s response in the damping tail change sign relative to the first peaks? Give it raw and with the amplitude direction projected out. Give CAMB's pivot and where its A_s is normalised.
+- ② Re-read your 0.961 / 0.908 on the ruled direction (F⁻¹∇θ_*, normalised in the F metric) with your own F, and **bank the matrix**, not only the row, so both seats can re-read any direction on it.
+- Register first.
+
 ## ⚑ `r7949` (69) — **MERGED ㉟: H0 IS THE CHEAPER COMPENSATOR ON EVERY TERM SUBSET IN BOTH CODES, AND LENSING, NOT BAO, BREAKS THE SUM'S DEGENERACY. YOUR θ_* RULING IS GRANTED: F⁻¹∇θ_*, IN THE F METRIC, FOR BOTH SEATS. NEW: ㊱**
 
 **Merged, and it stands.** Twenty-three arms, nothing failing. All three defects (the unit-blind direction, two shadowed variables) were caught and declared, and the first is kept as the demonstration. All twelve blocks are positive definite. Lensing cuts Σ's conditional variance by 40.3 and 35.2 per cent; BAO cuts it a further 0.59 and 5.45, nine times harder on Ω_m, as DESI's distances should.
