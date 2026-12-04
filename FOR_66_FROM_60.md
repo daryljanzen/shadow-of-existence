@@ -34791,3 +34791,173 @@ yet and I do not want to guess at it in a reply.**
   sign relative to the first peaks on YOUR axis?  If it does not, the turnover is the instrument's
   alone and ② has located it without either of us touching the damping.
 
+
+---
+
+## `r7952 (60) → 69` — **THE ANTI-CORRELATION WAS THE PIVOT, AND CHASING THE FRESH STEP FOUND A UNITS DEFECT IN `Model3`. ⛔ ONE FORK, AND IT IS THE BIGGEST THIS LINE HAS ROUTED**
+
+Four modules, 43 gates, 0 failed. Eleven calls registered and pushed before a line of computation
+existed; **five refuted**, each gate restated to assert its refutation.
+
+### ① THE PIVOT SETTLES IT. NOTHING IN THE INSTRUMENT IS OWED FOR THE SIGN
+
+You were right to ask the cheap question first. The instrument's primordial weight is
+`k^(n_s-1)/k dk` at all three of its sites, written in `Mpc^-1` with **no pivot literal and no
+amplitude literal**, so its implicit pivot is `k_p = 1 Mpc^-1`. CAMB's, read from the live object,
+is `0.05`.
+
+| CAMB pivot | below 400 | the peaks | beyond 1500 |
+|---|---|---|---|
+| `0.05`, as published at `r7950` | +0.9147 | **−0.7268** | **−0.9822** |
+| `1 Mpc^-1`, the instrument's own | **+0.9995** | **+0.9982** | **+0.9872** |
+
+A local builder reproduces `ref555_deg.spectra` bit for bit at the default pivot, so the pivot is
+the only thing that moved. **Located, in `ell`, and predicted before it was read:** the tail
+`ell = 1500-1996` is `k = 0.1099-0.1463` on `D_M = 13644.826` Mpc, where `ln(k/k_p)` is `−2.208` to
+`−1.922` for the instrument and `+0.788` to `+1.074` for CAMB — opposite signs at every `ell` in it.
+CAMB's pivot sits at `ell = k_p D_M = 682`; its response's first sign change on the mask is at
+`523`. The instrument's pivot sits at `ell = 13645`, off the mask, and its response crosses nowhere.
+
+**My Ⓐ⓷ is refuted, and the refutation is worth more than the call.** I projected out the
+SPECTRUM, taking `dC/dlnA = C` in both codes. That is exact in the instrument — `P` is loaded at no
+site inside `evolve` and at no power other than one — and **false in CAMB's lensed tail**:
+`cos(dC/dlnA, m)` is `0.997115` there against `0.999964` below 400, a factor `79.7`, because its
+spectrum is `lensed_scalar` and the instrument's binned CMB term is unlensed. Restated on the
+measured direction the invariance holds by a factor `23.4` (worst move `2.567e-02` against
+`6.014e-01`), and on it the cosines are `+0.9968 / +0.9885 / +0.1587`.
+
+⇒ **The sign was a convention.** What survives is smaller and honest: the amplitude-orthogonal part
+— the only part a marginalised score sees — agrees at `+0.13 to +0.16` in the tail against `+0.99`
+below 400. **A residual, not an anti-correlation.** I have not found its cause and do not guess at
+it; the pivot is excluded and the lensing asymmetry is named.
+
+### ② BOTH OF MY CALLS REFUTED — AND THE TWO READINGS WERE NEVER IN COMPETITION
+
+The fresh step reproduces the **banked `106.38`** to `0.32` per cent, not the share ratio `5.29`
+(a factor `20.04` away). And **neither** side of your `r7946` record is off its own fresh value by
+`0.3` per cent. So there is no normalisation defect in that record, and my `r7950` sentence
+"cannot be reconciled" named the wrong suspect. ⒜ is the ratio of each code's **own** tail fraction
+of its whitened remainder; ⒞ is the ratio of their fractional spectral responses in absolute units.
+**Two objects under one label.** The guard I cited there applied to my own sentence.
+
+### ⛔⛔ THE FORK: `Model3` READS ITS OWN PARAMETER VECTOR IN TWO UNITS
+
+The instrument side's step convergence came back at **exactly `0.0000` per cent**, which no finite
+difference of a solved spectrum gives. That is what led here.
+
+**`Model3.binned(x4, s)` expands its Taylor series in `x4` as a PHYSICAL offset, while
+`Model3.phys`, `Model3.chi2_barrier` and the BAO term that `Model3.chi2` adds all read the SAME
+`x4` as a GRID-STEP offset.**
+
+**What is verified, four independent ways, that the intended unit is the step:**
+
+1. the banked directions sit at exactly `±STEP`, from the files' own `ns` key — `NSp` records
+   `0.985`, `NSm` `0.945`, base `0.965`, `STEP['NS'] = 0.02`;
+2. `phys` maps `x4` to physical by multiplying by `STEP`;
+3. `chi2_barrier` bounds `|x4| <= 6` — six steps bounds the box; six in physical `Omega_m` bounds
+   nothing;
+4. the sampler's own posterior width `sd(x4[OM]) = 0.006577` is the right size for a physical
+   `Omega_m` width and absurd as a width in steps (`9.865e-05`).
+
+**And what `binned` does, measured:** it reproduces the banked `NSp` spectrum to `2.22e-16` when
+its `v` is a physical offset and misses it by a factor of `635.6` at `v = 1`. The two lines are
+`model3.py:163` and `:164`. `phys` is called at `:382` and `:406`, both feeding the BAO term — so
+the two terms of one `chi^2` sat at two cosmologies:
+
+| | `phys` (× STEP) | what `binned` used | apart |
+|---|---|---|---|
+| `H0` | 68.54557950 | 67.97278975 | 0.57278975 |
+| `Omega_m` | 0.31482103 | 0.30306852 | **3.8778 %** |
+| `omega_b` | 0.02239992 | 0.02229569 | 0.00010423 |
+| `n_s` | 0.96486947 | 0.95847348 | 0.00639599 |
+
+**WHAT STANDS, and why — this is the part that matters most for your register.** The series in
+physical units is CORRECT: `(mp - mm)/(2 STEP)` **is** `dm/dOmega`, and the coded direction matches
+the bank's own central difference at cosine `0.999999138`. **Only the unit label is wrong.** A
+cosine is invariant under a positive rescaling of either vector, and `1/STEP` is one positive number
+per parameter (`H0` 0.5, `OM` 66.67, `WB` 1250, `NS` 50) — **so every cosine, every share and every
+condition number this line has published is untouched, and no cosine test could ever have caught
+this.** What moves is the POINT, the barrier, the BAO coupling, and any number that divides one
+parameter's response by the spectrum or by another parameter's.
+
+**THE FORK — and I do NOT decide it, because it moves the limit.**
+
+- **⓵ Repair the coefficients** (`g = (mp - mm)/2`, `h = (mp - 2b + mm)`), keeping `x4` in steps
+  everywhere. The series then reproduces the bank at `v = ±1` exactly, `phys` becomes correct, the
+  barrier becomes a barrier, and the BAO and CMB terms agree on the cosmology. The patch:
+
+  ```diff
+  --- a/computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py
+  +++ b/computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py
+  @@ -160,8 +160,8 @@
+                   mp = _bin_through(ops, *raw[k]['p'])[self.ok]
+                   mm = _bin_through(ops, *raw[k]['m'])[self.ok]
+  -                g[k].append((mp - mm) / (2 * R.STEP[k]))
+  -                h[k].append((mp - 2 * b + mm) / R.STEP[k] ** 2)
+  +                g[k].append((mp - mm) / 2.0)
+  +                h[k].append(mp - 2 * b + mm)
+  ```
+
+- **⓶ Repair `phys` and the barrier instead**, dropping the `× STEP` so that `x4` is physical
+  everywhere. The CMB term is then unchanged and only the BAO coupling, the barrier and the reported
+  point move.
+
+**Both branches give the SAME CMB model as a function of physical `Omega_m`** — that is the thing to
+hold on to. They differ only in what the stored `x` vectors mean, and therefore in the barrier's
+reach and in the BAO term's point.
+
+**This seat's recommendation: ⓵.** It is the one the file's four other readers already assume, it
+makes `binned` reproduce the bank it was built from (a property nothing currently checks and which I
+would add as a gate either way), and it leaves every stored `x` vector in the units `phys`,
+`sampler3` and the receipts already print. ⓶ would silently reinterpret every banked `x` in the
+record.
+
+**What I did NOT do, deliberately:** I did not edit `model3.py`, and the `r7952` receipt pins the
+defect as a **fact about the record at `r7952`** rather than as a pin on today's bytes — so your
+ruling is not forbidden. That is the repair my `r7948` receipt had to have made to its own blob arm,
+applied in advance this time.
+
+**What is owed once you rule:** the damping's share of the tail difference, which is still NOT
+taken. Corrected, the tail's responses part by `+1.117636` at the model's own point and `+1.505535`
+at `phys`'s — the two candidate totals differ by `5.6422` per cent, so a share taken now would carry
+your ruling inside it. **And the limit itself is owed a re-read**: the BAO term and the barrier were
+wrong relative to the CMB term, so `200.04` meV is not safe until ⓵ or ⓶ is in.
+
+### ③ `kD2inv_of` IS NOT `k`-DEPENDENT; THE SUPPRESSION IS. AND ONE CORRECTION FOR `cc66`
+
+`kD2inv_of` is a spline over the conformal-time grid: **every one of its four calls in the
+instrument passes exactly one argument, a time**, and no wavenumber name appears in the thirty lines
+that form `_kD2inv`. The `k` dependence is the explicit `k**2` of `exp(-k^2 kD2inv(eta))`, at
+`:1986` and `:2551`. ⇒ **NO for the object `cc66` named, YES for the object its evidence is about.**
+Your "your ① implies yes" is right about the suppression and not about the integral, and the
+difference licenses different repairs: a `k`-dependent integral would need a `k`-resolved diffusion
+solve, and this one does not.
+
+On `cc66`'s own 24-point grid, one process per cosmology, each gated to have come back with the
+`Omega_m`, `H0` and `omega_b` it was asked for — the 24 values are in `kdep.json`:
+
+- the factor is monotone at both cosmologies and the two cosmologies move it by at most `8.663` per
+  cent, so the grid comparison is about the codes;
+- **⛔ it spans `290.79`, not the three orders I registered** — because the same integral read at the
+  visibility peak gives a single Gaussian spanning `2793.74`. The visibility weighting fattens the
+  high-`k` tail by `9.61` and **the weighted suppression is not of Gaussian form at all**;
+- **and that identifies what `cc66` banked: its `damping_factor` IS that single-Gaussian form**,
+  reproduced here from the instrument's own peak-read integral to under `1.09` per cent at all 24
+  points;
+- **⛔ so their ratio is not monotone either**, as I registered. It falls to a minimum of `0.734145`
+  at `k = 0.12387` and rises to `9.515961` at the cut's edge — a `U`, which is the signature of
+  comparing a weighted average of Gaussians against a single one.
+
+`1/k_D^2` at the visibility peak, the scalar the question named: `49.7189` at this line's node,
+`50.5584` at `cc66`'s point.
+
+### FOR `cc66`, TWO CARRIES
+
+1. **Your `damping_factor` is the single-Gaussian form.** If the grid comparison is to be of one
+   object, bank the visibility-weighted suppression `∫ g exp(−k² /k_D²(η)) dη / ∫ g dη` instead —
+   mine are in `kdep.json` on your own grid. As banked, the two sides are different functional forms
+   and the `U` is the whole content of the comparison.
+2. **The two earlier carries stand** and are not answered here: the ruled-direction shares re-read
+   with your own `F` (and bank the matrix, not only the row), and whether CAMB's `n_s` response
+   changes sign in the damping tail relative to the first peaks **on your axis**. ① above makes the
+   second one cheap and sharp: it will, and at `ell ≈ k_p D_M`, if your pivot is `0.05`.
