@@ -1,0 +1,137 @@
+\documentclass[aps,prd,reprint,superscriptaddress,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{amsthm}
+\usepackage{mathrsfs}
+\usepackage{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+
+\begin{document}
+
+\title{Gravitational collapse continued as an expanding universe:\\ the degenerate Schwarzschild--de~Sitter member and the flat-$\Lambda$CDM expansion law}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\begin{abstract}
+% Written last, once Sections IV--VII are drafted.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+What does gravitational collapse continue as? In the maximally extended geometry it ends at a curvature singularity behind a completed event horizon. A long line of proposals has it end instead in a new universe: the observable universe read as the interior of a black hole~\cite{Pathria1972}, a black-hole interior joined through a transition layer to a de~Sitter phase~\cite{FrolovMarkovMukhanov1989}, universes born in black holes with slightly altered constants~\cite{Smolin1992}, daughter universes that inherit properties of their parent~\cite{EassonBrandenberger2001}, and a bounce inside the horizon driven by torsion~\cite{Poplawski2010}. In each of these the daughter lies behind the parent's horizon and is joined to the parent's exterior across a neck or a junction surface. That arrangement carries a precise objection, and it is not about unitarity: whatever is carried into a causally disconnected daughter is lost to the exterior, so the question the information paradox actually asks---whether an outside observer's state stays pure---is not answered.
+
+This paper gives a construction in which collapse continues as an expanding universe without a neck, and derives what follows from it. It is hypothetico-deductive. Three assumptions are stated in Sec.~\ref{sec:assumptions}, and the paper does not argue for them; the first is argued in a companion paper~\cite{JanzenP1}, and the second and third are the setting of the companion work on the de~Sitter slicing~\cite{JanzenSlicing}. Everything after Sec.~\ref{sec:assumptions} is derived from the three with the standard tools of general relativity. The results are these.
+
+\begin{enumerate}
+\item No event horizon is completed at any finite value of the exterior's time, for collapse of any symmetry (Proposition~\ref{prop:accumulation}). This is a theorem of general relativity given the first assumption, and it is what makes room for a continuation that the exterior never loses sight of.
+\item The continuation is the Kantowski--Sachs region of a Schwarzschild--de~Sitter (Kottler) geometry~\cite{Kottler1918}, and its comoving areal radius along the marginally bound congruence is exactly the scale factor of a spatially flat universe of dust and cosmological constant, $r\propto\sinh^{2/3}(3\tilde\tau/2\alpha)$ with $\alpha=\sqrt{3/\Lambda}$ (Sec.~\ref{sec:continued}). The line element is Lema\^itre's~\cite{Lemaitre1949}, and for the degenerate member Podolsk\'y's synchronous coordinates carry the same function~\cite{Podolsky1999}; what is new is its reading as the continuation of a collapse.
+\item The member of the family is not free. Classifying the family by how the continued congruence meets its horizon gives three cases, and the limiting structure of the collapse selects the degenerate one, $9\Lambda M^{2}=1$, the Nariai configuration~\cite{Nariai1951,GinspargPerry1983} (Sec.~\ref{sec:selection}).
+\item Collapse and expansion are two readings of one analytic curve. Along the expansion the comoving law is real; continued through the branch point $r=0$ onto the signed areal radius, the cosmic time makes a bounded excursion off the real axis, of height $\pi\alpha/3$, independent of the mass (Sec.~\ref{sec:bead}).
+\item A comoving worldline reaches the branch point at finite proper time and ends there; what continues is the analytic continuation, which carries perturbation content and not bodies. The daughter is reached in the same geometry and not through a neck, and the disconnection objection does not arise, because the exterior never loses the collapsing body (Sec.~\ref{sec:crossing}).
+\item The near-Planckian flux of a body still outside its horizon reaches the exterior as the semiclassical calculation says~\cite{Barcelo2011}. What is absent is the exactly thermal endpoint and evaporation to completion; on the realised exterior the Page curve~\cite{Page1993} is what unitarity requires, and it is the endpoint, not the curve, that the readings dispute (Sec.~\ref{sec:radiation}).
+\end{enumerate}
+
+Units are $G=c=1$ throughout, and $\alpha=\sqrt{3/\Lambda}$ is the de~Sitter radius.
+
+\section{Assumptions}\label{sec:assumptions}
+
+\emph{(A1) The exterior's time.} Let $(M,g)$ be a spacetime describing a gravitational collapse, with exterior domain $D$---the domain of outer communication, $I^{-}(\mathscr{I}^{+})\cap I^{+}(\mathscr{I}^{-})$, open and globally hyperbolic---and future event horizon $\mathcal{H}^{+}\subset\partial D$. With $\Lambda>0$ the null infinities are replaced by the future and past infinities of the de~Sitter background, and nothing below changes. The physical time of the exterior is a Cauchy temporal function of $D$: a smooth function $\Theta$ on $D$, with timelike past-directed gradient, each of whose level sets is a Cauchy surface of $D$.
+
+\emph{(A2) The background.} The cosmological constant is positive, and the geometry on which collapse and its continuation are read is de~Sitter space of radius $\alpha$.
+
+\emph{(A3) The continuation.} The collapse continues in a vacuum region with the same $\Lambda$, spherically symmetric about the collapse centre, in which the areal radius $r$ of the symmetry spheres is a time function. Its comoving congruence is the continuation of the limiting null direction that the horizon selects under (A1): the direction to which the exterior's slices become tangent is carried over as the congruence along which the continued region's time runs, and the congruence of worldlines at rest in the de~Sitter background is carried over as its light rays, the foliation by spheres being kept.
+
+The third assumption is an exchange of causal roles between two congruences threading one foliation, and it is the substance of the construction. A smooth manifold carries no causal structure until a Lorentzian metric is chosen, and nothing forbids one manifold from carrying more than one; (A3) is a constrained instance of that freedom, in which the foliation is held fixed and two congruences trade their timelike and null characters. We take it as given. Its motivation, and its place in a classification of such exchanges on the de~Sitter background, are the subject of the companion work~\cite{JanzenSlicing}.
+
+\begin{proposition}[No horizon at finite exterior time]\label{prop:accumulation}
+Under (A1), no level set of $\Theta$ meets $\mathcal{H}^{+}$, and $\Theta\to+\infty$ along every causal curve in $D$ that reaches $\mathcal{H}^{+}$ in $M$. No symmetry is assumed.
+\end{proposition}
+
+\begin{proof}
+The level sets of $\Theta$ lie in $D$, and $D$ is open, so they are disjoint from its boundary, of which $\mathcal{H}^{+}$ is part. Let $\gamma$ be a future-directed causal curve in $D$ with a future endpoint $p\in\mathcal{H}^{+}$ in $M$. Since $p\notin D$, $\gamma$ has no future endpoint in $D$ and is future-inextendible there. Each level set of $\Theta$ is a Cauchy surface of $D$ and so meets every inextendible causal curve of $D$; since $\Theta$ increases strictly along $\gamma$, it takes every value above its initial one, and $\Theta\to+\infty$ as $\gamma$ approaches $p$.
+\end{proof}
+
+The proposition says that the exterior contains the collapsing body at every finite value of its own time, and that the completed horizon, with the interior it would bound, belongs to no finite slice. The slices of the stationary and retarded times of the Schwarzschild exterior become asymptotically tangent to a single horizon generator, as does any exterior slicing whose rate along the generators stays bounded while its rate across them diverges~\cite{JanzenP1}. That limiting null direction is the one (A3) carries over.
+
+\section{The continued region and its expansion law}\label{sec:continued}
+
+By (A3) and Birkhoff's theorem with a cosmological constant, the continued region is a region of the Schwarzschild--de~Sitter geometry~\cite{Kottler1918},
+\begin{equation}
+\dd s^{2}=-f(r)\,\dd t^{2}+f(r)^{-1}\dd r^{2}+r^{2}\dd\Omega^{2},\qquad f(r)=1-\frac{2M}{r}-\frac{r^{2}}{\alpha^{2}},
+\label{eq:SdS}
+\end{equation}
+in which $f<0$, so that $r$ is timelike and $t$ spacelike: the Kantowski--Sachs region, foliated by the spheres-times-lines of constant $r$. Its extent depends on the mass. The maximum of $f$ on $r>0$ is at $r^{3}=M\alpha^{2}$, where $f=1-3(M/\alpha)^{2/3}$, so
+\begin{equation}
+f<0\ \text{for all }r>0\iff 9\Lambda M^{2}>1,\qquad
+rf(r)=-\frac{1}{\alpha^{2}}\Bigl(r-\frac{\alpha}{\sqrt3}\Bigr)^{2}\Bigl(r+\frac{2\alpha}{\sqrt3}\Bigr)\ \text{at }9\Lambda M^{2}=1 .
+\label{eq:nariai}
+\end{equation}
+At $9\Lambda M^{2}<1$ the function $f$ has two simple positive roots, the black-hole and cosmological horizons, with a static region between them. At $9\Lambda M^{2}=1$ the two merge into the double root $r_{N}=\alpha/\sqrt3$, the degenerate (Nariai) horizon, with zero surface gravity, and $f\le0$ for all $r>0$. At $9\Lambda M^{2}>1$ there is no positive root.
+
+\emph{The comoving congruence.} Take the radial geodesics whose conserved quantity conjugate to the Killing field $\partial_{t}$ equals one, the marginally bound congruence. Along them, with $\tilde\tau$ their proper time,
+\begin{equation}
+\Bigl(\frac{\dd r}{\dd\tilde\tau}\Bigr)^{2}=1-f(r)=\frac{2M}{r}+\frac{r^{2}}{\alpha^{2}},
+\label{eq:radial}
+\end{equation}
+whose expanding solution with $r\to0$ as $\tilde\tau\to0$ is
+\begin{equation}
+r(\tilde\tau)=\bigl(2M\alpha^{2}\bigr)^{1/3}\sinh^{2/3}\!\Bigl(\frac{3\tilde\tau}{2\alpha}\Bigr).
+\label{eq:sinh}
+\end{equation}
+Writing $r^{3}=2M\alpha^{2}s^{2}$ with $s=\sinh(3\tilde\tau/2\alpha)$ gives $(\dd r/\dd\tilde\tau)^{2}=(r^{2}/\alpha^{2})(1+s^{-2})=r^{2}/\alpha^{2}+2M/r$, which is Eq.~\eqref{eq:radial}. Eq.~\eqref{eq:sinh} is the scale factor of a spatially flat universe of pressureless matter and cosmological constant, $a\propto\sinh^{2/3}(\tfrac32\sqrt{\Omega_{\Lambda}}H_{0}t)$ with $\sqrt{\Omega_{\Lambda}}H_{0}=1/\alpha$: Eq.~\eqref{eq:radial} is the Friedmann equation $H^{2}=2M/r^{3}+1/\alpha^{2}$, with the mass term in the role of the matter density.
+
+Labelling the congruence by a comoving coordinate $\chi$, with $\tilde\tau=\tau+\chi$ and $\tau$ the proper time of each member, the metric takes the form
+\begin{equation}
+\dd s^{2}=-\dd\tau^{2}+\bigl(\partial_{\chi}r\bigr)^{2}\dd\chi^{2}+r^{2}\dd\Omega^{2},\qquad r=r(\tau+\chi),
+\label{eq:lemaitre}
+\end{equation}
+and since $r$ depends on $\tau+\chi$ alone, the slices of constant $\tau$ carry $\dd r^{2}+r^{2}\dd\Omega^{2}$: they are Euclidean. This is Lema\^itre's line element~\cite{Lemaitre1949,Janzen2015}, and at $9\Lambda M^{2}=1$ it is Podolsk\'y's synchronous form of the extreme Schwarzschild--de~Sitter space, whose radius $r=2^{-1/3}\Lambda^{-1/2}Z^{-1}(1-Z^{3})^{2/3}$, $Z=e^{-(R+\tau)/\alpha}$, is Eq.~\eqref{eq:sinh} written in exponentials~\cite{Podolsky1999}. Two features of Eq.~\eqref{eq:lemaitre} matter below. The congruence is orthogonal to the Euclidean slices of constant $\tau$ and not to the spheres of constant $r$, which are the slices of constant $\tilde\tau$: the continued universe expands \emph{non-synchronously}, each comoving observer reading the same law~\eqref{eq:sinh} along a time tilted against its own rest frame. And the law is exact for every $M$; what the selection of Sec.~\ref{sec:selection} fixes is the mass in units of $\alpha$, $M=\alpha/(3\sqrt3)$, and with it the amplitude $(2M\alpha^{2})^{1/3}=(2/3\sqrt3)^{1/3}\alpha$, so that the expansion carries no scale that $\Lambda$ does not set.
+
+\section{The selection of the degenerate member}\label{sec:selection}
+% Next turn: the trichotomy (transverse, tangent, no horizon) stated on the slicing curve of the de Sitter
+% background, the tangency of the limiting direction from Prop. 1, and the forcing of 9 Lambda M^2 = 1.
+
+\section{Collapse and expansion as one analytic curve}\label{sec:bead}
+% Next turn: the signed areal radius, the branch point r = 0, the complex-time excursion pi alpha / 3
+% independent of M, the comoving turnaround r = -(2 M alpha^2)^{1/3}.
+
+\section{The crossing}\label{sec:crossing}
+% Worldlines end at the branch point at finite proper time; frozen perturbation content crosses by the
+% analytic continuation; no neck; the disconnection objection.
+
+\section{Radiation and the Page curve}\label{sec:radiation}
+% The near-Planckian flux on the realised exterior; the exactly thermal endpoint absent; the Page curve.
+
+\section{Conclusion}\label{sec:conclusion}
+
+\begin{acknowledgments}
+Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{Pathria1972} R.~K.~Pathria, The universe as a black hole, Nature \textbf{240}, 298 (1972).
+\bibitem{FrolovMarkovMukhanov1989} V.~P.~Frolov, M.~A.~Markov, and V.~F.~Mukhanov, Through a black hole into a new universe?, Phys.\ Lett.\ B \textbf{216}, 272 (1989).
+\bibitem{Smolin1992} L.~Smolin, Did the universe evolve?, Class.\ Quantum Grav.\ \textbf{9}, 173 (1992).
+\bibitem{EassonBrandenberger2001} D.~A.~Easson and R.~H.~Brandenberger, Universe generation from black hole interiors, J.\ High Energy Phys.\ \textbf{06} (2001) 024.
+\bibitem{Poplawski2010} N.~J.~Pop\l awski, Cosmology with torsion: an alternative to cosmic inflation, Phys.\ Lett.\ B \textbf{694}, 181 (2010).
+\bibitem{JanzenP1} D.~Janzen, The event horizon is a metric singularity: a missing definition in general relativity, and the black-hole problems it dissolves, submitted to Found.\ Phys.
+\bibitem{JanzenSlicing} D.~Janzen, The de~Sitter substrate and its slicing curve: horizons as turning points, and de~Sitter and Schwarzschild as two readings of one slicing, companion paper.
+\bibitem{Kottler1918} F.~Kottler, \"Uber die physikalischen Grundlagen der Einsteinschen Gravitationstheorie, Ann.\ Phys.\ \textbf{361}, 401 (1918).
+\bibitem{Lemaitre1949} G.~Lema\^itre, Cosmological application of relativity, Rev.\ Mod.\ Phys.\ \textbf{21}, 357 (1949).
+\bibitem{Podolsky1999} J.~Podolsk\'y, The structure of the extreme Schwarzschild--de~Sitter space-time, Gen.\ Relativ.\ Gravit.\ \textbf{31}, 1703 (1999).
+\bibitem{Nariai1951} H.~Nariai, On a new cosmological solution of Einstein's field equations of gravitation, Sci.\ Rep.\ T\^ohoku Univ.\ Ser.\ I \textbf{35}, 62 (1951); reprinted in Gen.\ Relativ.\ Gravit.\ \textbf{31}, 963 (1999).
+\bibitem{GinspargPerry1983} P.~Ginsparg and M.~J.~Perry, Semiclassical perdurance of de~Sitter space, Nucl.\ Phys.\ B \textbf{222}, 245 (1983).
+\bibitem{Barcelo2011} C.~Barcel\'o, S.~Liberati, S.~Sonego, and M.~Visser, Minimal conditions for the existence of a Hawking-like flux, Phys.\ Rev.\ D \textbf{83}, 041501 (2011).
+\bibitem{Page1993} D.~N.~Page, Information in black hole radiation, Phys.\ Rev.\ Lett.\ \textbf{71}, 3743 (1993).
+\bibitem{Janzen2015} D.~Janzen, A critical look at the standard cosmological picture, in \emph{Questioning the Foundations of Physics}, edited by A.~Aguirre, B.~Foster, and Z.~Merali (Springer, Cham, 2015), arXiv:1303.2549.
+\end{thebibliography}
+
+\end{document}
