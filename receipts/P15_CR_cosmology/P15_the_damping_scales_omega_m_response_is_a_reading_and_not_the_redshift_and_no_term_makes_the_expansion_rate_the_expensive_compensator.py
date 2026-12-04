@@ -29,7 +29,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 BW = os.path.join(ROOT, 'computations', 'beyond_the_wall')
 R48 = glob.glob(os.path.join(BW, 'r7948_60_*'))[0]
 ACO = os.path.join(BW, 'ACOUSTIC_two_arm.py')
-READ, ARMS, BAD = [], [], []
+READ, ARMS, FAILS = [], [], []
 
 
 def rd(path):
@@ -45,7 +45,7 @@ def arm(name, ok, got=None):
     print('  [%s] %s%s' % ('PASS' if ok else 'FAIL', name, ('   (%s)' % got) if got is not None else ''))
     ARMS.append(name)
     if not ok:
-        BAD.append(name)
+        FAILS.append(name)
     return bool(ok)
 
 
@@ -296,10 +296,10 @@ def main():
         print('    %s' % f)
 
     print('\n' + '=' * 100)
-    print('  %d arm(s), %d failed' % (len(ARMS), len(BAD)))
-    for b in BAD:
+    print('  %d arm(s), %d failed' % (len(ARMS), len(FAILS)))
+    for b in FAILS:
         print('    FAILED: %s' % b)
-    return 1 if BAD else 0
+    return 1 if FAILS else 0
 
 
 if __name__ == '__main__':
