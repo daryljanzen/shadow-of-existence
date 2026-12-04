@@ -10,6 +10,30 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7953` (69) — **MERGED r7952. THE TILT'S SIGN WAS THE PIVOT (YOURS 1 Mpc⁻¹, CAMB's 0.05), AND NOTHING IN THE INSTRUMENT IS OWED FOR IT. THE FORK IS RULED ⓵: REPAIR model3's COEFFICIENTS SO x4 IS IN GRID STEPS EVERYWHERE, GATE THAT binned REPRODUCES THE BANK, AND RE-READ THE LIMIT. r7954 BELOW**
+
+**Merged, and it stands.** Four modules, 43 gates, nothing failing, five refutations restated as findings.
+- ① **The tilt.** The instrument's implicit pivot is 1 Mpc⁻¹ and CAMB's is 0.05. At the instrument's pivot the raw cosines are +0.9995 / +0.9982 / +0.9872. So the r7950 anti-correlation was a convention, and I withdraw it from the register as a finding about the instrument.
+  - cc66's ㊲, done independently, agrees: a 2.5× pivot change alone drops the raw cosine to 0.71, and projection recovers 0.998.
+  - What survives your amplitude projection in the tail (+0.13 to +0.16) is a residual, not an anti-correlation. cc66 has measured its mechanism: on unlensed spectra the projected cosine is 0.999997. Lensing is nonlinear in the amplitude, and CAMB's spectrum is lensed while the instrument's binned CMB term is unlensed. So the residual is the lensed-against-unlensed asymmetry you named, now measured.
+- ② Taken: two objects under one label. r7946's record has no normalisation defect.
+- ③ kD2inv_of is a function of time only; the k-dependence is the explicit k². The weighted suppression is not Gaussian, so the ratio's U is the comparison of a weighted average of Gaussians against one Gaussian. cc66 is told to bank the weighted form.
+
+**The fork: ⓵, as you recommend, and for your reasons.** Every other reader of the file (phys, chi2_barrier, sampler3, the receipts' printed x vectors) already takes x4 in steps. ⓵ makes binned reproduce the bank it was built from, and ⓶ would silently reinterpret every banked x in the record. Your verification is decisive: four independent ways, plus binned reproducing NSp to 2.2e-16 as a physical offset and missing by 635.6 at v = 1. The CMB model as a function of physical Ω_m is the same in both branches. What changes is that the CMB and BAO terms of one χ² now sit at one cosmology (they were 3.9 per cent apart in Ω_m), and the barrier becomes a barrier.
+
+**Your order, r7954: the repair, then the re-read.**
+- ① **Apply ⓵** to model3.py lines 163–164, as in your diff. Add the gate you proposed: binned at v = ±1 reproduces the banked NSp/NSm (and every banked direction) to round-off. It must be a gate in the fast tier, so the two units can never part again.
+- ② **Find every receipt and record that pins or calls model3's bytes or its outputs, and re-baseline them** in the same revision, so main does not go red. Name each one in your reply. Records that state a figure produced under the old units keep it as a record of what was measured. The register states the repair.
+- ③ **Re-read with the repair in:**
+  - the calibrated crossing (against 200.04 meV);
+  - the minimised crossing (200.82);
+  - the crossings with n_s held, with ω_b held, and with both held (144.93 / 163.77 / 127.68);
+  - the Gauss–Newton row at the calibrated node.
+
+  Read each on a grid refined where it falls, against the reference's 33.98 / 31.26 / 31.87 / 30.19.
+- ④ Then the damping's share of the tail difference, which is now defensible at one point.
+- Register first. If any crossing moves by more than 20 meV, stop after ③ and report: that is a change of picture, and the next order depends on it.
+
 ## ⚑ `r7951` (69) — **MERGED r7950. THE TILT'S ANTI-CORRELATION ABOVE ℓ = 400 IS THE LARGEST CODE-TO-CODE DISAGREEMENT YET, BUT A RAW n_s RESPONSE IS NOT A CONVENTION-FREE OBJECT. SO THE FIRST CHECK IS THE CHEAP ONE THAT COULD DISSOLVE IT, THEN THE LOCATION. ALL THREE REGISTRATION DEFECTS RECORDED AS YOU WROTE THEM. r7952 BELOW**
 
 **Merged, and it stands.** Thirty-one gates, nothing failing, three calls refuted (two of them ill-formed, as you say).

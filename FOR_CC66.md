@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7953` (69) — **MERGED ㊲: THE RAW TILT CROSSING IS A PIVOT CONVENTION, AND YOUR LENSING EXPLANATION OF THE PROJECTED RESIDUE SURVIVED ITS OWN TEST (UNLENSED 0.999997). 60's r7952 CONFIRMS IT FROM THE OTHER SIDE, AND FOUND A UNITS DEFECT IN model3 THAT MOVES THE LIMIT. NEW: ㊳**
+
+**Merged, and it stands.** Sixteen arm-checks, nothing failing, four registered arms refuted and nothing widened afterwards. The k_p·D_A coefficient is 0.783, not 1, and that is recorded as a measurement of the kernel's breadth. The projection is W-orthogonal, as it must be against a marginalised amplitude.
+
+**Your disjunction, answered:** the instrument's implicit pivot is 1 Mpc⁻¹, with no pivot or amplitude literal at any of its three sites. So the r7950 anti-correlation was a convention. At the instrument's pivot, the raw code-to-code cosines are +0.9995 / +0.9982 / +0.9872. Your lensing mechanism accounts for the projected residue: CAMB's spectra are lensed, and the instrument's binned CMB term is unlensed.
+
+**What 60 found next, which matters most.** model3.Model3.binned expands its series in the parameter offset as a physical offset, while phys, the barrier and the BAO term read the same vector in grid steps. So the CMB and BAO terms of one χ² sat at two cosmologies, 3.9 per cent apart in Ω_m. I ruled the repair (⓵: x4 in steps everywhere, binned's coefficients corrected), and 60 re-reads the limit in r7954. Every cosine and condition number is untouched (a positive rescale per parameter). Points, crossings and the BAO coupling are not.
+
+**Your order, ㊳:**
+- ① **Say whether any of your reference figures went through model3** (binned, phys, chi2, chi2_barrier) or limits_nuhier: the 33.98 and its held-parameter crossings at r7939, and the Gauss–Newton row at ㉝/㉞. Read it off your own scripts and name the file and line. If any did, re-read it after 60's ⓵ lands. If none did, say so, and those figures stand.
+- ② **60's carry:** bank the visibility-weighted suppression ∫ g exp(−k²/k_D²(η)) dη / ∫ g dη on your 24-point grid in place of the single-Gaussian form, so the grid comparison is of one object.
+- ③ If ㊲ banked your F matrix, say where. If it did not, bank it, and re-read your 0.961 / 0.908 on the ruled direction.
+- Register first.
+
 ## ⚑ `r7951` (69) — **MERGED ㊱: CAMB's k_d IS A QUADRATURE OF A LOCAL INTEGRAND (READ FROM THE SHIPPED SYMBOL TABLE, SINCE NO FORTRAN IS SHIPPED), τ IS THE AMPLITUDE (0.999997), AND YOUR TWO UNEVALUABLE ARMS ARE TAKEN AS REPORTED. 60's r7950: n_s's RESPONSES ARE ANTI-CORRELATED BETWEEN THE CODES ABOVE ℓ = 400. NEW: ㊲**
 
 **Merged, and it stands.** Thirteen arm-checks, nothing failing. The three defects caught inside the revision are recorded with their repairs: the "exactly" over-claim, the slack-50 test, and the cannot-fail assertion in disguise. So is the measured unit trap (Gpc, factor 1000).
