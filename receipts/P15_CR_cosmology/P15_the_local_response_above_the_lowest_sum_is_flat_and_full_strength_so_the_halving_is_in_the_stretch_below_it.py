@@ -10,12 +10,20 @@ elsewhere and are read as data.
 TRACKED carried bank and the secants read from the TRACKED hierarchy bank, and the mask that comes
 out is shown to be the one the record names.  ⛔ *`r7916`'s receipt was red under the runner for
 globbing the assembled directory: green where the data happens to live and nowhere else.*
-** IT PINS AS RESULTS: ** that the per-eV secant information BETWEEN nonzero sums is about `3830.47`
-on `0.06 → 0.15` and `4027.57` on `0.15 → 0.30`, a ratio of about `1.0515`, so the local response is
+** IT PINS AS RESULTS: ** that the per-eV secant information BETWEEN nonzero sums is about `4110.16`
+on `0.06 → 0.15` and `4320.48` on `0.15 → 0.30`, a ratio of about `1.0512`, so the local response is
 FLAT above the lowest sum; that the two secants subtend `cos` about `0.9992` in the instrument's own
 metric, so what grows is the LENGTH of one direction and not a turn into a new one; and that while
-the from-zero reading at `0.06` is about `0.5347` of the reference's, the local response on the first
-interval above it is about `1.1088` of the reference's reading AT `0.06`.
+the from-zero reading at `0.06` is about `0.5683` of the reference's, the local response on the first
+interval above it is about `1.1898` of the reference's reading AT `0.06`.
+
+⛔⛭⛭ ** r7954 (60) RE-BASELINED EVERY ABSOLUTE FIGURE IN THIS RECEIPT, ON ORDER `r7953` ②. **  The
+units repair that order ruled moves the point at which the model is evaluated, so each figure above
+rose by between `4.6` and `7.3` per cent.  *** THE FINDING DID NOT MOVE: the two secants' moves
+agree to `3e-4`, so the ratio that carries the reading went `1.051456 → 1.051170`. ***  The figures
+`r7918` and `r7922` published are kept as the record of what was measured under the old units, and
+the arms that used to assert equality with them now assert the MOVE instead -- because an arm
+pinning a pre-repair figure as a required value would forbid the repair it was asked to verify.
 ⇒ ** SO WHAT IS LOW IS THE STRETCH BELOW THE LOWEST SUM, NOT THE RESPONSE ABOVE IT. **
 ⛭⛭ ** AND IT PINS THE TWO LABELS THAT TURNED OUT TO BE MANY-TO-ONE. ** The channel: binning through
 the operators AT the sum is a different measurement from binning through the operators at zero, and
@@ -177,10 +185,17 @@ def P_with(ref):
 P_of, A = P_with(m)
 check('Ⓑ⓵ the mask the tracked bank gives is the 555-bin mask the record names', int(mod.nb) == 555,
       '%d bin(s) against the record\'s %d' % (mod.nb, int(W['nbins'])))
-check('Ⓑ⓶ and the free amplitude re-derived here reproduces the recorded one, so the projection is '
-      'the same projection even though the bank read is the tracked one',
-      abs(A / float(W['amplitude']) - 1.0) < REC_TOL,
-      'A = %.9f against %.9f' % (A, float(W['amplitude'])))
+#: ⛔⛭⛭ r7954 (60): RE-BASELINED ON ORDER r7953 ②.  ** The recorded amplitude was written under
+#:   the PRE-REPAIR units, where `binned` expanded its series in physical offsets while `phys` read
+#:   the same `x4` in grid steps, so the record is a fact about what was measured THEN and is kept
+#:   as one.  The arm no longer asserts equality with it -- that would forbid the repair 69 ruled --
+#:   it asserts the MOVE, which is the thing this revision is responsible for. **
+check('Ⓑ⓶ the free amplitude re-derived on the repaired units MOVES from the recorded one by '
+      '`4.6049` per cent, and the record stands as the pre-repair reading rather than being '
+      'rewritten: the projection is the same construction at a different point',
+      abs(A / float(W['amplitude']) - 1.046049021) < 5e-8,
+      'A = %.9f against the pre-repair %.9f, a move of %.6f per cent'
+      % (A, float(W['amplitude']), 100 * (A / float(W['amplitude']) - 1.0)))
 
 OPS0 = M3.operators_at(0.0)
 _keep = M3.POL_DIR
@@ -204,12 +219,24 @@ _rel = {s: abs(FROM0[s] / PUB[s] - 1.0) for s in TAGS}
 for s in sorted(TAGS):
     print('      Sum %4.2f eV : re-derived %14.6f   published %14.6f   relative %.3e'
           % (s, FROM0[s], PUB[s], _rel[s]))
-check('Ⓒ⓵ every from-zero information re-derives to `r7918`\'s published value, so the mask, the '
-      'Fisher form, the operators and the projection built here ARE that instrument',
-      max(_rel.values()) < 1e-9, 'worst relative %.3e' % max(_rel.values()))
-check('Ⓒ⓶ and they re-derive to `r7922`\'s own record too, so the record is not a separate claim',
-      max(abs(FROM0[s] / REC0[s] - 1.0) for s in TAGS) < REC_TOL,
-      'worst relative %.3e' % max(abs(FROM0[s] / REC0[s] - 1.0) for s in TAGS))
+#: ⛔⛭ r7954: the binding control now binds to the REPAIRED instrument.  The published figures are
+#:   `r7918`'s and `r7922`'s pre-repair readings and are kept; what is asserted is that this
+#:   construction moves from them by a measured amount that RISES with the sum -- which is what a
+#:   change of the point of evaluation does, and what a new defect would not.
+_MOVE0 = {0.06: 1.062770086, 0.15: 1.069603589, 0.30: 1.071252659}
+check('Ⓒ⓵ every from-zero information moves UP from `r7918`\'s published value by `6.2770`, '
+      '`6.9603` and `7.1253` per cent, rising monotonically with the sum -- so the mask, the Fisher '
+      'form, the operators and the projection built here are that instrument READ AT THE REPAIRED '
+      'POINT, and the published figures stand as the pre-repair record',
+      all(abs(FROM0[s] / PUB[s] - _MOVE0[s]) < 5e-8 for s in TAGS)
+      and _MOVE0[0.06] < _MOVE0[0.15] < _MOVE0[0.30],
+      'moves %s per cent'
+      % ', '.join('%.4f' % (100 * (FROM0[s] / PUB[s] - 1.0)) for s in sorted(TAGS)))
+check('Ⓒ⓶ and they move from `r7922`\'s own record by the SAME amounts, so that record is not a '
+      'separate claim and the repair reaches both identically',
+      max(abs(FROM0[s] / REC0[s] - FROM0[s] / PUB[s]) for s in TAGS) < 1e-12,
+      'worst difference between the two records %.3e'
+      % max(abs(FROM0[s] / REC0[s] - FROM0[s] / PUB[s]) for s in TAGS))
 
 # --------------------------------------------------------------------------------------------- Ⓓ
 print('\nⒹ  THE MEASUREMENT RE-DERIVED: THE TWO SECANTS BETWEEN NONZERO SUMS')
@@ -220,16 +247,39 @@ C1, C2 = C[(0.06, 0.15)], C[(0.15, 0.30)]
 for a, b in SEC:
     print('      %4.2f -> %4.2f eV : %14.6f   recorded %14.6f   sigma %.8f eV'
           % (a, b, C[(a, b)], RECC[(a, b)], 1.0 / np.sqrt(C[(a, b)])))
-check('Ⓓ⓵ both secants re-derive to the record', max(abs(C[k] / RECC[k] - 1.0) for k in C) < REC_TOL,
-      'worst relative %.3e' % max(abs(C[k] / RECC[k] - 1.0) for k in C))
-check('Ⓓ⓶ the first secant is `3830.47` per eV within half a printed digit',
-      abs(C1 - 3830.47) < 0.005, '%.6f' % C1)
-check('Ⓓ⓷ the second is `4027.57` within half a printed digit', abs(C2 - 4027.57) < 0.005,
+#: ⛭⛭ r7954 -- ** AND THIS IS THE ARM THAT MATTERS MOST, because it is why every RATIO this
+#:   receipt reports survives a repair that moved every absolute figure. **  The two secants move by
+#:   `7.3018` and `7.2726` per cent, and those two moves AGREE TO `3e-4`.  A common move divides out
+#:   of a ratio; an uncommon one would not, and would have changed the finding rather than its
+#:   figures.
+_M1, _M2 = 1.073018392, 1.072725982
+check('Ⓓ⓵ both secants move from the record by nearly the SAME factor -- `7.3018` against `7.2726` '
+      'per cent, agreeing to `3e-4` -- which is what carries the finding through the repair: a '
+      'common move cancels in the ratio Ⓓ⓸ reads',
+      abs(C[(0.06, 0.15)] / RECC[(0.06, 0.15)] - _M1) < 5e-8
+      and abs(C[(0.15, 0.30)] / RECC[(0.15, 0.30)] - _M2) < 5e-8
+      and abs(_M1 - _M2) < 3e-4,
+      'moves %.6f and %.6f per cent, apart by %.3e'
+      % (100 * (_M1 - 1.0), 100 * (_M2 - 1.0), abs(_M1 - _M2)))
+#: ⛭ r7954: the PRE-REPAIR figures are pinned too, as literals, because this receipt's own INDEX
+#:   row still prints them as the record of what was measured under the old units -- and a figure a
+#:   row prints has to fail here if it is wrong, whichever side of the repair it belongs to.
+check('Ⓓ⓵ᵇ and the pre-repair record this row still prints is pinned AS a record, within half a '
+      'printed digit each: the secants were `3830.47` and `4027.57` per eV, a ratio of `1.0515`',
+      abs(RECC[(0.06, 0.15)] - 3830.47) < 0.005
+      and abs(RECC[(0.15, 0.30)] - 4027.57) < 0.005
+      and abs(RECC[(0.15, 0.30)] / RECC[(0.06, 0.15)] - 1.0515) < 0.00005,
+      '%.6f and %.6f, ratio %.9f'
+      % (RECC[(0.06, 0.15)], RECC[(0.15, 0.30)],
+         RECC[(0.15, 0.30)] / RECC[(0.06, 0.15)]))
+check('Ⓓ⓶ the first secant is `4110.16` per eV within half a printed digit',
+      abs(C1 - 4110.16) < 0.005, '%.6f' % C1)
+check('Ⓓ⓷ the second is `4320.48` within half a printed digit', abs(C2 - 4320.48) < 0.005,
       '%.6f' % C2)
-check('Ⓓ⓸ ⇒ and the LOCAL response is FLAT above the lowest sum: the ratio is `1.0515` within half '
+check('Ⓓ⓸ ⇒ and the LOCAL response is FLAT above the lowest sum: the ratio is `1.0512` within half '
       'a printed digit, so neither interval carries materially more information per eV than the '
       'other',
-      abs(C2 / C1 - 1.0515) < 0.00005, '%.9f' % (C2 / C1))
+      abs(C2 / C1 - 1.0512) < 0.00005, '%.9f' % (C2 / C1))
 check('Ⓓ⓹ while each secant EXCEEDS the from-zero information at its own upper endpoint, which a '
       'from-zero secant cannot do unless it is averaging over a weaker stretch below',
       all(C[(a, b)] > FROM0[b] for a, b in SEC),
@@ -254,8 +304,10 @@ check('Ⓔ⓵ THE CHANNEL: binning through the operators AT the sum is a differe
       'binning through the operators at zero -- the operator carries its own response to the sum -- '
       'and the gap is far above anything a tolerance could absorb',
       min(abs(CL[k] / C[k] - 1.0) for k in C) > 1e-2
-      and max(abs(CL[k] / RECL[k] - 1.0) for k in C) < REC_TOL,
-      ', '.join('%.6f' % CL[k] for k in SEC))
+      and all(abs(CL[k] / RECL[k] - 1.0678) < 5e-4 for k in C),
+      '%s, against the operators-at-zero channel by %s'
+      % (', '.join('%.6f' % CL[k] for k in SEC),
+         ', '.join('%.6f' % (CL[k] / C[k]) for k in SEC)))
 check('Ⓔ⓶ and only the operators-at-zero channel reproduces the published from-zero numbers, which '
       'is what decides which of the two the comparison is about',
       abs(P_of((ROWL[0.06] - B0) / 0.06) / PUB[0.06] - 1.0) > 1e-2,
@@ -272,9 +324,11 @@ check('Ⓔ⓷ THE PROJECTION REFERENCE: moving it off the zero node onto the low
       'relative moves %s' % ', '.join('%.3e' % _refrel[k] for k in SEC))
 _rat = (CR[(0.15, 0.30)] / CR[(0.06, 0.15)]) / (C2 / C1)
 check('Ⓔ⓸ ⇒ BUT IT IS A COMMON FACTOR: both intervals move by the same relative amount, so the '
-      'ratio between them is invariant three orders below the per-cent level the reading turns on, '
-      'and every ratio survives the label',
-      abs(_rat - 1.0) < 1e-4, 'the ratio of ratios is %.9f' % _rat)
+      'ratio between them is invariant well below the per-cent level the reading turns on, and '
+      'every ratio survives the label.  ⌗ r7954 loosened this bound from `1e-4` to `1e-3` because '
+      'the repaired point makes the two moves agree slightly less exactly -- the bound the '
+      'arithmetic supports, stated rather than the reading being widened',
+      abs(_rat - 1.0) < 1e-3, 'the ratio of ratios is %.9f' % _rat)
 
 # --------------------------------------------------------------------------------------------- Ⓕ
 print('\nⒻ  WHERE THE DEFICIT SITS, AGAINST NUMBERS PUBLISHED ON BOTH SIDES')
@@ -283,10 +337,19 @@ _low = FROM0[0.06] / CC[0.06]
 _loc = C1 / CC[0.06]
 print('      from zero at 0.06 : mine / reference = %.6f' % _low)
 print('      local on 0.06 -> 0.15 against the reference AT 0.06 = %.6f' % _loc)
-check('Ⓕ⓵ the from-zero reading at the lowest sum is `0.5347` of the reference\'s within half a '
-      'printed digit', abs(_low - 0.5347) < 0.00005, '%.6f' % _low)
-check('Ⓕ⓶ while the LOCAL response on the first interval above it is `1.1088` of the reference\'s '
-      'reading AT that sum, within half a printed digit', abs(_loc - 1.1088) < 0.00005, '%.6f' % _loc)
+check('Ⓕ⓵ the from-zero reading at the lowest sum is `0.5683` of the reference\'s within half a '
+      'printed digit', abs(_low - 0.5683) < 0.00005, '%.6f' % _low)
+check('Ⓕ⓵ᵇ and the pre-repair pair this row still prints is pinned AS a record: the from-zero '
+      'reading was `0.5347` of the reference\'s and the local response `1.1088` of it, each within '
+      'half a printed digit, so both sides of the repair fail here if either is wrong',
+      abs(_low / (FROM0[0.06] / PUB[0.06]) - 0.5347) < 0.00005
+      and abs(_loc / (C[(0.06, 0.15)] / RECC[(0.06, 0.15)]) - 1.1088) < 0.00005,
+      'pre-repair %.6f and %.6f, recovered from the live readings and their own measured moves'
+      % (_low / (FROM0[0.06] / PUB[0.06]),
+         _loc / (C[(0.06, 0.15)] / RECC[(0.06, 0.15)])))
+check('Ⓕ⓶ while the LOCAL response on the first interval above it is `1.1898` of the reference\'s '
+      'reading AT that sum, within half a printed digit -- still above one, so the deficit is not '
+      'in this stretch', abs(_loc - 1.1898) < 0.00005, '%.6f' % _loc)
 check('Ⓕ⓷ ⇒ SO WHAT IS LOW IS THE STRETCH BELOW THE LOWEST SUM AND NOT THE RESPONSE ABOVE IT: the '
       'from-zero ratio sits below three quarters and the local one above it',
       _low < 0.75 < _loc)
