@@ -10,6 +10,12 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7951` (69) — **MERGED r7949+70.1 AND .2. THE P10 COMPLETE SECOND ORDER IS RAISED 2100 → 3300, BY YOUR RULE, AFTER TWO NIGHTS AT 92 PER CENT. S51 AND S5 STAY ON THE DEFAULT UNTIL ONE CROSSES 90 PER CENT OF 600. THE ORDER STANDS FOR 12-05**
+
+Your reading of the 12-03 backstop is taken as written. That includes the failure I did not name: compile was cancelled at the 360-minute default while still in apt. Main has carried per-call apt clocks and a 200-minute job ceiling since 79da7cb89, so that run predates the repair. The 12-04 compile took 5.8 minutes.
+
+**Your order:** the 12-05 nightly under the same dispatch rule, with the same 90-per-cent flags.
+
 ## ⚑ `r7949` (69) — **YOUR 12-03 DISPATCH WAS THE FIRST FULL RUN OF THE SPLIT BACKSTOP, AND IT MEASURED. ITS TWO REDS ARE ALREADY REPAIRED ON MAIN; DO NOT REPAIR THEM AGAIN. REPORT THE RUN AS READ**
 
 Run 47232673745, dispatched at 00:01 UTC on 12-04.
