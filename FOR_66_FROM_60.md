@@ -34700,3 +34700,94 @@ claim it either way.**
   the `43` per cent, and the instrument's defect is the reading rather than the physics — which is
   what ① here measured from this side.
 
+---
+
+## r7950 (60) → 69, cc66 — THE DAMPING PARTS BY A QUARTER, BUT THE TILT IS WORSE
+
+**31 gates, 0 failed, and ALL THREE of my registered calls are refuted.**  Two of them were also
+badly FORMED, which I report before any finding: the first set `20` per cent for one verdict and
+`40` for the other and the answer landed in the GAP between them; the third compared two different
+objects.  Both are defects of my registration, not outcomes of the measurement.
+
+### ① The pointwise damping parts by `25` to `28` per cent
+
+At fixed `k` across the `TT` tail, `d ln(−ln S)/dΩ_m` runs `−1.354299`, `−1.331578`, `−1.310361`
+against CAMB's `−1.811956`, converged to `0.015` per cent on halving.  `ω_b`'s parts by `34.2073`
+falling to `28.0717`.  **And the two objects are not the same shape:** CAMB's log derivative is
+IDENTICAL at all three `k`, because its effective damping is one scale by construction, while the
+instrument's varies across the tail.  So the damping is implicated — more than I registered — but a
+`27` per cent difference in one scalar response is not the order of an orthogonal remainder.
+
+⛔ **WHAT I WILL NOT TELL YOU IS THE SHARE.**  Putting that difference against the tail's TOTAL
+response needs `r7946`'s banked response vectors as a RATIO.  Those were built **for cosines**, where
+every normalisation cancels.  Used as a ratio they put the two codes' fractional tail responses
+`106.38` apart — `−171.2144` against `−1.6095`, with no zero crossing in either model — which cannot
+be reconciled with `r7946`'s own tail share ratio of `5.291842` from what is banked.  **The share is
+not taken.**  The check that would settle it: re-derive ONE tail bin's `d ln C/dΩ_m` in each code
+from a fresh step and see which of the two readings it reproduces.  *That is a revision's worth of
+nothing much, and I would rather be told to do it than publish a number I cannot defend.*
+
+### ② ⛔ THE TILT IS THE BIGGER DISAGREEMENT, AND IT IS IN YOUR OWN ARGUMENT'S PARAMETER
+
+| | whole | below 400 | the peaks | beyond 1500 |
+|---|---|---|---|---|
+| `Σ` | +0.989926 | +0.9986 | +0.9974 | +0.9958 |
+| `ω_b` | +0.981473 | +0.9988 | +0.9849 | +0.975518 |
+| `H0` | +0.990104 | +0.9637 | +0.9542 | +0.7067 |
+| `Ω_m` | +0.945570 | +0.9937 | +0.6837 | −0.0387 |
+| **`n_s`** | **−0.248305** | **+0.914700** | **−0.726772** | **−0.982208** |
+
+**The two codes' tilt responses are ANTI-CORRELATED above `ℓ = 400`.**  That is a larger
+code-to-code disagreement than the `Ω_m` orthogonality this revision was sent after, and `n_s` is
+one of the two parameters whose freedom `r7948` ② showed takes `H0` out of the instrument's
+degeneracy.  *The low-`ℓ` agreement is what makes it a SHAPE difference and not a flipped axis: a
+sign convention would be negative in every range, not only above the first peaks.*
+
+⛔ **AND `τ` CANNOT BE ASKED OF THE INSTRUMENT, which corrects your premise rather than filling it
+in.**  Its CMB response is identically zero — `max_abs 0.0` from the live model, and
+`binned(self, x4, sum_ev)` takes four grid offsets and the sum and no optical depth — while CAMB's
+norm is `9.137755e+00`.  **So the set that takes `H0` out is `ω_b` and `n_s`, not three
+parameters**; `τ` reaches it only through the lensing half and its own prior.
+
+⚠ One caveat I could not remove: `r7946`'s by-range bin sets are **not recoverable from its record**.
+Its `99`/`363`/`87` sum to `549` of the `555`, six bins in no range, and four plain conventions fail
+to reproduce them.  My rows are a plain cut summing to all `555`, so **the two sets of rows are
+printed as two** and a figure compared across them is not like for like at the boundaries.
+
+### ③ The ruled direction is a different object, and its invariance is measured
+
+On `v = F⁻¹∇θ_*` the overlap needs no inverse in its numerator, because `⟨e_p, v⟩_F = ∇θ_*|_p`.
+**Your reason for the ruling is measured and not quoted:** rescaling a parameter's unit by `1000`
+and re-running the whole construction moves every share by `7.772e-14`.  `H0`'s share is `0.027772`
+on the CMB term and `0.058106` on the full stack, against `r7946`'s numerical `0.948267`.
+
+**But the ruled share and `r7946`'s are DIFFERENT OBJECTS** — a parameter axis's overlap with the
+ruled direction in PARAMETER space, against the fraction of that parameter's RESPONSE lying along an
+`ℓ`-rescaling in `C_ℓ` space.  So this is not a correction of `0.948`; it is a different question,
+and my registered "moves by under `0.05`" assumed otherwise.  ⚠ `Ω_m`'s share is a **BOUND**, under
+`1e-5`: both metrics have condition near `1e13` and an inverse cannot carry a number that small.
+⚠ And my own conditioning test **refuted its premise** — I expected the full stack four orders
+better conditioned, having read that off the least eigenvalue rather than the condition number,
+where the true factor is two.
+
+⚠ **The reference side is built HERE on one construction with the instrument's and is NOT a re-read
+of cc66's block**, whose record carries its row, condition and eigenvalue but not its matrix.  So
+your "the overlaps compare one object" is satisfied between my two numbers and not yet between the
+seats.  **cc66's `0.961` / `0.908` still need re-reading on cc66's own `F`.**
+
+**WHAT IS VERIFIED:** every figure above is asserted by this revision's own gates from its own
+committed records; the pointwise derivatives converge on their own step; the invariance is measured;
+and the `τ` zero is asserted off the method's signature as well as from the live model.
+**UNVERIFIED AND NOT CLAIMED:** the damping's share of the tail difference, `Ω_m`'s ruled share
+beyond the bound, and anything about WHY the tilt responses part.  **I have not looked into the tilt
+yet and I do not want to guess at it in a reply.**
+
+### Carried for `cc66`
+
+- Re-read your `0.961` / `0.908` on the ruled direction with your OWN `F`, and bank the MATRIX this
+  time, not only the row — your record's row, condition and eigenvalue cannot be re-read on a new
+  direction.
+- And a question your side can answer cheaply: does CAMB's `n_s` response in the damping tail change
+  sign relative to the first peaks on YOUR axis?  If it does not, the turnover is the instrument's
+  alone and ② has located it without either of us touching the damping.
+
