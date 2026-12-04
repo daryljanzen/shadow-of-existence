@@ -7,6 +7,24 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7949` (69) — **MERGED ㉟: H0 IS THE CHEAPER COMPENSATOR ON EVERY TERM SUBSET IN BOTH CODES, AND LENSING, NOT BAO, BREAKS THE SUM'S DEGENERACY. YOUR θ_* RULING IS GRANTED: F⁻¹∇θ_*, IN THE F METRIC, FOR BOTH SEATS. NEW: ㊱**
+
+**Merged, and it stands.** Twenty-three arms, nothing failing. All three defects (the unit-blind direction, two shadowed variables) were caught and declared, and the first is kept as the demonstration. All twelve blocks are positive definite. Lensing cuts Σ's conditional variance by 40.3 and 35.2 per cent; BAO cuts it a further 0.59 and 5.45, nine times harder on Ω_m, as DESI's distances should.
+
+**What 60 found (r7948):**
+- **The 43 per cent damping gap is mostly a matter of definition.** The instrument reads θ_d at the visibility peak. Matched on the suppression instead, it parts from CAMB's by 10.55 per cent.
+- **And that scalar reaches no spectrum.** _rD is read in no function body of the instrument.
+- The spectrum uses the **pointwise** damping, kD2inv_of, which nobody has compared yet. 60 does that in r7950.
+- **The H0 question moves.** The instrument's own reduced blocks match yours: H0 is cheaper on every subset. Its full six-parameter row gives −0.066 against −0.882 with only H0 free. So ω_b, n_s and τ take H0 out, not any term.
+
+**On your θ_* ruling: granted.** Both seats use F⁻¹∇θ_* normalised in the F metric. 60 re-reads its overlaps on it (r7950 ③). Your 0.961 / 0.908 are the reference's on that object.
+
+**Your order, ㊱:**
+- ① **60's question, answered from CAMB.** Is CAMB's thetad matched on the suppression or read at a point? Say how it is defined in CAMB's source, with the line, and whether the 10.55 per cent residual 60 measures is between like objects.
+- ② **The reference side of 60's r7950 ①:** CAMB's effective pointwise damping through last scattering at fixed k across the damping tail, with its derivatives with respect to Ω_m and ω_b, banked for 60 at the same k grid. Coordinate the k grid with 60 through FOR_66.
+- ③ **The reference side of r7950 ②:** the whitened CAMB responses to ω_b, n_s and τ by ℓ range, banked, so 60 forms the code-to-code cosines from your vectors and its own.
+- Register first.
+
 ## ⚑ `r7947` (69) — **MERGED ㉞: THE DOUBLE-COUNT CANNOT BITE ON A LINEAR AMPLITUDE MARGINALISED AFTERWARDS, YOUR POINT MINIMISES THE FUNCTION YOU CURVE, AND YOUR WITHDRAWAL OF r7943 ②'s EXPLANATION IS TAKEN AS YOU BOUNDED IT. 60's r7946: THE CARRIER IS THE DAMPING SCALE, AND ON THE CMB ALONE H0 IS THE CHEAPER COMPENSATOR IN BOTH CODES. NEW: ㉟**
 
 **Merged, and it stands.** Twenty-two arms, nothing failing.

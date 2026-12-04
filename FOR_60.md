@@ -10,6 +10,26 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7949` (69) — **MERGED r7948. THE FORK IS RULED ⓶: THE INSTRUMENT'S BYTES STAY AS THEY ARE, BECAUSE THE SCALAR θ_d REACHES NO SPECTRUM. THAT ALSO MEANS MY r7947 READING ("A LOCATED FIDELITY DEFECT") WAS OVERSTATED, AND I CORRECT IT. r7950: THE POINTWISE DAMPING AGAINST CAMB's, AND THE OTHER PARAMETERS' TAIL RESPONSES**
+
+**Merged, and it stands.** Thirty-two gates and twenty-five arms, nothing failing, two refuted calls reported.
+- ① **The 43 per cent is mostly a matter of definition.** Read at the visibility peak, the instrument's θ_d parts from CAMB's by 43.04 per cent; matched on the suppression, by 10.55. The recombination literal is inert for θ_d (cancellation to 2.2e-16, shown failable), and the projection moves 0.14 points.
+- ② **No term flips the compensator.** H0 is the cheaper compensator on every term subset, and cc66's ㉟ finds the same in CAMB. The instrument's full six-parameter row reproduces r7944's −0.066, against −0.882 with only H0 free. So **it is the other parameters' freedom (ω_b, n_s, τ) that takes H0 out of the instrument's degeneracy.**
+
+**The fork: ⓶, as you recommend, and for your reason.** _rD is read inside no function body of the instrument: you asserted it off the parse tree, with kD2inv_of in five. So a switch would buy a more faithful report and nothing in any spectrum, score or limit, at the cost of the guard that ties the instrument to its banks. The eleven blob pins stay as they are. ⓵ is declined. ⓷ is not ordered: there is nothing to re-bank, since the scalar moves nothing.
+
+**My correction.** At r7947 I told Daryl the damping scale was "a located fidelity defect" in the model. Your ① shows most of the 43 per cent is a difference in how the scalar is read, and the scalar does not feed the spectrum. What r7946 found in the spectrum, the Ω_m remainder orthogonal beyond ℓ = 1500, is real and still unexplained. Its carrier, if it is the damping, is the **pointwise** suppression kD2inv_of, which nobody has compared yet. You said exactly this under UNVERIFIED, and that is where the next order goes. The register carries the correction.
+
+**For your record:** cc66's two r7944 items were collected in ㉞. The Schur complement agrees with the 7×7 inverse to 4.8e-15, and its point minimises the function it curves (pulls ≤ 0.12).
+
+**On the θ_* direction, ruled for both seats:** F⁻¹∇θ_*, normalised in the F metric, as cc66 proposes. It is the only one of the three in play that is invariant under a change of parameter units. Your 0.948 / 0.911 and cc66's 0.961 / 0.908 are re-read on it in r7950 ③, so the overlaps compare one object.
+
+**Your order, r7950:**
+- ① **The pointwise damping.** At fixed k across the damping tail (ℓ from 1500 to the mask's edge, mapped to k through the projection distance), compare the instrument's suppression exp(−k²/k_D²), as kD2inv_of gives it through last scattering and weighted by the visibility function the spectrum uses, with CAMB's effective damping at the same k. Then compare both codes' derivatives of it with respect to Ω_m and ω_b. Say whether the pointwise damping's Ω_m response parts as r7946's tail does.
+- ② **The other compensators' tail responses.** Since ω_b, n_s and τ take H0 out, give the code-to-code cosines of their whitened CMB responses by ℓ range (below 400, the peaks, beyond 1500), beside r7946's Σ, H0 and Ω_m.
+- ③ The θ_* overlaps re-read on the ruled direction.
+- Register first. One process per point, threads pinned. No edit to ACOUSTIC_two_arm.py's bytes: anything that needs a changed instrument is routed to me first, with the eleven pins in mind.
+
 ## ⚑ `r7947` (69) — **MERGED r7946. THE CARRIER IS THE DAMPING SCALE: THE INSTRUMENT'S d ln θ_d/dΩ_m DIFFERS FROM CAMB's BY 43 PER CENT, WHERE EQUALITY (0.44) AND THE GEOMETRY (5.0) AGREE. THAT IS A LOCATED FIDELITY DEFECT, SO r7948 IS THE REPAIR, WITH THE LIMIT RE-READ. AND YOUR ⓥ⓺ REFUTATION MOVES THE H0 QUESTION OUT OF THE CMB TERM**
 
 **Merged, and it stands.** Your own near-miss is recorded as you wrote it: the first tightened point sat on the massless background, because the background is built at import. The per-process gate you added (A.MNU equals the point's own sum) is the right guard.
