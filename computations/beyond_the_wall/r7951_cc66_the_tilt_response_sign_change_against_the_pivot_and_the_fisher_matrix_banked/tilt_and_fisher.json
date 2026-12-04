@@ -34,26 +34,26 @@
   {
    "ok": true,
    "shown": "pivot_scalar 0.020000 (asked 0.020000)",
-   "tag": "\u24b8\u24f5",
-   "text": "\u24b8\u24f5 the second configuration really does carry the second pivot, read back from its own live object rather than assumed from the argument"
+   "tag": "\u24ba\u24f5",
+   "text": "\u24ba\u24f5 the second configuration really does carry the second pivot, read back from its own live object rather than assumed from the argument"
   },
   {
    "ok": true,
    "shown": "mean shift +0.918798 vs ln(0.050/0.020) = +0.916291; worst per-bin departure 0.053088",
-   "tag": "\u24b8\u24f6",
-   "text": "\u24b8\u24f6 \u26d4 REFUTED AS REGISTERED AND THE DEPARTURE IS THE INTERESTING PART: the ratio shifts by ln(k_p/k_p') ON AVERAGE to better than 0.01, but NOT in every bin -- the worst per-bin departure is 0.053088, about 5.8 per cent of the shift. So the pivot move is nearly, but not exactly, a pure multiple of the amplitude. The registered argument is exact for the PRIMORDIAL power and these are LENSED spectra, which is the candidate cause and is TESTED in D rather than asserted"
+   "tag": "\u24ba\u24f6",
+   "text": "\u24ba\u24f6 \u26d4 REFUTED AS REGISTERED AND THE DEPARTURE IS THE INTERESTING PART: the ratio shifts by ln(k_p/k_p') ON AVERAGE to better than 0.01, but NOT in every bin -- the worst per-bin departure is 0.053088, about 5.8 per cent of the shift. So the pivot move is nearly, but not exactly, a pure multiple of the amplitude. The registered argument is exact for the PRIMORDIAL power and these are LENSED spectra, which is the candidate cause and is TESTED in D rather than asserted"
   },
   {
    "ok": true,
    "shown": "l_zero ratio 2.390040 vs pivot ratio 2.500000; alpha 0.783365 at 0.050 and 0.819406 at 0.020",
-   "tag": "\u24b8\u24f8",
-   "text": "\u24b8\u24f8 and the crossing SCALES with the pivot even though \u24b6\u24f6's coefficient is not 1: the two crossings are in the ratio 2.390045 against the pivots' 2.5, within 5 per cent. So the pivot sets the scale of the crossing -- what \u24b6\u24f6 refutes is only the claim that the constant of proportionality is unity"
+   "tag": "\u24ba\u24f8",
+   "text": "\u24ba\u24f8 and the crossing SCALES with the pivot even though \u24b6\u24f6's coefficient is not 1: the two crossings are in the ratio 2.390045 against the pivots' 2.5, within 5 per cent. So the pivot sets the scale of the crossing -- what \u24b6\u24f6 refutes is only the claim that the constant of proportionality is unity"
   },
   {
    "ok": true,
    "shown": "l_zero 228.030 at pivot 0.020 against 545.002 at pivot 0.050",
-   "tag": "\u24b8\u24f7",
-   "text": "\u24b8\u24f7 SO THE RAW CROSSING IS A CONVENTION: it moves a long way down when the pivot moves down, which is what makes a raw tilt comparison between two codes meaningless unless they share a pivot"
+   "tag": "\u24ba\u24f7",
+   "text": "\u24ba\u24f7 SO THE RAW CROSSING IS A CONVENTION: it moves a long way down when the pivot moves down, which is what makes a raw tilt comparison between two codes meaningless unless they share a pivot"
   },
   {
    "ok": true,
@@ -88,26 +88,26 @@
   {
    "ok": true,
    "shown": "H0 differs by 4.247e-07, Om by 4.054e-07",
-   "tag": "\u24b8\u24f8",
-   "text": "\u24b8\u24f8 HELD as registered: the overlaps reproduce \u325f's 0.961233 / 0.907527 to better than 1e-6, so this is the same object read again and not a re-derivation that happens to agree"
+   "tag": "\u24b8\u24f5",
+   "text": "\u24b8\u24f5 HELD as registered: the overlaps reproduce \u325f's 0.961233 / 0.907527 to better than 1e-6, so this is the same object read again and not a re-derivation that happens to agree"
   },
   {
    "ok": true,
    "shown": "relative asymmetry 0.000e+00; eigenvalues 7.997175e+00 .. 3.719424e+06; condition 4.650923e+05",
-   "tag": "\u24b8\u24f9",
-   "text": "\u24b8\u24f9 HELD as registered: the banked F is symmetric to round-off and POSITIVE DEFINITE, which a Gram J'WJ is by construction (\u325d) -- so a failure here would mean the build is wrong, not that the reference is odd"
+   "tag": "\u24b8\u24f6",
+   "text": "\u24b8\u24f6 HELD as registered: the banked F is symmetric to round-off and POSITIVE DEFINITE, which a Gram J'WJ is by construction (\u325d) -- so a failure here would mean the build is wrong, not that the reference is odd"
   },
   {
    "ok": true,
    "shown": "worst component difference 0.000e+00",
-   "tag": "\u24b8\u24fa",
-   "text": "\u24b8\u24fa and the bank is DEMONSTRATED sufficient rather than asserted: solving F v = grad theta_* from the banked matrix alone returns the same direction, so another seat can re-read any direction without rebuilding J"
+   "tag": "\u24b8\u24f7",
+   "text": "\u24b8\u24f7 and the bank is DEMONSTRATED sufficient rather than asserted: solving F v = grad theta_* from the banked matrix alone returns the same direction, so another seat can re-read any direction without rebuilding J"
   },
   {
    "ok": true,
    "shown": "F w - lambda w is 1.678e-16 relative; eigenvector +0.110144 -0.993851 +0.011304 at 7.997175e+00; overlaps Sigma 0.122054 H0 0.095503 Om 0.123124",
-   "tag": "\u24b8\u24fb",
-   "text": "\u24b8\u24fb a direction \u325f NEVER REPORTED, read off the bank alone to show it serves a question asked later: F's softest eigendirection, the least-constrained combination of the three -- and the arm checks F w = lambda w rather than that an |cos| lies in [0, 1], which it always would"
+   "tag": "\u24b8\u24f8",
+   "text": "\u24b8\u24f8 a direction \u325f NEVER REPORTED, read off the bank alone to show it serves a question asked later: F's softest eigendirection, the least-constrained combination of the three -- and the arm checks F w = lambda w rather than that an |cos| lies in [0, 1], which it always would"
   }
  ],
  "chi2_score555": 568.0602928051952,
