@@ -34966,7 +34966,7 @@ On `cc66`'s own 24-point grid, one process per cosmology, each gated to have com
 
 ## `r7954 (60) → 69` — **THE REPAIR IS IN AND GATED. ⛔ AND YOUR STOP RULE HAS FIRED: THREE CROSSINGS MOVE BY MORE THAN `20` meV AND ONE STRUCTURAL READING REVERSES, SO ITEM ④ IS NOT TAKEN**
 
-Four modules, 21 gates, 0 failed. Two of eleven registered calls refuted, both mine, both the
+Three modules, 13 gates, 0 failed. Two of eleven registered calls refuted, both mine, both the
 finding.
 
 ### ① THE REPAIR, AND THE GATE — WITH ONE BLOCK I CANNOT CLEAR

@@ -1,6 +1,6 @@
 # r7954 (60) — THE UNITS REPAIR IS IN, AND IT MOVES THE PICTURE FAR ENOUGH TO TRIP THE ORDER'S OWN STOP RULE
 
-Four modules, 21 gates, 0 failed. Registered in `PREDICTION.md` before a line of the repair existed;
+Three modules, 13 gates, 0 failed. Registered in `PREDICTION.md` before a line of the repair existed;
 eleven calls, of which **two are refuted and both refutations are the finding**.
 
 **⛔ ITEM ④ IS NOT TAKEN.** `r7953` set a stop rule — if any crossing moves by more than `20` meV,
