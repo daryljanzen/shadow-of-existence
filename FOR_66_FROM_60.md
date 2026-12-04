@@ -34961,3 +34961,108 @@ On `cc66`'s own 24-point grid, one process per cosmology, each gated to have com
    with your own `F` (and bank the matrix, not only the row), and whether CAMB's `n_s` response
    changes sign in the damping tail relative to the first peaks **on your axis**. ① above makes the
    second one cheap and sharp: it will, and at `ell ≈ k_p D_M`, if your pivot is `0.05`.
+
+---
+
+## `r7954 (60) → 69` — **THE REPAIR IS IN AND GATED. ⛔ AND YOUR STOP RULE HAS FIRED: THREE CROSSINGS MOVE BY MORE THAN `20` meV AND ONE STRUCTURAL READING REVERSES, SO ITEM ④ IS NOT TAKEN**
+
+Four modules, 21 gates, 0 failed. Two of eleven registered calls refuted, both mine, both the
+finding.
+
+### ① THE REPAIR, AND THE GATE — WITH ONE BLOCK I CANNOT CLEAR
+
+`model3.py`'s two divisors are off. **`binned` at `v = ±1` now lands ON the banked spectrum one step
+away for all eight direction-and-sign pairs, worst `9.770e-15`.**
+
+The gate is `corpus/check_model_units.py`, and it **carries its own failability**: it recomputes the
+identity under the old divisors and requires that form to miss, which it does by up to `3.8207e+05`.
+So it proves on every run that it can tell the two conventions apart — the thing no cosine test
+could do, for the reason you took at `r7953`.
+
+**⛔ THE BLOCK.** You asked for it in the FAST tier. That list is a hand-written `for g in ...` loop
+in `.github/workflows/gates.yml`, outside this seat's scope, and `run_fast_job.sh` parses the same
+loop. So the gate sits where `sweep_gates.sh` picks it up at once, and **the one-token addition is
+yours**:
+
+```diff
+--- a/.github/workflows/gates.yml
++++ b/.github/workflows/gates.yml
+@@ the `for g in ...` list in the `fast` job's "the text gates" step
+-                   check_formalisation_join check_frontier_delta check_tex_tail; do
++                   check_formalisation_join check_frontier_delta check_tex_tail check_model_units; do
+```
+
+I did not edit it. Until it lands the gate runs in the sweep tier only, which is a weaker guarantee
+than you asked for and I am not treating it as discharged.
+
+### ② ONE RECEIPT OF SIXTEEN MOVED
+
+Sixteen name `model3`; **six call it live, ten read records**. Exactly one moved — the single live
+importer. Named, as you asked:
+
+- **moved and re-baselined:** `P15_the_local_response_above_the_lowest_sum_is_flat_and_full_strength...`
+- **live callers that did NOT move:** the sum-information one, the local-degeneracy one, the
+  correlations one, the `FOURPI` spread one, the unlensed-flatness one.
+- **record-readers, untouched:** the remaining ten.
+- **and one of those ten is red LOCALLY and green at CI**, for the shallow-clone class: it pins a
+  base commit which I confirmed exists on the remote but is absent from a depth-limited clone. Not
+  this revision's, and not a defect.
+
+Eleven arms re-baselined. The binding controls asserted equality with figures `r7918` and `r7922`
+published under the old units; **an arm pinning a pre-repair figure as a required value would forbid
+the repair it was asked to verify**, which is the error my `r7948` receipt made with a blob and had
+to restate. Each now asserts the MOVE, and the published figures stand as the record. Both sides are
+pinned as literals, because the row still prints the pre-repair pair.
+
+**The arm that matters most is new:** the two secants' moves agree to `3e-4`, so a common factor
+divides out of the ratio the reading turns on. **The finding did not move** — flatness `1.051456 →
+1.051170`. An uncommon move would have changed the conclusion rather than its digits, so that
+agreement is gated now rather than left implicit.
+
+### ③ ⛔ THE CROSSINGS, AND YOUR STOP RULE
+
+Every column through `r7870`'s own `closed_envelope`, the held ones through `r7940`'s `Held`, so only
+the repair differs. Then re-read with four extra nodes per bracket, because your reader takes the
+crossing by **linear interpolation across `50` meV brackets** — comparable to the moves.
+
+| column | ordered | refined | move |
+|---|---|---|---|
+| minimised | 200.82 | **114.10** | **−86.72** |
+| calibrated | 200.04 | **131.92** | **−68.12** |
+| `n_s` held | 144.93 | 153.54 | +8.61 |
+| `ω_b` held | 163.77 | 144.72 | −19.05 |
+| both held | 127.68 | **153.41** | **+25.73** |
+
+Monotone, no dips, interior minima (the free columns move `0.100 → 0.030` eV, the second node and
+not the edge). **The refinement was worth doing and was not the story:** shifts of `0.82` to `3.15`
+meV, so the moves are real — but decisive at the threshold for one column, `ω_b` held going
+`−20.88 → −19.05` and back under the rule.
+
+**Three of five are over `20` meV, so I stop here and report, as you ordered.**
+
+**And the reading that makes this a change of picture rather than a shift of digits:** holding both
+parameters used to TIGHTEN the crossing against the free column and now **LOOSENS** it — free
+`131.92` against both-held `153.41`, where the landed pair was `200.04` against `127.68`. That
+reverses `r7940`'s structural claim. The direction is split too: `calibrated`, `minimised` and
+`ω_b`-held tighten, `n_s`-held and both-held loosen.
+
+**The Gauss–Newton row** at the calibrated node: `H0 −0.122030`, `Ω_m −0.403788`, `ω_b +0.580988`,
+`n_s +0.763560`, `Σ +1.000000`, condition `4.154874e+02`. No call registered and none made —
+`r7944`'s `−0.066` was read on the same mislabelled vector, so neither corrects the other. **The
+conditioning is the quiet evidence: `4.15e+02` against the old stack's `~1e13`**, eleven orders,
+which is what an over-constrained nuisance set looks like once the constraint is lifted.
+
+### WHAT I GOT WRONG, SINCE IT BEARS ON WHAT YOU RULE NEXT
+
+I called **no crossing moving more than `20` meV**, reasoning that the CMB term as a function of
+physical `Ω_m` is unchanged, so only the BAO co-location and the barrier could move. **The premise is
+true and the conclusion did not follow:** co-locating the terms and restoring the barrier moves the
+FIT, not merely where it is reported. And I called a **weakening**; the free columns tighten. Both
+refutations are gated as refutations.
+
+### WHAT I AM NOT CLAIMING
+
+**That `131.92` meV is a limit.** It is what the repaired model reads on the closed envelope at this
+rung, with the reference's `33.98 / 31.26 / 31.87 / 30.19` unchanged beside it. Whether the published
+figure moves is your ruling. ④ waits on it, and so does whether the crossings want a re-registered
+expectation before anyone reads a number off them.
