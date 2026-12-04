@@ -3754,12 +3754,51 @@
  },
  "claude/shadow-of-existence-setup-6awafl": {
   "suite": {
-   "receipts/P13_boundary/P13_the_catalogue_needs_the_fields_own_mass_as_a_ninth_entry_and_on_the_nine_no_freedom_the_face_could_close_is_left_to_it_alone.py": {
+   "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py": {
     "gates": [
-     "the voiding control does not void; all #"
+     "\u24ff\u24ff"
     ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47198433230",
-    "since": "2a25dde9dbee476ce303d965f5a76678b3ca238b"
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
+   },
+   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py": {
+    "gates": [
+     "\u24b7\u2462",
+     "\u24b7\u2463",
+     "\u24b7\u2466"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
+   },
+   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py": {
+    "gates": [
+     "\u24b6\u2462",
+     "\u24c7\u2460"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
+   },
+   "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py": {
+    "gates": [
+     "# of # gates; # failure(s): \u26ed\u26d4\u26ed `r#`",
+     "\u26ed\u26d4\u26ed `r#` ** \u2461 AND THE ORDER'S \"LEAFGE"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
+   },
+   "receipts/P15_CR_cosmology/P15_the_free_streaming_knob_is_common_to_both_arms_and_the_switch_sweep_finds_no_further_shadow.py": {
+    "gates": [
+     "the instrument reads sixty environment s"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
+   },
+   "receipts/P15_CR_cosmology/P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py": {
+    "gates": [
+     "\u24b9\u2461"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47233018327",
+    "since": "c5e26f6224b1a2a0e265193cf51fdab0561e1d04"
    }
   },
   "tolerance": {
