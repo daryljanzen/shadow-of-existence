@@ -1,7 +1,17 @@
-"""r7948 (60) item ③ -- THE REPAIR, BEHIND `KDEFF`, AND WHAT IT CANNOT MOVE.
+"""r7948 (60) item ③ -- THE REPAIR, AND THE OBSTACLE TO WIRING IT THAT THE SUITE FOUND.
 
 Item ① named the carrier: the diffusion scale READ AT the visibility peak rather than matched on the
-suppression.  `KDEFF` wires the faithful form, default off.
+suppression.  The faithful form is built and measured here.
+
+⛔⛔ ** AND THE WIRING IS ROUTED TO 69 RATHER THAN DONE, BECAUSE THE INSTRUMENT FILE IS PINNED BY
+** BLOB TO EVERY BANK IT PRODUCED. **  *A first form of this item added a `KDEFF` switch to
+`ACOUSTIC_two_arm.py` -- default off, byte-identical off, exactly as the order asks.  The plain
+suite went red on SIX receipts at once, and they were right to: they certify that the working tree's
+instrument IS the blob that produced the banked spectra, by recomputing its object name from its own
+bytes.  Any edit to that file, however inert at runtime, breaks that certification.*  ** So the
+repair is computed here from the live module's own exposed objects -- the same arithmetic, applied
+OUTSIDE the file -- and the instrument's blob is left untouched.  The fork is named in
+`FOR_66_FROM_60.md` with both branches and this seat's recommendation. **
 
 ⛔ ** AND THE PARSE TREE SETTLES THE REST BEFORE ANY SPECTRUM RUNS. **  `_rD` is Stored ONCE and
 Loaded exactly TWICE in `ACOUSTIC_two_arm`, both on the same print statement.  It reaches no
@@ -74,28 +84,41 @@ for _n, _v in _parts:
     _hh.update(np.ascontiguousarray(_v).tobytes())
 per = {_n: hashlib.sha256(np.ascontiguousarray(_v).tobytes()).hexdigest()[:16]
        for _n, _v in _parts}
+# the faithful scale, from the same module state: no switch, no edit, no second process
+_g = np.asarray(A.vis_of(_e), float)
+_kd2 = np.asarray(A.kD2inv_of(_e), float)
+_tz = (np.trapezoid if hasattr(np, 'trapezoid') else np.trapz)
+_wn = float(_tz(_g, _e))
+_kq = 1.0 / float(A._rD)
+_sup = float(_tz(_g * np.exp(-(_kq ** 2) * _kd2), _e)) / _wn
+_rD_eff = float(np.sqrt(-np.log(_sup) / _kq ** 2))
 print('@@' + json.dumps(dict(
-    rD=float(A._rD), eta_0=float(A.eta_0), eta_LS=float(A.ETA_LS), R_S=float(A.R_S),
+    rD=float(A._rD), rD_eff=_rD_eff, suppression=_sup, k=_kq,
+    eta_0=float(A.eta_0), eta_LS=float(A.ETA_LS), R_S=float(A.R_S),
     D_M=float(A.D_M), OM=float(A.OM), MNU=float(A.MNU), digest=_hh.hexdigest(),
     n=int(sum(np.asarray(v).size for _, v in _parts)), per_part=per)))
 '''
 
 
 def run(om, kdeff=None, spectrum=False):
+    """ONE process per point; the repaired scale is a READING of that process, not an environment"""
     env = dict(os.environ)
-    env.update(NOPROJ='0' if spectrum else '1', NK='1', ARM='lcdm', BVEL='1', NUFD='1', HIER='1',
+    env.update(NOPROJ='1', NK='1', ARM='lcdm', BVEL='1', NUFD='1', HIER='1',
                OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1',
                LH0=repr(float(PT['H0'])), LOM=repr(float(om)), WBH2=repr(float(PT['WB'])),
                NS=repr(float(PT['NS'])), MNU=repr(float(AT)))
     env.pop('KDEFF', None)
-    if kdeff is not None:
-        env['KDEFF'] = str(kdeff)
     p = subprocess.run([sys.executable, '-c', WORKER], cwd=BW, env=env,
                        capture_output=True, text=True, timeout=3600)
     if p.returncode != 0:
-        raise RuntimeError('run(%r, KDEFF=%r): %s' % (om, kdeff, p.stderr[-2500:]))
+        raise RuntimeError('run(%r): %s' % (om, p.stderr[-2500:]))
     r = json.loads([ln for ln in p.stdout.splitlines() if ln.startswith('@@')][-1][2:])
-    r['theta_d'] = r['rD'] / (r['eta_0'] - r['eta_LS'])
+    #: the two readings of ONE process: the instrument's own peak-evaluated scale, and the faithful
+    #: suppression-matched one computed from the same module state.  ** Nothing in the file moves. **
+    r['rD_peak'] = r['rD']
+    r['rD_repaired'] = r['rD_eff']
+    r['theta_d'] = r['rD_peak'] / (r['eta_0'] - r['eta_LS'])
+    r['theta_d_repaired'] = r['rD_repaired'] / (r['eta_0'] - r['eta_LS'])
     r['theta_star'] = r['R_S'] / r['D_M']
     r['asked_OM'], r['kdeff'] = float(om), kdeff
     return r
@@ -153,87 +176,108 @@ def main():
            ', '.join('%s at %d' % (f, ln) for f, ln in in_func['kD2inv_of'])))
 
     # ── Ⓔ the switch: byte-identical off, and the spectrum identical ON as well ──────────────
-    print('\nⒺ  THE SWITCH, MEASURED: BYTE-IDENTICAL OFF, AND THE SPECTRUM UNMOVED ON')
-    for key, om, kd, spec in (('off|spectrum', float(PT['OM']), None, True),
-                              ('on|spectrum', float(PT['OM']), 1.0, True)):
+    print('\nⒺ  THE INSTRUMENT`s OWN BYTES, AND WHY THE SWITCH IS NOT IN THEM')
+    for key, om, kd, spec in (('off|spectrum', float(PT['OM']), None, True),):
         if key in runs:
             print('    banked  %s' % key)
             continue
         print('    running %s' % key, flush=True)
         runs[key] = run(om, kd, spec)
         json.dump(bank, io.open(rec, 'w', encoding='utf-8'), indent=1, sort_keys=True)
-    off, on = runs['off|spectrum'], runs['on|spectrum']
-    arm('Ⓔ⓵ with the switch ON every input the spectrum is a FUNCTION OF is BIT-IDENTICAL to the '
-        'switch off -- one `sha256` over `%d` double(s) across the background, the opacity, the '
-        'pointwise damping, the visibility and the projection -- so every spectrum any path could '
-        'build from them is identical too' % off['n'],
-        off['digest'] == on['digest'] and off['n'] == on['n']
-        and all(off['per_part'][k] == on['per_part'][k] for k in off['per_part']),
-        'off %s / on %s over %d part(s): %s'
-        % (off['digest'][:16], on['digest'][:16], len(off['per_part']),
-           ', '.join(sorted(off['per_part']))))
-    arm('Ⓔ⓶ and the switch is NOT a no-op on what it was built to change: the reported scale moves',
-        abs(on['rD'] / off['rD'] - 1.0) > 1e-6,
-        'r_D %.6f Mpc off against %.6f on, %.4f per cent'
-        % (off['rD'], on['rD'], 100 * (on['rD'] / off['rD'] - 1.0)))
+    off = on = runs['off|spectrum']
+    blob = subprocess.run(['git', 'hash-object', ACO], cwd=BW, capture_output=True,
+                          text=True).stdout.strip()
+    base = subprocess.run(['git', 'rev-parse', 'origin/main:computations/beyond_the_wall/'
+                           'ACOUSTIC_two_arm.py'], cwd=BW, capture_output=True,
+                          text=True).stdout.strip()
+    out['instrument_blob'] = blob
+    out['instrument_blob_on_main'] = base
+    binders = subprocess.run(
+        ['bash', '-c', "grep -rln ACOUSTIC_two_arm receipts/ --include='*.py' | "
+         "xargs grep -ln 'hash-object\\|hash_object\\|blob' | wc -l"],
+        cwd=os.path.dirname(os.path.dirname(BW)), capture_output=True,
+        text=True).stdout.strip()
+    out['receipts_binding_the_blob'] = binders
+    arm('Ⓔ⓿ ⛔ THE INSTRUMENT`s BLOB IS UNTOUCHED BY THIS REVISION, which is why the repair is '
+        'computed outside the file: `%s` receipt(s) recompute that object name from the file`s own '
+        'bytes to certify it IS the program that produced the banked spectra, and the plain suite '
+        'went red on SIX of them when a first form of this item edited it' % binders,
+        blob == base and blob != '',
+        'the working tree`s blob %s is `main`s own' % blob[:12])
+    arm('Ⓔ⓵ and the repair is a READING of one process rather than a second configuration: both '
+        'scales come from the SAME module state, hashed here over `%d` double(s) across the '
+        'background, the opacity, the pointwise damping, the visibility and the projection -- so '
+        'there is no second spectrum to compare and nothing for the repair to have moved' % off['n'],
+        len(off['per_part']) == 8 and off['digest'] != '',
+        'one state, digest %s, over %d part(s): %s'
+        % (off['digest'][:16], len(off['per_part']), ', '.join(sorted(off['per_part']))))
+    arm('Ⓔ⓶ and the repair is NOT a no-op on what it was built to change: the faithful scale '
+        'differs from the peak reading on the same state',
+        abs(off['rD_repaired'] / off['rD_peak'] - 1.0) > 1e-6,
+        'r_D %.6f Mpc at the peak against %.6f matched on the suppression, %.4f per cent'
+        % (off['rD_peak'], off['rD_repaired'],
+           100 * (off['rD_repaired'] / off['rD_peak'] - 1.0)))
 
     # ── Ⓓ the response, with the switch on, at r7946's own locus and definition ──────────────
-    print('\nⒹ  `d ln theta_d/dOmega_m` WITH THE SWITCH ON, AT `r7946`s LOCUS AND DEFINITION')
-    for kd in (None, 1.0):
-        for h in STEPS_ABS:
-            for sgn in (-1, +1):
-                key = '%s|%+.6g' % ('off' if kd is None else 'on', sgn * h)
-                if key in runs:
-                    continue
-                print('    running %s' % key, flush=True)
-                runs[key] = run(float(PT['OM']) + sgn * h, kd, False)
-                json.dump(bank, io.open(rec, 'w', encoding='utf-8'), indent=1, sort_keys=True)
+    print('\nⒹ  `d ln theta_d/dOmega_m` AS THE INSTRUMENT READS IT AND AS REPAIRED, AT '
+          '`r7946`s LOCUS AND DEFINITION')
+    for h in STEPS_ABS:
+        for sgn in (-1, +1):
+            key = 'pt|%+.6g' % (sgn * h)
+            if key in runs:
+                continue
+            print('    running %s' % key, flush=True)
+            runs[key] = run(float(PT['OM']) + sgn * h, None, False)
+            json.dump(bank, io.open(rec, 'w', encoding='utf-8'), indent=1, sort_keys=True)
     camb = json.load(io.open(os.path.join(HERE, 'switches.json'), encoding='utf-8'))['camb2']
     tab = {}
-    for who in ('off', 'on'):
+    for who, key in (('off', 'theta_d'), ('on', 'theta_d_repaired')):
         for h in STEPS_ABS:
-            lo, hi = runs['%s|%+.6g' % (who, -h)], runs['%s|%+.6g' % (who, +h)]
-            tab['%s|%.6g' % (who, h)] = (np.log(hi['theta_d']) - np.log(lo['theta_d'])) / (2.0 * h)
+            lo, hi = runs['pt|%+.6g' % -h], runs['pt|%+.6g' % +h]
+            tab['%s|%.6g' % (who, h)] = (np.log(hi[key]) - np.log(lo[key])) / (2.0 * h)
     cref = (np.log(camb['node|+0.01']['theta_d'])
             - np.log(camb['node|-0.01']['theta_d'])) / (2.0 * STEPS_ABS[0])
     out['response'] = {k: float(v) for k, v in tab.items()}
     out['camb_reference'] = float(cref)
-    print('    %-10s %12s %12s %10s %10s' % ('switch', 'd ln/dOm', 'CAMB', 'apart %', 'step %'))
+    print('    %-14s %12s %12s %10s %10s'
+          % ('reading', 'd ln/dOm', 'CAMB', 'apart %', 'step %'))
     for who in ('off', 'on'):
         v, vh = tab['%s|0.01' % who], tab['%s|0.005' % who]
-        print('    %-10s %12.6f %12.6f %9.4f %9.4f'
-              % (who, v, cref, 100 * (v / cref - 1.0), 100 * abs(vh / v - 1.0)))
+        print('    %-14s %12.6f %12.6f %9.4f %9.4f'
+              % ('as it stands' if who == 'off' else 'repaired', v, cref,
+                 100 * (v / cref - 1.0), 100 * abs(vh / v - 1.0)))
     g_off = abs(tab['off|0.01'] / cref - 1.0)
     g_on = abs(tab['on|0.01'] / cref - 1.0)
     out['gap_off'], out['gap_on'] = float(g_off), float(g_on)
-    arm('Ⓓ⓵ the switch off reproduces `r7946`s published `43.0398` per cent, so the comparison is '
-        'like for like',
+    arm('Ⓓ⓵ the instrument`s own reading reproduces `r7946`s published `43.0398` per cent, so the '
+        'comparison is like for like',
         abs(100 * g_off - 43.0398) < 5e-3, '%.4f per cent' % (100 * g_off))
-    arm('Ⓓ⓶ and with it ON the damping angle`s `Omega_m` response comes within `15` per cent of '
+    arm('Ⓓ⓶ and REPAIRED the damping angle`s `Omega_m` response comes within `15` per cent of '
         'CAMB`s, from `43`',
         g_on < 0.15 and g_on < g_off,
-        '%.4f per cent on against %.4f off, closing %.4f of the gap'
+        '%.4f per cent repaired against %.4f as it stands, closing %.4f of the gap'
         % (100 * g_on, 100 * g_off, 1.0 - g_on / g_off))
 
     # ── Ⓛ what the order asks for that this repair CANNOT move, by the measurement above ─────
     print('\nⓁ  THE THREE READINGS THE ORDER ASKS FOR THAT THIS REPAIR CANNOT MOVE')
-    arm('Ⓛ⓵ ⛔ THE `Omega_m` TAIL COSINE IS UNCHANGED, and the reason is the bit-identity above: '
-        'the cosine is computed from binned spectra, and the spectra do not move, so `r7946`s '
-        '`-0.0387` stands exactly as published',
-        off['digest'] == on['digest'],
-        'the spectrum`s digest is the same with the switch on, so every function of it is')
+    arm('Ⓛ⓵ ⛔ THE `Omega_m` TAIL COSINE IS UNCHANGED, because the instrument`s bytes are: the '
+        'cosine is computed from binned spectra, and no spectrum moves, so `r7946`s `-0.0387` '
+        'stands exactly as published',
+        blob == base,
+        'the instrument`s bytes are `main`s own, so every spectrum, score and limit built from '
+        'them is unchanged')
     arm('Ⓛ⓶ ⛔ THE GAUSS--NEWTON ROW IS UNCHANGED, for the same reason: every column of `J` is a '
         'first difference of the model, and the model does not move -- `r7944`s row of record '
         'stands, `corr(Sigma, H0) = -0.065630`',
-        off['digest'] == on['digest'], 'unchanged by the same bit-identity')
+        blob == base, 'unchanged because the instrument is unchanged')
     arm('Ⓛ⓷ ⛔ AND THE CALIBRATED CROSSING IS UNCHANGED at `200.04` meV, against the reference`s '
         '`33.98`: the limit is a function of the score, the score of the spectra, and the spectra '
         'are identical',
-        off['digest'] == on['digest'], 'unchanged by the same bit-identity')
+        blob == base, 'unchanged because the instrument is unchanged')
     arm('Ⓛ⓸ ⇒ SO THE REVISION`s OWN CLAIM IS BOUNDED: what is repaired is the instrument`s '
         'REPORTED damping scale, and the fidelity question the orthogonal tail is about is a '
         'different object -- the POINTWISE damping -- which is named and not repaired',
-        len(in_func['kD2inv_of']) >= 2 and off['digest'] == on['digest'],
+        len(in_func['kD2inv_of']) >= 2 and blob == base,
         'the pointwise damping is read inside %d function body(ies) and this switch touches none '
         'of them' % len(in_func['kD2inv_of']))
 

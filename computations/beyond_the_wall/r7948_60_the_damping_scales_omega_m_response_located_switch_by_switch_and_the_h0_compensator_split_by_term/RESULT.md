@@ -1,6 +1,6 @@
 # r7948 (60) — RESULT
 
-Order `r7947` (69), items ①–③.  Three modules, **31 gates, 0 failed**.
+Order `r7947` (69), items ①–③.  Three modules, **32 gates, 0 failed**.
 **Two registered calls refuted, both reported as the finding; and the revision's main result BOUNDS
 the order's own premise rather than confirming it.**
 
@@ -89,10 +89,25 @@ than answered.*
 control that says the reduction is arithmetic and not a re-fit — and every block is positive
 definite, least eigenvalue `25.876880`.
 
-## ③ THE REPAIR, BEHIND `KDEFF`, AND ITS MEASURED REACH
+## ③ THE REPAIR IS BUILT AND MEASURED — AND THE WIRING IS ROUTED, BECAUSE THE SUITE REFUSED IT
 
-`repair.py`, 10 gates, 0 failed.  Default off.  With it on the reported scale moves `13.8063` per
-cent (`7.051163` → `8.024665` Mpc) and the response closes `0.7550` of the gap.
+`repair.py`, 11 gates, 0 failed.  The faithful scale differs from the peak reading by `13.8063` per
+cent on the same module state (`7.051163` → `8.024665` Mpc) and the response closes `0.7550` of the
+gap: `43.0398` → `10.5463`.
+
+⛔⛔ **BUT THE SWITCH IS NOT IN THE INSTRUMENT, AND THAT IS NOT A CHOICE OF STYLE.**  A first form of
+this item did exactly what the order asks — a `KDEFF` switch in `ACOUSTIC_two_arm.py`, default off,
+byte-identical off.  **The plain suite went red on SIX receipts at once, and every one of them was
+right.**  `11` receipts recompute that file's git object name from its own bytes to certify that the
+working tree's instrument IS the program that produced the banked spectra.  Any edit to it, however
+inert at runtime, breaks that certification: the reds were blob identity, a line count, and the
+switch census.  ⇒ *So the arithmetic is applied OUTSIDE the file, from the live module's own exposed
+objects, and the instrument's blob is asserted to be `main`'s own — `661b45d3ec4e`.*  **The wiring
+is a fork for 69 and it is routed in `FOR_66_FROM_60.md` with both branches and a recommendation.**
+
+⌗ *The guard it belongs to: a defence against a paper state changing has to ENUMERATE the states it
+may produce.  Eleven receipts defend the instrument's bytes against exactly one state — the file
+changing — and a switch that is inert at runtime is still that state.*
 
 ⛔ **AND MY FIRST FORM OF THE REACH ARM WAS REFUTED BY MY OWN EDIT, WHICH IS WHY IT IS NOW STATED ON
 FUNCTION BODIES.**  It asserted that every load of `_rD` sits on a print line; wiring `KDEFF` added
@@ -104,8 +119,9 @@ no function reads cannot enter a spectrum whatever line it sits on.
 
 ## WHAT THIS REVISION LEAVES
 
-- **The repair is in, off by default, and bounded.**  What it fixes is a reported scalar; the limit
-  does not move and is not re-read.
+- **The repair is built, measured and NOT WIRED.**  What it fixes is a reported scalar; the limit
+  does not move and is not re-read.  The wiring is 69's, because the instrument's bytes are
+  certified by eleven receipts against the banks they produced.
 - **The fidelity question the orthogonal `Ω_m` tail is about is NOT this one**, and it is named: the
   POINTWISE damping inside `los_spectrum`, `hier_run`, `_project` and `source`.  What would settle
   it is a comparison of the pointwise suppression against CAMB's at fixed `k` through last
