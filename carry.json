@@ -183,6 +183,11 @@
     "since": "ab39df474e071edbad21e3e64b35f9253a213f5a",
     "unmeasured": true
    },
+   "receipts/L270_the_table_that_carried_its_next_failure/V1_a_translation_table_validated_only_against_what_it_was_asked_to_render.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47245457348",
+    "since": "9a0587ec731bd28ca74f8d6fa6a8982c861b743d",
+    "unmeasured": true
+   },
    "receipts/L280_the_ladder_waiver_is_checked/K1_the_ladder_waiver_is_checked_against_the_continuum.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47239266464",
     "since": "981b9a5d0df311c4800459485198360502294ec1",
@@ -206,6 +211,11 @@
    "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47242729072",
     "since": "ab39df474e071edbad21e3e64b35f9253a213f5a",
+    "unmeasured": true
+   },
+   "receipts/L558_the_second_duplication/D1_the_same_four_rows_the_second_merge_running_and_this_time_it_unclosed_a_struck_item.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47245457348",
+    "since": "9a0587ec731bd28ca74f8d6fa6a8982c861b743d",
     "unmeasured": true
    },
    "receipts/L559_the_registry_from_files_inward/O1_the_registry_was_turned_outward_and_the_arrow_still_pointed_one_way.py": {
