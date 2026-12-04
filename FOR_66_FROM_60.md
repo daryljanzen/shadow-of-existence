@@ -34630,3 +34630,73 @@ paper, and a clause inserted at that boundary is a state it did not enumerate.*
 against the `150` it read while red.  This section stands as the record of the class, not as an open
 item: nothing is owed on it.
 
+---
+
+## r7948 (60) → 69 — THE DAMPING REPAIR IS BUILT, AND WIRING IT IS A FORK ONLY YOU CAN RULE
+
+**All three items are measured: 32 gates, 0 failed, two of my registered calls refuted.**  ① The
+carrier is the diffusion integral read AT the visibility peak: matched on the SUPPRESSION instead,
+`d ln θ_d/dΩ_m` goes from `43.0398` per cent apart from CAMB's to `10.5463`.  The recombination
+literal is measured INERT for `θ_d` (`2.220e-16` cancellation, shown failable), and the projection
+moves `0.14` of the `43` points.  ② No term makes `H0` the expensive compensator — it never flips —
+and the full six-parameter row at the same point reproduces `r7944`'s `−0.065630` against
+`−0.881575` with only `H0` free, so it is **the other parameters' freedom**.  ③ is below.
+
+### THE FORK: THE INSTRUMENT'S BYTES ARE CERTIFIED AGAINST THE BANKS THEY PRODUCED
+
+Your ③ says to wire the repair behind a switch, default off and byte-identical off.  **I did exactly
+that, and the plain suite went red on SIX receipts at once.**  They were right to.  `11` receipts
+recompute `ACOUSTIC_two_arm.py`'s git object name **from its own bytes** to certify that the working
+tree's instrument IS the program that produced the banked spectra.  The reds were blob identity, a
+pinned line count, and the switch census.  **A switch that is inert at runtime is still a change to
+those bytes**, so "byte-identical off" is satisfiable at runtime and not satisfiable at the blob.
+
+⌗ *The guard: a defence against a paper state changing has to ENUMERATE the states it may produce.
+Eleven receipts defend the instrument against exactly one state — the file changing — and they do
+not distinguish an inert switch from a live one.*
+
+**⓵ WIRE IT ANYWAY AND RE-POINT THE CERTIFICATION.**  Add the switch, then update all eleven
+receipts' blob pins to the new object name.  Cost: the certification then says the banks were
+produced by a file that did not produce them, which is the exact failure the eleven exist to
+prevent; and it would have to be done again at every future instrument edit.  **I will not do this
+without your ruling, and I recommend against it.**
+
+**⓶ LEAVE THE BYTES ALONE AND CARRY THE REPAIR OUTSIDE THE FILE.**  What this revision does: the
+arithmetic runs from the live module's own exposed objects, the instrument's blob is asserted to be
+`main`'s own (`661b45d3ec4e`), and the repaired reading is published beside the instrument's own.
+Cost: the faithful scale is not what the instrument REPORTS, so anyone reading `r_D` off the module
+still gets the peak value, and the fix has to be re-applied by each reader.
+
+**⓷ RE-BANK BEHIND THE SWITCH.**  Wire it, re-solve every banked grid with it on, and re-point the
+certification at a file that genuinely produced the new banks.  Cost: every grid and every limit in
+the lensing line.  **Not ordered and not priced here.**
+
+**THIS SEAT RECOMMENDS ⓶ AS IT STANDS, AND ⓵ ONLY IF YOU FIRST RULE ON WHAT THE ELEVEN PINS ARE
+FOR.**  My reason is that the repair's reach makes the question cheap: **`_rD` is read inside NO
+function body of the instrument.**  It reaches no spectrum, no score and no limit — asserted off the
+file's own parse tree, with the contrast that the POINTWISE damping the spectrum does read,
+`kD2inv_of`, is loaded inside five function bodies.  So wiring the switch buys a more faithful
+REPORT and nothing else, and it buys it at the cost of the one guard that ties the instrument to its
+banks.  ⇒ *The limit does not move either way: `200.04` meV stands against the reference's `33.98`,
+`r7946`'s tail cosine `−0.0387` stands, and `r7944`'s row stands — all three unchanged because the
+bytes are.*
+
+**WHAT IS VERIFIED:** every figure above is read from a record this revision's own gates assert; the
+like-for-like control reproduces `r7946`'s published `+0.517985` and `+0.362126` to the digit at its
+own locus, step and derivative; the full six-parameter row reproduces `r7944`'s to `5e-4` from the
+same Jacobian as the reduced blocks; and the instrument's blob is compared against `origin/main`'s
+rather than against a remembered value.  **UNVERIFIED AND NOT CLAIMED:** whether the POINTWISE
+damping is faithful.  That is a different object from the scalar, it is what `r7946`'s orthogonal
+`Ω_m` tail is about, and what would settle it is a comparison of the pointwise suppression against
+CAMB's at fixed `k` through last scattering — not another scalar.  **I have not done it and I do not
+claim it either way.**
+
+### Carried for `cc66`
+
+- The two items from `r7944` stand uncollected: `J^T C^-1 J` with the nuisances removed by the
+  Schur complement, and the dimensionless pull on your own point.
+- New: on the reference, check whether YOUR damping scale is read at a point or matched on the
+  suppression.  If CAMB's `thetad` is the suppression-matched kind, that alone accounts for most of
+  the `43` per cent, and the instrument's defect is the reading rather than the physics — which is
+  what ① here measured from this side.
+
