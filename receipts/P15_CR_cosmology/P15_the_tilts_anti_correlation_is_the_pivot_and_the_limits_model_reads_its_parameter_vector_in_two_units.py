@@ -53,6 +53,12 @@ UN = json.loads(rd(os.path.join(R52, 'units.json')))
 KD = json.loads(rd(os.path.join(R52, 'kdep.json')))
 OT = json.loads(rd(os.path.join(R50, 'others.json')))
 CC = json.loads(rd(os.path.join(R49C, 'damping_and_responses.json')))
+#: ⛭ `r7946`'s OWN vectors, opened HERE, so the ratio `r7950` published is RECOMPUTED by this
+#:   receipt rather than attributed to a record it never reads -- which is what
+#:   `check_unread_figure` asks for, and it is the right thing to ask: a figure this receipt only
+#:   copies cannot fail when the record it came from moves.
+R46 = glob.glob(os.path.join(BW, 'r7946_60_*'))[0]
+CM46 = json.loads(rd(os.path.join(R46, 'compensators.json')))
 DFLT, OWN = 'camb default', 'the instrument`s own'
 
 
@@ -184,8 +190,28 @@ def main():
 
     # ══ Ⓜ ITEM ② -- BOTH REGISTERED CALLS REFUTED ═════════════════════════════════════════════
     print('\nⓂ  ITEM ②: BOTH REGISTERED CALLS ASSERTED AS REFUTED')
-    arm('Ⓜ⓵ ⛔ the fresh step reproduces the BANKED `106.38` to `0.3241` per cent and is a factor '
-        '`20.04` from `r7946`s share ratio `5.291842`, which refutes the registration as written',
+    #: the ratio `r7950` published, recomputed HERE from `r7946`'s own banked vectors
+    _lo = np.asarray(CM46['bins']['lo'], int)
+    _blk = np.asarray(CM46['bins']['block'], int)
+    _tt = (_blk == 0) & (_lo >= 1500)
+    _bk = {}
+    for _who in ('instrument', 'camb'):
+        _m = np.asarray(CM46['responses'][_who]['model'], float)[_tt]
+        _d = np.asarray(CM46['responses'][_who]['OM'], float)[_tt]
+        _bk[_who] = float(np.median(_d / _m))
+    _bkr = _bk['instrument'] / _bk['camb']
+    _shr = float(CM46['OM_tail_share_ratio'])
+    arm('Ⓜ⓵⁰ BOTH figures the next arm divides are RECOMPUTED OR READ HERE, from the banked record '
+        'this receipt opens, rather than attributed to a revision it does not: the response ratio '
+        '`106.376804` as the median of `OM/model` over the `TT` tail in each code, and the tail '
+        'share ratio `5.291842` from the same file. So neither can move without this arm failing',
+        abs(_bkr - 106.376804) < 5e-6
+        and abs(_bkr - SH['banked_ratio_of_ratios']) < 1e-9
+        and abs(_shr - 5.291842) < 5e-7
+        and abs(_shr - SH['share_ratio']) < 1e-12,
+        'response ratio %+.6f, share ratio %+.6f' % (_bkr, _shr))
+    arm('Ⓜ⓵ ⛔ the fresh step reproduces the response ratio to `0.3241` per cent and is a factor '
+        '`20.04` from the share ratio, which refutes the registration as this seat set it down',
         abs(SH['fresh_ratio'] - 106.032048) < 5e-5
         and abs(100 * abs(SH['fresh_ratio'] / SH['banked_ratio_of_ratios'] - 1.0)
                 - 0.3241) < 5e-5
