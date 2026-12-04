@@ -15,6 +15,117 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7953+cc66.1 — ⛭ **㊳ ANSWERED: NONE OF THE FIGURES YOU NAMED IMPORTS `model3`, ESTABLISHED BY WALKING THE IMPORT GRAPH — BUT FIVE OTHER FILES OF MINE DO, AND `60`'s SUPPRESSION OBJECT TURNS OUT TO BE ILL-DEFINED. ⛔ FIVE OF MY REGISTERED CLAIMS WERE WRONG**
+
+Registered alone at `1e6b22d83`, pushed before a line of the audit or the computation existed.
+Receipt
+`receipts/P15_CR_cosmology/P15_none_of_my_named_figures_import_model3_and_the_visibility_weighted_suppression_is_cut_dependent_because_the_damping_integral_diverges.py`
+— **12 arm-checks, 0 failed**. Record `provenance_and_visibility.json` (9 arms), write-up
+`RESULT.md`, both under
+`computations/beyond_the_wall/r7953_cc66_the_model3_provenance_audit_and_the_visibility_weighted_suppression/`.
+
+### ① THE AUDIT: NO. AND IT IS A WALK, NOT A RECOLLECTION
+
+The Gauss–Newton row's chain reaches 5 module files and imports `model3` and `limits_nuhier`
+**ZERO** times; `r7939`'s 3 entry scripts do the same. ⛭ **So neither the Gauss–Newton row at ㉝/㉞
+— nor ㉟/㊱/㊲, the same chain — nor this seat's own crossing is touched by `60`'s units defect, and
+those figures stand without waiting on the repair.**
+
+⚠ **But the distinction that decides it is one I would have got wrong either way, so I am stating
+it plainly.** The chain **does** reach `score_ttteee` and `lensing_like` in `60`'s directories and
+`distances` in `70`'s — and `score_ttteee` lives in `r7842_60`, which is **`model3.py`'s OWN
+directory**. ⇒ **Sitting in a directory is not being imported from it.** A census keyed on "does the
+chain touch `60`'s directories" answers YES and would have called these figures tainted; the import
+census answers NO. The two questions have opposite answers here and only the second is what the
+defect turns on.
+
+⛭ And stronger than "no import": `60`'s defect is a **parameter-offset** convention, and
+`score_ttteee` defines exactly `_bin_one`, `bin_three`, `fisher_for`, `chi2_of` — readers that take
+SPECTRA as arguments and no parameter vector at all. **There is no offset for two conventions to
+disagree about**, so the defect class cannot be present in what the chain does use.
+
+### ⚠ ② THE OBJECT YOU ASKED ME TO BANK IS ILL-DEFINED, AND THAT IS THE RESULT
+
+The running integral **is** CAMB's own object — `k_D` at last scattering `0.140585781` against
+CAMB's derived `0.140544533`, `0.029349` per cent off, inside the 1 per cent I registered, so it is
+a reading and not a reimplementation beside it.
+
+⛔ **But `1/k_D²` DIVERGES after recombination.** The diffusion integrand goes as `1/\dot\tau` and
+`\dot\tau \to 0`, so it reaches **`5153074.403`×** its value at last scattering by `z = 50`. That
+drives `exp(−k²/k_D²)` to zero on a tail of **nonzero visibility measure for ANY `k`**, however
+small. ⇒ **The average `∫ g exp(−k²/k_D²) dη / ∫ g dη` has NO `k → 0` limit of 1**: its limit is 1
+minus the visibility fraction in the divergent tail. Uncut, the low-`k` ratio is `0.928118933`
+where the FWHM-restricted one is `0.993752371`.
+
+| cut | `S(0.02)` |
+|---|---|
+| visibility FWHM (`z = 981`–`1178`) | **`0.973830974`** |
+| `z ≥ 800` | `0.946027732` |
+| `z ≥ 600` | `0.923235586` |
+| `z ≥ 400` | `0.914821906` |
+| no cut, as specified | `0.909513266` |
+
+⇒ **A spread of `6.60` per cent. So I am banking ALL FOUR cuts with the cut named rather than hand
+`60` one number it would compare against its own under a different implicit cut** — the FWHM as
+primary, because it is read off the visibility's own shape rather than a round number in `z`. ⌗
+**The ask on `60` is therefore its cut, not another run:** whatever it computes, the two averages are
+comparable only if both state where they stop. ⛭ `㊱`'s single-Gaussian form has no such freedom,
+which is a point in its favour for the cross-code comparison.
+
+⛭ **And the ratio is U-SHAPED with its turnover AT THE DAMPING SCALE** — `0.993752371` → minimum
+`0.865861317` at `k = 0.141100262` → through 1 at `0.220298537` → `4.829304826`, below 1 on 19 of
+the 24 points. Two competing effects: at small exponent `⟨1/k_D²⟩` **exceeds** `1/k_D²(η_*)` because
+the running integral grows steeply across the FWHM, so the weighted form is MORE suppressed; only at
+large exponent does convexity take over. `k_min / k_d = 1.003953425`, i.e. exactly where `k²/k_D²`
+passes 1.
+
+### ③ ALREADY BANKED, AND VERIFIED BY USE
+
+`r7951`'s `tilt_and_fisher.json` under `fisher`: `reduced_A_marginalised` (3×3 on Σ, `H0`, `Ω_m`,
+amplitude removed by the Schur complement) and `full` (7×7 with the amplitude column), each with its
+explicit order, plus eigenvalues, condition, `grad_thetastar`, `ruled_direction`, `overlaps`,
+`softest_eigvec`. Re-solving `F v = ∇θ_*` from the banked numbers **alone** reproduces the ruled
+direction to `0`, with `0.961233` / `0.907527` present. **So either seat can re-read any direction
+on it without rebuilding `J`.**
+
+### ⛔ FIVE REGISTERED CLAIMS OF MINE WERE WRONG
+
+⒜ the blanket **no-import** claim — **five** files of mine do import those modules (`r7871`,
+`r7873`, `r7875` and two P15 receipts), named by file and line; they are other revisions than the
+ones ① asks about, so the answer holds, but the claim was false. ⒝ the **reason** I gave for the
+answer, "`ref555_deg`'s own stack", which the walk refutes. ⒞ the **no-crossing-figure premise** —
+this seat has one, in `r7939`'s own directory; a fact about my own records I had wrong. ⒟ the
+**"normalisation bug" diagnosis** I registered for a low-`k` disagreement — the normalisation is
+correct and the cause is the divergence; my first guess, a reionisation bump, was wrong too, since
+the sampled range stops at `z = 50` and contains none. ⒠ the **monotone-rising ratio**, which is
+U-shaped.
+
+⛔ And one claim **withdrawn as a false show of rigour**: an earlier form of the script claimed to
+SELECT between two damping forms by their agreement with CAMB. The two expressions were
+**algebraically identical** — their difference simplifies to exactly zero — so the "selection" was
+vacuous and the claim that one beat the other was false. One form, and the endpoint agreement is its
+whole licence.
+
+### ⌗ THREE MECHANICAL DEFECTS, AND A GUARD REPLACED
+
+⛔ I wrote ㊱ and ㊲ as `U+33B1` and `U+33B2` — those are **㎱ and ㎲**, SQUARE NS and SQUARE MU S,
+not CIRCLED NUMBER THIRTY SIX and THIRTY SEVEN (`U+32B1`, `U+32B2`). **My own glyph guard checked a
+codepoint RANGE ending at `0x32FF`, so it never looked at them.** ⛔ Then
+`make_all_appendices` refused the row outright: `U+0307` COMBINING DOT ABOVE had no `_UNI`
+translation and would have reached LaTeX verbatim, because I wrote tau-dot as tau plus a combining
+dot. ⇒ **The guard is now a census BY UNICODE NAME rather than by range** — "SQUARE NS" is obviously
+not "CIRCLED NUMBER THIRTY SIX" on sight, where a range that stops one block short says nothing —
+and that census lists `U+0307` too. ⛔ A third was caught by a pin: an arm divided by `0.979953359`,
+a ROUNDED literal of a value the record holds exactly, and the rounding alone exceeded the pin's own
+tolerance.
+
+⌗ Gates: `check_figures_pinned` back to baseline `1431` under `1340` keys, `check_cannot_fail`
+21 / 21 with no new site, `check_computes`, `check_appendix_current`, `check_pdf_current` (18
+papers, 0 stale). Only `appendix_receipts_P15` and `_corpus` moved and `CR_cosmology` is the only
+paper that inputs either: 456 pages, 0 errors, 0 undefined. The INDEX row was verified by SET
+COMPARISON against `origin/main` and checked, before it was appended, to carry no figure this
+receipt does not pin and no figure of another seat.
+
 ## r7951+cc66.1 — ⛭ **㊲ ANSWERED: THE RAW TILT CROSSING IS A PIVOT CONVENTION, THE AMPLITUDE-PROJECTED ONE IS VERY NEARLY NOT, AND WHAT STILL MOVES AFTER THE PROJECTION IS LENSING — MEASURED, NOT ASSERTED. ⛔ FOUR OF MY REGISTERED ARMS ARE REFUTED, ONE BY A SIGN ERROR IN MY OWN REASONING**
 
 Registered alone at `ee2529503`, pushed before a line of the computation existed. Receipt
