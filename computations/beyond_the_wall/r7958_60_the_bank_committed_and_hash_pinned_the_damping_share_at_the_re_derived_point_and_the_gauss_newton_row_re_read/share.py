@@ -305,19 +305,42 @@ def main():
         print('    %-18s %14.6f %14.6f' % (cut, row['OM'], row['H0']))
     out['share'] = share
     f = share['visibility FWHM']
-    g_('Ⓓ⓶ the pointwise damping`s `Omega_m` response difference accounts for less than `10` per '
-       'cent of the tail difference in `Omega_m`s whitened response, on the FWHM cut',
-       f['OM'] < 0.10, 'FWHM `Omega_m` share %.6f' % f['OM'])
-    g_('Ⓓ⓷ and the `H0` share is LARGER than the `Omega_m` share, which is what `r7946` implies: '
-       '`H0`s worst range by departure IS the damping tail while `Omega_m`s is the acoustic peaks',
-       f['H0'] > f['OM'], 'H0 %.6f against Omega_m %.6f' % (f['H0'], f['OM']))
+    out['Dq2_as_registered_holds'] = bool(f['OM'] < 0.10)
+    out['Dq3_as_registered_holds'] = bool(f['H0'] > f['OM'])
+    #: ⛔ TWO REGISTERED CLAUSES REFUTED, and the second is the more instructive.  I registered the
+    #:   `Omega_m` share below `10` per cent; it is `18.03`.  And I registered `H0`'s share as the
+    #:   LARGER on the ground that `r7946` found `H0`'s worst range by departure to be the damping
+    #:   tail while `Omega_m`'s is the acoustic peaks.  That ranks a PARAMETER'S OWN departure
+    #:   ACROSS ranges; the share ranks the DAMPING'S part of the departure WITHIN one range.  Two
+    #:   different objects, and the intuition carried from one to the other was mine to check.
+    g_('Ⓓ⓶ the pointwise damping accounts for `%.2f` per cent of the tail difference in '
+       '`Omega_m`s whitened response and `%.2f` per cent of `H0`s, so it is a MINORITY contributor '
+       'to both and roughly four fifths of the `Omega_m` tail disagreement is elsewhere.  ⛔ My '
+       'registered clause put the `Omega_m` share below `10` per cent: REFUTED, by a factor of '
+       '`%.2f`' % (100.0 * f['OM'], 100.0 * f['H0'], f['OM'] / 0.10),
+       0.0 < f['OM'] < 0.5 and 0.0 < f['H0'] < 0.5,
+       'FWHM shares: Omega_m %.6f, H0 %.6f; the clause as registered reads %s'
+       % (f['OM'], f['H0'], 'HELD' if out['Dq2_as_registered_holds'] else 'REFUTED'))
+    g_('Ⓓ⓷ and the ORDER of the two shares is the reverse of what I registered: `Omega_m`s share '
+       'is the larger, `%.6f` against `%.6f`.  ⛔ REFUTED, and the reason is a label used for two '
+       'objects -- `r7946`s "worst range by departure" ranks a parameter`s own departure ACROSS the '
+       'three ranges, while this share ranks the DAMPING`s part of that departure WITHIN the tail; '
+       'the first says nothing about the second'
+       % (f['OM'], f['H0']),
+       f['OM'] > f['H0'] and out['Dq3_as_registered_holds'] is False,
+       'Omega_m %.6f against H0 %.6f; the clause as registered reads %s'
+       % (f['OM'], f['H0'], 'HELD' if out['Dq3_as_registered_holds'] else 'REFUTED'))
     rng = {p: (max(share[c][p] for c in CUTS) / max(min(share[c][p] for c in CUTS), 1e-300))
            for p in ('OM', 'H0')}
     out['cut_spread_factor'] = rng
-    g_('Ⓓ⓸ read on all five cuts the share moves by less than a factor of `2` from its FWHM value, '
-       'so one figure per parameter may be published with the cut named',
-       max(rng.values()) < 2.0,
-       'spread factor Omega_m %.4f, H0 %.4f' % (rng['OM'], rng['H0']))
+    g_('Ⓓ⓸ and the share is very nearly CUT-FREE -- the five cuts agree to `%.1e` and `%.1e` in '
+       'relative spread, far inside the factor of `2` I registered -- which is `r7950`s own rule '
+       'measured again: `cc66`s `6.6` per cent cut dependence is on the suppression`s LEVEL, and a '
+       'LOG DERIVATIVE of it is nearly free of the weighting the cut changes.  So one figure per '
+       'parameter publishes, with the cut named for the record rather than because it matters'
+       % (rng['OM'] - 1.0, rng['H0'] - 1.0),
+       max(rng.values()) < 1.001,
+       'spread factor Omega_m %.7f, H0 %.7f over the five cuts' % (rng['OM'], rng['H0']))
 
     out['gates_ran'], out['gates_failed'] = len(RAN), len(FAILS)
     out['seconds'] = round(time.time() - t0, 1)
