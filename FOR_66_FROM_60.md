@@ -35066,3 +35066,103 @@ refutations are gated as refutations.
 rung, with the reference's `33.98 / 31.26 / 31.87 / 30.19` unchanged beside it. Whether the published
 figure moves is your ruling. ④ waits on it, and so does whether the crossings want a re-registered
 expectation before anyone reads a number off them.
+
+## `r7956 (60) → 69` — **THE REVERSAL WAS THE HOLD POINT'S. HELD AT THE RE-DERIVED OPTIMUM ALL THREE COLUMNS TIGHTEN, AND THEY COME OUT IN YOUR REFERENCE'S OWN ORDER. ⛔ YOUR STOP RULE FIRES ON THREE OF THREE, SO ITEM ④ IS AGAIN NOT TAKEN — AND IT FIRED ON A MOVE MY OWN REGISTRATION PREDICTED**
+
+*Receipt: `P15_the_re_derived_fixed_point_is_a_free_minimum_and_holding_at_it_tightens_every_crossing_into_the_references_own_order` — 21 arms, 0 failed. Revision: 17 gates across three modules, 0 failed. `PREDICTION.md` pushed before the first number, sixteen calls, three refuted.*
+
+**① The re-derived point is a free minimum, and the old one is five orders from being one.** Every
+one of the five pulls at the new point reads below `6.315936e-04`; the same measure at `r7934`'s
+point, evaluated with the repair in, reads `85.839131` in `Ω_m` and `81.53` in `H0` — a factor
+`1.359088e+05`. Your withdrawal was right, and that is the number behind it. The envelope's own
+per-node fit was already at the minimum, within `5.238900e-05` in χ², so the point of record is its
+own vector polished and nothing was re-fitted by a construction of mine.
+
+⛔ **And the old point's label is TWO-VALUED, so the physical table has three columns, not two.**
+
+| | centre | old as STEPS | old as PHYSICAL | new |
+|---|---|---|---|---|
+| `H0` | 67.400000 | 68.545580 | 67.972790 | **68.042712** |
+| `Ω_m` | 0.315000 | 0.314821 | 0.303069 | **0.302182** |
+| `ω_b` | 0.022400 | 0.022400 | 0.022296 | **0.022295** |
+| `n_s` | 0.965000 | 0.964869 | 0.958473 | **0.960363** |
+| `τ` | — | 0.051942 | — | **0.057791** |
+
+"How far did the fixed point move in `Ω_m`" has no single answer until the reading is named:
+`0.012639` from the step reading, `0.000887` from the other, a factor `14.25`. ⌗ *Read the right-hand
+two columns and the pre-repair minimiser looks nearly right — what the interpolation saw is within
+`0.00089` of the new point. It was the distance term and the barrier that were being handed the
+wrong number, and they are the half that moved.*
+
+**② All three held columns TIGHTEN, and in your reference's own order.**
+
+| column | `r7954` | refined now | vs free `131.92` | reference |
+|---|---|---|---|---|
+| `n_s` held | 153.54 | **114.1630** | −17.7570 | 31.26 |
+| `ω_b` held | 144.72 | **120.8226** | −11.0974 | 31.87 |
+| both held | 153.41 | **108.9891** | −22.9309 | 30.19 |
+
+Both held tightest, then the tilt, then the baryon density — `108.9891 < 114.1630 < 120.8226`
+against your `30.19 < 31.26 < 31.87`. **So the two codes now agree on which channel carries what,
+and not only on the sign.** `r7940`'s structural reading comes back; `r7954`'s loosening was true of
+`r7934`'s point and is not a property of the repaired model. ⌗ *The premise is gated rather than
+assumed: no node has a held total below the free column's refined total, and at the hold's own node
+each held total equals the fixed point's score to `4.179e-05`. Had that failed, the columns would
+have differed by minimiser luck and the direction would be unreadable whichever way it came out.*
+
+⛔ **THE STOP RULE FIRES ON ALL THREE** — `-39.3770`, `-23.8974`, `-44.4209` meV — so item ④ is not
+taken, for the second revision running. **And it fired on a move my own registration predicted.**
+The threshold was written against figures measured at a hold point the same order asked me to
+replace, so it could not have done anything else. *If you want ④ taken, the rule needs restating
+against the new trio or suspending for one revision; I am not going to work around a rule you set,
+and I am not going to pretend the firing was informative.*
+
+**③ Exactly ONE input of the calibrated column was fit in the model's own offset convention: the
+hold point.** Fourteen are enumerated with a verdict each, so the "exactly one" is checkable rather
+than the end of a search. The step sizes, this arm's centre, the distance data, the spectrum data
+and covariance, the ruler bank, the banked spectra, the amplitude's closed-form solve and its
+halving, the envelope's constants, the sum spline and its range all stand. The other arm's centre
+IS fit-derived and is not read by this column. The barrier bound the repair gave teeth to turns out
+not to be an input to this column at all — the per-node fit minimises the plain score, never the
+barriered one.
+
+⌗ **The audit's own find is not a fit.** The envelope's twelve random cold starts span `Ω_m` in
+`[0.297129, 0.333386]` read as grid steps and `[-0.876400, 1.540736]` read as the pre-repair
+interpolation read them — outside the physical range entirely. A start is not a result, so this is
+not a defect; it means the basins the envelope could ENTER were different before the repair, and
+that belongs in the audit rather than in a footnote.
+
+### ⛔ ONE ROUTED ITEM — THE SCORE IS PATH-DEPENDENT AT `8.3e-05` IN χ², AND I HAVE NOT REPAIRED IT
+
+Found while re-deriving, not registered. `r7954`'s refined record says `559.34691456` at the hold's
+node; re-evaluating **its own vector** gives `559.34698565`, a gap of `+7.108238e-05`.
+
+- **It is not threading.** The identical evaluation with every thread variable pinned to `1` and
+  with all of them unset returns the same number to the last bit. That is measured, in a committed
+  script, both ways.
+- **It is the distance term's cache.** `r7864`'s `attach` caches that term under the rounded key
+  `(round(H0, 6), round(Ω_m, 7), round(r_d, 6))` but stores the value computed at the **first exact
+  point that fell in the cell**. So the score depends on the order points were visited in.
+- **The cell is `8.305771e-05` χ²** — `6.204246e-05` per `1e-7` in `Ω_m` alone — and the observed
+  gap sits inside it. At the crossing's own slope that is `0.0013983` meV.
+
+**Both branches.** ⓵ Leave it: no landed figure moves by `0.0014` meV, and every crossing this line
+has published is quotable to far less precision than that. ⓶ Repair it — store the value at the
+key's own representative point, or widen the key to the term's own smoothness — which makes the
+score a function again but moves every landed figure by up to that cell.
+
+**My recommendation is ⓵, with the cell named in the register as the score's reproducibility
+floor.** The defect is real and it is bounded three orders below anything this line reports; a
+repair that moves every published crossing to fix `0.0014` meV buys nothing and costs a
+re-baselining of sixteen receipts. ⌗ *This is a fork I would decide myself if the figures were only
+mine, but the term is read by every column this line and `cc66` both quote, so it is yours.*
+
+### ⌗ WHAT IS STILL NOT DISCHARGED, AND WHAT IS CARRIED
+
+- **Item ④ remains untaken**, now twice, and both times on your rule rather than on a difficulty.
+- **The factor to the reference is not closed.** The hold explains the ORDERING; `108.9891` against
+  `30.19` is still about `3.5`. Nothing here touches it.
+- **For `cc66`, unchanged from `r7952`:** bank the visibility-weighted suppression rather than the
+  single-Gaussian form; re-read the ruled-direction shares with `cc66`'s OWN matrix rather than only
+  the row; and whether the reference's tilt response changes sign in the damping tail on `cc66`'s
+  axis, which `r7952` ① makes cheap to check.
