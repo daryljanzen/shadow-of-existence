@@ -1,0 +1,100 @@
+{
+ "cold": {
+  "n_nonzero": 12,
+  "n_starts": 18,
+  "om_as_physical": [
+   -0.8764002746219941,
+   1.5407356118196247
+  ],
+  "om_as_steps": [
+   0.2971289958806701,
+   0.3333860341772944
+  ],
+  "seed": 7870,
+  "worst_component": 2.1902606747625875
+ },
+ "fit_derived_old_units": [
+  "the hold point, `x_at_node[0.06]`"
+ ],
+ "gates_failed": 0,
+ "gates_ran": 5,
+ "item": 3,
+ "n_fit_derived_old_units": 1,
+ "node": 60,
+ "pol_dir": "/home/user/shadow-of-existence/computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full",
+ "ppgrid": "/home/user/shadow-of-existence/computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pp_full",
+ "revision": "r7956",
+ "rows": [
+  {
+   "evidence": "re-derived in item \u2460; worst pull under the repair 85.8391 at the old point against 6.32e-04 at the new",
+   "input": "the hold point, `x_at_node[0.06]`",
+   "verdict": "FIT-DERIVED, old units"
+  },
+  {
+   "evidence": "four literals in `refit.py:35`; every leaf a Constant: True",
+   "input": "`refit.STEP` (the grid`s four step sizes)",
+   "verdict": "CONVENTION, stands"
+  },
+  {
+   "evidence": "four literals, no Name but `dict`: True (names ['dict'])",
+   "input": "`ARMS[lcdm][centre]` (this column`s centre)",
+   "verdict": "CONVENTION, stands"
+  },
+  {
+   "evidence": "`ARMS[cr][centre]` references ['R.CENTRE', 'dict']; `ARMS[lcdm][centre]` references ['dict']",
+   "input": "`refit.CENTRE` (the `cr` arm`s centre)",
+   "verdict": "FIT-DERIVED, NOT READ HERE"
+  },
+  {
+   "evidence": "6 anisotropic rows + 1 isotropic, every leaf a Constant: True; THETA_OBS/SIG literal: True",
+   "input": "the BAO data (DESI DR2, 6 aniso + 1 iso)",
+   "verdict": "PUBLISHED DATA, stands"
+  },
+  {
+   "evidence": "`score_ttteee` builds both from `PlanckLitePy(year=2018, TTTEEE)` and its own covariance file: 1 construction site(s), no fit in this module",
+   "input": "the CMB data `d` and covariance `F`",
+   "verdict": "PUBLISHED DATA, stands"
+  },
+  {
+   "evidence": "keys ['omega_b', 'omega_m', 'r_drag', 'sums', 'z_drag'], r_drag shape (17, 9, 7); fitting calls in its generator: NONE",
+   "input": "the ruler bank `rd_grid_nufd.npz`",
+   "verdict": "TABULATION, stands"
+  },
+  {
+   "evidence": "16 `lcdm_*.npz` of 32 in POL_DIR (the rest are the `cr` arm`s), 16 `lcdm_*.json` in PPGRID; both are generated spectra, not fitted quantities",
+   "input": "the banked spectra and the lensing grid",
+   "verdict": "INSTRUMENT OUTPUT, stands"
+  },
+  {
+   "evidence": "`model6.amp_cmb` re-solves `(m F d)/(m F m)` at EVERY call -- no stored amplitude -- and the halving is the literal `2.0` the limit`s own scorer applies",
+   "input": "`amp_cmb` and the limit`s halving by `2.0`",
+   "verdict": "CLOSED FORM + CONVENTION, stands"
+  },
+  {
+   "evidence": "all literal: True / True / True",
+   "input": "`SUMS`, `DCHI2`, `MAX_PASSES`",
+   "verdict": "CONVENTION, stands"
+  },
+  {
+   "evidence": "12 of 18 starts have nonzero `x4`, worst |component| 2.1903; read as STEPS that is Omega_m in [0.2971, 0.3334], read as PHYSICAL in [-0.8764, 1.5407]",
+   "input": "`envelope_closed._cold`s twelve random starts",
+   "verdict": "UNIT-DEPENDENT, meaning CHANGED"
+  },
+  {
+   "evidence": "`envelope_closed._fit` minimises `mod.chi2`, never `chi2_barrier`, so the bound the repair gave teeth to does not act here",
+   "input": "`chi2_barrier`s `|x4| <= 6` bound",
+   "verdict": "NOT AN INPUT TO THIS COLUMN"
+  },
+  {
+   "evidence": "range [-0.120, 0.600] eV, set by which sums have spectra -- no fitted quantity",
+   "input": "`Model3.base`s spline and `s_lo`/`s_hi`",
+   "verdict": "BANKED NODE SET, stands"
+  },
+  {
+   "evidence": "`Model3.RDSELF` is False and `attach` ASSIGNS `chi2`, so the column cannot see it; the cache`s cell is 8.306e-05 chi^2 = 0.0014 meV at the crossing`s slope (item \u2460`s \u24ba\u24f5)",
+   "input": "`RDSELF` (off here) and the BAO cache",
+   "verdict": "OFF + PATH-DEPENDENT, ROUTED"
+  }
+ ],
+ "seconds": 4.0
+}
