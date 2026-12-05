@@ -129,10 +129,30 @@ def main():
              ('both_held', {I_NS: x_fix[I_NS], I_WB: x_fix[I_WB]},
               'BOTH HELD at the re-derived fixed point'))
 
+    #: ⛔ GATES-ONLY: with `HELD_GATES_ONLY=1` and a `held.json` already written, the columns are
+    #:   READ BACK from that record instead of re-run.  A column costs five to ten minutes, and the
+    #:   standing rule is never to re-run a long job for reassurance -- only on a tree that changed.
+    #:   The restatement of `Ⓙ⓸` below is a change to a GATE, not to a column, so the columns are the
+    #:   same objects and the record says which run produced them.
+    reuse = (os.environ.get('HELD_GATES_ONLY') == '1' and os.path.isfile(OUT))
+    if reuse:
+        prev = json.load(io.open(OUT, encoding='utf-8'))
+        coarse = {k: dict(v) for k, v in prev['coarse'].items()}
+        refined = {k: dict(v) for k, v in prev['refined'].items()}
+        out['columns_reused_from'] = os.path.basename(OUT)
+        out['columns_reused_seconds'] = prev.get('seconds')
+        print('\n  Ⓒ  THE THREE HELD COLUMNS, READ BACK FROM THIS REVISION`S OWN RECORD')
+        print('  ' + '-' * 102)
+        for k in sorted(coarse):
+            print('    [%s] coarse %10.4f meV   refined %10.4f meV   [%s s in the original run]'
+                  % (k, coarse[k]['crossing_meV'], refined[k]['crossing_meV'],
+                     coarse[k].get('seconds')))
+        out['x_at_node'] = prev.get('x_at_node')
+
     print('\n  Ⓒ  THE THREE HELD COLUMNS, COARSE ON THE LANDED GRID')
     print('  ' + '-' * 102)
-    coarse = {}
-    for key, hold, lab in HOLDS:
+    coarse = {} if not reuse else coarse
+    for key, hold, lab in ([] if reuse else HOLDS):
         p = Held(_mod(), hold)
         t1 = time.time()
         r = EC.closed_envelope(p, 'COARSE -- %s' % lab)
@@ -145,8 +165,8 @@ def main():
 
     print('\n  Ⓡ  THE SAME THREE, REFINED INSIDE THEIR OWN BRACKETING INTERVAL')
     print('  ' + '-' * 102)
-    refined = {}
-    for key, hold, lab in HOLDS:
+    refined = {} if not reuse else refined
+    for key, hold, lab in ([] if reuse else HOLDS):
         c_mev = coarse[key].get('crossing_meV')
         if c_mev is None:
             continue
@@ -171,7 +191,8 @@ def main():
                      for k, v in coarse.items()}
     out['refined'] = {k: {kk: vv for kk, vv in v.items() if kk != 'x_at_node'}
                       for k, v in refined.items()}
-    out['x_at_node'] = {k: v.get('x_at_node') for k, v in refined.items()}
+    if not reuse:
+        out['x_at_node'] = {k: v.get('x_at_node') for k, v in refined.items()}
 
     # ── Ⓗ⓶ the premise the direction reasons FROM, gated ────────────────────────────────────────
     print('\n  Ⓗ⓶  THE PREMISE, GATED: IS THE HELD TOTAL AT OR ABOVE THE FREE TOTAL AT EVERY NODE?')
