@@ -107,6 +107,19 @@ corpus/pin_adjudication_board.tsv
 #   resolves to nothing on any other machine, which is worse than a missing file because it reads
 #   as present.*  Both are rebuilt by re-running the two scripts.
 computations/beyond_the_wall/*/_legs/
+#: ⛭ r7958 (60), on order `r7957` ① — ONE NAMED EXCEPTION, and it is in the rule's own spirit.
+#:   The rule above exists to keep SYMLINK FARMS out: an absolute symlink committed here resolves to
+#:   nothing on another machine.  `r7884`'s two legs are not symlink farms — `pol_full` holds 64
+#:   REGULAR files and `pp_full` 32, no symlinks at all — and they are the bank the calibrated and
+#:   minimised crossings of record are read on, which `cc66`'s ㊴ found was not in version control.
+#:   ⛔ *So the figures of record had an input nothing in the tree could rebuild.  That is what this
+#:   exception closes.*  The leg directory holds nothing but those two banks, so the exception
+#:   commits exactly the bank and no derived byte, and every landed module that reads it keeps its
+#:   path.  A receipt arm hashes the bank and asserts every tracked file under the leg is a REGULAR
+#:   file, so a symlink farm cannot arrive here later under cover of this exception.
+!computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/
+!computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full/
+!computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pp_full/
 #: extracted from a `refs/ci/*` ref at run time and exactly reproducible from it, so it is working
 #: data like `_legs/` above and not a result -- the result is the revision's own record
 computations/beyond_the_wall/*/_ref_grid/
