@@ -2595,11 +2595,6 @@
    }
   },
   "tolerance": {
-   "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47447482452",
-    "since": "1216c81921b0d3cd84bd6973f6d783730193266b",
-    "unmeasured": true
-   },
    "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47447482452",
     "since": "1216c81921b0d3cd84bd6973f6d783730193266b",
@@ -2626,11 +2621,6 @@
     "unmeasured": true
    },
    "receipts/L283_the_third_source_class/T1_the_papers_cite_the_receipts_decide_and_resources_is_where_the_proofs_live.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47447482452",
-    "since": "1216c81921b0d3cd84bd6973f6d783730193266b",
-    "unmeasured": true
-   },
-   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/47447482452",
     "since": "1216c81921b0d3cd84bd6973f6d783730193266b",
     "unmeasured": true
