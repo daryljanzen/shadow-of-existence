@@ -276,13 +276,32 @@ def main():
               % (k, R7954_HELD[k], ('%.4f' % cr[k]) if cr[k] is not None else '--',
                  ('%+.4f' % mv[k]) if mv[k] is not None else '--',
                  'OVER' if (mv[k] is not None and abs(mv[k]) > STOP_MEV) else 'under'))
-    g('Ⓗ⓸ the stop rule, as registered and split: `n_s` held and both held each move more than '
-      '`%.0f` meV and `omega_b` held moves less, so the rule fires on two of three and this '
-      'revision reports before item ④' % STOP_MEV,
-      over == ['both_held', 'ns_held']
-      and (mv['wb_held'] is not None and abs(mv['wb_held']) <= STOP_MEV),
-      'over: %s; `omega_b` held moved %s'
-      % (over or 'none', ('%+.4f' % mv['wb_held']) if mv['wb_held'] is not None else '--'))
+    #: ⛔ THE REGISTERED SPLIT IS REFUTED.  `PREDICTION.md`'s `Ⓗ⓸` said `omega_b` held would move
+    #:   LESS than `20` meV because it was already the tightest of `r7954`'s three (`144.72`).  That
+    #:   reasoned from the OLD spread as though it set the new one.  It does not: once the hold sits
+    #:   at the free column's own optimum, what sets each column is the COST OF THAT HOLD, and all
+    #:   three collapse into a narrow band well below the free column -- so every one of the three
+    #:   moves by more than the threshold.  The rule fires on THREE of three, which is a stronger
+    #:   firing than I registered, not a weaker one.
+    out['Hq4_as_registered_holds'] = bool(
+        over == ['both_held', 'ns_held']
+        and mv['wb_held'] is not None and abs(mv['wb_held']) <= STOP_MEV)
+    band = (max(cr[k] for k in reached) - min(cr[k] for k in reached)) if reached else None
+    out['band_meV'] = band
+    g('Ⓗ⓸ the stop rule fires on ALL THREE columns, not two: each moves more than `%.0f` meV from '
+      '`r7954`s refined figure, so this revision reports before item ④.  ⛔ My registered split said '
+      '`omega_b` held would move LESS than the threshold, on the ground that it was already the '
+      'tightest of the three; that is REFUTED (`%+.2f`), and the reason is that the old spread does '
+      'not set the new one -- with the hold at the free column`s own optimum what sets each column '
+      'is the cost of THAT hold, and the three collapse into a band of `%.2f` meV.  This is the '
+      'restatement' % (STOP_MEV, mv['wb_held'] if mv['wb_held'] is not None else float('nan'),
+                       band if band is not None else float('nan')),
+      len(reached) == 3 and all(abs(mv[k]) > STOP_MEV for k in reached),
+      'moves %s; band %.2f meV; the split as registered reads %s'
+      % ('; '.join('%s %+.2f' % (k, mv[k]) for k in ('ns_held', 'wb_held', 'both_held')
+                   if mv[k] is not None),
+         band if band is not None else float('nan'),
+         'HELD' if out['Hq4_as_registered_holds'] else 'REFUTED'))
 
     # ── Ⓗ⓹ the ordering, against the reference's ───────────────────────────────────────────────
     print('\n  Ⓗ⓹  THE ORDERING OF THE THREE, AGAINST THE REFERENCE`S')
