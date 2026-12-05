@@ -13,7 +13,7 @@ direction's overlaps with the whitened CMB responses.
 IT DOES NOT COMPUTE a limit, a profile, a mass crossing, a second-difference Hessian or any
 per-sigma comparison, and it makes no claim about node 60's instrument or its pivot.
 
-Order r7951 (69) item 36. PREDICTION.md committed ALONE at ee2529503 and pushed before a line of
+Order r7951 (69) item 37. PREDICTION.md committed ALONE at ee2529503 and pushed before a line of
 the computation existed. Record is tilt_and_fisher.json.
 
 WHAT HOLDS, AND THE FOUR REGISTERED ARMS THAT DO NOT:
