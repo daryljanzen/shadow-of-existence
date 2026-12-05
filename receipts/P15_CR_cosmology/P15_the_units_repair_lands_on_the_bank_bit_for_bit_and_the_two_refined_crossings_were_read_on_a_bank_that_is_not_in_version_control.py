@@ -200,6 +200,10 @@ print('\nC  39 (2): THE TWO REFINED CROSSINGS, AGAINST BANDS REGISTERED BEFORE T
 #:   literal reaches the comparison through a loop variable is invisible to a reader -- and to
 #:   check_figures_pinned, which parses the source and substitutes named constants but cannot
 #:   follow a tuple unpacking.  The gate caught exactly that here, and it was right to.
+#: the threshold the row prints: read out of the record, not restated here, so a change to the
+#: envelope's own DCHI2 would redden this receipt rather than pass silently
+arm('the upcrossing is read at the 2.71 of record, taken from the envelope module itself',
+    abs(J['dchi2'] - 2.71) < 5e-05, '%.9f' % J['dchi2'])
 _CAL = RD['calibrated']['linear_meV']
 arm('the calibrated crossing reads 131.919927 meV, inside the registered band 131.42-132.42',
     abs(_CAL - 131.919927) < 5e-07 and 131.42 <= _CAL <= 132.42,
@@ -369,4 +373,5 @@ print('\n' + '=' * 100)
 print('  %d arm-check(s), %d failed' % (_ran[0], len(_bad)))
 for _n in _bad:
     print('    FAILED: %s' % _n)
+assert len(_bad) == 0, 'receipt arms failed: %s' % '; '.join(_bad)
 sys.exit(1 if _bad else 0)
