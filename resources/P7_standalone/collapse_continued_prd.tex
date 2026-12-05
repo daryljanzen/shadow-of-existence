@@ -96,12 +96,51 @@ Labelling the congruence by a comoving coordinate $\chi$, with $\tilde\tau=\tau+
 and since $r$ depends on $\tau+\chi$ alone, the slices of constant $\tau$ carry $\dd r^{2}+r^{2}\dd\Omega^{2}$: they are Euclidean. This is Lema\^itre's line element~\cite{Lemaitre1949,Janzen2015}, and at $9\Lambda M^{2}=1$ it is Podolsk\'y's synchronous form of the extreme Schwarzschild--de~Sitter space, whose radius $r=2^{-1/3}\Lambda^{-1/2}Z^{-1}(1-Z^{3})^{2/3}$, $Z=e^{-(R+\tau)/\alpha}$, is Eq.~\eqref{eq:sinh} written in exponentials~\cite{Podolsky1999}. Two features of Eq.~\eqref{eq:lemaitre} matter below. The congruence is orthogonal to the Euclidean slices of constant $\tau$ and not to the spheres of constant $r$, which are the slices of constant $\tilde\tau$: the continued universe expands \emph{non-synchronously}, each comoving observer reading the same law~\eqref{eq:sinh} along a time tilted against its own rest frame. And the law is exact for every $M$; what the selection of Sec.~\ref{sec:selection} fixes is the mass in units of $\alpha$, $M=\alpha/(3\sqrt3)$, and with it the amplitude $(2M\alpha^{2})^{1/3}=(2/3\sqrt3)^{1/3}\alpha$, so that the expansion carries no scale that $\Lambda$ does not set.
 
 \section{The selection of the degenerate member}\label{sec:selection}
-% Next turn: the trichotomy (transverse, tangent, no horizon) stated on the slicing curve of the de Sitter
-% background, the tangency of the limiting direction from Prop. 1, and the forcing of 9 Lambda M^2 = 1.
+
+The mass of the continued region is not free. Proposition~\ref{prop:accumulation} fixes how the exterior meets its horizon: never at a finite value of its time, its slices approaching the horizon and becoming tangent to its generators in the limit, without crossing. Under (A3) the continuation carries that limiting direction over, and with it the requirement that the seam be met in the same way. On the continued side the seam is a horizon of Eq.~\eqref{eq:SdS}, a zero of $f$, and the slices of the continued time are the surfaces of constant $r$. The family of Sec.~\ref{sec:continued} meets zero in three ways: the graph of $f$ crosses zero transversally at two simple roots ($9\Lambda M^{2}<1$), touches it at a double root ($9\Lambda M^{2}=1$), or does not reach it ($9\Lambda M^{2}>1$).
+
+\begin{lemma}\label{lem:tangent}
+For $f(r)=1-2M/r-r^{2}/\alpha^{2}$ with $M>0$ and $r>0$, the following are equivalent at a radius $r_{0}$:
+\begin{enumerate}
+\item[(a)] $r_{0}$ is a zero of $f$ at which $f$ does not change sign, so that $r$ is a time function on both sides of the horizon $r=r_{0}$;
+\item[(b)] $r_{0}$ is a zero of $f$ that is also the radius of the photon sphere, the stationary point of $f/r^{2}$ at which circular null geodesics sit in any static region;
+\item[(c)] $f(r_{0})=f'(r_{0})=0$;
+\item[(d)] $9\Lambda M^{2}=1$ and $r_{0}=\alpha/\sqrt3$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+The function $rf(r)=r-2M-r^{3}/\alpha^{2}$ is a cubic with no $r^{2}$ term, so it has no triple root at $r_{0}\neq0$, and a zero of $f$ at which $f$ keeps its sign is a zero of even order, hence double: (a)$\Leftrightarrow$(c). Since $(f/r^{2})'=f'/r^{2}-2f/r^{3}$, a zero of $f$ is a stationary point of $f/r^{2}$ exactly when $f'$ vanishes there: (b)$\Leftrightarrow$(c). Explicitly $(f/r^{2})'=2(3M-r)/r^{4}$, so the photon sphere is at $r=3M$ for every $\Lambda$, and $f(3M)=\tfrac13-9M^{2}/\alpha^{2}$ vanishes exactly at $9\Lambda M^{2}=1$, where $3M=\alpha/\sqrt3$; this is the factorisation~\eqref{eq:nariai}: (c)$\Leftrightarrow$(d).
+\end{proof}
+
+The selection follows. The seam is a horizon, which excludes $9\Lambda M^{2}>1$. At $9\Lambda M^{2}<1$ the continued region's horizons are simple roots, crossed transversally by the comoving congruence into the static region between them, where $r$ is no longer a time; the continued time would cross the seam rather than approach it, and the limiting direction of Proposition~\ref{prop:accumulation} would be carried over as a transverse one. Only at a double root is the seam approached tangentially, with $r$ a time on both sides, and by Lemma~\ref{lem:tangent} that is the single member $9\Lambda M^{2}=1$:
+\begin{equation}
+M=\frac{\alpha}{3\sqrt3}=\frac{1}{3\sqrt\Lambda},\qquad r_{N}=\frac{\alpha}{\sqrt3},
+\label{eq:selected}
+\end{equation}
+the Nariai configuration~\cite{Nariai1951,GinspargPerry1983}, at which the black-hole and cosmological horizons coincide, with zero surface gravity and common area $4\pi\alpha^{2}/3$. Lemma~\ref{lem:tangent}(b) gives the same member a second reading: it is the one member whose horizon is its own photon sphere, so that the null direction along which the areal radius is stationary is at once a horizon generator and a circular null orbit. There the impact parameter of the circular orbit, $b^{2}=r^{2}/f$, diverges. The selection fixes the member and not the scale: $r_{N}=\alpha/\sqrt3$ is a fixed fraction of the de~Sitter radius, which $\Lambda$ alone sets. The same member is obtained in the companion work as the fixed point of the involution that exchanges the roots of the horizon cubic, on a construction of the family as one slicing of the de~Sitter background~\cite{JanzenSlicing}; Lemma~\ref{lem:tangent} gives it without that construction.
 
 \section{Collapse and expansion as one analytic curve}\label{sec:bead}
-% Next turn: the signed areal radius, the branch point r = 0, the complex-time excursion pi alpha / 3
-% independent of M, the comoving turnaround r = -(2 M alpha^2)^{1/3}.
+
+The angular part of Eq.~\eqref{eq:SdS}, $r^{2}\dd\Omega^{2}$, does not see the sign of $r$, and $f$ is defined for $r<0$. On the signed areal radius the horizon cubic of the selected member, $rf=-(r-r_{N})^{2}(r+2r_{N})/\alpha^{2}$, has besides the double root $r_{N}$ a simple root at $-2\alpha/\sqrt3$, and the curvature invariant $R_{abcd}R^{abcd}=48M^{2}/r^{6}+24/\alpha^{4}$ has a pole of finite order at $r=0$ and nothing worse. The comoving law~\eqref{eq:sinh} can therefore be continued through $r=0$, and the continuation is the content of the following theorem.
+
+\begin{theorem}\label{thm:bead}
+Let $\tilde\tau(r)=\int_{0}^{r}\dd r'\,\bigl(2M/r'+r'^{2}/\alpha^{2}\bigr)^{-1/2}$, the inverse of Eq.~\eqref{eq:sinh}, and let $r_{0}=(2M\alpha^{2})^{1/3}$. Continued along the real $r$ axis through the branch point $r=0$, passing it in one half-plane, $\tilde\tau$ is real for $r>0$; on $-r_{0}\le r<0$ it is
+\begin{equation}
+\tilde\tau=\mp\frac{2\alpha}{3}\,i\arcsin\Bigl(\bigl(|r|/r_{0}\bigr)^{3/2}\Bigr),
+\end{equation}
+purely imaginary, reaching $\mp i\pi\alpha/3$ at the comoving turnaround $r=-r_{0}$, where $\dd r/\dd\tilde\tau=0$; and for $r<-r_{0}$ it is
+\begin{equation}
+\tilde\tau=-\frac{2\alpha}{3}\Bigl(\operatorname{arcosh}\bigl((|r|/r_{0})^{3/2}\bigr)\pm\frac{i\pi}{2}\Bigr),
+\end{equation}
+with imaginary part fixed at $\mp\pi\alpha/3$ while its real part runs from $-\infty$ up to zero as $|r|$ falls to $r_{0}$. On this branch the real part of $\tilde\tau$ increases monotonically along the whole curve, from $r\to-\infty$ through $r=0$ to $r\to+\infty$. Throughout, $r^{3}=r_{0}^{3}\sinh^{2}(3\tilde\tau/2\alpha)$ holds with $r$ real, and $|\operatorname{Im}\tilde\tau|\le\pi\alpha/3$, with equality exactly for $r\le-r_{0}$. The bound does not depend on $M$.
+\end{theorem}
+
+\begin{proof}
+Near $r=0$ the integrand is $(r/2M)^{1/2}(1+O(r^{3}))$, so $\tilde\tau=\tfrac23(2M)^{-1/2}r^{3/2}(1+O(r^{3}))$: a branch point of order two, at which passing into $r<0$ multiplies $r^{3/2}$ by $e^{\pm3i\pi/2}=\mp i$. The turnaround $r=-r_{0}$ is a second branch point of the same order, a simple zero of the radicand, at which the sign of $\dd\tilde\tau/\dd r$ beyond it is a choice; the stated branch is the one on which $\operatorname{Re}\tilde\tau$ is monotonic, the other giving the same segment run in the opposite sense of cosmic time. The stated functions are continuous at $r=0$ and at $r=-r_{0}$, where the arcsine and the inverse hyperbolic cosine both take the values $\pi/2$ and $0$ that join them, and they satisfy the identity directly: on the first interval $\sinh(\mp i\arcsin u)=\mp iu$, and on the second $\sinh(-\operatorname{arcosh}u\mp i\pi/2)=\mp i\cosh(\operatorname{arcosh}u)=\mp iu$, with $u=(|r|/r_{0})^{3/2}$, so that $r_{0}^{3}\sinh^{2}=-r_{0}^{3}u^{2}=-|r|^{3}=r^{3}$. Differentiating, each satisfies $(\dd r/\dd\tilde\tau)^{2}=2M/r+r^{2}/\alpha^{2}$, which on $-r_{0}<r<0$ is negative, so that $\dd\tilde\tau$ is imaginary there, and beyond $-r_{0}$ is positive again. The height is $(2\alpha/3)(\pi/2)$: the factor $2\alpha/3$ is the reciprocal of the coefficient in $\sinh(3\tilde\tau/2\alpha)$ and the factor $\pi/2$ is the value of the arcsine at one, and neither involves $M$, which enters only through $r_{0}$, the scale of the radius.
+\end{proof}
+
+The continued comoving law is therefore one curve with three segments, read by cosmic time along a bounded contour while the areal radius stays real: the expanding segment, $r=r_{0}\sinh^{2/3}(3\tilde\tau/2\alpha)$ for real $\tilde\tau>0$; the lap, on which $\tilde\tau$ runs up the imaginary axis while $r$ runs from $0$ to $-r_{0}$; and the segment at fixed $\operatorname{Im}\tilde\tau=\mp\pi\alpha/3$, on which $|r|=r_{0}\cosh^{2/3}(3\operatorname{Re}\tilde\tau/2\alpha)$ falls to its turnaround value $r_{0}$ as the real part of cosmic time runs up to zero. Traversed in the sense in which cosmic time increases, the curve contracts, turns at $|r|=r_{0}$, crosses the lap and expands. The construction reads this last segment, the contracting one, as the collapse leg, the expanding segment as the continued universe, and the lap as the passage between them through the branch point; read inward the curve is a collapse, read outward an expansion. The seam of Sec.~\ref{sec:selection}, the degenerate horizon at $r_{N}$, is a distinct locus of the same curve and not the lap: the selection acts on the horizon, a locus of finite curvature, while the expanding segment begins at the branch point, and the two are kept apart. The bound $\pi\alpha/3$ belongs to the vacuum $f$, which carries $M$ and $\alpha$ only, and it holds at every mass, so it does not depend on the selection of Sec.~\ref{sec:selection}. On the companion construction of the family as one slicing of the de~Sitter background, the same three segments are one closed curve, with turning points $r_{N}$ and $-2r_{N}$ and the branch point $r=0$ between them, on a background smooth across the locus the chart labels $r=0$~\cite{JanzenSlicing}. What the theorem establishes without that construction is the continuation of the comoving law: that it runs through the branch point on a contour of bounded height, onto a segment on which the radius is real and contracting, with no essential singularity anywhere on the way.
 
 \section{The crossing}\label{sec:crossing}
 % Worldlines end at the branch point at finite proper time; frozen perturbation content crosses by the
