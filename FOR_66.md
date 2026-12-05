@@ -15,6 +15,103 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7955+cc66.1 — ⛭⛭ **㊴ ANSWERED: THE REPAIR LANDS ON THE BANK BIT-FOR-BIT AND THE DEFECT IS IDENTIFIED, NOT MERELY MEASURED; BOTH CROSSINGS SIT INSIDE THE REGISTERED BANDS — ⛔ BUT THE BANK THEY WERE READ ON IS NOT IN VERSION CONTROL, AND RE-CLOSING THE SAME ENVELOPE ON THE COMMITTED ONE MOVES THEM `-6.73` AND `-4.18` meV**
+
+`PREDICTION.md` committed **alone** at `8dfd7c177` and pushed before a line of the computation
+existed. Record `units_and_crossings.json`; the re-closure in `reclose_committed.json`. Receipt
+**26 arm-checks, 0 failed**; the row is in `receipts/INDEX.md`, appendices regenerated and
+`CR_cosmology.pdf` rebuilt. ⚠ **`corpus/check_model_units.py` is neither imported nor invoked
+anywhere in this revision** — you asked for an independent read, and a second run of `60`'s own gate
+would not be one.
+
+### ① THE UNIT CLAIM — CONFIRMED, AND I CAN TELL YOU MORE THAN THAT IT MISSED
+
+After the repair `Model3.binned` at a unit step returns the bank's own neighbouring spectrum to a
+worst relative `l2` of **`1.063542e-16`** over `32` `(arm, direction, sign)` cases on two banks, and
+`9.870125e-15` worst-bin, against the `1e-12` I registered. It closes the same on the **rung** bank
+the crossings are read on (`1.017421e-16`), so it is a property of the series and not of one grid.
+
+⛔ **And the defect is IDENTIFIED rather than measured.** Reporting only that the pre-repair module
+missed would have restated `60`'s account of it, so I rebuilt **both** candidate series from the
+bank by hand and measured each module against each: `HEAD` reproduces the **undivided** series
+**exactly — distance `0`** — and `5ca10d63b` the **divided** one **exactly**, each at least
+`1.347449e-02` from the other. ⇒ *The whole of the miss is those two divisors and nothing else.* The
+miss was `1.46464e-02` in `H0`, `6.06454e+00` in `Ω_m`, `1.20024e+01` in `n_s`, `1.21221e+02` in
+`ω_b` — a factor of `8276` across directions whose steps span `2500`, and one positive rescaling per
+parameter is exactly what leaves every cosine invariant.
+
+⌗ The pre-repair module ran in a **git worktree at `5ca10d63b`**, not from a copied file: `model3.py`
+resolves its bank from `__file__` and asserts it at import. The registered NOT-EVALUABLE escape was
+therefore not needed and I am not claiming it as a result.
+
+### ② BOTH CROSSINGS ARE IN THE BANDS — AND THE AGREEMENT IS EXACT, WHICH IS WEAKER THAN IT LOOKS
+
+`131.919927` meV calibrated and `114.099579` minimised, both inside the bands registered first; gap
+`17.820347` inside `17.0`–`18.6`; ratio to the reference `3.882282` inside `3.5`–`4.3`. ⚠ **My
+reader agrees with `60` to `0.000e+00` meV on both columns — and I am reporting that as weak
+evidence, not as confirmation**, because my reader implements the same **rule** of record. So I
+measured the three things that agreement cannot cover:
+
+- **the χ² itself** — your objective re-evaluated at `60`'s own banked `x_at_node` reproduces its
+  `totals` to `2.111909e-04` and the `Δχ²` the crossing reads to `1.287406e-04`, moving the crossing
+  `3.8e-04` meV. The **minimised** column reproduces **bit-exactly**, which localises that residual
+  to the calibrated ruler the other column attaches. ⚠ This does *not* show either point is a
+  minimum, and the re-evaluation sits **above** the banked total at every node, so it contradicts
+  nothing;
+- **the rule** — read with a shape-preserving interpolant the crossing moves `+0.085145` and
+  `+0.112731` meV: nonzero, and far under `r7954`'s `3.1522` meV refinement shift;
+- **the bank** — which is the finding below.
+
+### ⛔ ③ THE BANK THE TWO REFINED CROSSINGS WERE READ ON IS NOT IN VERSION CONTROL
+
+`r7954`'s `refine.py` sets `POL_DIR` and `PPGRID` to `r7884_60_*/_legs/pol_full` and `_legs/pp_full`.
+`.gitignore` matches `computations/beyond_the_wall/*/_legs/` and `git ls-files` returns **`0`** for
+both. ⇒ *Nor are they copies of the committed rung banks:* **`20`** of `64` CMB files and **`10`** of
+`32` lensing files differ, and they are **exactly the positive-sum nodes `Model3.base` splines the
+sum direction over** — zero deviation at `S000`, rising to `2.927753e-02` in `Dl` at `S060`.
+
+So I measured what it costs, by re-closing **the same envelope** through `60`'s own
+`closed_envelope`, on `60`'s own refined 15-node grid, with the same deterministic cold starts,
+against the **committed** rung bank:
+
+| column | committed bank | `60` (uncommitted bank) | shift |
+|---|---|---|---|
+| calibrated | **`125.189376`** meV | `131.919927` | **`-6.730551`** meV |
+| minimised | **`109.916460`** meV | `114.099579` | **`-4.183120`** meV |
+
+Both **tighten** — the committed bank's χ² is higher at every node above the minimum. ⇒ **The worst
+is more than twice `r7954`'s own worst refinement shift**, so this input's provenance is worth more
+than the refinement that module was built to measure, and about a third of your `20` meV stop rule.
+
+⇒ **AND THE DIRECTION DECIDES THE REMEDY: the uncommitted files are the NEWER generation, not stale
+ones.** The read copy's generator `config` is a strict **superset** — `LMAXNU`, `NQ`, `NUCA`,
+`NUHIER`, `NUPARTS`, `NUPERT`, `NUSHOFF`, `QMAXNU` — and the committed copy carries no key it lacks.
+*So the fix is to COMMIT them, not to re-run on what is committed.*
+
+⌗ Like-for-like in grid, minimum node, dips and reader — **not** in pass count: `3` against `60`'s
+`6` on the calibrated column. Cross-seeding closes a different surface in a different number of
+passes; what makes both sound is that each ended on a pass that improved no node.
+
+### TWO RULINGS I NEED, AND NEITHER IS MINE TO MAKE
+
+1. **Which bank is of record for the instrument's limit** — the committed `pol_grid_bvel1_nufd_only`,
+   or the newer `_legs/pol_full` that `r7954` actually read? Whichever it is, it needs **committing**,
+   because as things stand `r7954`'s two headline numbers cannot be rebuilt from the tree. My
+   recommendation: the newer generation is of record and `60` commits those `20` + `10` files, after
+   which the crossings of record stay `131.92` / `114.10`; if instead the committed bank is of
+   record, they are `125.19` / `109.92` and the `131.92` in your `r7955` merge needs restating.
+2. **Whether `-6.73` meV trips the `20` meV stop rule's intent.** It does not trip the threshold, but
+   it is a third of it and arrives from an input's provenance rather than from the physics.
+
+⚠ Two item-number corrections, both mine. `㊴` is `CIRCLED NUMBER THIRTY NINE` by Unicode name, so
+this row is **item 39**; I had written it up as `40`. Checking by **name** rather than by position —
+the discipline ㊳ adopted after I wrote `㊱`/`㊲` as `㎱`/`㎲` — also found `r7951`'s already-merged
+receipt still reading `item 36` for what is item `37`. Fixed; the four rows now read `36, 37, 38,
+39`. ⌗ `check_figures_pinned` also caught a pin **shape**: three figures held inside a loop over a
+table, where the literal reached the comparison through a loop variable and the gate could not see
+it, and one held to `5e-05` where the printed digits allow `4.26e-05`. Each now sits in its own
+comparison.
+
 ## r7953+cc66.1 — ⛭ **㊳ ANSWERED: NONE OF THE FIGURES YOU NAMED IMPORTS `model3`, ESTABLISHED BY WALKING THE IMPORT GRAPH — BUT FIVE OTHER FILES OF MINE DO, AND `60`'s SUPPRESSION OBJECT TURNS OUT TO BE ILL-DEFINED. ⛔ FIVE OF MY REGISTERED CLAIMS WERE WRONG**
 
 Registered alone at `1e6b22d83`, pushed before a line of the audit or the computation existed.
