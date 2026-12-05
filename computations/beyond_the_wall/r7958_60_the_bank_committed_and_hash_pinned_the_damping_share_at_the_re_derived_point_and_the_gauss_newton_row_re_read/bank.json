@@ -1,5 +1,6 @@
 {
- "Bq2_as_registered_holds": true,
+ "Bq2_as_registered_held_when_measured": false,
+ "Bq2_as_registered_holds_now": true,
  "against_committed_bank": {
   "CMB": {
    "differing": 0,
@@ -231,7 +232,7 @@
  },
  "n_files": 96,
  "node": 60,
- "of_those_still_in_HEAD": 12,
+ "of_those_still_in_HEAD": 0,
  "perturbed_digest": "39f4a2fd94f55bf08934001815fed931d360b0f17e120d8487854fa9e4801137",
  "readers_of_those_paths": [],
  "removed_from_index": [
@@ -254,6 +255,7 @@
  "total_bytes": 684698,
  "tracked_symlinks_now": 0,
  "tracked_under_any_leg": 96,
+ "tracked_under_any_leg_before_repair": 108,
  "tracked_under_other_legs": [],
  "tracked_under_this_leg": 96
 }

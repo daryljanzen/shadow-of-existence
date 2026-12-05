@@ -115,19 +115,33 @@ def main():
     #:   It is not: `r7878`'s own leg ALREADY held twelve tracked paths before this edit, which
     #:   `git stash` confirmed, so the absolute form was wrong about the tree I started from.  The
     #:   delta is the claim that was meant, and it is the stronger one.
-    out['Bq2_as_registered_holds'] = bool(len(tracked) == 96)
+    #: ⛔ THE REGISTERED CLAUSE WAS FALSE OF THE TREE THIS REVISION STARTED FROM AND IS TRUE OF
+    #:   THE TREE IT LEAVES, and the reason is not that I was right.  At the moment of measurement
+    #:   `108` paths were tracked under some `_legs`: these `96` plus `12` that `r7878` had carried
+    #:   since before the rule existed.  `Ⓑ⓹` then removed those twelve as its own repair, so the
+    #:   count is now `96`.  ** The clause reads HELD only because an unrelated repair landed in the
+    #:   same revision; it was REFUTED of the tree it was registered against. **  The `108` is a
+    #:   literal here because the index can no longer be asked for it.
+    TRACKED_BEFORE_REPAIR = 108
+    out['tracked_under_any_leg_before_repair'] = TRACKED_BEFORE_REPAIR
+    out['Bq2_as_registered_holds_now'] = bool(len(tracked) == 96)
+    out['Bq2_as_registered_held_when_measured'] = bool(TRACKED_BEFORE_REPAIR == 96)
     print('    tracked under THIS leg   %3d' % len(mine))
     print('    tracked under other legs %3d   %s'
           % (len(others), ', '.join(sorted({os.path.dirname(x) for x in others})) or 'none'))
-    g('Ⓑ⓶ the exception tracks exactly the `96` files of this leg and adds nothing outside it.  ⛔ '
-      'My registered clause said the count under ANY `_legs` would then be `96`; that is REFUTED '
-      'by a pre-existing condition -- `r7878`s own leg already carried `%d` tracked paths before '
-      'this edit -- so the claim that was meant is the DELTA, which is what this gate asserts'
-      % len(others),
-      len(mine) == len(files) == 96,
-      '%d of %d under this leg; %d pre-existing elsewhere; the clause as registered reads %s'
-      % (len(mine), len(files), len(others),
-         'HELD' if out['Bq2_as_registered_holds'] else 'REFUTED'))
+    print('    under some `_legs` when this revision began: %d' % TRACKED_BEFORE_REPAIR)
+    g('Ⓑ⓶ the exception tracks exactly the `96` files of this leg and adds nothing outside it, and '
+      'no other `_legs` path is tracked once `Ⓑ⓹`s repair has landed.  ⛔ My registered clause said '
+      'the count under ANY `_legs` would be `96`: it was `108` WHEN MEASURED, because one leg had '
+      'carried twelve tracked paths since before the rule existed, so the clause was REFUTED of the '
+      'tree this revision began from and reads true of the tree it leaves only because an unrelated '
+      'repair landed in the same revision.  The claim that was meant is the DELTA',
+      len(mine) == len(files) == 96 and len(others) == 0
+      and not out['Bq2_as_registered_held_when_measured'],
+      '%d of %d under this leg, %d elsewhere now, %d under some `_legs` when this began; the clause '
+      'as registered reads %s of the tree it was registered against'
+      % (len(mine), len(files), len(others), TRACKED_BEFORE_REPAIR,
+         'HELD' if out['Bq2_as_registered_held_when_measured'] else 'REFUTED'))
 
     # ── Ⓑ⓷ cc66's counts, re-derived from the tree ──────────────────────────────────────────────
     print('\n  Ⓑ⓷  `cc66`s COUNTS, RE-DERIVED FROM THE TREE RATHER THAN QUOTED')
@@ -269,9 +283,12 @@ def main():
     #: only SOURCE counts as a reader.  The first run of this gate counted
     #: `receipts/READ_INDEX.json`, a GENERATED index recording the globs receipts ran -- a record of
     #: a pattern, not a read of these bytes.
+    #: ⛔ and this module is excluded from its own probe, because the twelve paths are LITERALS
+    #:   above: a probe that counted the file naming what it repaired would report a reader forever.
     rc, o = git('grep', '-l', '-e', '_legs/A1', '-e', '_legs/CE', '-e', 'r7878_60_.*_legs',
                 '--', '*.py', '*.sh')
-    readers = [x for x in o.decode().split('\n') if x]
+    mine_own = os.path.relpath(os.path.abspath(__file__), ROOT)
+    readers = [x for x in o.decode().split('\n') if x and x != mine_own]
     out['readers_of_those_paths'] = readers
     g('Ⓑ⓹ ⛔ NOT A REGISTERED CALL -- `12` ABSOLUTE symlinks were in the index under `r7878`s own '
       '`_legs`, carrying this container`s checkout path as a literal: present in a checkout and '
