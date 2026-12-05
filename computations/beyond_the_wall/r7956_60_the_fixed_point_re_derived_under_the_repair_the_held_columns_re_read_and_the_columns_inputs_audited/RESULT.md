@@ -3,6 +3,23 @@
 *Order `r7955` (69), items ①–④. Three modules; item ④ is conditional on the stop rule and
 `PREDICTION.md` registered that the rule would fire.*
 
+## ⛭⛭⛭ THE HEADLINE
+
+**The reversal was the hold point's, not the instrument's.** Held at the re-derived optimum, all
+three columns TIGHTEN — `n_s` held `114.1630` meV, `ω_b` held `120.8226`, both held `108.9891`,
+against the free column's `131.92` — and they come out in **the reference's own order**: both held
+tightest, then the tilt, then the baryon density, exactly as `30.19 < 31.26 < 31.87`. So the two
+codes now agree on which channel carries what, and not only on the sign. `r7954`'s loosening was
+real as a measurement at `r7934`'s point and is not a property of the repaired model.
+
+**And the stop rule fires on all three**, by `-39.3770`, `-23.8974` and `-44.4209` meV, so item ④ is
+not taken. ⌗ *It fires on a move this revision's own registration predicted, which is worth saying
+to whoever sets the next threshold: the rule was written against figures measured at a hold point
+the same order asked to replace, so it was always going to fire.*
+
+**17 gates across three modules, 0 failed. Sixteen calls registered before measuring; three
+refuted and restated.**
+
 ---
 
 ## ① THE FIXED POINT RE-DERIVED — `fixedpoint.py`, 7 gates, 0 failed
@@ -56,6 +73,41 @@ diverge and a small improvement one run took the other can decline: at `Σ = 0` 
 `+3.006e-06` WORSE. The envelope is reproducible to the order of that threshold, not exactly. What
 items ① and ② need is asserted instead, and it holds: the two runs are **identical** at the fixed
 node `0.06`, agree to `2.757e-05` χ² everywhere else, and that is `4.6e-04` meV at the crossing.
+
+---
+
+## ② THE THREE HELD COLUMNS AT THE NEW POINT — `held.py`, 5 gates, 0 failed
+
+| column | `r7954` | coarse | refined | vs free | reference |
+|---|---|---|---|---|---|
+| `n_s` held | 153.54 | 111.2710 | **114.1630** | −17.7570 | 31.26 |
+| `ω_b` held | 144.72 | 117.3070 | **120.8226** | −11.0974 | 31.87 |
+| both held | 153.41 | 106.8507 | **108.9891** | −22.9309 | 30.19 |
+
+**The direction was registered before the columns ran and it holds.** Holding a parameter at the
+free column's own optimum is a RESTRICTION of the same minimisation, so the held total is at or
+above the free total at every sum and equal at the hold's own node; a pointwise-larger Δχ² crosses
+`2.71` earlier. ⛔ **That premise is gated, not assumed** (`Ⓗ⓶`): no node has a held total below the
+free column's refined total, and at `Σ = 0.06` each held total equals the fixed point's own χ² to
+`4.179e-05` — inside the cache cell item ① measured. Had it failed, the difference between the
+columns would have been minimiser luck and the direction unreadable whichever way it came out.
+
+**The bound holds too.** The free column's minimum is at `Σ = 0.03`, not at the hold's node, and the
+`0.0640` χ² gap between them is the most a hold at that node can loosen: at the crossing's own slope
+that is about one meV, so `Ⓗ⓷` registered `134.0` meV as a ceiling. The worst column reads
+`120.8226`.
+
+**One registered call refuted.** `Ⓗ⓸` split the stop rule two-of-three, predicting `ω_b` held would
+stay inside `20` meV because it was already the tightest of `r7954`'s three. That reasoned from the
+old spread as though it set the new one. It does not: with the hold at the free optimum what sets
+each column is the **cost of that hold**, and the three collapse into a band of `11.8335` meV well
+below the free column. All three move past the threshold — a stronger firing than I registered, not
+a weaker one.
+
+**What this does and does not settle.** It restores `r7940`'s reading — that holding the tilt and
+the baryon density tightens the limit toward the reference's — at a point that is now demonstrably
+the free fit's optimum rather than a different function's. It does **not** close the factor of about
+`3.5` between `108.9891` and `30.19`; the hold explains the ORDERING, not the gap.
 
 ---
 

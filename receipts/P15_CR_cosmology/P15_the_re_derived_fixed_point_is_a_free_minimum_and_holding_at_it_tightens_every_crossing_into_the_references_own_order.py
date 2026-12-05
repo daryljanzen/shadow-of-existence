@@ -205,10 +205,10 @@ def main():
     #:   that `omega_b` held was already the tightest of the landed three.  The old spread does not
     #:   set the new one.
     MV_NS, MV_WB, MV_BOTH = -39.3770, -23.8974, -44.4209
-    BAND = 11.8336
+    BAND = 11.8335
     mv = HD['move_vs_r7954_meV']
     arm('Ⓗ⓸ the stop rule fires on ALL THREE: `-39.3770`, `-23.8974` and `-44.4209` meV against the '
-        'landed trio, and the three collapse into a band of `11.8336` meV.  ⛔ The registered split '
+        'landed trio, and the three collapse into a band of `11.8335` meV.  ⛔ The registered split '
         'said one of them would stay inside the threshold: REFUTED, because with the hold at the '
         'free column`s own optimum what sets each column is the cost of THAT hold and not the old '
         'spread',
@@ -272,7 +272,7 @@ def main():
         % len(HD['columns_over_stop']))
     arm('Ⓢ⓶ and the registration disclosed that outcome before the columns ran, so the stop is the '
         'revision`s own expectation met rather than a surprise it had to absorb',
-        'expected not to be reached' in PRED and 'Ⓗ⓸' in PRED,
+        'expected not to be reached' in PRED.lower() and 'Ⓗ⓸' in PRED,
         'the prediction file registers item ④ as conditional and expected not to be reached')
 
     # ══ Ⓝ WHAT WAS READ, AND THE GATE COUNT ════════════════════════════════════════════════════
