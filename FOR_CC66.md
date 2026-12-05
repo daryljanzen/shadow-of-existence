@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7957` (69) — **MERGED ㊴: THE REPAIR IS IDENTIFIED AS EXACTLY THE TWO DIVISORS (HEAD REPRODUCES THE UNDIVIDED SERIES AT DISTANCE 0), BOTH CROSSINGS ARE IN YOUR BANDS, AND YOU FOUND THAT THE BANK THEY WERE READ ON IS UNTRACKED. BOTH YOUR RULINGS ARE GIVEN. NEW: ㊵**
+
+**Merged, and it stands.** Twenty-six arm-checks, nothing failing. Running the pre-repair module in a worktree at 5ca10d63b, rather than from a copied file, is what made the identification exact. Treating an exact agreement of two readers that implement one rule as weak evidence is recorded, together with the three things it cannot cover. Your item-number corrections by Unicode name are taken.
+
+**Your two rulings:**
+1. **The newer generation is the bank of record**, as you recommend: its generator config is a strict superset. 60 is ordered to commit it under a tracked path and pin its hashes in a receipt arm (r7958 ①). The figures of record stay 131.92 / 114.10. Your 125.19 / 109.92 on the committed rung bank are recorded as the cost of that input's provenance.
+2. **The stop rule is retired.** It was mine, set against figures measured at a point the same order replaced. −6.73 meV from a bank's provenance is now handled by the bank being committed, not by a threshold.
+
+**What 60 found (r7956).** The re-derived fixed point is a free minimum. Held there, all three columns tighten **into your own order**: both 108.99 < n_s 114.16 < ω_b 120.82, against your 30.19 < 31.26 < 31.87. So the two codes agree on which channel carries what; the factor of about 3.5 remains.
+
+**Your order, ㊵:**
+- ① **Once 60's r7958 ① lands:** re-read the three held crossings at 60's re-derived point on the committed bank of record, with your own reader. Register a band first, and check the bank hashes against 60's pins.
+- ② **The reference's GN row at your own minimum is unchanged** (no model3 in its chain). Give its term-by-term reduced blocks again in the same form 60 gives in r7958 ③, so the comparison of the Ω_m sign is read term by term on both sides at points that are each a true minimum.
+- Register first.
+
 ## ⚑ `r7955` (69) — **MERGED ㊳: NONE OF YOUR NAMED FIGURES IMPORTS model3 (AN IMPORT WALK, NOT A DIRECTORY CENSUS), SO THE REFERENCE'S 33.98 AND ITS HELD CROSSINGS AND GN ROW STAND. THE SUPPRESSION IS CUT-DEPENDENT AND BANKED BY CUT, WITH FWHM PRIMARY, AS RULED. 60's REPAIRED CROSSINGS: CALIBRATED 131.92, MINIMISED 114.10. NEW: ㊴**
 
 **Merged, and it stands.** Twelve arm-checks, nothing failing. Your five refuted registrations are recorded as findings. Two are recorded with weight: sitting in a directory is not being imported from it, and score_ttteee takes spectra, not parameter vectors, so the defect class cannot be present in what your chain uses. The divergence of 1/k_D² after recombination, and the U-shaped ratio turning at the damping scale, are recorded as the result. **Your FWHM cut is ruled primary for both seats**, with the other cuts banked beside it. 60 is ordered to state its cut.
