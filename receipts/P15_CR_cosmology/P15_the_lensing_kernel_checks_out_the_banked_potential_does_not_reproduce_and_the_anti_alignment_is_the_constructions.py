@@ -52,6 +52,7 @@ def arm(name, ok, got=None):
 
 KE = json.loads(rd(os.path.join(R62, 'kernel.json')))
 FR = json.loads(rd(os.path.join(R62, 'frozen.json')))
+PR = json.loads(rd(os.path.join(R62, 'provenance.json')))
 TAIL, PEAK = 'the damping tail', 'the acoustic peaks'
 
 
@@ -104,6 +105,37 @@ def main():
         (abs(float(KE['template_route']['worst_scored']) / 2.305182062e-02 - 1.0) < 1e-6
          and float(KE['template_route']['worst_scored']) > t[400]),
         'template %.9e against bare %.9e' % (KE['template_route']['worst_scored'], t[400]))
+
+    # ── Ⓟ  the provenance block, pinned from its own record ───────────────────────────────────
+    print('\n  Ⓟ  ⛔ THE BLOCK: THE BANK AGAINST ITS OWN WRITER, CALLED ITS OWN WAY')
+    print('  ' + '-' * 98)
+    arm('Ⓟ⓵ the absolute factor is explained -- the raw ratio runs `9.829531e+08` at `L = 8` to '
+        '`5.722125e+08` at `L = 400`, and the constant `(4/9) A_s k_p^(1-ns) = 8.404284e-10` brings '
+        'it to `0.826102` and `0.480904`',
+        (abs(float(PR['raw_ratio']['at_lmin']) / 9.829531e+08 - 1.0) < 1e-6
+         and abs(float(PR['raw_ratio']['at_lmax']) / 5.722125e+08 - 1.0) < 1e-6
+         and abs(float(PR['primnorm_constant']) / 8.404284e-10 - 1.0) < 1e-6
+         and abs(float(PR['residual_after_primnorm']['at_lmin']) - 0.826102) < 1e-6
+         and abs(float(PR['residual_after_primnorm']['at_lmax']) - 0.480904) < 1e-6),
+        'raw %.6e to %.6e; constant %.6e; after %.6f to %.6f'
+        % (PR['raw_ratio']['at_lmin'], PR['raw_ratio']['at_lmax'], PR['primnorm_constant'],
+           PR['residual_after_primnorm']['at_lmin'], PR['residual_after_primnorm']['at_lmax']))
+    arm('Ⓟ⓶ ⛔ BUT A RESIDUAL TILT OF `1.717811` SURVIVES IT -- a log-log slope of `-0.154865` -- so '
+        'the writer called with the bank`s own switches does NOT return what the bank holds, and '
+        'the two are different functions of `L` rather than one rescaled.  A constant an operator '
+        'taking a RATIO could carry; a tilt it cannot',
+        (abs(float(PR['residual_after_primnorm']['spread']) / 1.717811 - 1.0) < 1e-6
+         and abs(float(PR['residual_after_primnorm']['loglog_slope']) + 0.154865) < 1e-6
+         and float(PR['residual_after_primnorm']['spread']) > 1.05),
+        'spread %.6f, slope %.6f' % (PR['residual_after_primnorm']['spread'],
+                                     PR['residual_after_primnorm']['loglog_slope']))
+    arm('Ⓟ⓷ and the bank`s record cannot settle which: it stores nine switches and none of '
+        '`PRIMNORM`, `NKP`, `BVEL` or the writing module, every one of which changes this object',
+        ({'PRIMNORM', 'NKP', 'BVEL'} <= set(PR['unrecorded_knobs'])
+         and len(PR['recorded_switches']) == 9
+         and not ({'PRIMNORM', 'NKP', 'BVEL'} & set(PR['recorded_switches']))),
+        '%d recorded %r; unrecorded %r' % (len(PR['recorded_switches']), PR['recorded_switches'],
+                                           PR['unrecorded_knobs']))
 
     # ── Ⓐ  the eight nodes ────────────────────────────────────────────────────────────────────
     print('\n  Ⓐ  ITEM ④: THE ANTI-ALIGNMENT AT EVERY NODE THE BANK CARRIES')
@@ -168,17 +200,19 @@ def main():
     arm('Ⓑ⓵ items ② and ③ were not attempted: `frozen.json` and `kernel.json` are the only records '
         'this revision wrote, and neither contains a share or a crossing with the live operator on',
         (sorted(os.path.basename(p) for p in glob.glob(os.path.join(R62, '*.json')))
-         == ['frozen.json', 'kernel.json']
+         == ['frozen.json', 'kernel.json', 'provenance.json']
          and 'share' not in KE and 'share' not in FR
          and int(KE['item']) == 1 and int(FR['item']) == 4),
         'records %r; items %r'
         % (sorted(os.path.basename(p) for p in glob.glob(os.path.join(R62, '*.json'))),
            [KE['item'], FR['item']]))
-    arm('Ⓑ⓶ and both modules ran with nothing failing: `4` checks each',
+    arm('Ⓑ⓶ and all three modules ran with nothing failing: `4`, `4` and `3` checks',
         (len(KE['ran']) == 4 and not KE['failed']
-         and len(FR['ran']) == 4 and not FR['failed']),
-        'kernel %d/%d, frozen %d/%d' % (len(KE['ran']), len(KE['failed']),
-                                        len(FR['ran']), len(FR['failed'])))
+         and len(FR['ran']) == 4 and not FR['failed']
+         and len(PR['ran']) == 3 and not PR['failed']),
+        'kernel %d/%d, frozen %d/%d, provenance %d/%d'
+        % (len(KE['ran']), len(KE['failed']), len(FR['ran']), len(FR['failed']),
+           len(PR['ran']), len(PR['failed'])))
 
     print('\n' + '=' * 100)
     print('  %d arm(s), %d failed; %d record(s) read' % (len(ARMS), len(FAILS), len(READ)))
