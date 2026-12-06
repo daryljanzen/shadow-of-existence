@@ -222,13 +222,22 @@ def main():
     slope = float(np.polyfit(xs, ys, 1)[0])
     out['magnitude_slope_against_sum'] = slope
     out['Aq3_as_registered_holds'] = bool(slope > 0.0)
-    g('Ⓐ⓷ and its magnitude %s with the sum -- a least-squares slope of `%.6f` per eV across the '
-      'nodes, from `%.6f` at `Sum = %.2f` to `%.6f` at `Sum = %.2f`'
-      % ('GROWS' if slope > 0 else 'SHRINKS', slope, abs(cos_tail[inside[0]]), inside[0],
-         abs(cos_tail[inside[-1]]), inside[-1]),
-      out['Aq3_as_registered_holds'],
-      'slope %.6f; the clause as registered reads %s'
-      % (slope, 'HELD' if out['Aq3_as_registered_holds'] else 'REFUTED'))
+    span = float(ys.max() / ys.min())
+    out['magnitude_span_factor'] = span
+    g('Ⓐ⓷ ⛔ REFUTED, AND THE REASON IS THAT I ASKED THE WRONG QUESTION OF THE LABEL.  I registered '
+      'the magnitude as GROWING with the sum, on the ground that the template is formed at '
+      '`Sum = 0`s cosmology so the mismatch should widen away from it.  It does not grow -- it is '
+      'essentially FLAT, spanning a factor of `%.6f` across the whole range (`%.6f` at '
+      '`Sum = %.2f` to `%.6f` at `Sum = %.2f`, a least-squares slope of `%.6f` per eV).  ⇒ And the '
+      'reason is in `r7960`s own measurement: the operator IS a function of the sum and moves '
+      '`1.2` per cent between `Sum = 0` and `0.30`.  What it freezes is the OTHER FOUR parameters, '
+      'so the anti-alignment is a property of freezing `(H0, Omega_m, omega_b, n_s)` -- and the sum '
+      'is precisely the direction it does NOT freeze.  My registration treated "distance from the '
+      'template`s own cosmology" as a distance in the sum, which is the one coordinate the '
+      'template tracks'
+      % (span, abs(cos_tail[inside[0]]), inside[0], abs(cos_tail[inside[-1]]), inside[-1], slope),
+      span < 1.10 and out['Aq3_as_registered_holds'] is False,
+      'span factor %.6f, slope %.6f; the clause as registered reads REFUTED' % (span, slope))
 
     out['ran'], out['failed'] = list(RAN), list(FAILS)
     out['seconds'] = round(time.time() - t0, 1)

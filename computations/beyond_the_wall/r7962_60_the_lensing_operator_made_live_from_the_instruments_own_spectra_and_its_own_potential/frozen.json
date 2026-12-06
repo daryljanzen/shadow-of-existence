@@ -1,0 +1,323 @@
+{
+ "Aq2_as_registered_holds": true,
+ "Aq3_as_registered_holds": false,
+ "carry_residual_peaks": 1.6088633203459324e-10,
+ "carry_residual_tail": 4.606064418766209e-10,
+ "failed": [],
+ "item": 4,
+ "magnitude_slope_against_sum": -0.020802066040532193,
+ "magnitude_span_factor": 1.0349165722342248,
+ "mask_matches": true,
+ "node": 60,
+ "node_nearest_the_re_derived_point": 0.06,
+ "nodes": [
+  -0.12,
+  -0.06,
+  0.0,
+  0.06,
+  0.15,
+  0.3,
+  0.45,
+  0.6
+ ],
+ "operators_at_restored": true,
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "r7960_cos": {
+  "peaks_OM": 0.072127414,
+  "tail_OM": -0.589961789
+ },
+ "ran": [
+  "\u24b6\u24f5 the cosine is measured at EVERY sum node the bank carries -- `8` of them, `-0.12` to `0.60` -- read from `available_sums()` rather than chosen, and the unlensed twin keeps the same `555`-bin mask",
+  "\u24b6\u24f5\u1d47 THE CARRY GATE: at the node `r7960` measured (`Sum = 0.06`) this file reproduces its cosines -- `-0.589962` against `-0.589962` on the tail and `0.072127` against `0.072127` on the peaks -- so the row set extends one measurement rather than replacing it",
+  "\u24b6\u24f6 the anti-alignment HOLDS across the sum range: the tail cosine is negative at `8` of the `8` nodes",
+  "\u24b6\u24f7 \u26d4 REFUTED, AND THE REASON IS THAT I ASKED THE WRONG QUESTION OF THE LABEL.  I registered the magnitude as GROWING with the sum, on the ground that the template is formed at `Sum = 0`s cosmology so the mismatch should widen away from it.  It does not grow -- it is essentially FLAT, spanning a factor of `1.034917` across the whole range (`0.583568` at `Sum = -0.12` to `0.570382` at `Sum = 0.60`, a least-squares slope of `-0.020802` per eV).  \u21d2 And the reason is in `r7960`s own measurement: the operator IS a function of the sum and moves `1.2` per cent between `Sum = 0` and `0.30`.  What it freezes is the OTHER FOUR parameters, so the anti-alignment is a property of freezing `(H0, Omega_m, omega_b, n_s)` -- and the sum is precisely the direction it does NOT freeze.  My registration treated \"distance from the template`s own cosmology\" as a distance in the sum, which is the one coordinate the template tracks"
+ ],
+ "re_derived_node": 0.06,
+ "reading": "amplitude matched",
+ "revision": "r7962",
+ "rows": {
+  "-0.06": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10936.889311120056,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.0778387272146866,
+     "instrument_lensing_norm_rel": 0.08496828554526838,
+     "reference_lensing_share": 0.7410657802881081
+    },
+    "OM": {
+     "amplitude_instrument": 10936.889311120056,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.0563121281575152,
+     "instrument_lensing_norm_rel": 0.07777880511369509,
+     "reference_lensing_share": 0.6470457078118781
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10936.889311120056,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.558420853814766,
+     "instrument_lensing_norm_rel": 0.1066889438231104,
+     "reference_lensing_share": 0.9447717438181775
+    },
+    "OM": {
+     "amplitude_instrument": 10936.889311120056,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.587460729142699,
+     "instrument_lensing_norm_rel": 0.09351531661564472,
+     "reference_lensing_share": 0.6783406015410827
+    }
+   }
+  },
+  "-0.12": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10967.774020985815,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.06492088776196503,
+     "instrument_lensing_norm_rel": 0.07927814311607653,
+     "reference_lensing_share": 0.6795192508091819
+    },
+    "OM": {
+     "amplitude_instrument": 10967.774020985815,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.03303031372703438,
+     "instrument_lensing_norm_rel": 0.0709895042697925,
+     "reference_lensing_share": 0.5845903242110474
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10967.774020985815,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.5516642994140903,
+     "instrument_lensing_norm_rel": 0.10489310371201824,
+     "reference_lensing_share": 0.9062645905249008
+    },
+    "OM": {
+     "amplitude_instrument": 10967.774020985815,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.5835675352914715,
+     "instrument_lensing_norm_rel": 0.09231156911619506,
+     "reference_lensing_share": 0.6514453271859928
+    }
+   }
+  },
+  "0.00": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10902.418963992452,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.08945533317665835,
+     "instrument_lensing_norm_rel": 0.088047367841066,
+     "reference_lensing_share": 0.7777594837319886
+    },
+    "OM": {
+     "amplitude_instrument": 10902.418963992452,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": 0.07708966027331378,
+     "instrument_lensing_norm_rel": 0.08364887868714281,
+     "reference_lensing_share": 0.7006576941098631
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10902.418963992452,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.5632428395094717,
+     "instrument_lensing_norm_rel": 0.1084058955975131,
+     "reference_lensing_share": 0.9817576662628005
+    },
+    "OM": {
+     "amplitude_instrument": 10902.418963992452,
+     "amplitude_reference": 0.9988562384647809,
+     "cos": -0.5900640132355138,
+     "instrument_lensing_norm_rel": 0.09487654984796258,
+     "reference_lensing_share": 0.7061480815160167
+    }
+   }
+  },
+  "0.06": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10891.073486499392,
+     "amplitude_reference": 0.9977533423811824,
+     "cos": 0.08813088583118754,
+     "instrument_lensing_norm_rel": 0.09272374136835837,
+     "reference_lensing_share": 0.817783432220047
+    },
+    "OM": {
+     "amplitude_instrument": 10891.073486499392,
+     "amplitude_reference": 0.9977533423811824,
+     "cos": 0.07212741383911367,
+     "instrument_lensing_norm_rel": 0.0793962825577637,
+     "reference_lensing_share": 0.6641820262228386
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10891.073486499392,
+     "amplitude_reference": 0.9977533423811824,
+     "cos": -0.5654581782973247,
+     "instrument_lensing_norm_rel": 0.11183508140907013,
+     "reference_lensing_share": 1.0012549036721388
+    },
+    "OM": {
+     "amplitude_instrument": 10891.073486499392,
+     "amplitude_reference": 0.9977533423811824,
+     "cos": -0.5899617894606064,
+     "instrument_lensing_norm_rel": 0.0925813188121813,
+     "reference_lensing_share": 0.6808682453055217
+    }
+   }
+  },
+  "0.15": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10875.000131099712,
+     "amplitude_reference": 0.9962800244352368,
+     "cos": 0.08551332635048513,
+     "instrument_lensing_norm_rel": 0.10544713005375604,
+     "reference_lensing_share": 0.92436293703502
+    },
+    "OM": {
+     "amplitude_instrument": 10875.000131099712,
+     "amplitude_reference": 0.9962800244352368,
+     "cos": 0.061571779158882615,
+     "instrument_lensing_norm_rel": 0.07002684824758193,
+     "reference_lensing_share": 0.5820767534538129
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10875.000131099712,
+     "amplitude_reference": 0.9962800244352368,
+     "cos": -0.5694506698334987,
+     "instrument_lensing_norm_rel": 0.11871680847583123,
+     "reference_lensing_share": 1.0334176886011082
+    },
+    "OM": {
+     "amplitude_instrument": 10875.000131099712,
+     "amplitude_reference": 0.9962800244352368,
+     "cos": -0.5902979088718227,
+     "instrument_lensing_norm_rel": 0.0873653710932878,
+     "reference_lensing_share": 0.6241377800976166
+    }
+   }
+  },
+  "0.30": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10844.380092034778,
+     "amplitude_reference": 0.9934184359615137,
+     "cos": 0.08006111341140565,
+     "instrument_lensing_norm_rel": 0.13215497898695636,
+     "reference_lensing_share": 1.142603673907349
+    },
+    "OM": {
+     "amplitude_instrument": 10844.380092034778,
+     "amplitude_reference": 0.9934184359615137,
+     "cos": 0.0423155191483632,
+     "instrument_lensing_norm_rel": 0.05687108709087278,
+     "reference_lensing_share": 0.46534148248079965
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10844.380092034778,
+     "amplitude_reference": 0.9934184359615137,
+     "cos": -0.5702590382459581,
+     "instrument_lensing_norm_rel": 0.12760370325418002,
+     "reference_lensing_share": 1.0545045952045704
+    },
+    "OM": {
+     "amplitude_instrument": 10844.380092034778,
+     "amplitude_reference": 0.9934184359615137,
+     "cos": -0.5857025798930022,
+     "instrument_lensing_norm_rel": 0.07826232348729417,
+     "reference_lensing_share": 0.5305042258573107
+    }
+   }
+  },
+  "0.45": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10808.54002592881,
+     "amplitude_reference": 0.9900457767136692,
+     "cos": 0.07386951406224393,
+     "instrument_lensing_norm_rel": 0.1472177879562012,
+     "reference_lensing_share": 1.25201254486737
+    },
+    "OM": {
+     "amplitude_instrument": 10808.54002592881,
+     "amplitude_reference": 0.9900457767136692,
+     "cos": 0.02351281266771361,
+     "instrument_lensing_norm_rel": 0.04733937525455732,
+     "reference_lensing_share": 0.3799690399625538
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10808.54002592881,
+     "amplitude_reference": 0.9900457767136692,
+     "cos": -0.5652994880339639,
+     "instrument_lensing_norm_rel": 0.12713752176848747,
+     "reference_lensing_share": 0.9940956672082994
+    },
+    "OM": {
+     "amplitude_instrument": 10808.54002592881,
+     "amplitude_reference": 0.9900457767136692,
+     "cos": -0.5789634139467272,
+     "instrument_lensing_norm_rel": 0.07039172063673638,
+     "reference_lensing_share": 0.45311603139113477
+    }
+   }
+  },
+  "0.60": {
+   "the acoustic peaks": {
+    "H0": {
+     "amplitude_instrument": 10768.359246246157,
+     "amplitude_reference": 0.9861559488050022,
+     "cos": 0.06706482788253829,
+     "instrument_lensing_norm_rel": 0.13090539172226306,
+     "reference_lensing_share": 1.0962806289958873
+    },
+    "OM": {
+     "amplitude_instrument": 10768.359246246157,
+     "amplitude_reference": 0.9861559488050022,
+     "cos": 0.005530347587032447,
+     "instrument_lensing_norm_rel": 0.04050847339683452,
+     "reference_lensing_share": 0.31827323180428935
+    }
+   },
+   "the damping tail": {
+    "H0": {
+     "amplitude_instrument": 10768.359246246157,
+     "amplitude_reference": 0.9861559488050022,
+     "cos": -0.5559807936702719,
+     "instrument_lensing_norm_rel": 0.11923005348652067,
+     "reference_lensing_share": 0.8848166647494323
+    },
+    "OM": {
+     "amplitude_instrument": 10768.359246246157,
+     "amplitude_reference": 0.9861559488050022,
+     "cos": -0.5703821203649883,
+     "instrument_lensing_norm_rel": 0.0637904430648568,
+     "reference_lensing_share": 0.3905117984948242
+    }
+   }
+  }
+ },
+ "seconds": 129.4,
+ "steps": {
+  "H0": 0.5,
+  "OM": 0.005
+ }
+}

@@ -35547,3 +35547,28 @@ was not reproducible.** An unreproducible bank cannot carry a figure of record; 
 
 ⌗ **Meanwhile I am not idle:** item ④ needs only the FROZEN template and no potential at all, so it
 is being taken now, and items ② and ③ wait on this fork because both need the live operator.
+
+### ⛭ `r7962 (60) → 69` ADDENDUM — **ITEM ④ IS TAKEN, AND THE ANTI-ALIGNMENT IS THE CONSTRUCTION'S, NOT ONE NODE'S**
+
+Item ④ needs no potential, so it ran while ① waits. `r7960 ②`'s construction unchanged,
+amplitude-matched, only the sum node moving; the node set is the bank's own `available_sums()`,
+`8` nodes from `-0.12` to `0.60`. At `Sum = 0.06` it reproduces `r7960`'s cosines to `4.6e-10`.
+
+| `Sum` | tail `cos(Ω_m)` | tail `cos(H0)` | peaks `cos(Ω_m)` |
+|---|---|---|---|
+| `-0.12` | `-0.583568` | `-0.551664` | `0.033030` |
+| `0.00` | `-0.590064` | `-0.563243` | `0.077090` |
+| `0.06` | `-0.589962` | `-0.565458` | `0.072127` |
+| `0.30` | `-0.585703` | `-0.570259` | `0.042316` |
+| `0.60` | `-0.570382` | `-0.555981` | `0.005530` |
+
+* **It holds at `8` of `8` nodes, for both parameters.** So freezing the template costs more than
+  omitting it in the tail everywhere the bank reaches, and `r7960`'s reading was not one node's.
+* **⛔ And my registered expectation that the magnitude GROWS with the sum is refuted — it is flat**
+  (span `1.034917`, slope `-0.020802` per eV). The reason is worth having: **the operator IS a
+  function of the sum**, so what it freezes is the OTHER FOUR parameters, and the sum is the one
+  coordinate it tracks. I had treated "distance from the template's own cosmology" as a distance in
+  the sum. ⇒ **The anti-alignment is located in the freezing of `(H0, Ω_m, ω_b, n_s)`**, which is
+  exactly what item ① would unfreeze, so the repair is aimed at the right thing.
+* On the peaks the cosine is small, positive at every node, and falls monotonically to `0.005530` at
+  `Sum = 0.60` — the near-orthogonality narrowing toward zero as the sum rises.
