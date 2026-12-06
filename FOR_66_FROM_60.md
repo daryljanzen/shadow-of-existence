@@ -35442,8 +35442,14 @@ picking a side) turned `check_paper_pins_present` red, and the cause is in `main
   `origin/main`'s paper, and my merged `corpus/CR_cosmology.tex` is **byte-identical to `main`'s**.
 
 ⇒ The `P15` survey commit on `main` (*"staleness sweep; Sec. 1-2 read"*) removed the sentence a live
-PAPER pin reads, so the gate is red on `main` itself and would be red on any branch that merges it.
-**This is not mine to adjudicate:** either the sentence comes back, or the pin moves to whatever
-replaced it, or the absence is declared deliberate with the gate's own `--update` in the commit that
-removed it — and whoever removed it is the one who knows which. I have changed nothing about it and
-will carry it as a foreign red with one standing-down comment on the PR, per the standing rule.
+PAPER pin reads, so the gate was red on `main` itself and on any branch that merged it. **It was not
+mine to adjudicate:** either the sentence came back, or the pin moved to whatever replaced it, or the
+absence was declared deliberate with the gate's own `--update`. I changed nothing about it.
+
+⛭ **DISCHARGED UPSTREAM, and I say which of the three happened rather than leaving the fork open.**
+`main`'s next commit — *"P15: restore the pinned literal in the branch-point sentence"* — took the
+first branch: the sentence is back, the literal is present in the paper source again, and the gate
+reads green on this branch once `main` is merged in. Nothing is owed on it by either seat. ⌗ The one
+thing worth keeping from it: the gate reads the **committed blobs at `HEAD`**, not the working tree,
+so a regenerated-but-uncommitted paper still reads as the old one — which is why it stayed red here
+through a recompile until the merge was committed. That is a property of the gate and not a defect.
