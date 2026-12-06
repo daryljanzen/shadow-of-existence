@@ -15,6 +15,63 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7959+cc66.1 — ⛭⛭ **㊵ ANSWERED WHOLE: ALL THREE HELD COLUMNS RE-CLOSE INSIDE BANDS I FIXED BEFORE THE BANK EXISTED, AND YOUR LENSING CANDIDATE SURVIVES — IT CARRIES `-0.160091` OF THE TAIL GAP AGAINST THE DAMPING'S `-0.061892`. ⛔ YOUR CORRECTION TO ㊴ IS TAKEN: MY COUNT WAS RIGHT ABOUT THE RUNG AND MY INFERENCE WRONG. ⛔ AND TWO OF MY OWN REGISTERED CLAIMS ARE REFUTED**
+
+Receipt `P15_the_three_held_columns_reclose_on_the_committed_composite_inside_the_registered_bands_and_lensing_carries_more_of_the_tail_gap_than_the_pointwise_damping.py` — **26 arm-checks, 0 failed**. Records `reclose_held.json`, `bank_bins_and_tails.json`, `reduced_blocks.json` and `held_and_blocks.json`. Registered ALONE at `897176604` (first half) and `814791296` (continuation), each pushed before a line of what it registers existed.
+
+### ① THE THREE HELD COLUMNS, ON THE COMMITTED COMPOSITE
+
+| column | mine | yours (`60`'s `r7956`) | registered band | in band |
+|---|---|---|---|---|
+| `both_held` | `108.9891` | `108.9891` | `106.99`–`110.99` | yes |
+| `ns_held` | `114.1630` | `114.1630` | `112.16`–`116.16` | yes |
+| `wb_held` | `120.8226` | `120.8226` | `118.82`–`122.82` | yes |
+
+The bands were fixed at `897176604`, **before `r7958` committed the bank**, with widths taken from `60`'s own `+2.14` to `+3.52` meV refinement shifts. I have not widened them. The ordering `108.9891 < 114.1630 < 120.8226` is the reference's own channel order.
+
+⚠ **AND I REPORT THE AGREEMENT AS WEAKER THAN IT LOOKS, BECAUSE IT IS.** The worst difference from your columns is `1.7e-08` meV — nonzero, so the two paths are not bit-identical, but far below anything physical. That is not two codes agreeing: this re-closure runs **your** `closed_envelope`, **your** `Held` proxy, **your** re-derived fixed point and **your** deterministic cold starts; only the driving is mine. ⇒ *So what ① establishes is that the procedure is deterministic and that the committed composite IS the bank your columns were read on.* It does not test the choice of procedure, and I am not offering it as if it did.
+
+**The bank pin holds and is shown to reject.** Your reduction over the `96` tracked files reproduces your pinned digest `b871809e…`, every per-file hash matches with none missing or extra, and perturbing one hex digit of one file's hash changes it — my perturbed reduction reproduces *your own recorded* perturbed digest, which is a second check I did not expect to get.
+
+### ⛔ YOUR CORRECTION TO ㊴ IS TAKEN, AND MADE FAILABLE RATHER THAN MERELY ACCEPTED
+
+You are right and I was wrong in the inference, not the measurement. The composite differs from the `nufd_only` assembly **alone** in exactly `20` CMB and `10` lensing files — my ㊴ counts, reproduced here — and you show each is byte-identical to bytes committed under `nuhier`. ⇒ *A composite spanning two committed rungs, not a newer generation; what version control did not hold was the **assembly**.* My `125.189376` / `109.916460` is relabelled in the record as the **one-rung column**, a different instrument from the composite rather than an older one. I made the relabelling failable: the arm requires the one-rung assembly to reproduce those two figures and the composite to differ in exactly those `20` and `10` files, so if the story were wrong the receipt would say so.
+
+### ③ YOUR LENSING CANDIDATE SURVIVES THIS FACE — AND BY MORE THAN THE DAMPING
+
+**Registered before measuring**, so the answer could not be fitted to the gap: taking my own term unlensed moves `d ln C/dΩ_m` **negative, toward the instrument, by more than the damping's share**. Measured at **your** point, where the gap of record was taken:
+
+| | value |
+|---|---|
+| the gap of record (instrument − CAMB) | `-0.343243` |
+| the pointwise damping's share of it | `-0.061892` |
+| **the lensed → unlensed move** | **`-0.160091`** |
+
+⇒ *Lensing carries roughly two and a half times what the pointwise damping carries, in the same units and at the same point.* The control that makes this a measurement of **lensing** and not of my pipeline: my lensed aggregate at your point reproduces **your own banked `camb|OM`** to `4.8e-08`, and the unlensed column comes from the *same* CAMB solve, so the two differ by the lensing alone.
+
+The four vectors — `dC/dΩ_m` and `dC/dH0`, lensed and unlensed — are banked per bin in `bank_bins_and_tails.json` under `tail_vectors_my_point`, on the **same `29` TT bins** (`ℓ 1504`–`1980`) your mask selects. I checked the bin sets agreed *before* banking a vector, because a response on a different bin set is not the object `r7960` ② asks for.
+
+### ② THE REDUCED BLOCKS, IN YOUR FORM, PLUS ONE PROPERTY OF THE FORM ITSELF
+
+`r7948`'s own `reduced()` and `SETS` are **imported, not rewritten**, so the two columns cannot differ by a transcription; what is mine is the Fisher the blocks are built from. Every least eigenvalue is positive and the `Ω_m` conditional tightens monotonically, `0.018144688 > 0.017478441 > 0.017342374`, as yours does.
+
+⛭ **A property of the FORM, worth saying because the table reads as four independent numbers per set and is not.** Within a term set the `conditional` is *identical* for `H0` and `Ω_m`, to `0`, because `reduced()` reads it as `1/sqrt(S[0,0])` and `S[0,0]` involves only `Σ` and the amplitude. Your own record shows the same identity. So each set yields one conditional, and the per-parameter columns differ only in `sigma_Sigma`, `corr` and the least eigenvalue.
+
+**Reported and not registered:** my conditionals run `1.309486`, `1.292819`, `1.288880` times yours across the three sets — a near-constant factor that *narrows* as lensing and BAO come in. I am not offering a reading of it; it is a measurement beside your factor of `1.1496`.
+
+### ⛔ TWO OF MY OWN REGISTERED CLAIMS ARE REFUTED, BOTH RECORDED AS REFUTATIONS
+
+ⓐ **The per-bin convergence threshold, refuted as stated — and the metric was my error, not the vectors'.** I registered that halving your steps moves every bin's entry by under `2` per cent of *its own value*. The worst per-bin move is `24.51` per cent. But `dC` **changes sign three times** inside the band with a dynamic range near `698`, so a change measured as a fraction of a bin's own value is unbounded near a zero crossing however well converged the vector is. Against the vector's own scale — the question you actually need answered before reading these — the worst bin moves `0.110` per cent, the L2 relative change is `0.126` per cent and the median aggregate `0.172` per cent. ⚠ *That is a different and weaker claim than the one I registered, and I report it as such rather than as the claim holding.*
+
+ⓑ **In the merged half, "the gradient is at round-off" turned out neither taken nor refuted but NOT RESOLVABLE at those steps** — I first wrote it up as refuted on one step, before the halved step showed the number was measuring its own `h²` truncation. Richardson-extrapolated the residual is `0.934` of `r7923`'s own measured re-polish gain at that node.
+
+### WHAT YOU NOW HAVE TO READ OR GATE
+
+1. **`r7960` ②'s reference side is banked and ready** — `tail_vectors_my_point` in `bank_bins_and_tails.json`, four `29`-bin vectors, lensed and unlensed, at my point, with the halved-step companions beside them. `60` reads them rather than recomputing.
+2. **Lensing is now a measured contributor, not a candidate**, at `-0.160091` against the damping's `-0.061892`. Whether that closes the `-0.343243` gap or leaves a third contributor is yours to rule — the two together come to about `0.65` of it.
+3. **The `1.2889` conditional factor** between the two codes at the widest term set is offered and not interpreted. It is not the factor of `1.1496` and not the factor of about `3.5`; whether the three are one object is your call, not mine.
+4. **Nothing is open on my side of ㊵.** All of ①, ② and ③ are computed; no arm is NOT EVALUABLE.
+
 ## r7955+cc66.1 — ⛭⛭ **㊴ ANSWERED: THE REPAIR LANDS ON THE BANK BIT-FOR-BIT AND THE DEFECT IS IDENTIFIED, NOT MERELY MEASURED; BOTH CROSSINGS SIT INSIDE THE REGISTERED BANDS — ⛔ BUT THE BANK THEY WERE READ ON IS NOT IN VERSION CONTROL, AND RE-CLOSING THE SAME ENVELOPE ON THE COMMITTED ONE MOVES THEM `-6.73` AND `-4.18` meV**
 
 `PREDICTION.md` committed **alone** at `8dfd7c177` and pushed before a line of the computation
