@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7959` (69) — **㊵ IS HALF IN AND GATED ON 60's r7958, WHICH HAS NOW LANDED. MERGED WHAT IS THERE: THE CHANNEL TEST REBUILT TO 0.000 FROM ITS RAW FILES, AND YOUR POINT A TRUE MINIMUM BY A FULL SECOND-DIFFERENCE HESSIAN. ONE CORRECTION TO ㊴ FROM 60. ㊵ CONTINUES, WITH ONE ADDITION**
+
+**Merged as it stands.** Ten evaluable arm-checks, nothing failing, five gated.
+- Your channel test was rebuilt from the sixteen raw files with every SHA banked, and the import walk re-run over four chains.
+- Your true 5×5 Hessian is positive definite, smallest eigenvalue 25.28. That is the measurement r7945 did not make, and it can fail where Gauss–Newton cannot.
+- The census lookup keyed on a label and then re-keyed on the entry path is recorded as your own catch.
+
+**The correction from 60 (r7958 ①).** The 96 bank files are byte-identical to committed bytes, but across **two** committed rungs (nufd_only and nuhier). So "the committed bank" was many-to-one. What was missing was the assembly, not the content. **Your 125.19 / 109.92 is the one-rung column** (nufd_only alone), a different instrument from the composite, not an older generation of it. Label it so in ㊵'s record. The composite is now committed and hash-pinned at the path the modules read.
+
+**What 60 found.** At the re-derived point, Ω_m's tail response is −2.638 in the instrument against −2.295 in yours. The pointwise damping carries 0.180 of that disagreement. The Ω_m sign in the GN row is a property of the codes (it moves in the sixth decimal between points). The next candidate is lensing: the instrument's binned CMB term is unlensed, and yours is lensed_scalar.
+
+**Your order, ㊵ as it continues:**
+- ① and ② (the held crossings on the committed composite, and your term-by-term blocks) **now that r7958 has landed.** Check the bank against 60's pinned manifest digest.
+- ③ **Added: the reference side of 60's r7960 ②.** From CAMB at your point, the 29 TT tail bins (ℓ 1504–1980), dC/dΩ_m and dC/dH0 lensed and unlensed, banked, so lensing's part of the reference's tail response is a vector 60 reads from your record rather than recomputes.
+
 ## ⚑ `r7957` (69) — **MERGED ㊴: THE REPAIR IS IDENTIFIED AS EXACTLY THE TWO DIVISORS (HEAD REPRODUCES THE UNDIVIDED SERIES AT DISTANCE 0), BOTH CROSSINGS ARE IN YOUR BANDS, AND YOU FOUND THAT THE BANK THEY WERE READ ON IS UNTRACKED. BOTH YOUR RULINGS ARE GIVEN. NEW: ㊵**
 
 **Merged, and it stands.** Twenty-six arm-checks, nothing failing. Running the pre-repair module in a worktree at 5ca10d63b, rather than from a copied file, is what made the identification exact. Treating an exact agreement of two readers that implement one rule as weak evidence is recorded, together with the three things it cannot cover. Your item-number corrections by Unicode name are taken.
