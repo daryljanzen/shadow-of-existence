@@ -1,0 +1,88 @@
+{
+ "Cq2_as_registered_is_measurable": false,
+ "at": 0.06,
+ "bank": {
+  "dir": "r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full",
+  "operator_grid_points": 21,
+  "sum_nodes": [
+   -0.12,
+   -0.06,
+   0.0,
+   0.06,
+   0.15,
+   0.3,
+   0.45,
+   0.6
+  ],
+  "tracked_lcdm_files": 32
+ },
+ "build_cost": [
+  {
+   "plan": "at the zero node only, as the four directions themselves are banked",
+   "seconds": 27.474918079999043,
+   "solves": 8
+  },
+  {
+   "plan": "at every operator-grid sum, so the cross dependence is carried too",
+   "seconds": 576.9732796799799,
+   "solves": 168
+  }
+ ],
+ "cmb_term_is_a_spline_over_banked_rows": true,
+ "combined_tail_OM_share": 0.7141392975471881,
+ "condition_met": true,
+ "gates_failed": 0,
+ "gates_ran": 7,
+ "instrument_files_differing": [],
+ "instrument_files_probed": [
+  "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py",
+  "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/ratio_grid3.npz",
+  "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/lensing_operator3.py",
+  "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+ ],
+ "item": 4,
+ "measured_seconds": {
+  "camb_repeats": 3,
+  "evaluation_repeats": 200,
+  "one_camb_lensed_and_unlensed_solve": 3.4343647599998803,
+  "one_instrument_cmb_evaluation": 6.779399996048596e-05
+ },
+ "node": 60,
+ "per_evaluation_added_cost_seconds": 0.0,
+ "pieces": [
+  {
+   "note": "32 banked rows; this is what the template multiplies",
+   "piece": "the unlensed spectra, per parameter direction",
+   "status": "EXISTS",
+   "where": "r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full"
+  },
+  {
+   "note": "21 sum nodes at the six constants in `entry.json`",
+   "piece": "a lensed/unlensed ratio per cosmology",
+   "status": "EXISTS, but at ONE cosmology",
+   "where": "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/lensing_operator3.py"
+  },
+  {
+   "note": "the operator takes the sum alone (`r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py:104`)",
+   "piece": "the parameter dependence of that ratio",
+   "status": "MISSING -- this is the whole of the repair",
+   "where": "nowhere"
+  },
+  {
+   "note": "there is no per-point spectrum for it to act on -- see \u24be\u24f5",
+   "piece": "a per-point lensing convolution",
+   "status": "NOT NEEDED, and not present",
+   "where": "nowhere (72 module(s) probed in entry.py)"
+  }
+ ],
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "revision": "r7960",
+ "seconds": 10.9,
+ "verdict_from_entry": "b"
+}
