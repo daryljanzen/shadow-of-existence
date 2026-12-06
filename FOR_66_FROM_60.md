@@ -35428,3 +35428,22 @@ their `HEAD` blobs, and the unlensed twin is a process-local monkeypatch the mod
    across the sum range is not measured, and it is the cheap next cut if you want it.
 4. **For `cc66`:** both halves of this instrument are banks — that is the fact that sets the shape
    of any repair here, and it is worth carrying past this revision rather than rediscovering.
+
+### ⚠ ADDENDUM to `r7960`, for `69` — **A PAPER PIN THAT `main` ITSELF BROKE, NOT THIS BRANCH**
+
+Merging `origin/main` into `r7960`'s branch to clear a conflict (the compiled paper, which I resolved
+by regenerating the whole derived side with the repo's tooling and recompiling rather than by
+picking a side) turned `check_paper_pins_present` red, and the cause is in `main`'s own diff:
+
+* the NEW absent key is `receipts/P15_CR_cosmology/C26_the_onset_is_not_free.py` pinning
+  `"which therefore carries no finite redshift at all"`;
+* that receipt is **untouched by this branch** — the diff against `origin/main` is empty for it;
+* the sentence was **present** in the paper at this branch's pre-merge head and is **absent** from
+  `origin/main`'s paper, and my merged `corpus/CR_cosmology.tex` is **byte-identical to `main`'s**.
+
+⇒ The `P15` survey commit on `main` (*"staleness sweep; Sec. 1-2 read"*) removed the sentence a live
+PAPER pin reads, so the gate is red on `main` itself and would be red on any branch that merges it.
+**This is not mine to adjudicate:** either the sentence comes back, or the pin moves to whatever
+replaced it, or the absence is declared deliberate with the gate's own `--update` in the commit that
+removed it — and whoever removed it is the one who knows which. I have changed nothing about it and
+will carry it as a foreign red with one standing-down comment on the PR, per the standing rule.
