@@ -1,0 +1,261 @@
+{
+ "Bq2_as_registered_held_when_measured": false,
+ "Bq2_as_registered_holds_now": true,
+ "against_committed_bank": {
+  "CMB": {
+   "differing": 0,
+   "files": 64,
+   "matched": 64
+  },
+  "lensing": {
+   "differing": 0,
+   "files": 32,
+   "matched": 32
+  }
+ },
+ "bank_digest": "b871809ed80e558303929d1f9dcecb891d87a7bc96d11cc890f4427bd6f77daa",
+ "bank_dirs_reproducing_cc66_counts": [
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_only"
+ ],
+ "differing": {
+  "pol_full": [],
+  "pp_full": []
+ },
+ "differing_against_each_bank_alone": {
+  "computations/beyond_the_wall/bank": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_nufd_only_rel": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1": {
+   "CMB": 64,
+   "lensing": 14
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff": {
+   "CMB": 64,
+   "lensing": 21
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044": {
+   "CMB": 64,
+   "lensing": 21
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_only": {
+   "CMB": 64,
+   "lensing": 10
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier": {
+   "CMB": 64,
+   "lensing": 22
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_off030": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_ics_eta4000_bvel1": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1": {
+   "CMB": 64,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_dneff": {
+   "CMB": 42,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_dneff044": {
+   "CMB": 42,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_off": {
+   "CMB": 62,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_only": {
+   "CMB": 20,
+   "lensing": 32
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nuhier": {
+   "CMB": 44,
+   "lensing": 32
+  }
+ },
+ "differing_all_positive_sum": {
+  "pol_full": false,
+  "pp_full": false
+ },
+ "gates_failed": 0,
+ "gates_ran": 5,
+ "item": 1,
+ "leg": "computations/beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs",
+ "manifest": {
+  "pol_full/cr_H0m.npz": "d2288319bdd6123f5db102ba7082c5c72e857a9f3d3f9754d4682c8c10f9b51d",
+  "pol_full/cr_H0m_tt.npz": "4abd40823f6c81b8f6242d28f3ab2a6a086ba3f6a9175b8f6faaee698cf3b584",
+  "pol_full/cr_H0p.npz": "1f17b23e1a79f94ab17f551726f470e714063cb9726a02201f7419e3d2d76e96",
+  "pol_full/cr_H0p_tt.npz": "810d64620264a538a53f37f288c9eda4bf124d390f9a1a9f29f6a8668d55e230",
+  "pol_full/cr_NSm.npz": "fe2b42ca44cbded2aea319cf515fafbe2bfc686c7febb975902693043a14120e",
+  "pol_full/cr_NSm_tt.npz": "7bd3fe55959bfc859f2c81e365ce0406c3801016d2f2eeb15778447ee77171f1",
+  "pol_full/cr_NSp.npz": "2643dfc498a844c62a0487878b117461f4b81b82e7dfc9445df9eca8a6eb207c",
+  "pol_full/cr_NSp_tt.npz": "68b54cf18da8e7f1d579e360ebebfc60310f65c4e84d323216b744f447f0ed39",
+  "pol_full/cr_OMm.npz": "f4fe84e8112c039ca38f418cf2b1525269baea63be96742052a8b9af4a758dbf",
+  "pol_full/cr_OMm_tt.npz": "c819be8596e17deb7e3009308cca4352f5508da47f36fb09958d039750b08ac6",
+  "pol_full/cr_OMp.npz": "44fdb2a6fbb33d8c31c740326aaf2cdff81f01dcc12e5c3818a8481bd1fca579",
+  "pol_full/cr_OMp_tt.npz": "637fc8bdbde25738269fc8fa3289467ad6e5c61ec4befa9a5313f858108fb76a",
+  "pol_full/cr_S000.npz": "c6062f100f7059e93e9f0d9a8ae0b0c170171cfc88daa383fe90108b6690da77",
+  "pol_full/cr_S000_tt.npz": "647322b9f9b5bc498b674720db3a1913f54645f53dabab71d6e7f9ef61ee3a26",
+  "pol_full/cr_S006.npz": "9854e99bb8f52a4efb6857d30799f4f04b112062fed481f64eb5d047cdbad353",
+  "pol_full/cr_S006_tt.npz": "c3a1b021d60dd80892a09f6ecd76eb70d2317a0507357516db5542d7b8679d67",
+  "pol_full/cr_S015.npz": "f9a07dff5c90714fcf13615b308f24dbadd56d78230ec0b36453bf9555b6f756",
+  "pol_full/cr_S015_tt.npz": "4131417422a7028e4b2ee1c3b27e684ade7d6946860996432d0a52de254df652",
+  "pol_full/cr_S030.npz": "295802da44eae2a0fa7409b3ad1039db9b0068f0a4831192dc6677d6a60357f2",
+  "pol_full/cr_S030_tt.npz": "49c013eef48c0b510dd5fc7a97f152c4827892613a624e0b630935b44e515290",
+  "pol_full/cr_S045.npz": "86898d9ba021c8872b45b22ae54cd22645a6965c1f82e9ee9a0cdd3f493f6b3a",
+  "pol_full/cr_S045_tt.npz": "ee9e692e0cc7c4e5da338f667fe66429425c91457915cb8131aa5b829cf59d7e",
+  "pol_full/cr_S060.npz": "43a44c807ac372ae33aa93e30ce22341efd0291fa436a5b8839085ae725aaa17",
+  "pol_full/cr_S060_tt.npz": "3cecd1b1919510dbcb94abc3971f8d62e49ef1432d1703ae022c533b71af7ed7",
+  "pol_full/cr_Sm06.npz": "70b0f8ad9db134fd4facc05c243f26a69df3475a93296a196c18332489463576",
+  "pol_full/cr_Sm06_tt.npz": "1f96d669613b410312ffdf14bae505891e4ba18b4e49332f63dea52948d01091",
+  "pol_full/cr_Sm12.npz": "a419a2fef25d5c588886820670453e87d0c686459795fcfd6ec716965af4bc38",
+  "pol_full/cr_Sm12_tt.npz": "742115ddeaafb3128ea88ae2f79360d0ab0e8b48213a5267884f6e90ffb267c7",
+  "pol_full/cr_WBm.npz": "6ae95a210cb808708d27961f7b8fbb32eb8b530fe6c14a0d8863ace312015172",
+  "pol_full/cr_WBm_tt.npz": "9e9e4a855d0354c7d59123f75e81a238f36242c68573e6aea35bca424c20394c",
+  "pol_full/cr_WBp.npz": "06c632ddd5663de7202f5c0778f441dce3cd181ddb751aced46c63963692fae6",
+  "pol_full/cr_WBp_tt.npz": "72286d886c7b75c46a7a43462de92a469302d9fda8ef347eeeaa7052307004fd",
+  "pol_full/lcdm_H0m.npz": "f3100d47d7e93f6d9f8fd60a5e2b59b6200df4cdef7c0ad4dad3a099d5d261fb",
+  "pol_full/lcdm_H0m_tt.npz": "3995758bfe0bffbc34855d46618951cddd586edc3bdd6810e8d73d0289f3bcc0",
+  "pol_full/lcdm_H0p.npz": "d3f0d96919e9313301db751efc5a3c8ed7fcde448543d36832d6e4ca6137c8ba",
+  "pol_full/lcdm_H0p_tt.npz": "7682e2e5768133a40b65c5d60a0465f4401b371fe55dbdd530b6f4683a338d40",
+  "pol_full/lcdm_NSm.npz": "82b912e453b0ef5c20d1c9c791a0bf4de3599d9048886b8a8094e111ed0d81c9",
+  "pol_full/lcdm_NSm_tt.npz": "375ab97866d913f7d51457ccbd7d88880ad34f9fef9c4ce3c2456e931f6a79ef",
+  "pol_full/lcdm_NSp.npz": "97179d6b6cd594eca5f6e039ba30020ef55d571352035dea141f8caa14ccb527",
+  "pol_full/lcdm_NSp_tt.npz": "5c7a7b7880f7d72221902efd36ad061f162a91d8a9f72897a0662c9840ff27c6",
+  "pol_full/lcdm_OMm.npz": "b6dbcba5fc864d9e8dead7a4534e1da8f8acbc54ca0239c67b3a2bc55304c83a",
+  "pol_full/lcdm_OMm_tt.npz": "0818ba5eab79f1a9273659271f357a33c3cec74698ae90b5603ac0dc36224386",
+  "pol_full/lcdm_OMp.npz": "1710530ed45a6737008343278ad54fb2ebe6ec1fb065fbfa4bdd0ff57a3d87e9",
+  "pol_full/lcdm_OMp_tt.npz": "c73dee80b182f58466fca379f5f144d38c693f44c0c0fe0a33f36446c697ebf0",
+  "pol_full/lcdm_S000.npz": "7bdd86e8e90a6a3e2ff12167d7f6788a7cc612f0a070f7c5ffeeced74ee2b6d2",
+  "pol_full/lcdm_S000_tt.npz": "f20068b7400f0de7ba9cc0e9b2f994d78ad0a2f6fd64f011b3660a657c2c8ced",
+  "pol_full/lcdm_S006.npz": "6664ea95ff79d285df6d0ae87b9df065e7d9a92e1b3201615cd816ef17c650c5",
+  "pol_full/lcdm_S006_tt.npz": "c1dbd72f570b5fa26a1b5002b0b424403118c6446b8ed30dd48154ba7a78215d",
+  "pol_full/lcdm_S015.npz": "63e07c80b8677a8b752413e05f3c0a1618244b512c6e04baee5c953b3ed3cf29",
+  "pol_full/lcdm_S015_tt.npz": "44553105b7d5963a247c73dd8f0d5cfb9cc2bce387fcfdd27f4f03ab3bd915ae",
+  "pol_full/lcdm_S030.npz": "29dfec4091d09e676e75ae8e405ef7a203d83e5a78c2fe7534ff5c6ca0fce623",
+  "pol_full/lcdm_S030_tt.npz": "4706aa6a6e5556f61b23cf0f0d207741916c179cb18abf6345bbd403903f28c7",
+  "pol_full/lcdm_S045.npz": "69a7fdd34a8ee7dc13a4a0c77549e1ad57c6ae39c11964d54ea6709b67c7f6a5",
+  "pol_full/lcdm_S045_tt.npz": "b7f87c13bf0efbc1344058ca26b11e046e2ed377696342851b6c02caf8388169",
+  "pol_full/lcdm_S060.npz": "5190343387f60195dcf3e864ec64705fbdf38ec48c1c4759a1906f5fedc7bb54",
+  "pol_full/lcdm_S060_tt.npz": "becc49633265ab7adf968d722dc9673eadd1e6cf4f184d20eb0940dbcb16509f",
+  "pol_full/lcdm_Sm06.npz": "4eba60c40397b2c7f7c92af378de0480f57ba2755060d720460231240e580c73",
+  "pol_full/lcdm_Sm06_tt.npz": "d2ffa65f2515e117b0c8facc007e9f20fd141f7b629ee787eaac2d78a30da5d8",
+  "pol_full/lcdm_Sm12.npz": "ed1fcef447ecad0b04bcc9fb09a167f3090a87203963ba013a80f41d8c7e1181",
+  "pol_full/lcdm_Sm12_tt.npz": "577dbafd06466dc5422b745c18aa8041c27109517fe4d848ed1628688a67812f",
+  "pol_full/lcdm_WBm.npz": "a0f9cbbeab9a95fbb3e8faad8d5e76172c00a6a213b2f552070735cd4c231cec",
+  "pol_full/lcdm_WBm_tt.npz": "aee5f0ea494639402d5b7d25775b67ac697cea20291289324dee06140cc44a96",
+  "pol_full/lcdm_WBp.npz": "dc2bd435eaa0a6e923c20a6ddab4f4c6608c85585c0821b04edeca6add1037f4",
+  "pol_full/lcdm_WBp_tt.npz": "c9d5f86430d5c293e13e202b8360f69adc2a8c46ab583ebc308703aae48f8434",
+  "pp_full/cr_H0m.json": "5ac8141b51c42db59d6c51551c3bbd5d78daf74f50ab898995e24e969b720a48",
+  "pp_full/cr_H0p.json": "e05da9a18f9dc6d352264dd5757838155b54050d52ecc41a2bcf39a658ccd064",
+  "pp_full/cr_NSm.json": "9fdf3887463e2a510564f1ca7b80a4d1d81e397e8d0527ce8b7654aad7f7eb10",
+  "pp_full/cr_NSp.json": "e0857f7dd93cc0d743c5010d7ede1665068e62f5933140df475454e45b6cebbd",
+  "pp_full/cr_OMm.json": "26f8120e5ccf1301bee10560b0e1db420a4c8343c1769d18ce952ffc0c888ae7",
+  "pp_full/cr_OMp.json": "0c103cb0f316c9b3f11d219647f814c15578c445022f4e55147696b4452e0a55",
+  "pp_full/cr_S000.json": "81d65a853b8739f669b0da246af7b6b83c213c3acd611a2463c4d774fdf759cf",
+  "pp_full/cr_S006.json": "41e9d723e8823c38199f2a37afe10f4eaec85358f84ba468064c84d1307e110a",
+  "pp_full/cr_S015.json": "3efb6f8e6b77484cfd4c8c30ce5cc3549db2488c31cf4a2d1e8e375087838f11",
+  "pp_full/cr_S030.json": "da0a33b38a8af8eb88898c0326a0fefe013ead3dfdf34f1b34a62c0aa915f22c",
+  "pp_full/cr_S045.json": "75f56fdfb02c14d1a50eb4d18263ba17a8840dbe090a760cb8ed7b797eb5c35f",
+  "pp_full/cr_S060.json": "f36575ad8ec9a0494ae620e82536542ae2166b968cb82f246956b6dc1a126553",
+  "pp_full/cr_Sm06.json": "549c425daf5d68fed3b11f89f47c1833529ffec368882bfc41eabf3f5911f9e7",
+  "pp_full/cr_Sm12.json": "458e0aa1b575a1b93f2a7b5cf7738c454d1070d720fce539fb4c7bcace351e8c",
+  "pp_full/cr_WBm.json": "e828b0d555137f8e6245c28fb673226ceab8cfee0314a95c192e8d2be3554e3e",
+  "pp_full/cr_WBp.json": "513398fac3c3dfa39a849deadd46bec68a67ff885a467f8d64c2b699d6f2e0b1",
+  "pp_full/lcdm_H0m.json": "266104ee60a85805369a294dbc10b99a212d1fc7863930bd802cacbe7ff5ba45",
+  "pp_full/lcdm_H0p.json": "bdc3277edf64dc38c20b0f91bb40193b6d8c9634dc0310e0dbfade1f89d26234",
+  "pp_full/lcdm_NSm.json": "86a6574c9a475cd2205348d93962b9686640bfe0475af9fd62795234976c1a7d",
+  "pp_full/lcdm_NSp.json": "87a64abf4bfd2927d8c6632dee80ac6364fd3964c77a67d842205dd81e226189",
+  "pp_full/lcdm_OMm.json": "dd144870c70acd486d42b5d7eb4246ff5ff7fb54858c0945d8c7630d7dd1374b",
+  "pp_full/lcdm_OMp.json": "b0a6198545165c7ffee066bae5821770013a5541178c87fc374e10b78e09ff93",
+  "pp_full/lcdm_S000.json": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+  "pp_full/lcdm_S006.json": "df43922bc8cc186fdb5e08f9f06bd813a015e2722332310f3040ff6c63d5f0de",
+  "pp_full/lcdm_S015.json": "ceb321b6100c0366206a8442d24615d04f70ea124ab418a63032c7da7764db99",
+  "pp_full/lcdm_S030.json": "f1ea3e8cd80b6a5f08d192d977fa404d22cb192238badcf2cfb472a4919873b8",
+  "pp_full/lcdm_S045.json": "1f10d65f413da1459496557b779f44f3c022210470726ef319bc10c9ae7f0683",
+  "pp_full/lcdm_S060.json": "9055b89704aa1c9afabbe8b39ae2f99d1db778fa9c2bd65c19a7dce4aaeb4d09",
+  "pp_full/lcdm_Sm06.json": "78c1cb1a8c256b72e0087f164e2d520f044ed26a6e809aacdf6115ecbb513f69",
+  "pp_full/lcdm_Sm12.json": "0db1c119b629b16ecdea639fc3bd07c713cb9dd545887e875bebbc218e5844ba",
+  "pp_full/lcdm_WBm.json": "14487b28e454ca7dfbc1dc1e75136572b2630374e2880b15429b07bd06a54336",
+  "pp_full/lcdm_WBp.json": "d0851c4d041267a25e84562118fbf27e449869e71748b8529f01f516d6926eee"
+ },
+ "matches_by_bank_dir": {
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1": {
+   "lensing": 18
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff": {
+   "lensing": 11
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044": {
+   "lensing": 11
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_only": {
+   "lensing": 22
+  },
+  "computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier": {
+   "lensing": 10
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_dneff": {
+   "CMB": 22
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_dneff044": {
+   "CMB": 22
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_off": {
+   "CMB": 2
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nufd_only": {
+   "CMB": 44
+  },
+  "computations/beyond_the_wall/bank/pol_grid_bvel1_nuhier": {
+   "CMB": 20
+  }
+ },
+ "n_files": 96,
+ "node": 60,
+ "of_those_still_in_HEAD": 0,
+ "perturbed_digest": "39f4a2fd94f55bf08934001815fed931d360b0f17e120d8487854fa9e4801137",
+ "readers_of_those_paths": [],
+ "removed_from_index": [
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/A1/lcdm_S000.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/A1/lcdm_S030.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/A1/lcdm_S060.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/C/lcdm_S000.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/C/lcdm_S030.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/C/lcdm_S060.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/E/lcdm_S000.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/E/lcdm_S030.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/E/lcdm_S060.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/W/lcdm_S000.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/W/lcdm_S030.npz",
+  "computations/beyond_the_wall/r7878_60_the_three_changes_decomposed_and_the_exact_adiabatic_sound_speed/_legs/W/lcdm_S060.npz"
+ ],
+ "revision": "r7958",
+ "seconds": 2.4,
+ "symlinks_in_leg": 0,
+ "total_bytes": 684698,
+ "tracked_symlinks_now": 0,
+ "tracked_under_any_leg": 96,
+ "tracked_under_any_leg_before_repair": 108,
+ "tracked_under_other_legs": [],
+ "tracked_under_this_leg": 96
+}

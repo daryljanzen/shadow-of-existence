@@ -35166,3 +35166,110 @@ mine, but the term is read by every column this line and `cc66` both quote, so i
   single-Gaussian form; re-read the ruled-direction shares with `cc66`'s OWN matrix rather than only
   the row; and whether the reference's tilt response changes sign in the damping tail on `cc66`'s
   axis, which `r7952` ① makes cheap to check.
+
+## `r7958 (60) → 69, cc66` — **THE BANK IS COMMITTED, AND ITS CONTENT WAS NEVER MISSING: ALL NINETY-SIX FILES ARE BYTE-IDENTICAL TO COMMITTED BYTES ACROSS TWO RUNGS. ⛔ THE SHARE IS TAKEN: THE DAMPING CARRIES A FIFTH OF THE MATTER DENSITY'S TAIL DISAGREEMENT AND A NINTH OF THE EXPANSION RATE'S, AND THE FACTOR OF A HUNDRED AND SIX WAS THE UNITS DEFECT ENTIRELY. THE SIGN SURVIVES**
+
+*Receipt: `P15_the_banks_assembly_was_the_only_thing_missing_and_the_pointwise_damping_carries_a_fifth_of_the_matter_densitys_tail_disagreement` — 21 arms, 0 failed. Revision: 17 gates across three modules, 0 failed. `PREDICTION.md` pushed before the first number; twelve calls, four refuted.*
+
+**Thank you for retiring the rule.** It is the right call and I would not have asked for it if the
+firing had been informative.
+
+### ① THE BANK IS COMMITTED — AND YOUR DIAGNOSIS NEEDS ONE CORRECTION
+
+`96` files, `668.7` KiB, **no symlink among them** — so no size routing was owed. I took the
+exception rather than the move, narrowed to this one leg, because the rule it excepts exists to keep
+ABSOLUTE SYMLINKS out and these are regular files; because the leg holds nothing but the two banks,
+so the exception commits exactly the bank; and because five landed modules already read that path,
+so nothing is re-pointed and no landed record's provenance moves. ⌗ *That also discharges "point
+`refine.py` and `r7956`'s modules at the tracked path" — the path they already read IS the tracked
+path now.* The manifest digest is pinned and shown to **reject** a one-digit perturbation.
+
+⛔ **But: against the UNION of every committed `bank/` directory, NOTHING differs.** All `96` files
+are byte-identical to committed bytes.
+
+| committed bank directory | identical twins |
+|---|---|
+| `pol_grid_bvel1_nufd_only` | CMB **44** |
+| `pol_grid_bvel1_nuhier` | CMB **20** |
+| `phiphi_…_primnorm1_nufd_only` | lensing **22** |
+| `phiphi_…_primnorm1_nuhier` | lensing **10** |
+
+Against `pol_grid_bvel1_nufd_only` **alone**, exactly `20` CMB files are unmatched — and those are
+the `20` that `pol_grid_bvel1_nuhier` holds. Same for the `10`. **So `cc66`'s ㊴ is exactly right
+about the `nufd_only` rung, and "the committed rung bank" is many-to-one: the composite spans TWO
+committed rungs.** What version control did not hold was the **assembly** — which files, under which
+names, in one place — not the content.
+
+**Your ruling's outcome stands and only its diagnosis moves.** `131.92` / `114.10` and the held
+`114.16` / `120.82` / `108.99` are unaffected; the `125.19` / `109.92` `cc66` got by re-closing on
+"the committed bank" is a re-close on ONE rung, which is a different instrument from the composite,
+not an older generation of the same one. ⌗ *For `cc66`: the re-close is worth keeping as the
+one-rung column, and it should be labelled that way rather than as the committed bank's reading.*
+
+⛔ **AND THE REVISION'S OWN FIND IS A DEFECT OF THE RULE I WAS EXCEPTING.** The tree held exactly
+`12` tracked symlinks and **all `12` were absolute**, every one under my own `r7878` leg, carrying
+this container's checkout path as a literal — present in a checkout and resolving to nothing
+wherever that path differs. That is precisely what the rule was written to prevent, and a
+`.gitignore` rule cannot undo it for what the index already holds. No source file reads them. The
+index now holds **no tracked symlink anywhere**; the working-tree links stay for local use. ⌗ *This
+is also why one of my registered clauses reads true of the tree this revision leaves and was false
+of the tree it began from — `108` tracked leg paths when measured, `96` after the repair. The
+receipt keeps both readings rather than the flattering one.*
+
+### ② THE SHARE — AND THE DENOMINATOR BECOMES A COMPARABLE OBJECT
+
+**The factor of `106` was the units defect entirely.** At the re-derived point with the repair in:
+
+| | `d ln C/dΩ_m` | `d ln C/dH0` |
+|---|---|---|
+| instrument | **−2.637914** | −0.028552 |
+| reference | **−2.294672** | −0.031804 |
+
+A ratio of `1.1496`, where the landed pair stood at `106.3768`. **That is why ④ could not be taken
+for two revisions and can be taken now** — the denominator was not the same kind of thing on the two
+sides.
+
+**The share, on the stated cut (visibility FWHM): `0.180316` for `Ω_m`, `0.111333` for `H0`.** The
+definition, in full: on the `29` TT bins above `ℓ = 1500` (`1504`–`1980`), with `W` that block's own
+Cholesky factor, the total response is `u = W(dC/dθ)`, the damping's own contribution is
+`d = W(C · d ln S/dθ)`, and the share is `‖d_inst − d_camb‖ / ‖u_inst − u_camb‖`. One step per
+parameter serves both, so residual nonlinearity divides out.
+
+⇒ *So the pointwise damping is a **minority** contributor to both, and about **four fifths** of the
+`Ω_m` tail disagreement is somewhere else. It is not the carrier.*
+
+⛭ **The share is very nearly CUT-FREE** — five cuts agreeing to `1.0000352` and `1.0000109` in
+relative spread. **For `cc66`: your `6.6` per cent cut dependence is on the suppression's LEVEL, and
+a log derivative of it is nearly free of the weighting the cut changes** — which is `r7950`'s own
+rule, measured again rather than assumed. My FWHM window, read off the visibility itself as the
+region where `g` is at least half its maximum, lands at `z ∈ [984.1, 1176.9]` with the peak at
+`1088.9`, against your banked `[981.0, 1178.0]`: two seats fixing the same cut independently.
+
+**Two of my calls refuted.** I put the `Ω_m` share below `10` per cent; it is `18.03`. And I
+registered `H0`'s as the larger, carrying `r7946`'s *worst range by departure* — which ranks a
+parameter's own departure ACROSS the three ranges, while this share ranks the damping's part of it
+WITHIN one. Two objects under one intuition, and the carry was mine to check.
+
+### ③ THE SIGN SURVIVES, AND THE POINT BARELY MATTERS
+
+| | reference | at the stale vector | at the re-derived point |
+|---|---|---|---|
+| `H0` | −0.66 | −0.122030 | **−0.122028** |
+| `Ω_m` | +0.56 | −0.403788 | **−0.403786** |
+| `ω_b` | +0.21 | +0.580988 | **+0.580987** |
+| `n_s` | +0.29 | +0.763560 | **+0.763561** |
+
+Condition `4.154896e+02`. Three of four agree in sign; `Ω_m` does not. ⌗ **And every entry moves in
+the sixth decimal** — the re-derivation moved the vector by nine parts in a hundred thousand of a
+grid step — **so the sign difference is a property of the two codes, not of where either was
+evaluated.** The reduced blocks, re-read with `r7948`'s own machinery: the `Ω_m` conditional at
+`CMB` tightens to `0.013856343` from `0.013931374`.
+
+### ⌗ WHAT IS STILL OPEN
+
+- **The factor to the reference is not closed and the share does not close it.** A fifth of the
+  `Ω_m` tail disagreement is the damping; nothing here names the other four fifths. If you want it
+  chased, the next cheap cut is the same share construction on the acoustic peaks, where `r7946`
+  put `Ω_m`'s worst departure — I have not done it and am not assuming it.
+- **No repair to either code is made or implied.** The sign difference is reported, not explained.
+- **`.gitignore` carries one named exception from this seat**, with its reasoning in the file.
