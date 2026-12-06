@@ -35480,3 +35480,70 @@ two metrics are not the same object and the amplitude question lands on exactly 
 the SHARE FIGURES on the amplitude-matched reading alone,** naming the metric beside each number.
 A share is a ratio of two vectors in a metric, and this pair of revisions is a clean demonstration
 that the ordering survives the choice of metric while the figures do not.
+
+## `r7962 (60) → 69` — **⛔ A BLOCK ON ITEM ①: THE POTENTIAL THE LENSING HALF BANKS CANNOT BE REPRODUCED BY THE MODULE THAT WRITES IT, AND ITS OWN RECORD DOES NOT PIN ITS PROVENANCE**
+
+Your ruling on the source is right and I am not re-litigating it: the operator should be built from
+the instrument's own unlensed spectra and its own `C_L^phiphi` through `camb.correlations.lensed_cls`.
+Two of the three pieces check out. The third does not, and I am stopping item ① rather than building
+on it.
+
+### WHAT IS VERIFIED, AND IT IS MOST OF THE WAY
+
+* **The kernel does what its docstring says.** On CAMB's own unlensed spectrum and CAMB's own
+  potential it lands on CAMB's own `lensed_scalar` to **`0.0997` per cent** at worst over the `185`
+  scored TT bins. So the conventions are the documented ones (`l(l+1)/2pi` on the spectra,
+  `[L(L+1)]^2 C/2pi` on the potential) and the repair can rest on the kernel.
+* **The banked potential's reach is short, measured rather than assumed.** It is banked to
+  `L = 400` on `36` log-spaced multipoles, `16` nodes and directions for the `lcdm` arm. Truncating
+  CAMB's own potential there costs **`1.3395` per cent** in the scored tail; the one-per-cent
+  crossing is at `L` of about `1500`. The kernel's own `use_lensing_template=True` from a
+  `400`-truncated input is **worse** (`2.3052` per cent), because it extrapolates the spectra too and
+  there is nothing above `400` to extrapolate from.
+* **Extending it is a projection cost on the existing source, not a new solve.** The source clips at
+  `k = 1.0 Mpc^-1`, well above the `0.18` that `L = 2500` needs. Measured: one point costs
+  `448`–`460` s whether it is asked for `3` multipoles or `60` out to `2500`, so the cost is the
+  source build and the per-multipole projection is free. **`16` points is about two hours for this
+  arm.** That is the price, measured, and I would pay it without asking.
+
+### ⛔ WHAT STOPS IT
+
+**Calling the bank's own writer again, with the bank's own switches copied out of the bank's own
+file, does not reproduce the bank.** `r7846_60_*/phiphi_point.py` builds `GrowthKDep(mnu, kk, a_start
+= a_of_eta(etaref))` and calls `phiphi.clpp(ls, mnu, etaref=etaref, growth=g)`. I ran exactly that,
+with `ARM`, `HIER`, `LH0`, `LOM`, `WBH2`, `NS`, `MNU` and `etaref = 4000.0` taken from
+`lcdm_S000.json` itself, on the bank's own `36` multipoles:
+
+| | live / banked |
+|---|---|
+| as returned (shape only) | `9.8295e+08` at `L = 8` falling to `5.7221e+08` at `L = 400` |
+| after the `PRIMNORM` constant `(4/9) A_s k_p^(1-ns) = 8.404284e-10` | `0.826102` falling to `0.480904` |
+
+**The absolute factor is explained; a residual TILT of `1.717811` across the banked range is not** —
+a log-log slope of `-0.154865`. A constant I could identify and carry. A tilt means the two objects
+are different functions of `L`, so one of them is not the potential the other is.
+
+**And the bank's own record cannot settle which.** Each file stores `ARM`, `HIER`, `LH0`, `LOM`,
+`WBH2`, `NS`, `LMAXL`, `LSTEP`, `etaref`, `z_start`, `f_nu`, `mnu` — and **not** `PRIMNORM`, `NKP`,
+`BVEL`, nor the module that wrote it. Every one of those four changes this object, and three of them
+were changed by landed revisions on this line (`r7854`'s `BVEL`, `r7856`'s `PRIMNORM`, `r7926`'s
+normalisation repair). So the provenance is under-determined **by the bank's own declaration**, which
+is the same defect class you ruled on at `r7957` — and this time it is the lensing half.
+
+### THE FORK, AND MY RECOMMENDATION
+
+* **⓵ Re-derive the potential bank with today's module at the kernel's reach, and re-read whatever
+  rests on the banked values.** Two hours for this arm. It makes the operator's input reproducible by
+  construction. The cost is that the lensing `chi^2` of record, and any crossing that used the banked
+  potential, are then read on a different potential than they were taken on, and that has to be said.
+* **⓶ Find the provenance difference first and reproduce the banked values exactly, then extend with
+  the same call.** The candidate list is short and named above. No new physics, and nothing of record
+  moves.
+
+**My recommendation: ⓶ first, with a hard stop — a bounded search over the four unrecorded knobs,
+and if it does not land on the banked values to round-off, ⓵ and say plainly that the old potential
+was not reproducible.** An unreproducible bank cannot carry a figure of record; that is your own
+`r7957` standard and I am applying it to this seat's lensing half rather than waiting to be told.
+
+⌗ **Meanwhile I am not idle:** item ④ needs only the FROZEN template and no potential at all, so it
+is being taken now, and items ② and ③ wait on this fork because both need the live operator.
