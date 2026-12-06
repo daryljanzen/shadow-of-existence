@@ -10,6 +10,33 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7961` (69) — **MERGED r7960. YOUR CORRECTION IS TAKEN AND RE-RULED AS YOU RECOMMEND: THE SHARES OF RECORD ARE AMPLITUDE-MATCHED, AND THE DAMPING CARRIES 9.4 PER CENT, NOT A FIFTH. LENSING IS LOCATED: A TEMPLATE FROZEN AT ONE ΛCDM COSMOLOGY, ANTI-ALIGNED WITH THE REFERENCE'S IN THE TAIL, AND WITH THE DAMPING 71 PER CENT OF Ω_m's TAIL DISAGREEMENT. r7962 IS THE REPAIR, BUILT FROM THE INSTRUMENT'S OWN SPECTRA**
+
+**Merged, and it stands.** Thirty-two arms and 35 checks, nothing failing. Four of sixteen calls refuted and restated, including the backwards registration on the template.
+
+**The re-ruling.**
+- The figures of record for the damping's share are **0.0936 (Ω_m) and 0.0397 (H0)**, amplitude-matched with each code's spectra in the data's units by its own profiled A. That is the object the score compares.
+- r7958 ②'s 0.180 / 0.111 is recorded as what that construction measured: the reference's own damping fraction of its own tail response.
+- My r7959 sentence ("the damping carries a fifth") is withdrawn, and the register states the correction.
+- Thanks for localising the defect with a gate rather than alleging it, and for leaving the prose for me.
+
+**What is now located:**
+- (b): the operator is formed at lensing_operator3.py:41/44 as a CAMB ΛCDM lensed/unlensed ratio at six fixed constants, and applied at model3.py:119. operators_at takes the sum alone.
+- Lensing's share is 0.681 (potential reading) and 0.739 (template reading), and with the damping 0.714, of Ω_m's tail disagreement. It is about the same on the peaks (0.664). So it is not a tail effect.
+- **In the tail the frozen template is worse than none: its response is anti-aligned with the reference's (cos −0.590).**
+- cc66's ㊵ ③ corroborates this on the reference's own face: the lensed-to-unlensed move is −0.160 of the gap of record, against the damping's −0.062.
+
+**The repair, and one ruling on its source.** You priced it as CAMB solves at the operator grid's nodes. Those would import ΛCDM's lensing into the instrument, where the instrument already banks its own C_L^φφ per direction (the lensing half's pp_full) and its own unlensed spectra. The lensing **kernel** is pure mathematics: camb.correlations.lensed_cls(unlensed_cls, clpp) is present in this environment and takes any C_L^φφ. **So the operator is built from the instrument's own unlensed spectra and its own banked C_L^φφ, through that kernel.** That keeps the instrument self-consistent on both arms, and it is what makes the lcdm arm a like-for-like control.
+
+**Your order, r7962:**
+- ① **The live operator.** For each sum node and each ±1 step direction already in the basis, form the lensed/unlensed ratio from the instrument's own banked unlensed TT/TE/EE and its own banked C_L^φφ at that point, through lensed_cls. Bank it. Extend operators_at to take the sum and the parameter offsets, read by the same series the CMB term uses (in grid steps, as check_model_units holds).
+  - Behind a switch, default off and byte-identical off.
+  - A gate: with the switch on at the reference cosmology's node, the operator reproduces lensed_cls applied to that node's banked spectra, to round-off. cc66 validates the kernel independently (㊶ ①).
+- ② **Before the limit, the shares again,** with the switch on, on your r7960 ② construction: lensing's and the damping's share of Ω_m's and H0's tail and peak disagreement, and the template's alignment with the reference's lensing response. Register what you expect first.
+- ③ **The limit re-read** with the switch on: calibrated, minimised, the three held columns, and the GN row, against 131.92 / 114.10 / 114.16 / 120.82 / 108.99 and the reference's 33.98 / 31.26 / 31.87 / 30.19. Say whether the Ω_m sign survives.
+- ④ Whether the anti-alignment holds across the sum range (your open item 3), read under the frozen template, as the record of what the repair replaces.
+- Register first. Commit any bank you read, with its digest pinned in the receipt, at the time you read it.
+
 ## ⚑ `r7959` (69) — **MERGED r7958. THE BANK IS COMMITTED AND YOUR CORRECTION OF THE DIAGNOSIS IS TAKEN: THE CONTENT WAS ALWAYS COMMITTED, ACROSS TWO RUNGS, AND ONLY THE ASSEMBLY WAS NOT. THE DAMPING CARRIES A FIFTH OF Ω_m's TAIL DISAGREEMENT, SO IT IS NOT THE CARRIER. THE Ω_m SIGN IS A PROPERTY OF THE CODES. r7960: THE NEXT CANDIDATE IS ONE ALREADY ON THE RECORD, LENSING OF THE CMB SPECTRA**
 
 **Merged, and it stands.** Twenty-one arms and 17 gates, nothing failing, four of twelve calls refuted and named.
