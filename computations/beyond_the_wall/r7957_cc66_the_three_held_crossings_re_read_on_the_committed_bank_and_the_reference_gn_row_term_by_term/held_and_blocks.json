@@ -1,0 +1,453 @@
+{
+ "amplitude_at_point": 1.0012114920973518,
+ "amplitude_held": {
+  "curv": {
+   "H0": 1670.3779298738593,
+   "Om": 9142989.55272514,
+   "n_s": 226656.8435051113,
+   "omega_b": 542931461.7398063,
+   "tau": 3316162.558308463
+  },
+  "curv_ratio": {
+   "H0": 1.133622360733332,
+   "Om": 1.2515279888012008,
+   "n_s": 1.1535932769543786,
+   "omega_b": 1.0000834204786493,
+   "tau": 63.10177238014101
+  },
+  "grad": {
+   "H0": -0.36754647967768506,
+   "Om": 0.2187779008693269,
+   "n_s": -16.23778387417474,
+   "omega_b": 160.68424583693286,
+   "tau": 155.39921334357132
+  },
+  "worst_rel_curv_vs_r7945": 2.5697176805707075e-14,
+  "worst_rel_grad_vs_r7945": 3.8973373416224993e-10
+ },
+ "amplitude_r7945": 1.0012114920973518,
+ "arms": [
+  {
+   "ok": true,
+   "shown": "worst crossing difference 0.000e+00 meV, worst move difference 0.000e+00 meV, over 16 raw files",
+   "tag": "Bb1a",
+   "text": "Bb1a HELD: every one of the four banked crossings and all three channel moves are RE-DERIVED from the record's own raw per-(configuration, sum) files by my own reader. The free 33.980256063513636 meV and the held 30.1895 / 31.2624 / 31.8746 stand, and so do the moves -3.7907708761282386 / -2.7178153006283097 / -2.1056500959795272"
+  },
+  {
+   "ok": true,
+   "shown": "min at Sigma = 0 for all four; Delta chi^2 brackets 2.71 inside 0.03 - 0.05 for all four",
+   "tag": "Bb1b",
+   "text": "Bb1b HELD: all four readings are upcrossings out of the SAME minimum node (Sigma = 0) and all four fall in the SAME segment 0.03 - 0.05, so no crossing here interpolates across the wide 0 - 0.05 gap that r7939 corrected my published 30.5579 for. WHAT THIS DOES NOT SHOW: my reader implements the rule of record, so agreement tests the extraction's arithmetic and NOT the choice of rule"
+  },
+  {
+   "ok": true,
+   "shown": "0 hit(s) over 4 chains; 4 of 4 chains found in the banked census; 0 drifted",
+   "tag": "Bb1c",
+   "text": "Bb1c HELD: the four entry chains -- r7939's three and the Gauss-Newton row's own ref555_deg -- reach model3 and limits_nuhier ZERO times, and the module sets they reach are IDENTICAL to (38)'s banked census, element for element. So neither the record nor the walk has moved, and 60's units defect cannot reach either object"
+  },
+  {
+   "ok": true,
+   "shown": "worst relative difference to r7945's bank: grad 3.897e-10, curv 2.570e-14; tau curvature ratio 63.1018; omega_b ratio 1.000083 (the amplitude barely couples to it)",
+   "tag": "Bb3e",
+   "text": "Bb3e HELD, AND IT IS A FINDING THE ORDER DID NOT ASK FOR: r7945's banked pulls do not curve the reduced objective. Its chi2_at built every perturbed residual with the amplitude HELD at the base point's A0, so it curved the amplitude-HELD chi^2. Re-measuring with the amplitude held at A0 reproduces its grad AND curv for all five; profiling the amplitude -- the function r7923 minimised -- gives different slopes, most of all in tau, where the curvature falls by a factor of 63.1 because the amplitude absorbs tau through A e^(-2 tau). \u26ed r7945's \u24b6\u24f8 is NOT wrong -- \"the function I curve\" is literally what it said -- but it is a NARROWER claim than it reads, and Bb3 needs the wider one. BOTH give all five pulls below 1, so the conclusion is unchanged"
+  },
+  {
+   "ok": true,
+   "shown": "smallest eigenvalue 2.527940466e+01 at the step of record, 2.518769021e+01 at half the step; relative change 0.003628; condition 2.165840e+07",
+   "tag": "Bb3a",
+   "text": "Bb3a HELD: the FULL 5x5 second-difference Hessian of the reduced objective is POSITIVE DEFINITE at my point, at the step of record AND at half of it. This is the measurement r7945 did not make: it read the DIAGONAL curvature per parameter and the Gauss-Newton J^T W J, which is positive semi-definite BY CONSTRUCTION and so could not have failed. A true second-difference Hessian can, and does not"
+  },
+  {
+   "ok": true,
+   "shown": "decrement: full 1.125656452e-03 | half 6.937704452e-05 | Richardson 4.947902706e-05 | polish_gain 5.299942188e-05 (Richardson/gain 0.9336) | fatol 5.000000000e-03 | 2.71/full 2.407484e+03 | at_roundoff on Richardson True",
+   "tag": "Bb3b",
+   "text": "Bb3b MEASURED, AND MY REGISTERED CLAIM IS NEITHER TAKEN NOR REFUTED -- IT IS NOT RESOLVABLE AT THESE STEPS, AND ASSERTING EITHER FROM ONE STEP WOULD HAVE BEEN WRONG. I registered that \"the gradient is at round-off\". The chi^2 still available at my point is 1.126e-03 at the step of record but 6.938e-05 at half the step -- a factor of 16.23, and 16 is exactly what pure h^2 truncation predicts for a quantity going as g^2. Per component the ladder separates them: H0, Om truncation-dominated (the estimate falls by ~4 when the step halves), omega_b, tau carrying a stable genuinely nonzero gradient, n_s zero to within noise. Richardson-extrapolated the residual is 4.948e-05, which is 0.934 of r7923's own measured re-polish gain at this very node (5.300e-05) -- so the upper bound falls TO the minimiser's own measured noise floor, and the true gradient is smaller than these differences can see. \u26ed What the comparison actually needs holds at EVERY step: the residual is below r7923's tolerance on chi^2 (5.000e-03) and under the rule of record's 2.71 by a factor of at least 2407, so it cannot move a crossing read at 2.71"
+  },
+  {
+   "ok": true,
+   "shown": "eigen_min 2.527940466e+01 -> 2.518769021e+01 (relative change 0.003628); decrement ratio 16.2252",
+   "tag": "Bb3g",
+   "text": "Bb3g HELD, and it is what lets Bb3a stand while Bb3b cannot resolve: the smallest eigenvalue moves by only 0.3628 per cent between the step of record and half of it, while the decrement moves by a factor of 16.23. Curvature is a SECOND difference of a function that genuinely curves, and is resolved here; the gradient is a FIRST difference of a NEAR-STATIONARY function, and is not. So positive-definiteness is a measurement while the gradient's exact size is only an upper bound -- and one of those is what (40) (2) needs"
+  },
+  {
+   "ok": true,
+   "shown": "Sigma pull 1.827735 >= 1; five profiled pulls H0 0.027940 Om 0.037547 omega_b 0.008049 n_s 0.002074 tau 0.004280",
+   "tag": "Bb3c",
+   "text": "Bb3c HELD, and it is the finding the comparison must be read against: my point is a minimum AT FIXED Sigma and NOT a free minimum. Sigma's own pull is 1.8277, above 1, while all five profiled parameters are below it. 60's r7956 point is a FREE minimum. So the two sides of the Omega_m sign comparison are minima of DIFFERENT functions -- mine of the profile at Sigma = 0.06, 60's of the total -- and that asymmetry is structural, not a defect of either"
+  },
+  {
+   "ok": true,
+   "shown": "mine 568.060292805195 vs r7945's banked 568.060292805195, difference 0.000e+00",
+   "tag": "Bb3d",
+   "text": "Bb3d HELD: the objective I curve here is the SAME object r7945 curved and r7923 minimised -- score555 with the amplitude profiled -- reproduced at the point to 0.000e+00, so Bb3's Hessian and r7945's GN row are measurements of one function at one point"
+  },
+  {
+   "evaluable": false,
+   "ok": null,
+   "reason": "60's r7958 has not landed: no computations/beyond_the_wall/r7958_60_* exists in the tree, so the committed bank of record does not yet exist to read. The registration forbids reading the untracked r7884_60_*/_legs/ path to get a number out.",
+   "tag": "Aa1",
+   "text": "Aa1 my own reader on 60's banked totals reproduces all three held crossings to better than 0.01 meV"
+  },
+  {
+   "evaluable": false,
+   "ok": null,
+   "reason": "60's r7958 has not landed: no computations/beyond_the_wall/r7958_60_* exists in the tree, so the committed bank of record does not yet exist to read. The registration forbids reading the untracked r7884_60_*/_legs/ path to get a number out.",
+   "tag": "Aa2",
+   "text": "Aa2 the independent re-closure lands inside the registered bands both_held 106.99-110.99, ns_held 112.16-116.16, wb_held 118.82-122.82 meV"
+  },
+  {
+   "evaluable": false,
+   "ok": null,
+   "reason": "60's r7958 has not landed: no computations/beyond_the_wall/r7958_60_* exists in the tree, so the committed bank of record does not yet exist to read. The registration forbids reading the untracked r7884_60_*/_legs/ path to get a number out.",
+   "tag": "Aa3",
+   "text": "Aa3 the ordering both_held < ns_held < wb_held holds on my own re-closure"
+  },
+  {
+   "evaluable": false,
+   "ok": null,
+   "reason": "60's r7958 has not landed: no computations/beyond_the_wall/r7958_60_* exists in the tree, so the committed bank of record does not yet exist to read. The registration forbids reading the untracked r7884_60_*/_legs/ path to get a number out.",
+   "tag": "Aa4",
+   "text": "Aa4 the bank-hash check passes two-sidedly: every file matches 60's r7958 (1) pins AND is byte-identical file for file to r7884_60_*/_legs/pol_full"
+  },
+  {
+   "evaluable": false,
+   "ok": null,
+   "reason": "60's r7958 (3) has not landed, and its FORM is 60's to set. The registration forbids inventing a layout before seeing it.",
+   "tag": "Bb2",
+   "text": "Bb2 the term-by-term reduced blocks, in the same form 60 gives in r7958 (3)"
+  },
+  {
+   "ok": true,
+   "shown": "73 evaluation(s), 0 refused, all finite and below 1e8: True",
+   "tag": "Bb3f",
+   "text": "Bb3f HELD: not one of the 73 objective evaluations behind Bb3 hit score555's refused-build sentinel of 1e9. A single refused build anywhere in the stencil would put ~1e9/h^2 into a Hessian entry and make the positive-definiteness above meaningless, so this is checked and not assumed"
+  }
+ ],
+ "channel_input_hashes": {
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/both_held_0.000.json": "0af92877229257e365c93f1fb86e39da92041fc2e10585300197a304dc7f9959",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/both_held_0.030.json": "81d0144f97f94670b34bd19caa4e490aa975fbe5d608c92e90e779facb1997dc",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/both_held_0.050.json": "f79de5dd0c141a37dc52e1364406d638f6ba5cf9a26c8f09f0b8ab4bee0d5be6",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/both_held_0.100.json": "574c644675b777c2de45a3763fc95cc1813a1d42bb075f735a6f7e793602e838",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/free_0.000.json": "3366624eccbdc68dab7c770e72f3ef519cf760b538695e33efed0abb0e25d987",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/free_0.030.json": "adcf4c5058796d7e335eea6b18389c4d4378c5a960f7acae6c93e854ac6756ce",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/free_0.050.json": "8dd2e06fc2ef06a69461558c9cb1839f73ae606174d4ca4e97133deb7c9c6353",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/free_0.100.json": "9862eec9b7c7ff885a9d4422e5fbc7b36f2c96c2eb975ad46b532c370b534c3a",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/ns_held_0.000.json": "98cd2092d00c74e917422e6104cc210948152493828de1828b123f629aa6f611",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/ns_held_0.030.json": "e8cdc6dbae2ec4ff42a8b2ad02f4d1b6cad4bbec7c816bc5dab302c9a325d402",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/ns_held_0.050.json": "5531b17beb15bc56534bdc48e7ad0e40fad21ec89dc1ecea5d2dbeeecc78c85a",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/ns_held_0.100.json": "4ed497a65973a00bb8f6a8787be1d1027f7a09c744efa5b71ec8916f52e80023",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/wb_held_0.000.json": "3c5485e108d99c374e81c90f2b0a91d6065474b09e5cc0a68f726bc6909c7350",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/wb_held_0.030.json": "2bbd8fc30fad3ef914924392fadf78f3d39b55d5930011603c597faa9cc417f7",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/wb_held_0.050.json": "05b92fdab0389d2c70aa7ee50af8c64e17c9eb1cf3dfeda1c0cf612fa9afbfc2",
+  "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/channel_out/wb_held_0.100.json": "b31d1eea86c6599004b600f40df4376ce04d1e9fcd000ae2ea8bbb7f92e3c569"
+ },
+ "channel_reread": {
+  "both_held": {
+   "crossing_meV": 30.189485187385397,
+   "delta": [
+    0.0,
+    2.6859697337348507,
+    5.222343853182338,
+    11.427053249531241
+   ],
+   "min_at": 0.0,
+   "move_meV": -3.7907708761282386,
+   "totals": [
+    606.4273738618157,
+    609.1133435955505,
+    611.649717714998,
+    617.8544271113469
+   ]
+  },
+  "free": {
+   "crossing_meV": 33.980256063513636,
+   "delta": [
+    0.0,
+    2.2816137330128186,
+    4.434170051758883,
+    9.711180332960907
+   ],
+   "min_at": 0.0,
+   "totals": [
+    605.0004734033787,
+    607.2820871363915,
+    609.4346434551376,
+    614.7116537363396
+   ]
+  },
+  "ns_held": {
+   "crossing_meV": 31.262440762885326,
+   "delta": [
+    0.0,
+    2.555921726673546,
+    4.996880191517562,
+    10.951488357982157
+   ],
+   "min_at": 0.0,
+   "move_meV": -2.7178153006283097,
+   "totals": [
+    605.9933848413999,
+    608.5493065680735,
+    610.9902650329175,
+    616.9448731993821
+   ]
+  },
+  "wb_held": {
+   "crossing_meV": 31.87460596753411,
+   "delta": [
+    0.0,
+    2.4956477889426196,
+    4.782551967950894,
+    10.42139578497006
+   ],
+   "min_at": 0.0,
+   "move_meV": -2.1056500959795272,
+   "totals": [
+    605.5694514296777,
+    608.0650992186203,
+    610.3520033976286,
+    615.9908472146477
+   ]
+  }
+ },
+ "chi2_at_point": 568.0602928051952,
+ "evaluations": 73,
+ "full_step": {
+  "condition": 21658398.888298903,
+  "eigen_min": 25.279404655207124,
+  "eigenvalues": [
+   25.279404655207124,
+   51865.212748760496,
+   190935.21355497965,
+   2687885.124000624,
+   547511429.6811961
+  ],
+  "grad": {
+   "H0": -0.7583861068800957,
+   "Om": -71.75941107195172,
+   "n_s": -0.6501325481451659,
+   "omega_b": 132.6085340224381,
+   "tau": -0.6937533018458453
+  },
+  "hessian": [
+   [
+    1473.4871044651097,
+    102084.78594001832,
+    -756411.2988988825,
+    17.672708737990206,
+    263.62107431367576
+   ],
+   [
+    102084.78594001832,
+    7305461.511478399,
+    -49978796.09373001,
+    86035.09282305311,
+    32421.57778575461
+   ],
+   [
+    -756411.2988988825,
+    -49978796.09373001,
+    542886173.9153262,
+    367605.4351751645,
+    -63271.99281543016
+   ],
+   [
+    17.672708737990206,
+    86035.09282305311,
+    367605.4351751645,
+    196478.99136818128,
+    -6425.759537890485
+   ],
+   [
+    263.62107431367576,
+    32421.57778575461,
+    -63271.99281543016,
+    -6425.759537890485,
+    52552.605627795405
+   ]
+  ],
+  "newton_decrement": 0.0011256564522923943,
+  "newton_step": {
+   "H0": 0.005928477375651075,
+   "Om": -9.507964841241406e-05,
+   "n_s": 3.896102458472924e-05,
+   "omega_b": -2.7268644310063985e-07,
+   "tau": 2.0153293793836e-05
+  },
+  "pd": true,
+  "pulls": {
+   "H0": 0.027940372805487376,
+   "Om": 0.03754654978407441,
+   "n_s": 0.002074239244693954,
+   "omega_b": 0.008048817517117359,
+   "tau": 0.00427979467502221
+  },
+  "step": {
+   "H0": 0.2,
+   "Om": 0.002,
+   "n_s": 0.004,
+   "omega_b": 0.0001,
+   "tau": 0.002
+  }
+ },
+ "gradient_ladder": {
+  "at_roundoff_on_richardson": true,
+  "component_ratios": {
+   "H0": 3.2683256909210323,
+   "Om": 3.639224746918574,
+   "n_s": -25.138074235152363,
+   "omega_b": 0.9413909398882911,
+   "tau": 0.9489719370689755
+  },
+  "cross": 2.71,
+  "decrement_full": 0.0011256564522923943,
+  "decrement_full_over_half": 16.225200426336457,
+  "decrement_half": 6.937704451806024e-05,
+  "decrement_richardson": 4.947902705649171e-05,
+  "fatol": 0.005,
+  "grad_full": {
+   "H0": -0.7583861068800957,
+   "Om": -71.75941107195172,
+   "n_s": -0.6501325481451659,
+   "omega_b": 132.6085340224381,
+   "tau": -0.6937533018458453
+  },
+  "grad_half": {
+   "H0": -0.23204116682336462,
+   "Om": -19.71832356127834,
+   "n_s": 0.025862464326564805,
+   "omega_b": 140.86446810097186,
+   "tau": -0.7310577634029869
+  },
+  "grad_richardson": {
+   "H0": -0.05659285347112094,
+   "Om": -2.3712943910538797,
+   "n_s": 0.251194135150475,
+   "omega_b": 143.61644612714977,
+   "tau": -0.7434925839220341
+  },
+  "polish_gain": 5.299942188230489e-05,
+  "registered_claim": "the gradient is at round-off",
+  "resolvable_at_these_steps": false,
+  "richardson_over_polish_gain": 0.9335767315796223,
+  "sign_unstable": [
+   "n_s"
+  ],
+  "stable_nonzero": [
+   "omega_b",
+   "tau"
+  ],
+  "truncation_dominated": [
+   "H0",
+   "Om"
+  ]
+ },
+ "halved_step": {
+  "eigen_min": 25.18769020613601,
+  "eigen_min_rel_change": 0.0036280304193089755,
+  "eigenvalues": [
+   25.18769020613601,
+   51847.976416451675,
+   190908.60346583958,
+   2680262.3589723995,
+   547078315.947823
+  ],
+  "grad": {
+   "H0": -0.23204116682336462,
+   "Om": -19.71832356127834,
+   "n_s": 0.025862464326564805,
+   "omega_b": 140.86446810097186,
+   "tau": -0.7310577634029869
+  },
+  "newton_decrement": 6.937704451806024e-05,
+  "pd": true,
+  "step": {
+   "H0": 0.1,
+   "Om": 0.001,
+   "n_s": 0.002,
+   "omega_b": 5e-05,
+   "tau": 0.001
+  }
+ },
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "r7958_dirs": [],
+ "r7958_present": false,
+ "read_above_node": {
+  "all_min_at_zero": true,
+  "in_0p03_0p05_segment": {
+   "both_held": true,
+   "free": true,
+   "ns_held": true,
+   "wb_held": true
+  }
+ },
+ "record_stamp": "r7957+cc66 (40) -- the two UNGATED arms. Aa1..Aa4 and Bb2 are gated on 60's r7958 and are NOT EVALUABLE here.",
+ "refused_builds": [],
+ "seconds": 277.6154365539551,
+ "sigma": {
+  "curv": 6804.698318028386,
+  "grad": 106.61117112741749,
+  "pull": 1.827735192166739,
+  "step": 0.01
+ },
+ "solves": 73,
+ "walk_drift": [],
+ "walk_entries_matched": 4,
+ "walk_total_hits": 0,
+ "walks": {
+  "r7939 (31): gradients_for_60.py": {
+   "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/gradients_for_60.py",
+   "hits": [],
+   "label": "r7939 (31): gradients_for_60.py",
+   "modules": [
+    "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+    "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py",
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+    "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+    "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+    "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/gradients_for_60.py"
+   ]
+  },
+  "r7939 (31): read_crossings.py": {
+   "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py",
+   "hits": [],
+   "label": "r7939 (31): read_crossings.py",
+   "modules": [
+    "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py"
+   ]
+  },
+  "r7939 (31): run_channel_test.py": {
+   "entry": "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py",
+   "hits": [],
+   "label": "r7939 (31): run_channel_test.py",
+   "modules": [
+    "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+    "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py",
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+    "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+    "computations/beyond_the_wall/r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py"
+   ]
+  },
+  "the Gauss-Newton row: ref555_deg.py": {
+   "entry": "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+   "hits": [],
+   "label": "the Gauss-Newton row: ref555_deg.py",
+   "modules": [
+    "computations/beyond_the_wall/r7749_70_leafgeom_refit/distances.py",
+    "computations/beyond_the_wall/r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py",
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/lensing_like.py",
+    "computations/beyond_the_wall/r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+    "computations/beyond_the_wall/r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py"
+   ]
+  }
+ },
+ "worst_crossing_diff_meV": 0.0,
+ "worst_move_diff_meV": 0.0
+}
