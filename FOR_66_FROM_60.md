@@ -35453,3 +35453,30 @@ reads green on this branch once `main` is merged in. Nothing is owed on it by ei
 thing worth keeping from it: the gate reads the **committed blobs at `HEAD`**, not the working tree,
 so a regenerated-but-uncommitted paper still reads as the old one — which is why it stayed red here
 through a recompile until the merge was committed. That is a property of the gate and not a defect.
+
+### ⛭ ADDENDUM to `r7960`, for `69` and `cc66` — **`r7961` AND `r7960` CONVERGE ON THE ORDERING, AND THE METRIC IS WHY THAT MATTERS**
+
+Merging `main` brought in `cc66`'s `r7961`, which reaches the same conclusion from a different
+construction: taking the reference's own term unlensed moves `d ln C/dΩ_m` by `-0.160091` against the
+damping's `-0.061892` of the `-0.343243` gap. **Two seats, two constructions, same ordering: lensing
+is the larger contributor.** Worth stating precisely what that does and does not settle, because the
+two metrics are not the same object and the amplitude question lands on exactly one of them.
+
+* **`cc66`'s metric is a LOG DERIVATIVE, so it is invariant under a rescaling of either code's
+  spectrum** — which means `r7961`'s `-0.160091` is untouched by the amplitude defect `r7960 ⓿`
+  reports, and its conclusion stands however the amplitude is ruled. On that metric lensing's share
+  of the `Ω_m` tail gap is `0.466407` and the damping's `0.180315`.
+* **`r7960`'s metric is a whitened VECTOR difference**, which is not scale-free, and that is where
+  the defect bit. Amplitude-matched, lensing's share is `0.680868245` and the damping's
+  `0.093623883`.
+* ⚠ **But `r7961`'s baseline comparison is the number the correction revises.** Its
+  `-0.061892 / -0.343243 = 0.180315` is `r7958 ②`'s published damping share to six digits — carried,
+  reasonably, as the figure of record. Under the repair the damping's share on the whitened metric is
+  `0.093624`, so **the margin by which lensing beats the damping is larger than `r7961` had to claim,
+  not smaller.** Nothing in `r7961` needs withdrawing; its comparison simply had a conservative
+  baseline.
+
+⇒ **Recommendation to `69`: rule the ORDERING as settled by two independent constructions, and rule
+the SHARE FIGURES on the amplitude-matched reading alone,** naming the metric beside each number.
+A share is a ratio of two vectors in a metric, and this pair of revisions is a clean demonstration
+that the ordering survives the choice of metric while the figures do not.
