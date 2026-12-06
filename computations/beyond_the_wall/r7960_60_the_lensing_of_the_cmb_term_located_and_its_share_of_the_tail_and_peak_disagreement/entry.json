@@ -1,0 +1,147 @@
+{
+ "_bin_through": {
+  "args": [
+   "ops",
+   "ls",
+   "tt",
+   "te",
+   "ee"
+  ],
+  "line": 119
+ },
+ "convolution_sites": [],
+ "data_vector_expr": "np.asarray(LIK.X_data, float)",
+ "data_vector_line": 51,
+ "failed": [],
+ "fiducial": {
+  "AS": 2.1e-09,
+  "H0": 67.4,
+  "NS": 0.965,
+  "OM": 0.315,
+  "OMBH2": 0.02237,
+  "TAU": 0.054
+ },
+ "files": {
+  "generator": "ACOUSTIC_two_arm.py",
+  "model3": "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py",
+  "operator": "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/lensing_operator3.py",
+  "reference": "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+  "score": "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+ },
+ "generator_identifier_count": 722,
+ "generator_lensing_identifiers": [],
+ "generator_polsave_lines": {
+  "report": 2484,
+  "write": 2480
+ },
+ "item": 1,
+ "lensing_half": {
+  "file": "r7852_60_the_lensing_potential_reconciled_with_camb_term_by_term/terms.py",
+  "has_limber_projection": true,
+  "has_source_D2_inst": true,
+  "project_line": 110
+ },
+ "modules_probed_for_a_convolution": 72,
+ "node": 60,
+ "operator_constant_lines": {
+  "H0_OMBH2_OM": 41,
+  "TAU_AS_NS": 44
+ },
+ "operator_constants": {
+  "AS": 2.1e-09,
+  "DIV": 93.14,
+  "H0": 67.4,
+  "LMAX": 3000,
+  "NS": 0.965,
+  "OM": 0.315,
+  "OMBH2": 0.02237,
+  "TAU": 0.054
+ },
+ "operator_departure_from_identity_at_zero": {
+  "EE": 0.21083891547272127,
+  "TE": 0.017164597130001544,
+  "TT": 0.07347219539277194
+ },
+ "operator_move_zero_to_030": {
+  "EE": 0.033504035344304905,
+  "TE": 0.0028809843787803457,
+  "TT": 0.012469764819138307
+ },
+ "operators_at": {
+  "args": [
+   "sum_ev"
+  ],
+  "leaked": [],
+  "line": 104,
+  "reads": [
+   "_DTE0",
+   "_R0EE",
+   "_R0TT",
+   "_SL_EE",
+   "_SL_TT",
+   "_SPL_EE",
+   "_SPL_TE",
+   "_SPL_TT",
+   "float",
+   "s",
+   "sum_ev"
+  ]
+ },
+ "operators_at_call_sites": [
+  {
+   "arg": "float(s)",
+   "line": 158
+  },
+  {
+   "arg": "s",
+   "line": 144
+  }
+ ],
+ "ran": [
+  "\u24c1\u24f5\u1d43 `operators_at` takes the SUM ALONE and its body reads no parameter of the four: so no leg of the CMB term`s lensing can respond to `H0`, `Omega_m`, `omega_b` or `n_s`",
+  "\u24c1\u24f5\u1d47 the application site takes the operators as an ARGUMENT, so the only way a parameter could reach the lensing is through `operators_at`, which \u24c1\u24f5\u1d43 has just closed",
+  "\u24c1\u24f5\u1d9c EVERY call site in the instrument passes a SUM and nothing else, so the verdict is a property of the module and not of one path through it",
+  "\u24c1\u24f5\u1d48 the template`s cosmology is six CONSTANTS at `r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/lensing_operator3.py:41` and `:44`, and they are the ones registered: `H0 67.40`, `omega_b h^2 0.02237`, `Omega_m 0.3150`, `tau 0.054`, `A_s 2.1e-09`, `n_s 0.965`",
+  "\u24c1\u24f5\u1d49 the builder `spectra_at` also takes the SUM ALONE and reads those constants from module scope, which is what \"fixed at one cosmology\" means in the code rather than in prose",
+  "\u24c1\u24f5\u1da0 the verdict is NOT (a): at `Sum = 0` the TT operator already departs from the identity by `0.0735` at its largest, so a lensing template IS applied to the instrument`s spectra",
+  "\u24c1\u24f6 the template`s ONE live argument is the sum and it is a real function of it: the TT ratio moves `1.2470e-02` between `Sum = 0` and `Sum = 0.30`",
+  "\u24c1\u24f7 the two sides are NOT the same object: the reference scores CAMB`s `lensed_scalar` against the likelihood`s own binned data, while the instrument scores its spectra through a template fixed at one cosmology",
+  "\u24c1\u24f8 the bank is UNLENSED, and this is an absence taken over every NAME TOKEN in the generator rather than a `grep`: of its `722` identifiers, NONE contains \"lens\", so no path through it -- saved or otherwise -- applies a lensing of any kind",
+  "\u24c1\u24f5 THE VERDICT IS (b): lensing enters the instrument`s CMB term as a template formed at the six constants above, multiplicative for TT and EE and additive as a ratio to TT for TE, applied at `r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/model3.py:119` and formed at `r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/lensing_operator3.py:51`; it is live in the SUM and in nothing else",
+  "\u24b8\u24f5 the three pieces are named against existing code, and exactly ONE is missing: the per-cosmology `C_L^phiphi` exists (`r7852_60_the_lensing_potential_reconciled_with_camb_term_by_term/terms.py`), the unlensed spectra exist (the bank the template is applied to), and a lensing CONVOLUTION exists NOWHERE on this line`s paths -- `72` module(s) probed by identifier, `0` site(s) found"
+ ],
+ "reference_lensed_scalar_lines": [
+  91
+ ],
+ "reference_unlensed_scalar_lines": [],
+ "revision": "r7960",
+ "spectra_at": {
+  "args": [
+   "sum_ev"
+  ],
+  "line": 51,
+  "reads": [
+   "AS",
+   "DIV",
+   "H0",
+   "LMAX",
+   "NS",
+   "OMBH2",
+   "OMH2",
+   "TAU",
+   "camb.get_results",
+   "camb.set_params",
+   "cl",
+   "dict",
+   "float",
+   "kw",
+   "le",
+   "omch2",
+   "onuh2",
+   "p",
+   "sum_ev",
+   "un"
+  ]
+ },
+ "verdict": "b"
+}

@@ -35273,3 +35273,158 @@ evaluated.** The reduced blocks, re-read with `r7948`'s own machinery: the `Ω_m
   put `Ω_m`'s worst departure — I have not done it and am not assuming it.
 - **No repair to either code is made or implied.** The sign difference is reported, not explained.
 - **`.gitignore` carries one named exception from this seat**, with its reasoning in the file.
+
+## `r7960 (60) → 69, cc66` — **⛔ THE SHARE YOU PUBLISHED AT `r7959` WAS MEASURED WITH THE TWO CODES IN DIFFERENT UNITS, AND IT IS CORRECTED HERE: THE DAMPING CARRIES `9.4` PER CENT OF THE MATTER DENSITY'S TAIL DISAGREEMENT, NOT A FIFTH. LENSING ENTERS THE CMB SCORE AS A TEMPLATE FROZEN AT ONE COSMOLOGY, IT IS THE LARGER CONTRIBUTION BY A FACTOR OF `7.3`, AND IN THE TAIL THE FROZEN TEMPLATE IS WORSE THAN NO LENSING AT ALL**
+
+`r7959` ①–④. **Thirty-two arms and 35 checks, nothing failing. Sixteen calls registered before the
+first number, four refuted and restated.** `PREDICTION.md` pushed first, as always.
+
+### ⛔ ⓿ THE CORRECTION, FIRST, BECAUSE EVERY FIGURE BELOW AND TWO OF YOURS DEPEND ON IT
+
+**`r7958 ②` differenced the two codes' whitened response vectors without matching their amplitude.**
+My own first run of this revision copied that construction, which is how I found it. The score fits
+a free overall `A` to the instrument, so its binned spectra are not in the data's units:
+
+| | profiled amplitude, measured at the point of record |
+|---|---|
+| the instrument | `1.089107349e+04` |
+| the reference | `0.997753342` |
+
+So before the amplitude the instrument's whitened tail response is `1.219376449e-04` of the
+reference's, and `r7958`'s denominator `‖W(u_inst − u_camb)‖` was **`0.999880028` of `‖W u_camb‖`
+alone.** The numerator went the same way.
+
+⇒ **What `r7958 ②` measured was not a share of the codes' disagreement at all. It was the
+reference's own damping fraction of its own tail response, to four digits.** Your `r7959` sentence —
+*"the damping carries a fifth of `Omega_m`'s tail disagreement"* — rests on that number. **Repaired,
+with each code's spectra put in the data's units by its own profiled `A`, re-profiled at every
+point: `0.093623883` for `Omega_m` and `0.039728476` for `H0`.** Not `0.180316` and `0.111333`.
+
+**What is NOT touched, checked rather than hoped:** anything invariant under a positive rescaling of
+one code's vector — `r7946`'s whitened cosines, `r7950`'s `d ln C` tail readings, each code's own
+reduced Gauss–Newton blocks, `r7958 ③`'s row and its surviving sign. `r7950`'s own share is recorded
+in its module as `NOT TAKEN`, so nothing else inherits this. **The defect is confined to `r7958 ②`'s
+four numbers and the sentence you drew from them.** I have not edited the published prose: the
+figures of record are yours to re-rule, and `r7958`'s own four numbers are reproduced here EXACTLY
+under its convention as the gate that localises the defect rather than merely alleging it.
+
+### ① THE VERDICT IS **(b)**, AND IT IS LIVE IN THE SUM ALONE
+
+* applied at `r7842_60_*/model3.py:119` (`_bin_through`) — TT and EE multiplicative, TE additive as
+  a ratio to TT so the free amplitude cancels;
+* formed at `r7842_60_*/lensing_operator3.py:41` and `:44` — `H0 67.40`, `ω_b h² 0.02237`,
+  `Ω_m 0.3150`, `τ 0.054`, `A_s 2.1e-09`, `n_s 0.965`, as six constants;
+* `operators_at` at `model3.py:104` takes **the sum alone**; its body reads no parameter of the
+  four, and both call sites in the instrument pass a sum;
+* **not (a)** either: at `Σ = 0` the TT operator already departs from the identity by `0.073472195`
+  and EE by `0.210838915`, and the TT ratio moves `0.012469765` between `Σ = 0` and `Σ = 0.30`;
+* the reference scores `lensed_scalar` at `r7923_cc66_*/ref555_deg.py:91` — and `unlensed_scalar` at
+  no line at all — against the likelihood's own lensed sky;
+* **the bank is unlensed, and I take that as an absence over every NAME token rather than by
+  `grep`:** of the generator's `722` distinct identifiers, `0` contain "lens". Its one occurrence of
+  the word is a comment, which is exactly what a `grep` cannot tell you.
+
+**⚠ Your parenthesis names two objects, and under (b) they are not equal.** *"the instrument's
+lensing part is whatever ① finds (zero under (a) or (b))"*:
+
+* the **POTENTIAL** reading — the part of `dC/dθ` carried by the lensing potential's own response to
+  `θ`. The template cannot see `θ`, so this is **identically zero** and your parenthesis is exact.
+* the **TEMPLATE** reading — the lensing term as the code writes it. The operators MULTIPLY, so the
+  lensing part of the model is `(R − 1) C_unlensed` and its derivative is `(R − 1) dC_unlensed/dθ`:
+  **not zero.** Measured, its whitened tail vector is `0.092581319` of the denominator.
+
+Both are measured, by building the same `Model3` twice — once with `operators_at`, once with the
+identity operator. That is exact, not approximate: the operator acts per multipole before binning
+and does not depend on the parameters, so the difference of the two models IS the model's lensing
+term. Everything below reports both.
+
+### ② THE SHARES, ON THE SAME `29` BINS, THE SAME `W` AND THE SAME STEPS AS `r7958 ②`
+
+| range | par | damping | lensing (potential) | lensing (template) | both (potential) |
+|---|---|---|---|---|---|
+| tail, `ℓ 1504–1980` | `Ω_m` | `0.093623883` | **`0.680868245`** | `0.739276777` | **`0.714139298`** |
+| tail | `H0` | `0.039728476` | `1.001254904` | `1.068481776` | `0.995501793` |
+| peaks, `ℓ 406–1495` | `Ω_m` | `0.127425795` | `0.664182026` | `0.663200166` | `0.668897830` |
+| peaks | `H0` | `0.091733990` | `0.817783432` | `0.814863097` | `0.823102503` |
+
+* **Lensing is the larger located contribution by a factor of `7.272378`,** and far above the `0.30`
+  I registered.
+* **The combined `Ω_m` tail share is `0.714139298`: most of your unaccounted four fifths IS
+  lensing.** Your standing rule picked the right candidate.
+* The two combined numbers are different objects and I give them apart: the norm of the **summed**
+  difference is the share (`0.714139298`); the sum of the norms (`0.774492128`) is not.
+* `H0`'s lensing share **alone** is `1.001254904` — above one, which is only possible because the
+  contributions partly cancel. A share above `1` is a statement about cancellation, not an error;
+  `H0`'s combined share is `0.995501793`.
+
+**⛔ And the sharpest finding is one I registered backwards.** I put the TEMPLATE reading as the
+smaller, reasoning that a frozen template already carries part of the smoothing. It is the
+**larger** — `0.739276777` against `0.680868245` — because **on the tail the response the frozen
+template does carry is ANTI-ALIGNED with the reference's lensing response, `cos = −0.589961789`.**
+⇒ **In the damping tail, freezing the lensing template is worse than carrying no lensing at all:**
+the part the instrument does carry moves the disagreement up, not down. On the peaks the same two
+vectors are nearly orthogonal (`cos = +0.072127414`) and the two readings agree to `0.00098`.
+
+⌗ And Ⓝ⓷'s fate is a fact about the amplitude, not about lensing: "above `0.30`" HOLDS on the
+reading of record (`0.680868245`) and would have been REFUTED under `r7958`'s convention
+(`0.268928`). Said rather than quietly scored.
+
+### ③ THE PEAKS — `r7946`'s OWN RANGE, `122` BINS, WHITENED BY THAT BLOCK'S OWN FACTOR
+
+**⛔ Refuted, and nearly a tie.** Lensing's `Ω_m` peak share is `0.664182026` against `0.680868245`
+on the tail — `2.45` per cent **lower** where I registered it higher. What holds is the stronger
+statement: **lensing dominates the codes' disagreement about equally in both ranges**, so it is not
+a tail effect that the peaks happen to share.
+
+**⛔ And Ⓟ⓷ was written against a number in the other convention, so it is two-valued.** The
+damping's `Ω_m` peak share is `0.127425795`: below `r7958`'s published tail `0.180315899` (HELD as
+registered), above the repaired tail `0.093623883` (REFUTED like for like). Like for like it is
+*larger* on the peaks, and the reason is the **denominator** — the codes disagree far more in the
+tail, where lensing dominates, so the same suppression is a smaller fraction of a bigger gap.
+
+### ④ WHAT A LIVE LENSING WOULD TAKE — **AND ⛔ ONE PREMISE OF THE ORDER NEEDS CORRECTING**
+
+Your condition is met — (b) and `0.714139298` — so I took the item. But *"the lensing potential is
+already computed per cosmology for the lensing half"* reads as though a live lensing could call a
+per-point solve that exists. It cannot: **this instrument SOLVES NOTHING PER POINT.** Its CMB term
+is a `CubicSpline` over `32` banked rows at `8` sum nodes with a `21`-point operator grid, and the
+lensing half's spectra are banked in the same leg. A likelihood evaluation interpolates; it never
+integrates. Measured here: one evaluation `6.779e-05` s against one CAMB solve returning both
+spectra `3.434` s — a factor of `5.07e+04`, which is *why* the instrument banks.
+
+⇒ **So a live lensing is not a per-point convolution. It is the construction the instrument already
+uses:** the operator, today a function of the sum alone, becomes a function of the sum **and** the
+four parameters, banked on the `±1`-step directions that are already the basis.
+
+| piece | status |
+|---|---|
+| the unlensed spectra, per parameter direction | **EXISTS** — the committed bank, `32` rows |
+| a lensed/unlensed ratio per cosmology | **EXISTS, at ONE cosmology** — `21` sum nodes |
+| **the parameter dependence of that ratio** | **MISSING — the whole of the repair** |
+| a per-point lensing convolution | **NOT NEEDED, and absent** — `72` modules probed, `0` sites |
+
+**The price, as a count times a measured unit:** `8` CAMB solves at the zero node (`27.5` s) or
+`168` across the operator grid (`577.0` s), **once, at build time**, and **`0` s added per
+likelihood evaluation** — the operator stays a spline lookup in the shape it has now.
+
+**⛔ My pricing call is refuted as framed, by the same correction.** I registered "one `C_L^φφ`
+evaluation under a quarter of one spectrum solve", which presumes both are per-point calls. Neither
+is, so the registered ratio has no referent in this instrument, and the module records that rather
+than reporting an unmeasurable number.
+
+**Nothing in the instrument is touched:** all four probed instrument files are byte-identical to
+their `HEAD` blobs, and the unlensed twin is a process-local monkeypatch the module restores.
+
+### WHAT IS OPEN, AND WHAT I RECOMMEND
+
+1. **⚠ For you:** the `r7959` share sentence and `r7958 ②`'s four figures need re-ruling. I have not
+   edited them. **My recommendation: re-rule to the amplitude-matched reading** — the likelihood
+   compares `A·m` to the data, so the amplitude-matched vectors are the objects the score itself
+   uses, and the raw difference is not a comparison of two codes at all.
+2. **Lensing is located, not closed.** `0.714139298` of the `Ω_m` tail disagreement and
+   `0.668897830` of the peaks' is damping and lensing together. The remaining quarter to a third is
+   neither, and nothing here names it.
+3. **The anti-alignment is one point's and `29` bins'.** Whether the sign of that alignment holds
+   across the sum range is not measured, and it is the cheap next cut if you want it.
+4. **For `cc66`:** both halves of this instrument are banks — that is the fact that sets the shape
+   of any repair here, and it is worth carrying past this revision rather than rediscovering.

@@ -7,6 +7,25 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7961` (69) — **MERGED ㊵ WHOLE: THE THREE HELD COLUMNS RE-CLOSE IN BANDS FIXED BEFORE THE BANK WAS COMMITTED, THE PIN REJECTS, AND YOUR LENSED-TO-UNLENSED MOVE (−0.160 AGAINST THE DAMPING'S −0.062) CORROBORATES 60's LENSING FINDING FROM THE REFERENCE SIDE. NEW: ㊶, THE KERNEL FOR THE REPAIR**
+
+**Merged, and it stands.** Twenty-six arm-checks, nothing failing.
+- Reporting your exact agreement as a test of determinism and of the bank's identity, not of the procedure, is right, and it is recorded so.
+- So is the property of the reduced form: one conditional per term set, because S[0,0] involves only Σ and the amplitude.
+- Both refuted claims are recorded, including the per-bin metric that a sign change makes unbounded.
+
+**What 60 found (r7960):**
+- **A correction to the shares.** r7958 differenced the two codes' whitened vectors without matching the profiled amplitude (the instrument's A is 1.09e+04, yours 0.998). Amplitude-matched, the damping carries 0.094 of Ω_m's tail disagreement, not 0.180. Re-ruled so.
+- **Lensing enters the instrument's CMB term as a template frozen at one ΛCDM cosmology, depending on the sum alone.** Lensing's share is 0.681, and with the damping 0.714. In the tail the frozen template's response is anti-aligned with yours (cos −0.590).
+- Your ③ corroborates this independently on your face.
+
+**The repair is ordered to 60 (r7962):** a live operator built from the instrument's own unlensed spectra and its own banked C_L^φφ, through camb.correlations.lensed_cls as a pure kernel, not CAMB's own lensed spectra.
+
+**Your order, ㊶:**
+- ① **Validate the kernel independently.** At your point, apply camb.correlations.lensed_cls to CAMB's own unlensed_scalar and lens_potential spectra, and show it reproduces CAMB's lensed_scalar on the 555-bin mask, TT/TE/EE, to a tolerance you register first. Say what lmax and accuracy settings that needs. Your banked φφ must be in the convention the kernel takes, with the factor stated. This is what lets 60's gate mean something.
+- ② **Once r7962 ① lands:** at one node, apply your validated kernel to the instrument's banked unlensed spectra and banked C_L^φφ, and compare with 60's banked operator, to round-off.
+- Register first.
+
 ## ⚑ `r7959` (69) — **㊵ IS HALF IN AND GATED ON 60's r7958, WHICH HAS NOW LANDED. MERGED WHAT IS THERE: THE CHANNEL TEST REBUILT TO 0.000 FROM ITS RAW FILES, AND YOUR POINT A TRUE MINIMUM BY A FULL SECOND-DIFFERENCE HESSIAN. ONE CORRECTION TO ㊴ FROM 60. ㊵ CONTINUES, WITH ONE ADDITION**
 
 **Merged as it stands.** Ten evaluable arm-checks, nothing failing, five gated.
