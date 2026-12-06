@@ -1,0 +1,212 @@
+{
+ "OM_conditionals": {
+  "CMB": 0.018144688132961755,
+  "CMB + lensing": 0.017478441093600028,
+  "CMB + lensing + BAO": 0.017342374258366863
+ },
+ "absent_blocks": [],
+ "amplitude": 1.0012115000295658,
+ "arms": [
+  {
+   "ok": true,
+   "shown": "least eigenvalues 102.401 782.252 164.433 1208.077 164.549 1277.783; OM conditionals 0.018144688 > 0.017478441 > 0.017342374",
+   "tag": "Bb2a",
+   "text": "Bb2a HELD: across all three term sets every `least_eigenvalue` is POSITIVE (smallest 102.400757), so each reduced block is positive definite and its conditional is a meaningful width; and the `Omega_m` conditional TIGHTENS MONOTONICALLY as terms are added -- 0.018144688 > 0.017478441 > 0.017342374 -- as 60`s does. \u26ed Registered about MY blocks and NOT about agreement with 60`s, which are different codes"
+  },
+  {
+   "ok": true,
+   "shown": "6 of 6 blocks supplied; absent: none",
+   "tag": "Bb2b",
+   "text": "Bb2b HELD: every one of the 6 blocks 60`s form asks for -- three term sets x {H0, OM} x {sigma_Sigma, conditional, corr, least_eigenvalue} -- is supplied from my own Fisher. None is ABSENT, so none had to be named as such, and no near neighbour was substituted to make the two columns look comparable"
+  },
+  {
+   "ok": true,
+   "shown": "worst |H0 conditional - OM conditional| within a set 0.000e+00; 60`s own: 0.000e+00",
+   "tag": "Bb2c",
+   "text": "Bb2c HELD, and it is a property of the FORM rather than of either code: within a term set the `conditional` is identical for `H0` and `Omega_m` to 0.000e+00, because `reduced` reads it as `1/sqrt(S[0,0])` and `S[0,0]` involves only `Sigma` and the amplitude. 60`s own record shows the same identity. \u21d2 So the conditional is ONE number per term set and the per-parameter columns differ only in `sigma_Sigma`, `corr` and the least eigenvalue -- worth saying because the table otherwise reads as four independent numbers"
+  },
+  {
+   "ok": true,
+   "shown": "worst relative change of a conditional on halving the steps 0.001076",
+   "tag": "Bb2d",
+   "text": "Bb2d HELD: halving every first-difference step moves each conditional by at most 0.1076 per cent, so the blocks are converged and the monotone tightening above is not an artefact of the step. 60`s own `blocks` carries the same halved-step companion"
+  }
+ ],
+ "block_shapes": {
+  "bao": [
+   7,
+   7
+  ],
+  "cmb": [
+   7,
+   7
+  ],
+  "lensing": [
+   7,
+   7
+  ],
+  "tau": [
+   7,
+   7
+  ]
+ },
+ "comparison_conditional": {
+  "CMB + lensing + BAO|H0": {
+   "mine": 0.017342374258366863,
+   "ratio": 1.2888797743990381,
+   "sixty": 0.013455385523799561
+  },
+  "CMB + lensing + BAO|OM": {
+   "mine": 0.017342374258366863,
+   "ratio": 1.2888797743990381,
+   "sixty": 0.013455385523799561
+  },
+  "CMB + lensing|H0": {
+   "mine": 0.017478441093600028,
+   "ratio": 1.2928190425207675,
+   "sixty": 0.0135196346269159
+  },
+  "CMB + lensing|OM": {
+   "mine": 0.017478441093600028,
+   "ratio": 1.2928190425207675,
+   "sixty": 0.0135196346269159
+  },
+  "CMB|H0": {
+   "mine": 0.018144688132961755,
+   "ratio": 1.3094860396239298,
+   "sixty": 0.013856343316323336
+  },
+  "CMB|OM": {
+   "mine": 0.018144688132961755,
+   "ratio": 1.3094860396239298,
+   "sixty": 0.013856343316323336
+  }
+ },
+ "conditional_independent_of_other": 0.0,
+ "conditional_tightens_monotonically": true,
+ "item": 40,
+ "least_eigenvalues": {
+  "CMB + lensing + BAO|H0": 164.54888203803563,
+  "CMB + lensing + BAO|OM": 1277.782767120675,
+  "CMB + lensing|H0": 164.4326537591076,
+  "CMB + lensing|OM": 1208.0771431144226,
+  "CMB|H0": 102.40075652372025,
+  "CMB|OM": 782.2522257507403
+ },
+ "node": "cc66",
+ "point": {
+  "H0": 68.398611536,
+  "Om": 0.301316597,
+  "Sigma": 0.06,
+  "n_s": 0.968718454,
+  "omega_b": 0.022526822,
+  "tau": 0.058107579
+ },
+ "reduced": {
+  "CMB": {
+   "H0": {
+    "conditional": 0.018144688132961755,
+    "corr": -0.9123459259515223,
+    "least_eigenvalue": 102.40075652372025,
+    "sigma_Sigma": 0.044318007575283536
+   },
+   "OM": {
+    "conditional": 0.018144688132961755,
+    "corr": -0.8615685720252356,
+    "least_eigenvalue": 782.2522257507403,
+    "sigma_Sigma": 0.03574313483566029
+   }
+  },
+  "CMB + lensing": {
+   "H0": {
+    "conditional": 0.017478441093600028,
+    "corr": -0.8598163712035041,
+    "least_eigenvalue": 164.4326537591076,
+    "sigma_Sigma": 0.03423095480270145
+   },
+   "OM": {
+    "conditional": 0.017478441093600028,
+    "corr": -0.7941860595464018,
+    "least_eigenvalue": 1208.0771431144226,
+    "sigma_Sigma": 0.02876282655441116
+   }
+  },
+  "CMB + lensing + BAO": {
+   "H0": {
+    "conditional": 0.017342374258366863,
+    "corr": -0.8612763683346412,
+    "least_eigenvalue": 164.54888203803563,
+    "sigma_Sigma": 0.03412934061873024
+   },
+   "OM": {
+    "conditional": 0.017342374258366863,
+    "corr": -0.7845285238808465,
+    "least_eigenvalue": 1277.782767120675,
+    "sigma_Sigma": 0.02796738840395468
+   }
+  }
+ },
+ "reduced_half_step": {
+  "CMB": {
+   "H0": {
+    "conditional": 0.018125161703805116,
+    "corr": -0.911710363313035,
+    "least_eigenvalue": 103.18771973646847,
+    "sigma_Sigma": 0.04411801639509286
+   },
+   "OM": {
+    "conditional": 0.018125161703805116,
+    "corr": -0.8607673977795256,
+    "least_eigenvalue": 788.1361914468207,
+    "sigma_Sigma": 0.0356094590003075
+   }
+  },
+  "CMB + lensing": {
+   "H0": {
+    "conditional": 0.017460093036346786,
+    "corr": -0.8592183415843175,
+    "least_eigenvalue": 165.19609505776998,
+    "sigma_Sigma": 0.034127801924425376
+   },
+   "OM": {
+    "conditional": 0.017460093036346786,
+    "corr": -0.793381668759624,
+    "least_eigenvalue": 1214.804150149303,
+    "sigma_Sigma": 0.028683078769567705
+   }
+  },
+  "CMB + lensing + BAO": {
+   "H0": {
+    "conditional": 0.017324636607895662,
+    "corr": -0.8606847951540277,
+    "least_eigenvalue": 165.3092328962826,
+    "sigma_Sigma": 0.03402737682379719
+   },
+   "OM": {
+    "conditional": 0.017324636607895662,
+    "corr": -0.7837510788455252,
+    "least_eigenvalue": 1284.4606181441004,
+    "sigma_Sigma": 0.027894593356999165
+   }
+  }
+ },
+ "revision": "r7957",
+ "seconds": 97.4,
+ "sizes": {
+  "n": 578,
+  "n_bao": 13,
+  "n_cmb": 555,
+  "n_lens": 9,
+  "n_tau": 1
+ },
+ "solves": 25,
+ "step": {
+  "H0": 0.2,
+  "Om": 0.002,
+  "Sigma": 0.01,
+  "n_s": 0.004,
+  "omega_b": 0.0001,
+  "tau": 0.002
+ },
+ "worst_conditional_half_step_change": 0.0010761512688205466
+}
