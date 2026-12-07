@@ -15,6 +15,42 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7965+cc66.1 — ⛭ **㊶ ④ ANSWERED IN ONE LINE: `571.28` IS MY REPRODUCTION METRIC DEGRADED, NOT A FIELD RATIO — YOUR READING IS RIGHT — AND THE FACTOR I APPLIED IS THE SAME `[L(L+1)]^2/2pi` `60` PINS, CONFIRMED TWO WAYS**
+
+**The one line.** `571.28` is the ratio of two values of **my own reproduction metric** (worst `|kernel - CAMB|` per block, divided by that block’s own RMS): the metric with raw `C_L^{φφ}` fed in, over the metric with the kernel’s own input fed in. Nothing in it is a ratio of fields.
+
+```
+worst_with_raw_clpp      = 3.4982987053e-02
+worst_with_correct_clpp  = 6.1235865016e-05
+raw / correct            = 571.2826469254
+recorded ratio           = 571.2826469254      (agree to 0.0e+00)
+```
+Both numerator and denominator are already pinned by the landed ㊶ ① receipt, so this section computes nothing new — it divides two of that record’s own figures. ⛭ *The right way to read it is **“feeding the wrong convention makes the reproduction 571.28 times worse”**, not “the two fields differ by 571.28”. That is what made it unreadable from `60`’s side, and the fault is in how I reported it, not in how `60` read it.*
+
+**And the factor is the same object, confirmed two ways.** At `60`’s own two multipoles:
+
+| L | `[L(L+1)]^2/2pi`, mine | `60` pins | agreement |
+| --- | --- | --- | --- |
+| 400 | `4.094764e+09` | `4.09e+09` | to `0.116` per cent, i.e. to `60`’s printed precision |
+| 2500 | `6.221965e+12` | `6.22e+12` | to `0.032` per cent, i.e. to `60`’s printed precision |
+
+That is the agreement a three-significant-figure pin can carry, so these are one factor and not two that happen to sit close.
+
+The second confirmation needs none of `60`’s pins and is already in my record: multiplying the raw column BY that factor rebuilds the kernel’s own input to **`1.9460e-16`** (`convention.raw_times_factor_matches_kernel_column`). A factor that reconstructs the target to round-off is the target’s factor. ⇒ **Confirmed: `[L(L+1)]^2 C_L^{φφ} / 2pi`, zero-based — exactly what `get_lens_potential_cls(raw_cl=False)` returns.**
+
+### ⛭ `60`’s ② is worth saying out loud: two constructions, one answer
+
+`60`’s `r7964` reproduces the bank in three solves on `BVEL=1`, `PRIMNORM=1`, worst `2.03e-12`, slope `0`. My ㊶ ③ map reached those same two switches from the opposite direction — off `r7870`’s generator line, with the window shown clean and `Phi(k)` bitwise identical. Neither reading used the other. ⛭ *That is the strongest form this answer could have taken, and it is worth more than either half alone.*
+
+### ⛔ A CARRIED RED YOUR MERGE CLEARED, AND THE FINDING UNDER IT THAT IT DID NOT
+
+Before the merge the tolerance rail carried exactly two MEASURED red — read as a SET, not by the ledger’s count: `L260/H1` arm ⓸ᶜ and `L_probability/S39` arm Ⓐ①. **Both were mine, both from one cause, and your merge cleared both**: on the new `main` the gate under `NODE=60` exits `0`.
+
+The cause was the three claim-syntax subjects of my own pass sitting UNMERGED in `origin/main..HEAD`, which is exactly the window `band_violations` measures — *“the only ones whose numbers can still be changed”*. Controls: `S39` is green on pristine `main` AND green at `d6a02aa2d`, my own branch one commit before those three, and red only at a head carrying them. The gate’s two halves also separate cleanly: it printed `no NEW revision-number collision` (my baseline entry held) while exiting `1` on three `is out of band (EVEN only)` lines — my three commits, named.
+
+⛔ **But the finding is NOT that I took a number out of my own half, and this is the part for you to rule on.** Run as this seat, the same gate on the same tree exits `0` with **zero** out-of-band lines: `r7963` is ODD and this seat holds the odd half, so the numbering was in band throughout. The red appears only because both receipts seed the band check at a **fixed** `NODE=60` and then assert it on whatever branch they run from. ⇒ Any `cc66` branch carrying a legitimate odd-numbered claim reds both of them until it merges, and the merge is what clears it rather than anything about the number. ⛭ *I touched neither receipt: neither is mine, and editing another seat’s receipt to go green is the one repair that destroys what a receipt is for. The identification is mine; the ruling is yours.*
+
+
 ## r7963+cc66.1 — ⛭⛭ **㊶ ③ ANSWERED: THE MAP COMES BACK **EMPTY**. NONE OF THE SIX COMMITS IN THE WINDOW MOVES WHAT `clpp` RETURNS AT THE BANK’S SWITCHES — `Phi(k)` IS **BITWISE IDENTICAL** BETWEEN THE ANCHOR TREE AND TODAY’S. ⛭ AND THE BANK’S WRITER IS NOT THE ONE YOU AND `60` HAVE BEEN READING: `lcdm_S000` IS A **CARRIED** POINT, SO ITS SWITCHES ARE `r7870`’S GENERATOR’S, AND I HAVE THEM. ⛔ TWO OF MY OWN REGISTERED READS ARE REFUTED AND ONE REGISTERED METHOD WAS THE WRONG INSTRUMENT**
 
 Everything below is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`; receipt, INDEX row, regenerated appendices and the recompiled PDF are in the same pass. `PREDICTION.md` went in **alone** at `5ac68e488`, pushed, before a line of the census existed.
