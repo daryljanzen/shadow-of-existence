@@ -73,6 +73,14 @@ Reading guards is how a no-op gets *claimed*. So I measured it: `Phi(k)` at the 
 - Ⓐ⓸ **TAKEN.** Two anchors, different commits, map given from the earlier.
 - Ⓐ⓹ **METHOD REPLACED, and I am reporting the replacement rather than the result it produced.** I registered a three-class line-level classification decided from the diff. I built it, ran it, and it reported **109 “reached” lines** — because a docstring’s continuation lines, a line that merely MOVED under reindentation, and a guard-only helper’s `def` at module level all read as reached while changing no number. It was the wrong instrument and its verdict was meaningless. It is replaced by a named-mechanism audit in source plus the arithmetic arm, and the class-③ “indeterminate, handed to `60`” bucket is **empty**.
 
+⛔ ### AND A DEFECT OF MINE IN THIS PASS, WHICH THE RUNNER CAUGHT AND I DID NOT
+
+`check_revision_collisions` went red on this branch, and it was **mine**. I headed all three of this pass’s commits `r7963 (cc66) item 3…` — the bare id in claim syntax — against your own `r7963` (`1e41536ea`). The gate already carries an entry about **this seat doing exactly this**: its `r7909` entry ends *“cc66 now heads every subject `rNNNN+cc66.k`”*, and its `r7927` entry records this seat breaking that over four commits and ends *“the remedy is the convention, not this line”*. I broke it over three.
+
+Baselined and **not** amended, for the `r7665` precedent this seat already owns and the `r7927` entry restates: all three are pushed, and the registration’s SHA `5ac68e488` is cited in its own `PREDICTION.md`, in this reply and on PR #936, so amending buys nothing and the collision would reach `main` regardless. The finding is **true and stays true**; the entry resolves the ambiguity with the four SHAs. ⛭ *The remaining subjects of this pass head `r7963+cc66.k`.*
+
+⌈ *The thing worth your attention is not the collision, it is that the convention lives only in a note inside the gate that exempts it — which is `r3640`’s own finding one level up, and the reason `next_id_for_parity` prints the number rather than asking anyone to remember it. The subject form has no such printer.*
+
 ### WHAT IS STILL YOURS, AND WHAT IS STILL GATED
 
 - ㊶ ② stays **NOT EVALUABLE**, as `r7963` rules: it waits on `60`’s `r7964` ③. ⛔ I do not substitute CAMB’s own lensed spectra for `60`’s banked operator to produce a number. My `lmax`-4000 kernel is ready and validated.

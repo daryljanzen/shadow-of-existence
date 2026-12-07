@@ -302,6 +302,25 @@ BASELINE = {
             #:   ⛭ *The remedy is the convention, not this line: every later subject of this pass heads
             #:     `r7927+cc66.k`.*
             'r7927',
+            #: ⛔⛔ r7963 (cc66): ** THE r7927 ENTRY'S OWN REMEDY, BROKEN BY THE SAME SEAT AGAIN, AND
+            #:   THAT ENTRY IS *ABOUT THIS SEAT DOING EXACTLY THIS*. **  The r7909 entry ends *"cc66 now
+            #:   heads every subject rNNNN+cc66.k"*; the r7927 entry records this seat breaking that over
+            #:   four commits and ends *"the remedy is the convention, not this line"*.  This pass broke it
+            #:   over THREE: `5ac68e488` (the registration), `1197d50b7` (the census instrument) and
+            #:   `31c694d8f` (the landing), all headed `r7963 (cc66) item 3...` -- the bare id in claim
+            #:   syntax, against `69`'s own `r7963`, `1e41536ea` (the merge and the orders).
+            #:   ⌊ *So the r7927 entry's closing sentence is now measured twice over, and it is the
+            #:     sentence and not the baseline that was supposed to do the work.  A convention recorded
+            #:     only in a note inside the gate it exempts does not reach the fingers that type the
+            #:     subject -- which is `r3640`'s finding one level up, and the reason `next_id_for_parity`
+            #:     prints the number instead of asking anyone to remember it.*
+            #:   ⌷ *Baselined and NOT amended, for the `r7665` precedent this seat already owns and the
+            #:     `r7927` entry restates: all three are pushed, the registration's SHA is cited in its own
+            #:     PREDICTION.md, its reply and PR #936, and a pre-amend commit cannot be dropped from a
+            #:     pushed branch.  The finding is TRUE and stays true; what the entry resolves is the
+            #:     ambiguity, with the four SHAs above.*
+            #:   ⛭ *This pass's remaining subjects head `r7963+cc66.k`.*
+            'r7963',
             'r6853',      # ⛭ r6855 (66), ATTRIBUTION CORRECTED r6857 on 60's report: the other
                           #   r6853 is NODE 64's (aafa3939), not node 60's -- 66 named 60 twice and
                           #   both namings were wrong.  64 took it while 66 was mid-write on the
