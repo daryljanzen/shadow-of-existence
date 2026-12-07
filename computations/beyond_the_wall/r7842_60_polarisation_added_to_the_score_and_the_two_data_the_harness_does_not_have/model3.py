@@ -101,13 +101,105 @@ _SL_TT, _SL_EE = _SPL_TT(0.0, 1), _SPL_EE(0.0, 1)
 _DTE0 = _DTE[0]
 
 
-def operators_at(sum_ev):
-    """(RATIO_TT, RATIO_EE, c_TE) at this sum; below zero each is its own linear continuation"""
+#: ⛭⛭ ** `LIVELENS` -- r7966+60, ON ORDER r7965 ①: THE LENSING OPERATOR MADE LIVE IN THE FOUR
+#:   PARAMETERS, FROM THE INSTRUMENT'S OWN TWO BANKS.  DEFAULT OFF. **
+#:   *The frozen operator below is a CAMB LambdaCDM lensed/unlensed ratio at six fixed constants
+#:   (`lensing_operator3.py:41/44`) and takes the SUM alone, so the instrument's `Omega_m` response
+#:   in the scored tail is missing the part lensing contributes -- and worse, `r7962` measured the
+#:   frozen template's lensing response as ANTI-ALIGNED with the reference's there, `cos
+#:   = -0.589961789` at `Sum = 0.06`, holding at `8` of `8` nodes.  So freezing costs more than
+#:   omitting.*
+#:   ⇒ With `LIVELENS=1` the three objects are read from `r7966`'s own grid, formed point by point
+#:   from the instrument's banked unlensed spectra and its own extended `C_L^phiphi` through
+#:   `camb.correlations.lensed_cls`, and the four offsets enter to FIRST ORDER in GRID STEPS from
+#:   the eight direction points -- the same units `binned` expands the spectra in, which is the
+#:   convention `r7954`'s units repair fixed and `check_model_units` asserts.
+#: ⚠ ** THE ONE-ARGUMENT CALL IS UNCHANGED, with the switch off OR on. **  `check_model_units`
+#:   calls `operators_at(0.0)` with one argument; `off=None` means the four offsets are zero, which
+#:   at the switch's own reference point is exactly what that gate reads.
+LIVELENS = os.environ.get('LIVELENS', '0') == '1'
+_LIVE = None
+
+
+def _live():
+    """r7966's grid, loaded on first use so the default path never touches it"""
+    global _LIVE
+    if _LIVE is None:
+        import glob as _glob
+        c = _glob.glob(os.path.join(os.path.dirname(HERE), 'r7966_60_*', 'live_ratio_grid.npz'))
+        if not c:
+            raise SystemExit('LIVELENS=1 but r7966`s live_ratio_grid.npz is not present')
+        z = np.load(c[0], allow_pickle=True)
+        tags = [str(t) for t in z['tags']]
+        idx = {t: i for i, t in enumerate(tags)}
+        lsL = np.asarray(z['ls'], float)
+        rtt, ree, cte = z['ratio_tt'], z['ratio_ee'], z['dte_over_tt']
+        #: the operators are built on r7966's own dense axis; carry them onto THIS module's axis
+        #: so everything downstream -- `_bin_through`'s interpolation included -- is unchanged
+        def on_axis(a):
+            return np.interp(_LS_R, lsL, a)
+        need_s = [t for t in ('Sm12', 'Sm06', 'S000', 'S006', 'S015', 'S030', 'S045', 'S060')
+                  if t in idx]
+        sg = np.asarray([{'Sm12': -0.12, 'Sm06': -0.06, 'S000': 0.0, 'S006': 0.06, 'S015': 0.15,
+                          'S030': 0.30, 'S045': 0.45, 'S060': 0.60}[t] for t in need_s], float)
+        stt = np.asarray([on_axis(rtt[idx[t]]) for t in need_s])
+        see = np.asarray([on_axis(ree[idx[t]]) for t in need_s])
+        ste = np.asarray([on_axis(cte[idx[t]]) for t in need_s])
+        #: the four directions, as a response PER GRID STEP against the zero-sum point
+        z0 = idx.get('S000')
+        d = {}
+        for k, (pt, mt) in dict(H0=('H0p', 'H0m'), OM=('OMp', 'OMm'),
+                                WB=('WBp', 'WBm'), NS=('NSp', 'NSm')).items():
+            if pt in idx and mt in idx and z0 is not None:
+                r0t, r0e = on_axis(rtt[z0]), on_axis(ree[z0])
+                mt_ok = r0t > 0
+                me_ok = r0e > 0
+                ftt = np.zeros_like(r0t)
+                fee = np.zeros_like(r0e)
+                ftt[mt_ok] = (on_axis(rtt[idx[pt]])[mt_ok]
+                              - on_axis(rtt[idx[mt]])[mt_ok]) / (2.0 * r0t[mt_ok])
+                fee[me_ok] = (on_axis(ree[idx[pt]])[me_ok]
+                              - on_axis(ree[idx[mt]])[me_ok]) / (2.0 * r0e[me_ok])
+                dte = (on_axis(cte[idx[pt]]) - on_axis(cte[idx[mt]])) / 2.0
+                d[k] = (ftt, fee, dte)
+        _LIVE = dict(tags=tags, sums=sg, s_tt=stt, s_ee=see, s_te=ste, dirs=d,
+                     spl_tt=CubicSpline(sg, stt, axis=0) if sg.size > 3 else None,
+                     spl_ee=CubicSpline(sg, see, axis=0) if sg.size > 3 else None,
+                     spl_te=CubicSpline(sg, ste, axis=0) if sg.size > 3 else None)
+    return _LIVE
+
+
+def operators_at(sum_ev, off=None):
+    """(RATIO_TT, RATIO_EE, c_TE) at this sum; below zero each is its own linear continuation
+
+    With `LIVELENS=1` the four parameter offsets enter too, to first order in GRID STEPS; `off`
+    defaults to zero in all four, so the one-argument call is what it always was.
+    """
     s = float(sum_ev)
-    if s >= 0.0:
-        return (_R0TT * (1.0 + _SPL_TT(s)), _R0EE * (1.0 + _SPL_EE(s)), _SPL_TE(s))
-    return (_R0TT * (1.0 + _SL_TT * s), _R0EE * (1.0 + _SL_EE * s),
-            _DTE0 + (_SPL_TE(0.0, 1)) * s)
+    if not LIVELENS:
+        if s >= 0.0:
+            return (_R0TT * (1.0 + _SPL_TT(s)), _R0EE * (1.0 + _SPL_EE(s)), _SPL_TE(s))
+        return (_R0TT * (1.0 + _SL_TT * s), _R0EE * (1.0 + _SL_EE * s),
+                _DTE0 + (_SPL_TE(0.0, 1)) * s)
+    L = _live()
+    if L['spl_tt'] is None:
+        raise SystemExit('LIVELENS=1 but the live grid has fewer than four sum nodes')
+    lo, hi = float(L['sums'][0]), float(L['sums'][-1])
+    sc = min(max(s, lo), hi)
+    rtt, ree, cte = L['spl_tt'](sc), L['spl_ee'](sc), L['spl_te'](sc)
+    if s < lo or s > hi:                       # outside the banked range, the end slope continues
+        edge = lo if s < lo else hi
+        rtt = rtt + L['spl_tt'](edge, 1) * (s - edge)
+        ree = ree + L['spl_ee'](edge, 1) * (s - edge)
+        cte = cte + L['spl_te'](edge, 1) * (s - edge)
+    if off:
+        for k, v in off.items():
+            if k in L['dirs'] and v:
+                ftt, fee, dte = L['dirs'][k]
+                rtt = rtt * (1.0 + float(v) * ftt)
+                ree = ree * (1.0 + float(v) * fee)
+                cte = cte + float(v) * dte
+    return (rtt, ree, cte)
 
 
 def _load(arm, tag):
