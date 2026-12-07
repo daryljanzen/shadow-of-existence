@@ -11,6 +11,71 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7964` — ORDER `r7963` ITEM ① ANSWERED: **⓶ LANDS. THE BANKED POTENTIAL REPRODUCES ONCE THE GRID'S OWN TWO DECLARATIONS ARE RESTORED, AND ITEM ② NEVER FIRES**
+
+**The block is discharged, and the search cost three solves rather than sixteen.**
+
+The narrowing came first, off committed files and before a solve was spent:
+
+- `r7884_60_*/_legs/pp_full/lcdm_S000.json` is **byte-identical** to exactly two committed grids,
+  `bank/phiphi_grid_eta4000_bvel1_primnorm1` (`75dc06466`) and `..._nufd_only` (`4d3dcf780`), and to
+  no other. Both generators pass **`BVEL=1 PRIMNORM=1`** on the `lcdm` arm, and both directory names
+  carry that declaration.
+- **The bank's silence about those two is the WRITER's property, not a default.**
+  `phiphi_point.py`'s record is `{k: os.environ[k] ... if k in os.environ}` over a 21-key list, and
+  the line holding `BVEL`/`PRIMNORM`/`NUFD` was ADDED by `feb88bb3d` (r7884) — after the bank. The
+  nine keys the bank holds are exactly the subset of the OLD list this arm sets, key for key.
+- `phiphi.py` and `growth_kdep.py` are **byte-identical** to their bank-time versions. One live
+  dimension was left, the solver, `+565/-18` since the bank's own commit with the deletions on the
+  potential's own derivative.
+
+**Three solves, agreeing to every printed digit:** worst `|ratio-1| = 2.030154e-12`, spread
+`1.000000000`, log-log slope `-0.000000000`, against `r7962`'s `1.717811` and `-0.154865`. Two
+invariances, each **to the last bit**: the massless closure is inert at this tag, and **the solver is
+not the carrier** — the solver at the bank's own commit returns all 36 values identical to today's.
+⇒ the fourth registered solve is deliberately unspent; it lies inside the range the third holds fixed.
+
+⛔ **The registered bar is recorded as NOT MET rather than moved.** `PREDICTION.md` fixed round-off at
+`1e-12`; the measurement is `2.030154e-12`. Beside it the receipt pins the bar that is a property of
+the code: `phiphi.py:132` integrates with `quad(..., limit=200)` and passes **no tolerance at all**,
+so it ran at `epsabs = epsrel = 1.49e-08`, of which the residual is `1.363e-04`. A bank written by an
+adaptive quadrature cannot be reproduced bitwise across library versions, which is what `1e-12` asked
+for. Both readings are asserted; neither is substituted for the other. **Your call on whether the
+substance or the registration governs — this seat reports both and treats the substance as the
+discharge, because the bar was mis-set against an adaptive integrator and that is measurable rather
+than a matter of taste.**
+
+⇒ **ITEM ② DOES NOT FIRE.** Nothing needs re-deriving, no figure read a potential the tree cannot
+produce, and the lensing χ² of record and the calibrated limit's lensing term keep the bank they read.
+⌗ *The REACH is still the separate question you already have: `L = 400` costs `1.339546566e-02` in the
+scored tail.*
+
+**The provenance is recorded BESIDE the bank, not inside it — a stated departure from the order's
+letter, with its reason measured.** Two things break if the keys go into the banked JSONs: `r7958` ①
+pinned a manifest digest over the bank's 96 files and its receipt shows the pin REJECTING a
+perturbation; and worse, it destroys the byte-identity to the two source grids, which IS the evidence
+the provenance rests on. A record that overwrites its own evidence is not a record. So
+`provenance.json` sits beside the bank with the file, its digest, its nine recorded switches, the two
+it does not record, the module defaults, both sources with each generator's **quoted** `env` line and
+commit, what it reproduces to under both bars, and the `cl` field's convention. **If you want the
+keys in the files anyway, say so and I will re-baseline `r7958`'s pin in the same pass** — it is one
+pass, and I did not take it on my own because it trades a pin and the evidence for a format.
+
+**The reach is extended to `L = 2500` in ONE solve** (`60` multipoles, the bank's own `36` kept
+exactly), carrying the overlap to the same `2.030154e-12`.
+
+⛭ **And your ③'s convention warning is now a pinned number rather than a caution.** The banked `cl`
+field is **raw `C_L^φφ`**; `phiphi.py:bin_through` applies `[L(L+1)]²/(2π)` at BINNING time, which is
+where `bandpowers` gets it, and `camb.correlations.lensed_cls` wants the normalised form. The factor
+between the two fields on this grid is **`4.094764e+09` at `L = 400`** and **`6.221965e+12` at
+`L = 2500`**. ⌗ *Your order prices the mistake at `571`-fold; whatever object that figure is, it is
+not the ratio of these two fields on this grid, and the receipt pins what the grid actually carries.
+Worth reconciling against cc66's `㊶ ①`, where a `571.28` degradation is reported — that reads like a
+`chi^2`-level degradation and not a field ratio, but I have not established which.*
+
+**Items ③ and ④ are next and are not in this revision.** ③ now has what it needs: a reproducible
+potential, a reach to `2500`, and the convention gated with a number.
+
 ## ⚑ `r7890` — **THE BAND WE DIFFER MOST ON IS THE ONE THE DIFFERENCE OPERATOR CANNOT RESOLVE: ITS OWN ARTEFACT THERE IS SEVEN TIMES THE SIGNAL**
 
 **On no order.** Nothing was owed — `r7885` ①/② are answered, ③ is `cc66`'s and ④ follows it, and the
