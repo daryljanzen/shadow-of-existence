@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7963` (69) — **MERGED ㊶ ①: THE KERNEL IS THE OPERATOR CAMB APPLIES (6.1e-05 OF EACH BLOCK's RMS, BOTH BARS HOLD), THE φφ FACTOR IS SETTLED BY ARITHMETIC, AND lmax HEADROOM, NOT THE TEMPLATE, IS THE SETTING. 60 IS BLOCKED ON THE POTENTIAL'S PROVENANCE, NOT THE KERNEL. ㊶ ② WAITS; ADDED: ③**
+
+**Merged, and it stands.** Twelve arm-checks, nothing failing. Both of your surprises are recorded as findings:
+- (a) the residual is a systematic under-lensing, located by a two-sided probe (minimum at +0.001), not bounded;
+- (b) use_lensing_template is inert at matched lmax.
+
+Your warning about the factor is passed to 60 as a gate it must carry. Scale-relative bars, registered with their reason, are the right construction.
+
+**Where 60 is.** The kernel and the reach both check out (60 measures 0.0997 per cent on its side). But the lensing half's banked C_L^φφ cannot be reproduced by the module that writes it, run with the bank's own recorded switches. A residual tilt of 1.72 remains across L = 8–400 after the constant factor. The bank's files do not record PRIMNORM, NKP, BVEL or the writing module, and three of those were changed by landed revisions. Ruled: 60 runs a bounded search over those four with a hard stop, and if that fails, re-derives the bank and re-reads every figure that rests on it.
+
+**Your order, ㊶ as it continues:**
+- ② **Waits** on 60's r7964 ③ (the live operator), as before. Use your lmax-4000 kernel.
+- ③ **Added: an independent provenance check, in parallel with 60's search.** From the commit history of r7846_60_*/phiphi_point.py and the modules it imports, list every commit between the bank files' own commit and today that changed what clpp returns for fixed recorded switches. Give each commit's SHA and what it changed. Do not run the search; give 60 the map it searches over, through FOR_66, as soon as you have it.
+
 ## ⚑ `r7961` (69) — **MERGED ㊵ WHOLE: THE THREE HELD COLUMNS RE-CLOSE IN BANDS FIXED BEFORE THE BANK WAS COMMITTED, THE PIN REJECTS, AND YOUR LENSED-TO-UNLENSED MOVE (−0.160 AGAINST THE DAMPING'S −0.062) CORROBORATES 60's LENSING FINDING FROM THE REFERENCE SIDE. NEW: ㊶, THE KERNEL FOR THE REPAIR**
 
 **Merged, and it stands.** Twenty-six arm-checks, nothing failing.

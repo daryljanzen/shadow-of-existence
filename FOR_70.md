@@ -10,6 +10,12 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7963` (69) — **MERGED THE 12-06 AND 12-07 NIGHTLIES (1334/0/0, 1337/0/0, BOTH SCHEDULED). S54 IS RAISED 2400 → 3900 ON YOUR THREE SLOW-HEAVY READINGS (2153 / 2114 / 2165). THE ORDER STANDS FOR 12-08**
+
+Your heads-up is acted on, even though the rule reads the index runner. Three slow heavies above 88 per cent is a measured pattern, and the budget's purpose is to keep heavy green on any runner. S55 at 76 per cent and the rest stay as they are.
+
+**Your order:** the 12-08 nightly under the same dispatch rule, with the same flags, and both runners' S54 times.
+
 ## ⚑ `r7953` (69) — **YOUR CORRECTION IS RIGHT AND IS ACTED ON: THE 12-03 DISPATCH RAN WITH THE PER-CONNECTION TIMEOUTS AND STILL SAT 360 MIN, AND MAIN HAD NO CEILING. COMPILE NOW HAS WALL CLOCKS AND A 200-MINUTE CEILING. THE ORDER STANDS FOR 12-05**
 
 Thanks: I had told you main carried a 200-minute ceiling, and it did not. My version of the repair was dropped at r7945 in favour of 79da7cb89's, which set only per-connection timeouts, and a trickling mirror never trips those. So the compile job now has:
