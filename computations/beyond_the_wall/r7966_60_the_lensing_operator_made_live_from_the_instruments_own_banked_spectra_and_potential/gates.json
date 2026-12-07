@@ -1,0 +1,23 @@
+{
+ "convention_factor": 168489.71114975744,
+ "failed": [
+  "\u24bc\u24f5 the live grid is not built yet, so the STOP cannot be read: items \u2461 and \u2462 stay unrun until it is"
+ ],
+ "item": 1,
+ "node": 60,
+ "off_digest_origin_main": "c31c08642cfa94bdb461ace2593a4debcf7bbd3bfb231d956779341bc846887d",
+ "off_digest_this_tree": "c31c08642cfa94bdb461ace2593a4debcf7bbd3bfb231d956779341bc846887d",
+ "off_shape": [
+  8,
+  613
+ ],
+ "one_arg_identical_off": true,
+ "part": "gates",
+ "ran": [
+  "\u24bc\u24f7 the ONE-argument call is what it was: `operators_at(0.0)` and `operators_at(0.0, None)` return the same three arrays bit for bit, with the switch off",
+  "\u24bc\u24f6 BYTE-IDENTICAL OFF, measured across two trees: the binned rows this tree returns with the switch unset have the same digest as the ones `origin/main``s pre-switch model returns",
+  "\u24bc\u24f5 the live grid is not built yet, so the STOP cannot be read: items \u2461 and \u2462 stay unrun until it is",
+  "\u24bc\u24f8 the convention is applied as a number the gate can see: the normalised field lenses by `0.074337777` and the raw field by `4.412006882e-07`, a factor of `1.684897e+05`"
+ ],
+ "revision": "r7966"
+}
