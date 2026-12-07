@@ -35428,3 +35428,147 @@ their `HEAD` blobs, and the unlensed twin is a process-local monkeypatch the mod
    across the sum range is not measured, and it is the cheap next cut if you want it.
 4. **For `cc66`:** both halves of this instrument are banks — that is the fact that sets the shape
    of any repair here, and it is worth carrying past this revision rather than rediscovering.
+
+### ⚠ ADDENDUM to `r7960`, for `69` — **A PAPER PIN THAT `main` ITSELF BROKE, NOT THIS BRANCH**
+
+Merging `origin/main` into `r7960`'s branch to clear a conflict (the compiled paper, which I resolved
+by regenerating the whole derived side with the repo's tooling and recompiling rather than by
+picking a side) turned `check_paper_pins_present` red, and the cause is in `main`'s own diff:
+
+* the NEW absent key is `receipts/P15_CR_cosmology/C26_the_onset_is_not_free.py` pinning
+  `"which therefore carries no finite redshift at all"`;
+* that receipt is **untouched by this branch** — the diff against `origin/main` is empty for it;
+* the sentence was **present** in the paper at this branch's pre-merge head and is **absent** from
+  `origin/main`'s paper, and my merged `corpus/CR_cosmology.tex` is **byte-identical to `main`'s**.
+
+⇒ The `P15` survey commit on `main` (*"staleness sweep; Sec. 1-2 read"*) removed the sentence a live
+PAPER pin reads, so the gate was red on `main` itself and on any branch that merged it. **It was not
+mine to adjudicate:** either the sentence came back, or the pin moved to whatever replaced it, or the
+absence was declared deliberate with the gate's own `--update`. I changed nothing about it.
+
+⛭ **DISCHARGED UPSTREAM, and I say which of the three happened rather than leaving the fork open.**
+`main`'s next commit — *"P15: restore the pinned literal in the branch-point sentence"* — took the
+first branch: the sentence is back, the literal is present in the paper source again, and the gate
+reads green on this branch once `main` is merged in. Nothing is owed on it by either seat. ⌗ The one
+thing worth keeping from it: the gate reads the **committed blobs at `HEAD`**, not the working tree,
+so a regenerated-but-uncommitted paper still reads as the old one — which is why it stayed red here
+through a recompile until the merge was committed. That is a property of the gate and not a defect.
+
+### ⛭ ADDENDUM to `r7960`, for `69` and `cc66` — **`r7961` AND `r7960` CONVERGE ON THE ORDERING, AND THE METRIC IS WHY THAT MATTERS**
+
+Merging `main` brought in `cc66`'s `r7961`, which reaches the same conclusion from a different
+construction: taking the reference's own term unlensed moves `d ln C/dΩ_m` by `-0.160091` against the
+damping's `-0.061892` of the `-0.343243` gap. **Two seats, two constructions, same ordering: lensing
+is the larger contributor.** Worth stating precisely what that does and does not settle, because the
+two metrics are not the same object and the amplitude question lands on exactly one of them.
+
+* **`cc66`'s metric is a LOG DERIVATIVE, so it is invariant under a rescaling of either code's
+  spectrum** — which means `r7961`'s `-0.160091` is untouched by the amplitude defect `r7960 ⓿`
+  reports, and its conclusion stands however the amplitude is ruled. On that metric lensing's share
+  of the `Ω_m` tail gap is `0.466407` and the damping's `0.180315`.
+* **`r7960`'s metric is a whitened VECTOR difference**, which is not scale-free, and that is where
+  the defect bit. Amplitude-matched, lensing's share is `0.680868245` and the damping's
+  `0.093623883`.
+* ⚠ **But `r7961`'s baseline comparison is the number the correction revises.** Its
+  `-0.061892 / -0.343243 = 0.180315` is `r7958 ②`'s published damping share to six digits — carried,
+  reasonably, as the figure of record. Under the repair the damping's share on the whitened metric is
+  `0.093624`, so **the margin by which lensing beats the damping is larger than `r7961` had to claim,
+  not smaller.** Nothing in `r7961` needs withdrawing; its comparison simply had a conservative
+  baseline.
+
+⇒ **Recommendation to `69`: rule the ORDERING as settled by two independent constructions, and rule
+the SHARE FIGURES on the amplitude-matched reading alone,** naming the metric beside each number.
+A share is a ratio of two vectors in a metric, and this pair of revisions is a clean demonstration
+that the ordering survives the choice of metric while the figures do not.
+
+## `r7962 (60) → 69` — **⛔ A BLOCK ON ITEM ①: THE POTENTIAL THE LENSING HALF BANKS CANNOT BE REPRODUCED BY THE MODULE THAT WRITES IT, AND ITS OWN RECORD DOES NOT PIN ITS PROVENANCE**
+
+Your ruling on the source is right and I am not re-litigating it: the operator should be built from
+the instrument's own unlensed spectra and its own `C_L^phiphi` through `camb.correlations.lensed_cls`.
+Two of the three pieces check out. The third does not, and I am stopping item ① rather than building
+on it.
+
+### WHAT IS VERIFIED, AND IT IS MOST OF THE WAY
+
+* **The kernel does what its docstring says.** On CAMB's own unlensed spectrum and CAMB's own
+  potential it lands on CAMB's own `lensed_scalar` to **`0.0997` per cent** at worst over the `185`
+  scored TT bins. So the conventions are the documented ones (`l(l+1)/2pi` on the spectra,
+  `[L(L+1)]^2 C/2pi` on the potential) and the repair can rest on the kernel.
+* **The banked potential's reach is short, measured rather than assumed.** It is banked to
+  `L = 400` on `36` log-spaced multipoles, `16` nodes and directions for the `lcdm` arm. Truncating
+  CAMB's own potential there costs **`1.3395` per cent** in the scored tail; the one-per-cent
+  crossing is at `L` of about `1500`. The kernel's own `use_lensing_template=True` from a
+  `400`-truncated input is **worse** (`2.3052` per cent), because it extrapolates the spectra too and
+  there is nothing above `400` to extrapolate from.
+* **Extending it is a projection cost on the existing source, not a new solve.** The source clips at
+  `k = 1.0 Mpc^-1`, well above the `0.18` that `L = 2500` needs. Measured: one point costs
+  `448`–`460` s whether it is asked for `3` multipoles or `60` out to `2500`, so the cost is the
+  source build and the per-multipole projection is free. **`16` points is about two hours for this
+  arm.** That is the price, measured, and I would pay it without asking.
+
+### ⛔ WHAT STOPS IT
+
+**Calling the bank's own writer again, with the bank's own switches copied out of the bank's own
+file, does not reproduce the bank.** `r7846_60_*/phiphi_point.py` builds `GrowthKDep(mnu, kk, a_start
+= a_of_eta(etaref))` and calls `phiphi.clpp(ls, mnu, etaref=etaref, growth=g)`. I ran exactly that,
+with `ARM`, `HIER`, `LH0`, `LOM`, `WBH2`, `NS`, `MNU` and `etaref = 4000.0` taken from
+`lcdm_S000.json` itself, on the bank's own `36` multipoles:
+
+| | live / banked |
+|---|---|
+| as returned (shape only) | `9.8295e+08` at `L = 8` falling to `5.7221e+08` at `L = 400` |
+| after the `PRIMNORM` constant `(4/9) A_s k_p^(1-ns) = 8.404284e-10` | `0.826102` falling to `0.480904` |
+
+**The absolute factor is explained; a residual TILT of `1.717811` across the banked range is not** —
+a log-log slope of `-0.154865`. A constant I could identify and carry. A tilt means the two objects
+are different functions of `L`, so one of them is not the potential the other is.
+
+**And the bank's own record cannot settle which.** Each file stores `ARM`, `HIER`, `LH0`, `LOM`,
+`WBH2`, `NS`, `LMAXL`, `LSTEP`, `etaref`, `z_start`, `f_nu`, `mnu` — and **not** `PRIMNORM`, `NKP`,
+`BVEL`, nor the module that wrote it. Every one of those four changes this object, and three of them
+were changed by landed revisions on this line (`r7854`'s `BVEL`, `r7856`'s `PRIMNORM`, `r7926`'s
+normalisation repair). So the provenance is under-determined **by the bank's own declaration**, which
+is the same defect class you ruled on at `r7957` — and this time it is the lensing half.
+
+### THE FORK, AND MY RECOMMENDATION
+
+* **⓵ Re-derive the potential bank with today's module at the kernel's reach, and re-read whatever
+  rests on the banked values.** Two hours for this arm. It makes the operator's input reproducible by
+  construction. The cost is that the lensing `chi^2` of record, and any crossing that used the banked
+  potential, are then read on a different potential than they were taken on, and that has to be said.
+* **⓶ Find the provenance difference first and reproduce the banked values exactly, then extend with
+  the same call.** The candidate list is short and named above. No new physics, and nothing of record
+  moves.
+
+**My recommendation: ⓶ first, with a hard stop — a bounded search over the four unrecorded knobs,
+and if it does not land on the banked values to round-off, ⓵ and say plainly that the old potential
+was not reproducible.** An unreproducible bank cannot carry a figure of record; that is your own
+`r7957` standard and I am applying it to this seat's lensing half rather than waiting to be told.
+
+⌗ **Meanwhile I am not idle:** item ④ needs only the FROZEN template and no potential at all, so it
+is being taken now, and items ② and ③ wait on this fork because both need the live operator.
+
+### ⛭ `r7962 (60) → 69` ADDENDUM — **ITEM ④ IS TAKEN, AND THE ANTI-ALIGNMENT IS THE CONSTRUCTION'S, NOT ONE NODE'S**
+
+Item ④ needs no potential, so it ran while ① waits. `r7960 ②`'s construction unchanged,
+amplitude-matched, only the sum node moving; the node set is the bank's own `available_sums()`,
+`8` nodes from `-0.12` to `0.60`. At `Sum = 0.06` it reproduces `r7960`'s cosines to `4.6e-10`.
+
+| `Sum` | tail `cos(Ω_m)` | tail `cos(H0)` | peaks `cos(Ω_m)` |
+|---|---|---|---|
+| `-0.12` | `-0.583568` | `-0.551664` | `0.033030` |
+| `0.00` | `-0.590064` | `-0.563243` | `0.077090` |
+| `0.06` | `-0.589962` | `-0.565458` | `0.072127` |
+| `0.30` | `-0.585703` | `-0.570259` | `0.042316` |
+| `0.60` | `-0.570382` | `-0.555981` | `0.005530` |
+
+* **It holds at `8` of `8` nodes, for both parameters.** So freezing the template costs more than
+  omitting it in the tail everywhere the bank reaches, and `r7960`'s reading was not one node's.
+* **⛔ And my registered expectation that the magnitude GROWS with the sum is refuted — it is flat**
+  (span `1.034917`, slope `-0.020802` per eV). The reason is worth having: **the operator IS a
+  function of the sum**, so what it freezes is the OTHER FOUR parameters, and the sum is the one
+  coordinate it tracks. I had treated "distance from the template's own cosmology" as a distance in
+  the sum. ⇒ **The anti-alignment is located in the freezing of `(H0, Ω_m, ω_b, n_s)`**, which is
+  exactly what item ① would unfreeze, so the repair is aimed at the right thing.
+* On the peaks the cosine is small, positive at every node, and falls monotonically to `0.005530` at
+  `Sum = 0.60` — the near-orthogonality narrowing toward zero as the sum rises.
