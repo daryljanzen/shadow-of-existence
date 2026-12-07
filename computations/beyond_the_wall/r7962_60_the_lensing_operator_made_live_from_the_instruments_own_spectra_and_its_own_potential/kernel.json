@@ -1,0 +1,107 @@
+{
+ "at": 0.06,
+ "camb_version": "2.0.4",
+ "cuts": [
+  400,
+  600,
+  800,
+  1000,
+  1250,
+  1500,
+  2000,
+  2500
+ ],
+ "failed": [],
+ "item": 1,
+ "kernel_vs_camb": {
+  "n_scored": 185,
+  "n_tail": 29,
+  "worst_scored": 0.0009969846734656507,
+  "worst_tail": 0.0009969846734656507
+ },
+ "lowest_cut_under_one_per_cent": 600,
+ "node": 60,
+ "part": "kernel",
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "pp_bank": {
+  "dir": "r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pp_full",
+  "files": 16,
+  "lmax_values": [
+   400.0
+  ],
+  "point_counts": [
+   36
+  ]
+ },
+ "ran": [
+  "\u24c4\u24f6\u1d43 the instrument`s own potential is banked to `L = 400` on `36` log-spaced multipoles per node, `16` nodes and directions for this arm -- an order of magnitude short of the `2500` the kernel`s docstring asks for and short of the `1996` the score reads to",
+  "\u24c4\u24f5 the kernel does what its docstring says: on CAMB`s own unlensed spectrum and CAMB`s own potential it lands on CAMB`s own lensed spectrum to `0.0997` per cent at worst over the scored TT bins, so the two conventions -- `l(l+1)/2pi` on the spectra and `[L(L+1)]^2/2pi` on the potential -- are the ones it documents",
+  "\u24c4\u24f6 truncating the potential at the instrument`s banked `L = 400` changes the lensed spectrum by `1.3395` per cent at worst over the scored TT bins and `1.3395` per cent over the tail, so the banked reach CANNOT feed the kernel as it stands",
+  "\u24c4\u24f6\u1d47 and the kernel`s own extrapolation does not rescue the banked reach either: from a `400`-truncated input it is out by `2.3052` per cent at worst, because it extrapolates the spectra as well as the potential and there is nothing above `400` to extrapolate FROM"
+ ],
+ "revision": "r7962",
+ "seconds": 4.6,
+ "shapes": {
+  "lensed": [
+   2651,
+   4
+  ],
+  "potential": 2651,
+  "unlensed": [
+   2651,
+   4
+  ]
+ },
+ "template_route": {
+  "lmax_returned": 2500,
+  "worst_scored": 0.02305182062225697
+ },
+ "truncation": [
+  {
+   "cut": 400,
+   "worst_scored": 0.013395465661515282,
+   "worst_tail": 0.013395465661515282
+  },
+  {
+   "cut": 600,
+   "worst_scored": 0.008107584489342012,
+   "worst_tail": 0.008107584489342012
+  },
+  {
+   "cut": 800,
+   "worst_scored": 0.005733643955560197,
+   "worst_tail": 0.005733643955560197
+  },
+  {
+   "cut": 1000,
+   "worst_scored": 0.004054473948019721,
+   "worst_tail": 0.004054473948019721
+  },
+  {
+   "cut": 1250,
+   "worst_scored": 0.002066909131987704,
+   "worst_tail": 0.002066909131987704
+  },
+  {
+   "cut": 1500,
+   "worst_scored": 0.000977411185232091,
+   "worst_tail": 0.000977411185232091
+  },
+  {
+   "cut": 2000,
+   "worst_scored": 0.0006911116592285271,
+   "worst_tail": 0.0006911116592285271
+  },
+  {
+   "cut": 2500,
+   "worst_scored": 0.00014870184396009734,
+   "worst_tail": 0.00014870184396009734
+  }
+ ]
+}
