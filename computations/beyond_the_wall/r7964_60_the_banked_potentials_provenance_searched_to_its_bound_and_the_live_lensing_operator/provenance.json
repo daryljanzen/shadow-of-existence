@@ -1,0 +1,50 @@
+{
+ "bank": "beyond_the_wall/r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pp_full/lcdm_S000.json",
+ "bank_sha256": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+ "byte_identical_sources": [
+  {
+   "commit": "",
+   "env_line": "env BVEL=1 PRIMNORM=1 PPARM=\"$arm\" PPTAG=\"$tag\" PPOUT=\"$OUT\" ARM=lcdm LH0=\"$h0\" LOM=\"$om\" WBH2=\"$wb\" NS=\"$ns\" \\",
+   "generator": "r7860_60_the_polarisation_blocks_wired_the_spread_reconciled_and_the_bank_committed/gen_phiphi_bvel1_primnorm1.sh",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1"
+  },
+  {
+   "commit": "",
+   "env_line": "env BVEL=1 NUFD=1 PRIMNORM=1 PPARM=\"$arm\" PPTAG=\"$tag\" PPOUT=\"$OUT\" ARM=lcdm LH0=\"$h0\" LOM=\"$om\" WBH2=\"$wb\" NS=\"$ns\" \\",
+   "generator": "r7870_60_the_separating_grid_the_corrected_control_and_the_cache_that_relabelled_a_column/gen_phiphi_nufd_only.sh",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
+  }
+ ],
+ "cl_field_convention": "raw C_L^phiphi; [L(L+1)]^2/(2 pi) is applied at binning time by phiphi.py:bin_through, which is where bandpowers gets it",
+ "item": 1,
+ "module_defaults": {
+  "KMAX": 1.0,
+  "KMIN": 0.0002,
+  "NKP": 220
+ },
+ "node": 60,
+ "part": "provenance",
+ "recorded_beside_the_bank_not_inside_it": "r7958 pinned a manifest digest over the bank and the receipt shows the pin rejecting a perturbation; editing the banked JSONs would break that pin and would also destroy the byte-identity that is the provenance evidence",
+ "recorded_switches": {
+  "ARM": "lcdm",
+  "HIER": "1",
+  "LH0": "67.40",
+  "LMAXL": "2000",
+  "LOM": "0.3150",
+  "LSTEP": "8",
+  "MNU": "0.00",
+  "NS": "0.965",
+  "WBH2": "0.0224"
+ },
+ "reproduced_to": {
+  "quad_epsrel_the_bank_was_written_at": 1.49e-08,
+  "registered_bar": 1e-12,
+  "registered_bar_met": false,
+  "worst_abs_rel": 2.030154e-12
+ },
+ "revision": "r7964",
+ "switches_the_writer_of_that_era_did_not_record": {
+  "BVEL": "1",
+  "PRIMNORM": "1"
+ }
+}
