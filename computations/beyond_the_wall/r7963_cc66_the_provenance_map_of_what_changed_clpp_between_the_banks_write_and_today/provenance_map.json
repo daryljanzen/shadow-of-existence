@@ -1,0 +1,247 @@
+{
+ "NH_zero_when_off": true,
+ "anchor_bank_bytes": {
+  "date": "2026-11-25",
+  "sha": "3724cd74c16feb996dd44ed3b35003ca0cb2c48c"
+ },
+ "anchor_legs_commit": {
+  "date": "2026-12-05",
+  "sha": "527337deb9dc83fd89ce43b7324eff3209b8c202"
+ },
+ "closure": [
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi_point.py",
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi.py",
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/growth_kdep.py",
+  "computations/beyond_the_wall/ACOUSTIC_two_arm.py",
+  "storyboard_receipts/RD_diffusion_direct.py"
+ ],
+ "commits_per_file": {
+  "computations/beyond_the_wall/ACOUSTIC_two_arm.py": [
+   {
+    "date": "2026-11-26",
+    "sha": "d3a5c68e4b4d0b17083a4566527e1a2e2bdd06e3",
+    "subject": "r7876+60 (3): NUPERT, the Fermi-Dirac fluid approximation -- byte-identical off, refuses to run half, and the closure now holds exactly"
+   },
+   {
+    "date": "2026-11-26",
+    "sha": "058761342c9a34d010757666508f4d2388ad51a9",
+    "subject": "r7878+60 (1): NUPARTS and NUCA \u2014 the three changes made separately selectable without touching one `else` branch"
+   },
+   {
+    "date": "2026-11-26",
+    "sha": "15862d0cd86309a9b8a743c015fa71d9b3ac4003",
+    "subject": "r7878+60: the exact sound speed divided by the wrong clock, and the correction is a no-op here"
+   },
+   {
+    "date": "2026-11-26",
+    "sha": "bfcab72f2824c8fc131fb409e97d20a4dc896d2a",
+    "subject": "r7882+60: the hierarchy is built behind its switch, and all three switch arms pass"
+   },
+   {
+    "date": "2026-11-26",
+    "sha": "5979fae76f15b4cc8f6bf950289964cf6f4b3cc7",
+    "subject": "r7882: seed the hierarchy on both arms, and register the floor under the massless limit"
+   }
+  ],
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/growth_kdep.py": [],
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi.py": [],
+  "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi_point.py": [
+   {
+    "date": "2026-11-27",
+    "sha": "feb88bb3d931b829645fca03de57d43e6d681b8e",
+    "subject": "r7884: JOBS=1 confirmed, and the lensing half had no provenance gate at all"
+   }
+  ],
+  "storyboard_receipts/RD_diffusion_direct.py": []
+ },
+ "declared_but_absent": [
+  "BVEL",
+  "CRH0",
+  "CROM",
+  "LEAFGEOM",
+  "LEAFSCALES",
+  "LMAXNU",
+  "NQ",
+  "NUFD",
+  "NUHIER",
+  "PRIMNORM",
+  "QMAXNU",
+  "ZSTART"
+ ],
+ "declared_switches": [
+  "ARM",
+  "BVEL",
+  "CRH0",
+  "CROM",
+  "HIER",
+  "LEAFGEOM",
+  "LEAFSCALES",
+  "LH0",
+  "LMAXL",
+  "LMAXNU",
+  "LOM",
+  "LSTEP",
+  "MNU",
+  "NQ",
+  "NS",
+  "NUFD",
+  "NUHIER",
+  "PRIMNORM",
+  "QMAXNU",
+  "WBH2",
+  "ZSTART"
+ ],
+ "declared_switches_before_seven": [
+  "ARM",
+  "CRH0",
+  "CROM",
+  "HIER",
+  "LEAFGEOM",
+  "LEAFSCALES",
+  "LH0",
+  "LMAXL",
+  "LOM",
+  "LSTEP",
+  "MNU",
+  "NS",
+  "WBH2",
+  "ZSTART"
+ ],
+ "dnp_sites": 2,
+ "feb88bb3d_code_lines": [
+  "+                          'BVEL', 'NUFD', 'PRIMNORM', 'NUHIER', 'NQ', 'LMAXNU', 'QMAXNU',"
+ ],
+ "generator": "computations/beyond_the_wall/r7870_60_the_separating_grid_the_corrected_control_and_the_cache_that_relabelled_a_column/gen_phiphi_nufd_only.sh",
+ "generator_lcdm_env": [
+  "ARM",
+  "BVEL",
+  "LH0",
+  "LOM",
+  "NS",
+  "NUFD",
+  "PPARM",
+  "PPOUT",
+  "PPTAG",
+  "PRIMNORM",
+  "WBH2"
+ ],
+ "guarded_by_nupert": {
+  "058761342": {
+   "all_under_nupert": true,
+   "sites": 2
+  },
+  "15862d0cd": {
+   "all_under_nupert": true,
+   "sites": 2
+  }
+ },
+ "nuhier_call_sites": [
+  1511,
+  1532,
+  1959,
+  2202,
+  2541,
+  2873,
+  2943
+ ],
+ "nush_call_sites": [
+  1524,
+  1961,
+  2196,
+  2537,
+  2874,
+  2945
+ ],
+ "nush_identity": true,
+ "phi_bitwise_identical": true,
+ "phi_worst_rel": 0.0,
+ "probe": {
+  "n": 220,
+  "nkp_anchor": 220,
+  "nkp_new": 220,
+  "secs_anchor": 725.797057390213,
+  "secs_new": 711.858948469162
+ },
+ "recorded_switches": {
+  "ARM": "lcdm",
+  "HIER": "1",
+  "LH0": "67.40",
+  "LMAXL": "2000",
+  "LOM": "0.3150",
+  "LSTEP": "8",
+  "MNU": "0.00",
+  "NS": "0.965",
+  "WBH2": "0.0224"
+ },
+ "seven_keys_commit": {
+  "date": "2026-11-27",
+  "sha": "feb88bb3d931b829645fca03de57d43e6d681b8e"
+ },
+ "sha256_bank": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+ "sha256_legs": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+ "switches_unset_at_write": [
+  "LMAXNU",
+  "NQ",
+  "NUCA",
+  "NUHIER",
+  "NUPARTS",
+  "NUPERT",
+  "NUSHOFF",
+  "QMAXNU"
+ ],
+ "verdict_class_1_count": 0,
+ "window": {
+  "left": "3724cd74c16feb996dd44ed3b35003ca0cb2c48c",
+  "right": "1197d50b7aa98a2191c57bc6db41d91041d30e98"
+ },
+ "window_commits": [
+  {
+   "date": "2026-11-26",
+   "files": [
+    "computations/beyond_the_wall/ACOUSTIC_two_arm.py"
+   ],
+   "sha": "d3a5c68e4b4d0b17083a4566527e1a2e2bdd06e3",
+   "subject": "r7876+60 (3): NUPERT, the Fermi-Dirac fluid approximation -- byte-identical off, refuses to run half, and the closure now holds exactly"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    "computations/beyond_the_wall/ACOUSTIC_two_arm.py"
+   ],
+   "sha": "058761342c9a34d010757666508f4d2388ad51a9",
+   "subject": "r7878+60 (1): NUPARTS and NUCA \u2014 the three changes made separately selectable without touching one `else` branch"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    "computations/beyond_the_wall/ACOUSTIC_two_arm.py"
+   ],
+   "sha": "15862d0cd86309a9b8a743c015fa71d9b3ac4003",
+   "subject": "r7878+60: the exact sound speed divided by the wrong clock, and the correction is a no-op here"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    "computations/beyond_the_wall/ACOUSTIC_two_arm.py"
+   ],
+   "sha": "bfcab72f2824c8fc131fb409e97d20a4dc896d2a",
+   "subject": "r7882+60: the hierarchy is built behind its switch, and all three switch arms pass"
+  },
+  {
+   "date": "2026-11-26",
+   "files": [
+    "computations/beyond_the_wall/ACOUSTIC_two_arm.py"
+   ],
+   "sha": "5979fae76f15b4cc8f6bf950289964cf6f4b3cc7",
+   "subject": "r7882: seed the hierarchy on both arms, and register the floor under the massless limit"
+  },
+  {
+   "date": "2026-11-27",
+   "files": [
+    "computations/beyond_the_wall/r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers/phiphi_point.py"
+   ],
+   "sha": "feb88bb3d931b829645fca03de57d43e6d681b8e",
+   "subject": "r7884: JOBS=1 confirmed, and the lensing half had no provenance gate at all"
+  }
+ ]
+}

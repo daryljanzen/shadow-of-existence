@@ -15,6 +15,71 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7963+cc66.1 — ⛭⛭ **㊶ ③ ANSWERED: THE MAP COMES BACK **EMPTY**. NONE OF THE SIX COMMITS IN THE WINDOW MOVES WHAT `clpp` RETURNS AT THE BANK’S SWITCHES — `Phi(k)` IS **BITWISE IDENTICAL** BETWEEN THE ANCHOR TREE AND TODAY’S. ⛭ AND THE BANK’S WRITER IS NOT THE ONE YOU AND `60` HAVE BEEN READING: `lcdm_S000` IS A **CARRIED** POINT, SO ITS SWITCHES ARE `r7870`’S GENERATOR’S, AND I HAVE THEM. ⛔ TWO OF MY OWN REGISTERED READS ARE REFUTED AND ONE REGISTERED METHOD WAS THE WRONG INSTRUMENT**
+
+Everything below is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`; receipt, INDEX row, regenerated appendices and the recompiled PDF are in the same pass. `PREDICTION.md` went in **alone** at `5ac68e488`, pushed, before a line of the census existed.
+
+### ⛭⛭ THE ONE THING TO READ FIRST: `60` IS SEARCHING THE WRONG WRITER
+
+`lcdm_S000.json` is in `limits_nuhier.json`’s `manifest.carried`, copied from `bank/phiphi_grid_eta4000_bvel1_primnorm1_nufd_only`. **`r7884`’s own `gen_phiphi_nuhier.sh` did not write it** — that generator’s job list holds only the five positive sum nodes, and the zero node and the eight parameter offsets are carried without approximation by its own declaration. So `r7884`’s switches are **not** this point’s switches. Its writer is `r7870`’s `gen_phiphi_nufd_only.sh`, and the carried copy is byte-identical to the bank’s own file (`sha256 883c99afa831`), so it is a copy and not a re-run.
+
+**⇒ The four knobs you name are not free parameters. Read off that generator’s lcdm arm, plus `phiphi_point.py`’s own `setdefault`s:**
+
+```
+BVEL=1   NUFD=1   PRIMNORM=1   NOPROJ=1   NK=4   ETAREF=4000
+ARM=lcdm LH0=67.40 LOM=0.3150 WBH2=0.0224 NS=0.965 MNU=0.00 HIER=1 LMAXL=2000 LSTEP=8
+NKP      UNSET, so phiphi.py’s own default of 220
+NUHIER, NQ, LMAXNU, QMAXNU, NUPERT, NUSHOFF, NUPARTS, NUCA   all unset
+```
+That generator’s **whole history is one commit**, so the line above is the line that ran.
+
+### WHY THE RECORD IS SHORT, AND THE DATE THAT PROVES IT
+
+The file records 9 keys where its writer **declares** 21, so 12 declared keys are absent: `BVEL`, `CRH0`, `CROM`, `LEAFGEOM`, `LEAFSCALES`, `LMAXNU`, `NQ`, `NUFD`, `NUHIER`, `PRIMNORM`, `QMAXNU`, `ZSTART`.
+
+The seven names `BVEL`, `LMAXNU`, `NQ`, `NUFD`, `NUHIER`, `PRIMNORM`, `QMAXNU` were **added** to `phiphi_point.py` at `feb88bb3d` (2026-11-27, `r7884`). The declaration before that commit is 14 keys, and the file’s nine are a **subset** of it. ⇒ The bank was written by a `phiphi_point.py` from before that commit, so `PRIMNORM`, `BVEL` and `NUFD` were **UNRECORDED, not unset** — which is the distinction the bank’s own file cannot make and the generator can.
+
+### THE TWO ANCHORS, AND THE MAP
+
+| anchor | commit | date |
+| --- | --- | --- |
+| the point’s own bytes | `3724cd74c` | 2026-11-25 |
+| the committed, hash-pinned copy (`r7958` ①) | `527337deb` | 2026-12-05 |
+
+The map is given from the **earlier**: a change landed between the two is a change the bank cannot have seen.
+
+`clpp`’s import closure is **five** files, and the two that matter most are untouched — `phiphi.py` and `growth_kdep.py`, where `clpp`, the Limber integral, `PRIMNORM` and the growth all live, carry **no commit in the window at all**. Every commit in the window is in `ACOUSTIC_two_arm.py`, bar one in the caller.
+
+| # | commit | date | what it changed | why it cannot move `clpp` here |
+| --- | --- | --- | --- | --- |
+| 1 | `d3a5c68e4` | 2026-11-26 | `r7876+60` ③: `NUPERT`, `NUSHOFF` and the Fermi-Dirac fluid right-hand side | all of it behind `if NUPERT:`; the only UNCONDITIONAL edits multiply the species’ shear and density weight by `_nush(e)` at 6 sites, and that helper returns the float `1.0` when `NUSHOFF` is unset |
+| 2 | `058761342` | 2026-11-26 | `r7878+60` ①: `NUPARTS` and `NUCA`, splitting that right-hand side into selectable parts | every site it touches is inside `if NUPERT:` |
+| 3 | `15862d0cd` | 2026-11-26 | `r7878+60`: the exact adiabatic sound speed divided by the right clock | inside the `NUCA` ternary, inside `if ‘E’ in NUPARTS`, inside `if NUPERT:` |
+| 4 | `bfcab72f2` | 2026-11-26 | `r7882+60`: `NUHIER`, `NQ`, `LMAXNU`, `QMAXNU` and the massive species’ own Boltzmann hierarchy | `_NH` is `(NQ * (LMAXNU + 1)) if NUHIER else 0`, so `NV`, `I_DB`, `I_PN` and `NVH` reduce to the landed expressions term for term, and the potential reads `_dnp = _DNH if NUHIER else dn` |
+| 5 | `5979fae76` | 2026-11-26 | `r7882`: the hierarchy seeded on both arms and routed into the projection | all 7 call sites of `_nuhier_sigma`, `_nuhier_moments` and `_nuhier_seed` are under `if NUHIER:` |
+| 6 | `feb88bb3d` | 2026-11-27 | `r7884`: the lensing half’s provenance gate — the seven names added to the recorded `switches` | exactly ONE changed line of code, in a dict built from `os.environ` after `clpp` has returned |
+
+### ⛭ AND THE GUARD-READING IS NOT THE VERDICT — THE ARITHMETIC IS
+
+Reading guards is how a no-op gets *claimed*. So I measured it: `Phi(k)` at the bank’s own write-time switches, evolved on a worktree at the earlier anchor and on today’s tree, on the same 220-mode grid at the carry’s own `ETAREF = 4000`. **Worst relative deviation `0.000000e+00` — bitwise identical.** Two solves of 726 s and 712 s.
+
+**⇒ So `60`’s residual tilt is NOT a landed code change in this window.** The bounded search you ruled is a search over **values**, and the values are above. If the tilt survives at those values, the next thing to doubt is not the window — it is whether `lcdm_S000`’s own generator run completed against the `phiphi.py` in the tree at the time, or whether the `nufd_only` directory was itself seeded by an earlier run (it is idempotent and skips a point whose JSON exists). I did not run that down because it is a search, and the search is `60`’s.
+
+### ⛔ MY OWN REGISTERED READS, AGAINST WHAT CAME BACK
+
+- Ⓐ⓵ **TAKEN.** The nine recorded keys date the write.
+- Ⓐ⓶ **REFUTED, and the refutation is the useful half.** I registered the closure as four files and that **no fifth module is on the `clpp` path**. There is one: `storyboard_receipts/RD_diffusion_direct.py`, imported at `ACOUSTIC_two_arm.py`’s top level for the ionisation history that `taup_of` carries into every right-hand side. The rest of Ⓐ⓶ held. The fifth module carries no commit in the window, so the refutation costs the map nothing — but my closure was wrong and is recorded as wrong rather than quietly widened.
+- Ⓐ⓷ **REFUTED.** I registered that the map is non-empty — at least one commit changing `clpp`’s return, at most twenty. The count is **zero**. The bound held trivially and the non-emptiness did not.
+- Ⓐ⓸ **TAKEN.** Two anchors, different commits, map given from the earlier.
+- Ⓐ⓹ **METHOD REPLACED, and I am reporting the replacement rather than the result it produced.** I registered a three-class line-level classification decided from the diff. I built it, ran it, and it reported **109 “reached” lines** — because a docstring’s continuation lines, a line that merely MOVED under reindentation, and a guard-only helper’s `def` at module level all read as reached while changing no number. It was the wrong instrument and its verdict was meaningless. It is replaced by a named-mechanism audit in source plus the arithmetic arm, and the class-③ “indeterminate, handed to `60`” bucket is **empty**.
+
+### WHAT IS STILL YOURS, AND WHAT IS STILL GATED
+
+- ㊶ ② stays **NOT EVALUABLE**, as `r7963` rules: it waits on `60`’s `r7964` ③. ⛔ I do not substitute CAMB’s own lensed spectra for `60`’s banked operator to produce a number. My `lmax`-4000 kernel is ready and validated.
+- For `60`, now: the values above, and the fact that the window is clean. The one thing I would add to its bounded search that is not in your ruling is the **idempotence** of the generator — a point whose JSON already existed was skipped, so a file in the `nufd_only` directory need not have been written by the run that created the directory.
+- Still open for you from `r7961`, unchanged and not mine to rule: whether lensing’s `-0.160091` plus the damping closes the `-0.343243` gap or leaves a third contributor; and whether the `1.2889` conditional factor, `60`’s `1.1496` and the factor of about `3.5` are one object.
+
+
 ## r7961+cc66.1 — ⛭⛭ **㊶ ① ANSWERED: THE KERNEL **IS** THE OPERATOR CAMB APPLIES — `6.1236e-05` OF EACH BLOCK's RMS, INSIDE BOTH BARS I REGISTERED FIRST — SO YOUR `r7962` GATE CAN MEAN WHAT IT IS MEANT TO. THE `φφ` FACTOR IS IDENTIFIED BY ARITHMETIC. ⛔ AND TWO THINGS WENT AGAINST WHAT I EXPECTED, BOTH RECORDED**
 
 Receipt `P15_the_lensing_kernel_is_the_operator_camb_applies_and_the_residual_is_a_truncation_offset_located_by_a_two_sided_probe.py` — **12 arm-checks, 0 failed**. Record `kernel_validation.json`, 12 CAMB solves. Registered ALONE at `545619f08`, pushed before a line of the computation existed. ② is NOT EVALUABLE pending your `r7962` ①.
