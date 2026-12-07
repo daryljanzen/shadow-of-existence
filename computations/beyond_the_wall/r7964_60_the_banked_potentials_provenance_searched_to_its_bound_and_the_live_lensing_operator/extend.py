@@ -23,7 +23,10 @@ gate is an identity and not an interpolation.
   `C_L^phiphi`.  `phiphi.py:bin_through` applies `[L(L+1)]^2 / (2 pi)` at BINNING TIME, and that
   is where `bandpowers` gets it.  The kernel `camb.correlations.lensed_cls` wants the NORMALISED
   form, so the extension writes BOTH fields and names which is which, rather than leaving a reader
-  to guess -- a 571-fold error at `L = 400` that still looks plausible.
+  to guess.  ⌗ *`r7963` ③ prices the mistake at `571`-fold; on this grid the factor between the two
+  fields is measured and written out, `4.094764e+09` at the bank's own edge `L = 400` and
+  `6.221965e+12` at `L = 2500`, so whatever object the order's figure is, it is not this one and
+  the gate pins what this grid actually carries.*
 """
 import glob
 import io
@@ -84,10 +87,16 @@ def env_line_of(gen_rel):
 
 
 def last_commit(path_rel):
+    """the commit that last touched this generator, read from the repository root
+
+    ⌗ *The first version ran `git log` from `computations/` with a path relative to the ROOT, so
+    every lookup returned the empty string and the record carried no commit at all.  The root is
+    two levels up from `beyond_the_wall`, not one.*
+    """
+    root = os.path.dirname(os.path.dirname(BW))
     try:
         out = subprocess.check_output(['git', 'log', '-1', '--format=%h %ad', '--date=short',
-                                       '--', path_rel], cwd=os.path.dirname(BW),
-                                      stderr=subprocess.DEVNULL)
+                                       '--', path_rel], cwd=root, stderr=subprocess.DEVNULL)
         return out.decode().strip()
     except Exception:
         return ''
@@ -140,6 +149,18 @@ def main():
       sha(bankf) == digest, digest[:16])
 
     # ---- the extension, one solve --------------------------------------------------------------
+    #: ⌗ `PROV_ONLY=1` writes the provenance record and stops, so the sidecar can be regenerated
+    #: without re-spending the 484 s source solve whose own record is already committed.
+    #: ⛔ *Never re-run a long job for reassurance; only on a tree that actually changed.*
+    if os.environ.get('PROV_ONLY') == '1':
+        print('\n  PROV_ONLY=1: the provenance record is written and the solve is NOT re-spent; '
+              'the extension`s own record stands at %s' % os.path.basename(EXT))
+        print('\n' + '=' * 104)
+        print('  %d check(s), %d failed   [%.1f s] -> %s'
+              % (len(RAN), len(FAILS), time.time() - t0, os.path.basename(PROV)))
+        for f in FAILS:
+            print('    FAILED: %s' % f)
+        return 1 if FAILS else 0
     for v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'):
         os.environ[v] = '1'
     for k, v in sorted(dict(sw, BVEL='1', PRIMNORM='1', NOPROJ='1', NK='4',

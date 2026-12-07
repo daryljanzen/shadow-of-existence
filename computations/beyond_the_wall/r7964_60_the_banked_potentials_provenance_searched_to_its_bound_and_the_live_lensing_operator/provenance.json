@@ -3,13 +3,13 @@
  "bank_sha256": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
  "byte_identical_sources": [
   {
-   "commit": "",
+   "commit": "75dc06466 2026-11-23",
    "env_line": "env BVEL=1 PRIMNORM=1 PPARM=\"$arm\" PPTAG=\"$tag\" PPOUT=\"$OUT\" ARM=lcdm LH0=\"$h0\" LOM=\"$om\" WBH2=\"$wb\" NS=\"$ns\" \\",
    "generator": "r7860_60_the_polarisation_blocks_wired_the_spread_reconciled_and_the_bank_committed/gen_phiphi_bvel1_primnorm1.sh",
    "grid": "phiphi_grid_eta4000_bvel1_primnorm1"
   },
   {
-   "commit": "",
+   "commit": "4d3dcf780 2026-11-25",
    "env_line": "env BVEL=1 NUFD=1 PRIMNORM=1 PPARM=\"$arm\" PPTAG=\"$tag\" PPOUT=\"$OUT\" ARM=lcdm LH0=\"$h0\" LOM=\"$om\" WBH2=\"$wb\" NS=\"$ns\" \\",
    "generator": "r7870_60_the_separating_grid_the_corrected_control_and_the_cache_that_relabelled_a_column/gen_phiphi_nufd_only.sh",
    "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only"
