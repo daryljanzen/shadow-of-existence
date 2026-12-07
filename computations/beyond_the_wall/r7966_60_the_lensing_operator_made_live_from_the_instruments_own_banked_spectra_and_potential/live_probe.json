@@ -1,0 +1,29 @@
+{
+ "convention_factor": 168489.71114975744,
+ "edge_rule_difference": {
+  "REE": 0.0007796712079095602,
+  "RTT": 0.00044025034990835543
+ },
+ "failed": [],
+ "item": 1,
+ "lmax_dense": 4000,
+ "node": 60,
+ "part": "probe",
+ "potential": "r7964_60_the_banked_potentials_provenance_searched_to_its_bound_and_the_live_lensing_operator/extended_L2500.json",
+ "potential_reach": [
+  8,
+  2500
+ ],
+ "ran": [
+  "\u24ce\u24f5 the two POTENTIAL-edge rules differ on the scored range by `4.402503e-04` (TT) and `7.796712e-04` (EE), which is what the instrument`s silence below `L = 8` and above `L = 2500` is worth",
+  "\u24ce\u24f6 THE CONVENTION IS SEPARATED BY ARITHMETIC: with the NORMALISED field the TT operator departs from identity by `0.074337777`, with the RAW field by `4.412006882e-07` -- a factor of `1.684897e+05`, so feeding the raw field does not lens at all"
+ ],
+ "revision": "r7966",
+ "scored": [
+  100,
+  1996
+ ],
+ "tag": "S000",
+ "tt_departure_normalised": 0.07433777651489759,
+ "tt_departure_raw": 4.4120068820596714e-07
+}
