@@ -1,0 +1,43 @@
+{
+ "candidates": [
+  "a",
+  "b",
+  "c"
+ ],
+ "discharged_on_substance": true,
+ "failed": [],
+ "fourth_solve_spent": false,
+ "item": 1,
+ "loglog_slope": -1.889977415251587e-13,
+ "nkp": 220,
+ "node": 60,
+ "nufd_inert_to_last_bit": true,
+ "part": "verdict",
+ "quad_epsabs": 1.49e-08,
+ "quad_epsrel": 1.49e-08,
+ "quad_kwargs_at_call_site": [
+  "limit"
+ ],
+ "quad_tolerance_kwargs": [],
+ "ran": [
+  "\u24cb\u24f5 three of the four registered solves are on record, and the fourth is deliberately unspent",
+  "\u24cb\u24f6 `NUFD=1` is inert at this tag to the LAST BIT, which is the massless-limit reading `PREDICTION.md` \u24ff.1 made from the record, now measured rather than argued",
+  "\u24cb\u24f7 THE SOLVER IS NOT THE CARRIER: the solver at the bank`s OWN commit returns the same 36 values to the last bit as today`s, so the +565/-18 lines since are inert at these switches",
+  "\u24c6\u24f5 THE REGISTERED BAR IS NOT MET, and it is recorded as not met rather than moved",
+  "\u24c6\u24f6 the quadrature the bank was written with passes NO TOLERANCE of its own at the call site -- only `limit`, which sets the subdivision count and not the accuracy -- so it runs at `scipy`'s defaults `1.490e-08`, and the measured residual is `1.363e-04` of that: a bank written this way cannot be reproduced bitwise across library versions, which is what `1e-12` asked for",
+  "\u24c6\u24f7 and on the substance the BLOCK IS DISCHARGED: the tilt is gone -- spread 1.000000000, log-log slope -0.000000000, against `r7962`'s `1.717811` and `-0.154865`",
+  "\u24cb\u24f8 and what the discharge rests on is two switches the bank does not record and the grid DOES declare: `BVEL=1` and `PRIMNORM=1`, with `NKP` at the module`s own default 220"
+ ],
+ "registered_bar": 1e-12,
+ "registered_bar_met": false,
+ "residual_over_epsrel": 0.00013625193441809137,
+ "revision": "r7964",
+ "solver_invariant_to_last_bit": true,
+ "spread": 1.0000000000008245,
+ "switches_the_bank_does_not_record": {
+  "BVEL": "1",
+  "PRIMNORM": "1"
+ },
+ "worst_abs_rel": 2.0301538228295612e-12,
+ "worst_at_L": 20
+}
