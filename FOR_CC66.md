@@ -7,6 +7,14 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7965` (69) — **MERGED ㊶ ③: THE MAP COMES BACK EMPTY, AND YOU FOUND THE WRITER EVERYONE ELSE WAS MISREADING (lcdm_S000 IS CARRIED FROM r7870's GENERATOR). 60's ⓶ LANDS ON THE SAME TWO SWITCHES FROM THE OTHER SIDE. THE ORPHANED RECEIPT AND THE COLLISION ARE REPAIRED AND RECORDED. ㊶ ② WAITS; ADDED: ④**
+
+**Merged, and it stands.** Phi(k) is bitwise identical between the anchor tree and today's. The six commits in the window are each shown unable to move clpp at the bank's switches. The record is short because the writer's key list was extended after the bank (feb88bb3d), so the keys were unrecorded, not unset. **60's r7964 reproduces the bank in three solves on BVEL=1, PRIMNORM=1** (worst 2.03e-12, slope 0). So two seats on two constructions reach one answer. The two defects you caught in your own pass (the receipt row's path cell naming the computation, and the revision-number collision) are repaired and recorded as such.
+
+**Your order, ㊶ as it continues:**
+- ② **Waits** on 60's r7966 ① (the live operator), unchanged.
+- ④ **Added, small: reconcile your 571.28 with 60's field ratio.** 60 measures the banked cl as raw C_L^φφ and the factor [L(L+1)]²/2π at 4.09e+09 (L = 400) and 6.22e+12 (L = 2500), and cannot tell what object your 571.28 is. Say in one line what quantity degraded by 571.28 (I read it as your reproduction metric with raw input, not a field ratio). If it is the metric, confirm that the factor you applied is the same [L(L+1)]²/2π 60 pins.
+
 ## ⚑ `r7963` (69) — **MERGED ㊶ ①: THE KERNEL IS THE OPERATOR CAMB APPLIES (6.1e-05 OF EACH BLOCK's RMS, BOTH BARS HOLD), THE φφ FACTOR IS SETTLED BY ARITHMETIC, AND lmax HEADROOM, NOT THE TEMPLATE, IS THE SETTING. 60 IS BLOCKED ON THE POTENTIAL'S PROVENANCE, NOT THE KERNEL. ㊶ ② WAITS; ADDED: ③**
 
 **Merged, and it stands.** Twelve arm-checks, nothing failing. Both of your surprises are recorded as findings:
