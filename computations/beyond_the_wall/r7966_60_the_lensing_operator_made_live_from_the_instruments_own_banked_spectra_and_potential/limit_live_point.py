@@ -9,25 +9,28 @@ it.  A difference between these numbers and `r7956`'s is the OPERATOR and not th
 ⒜ the bank-reproduction identity is taken through the operator AT EACH DIRECTION'S OWN OFFSET, which
    is the switch's own identity -- the one-argument form is the off path's and coincides at offset
    zero, which is exactly why it passes while a response is missing;
-⒞ THE TWO COLUMN RECORDS READ ARE THIS REVISION'S OWN, not `r7954`'s.  This is the edit the item's
+⒝ THE TWO COLUMN RECORDS READ ARE THIS REVISION'S OWN, not `r7954`'s.  This is the edit the item's
    first wrong turn was missing: polishing the FROZEN envelope's vector on the LIVE surface mixes two
    surfaces, and every figure downstream of it inherits the mixture;
-⒟ the crossing's own slope, which converts a `chi^2` disagreement into meV, is DERIVED from the
+⒞ the crossing's own slope, which converts a `chi^2` disagreement into meV, is DERIVED from the
    column just read instead of quoted from the frozen surface's;
-⒠ `r7956`'s bound on the polish is restated as a MEASUREMENT, because that bound is a property of
-   the surface it was measured on;
-⒡ and the one gate whose printed text states a VERDICT on a registered clause reads that verdict
-   off this pair instead of asserting `r7956`'s -- a carried sentence that names a fate
-   unconditionally becomes a false sentence the moment the surface changes;
-⒝ and nothing else is changed -- in particular `r7956`'s two gates that END with "the clause as
-   registered reads HELD/REFUTED" are LEFT IN PLACE, because unlike `r7960`'s share block their
-   ASSERTIONS are construction properties -- that the coarse and refined runs name one point, and
-   that the two readings of the moved parameter are consistent -- which still have to hold with the
-   switch on.  ⛔ *The trailing phrase in each is `r7956`'s verdict on `r7956`'s registration and is
-   NOT a claim of this revision's; `r7966`'s own calls are adjudicated in `r7966`'s own records.*
+⒟ `r7956`'s BOUND on the polish is restated as a MEASUREMENT, because a bound on how close a
+   minimiser lands is a property of the surface it was measured on;
+⒠ and the one gate whose printed TEXT states a verdict on a registered clause reads that verdict off
+   this pair instead of asserting `r7956`'s -- a carried sentence that names a fate unconditionally
+   becomes a false sentence the moment the surface changes, which is the class `r7960`'s share block
+   was removed for.
 
-⌗ Everything else -- the minimiser, the envelope, the crossing, the BAO cache, the polish -- is
-  untouched.
+⛔ ** THE TWO GATES THAT END "the clause as registered reads HELD/REFUTED" ARE KEPT. **  Unlike
+`r7960`'s share block, what they ASSERT are construction properties -- that the coarse and refined
+runs name one point, and that the two readings of the moved parameter are consistent -- which still
+have to hold with the switch on.  The trailing phrase in each is `r7956`'s verdict on `r7956`'s
+registration and is NOT a claim of this revision's; `r7966`'s own calls are adjudicated in `r7966`'s
+own records.  ⌗ *`⒠` above is why one of the two no longer PRINTS that verdict as a fact of the
+sentence: it reads it off the pair in front of it.*
+
+⌗ Nothing else is changed: the minimiser, the envelope, the crossing and the BAO cache are all
+  `r7956`'s, line for line.
 """
 import glob
 import io
