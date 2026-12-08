@@ -206,11 +206,16 @@ LONG = {
     #   FOUR-WAY on the same container, the runner itself at `--jobs 4` against C59 and two of the
     #   heaviest P15 receipts: 231s. **  Both well inside the cap it crossed.
     #   ⇒ *** SO NEITHER LOCAL FIGURE REPRODUCES THE KILL, and the contention spread measured here is
-    #       1.18x rather than the 1.7x the rule carries.  The only reading of this file ON THE RUNNER
-    #       is the kill, and a kill is a LOWER BOUND and not a cost: over 600s. ***  The rule is
-    #       therefore applied to that bound rather than to a local number that cannot see it:
-    #       600 x 1.7 = 1020 -> 1200, the next 300s step.  ⌗ *Nothing here claims 600s IS the cost; a
-    #       later reading on the runner can raise this, as it raised the two entries above.*
+    #       1.18x rather than the 1.7x the rule carries.  THE RUNNER IS THE DIFFERENCE, and its one
+    #       reading at the time of this declaration was the kill -- a LOWER BOUND and not a cost: over
+    #       600s at a 522-receipt scope. ***  The rule is applied to that bound rather than to a local
+    #       number that cannot see it: 600 x 1.7 = 1020 -> 1200, the next 300s step.
+    #   ⛭ AND THE FIRST READING UNDER THE DECLARATION CONFIRMS THE RUNNER AND NOT THE FILE: 497s on
+    #       the runner at a 16-receipt scope (run 48124883837), against 196s here -- a factor of 2.5,
+    #       which is the factor the two entries above read for this same family (2.07x and 2.35x).
+    #       ⌗ *The budget stays at 1200 rather than the 900 that reading alone would give, because
+    #         the scope that killed it was 522 and not 16, and a budget has to cover the scope it
+    #         crossed.  A later reading can still raise it, as it raised the two entries above.*
     # ⌗ AND THE MECHANISM IS `F1`'s RATHER THAN GENERIC CONTENTION: this receipt RUNS SEVEN CLOSED
     #   RECEIPTS as subprocesses, serially, inside its own wall.  Timed one at a time here: 149.5s of
     #   the 196s is those seven, and 137.4s of that is a single one of them, whose own cost grows with
@@ -220,7 +225,7 @@ LONG = {
     #   this receipt's own arbiter text set, so the push selected 522 receipts into the scoped suite
     #   against the 414 of main at `c4abff55f5`, whose record reads `0 over timeout` with this same
     #   receipt in its scope list.*
-    'S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py': 1200,  # r7968+60.1 (60): over 600 on the runner (run 48085745810); measured 196s alone and 231s four-way, one container
+    'S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py': 1200,  # r7968+60.1 (60): over 600 on the runner at a 522-receipt scope (run 48085745810), then 497s at a 16-receipt scope under the declaration (run 48124883837); measured 196s alone and 231s four-way, one container
     # ⛭ RE-DECLARED r7017+70.1 (70), 1800 -> 2100, on ⑧'s sweep of the class.  This entry was
     # "measurement plus headroom" and predates the 1.7x rule every entry below uses.  It is the ONE
     # declaration whose number sits below its own rule's product: 1302 x 1.7 = 2213.
