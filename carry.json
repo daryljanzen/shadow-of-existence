@@ -135,14 +135,5 @@
     "unmeasured": true
    }
   }
- },
- "claude/shadow-of-existence-setup-6awafl": {
-  "suite": {
-   "receipts/L_probability/S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py": {
-    "gates": [],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48067806858",
-    "since": "c4abff55f512629d51610c77ef29aa4a27e96a6c"
-   }
-  }
  }
 }
