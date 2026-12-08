@@ -17,11 +17,12 @@ difference and the direction is unreadable whichever way it comes out.
   on the landed grid and then refined with `r7954`'s own four-extra-node rule inside its own
   bracketing interval -- `_read` takes the crossing by LINEAR interpolation, so on the landed grid a
   crossing is a line drawn across `50` meV.
-⛭⛭ ** CARRIED, NOT RETYPED, WITH FOUR MARKED EDITS (`⛭ r7966`): ** ⒜ the free column read is THIS
+⛭⛭ ** CARRIED, NOT RETYPED, WITH FIVE MARKED EDITS (`⛭ r7966`): ** ⒜ the free column read is THIS
 revision's own; ⒝ the direction is gated on THIS revision's own free crossing, with `r7956`'s
 `131.92` kept as the quoted comparator; ⒞ the bound is re-derived from this revision's own free
 column by `r7956`'s own construction; ⒟ the like-for-like is against `r7956`'s three, and the stop
-rule `r7957` retired is a report.  ⛔ *The two gates whose trailing phrase reads "the clause as
+rule `r7957` retired is a report; ⒠ the ORDERING is a report too, because unlike `Ⓗ⓵` and `Ⓗ⓷` it is
+not a consequence of the premise but a finding about the operator.  ⛔ *The two gates whose trailing phrase reads "the clause as
 registered reads HELD/REFUTED" carry `r7956`'s verdict on `r7956`'s registration, NOT a call of
 `r7966`'s; `r7966`'s own calls are adjudicated in `r7966`'s own records.*
 
@@ -118,7 +119,7 @@ def main():
                polish_gap_chi2=polish_gap, bao_cell_chi2=cell, chi2_at_fixed_point=chi2_fix,
                held_values=dict(NS=x_fix[I_NS], WB=x_fix[I_WB]))
 
-    #: ⛭⛭ r7966 EDIT 1 OF 4 -- THE FREE COLUMN IS THIS REVISION'S OWN, NOT `r7954`'s.  `Ⓗ⓶`
+    #: ⛭⛭ r7966 EDIT 1 OF 5 -- THE FREE COLUMN IS THIS REVISION'S OWN, NOT `r7954`'s.  `Ⓗ⓶`
     #:   below asserts that each held column sits AT OR ABOVE the free column at every node and
     #:   meets it at the node -- the premise the direction reasons from.  Against `r7954`'s totals
     #:   that compares a LIVE held column with a FROZEN free one, so the difference would be the
@@ -272,7 +273,7 @@ def main():
                  ('%.4f' % cr[k]) if cr[k] is not None else 'not reached',
                  ('%+.4f' % (cr[k] - FREE_MEV)) if cr[k] is not None else '--', REF_HELD[k]))
     reached = [k for k in cr if cr[k] is not None]
-    #: ⛭⛭ r7966 EDIT 2 OF 4 -- THE DIRECTION IS READ AGAINST THIS REVISION'S OWN FREE CROSSING.
+    #: ⛭⛭ r7966 EDIT 2 OF 5 -- THE DIRECTION IS READ AGAINST THIS REVISION'S OWN FREE CROSSING.
     #:   `r7956`'s clause names `131.92` meV, which is the FROZEN free column's crossing.  The
     #:   argument this gate reasons FROM is that a hold at the free column's own optimum RESTRICTS
     #:   the same minimisation, so the held total is pointwise at or above THAT column's and crosses
@@ -291,7 +292,7 @@ def main():
       '; '.join('%s %.4f (%+.4f live, %+.4f frozen)'
                 % (k, cr[k], cr[k] - FREE_LIVE_MEV, cr[k] - FREE_MEV) for k in
                 ('ns_held', 'wb_held', 'both_held') if cr[k] is not None))
-    #: ⛭⛭ r7966 EDIT 3 OF 4 -- THE BOUND IS RE-DERIVED FROM THIS REVISION'S OWN FREE COLUMN,
+    #: ⛭⛭ r7966 EDIT 3 OF 5 -- THE BOUND IS RE-DERIVED FROM THIS REVISION'S OWN FREE COLUMN,
     #:   construction unchanged.  `134.0` meV is where the FROZEN free column's total exceeds its
     #:   own total AT THE NODE by `2.71` -- the most a hold whose column meets the free one at the
     #:   node can loosen, since above the node the held total is at or above the free one.  That
@@ -323,7 +324,7 @@ def main():
     print('  ' + '-' * 102)
     mv = {k: (cr[k] - R7954_HELD[k]) if cr[k] is not None else None for k in R7954_HELD}
     out['move_vs_r7954_meV'] = mv
-    #: ⛭⛭ r7966 EDIT 4 OF 4 -- THE LIKE-FOR-LIKE IS AGAINST `r7956`'s THREE, AND THE RULE IS A
+    #: ⛭⛭ r7966 EDIT 4 OF 5 -- THE LIKE-FOR-LIKE IS AGAINST `r7956`'s THREE, AND THE RULE IS A
     #:   REPORT.  Two changes, one reason each.  ⓜ `r7954`'s three were held at ITS OWN envelope
     #:   point; `r7956`'s were held at the re-derived optimum, which is what this run also does, so
     #:   `r7956`'s are the only figures from which a difference is THE OPERATOR and nothing else --
@@ -383,10 +384,25 @@ def main():
     out['ordering_reference'] = ord_ref
     print('    instrument  %s' % ' < '.join('%s %.4f' % (k, cr[k]) for k in ord_ins))
     print('    reference   %s' % ' < '.join('%s %.2f' % (k, REF_HELD[k]) for k in ord_ref))
-    g('Ⓗ⓹ the instrument`s three come out in the SAME order as the reference`s three (both held '
-      'tightest, then `n_s` held, then `omega_b` held), so the two codes now agree on which channel '
-      'carries what and not only on the sign',
-      ord_ins == ord_ref, 'instrument %s against reference %s' % (ord_ins, ord_ref))
+    #: ⛭⛭ r7966 EDIT 5 OF 5 -- REPORTED, NOT REQUIRED, and this one is not the same class as the
+    #:   four above.  `Ⓗ⓵` and `Ⓗ⓷` are CONSEQUENCES of the premise `Ⓗ⓶` asserts -- a hold at the free
+    #:   column's own optimum restricts the same minimisation, so the held total is pointwise at or
+    #:   above the free one and crosses earlier -- and that argument does not care which surface it
+    #:   runs on.  The ORDERING does: that the three come out in the reference's order is a FINDING
+    #:   of `r7956`'s about the frozen operator, not a consequence of anything, so whether it
+    #:   survives the live one is this revision's question and a gate requiring it would answer the
+    #:   question by assuming it.
+    _same = ord_ins == ord_ref
+    g('Ⓗ⓹ THE ORDERING, REPORTED: the instrument`s three come out %s the reference`s '
+      '(reference: both held tightest, then `n_s` held, then `omega_b` held), so on this operator '
+      'the two codes %s on which channel carries what.  ⌗ *`r7956` found them in the SAME order on '
+      'the frozen operator; that is `r7956`s finding, and whether it survives is what this line '
+      'measures*'
+      % ('in the SAME order as' if _same else 'in a DIFFERENT order from',
+         'agree' if _same else 'do not agree'),
+      len(ord_ins) == 3, 'instrument %s against reference %s -- %s'
+      % (ord_ins, ord_ref, 'same' if _same else 'DIFFERENT'))
+    out['ordering_matches_reference'] = bool(_same)
 
     out['gates_ran'], out['gates_failed'] = len(RAN), len(FAILS)
     out['ruler_clipped'] = int(r_bank.clipped)

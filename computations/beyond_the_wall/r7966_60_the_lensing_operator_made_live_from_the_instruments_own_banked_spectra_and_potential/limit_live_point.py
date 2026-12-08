@@ -5,7 +5,7 @@ asks for the limit re-read against `131.92` and `114.10`, which are THIS file's 
 record; so it must be this file, with the switch on, and not a second minimisation that resembles
 it.  A difference between these numbers and `r7956`'s is the OPERATOR and not the method.
 
-** THE EDITS ARE FOUR, EACH MARKED `⛭ r7966` AT ITS OWN SITE: **
+** THE EDITS ARE FIVE, EACH MARKED `⛭ r7966` AT ITS OWN SITE: **
 ⒜ the bank-reproduction identity is taken through the operator AT EACH DIRECTION'S OWN OFFSET, which
    is the switch's own identity -- the one-argument form is the off path's and coincides at offset
    zero, which is exactly why it passes while a response is missing;
@@ -16,6 +16,9 @@ it.  A difference between these numbers and `r7956`'s is the OPERATOR and not th
    column just read instead of quoted from the frozen surface's;
 ⒠ `r7956`'s bound on the polish is restated as a MEASUREMENT, because that bound is a property of
    the surface it was measured on;
+⒡ and the one gate whose printed text states a VERDICT on a registered clause reads that verdict
+   off this pair instead of asserting `r7956`'s -- a carried sentence that names a fate
+   unconditionally becomes a false sentence the moment the surface changes;
 ⒝ and nothing else is changed -- in particular `r7956`'s two gates that END with "the clause as
    registered reads HELD/REFUTED" are LEFT IN PLACE, because unlike `r7960`'s share block their
    ASSERTIONS are construction properties -- that the coarse and refined runs name one point, and
@@ -88,7 +91,7 @@ def main():
     print('\n  Ⓤ  THE REPAIR IS IN FORCE, READ OFF THE LIVE MODULE AND NOT ASSUMED')
     print('  ' + '-' * 102)
     mod0 = M3.Model3('lcdm')
-    #: ⛭ r7966 EDIT 1 OF 2 -- through the operator at each direction's OWN offset, which is the
+    #: ⛭ r7966 EDIT 1 OF 5 -- through the operator at each direction's OWN offset, which is the
     #: switch's identity; at offset zero it is the one-argument form `r7956` used.
     worst = 0.0
     for j, k in enumerate(M3.KEYS4):
@@ -107,7 +110,7 @@ def main():
     # ── Ⓕ⓸ one point, not two: the refined run cannot be worse than the coarse at a shared node ──
     print('\n  Ⓕ⓸  THE COARSE AND REFINED RUNS NAME ONE POINT, NOT TWO')
     print('  ' + '-' * 102)
-    #: ⛭⛭ r7966 EDIT 2 OF 4 -- THE TWO RECORDS READ ARE THIS REVISION'S OWN AND NOT `r7954`'s.
+    #: ⛭⛭ r7966 EDIT 2 OF 5 -- THE TWO RECORDS READ ARE THIS REVISION'S OWN AND NOT `r7954`'s.
     #:   The gate below asserts that the coarse and refined runs WHOSE POINT ITEM ② WILL HOLD AT name
     #:   one point.  Read from `r7954` it would assert that of the FROZEN pair -- `r7954`'s own
     #:   property, already on its own record -- and the vector polished below would then be the
@@ -137,7 +140,7 @@ def main():
     #:   envelope is reproducible to the ORDER of that threshold, not exactly -- here to `3.0e-06`,
     #:   some thirty times it.  What items ① and ② actually need is the fixed node and the nodes
     #:   that set the crossing, and those are asserted instead.
-    #: ⛭⛭ r7966 EDIT 3 OF 4 -- THE CROSSING'S OWN SLOPE IS DERIVED FROM THE COLUMN JUST READ.
+    #: ⛭⛭ r7966 EDIT 3 OF 5 -- THE CROSSING'S OWN SLOPE IS DERIVED FROM THE COLUMN JUST READ.
     #:   `r7956` quoted `59.4` chi^2/eV off `r7954`'s refined calibrated column; that is a property
     #:   of the FROZEN surface.  The quantity being computed is how far a `chi^2` disagreement moves
     #:   THIS column's crossing, so the slope has to be this column's.  ⌗ *With the switch off this
@@ -156,14 +159,27 @@ def main():
     out['induced_crossing_uncertainty_meV'] = float(induced_meV)
     print('    worst disagreement %0.3e chi^2; at the crossing`s own slope of %.1f chi^2/eV that '
           'is %0.3e meV' % (out['worst_abs_disagreement'], slope, induced_meV))
+    #: ⛭⛭ r7966 EDIT 5 OF 5 -- THE SECOND HALF OF THIS SENTENCE IS MEASURED, NOT ASSERTED.
+    #:   `r7956` found its registered clause REFUTED on the frozen pair and wrote that verdict, with
+    #:   its locus, into the sentence the gate PRINTS.  On this pair it is not refuted: no shared
+    #:   node has the refined run worse by more than `closed_envelope`'s own `1e-7`.  A carried gate
+    #:   whose text states a verdict unconditionally prints a false sentence the moment the surface
+    #:   changes, which is the class `r7960`'s share block was removed for -- so the clause's fate
+    #:   and its locus are read off THIS pair, and `r7956`'s own fate stays named as `r7956`'s.
+    _held = out['Fq4_as_registered_holds']
+    _loc = (max(rises, key=lambda k: rises[k]) if rises
+            else max(shared, key=lambda s: rt[s] - ct[s]))
     g('Ⓕ⓸ the two runs agree EXACTLY at the fixed node `0.06` and to `%0.3e` chi^2 at every other '
       'shared node, which at the crossing`s own slope is `%0.3e` meV -- so the fixed point is one '
-      'point and not two, and the crossings are unaffected.  ⛔ My registered clause said the '
-      'refined run can never be WORSE at a shared node; that is REFUTED (`+%0.3e` at `Sigma = 0`), '
-      'because `closed_envelope` declines an improvement below `1e-7` and the two runs` pools '
-      'diverge once any node does -- the envelope is reproducible to that threshold`s order, not '
-      'exactly, and this is the restatement'
-      % (out['worst_abs_disagreement'], induced_meV, out['worst_refined_minus_coarse']),
+      'point and not two, and the crossings are unaffected.  ⛔ `r7956`s clause was that the refined '
+      'run can never be WORSE at a shared node, and on THIS pair it %s: the largest excursion in '
+      'that direction is `%+0.3e` at `Sigma = %s`, %s `closed_envelope`s own `1e-7` threshold -- '
+      'below which it declines an improvement, so the envelope is reproducible to that threshold`s '
+      'order and not exactly.  ⌗ *`r7956` found the same clause REFUTED on the frozen pair; that is '
+      '`r7956`s fate, recorded there*'
+      % (out['worst_abs_disagreement'], induced_meV,
+         'HOLDS' if _held else 'is REFUTED', out['worst_refined_minus_coarse'], _loc,
+         'inside' if _held else 'above'),
       rt[FIXED_NODE] == ct[FIXED_NODE] and out['worst_abs_disagreement'] < 1e-4
       and induced_meV < 1e-3,
       'fixed node identical: %s; worst elsewhere %0.3e chi^2 -> %0.3e meV; the clause as '
@@ -203,7 +219,7 @@ def main():
     print('    polished                            %16.8f   improvement %+0.6e' % (c_pol, gap))
     print('    component moves, in grid steps      %s'
           % '  '.join('%s %.3e' % (k, moves[i]) for i, k in enumerate(M3.KEYS4)))
-    #: ⛭⛭ r7966 EDIT 4 OF 4 -- A MEASUREMENT WHERE `r7956` HAD A BOUND, and the reason is the whole
+    #: ⛭⛭ r7966 EDIT 4 OF 5 -- A MEASUREMENT WHERE `r7956` HAD A BOUND, and the reason is the whole
     #:   point of the switch.  `r7956`'s clause is that the envelope's own vector IS the minimum, to
     #:   `1e-3` in `chi^2`.  That is a property of the FROZEN surface it was measured on.  With the
     #:   operator live the surface is a different function, so whether two runs of Nelder-Mead land
