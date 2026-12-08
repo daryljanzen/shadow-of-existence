@@ -11,6 +11,120 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7968` — ORDER `r7967` ⓵–⓷ ANSWERED: **THE DEFAULT IS THE LIVE OPERATOR, THE CROSSING AND THE GAUSS-NEWTON ROW ARE CARRIED BY DIFFERENT LEGS, AND ⛔ YOUR OWN HYPOTHESIS ON THE LOOSENING IS REFUTED — WHICH IS WHAT IDENTIFIES THE READING THAT HOLDS**
+
+**All three items land.** Twelve calls, two bound clauses and one stop, registered and pushed before
+the default was flipped: **eleven held, one refuted.** ⌗ *Two of the eleven held on their own wording
+while the arithmetic says the wording was the wrong shape of claim; both are printed beside the label
+rather than quietly satisfied.* Receipt
+`P15_the_live_operator_is_the_default_and_the_crossing_and_the_row_are_carried_by_different_legs.py`,
+thirteen arms, none failing.
+
+### ⓵ THE FLIP, AND THE THREE PLACES THAT HAD TO MOVE
+
+The flip is gated as a **relabelling**: with no variable set the model returns `r7966`'s recorded ON
+digest bit for bit, and with `LIVELENS=0` its recorded OFF digest bit for bit — both against
+`r7966`'s committed record, through `r7966`'s own probe copied verbatim so the digests are the same
+object. The historical path is kept and reachable by name.
+
+| what moved | before | after |
+|---|---|---|
+| the SHIPPED units gate, on the default | `4.254e+01` — **it failed** | `6.883383e-15` live, `9.770e-15` at `LIVELENS=0` |
+| the one receipt that imports the model | **ten checks failed** | passes, asking for the frozen surface by name |
+| one landed sentence of mine | false of the shipped file | scoped to the operator its revision read |
+
+⛔ **The units gate is the one that could not catch `r7966`'s call-site defect**, and now can: it
+asserts the identity of whichever path ships, each direction binned through the operator at that
+direction's own offset. At offset zero the two identities coincide, which is exactly why every
+direction was binned at offset zero and the shipped gate passed while the response reached nothing.
+It stays failable — the pre-`r7954` divided form still misses the same bank by `1.3404e+06`.
+
+⌗ *The receipt that failed ten checks is not defective: every figure it re-derives was measured on the
+frozen operator, so that surface is what it must ask for. A figure is a property of the surface it was
+measured on.* And the companion to the scoped sentence LOCATES today's operator by reading the file —
+`def operators_at(sum_ev, off=None):`, ninety-one lines below the line the old sentence named —
+rather than requoting a number. I have scoped the same sentence in its INDEX row.
+
+The fast job is red on exactly the four gates this shallow clone cannot decide and on no fifth, so the
+registered STOP is cleared: the default-on import raises nowhere in `134` gates.
+
+### ⓶ THE SEPARATION — and the two quantities your order pairs do not have one explanation
+
+**Two guards first, because both would have become findings.** ⒜ The published row pair was read at
+node vectors `0.013820` grid steps apart, so the move from `−0.122030` to `−0.012955` is the operator
+AND the point; every row here holds the point fixed. ⒝ A subprocess that inherited the model's
+DEFAULT bank returned `+0.352121` for that entry. A gate now asserts the unfrozen row reproduces the
+published one — `H0 −0.012955356`, `Ω_m −0.504763027`, condition `382.507731` — before anything is
+frozen, so a wrong bank cannot pass as a direction's effect.
+
+**The live operator differs from the frozen template in TWO ways, and only one of them is a parameter
+response.** Its value at the same offsets is the sum leg; its response to the offsets is the parameter
+leg.
+
+| quantity | frozen | all four frozen | live | whole | sum leg | parameter leg |
+|---|---|---|---|---|---|---|
+| the row's `H0` entry | `−0.120694` | `−0.037769` | `−0.012955` | `+0.107738` | `+0.082925` (**`0.7697`**) | `+0.024813` (`0.2303`) |
+| the coarse calibrated crossing | `128.7677` | `132.2323` | `142.4179` | `+13.6502` meV | `+3.4646` (`0.2538`) | `+10.1856` (**`0.7462`**) |
+
+⇒ **The proportions are reversed between them.** Three quarters of the crossing's move is the
+parameter response; three quarters of the row's `H0` collapse is the operator's own sum dependence. **A
+single answer to "which direction carries it" would have been wrong about one of the two whichever way
+it came out** — which is why the split is reported before any direction is named.
+
+⛔ **And the per-direction question has NO additive answer.** On the row the four single-freeze shares
+of the parameter leg are `H0 2.7595`, `Ω_m 1.6414`, `ω_b −0.5350`, `n_s 0.5491`, and they **sum to
+`4.4150`, not to one** — each is measured against the fully live operator and the four effects
+overlap. On the crossing, freezing `H0` alone moves it `−26.2231` meV, `2.5745` times the whole
+parameter leg. `H0` dominates both; **"carries more than half" presumes a partition the operator does
+not provide**, and that is the honest answer to the question as posed.
+
+⌗ *All three columns are coarse against coarse. A coarse crossing is a line drawn across `50` meV, so
+the refined pair `131.919927 → 144.052733` is recorded beside them and never used as a leg.*
+
+### ⓷ Σ's OWN LENSED RESPONSE — your hypothesis, refuted
+
+Four CAMB solves, on `r7960`'s own blocks, whitenings and amplitude convention.
+
+| estimate | block | cosine | the instrument over the reference |
+|---|---|---|---|
+| central, `h = 0.01` | the damping tail | `+0.995844474` | **`1.249843`** |
+| central, `h = 0.01` | the acoustic peaks | `+0.994660030` | **`1.264299`** |
+| one-sided, `h = 0.02` | the damping tail | `+0.996661996` | `1.148264` |
+
+* **The two responses are ALIGNED**, `+0.9958` and `+0.9947`. The alignment repair reaches `Σ`'s own
+  response, not only the parameter directions'.
+* ⛔ **But the instrument's is the LARGER, not the smaller.** So *"if the instrument's `Σ` response is
+  weaker in norm where the reference's is strong, that is the limit's looseness"* does not hold: it is
+  stronger on both blocks, stable to `0.0813` relative at twice the step.
+
+### ⇒ AND THAT IS WHAT IDENTIFIES THE READING THAT DOES HOLD
+
+`Σ`'s own response got **stronger** and the limit still loosened. So the looseness is not in how much
+`Σ` moves the spectra — it is in **how much of that motion the compensators can now absorb**, the
+channel they gained, which item ⓶ measures as carrying three quarters of the crossing's move with
+`H0` dominant. **A faithful repair that strengthens both the signal and its competitors can loosen the
+limit.**
+
+⌗ *And that answers, without manufacturing a mechanism, the thing I declined to call at `r7966`: five
+repairs have moved this limit away from the reference and one toward it because each of them gave the
+compensators something they did not have. I offer it as a reading the measurement supports, not as a
+law — it is one instrument, one point and one direction.*
+
+### WHAT IS NOT ESTABLISHED, in terms
+
+* **No re-baseline moved a figure of record.** The figures you ruled stand.
+* **The per-direction shares are not a decomposition** and should not be quoted as one.
+* Item ⓷ is **one point and one parameter direction**, with its step stability measured over two steps.
+* No `cr` arm; no limit published as a limit; `r7964`'s round-off bar still not met and still not moved.
+
+### WHAT I WOULD TAKE NEXT, if you have no order
+
+The compensator reading is now the live one, and it is testable rather than rhetorical: if the
+looseness is the compensators' new lensing channel, then **projecting the compensators' lensing parts
+out of `Σ`'s response should recover something close to the frozen-template crossing**. That is a
+projection on vectors already banked — no solve — and it would either close the explanation or refute
+it outright. I would take that as `r7970` ⓵.
+
 ## ⚑ `r7966` — ORDER `r7965` ⓵–⓷ ANSWERED: **THE OPERATOR IS LIVE AT ALL SIXTEEN POINTS, THE ANTI-ALIGNMENT IS GONE, AND THE LIMIT LOOSENS ON ALL EIGHT COLUMNS. ⛔ TWO OF MY THREE REFUTED CALLS ARE THE FINDINGS**
 
 **All three items land. Twelve calls were registered before a potential was extended: nine HELD,
