@@ -17,6 +17,14 @@ difference and the direction is unreadable whichever way it comes out.
   on the landed grid and then refined with `r7954`'s own four-extra-node rule inside its own
   bracketing interval -- `_read` takes the crossing by LINEAR interpolation, so on the landed grid a
   crossing is a line drawn across `50` meV.
+⛭⛭ ** CARRIED, NOT RETYPED, WITH FOUR MARKED EDITS (`⛭ r7966`): ** ⒜ the free column read is THIS
+revision's own; ⒝ the direction is gated on THIS revision's own free crossing, with `r7956`'s
+`131.92` kept as the quoted comparator; ⒞ the bound is re-derived from this revision's own free
+column by `r7956`'s own construction; ⒟ the like-for-like is against `r7956`'s three, and the stop
+rule `r7957` retired is a report.  ⛔ *The two gates whose trailing phrase reads "the clause as
+registered reads HELD/REFUTED" carry `r7956`'s verdict on `r7956`'s registration, NOT a call of
+`r7966`'s; `r7966`'s own calls are adjudicated in `r7966`'s own records.*
+
 ⌗ Threads are NOT pinned here, matching `r7954`'s own conditions.  Item ① established that pinning
   changes nothing in this score (`_reeval.py`, both ways identical).
 """
@@ -43,6 +51,10 @@ OUT = os.path.join(HERE, 'held.json')
 #: held columns the stop rule is measured against
 FREE_MEV = 131.92
 R7954_HELD = {'ns_held': 153.54, 'wb_held': 144.72, 'both_held': 153.41}
+#: ⛭ r7966 -- and `r7956`'s OWN three, at ITS re-derived point, which is the like-for-like this
+#: order names: both runs hold at the free column's own optimum, so only the OPERATOR differs.
+R7956_HELD = {'ns_held': 114.16301734, 'wb_held': 120.82261977, 'both_held': 108.98909493}
+R7956_FREE = 131.91992668
 #: the reference's three, from the order
 REF_HELD = {'ns_held': 31.26, 'wb_held': 31.87, 'both_held': 30.19}
 REF_FREE = 33.98
@@ -106,10 +118,20 @@ def main():
                polish_gap_chi2=polish_gap, bao_cell_chi2=cell, chi2_at_fixed_point=chi2_fix,
                held_values=dict(NS=x_fix[I_NS], WB=x_fix[I_WB]))
 
-    # the free column's REFINED totals, from `r7954`'s own record
-    rr = json.load(io.open(os.path.join(R54, 'refine.json'),
+    #: ⛭⛭ r7966 EDIT 1 OF 4 -- THE FREE COLUMN IS THIS REVISION'S OWN, NOT `r7954`'s.  `Ⓗ⓶`
+    #:   below asserts that each held column sits AT OR ABOVE the free column at every node and
+    #:   meets it at the node -- the premise the direction reasons from.  Against `r7954`'s totals
+    #:   that compares a LIVE held column with a FROZEN free one, so the difference would be the
+    #:   operator and not the hold, and the premise would be unreadable whichever way it came out.
+    #:   ⌗ *`limit_live_refine.py` wrote this record beside this file.*
+    rr = json.load(io.open(os.path.join(HERE, 'refine.json'),
                            encoding='utf-8'))['refined']['calibrated']
     free_tot = {('%.10g' % s): float(t) for s, t in zip(rr['sums'], rr['totals'])}
+    FREE_LIVE_MEV = float(rr['crossing_meV'])
+    out['free_meV_live'] = FREE_LIVE_MEV
+    out['free_meV_frozen_of_record'] = FREE_MEV
+    out['r7956_held'] = dict(R7956_HELD)
+    out['r7956_free'] = R7956_FREE
 
     r_bank = EC.L7864.Ruler(os.path.join(R64, 'rd_grid_nufd.npz'), 'r_drag',
                             "this instrument's own drag epoch ON THE REPAIRED BACKGROUND",
@@ -204,7 +226,7 @@ def main():
     tol = max(2.0 * cell, 1e-6)
     out['premise_tolerance_chi2'] = float(tol)
     below, eq = {}, {}
-    print('    %-11s %-8s %14s %14s %12s' % ('column', 'Sigma', 'free (r7954)', 'held', 'held-free'))
+    print('    %-11s %-8s %14s %14s %12s' % ('column', 'Sigma', 'free (live)', 'held', 'held-free'))
     for key in sorted(coarse):
         ct = {('%.10g' % s): float(t) for s, t in zip(coarse[key]['sums'],
                                                       coarse[key]['totals'])}
@@ -250,24 +272,72 @@ def main():
                  ('%.4f' % cr[k]) if cr[k] is not None else 'not reached',
                  ('%+.4f' % (cr[k] - FREE_MEV)) if cr[k] is not None else '--', REF_HELD[k]))
     reached = [k for k in cr if cr[k] is not None]
-    out['tightens'] = {k: bool(cr[k] < FREE_MEV) for k in reached}
+    #: ⛭⛭ r7966 EDIT 2 OF 4 -- THE DIRECTION IS READ AGAINST THIS REVISION'S OWN FREE CROSSING.
+    #:   `r7956`'s clause names `131.92` meV, which is the FROZEN free column's crossing.  The
+    #:   argument this gate reasons FROM is that a hold at the free column's own optimum RESTRICTS
+    #:   the same minimisation, so the held total is pointwise at or above THAT column's and crosses
+    #:   earlier.  The column in that argument is whichever one the hold was taken at -- here the
+    #:   live one -- so gating on `131.92` would assert a figure from a surface this run never
+    #:   touched.  ⌗ *The frozen figure stays printed and recorded, because it is the comparator the
+    #:   order asks for; it is just not what the premise is about.*
+    out['tightens'] = {k: bool(cr[k] < FREE_LIVE_MEV) for k in reached}
+    out['tightens_vs_frozen_free'] = {k: bool(cr[k] < FREE_MEV) for k in reached}
     g('Ⓗ⓵ THE DIRECTION, as registered before this ran: holding TIGHTENS at the re-derived fixed '
-      'point -- every one of the three crossings falls below the free column`s `%.2f` meV of record'
-      % FREE_MEV,
-      len(reached) == 3 and all(cr[k] < FREE_MEV for k in reached),
-      '; '.join('%s %.4f (%+.4f)' % (k, cr[k], cr[k] - FREE_MEV) for k in
+      'point -- every one of the three crossings falls below the free column`s own `%.2f` meV.  '
+      '⌗ *`r7956`s clause named `%.2f`, the FROZEN free column`s; the premise is about the column '
+      'the hold was taken at, which is this one*'
+      % (FREE_LIVE_MEV, FREE_MEV),
+      len(reached) == 3 and all(cr[k] < FREE_LIVE_MEV for k in reached),
+      '; '.join('%s %.4f (%+.4f live, %+.4f frozen)'
+                % (k, cr[k], cr[k] - FREE_LIVE_MEV, cr[k] - FREE_MEV) for k in
                 ('ns_held', 'wb_held', 'both_held') if cr[k] is not None))
-    g('Ⓗ⓷ and the bound holds: no held crossing exceeds `%.1f` meV, which the free column`s own '
-      '`0.0640` gap between the node and its minimum at `Sigma = 0.03` permits as the most a hold '
-      'at that node can loosen' % BOUND_MEV,
-      len(reached) == 3 and all(cr[k] <= BOUND_MEV for k in reached),
-      'worst %.4f meV' % max(cr[k] for k in reached) if reached else 'none reached')
+    #: ⛭⛭ r7966 EDIT 3 OF 4 -- THE BOUND IS RE-DERIVED FROM THIS REVISION'S OWN FREE COLUMN,
+    #:   construction unchanged.  `134.0` meV is where the FROZEN free column's total exceeds its
+    #:   own total AT THE NODE by `2.71` -- the most a hold whose column meets the free one at the
+    #:   node can loosen, since above the node the held total is at or above the free one.  That
+    #:   sum is a property of the column, so on the live surface it is the live column's.
+    _fs = sorted(free_tot, key=float)
+    _base = free_tot[FIXED_NODE]
+    bound_meV = None
+    for _a, _b in zip(_fs, _fs[1:]):
+        _da, _db = free_tot[_a] - _base, free_tot[_b] - _base
+        if _da < 2.71 <= _db:
+            bound_meV = (float(_a) + (2.71 - _da) / (_db - _da)
+                         * (float(_b) - float(_a))) * 1000.0
+            break
+    out['bound_meV_frozen_of_record'] = BOUND_MEV
+    out['bound_meV'] = float(bound_meV) if bound_meV is not None else None
+    print('    the bound off THIS revision`s free column: %s meV   (frozen: %.1f)'
+          % (('%.4f' % bound_meV) if bound_meV is not None else 'not reached', BOUND_MEV))
+    g('Ⓗ⓷ and the bound holds: no held crossing exceeds `%s` meV, the sum where THIS revision`s '
+      'free column exceeds its own total at the node by `2.71` -- the most a hold at that node can '
+      'loosen.  ⌗ *`r7956`s figure was `%.1f` meV, the same construction on the frozen column*'
+      % (('%.4f' % bound_meV) if bound_meV is not None else 'not reached', BOUND_MEV),
+      bound_meV is not None and len(reached) == 3 and all(cr[k] <= bound_meV for k in reached),
+      ('worst %.4f meV against %s' % (max(cr[k] for k in reached),
+                                      ('%.4f' % bound_meV) if bound_meV is not None else '--'))
+      if reached else 'none reached')
 
     # ── Ⓗ⓸ the stop rule, split ─────────────────────────────────────────────────────────────────
-    print('\n  Ⓗ⓸  THE STOP RULE, AGAINST `r7954`s OWN REFINED FIGURES')
+    print('\n  Ⓗ⓸  THE MOVE, AND THE RETIRED RULE READ ON IT')
     print('  ' + '-' * 102)
     mv = {k: (cr[k] - R7954_HELD[k]) if cr[k] is not None else None for k in R7954_HELD}
     out['move_vs_r7954_meV'] = mv
+    #: ⛭⛭ r7966 EDIT 4 OF 4 -- THE LIKE-FOR-LIKE IS AGAINST `r7956`'s THREE, AND THE RULE IS A
+    #:   REPORT.  Two changes, one reason each.  ⓜ `r7954`'s three were held at ITS OWN envelope
+    #:   point; `r7956`'s were held at the re-derived optimum, which is what this run also does, so
+    #:   `r7956`'s are the only figures from which a difference is THE OPERATOR and nothing else --
+    #:   and they are the three the order names.  ⓝ `r7953`'s stop rule was RETIRED at `r7957`, so
+    #:   a gate requiring it to fire would require a consequence that no longer exists; the
+    #:   magnitudes stay, the requirement does not.
+    mv56 = {k: (cr[k] - R7956_HELD[k]) if cr[k] is not None else None for k in R7956_HELD}
+    out['move_vs_r7956_meV'] = mv56
+    print('    %-11s %14s %14s %14s'
+          % ('column', 'r7956 (frozen)', 'this run (live)', 'move'))
+    for k in ('ns_held', 'wb_held', 'both_held'):
+        print('    %-11s %14.4f %14s %14s'
+              % (k, R7956_HELD[k], ('%.4f' % cr[k]) if cr[k] is not None else '--',
+                 ('%+.4f' % mv56[k]) if mv56[k] is not None else '--'))
     over = sorted(k for k in reached if abs(mv[k]) > STOP_MEV)
     out['columns_over_stop'] = over
     out['stop_rule_tripped'] = bool(over)
@@ -288,20 +358,21 @@ def main():
         and mv['wb_held'] is not None and abs(mv['wb_held']) <= STOP_MEV)
     band = (max(cr[k] for k in reached) - min(cr[k] for k in reached)) if reached else None
     out['band_meV'] = band
-    g('Ⓗ⓸ the stop rule fires on ALL THREE columns, not two: each moves more than `%.0f` meV from '
-      '`r7954`s refined figure, so this revision reports before item ④.  ⛔ My registered split said '
-      '`omega_b` held would move LESS than the threshold, on the ground that it was already the '
-      'tightest of the three; that is REFUTED (`%+.2f`), and the reason is that the old spread does '
-      'not set the new one -- with the hold at the free column`s own optimum what sets each column '
-      'is the cost of THAT hold, and the three collapse into a band of `%.2f` meV.  This is the '
-      'restatement' % (STOP_MEV, mv['wb_held'] if mv['wb_held'] is not None else float('nan'),
-                       band if band is not None else float('nan')),
-      len(reached) == 3 and all(abs(mv[k]) > STOP_MEV for k in reached),
-      'moves %s; band %.2f meV; the split as registered reads %s'
-      % ('; '.join('%s %+.2f' % (k, mv[k]) for k in ('ns_held', 'wb_held', 'both_held')
-                   if mv[k] is not None),
-         band if band is not None else float('nan'),
-         'HELD' if out['Hq4_as_registered_holds'] else 'REFUTED'))
+    out['columns_over_stop_vs_r7956'] = sorted(k for k in reached if abs(mv56[k]) > STOP_MEV)
+    g('Ⓗ⓸ THE MOVE FROM `r7956`s THREE, REPORTED: all three columns reach their crossing and the '
+      'three collapse into a band of `%.2f` meV.  ⌗ *`r7953`s `%.0f` meV rule was RETIRED at '
+      '`r7957`, so these magnitudes carry no consequence; `%d` of `%d` would have been over it.*  '
+      '⛔ `r7956`s own registered split -- that `omega_b` held would move less than that threshold '
+      'from `r7954`s figure -- is `r7956`s verdict on `r7956`s registration and reads %s on its own '
+      'numbers, not a call of this revision`s'
+      % (band if band is not None else float('nan'), STOP_MEV,
+         len(out['columns_over_stop_vs_r7956']), len(reached),
+         'HELD' if out['Hq4_as_registered_holds'] else 'REFUTED'),
+      len(reached) == 3 and band is not None,
+      'moves from `r7956`: %s; band %.2f meV'
+      % ('; '.join('%s %+.4f' % (k, mv56[k]) for k in ('ns_held', 'wb_held', 'both_held')
+                   if mv56[k] is not None),
+         band if band is not None else float('nan')))
 
     # ── Ⓗ⓹ the ordering, against the reference's ───────────────────────────────────────────────
     print('\n  Ⓗ⓹  THE ORDERING OF THE THREE, AGAINST THE REFERENCE`S')

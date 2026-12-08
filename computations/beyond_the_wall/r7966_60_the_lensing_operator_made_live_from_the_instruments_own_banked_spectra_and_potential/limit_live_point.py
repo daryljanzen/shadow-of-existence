@@ -5,11 +5,18 @@ asks for the limit re-read against `131.92` and `114.10`, which are THIS file's 
 record; so it must be this file, with the switch on, and not a second minimisation that resembles
 it.  A difference between these numbers and `r7956`'s is the OPERATOR and not the method.
 
-** THE EDITS ARE TWO AND BOTH ARE THE SAME CLASS AS `shares_live.py`'s, marked `⛭ r7966`: **
+** THE EDITS ARE FOUR, EACH MARKED `⛭ r7966` AT ITS OWN SITE: **
 ⒜ the bank-reproduction identity is taken through the operator AT EACH DIRECTION'S OWN OFFSET, which
    is the switch's own identity -- the one-argument form is the off path's and coincides at offset
    zero, which is exactly why it passes while a response is missing;
-⒝ nothing else is changed, and in particular `r7956`'s two gates that END with "the clause as
+⒞ THE TWO COLUMN RECORDS READ ARE THIS REVISION'S OWN, not `r7954`'s.  This is the edit the item's
+   first wrong turn was missing: polishing the FROZEN envelope's vector on the LIVE surface mixes two
+   surfaces, and every figure downstream of it inherits the mixture;
+⒟ the crossing's own slope, which converts a `chi^2` disagreement into meV, is DERIVED from the
+   column just read instead of quoted from the frozen surface's;
+⒠ `r7956`'s bound on the polish is restated as a MEASUREMENT, because that bound is a property of
+   the surface it was measured on;
+⒝ and nothing else is changed -- in particular `r7956`'s two gates that END with "the clause as
    registered reads HELD/REFUTED" are LEFT IN PLACE, because unlike `r7960`'s share block their
    ASSERTIONS are construction properties -- that the coarse and refined runs name one point, and
    that the two readings of the moved parameter are consistent -- which still have to hold with the
@@ -100,8 +107,16 @@ def main():
     # ── Ⓕ⓸ one point, not two: the refined run cannot be worse than the coarse at a shared node ──
     print('\n  Ⓕ⓸  THE COARSE AND REFINED RUNS NAME ONE POINT, NOT TWO')
     print('  ' + '-' * 102)
-    crs = json.load(io.open(os.path.join(R54, 'crossings.json'), encoding='utf-8'))
-    ref = json.load(io.open(os.path.join(R54, 'refine.json'), encoding='utf-8'))
+    #: ⛭⛭ r7966 EDIT 2 OF 4 -- THE TWO RECORDS READ ARE THIS REVISION'S OWN AND NOT `r7954`'s.
+    #:   The gate below asserts that the coarse and refined runs WHOSE POINT ITEM ② WILL HOLD AT name
+    #:   one point.  Read from `r7954` it would assert that of the FROZEN pair -- `r7954`'s own
+    #:   property, already on its own record -- and the vector polished below would then be the
+    #:   frozen envelope's, so every figure in this module would mix two surfaces.  ** THAT IS
+    #:   EXACTLY THE WRONG TURN THIS ITEM ALREADY MADE ONCE, and the gate would not catch it: it is
+    #:   internally consistent on either pair. **  ⌗ *Both files sit beside this one:
+    #:   `limit_live_columns.py` wrote the coarse record, `limit_live_refine.py` the refined.*
+    crs = json.load(io.open(os.path.join(HERE, 'crossings.json'), encoding='utf-8'))
+    ref = json.load(io.open(os.path.join(HERE, 'refine.json'), encoding='utf-8'))
     cc, rr = crs['columns']['calibrated'], ref['refined']['calibrated']
     ct = {('%.10g' % s): t for s, t in zip(cc['sums'], cc['totals'])}
     rt = {('%.10g' % s): t for s, t in zip(rr['sums'], rr['totals'])}
@@ -122,8 +137,20 @@ def main():
     #:   envelope is reproducible to the ORDER of that threshold, not exactly -- here to `3.0e-06`,
     #:   some thirty times it.  What items ① and ② actually need is the fixed node and the nodes
     #:   that set the crossing, and those are asserted instead.
-    slope = 59.4                       #: d(delta chi^2)/d(Sigma) in chi^2 per eV, from `r7954`'s
-    #:                                   refined calibrated column between `0.13` and `0.14`
+    #: ⛭⛭ r7966 EDIT 3 OF 4 -- THE CROSSING'S OWN SLOPE IS DERIVED FROM THE COLUMN JUST READ.
+    #:   `r7956` quoted `59.4` chi^2/eV off `r7954`'s refined calibrated column; that is a property
+    #:   of the FROZEN surface.  The quantity being computed is how far a `chi^2` disagreement moves
+    #:   THIS column's crossing, so the slope has to be this column's.  ⌗ *With the switch off this
+    #:   re-derives the frozen number from the frozen column, which is where `59.4` came from.*
+    _cx = float(ref['refined']['calibrated']['crossing_meV']) / 1000.0
+    _ss = [float(v) for v in rr['sums']]
+    _tt = [float(v) for v in rr['totals']]
+    _j = min(max((i for i in range(len(_ss)) if _ss[i] <= _cx), default=0), len(_ss) - 2)
+    slope = (_tt[_j + 1] - _tt[_j]) / (_ss[_j + 1] - _ss[_j])
+    out['crossing_slope_from'] = dict(column='calibrated', lo=_ss[_j], hi=_ss[_j + 1],
+                                      crossing_eV=_cx)
+    print('    the crossing`s own slope, off THIS revision`s refined calibrated column between '
+          '%.4g and %.4g eV: %.2f chi^2/eV' % (_ss[_j], _ss[_j + 1], slope))
     induced_meV = out['worst_abs_disagreement'] / slope * 1000.0
     out['crossing_slope_chi2_per_eV'] = slope
     out['induced_crossing_uncertainty_meV'] = float(induced_meV)
@@ -176,7 +203,7 @@ def main():
     print('    polished                            %16.8f   improvement %+0.6e' % (c_pol, gap))
     print('    component moves, in grid steps      %s'
           % '  '.join('%s %.3e' % (k, moves[i]) for i, k in enumerate(M3.KEYS4)))
-    #: ⛭⛭ r7966 EDIT 3 OF 4 -- A MEASUREMENT WHERE `r7956` HAD A BOUND, and the reason is the whole
+    #: ⛭⛭ r7966 EDIT 4 OF 4 -- A MEASUREMENT WHERE `r7956` HAD A BOUND, and the reason is the whole
     #:   point of the switch.  `r7956`'s clause is that the envelope's own vector IS the minimum, to
     #:   `1e-3` in `chi^2`.  That is a property of the FROZEN surface it was measured on.  With the
     #:   operator live the surface is a different function, so whether two runs of Nelder-Mead land
