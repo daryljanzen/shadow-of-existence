@@ -85,7 +85,7 @@
  },
  "r7966_adjudication_is_elsewhere": "r7960 registered-clause verdicts are deliberately NOT recomputed here; see shares_verdict.py for r7966 own calls",
  "revision": "r7960",
- "seconds": 40.7,
+ "seconds": 39.6,
  "share": {
   "the acoustic peaks": {
    "H0": {
