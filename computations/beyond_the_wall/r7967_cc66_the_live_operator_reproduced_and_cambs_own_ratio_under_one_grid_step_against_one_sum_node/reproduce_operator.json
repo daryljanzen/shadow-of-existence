@@ -1,0 +1,52 @@
+{
+ "against": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/live_ratio_grid.npz",
+ "bank_axis": [
+  100.0,
+  1996.0
+ ],
+ "bank_digest": "b871809ed80e558303929d1f9dcecb891d87a7bc96d11cc890f4427bd6f77daa",
+ "bank_manifest_files": 96,
+ "item": 2,
+ "lmax": 4000,
+ "manifest_bad": [],
+ "manifest_checked": 96,
+ "manifest_missing": 0,
+ "n_bank": 238,
+ "n_potential": 60,
+ "node": "cc66",
+ "perturbation": "banked TT scaled by 1 + 1e-6",
+ "perturbed_worst_overall": 2.703471196132796e-06,
+ "pinned_digest": "b871809ed80e558303929d1f9dcecb891d87a7bc96d11cc890f4427bd6f77daa",
+ "potential": "r7964_60_the_banked_potentials_provenance_searched_to_its_bound_and_the_live_lensing_operator/extended_L2500.json",
+ "potential_bank_sha256": "883c99afa8310f35996c3d7c75a941981c662330f305ccca32f0fce869defeb8",
+ "potential_reach": [
+  8.0,
+  2500.0
+ ],
+ "revision": "r7967",
+ "seconds": 2.3018510341644287,
+ "solves": 1,
+ "spectra": "r7884_60_the_controls_limits_on_the_jointly_validated_sector/_legs/pol_full/lcdm_S000.npz",
+ "tag": "S000",
+ "worst": {
+  "dte_over_tt": {
+   "at_l": 0,
+   "n": 4001,
+   "rms": 0.01141293335509452,
+   "worst_over_rms": 0.0
+  },
+  "ratio_ee": {
+   "at_l": 0,
+   "n": 4001,
+   "rms": 1.0800794682197845,
+   "worst_over_rms": 0.0
+  },
+  "ratio_tt": {
+   "at_l": 0,
+   "n": 4001,
+   "rms": 1.1002091416322235,
+   "worst_over_rms": 0.0
+  }
+ },
+ "worst_overall": 0.0
+}
