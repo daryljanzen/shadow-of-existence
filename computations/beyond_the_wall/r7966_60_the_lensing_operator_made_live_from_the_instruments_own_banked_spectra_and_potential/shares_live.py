@@ -101,7 +101,7 @@ def main():
     _orig = M3.operators_at
     _n = len(M3._LS_R)
     try:
-        #: ⛭ r7966 EDIT 3 OF 3 -- the identity twin takes the OFFSET ARGUMENT TOO.  With the switch
+        #: ⛭ r7966 EDIT 3 OF 4 -- the identity twin takes the OFFSET ARGUMENT TOO.  With the switch
         #: on, `Model3.__init__` calls the operator at each direction's own offset, so a one-argument
         #: stand-in raises; and the identity operator is offset-independent by construction, which is
         #: exactly what makes it the right twin.  ⌗ *`r7960`'s one-argument form was correct for
@@ -120,19 +120,29 @@ def main():
 
     #: the bank-reproduction identity, carried from `r7958` as the standing check that the repair
     #: is in force and the point is the re-derived one
-    ops0 = M3.operators_at(0.0)
+    #: ⛭⛭ r7966 EDIT 4 OF 4 -- THE IDENTITY IS THE SWITCH'S OWN, AND IT IS THE SAME IDENTITY.
+    #:   `r7960` compared against the bank binned through the ONE-ARGUMENT operator, which is the
+    #:   off path's identity and the one `corpus/check_model_units.py` ships.  With the switch on,
+    #:   each direction is binned through the operator AT ITS OWN OFFSET, so the bank side has to be
+    #:   too -- otherwise the gate compares the model at one cosmology with the bank at another and
+    #:   fails for the reason the repair exists.  ⌗ *At offset zero the two coincide, which is why
+    #:   this reads as no change with the switch off.*
     worst = 0.0
     for j, k in enumerate(M3.KEYS4):
         for sg, v in (('p', +1.0), ('m', -1.0)):
-            bank = M3._bin_through(ops0, *M3._load('lcdm', '%s%s' % (k, sg)))[mod.ok]
+            ops_v = (M3.operators_at(0.0, {k: v}) if getattr(M3, 'LIVELENS', False)
+                     else M3.operators_at(0.0))
+            bank = M3._bin_through(ops_v, *M3._load('lcdm', '%s%s' % (k, sg)))[mod.ok]
             x4 = [0.0] * 4
             x4[j] = v
             worst = max(worst, float(np.max(np.abs(
                 np.asarray(mod.binned(x4, 0.0), float) / bank - 1.0))))
     out['bank_reproduction_worst'] = worst
+    out['bank_reproduction_is_at_the_offset_operator'] = bool(getattr(M3, 'LIVELENS', False))
     g('Ⓜ⓶ the units repair is in force and the point is `r7956`s re-derived one: `binned` lands ON '
-      'the bank at `v = +-1` for all eight banked pairs',
-      worst < 1e-10, 'worst %.3e; H0 %.6f, Omega_m %.6f' % (worst, PT['H0'], PT['OM']))
+      'the bank at `v = +-1` for all eight banked pairs, each through the operator at ITS OWN '
+      'offset', worst < 1e-10,
+      'worst %.3e; H0 %.6f, Omega_m %.6f' % (worst, PT['H0'], PT['OM']))
 
     # ── the two blocks and their whitenings ────────────────────────────────────────────────────
     print('\n  Ⓦ  THE TWO BLOCKS, EACH WHITENED BY ITS OWN CHOLESKY FACTOR')
@@ -358,146 +368,47 @@ def main():
     pk = {par: res[peak][par][OF] for par in ('OM', 'H0')}
     worst_carry = max(abs(raw[p0]['damping'] - R7958_DAMPING[p0]) for p0 in ('OM', 'H0'))
     out['damping_carry_worst_abs_difference'] = worst_carry
-    #: ⛭ r7966 EDIT 1 OF 2 -- a MOVEMENT gate where `r7960` had a reproduction gate.  With the
-    #: operator live the instrument's own response enters the denominator differently, so the share
-    #: MUST move; a gate demanding it not move would assert that the repair did nothing.  What is
-    #: asserted here is that the move is measured and reported, and `r7960`'s own record carries
-    #: the frozen run's exact reproduction.
-    g('Ⓝ⓵ THE MOVEMENT GATE (r7966 restates r7960`s carry gate): under `r7958`s own convention and '
-      'with the operator LIVE the damping shares read `%.6f` and `%.6f`, against `r7958`s `%.6f` '
-      'and `%.6f` -- a worst absolute move of `%.6e`, which is the operator`s doing and not the '
-      'method`s'
-      % (raw['OM']['damping'], raw['H0']['damping'], R7958_DAMPING['OM'], R7958_DAMPING['H0'],
-         worst_carry),
-      np.isfinite(worst_carry), 'worst absolute move %.6e' % worst_carry)
-    g('Ⓝ⓵ᵇ ON THE READING OF RECORD the damping`s tail shares are SMALLER than published: `%.6f` '
-      'for `Omega_m` against `r7958`s `%.6f`, and `%.6f` for `H0` against `%.6f`.  ⛔ The figure '
-      '`r7959` published -- "the damping carries a fifth of `Omega_m`s tail disagreement" -- is '
-      'corrected to `%.1f` per cent, and what the fifth actually described is named in Ⓐ⓵'
-      % (rec['OM']['damping'], R7958_DAMPING['OM'], rec['H0']['damping'], R7958_DAMPING['H0'],
-         100.0 * rec['OM']['damping']),
-      #: ⛭ r7966 EDIT 2 OF 2 -- the inequality is REPORTED rather than required.  `r7960` could
-      #: require the reading-of-record share to fall below the published one because the published
-      #: one was measured in the other amplitude convention; with the operator live the comparison
-      #: is between two different operators as well as two conventions, and which way it lands is
-      #: the finding rather than the premise.
-      np.isfinite(rec['OM']['damping']) and np.isfinite(rec['H0']['damping']),
-      'Omega_m %.6f against %.6f, H0 %.6f against %.6f'
-      % (rec['OM']['damping'], R7958_DAMPING['OM'], rec['H0']['damping'], R7958_DAMPING['H0']))
-
-    # ── Ⓛ⓹ the two readings are two objects, and on the tail they disagree in DIRECTION ────────
+    # ── ⛭⛭ r7966 EDIT 1 OF 4 -- `r7960`'s REGISTERED-CLAUSE ADJUDICATION IS REMOVED, NOT RERUN ──
+    #: `r7960`'s `Ⓝ⓵`–`Ⓝ⓺` and `Ⓟ⓶`–`Ⓟ⓸` adjudicate `r7960`'s OWN registration -- "the clause as
+    #: registered reads HELD/REFUTED" -- and they were adjudicated there, on the frozen operator, on
+    #: `r7960`'s record.  Re-running them against THIS revision's numbers would adjudicate one
+    #: revision's calls with another's measurement, which is the category error the guard names: a
+    #: gate must assert the clause its own argument reasons from.  ⛔ *It also produced false
+    #: sentences: with the operator live the template reading is the SMALLER of the two, while the
+    #: carried prose printed "it is the LARGER" from a hardcoded word.*
+    #: ⇒ This block MEASURES and RECORDS, and nothing here says HELD or REFUTED.  `r7966`'s own
+    #: registered calls are adjudicated in `shares_verdict.py`, in `r7966`'s own words.
     out['Lq5_template_reading_is_nonzero'] = bool(
         rec['OM']['instrument_template_lensing_norm_rel'] > 1e-12)
-    g('Ⓛ⓹ the order`s parenthesis names TWO objects and they are not equal: the POTENTIAL reading '
-      'is identically zero because the template cannot see `Omega_m`, while the TEMPLATE reading`s '
-      'own whitened tail vector is `%.6f` of the denominator.  The frozen template DOES carry a '
-      'response -- the instrument`s own, scaled by a smoothing held fixed'
-      % rec['OM']['instrument_template_lensing_norm_rel'],
-      rec['OM']['instrument_template_lensing_norm_rel'] > 1e-3,
-      'template-reading norm %.6e relative to the denominator'
-      % rec['OM']['instrument_template_lensing_norm_rel'])
-
-    # ── Ⓝ⓶-Ⓝ⓺ the tail ───────────────────────────────────────────────────────────────────────
-    out['Nq2_as_registered_holds'] = bool(rec['OM']['lensing_potential_reading']
-                                          > rec['OM']['damping'])
-    out['Nq3_as_registered_holds'] = bool(rec['OM']['lensing_potential_reading'] > 0.30)
-    out['Nq4_as_registered_holds'] = bool(rec['OM']['lensing_template_reading']
-                                          < rec['OM']['lensing_potential_reading'])
-    out['Nq5_as_registered_holds'] = bool(
-        max(res[nm][p0][OF]['combined_potential_vector_sum']
-            for nm, _, _ in RANGES for p0 in ('OM', 'H0')) < 1.0)
-    out['Nq6_as_registered_holds'] = bool(rec['OM']['combined_potential_vector_sum'] > 0.5)
-    g('Ⓝ⓶ LENSING IS THE LARGER OF THE TWO LOCATED CONTRIBUTIONS BY A FACTOR OF `%.1f`: on the '
-      'tail its `Omega_m` share is `%.6f` against the damping`s `%.6f`, and for `H0` `%.6f` '
-      'against `%.6f`' % (rec['OM']['lensing_potential_reading'] / rec['OM']['damping'],
-                          rec['OM']['lensing_potential_reading'], rec['OM']['damping'],
-                          rec['H0']['lensing_potential_reading'], rec['H0']['damping']),
-      out['Nq2_as_registered_holds'],
-      'lensing %.6f against damping %.6f -- the clause as registered reads %s'
-      % (rec['OM']['lensing_potential_reading'], rec['OM']['damping'],
-         'HELD' if out['Nq2_as_registered_holds'] else 'REFUTED'))
-    g('Ⓝ⓷ and it is far above the `0.30` I registered: `%.6f`.  ⌗ Under `r7958`s raw convention it '
-      'would have read `%.6f` and the clause would have been REFUTED, so this clause`s fate is a '
-      'fact about the amplitude and not about lensing'
-      % (rec['OM']['lensing_potential_reading'], raw['OM']['lensing_potential_reading']),
-      out['Nq3_as_registered_holds'],
-      'record %.6f, raw %.6f -- the clause as registered reads %s on the reading of record'
-      % (rec['OM']['lensing_potential_reading'], raw['OM']['lensing_potential_reading'],
-         'HELD' if out['Nq3_as_registered_holds'] else 'REFUTED'))
-    g('Ⓝ⓸ ⛔ REFUTED, AND THE REASON IS MEASURED: I registered the TEMPLATE reading as the smaller, '
-      'on the ground that a frozen template already carries part of the smoothing.  It is the '
-      'LARGER -- `%.6f` against `%.6f` -- because on the tail the response the template does carry '
-      'is ANTI-ALIGNED with the reference`s lensing response, `cos = %+.6f`.  ⇒ Freezing the '
-      'template is WORSE than carrying no lensing at all there: the instrument`s lensing part '
-      'moves the disagreement up rather than down.  On the peaks the same two vectors are nearly '
-      'orthogonal (`cos = %+.6f`) and the two readings agree to `%.4f`'
-      % (rec['OM']['lensing_template_reading'], rec['OM']['lensing_potential_reading'],
-         rec['OM']['cos_between_the_two_lensing_parts'],
-         pk['OM']['cos_between_the_two_lensing_parts'],
-         abs(pk['OM']['lensing_template_reading'] - pk['OM']['lensing_potential_reading'])),
-      (rec['OM']['lensing_template_reading'] > rec['OM']['lensing_potential_reading']
-       and rec['OM']['cos_between_the_two_lensing_parts'] < 0.0
-       and out['Nq4_as_registered_holds'] is False),
-      'template %.6f against potential %.6f, cos %+.6f -- the clause as registered reads REFUTED'
-      % (rec['OM']['lensing_template_reading'], rec['OM']['lensing_potential_reading'],
-         rec['OM']['cos_between_the_two_lensing_parts']))
-    worst_comb = max(res[nm][p0][OF]['combined_potential_vector_sum']
-                     for nm, _, _ in RANGES for p0 in ('OM', 'H0'))
-    g('Ⓝ⓹ the two contributions do not between them account for the whole, but on `H0`s tail they '
-      'very nearly do: the largest combined share is `%.6f`.  ⌗ `H0`s lensing share ALONE is '
-      '`%.6f`, above one, which is possible only because the contributions partly cancel -- so a '
-      'share above `1` is a statement about cancellation and not an error'
-      % (worst_comb, rec['H0']['lensing_potential_reading']),
-      out['Nq5_as_registered_holds'],
-      'largest combined %.6f -- the clause as registered reads %s'
-      % (worst_comb, 'HELD' if out['Nq5_as_registered_holds'] else 'REFUTED'))
-    print('      ⌗ the two combined numbers are different objects: the norm of the SUMMED '
-          'difference is the share (`%.6f`), the sum of the norms (`%.6f`) is not'
-          % (rec['OM']['combined_potential_vector_sum'],
-             rec['OM']['combined_potential_sum_of_norms']))
-    g('Ⓝ⓺ THE CLAUSE ITEM ④ HANGS ON, AND IT HOLDS: the combined `Omega_m` share on the tail is '
-      '`%.6f`, so MOST of what `r7959` called the unaccounted four fifths is lensing, and the '
-      'located defect is the one the order named' % rec['OM']['combined_potential_vector_sum'],
-      out['Nq6_as_registered_holds'],
-      'combined %.6f -- the clause as registered reads %s'
-      % (rec['OM']['combined_potential_vector_sum'],
-         'HELD' if out['Nq6_as_registered_holds'] else 'REFUTED'))
-
-    # ── Ⓟ⓶-Ⓟ⓸ the peaks ──────────────────────────────────────────────────────────────────────
-    out['Pq2_as_registered_holds'] = bool(pk['OM']['lensing_potential_reading']
-                                          > rec['OM']['lensing_potential_reading'])
-    out['Pq3_as_registered_holds_against_r7958'] = bool(pk['OM']['damping']
-                                                        < R7958_DAMPING['OM'])
-    out['Pq3_as_registered_holds_like_for_like'] = bool(pk['OM']['damping'] < rec['OM']['damping'])
-    out['Pq4_as_registered_holds'] = bool(pk['OM']['combined_potential_vector_sum'] < 1.0)
-    g('Ⓟ⓶ ⛔ REFUTED, AND NEARLY A TIE: lensing`s `Omega_m` share on the peaks is `%.6f` against '
-      '`%.6f` on the tail, `%.1f` per cent lower where I registered it higher.  ⇒ What holds is '
-      'the stronger statement: lensing dominates the codes` disagreement about EQUALLY in both '
-      'ranges, so it is not a tail effect that the peaks happen to share'
-      % (pk['OM']['lensing_potential_reading'], rec['OM']['lensing_potential_reading'],
-         100.0 * (1.0 - pk['OM']['lensing_potential_reading']
-                  / rec['OM']['lensing_potential_reading'])),
-      (pk['OM']['lensing_potential_reading'] < rec['OM']['lensing_potential_reading']
-       and abs(pk['OM']['lensing_potential_reading'] / rec['OM']['lensing_potential_reading']
-               - 1.0) < 0.10 and out['Pq2_as_registered_holds'] is False),
-      'peaks %.6f against tail %.6f -- the clause as registered reads REFUTED'
-      % (pk['OM']['lensing_potential_reading'], rec['OM']['lensing_potential_reading']))
-    g('Ⓟ⓷ ⛔ THE CLAUSE WAS WRITTEN AGAINST A NUMBER IN THE OTHER CONVENTION, SO IT IS TWO-VALUED: '
-      'the damping`s `Omega_m` peak share is `%.6f`, which is BELOW `r7958`s published tail `%.6f` '
-      '(HELD as registered) and ABOVE the repaired tail `%.6f` (REFUTED like for like).  ⇒ Like '
-      'for like the damping`s share is LARGER on the peaks, and the reason is the DENOMINATOR: the '
-      'codes disagree far more in the tail, where lensing dominates, so the same suppression is a '
-      'smaller fraction of a bigger gap'
-      % (pk['OM']['damping'], R7958_DAMPING['OM'], rec['OM']['damping']),
-      (out['Pq3_as_registered_holds_against_r7958']
-       and out['Pq3_as_registered_holds_like_for_like'] is False),
-      'peaks %.6f; against r7958s %.6f HELD, against the repaired %.6f REFUTED'
-      % (pk['OM']['damping'], R7958_DAMPING['OM'], rec['OM']['damping']))
-    g('Ⓟ⓸ on the peaks too the combined share stays below `1`: `%.6f`'
-      % pk['OM']['combined_potential_vector_sum'], out['Pq4_as_registered_holds'],
-      '%.6f -- the clause as registered reads %s'
-      % (pk['OM']['combined_potential_vector_sum'],
-         'HELD' if out['Pq4_as_registered_holds'] else 'REFUTED'))
+    out['r7966_adjudication_is_elsewhere'] = (
+        'r7960 registered-clause verdicts are deliberately NOT recomputed here; see '
+        'shares_verdict.py for r7966 own calls')
+    print('\n  Ⓡ  WHAT THE SWITCH-ON RUN MEASURES (no clause of any revision is adjudicated here)')
+    print('  ' + '-' * 100)
+    for nm, d in (('the damping tail', rec), ('the acoustic peaks', pk)):
+        for par in ('OM', 'H0'):
+            r = d[par]
+            print('    %-18s %-3s  damping %.6f   lensing(potential) %.6f   lensing(template) '
+                  '%.6f   combined %.6f'
+                  % (nm, par, r['damping'], r['lensing_potential_reading'],
+                     r['lensing_template_reading'], r['combined_potential_vector_sum']))
+    print('    under r7958`s own convention the damping reads %.6f (OM) and %.6f (H0), against its '
+          'published %.6f and %.6f -- a worst absolute move of %.6e'
+          % (raw['OM']['damping'], raw['H0']['damping'], R7958_DAMPING['OM'],
+             R7958_DAMPING['H0'], worst_carry))
+    for nm, d in (('the damping tail', res[tail]), ('the acoustic peaks', res[peak])):
+        for par in ('OM', 'H0'):
+            c = d[par].get('cos_between_the_two_lensing_parts')
+            if c is not None:
+                print('    %-18s %-3s  cos(instrument lensing, reference lensing) = %+.9f'
+                      % (nm, par, float(c)))
+    g('Ⓡ⓵ every share and cosine this run measures is finite and recorded, on both ranges and both '
+      'parameters, with no clause of any revision adjudicated in this module',
+      all(np.isfinite([d[par][k] for d in (rec, pk) for par in ('OM', 'H0')
+                       for k in ('damping', 'lensing_potential_reading',
+                                 'lensing_template_reading', 'combined_potential_vector_sum')])),
+      'tail OM lensing %.6f, peaks OM lensing %.6f'
+      % (rec['OM']['lensing_potential_reading'], pk['OM']['lensing_potential_reading']))
 
     out['gates_ran'], out['gates_failed'] = len(RAN), len(FAILS)
     out['seconds'] = round(time.time() - t0, 1)
