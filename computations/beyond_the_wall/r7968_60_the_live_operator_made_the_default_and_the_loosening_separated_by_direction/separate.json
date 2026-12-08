@@ -1,0 +1,191 @@
+{
+ "F2_as_registered_holds": true,
+ "H0_legs": {
+  "all_frozen": -0.03776870784774602,
+  "frozen_operator": -0.12069360715571288,
+  "live": -0.012955355893107178,
+  "parameter_fraction": 0.2303114415153977,
+  "parameter_leg": 0.024813351954638838,
+  "sum_fraction": 0.7696885584846023,
+  "sum_leg": 0.08292489930796687,
+  "whole": 0.10773825126260571
+ },
+ "H0_share_sum": 4.4150255643536145,
+ "H0_shares_are_a_partition": false,
+ "H0_span_at_one_point": {
+  "all_frozen": -0.03776870784774602,
+  "frozen_operator": -0.12069360715571288,
+  "live": -0.012955355893107178,
+  "span": 0.024813351954638838
+ },
+ "H0_top_direction": "H0",
+ "H0_top_share": 2.7594792855189634,
+ "at": 0.06,
+ "carried": {
+  "H0": {
+   "carried_H0": 0.06847193072311736,
+   "carried_OM": -0.07407534323855886,
+   "row_H0": -0.08142728661622453,
+   "share_H0": 2.7594792855189634,
+   "share_OM": 1.133010695481645
+  },
+  "NS": {
+   "carried_H0": 0.013624930686364388,
+   "carried_OM": -0.005297897044297006,
+   "row_H0": -0.026580286579471566,
+   "share_H0": 0.5490967407898801,
+   "share_OM": 0.08103336079615422
+  },
+  "OM": {
+   "carried_H0": 0.04072945943001027,
+   "carried_OM": 0.03274140814539683,
+   "row_H0": -0.05368481532311745,
+   "share_H0": 1.641433189053522,
+   "share_OM": -0.5007923553509028
+  },
+  "WB": {
+   "carried_H0": -0.013274737622457825,
+   "carried_OM": -0.010555818272701634,
+   "row_H0": 0.00031938172935064676,
+   "share_H0": -0.5349836510087514,
+   "share_OM": 0.1614552762045928
+  }
+ },
+ "failed": [],
+ "item": 2,
+ "node": 60,
+ "part": "gn",
+ "point_move_worst_step": 0.013819998814525114,
+ "published": {
+  "frozen_H0": -0.1220300386497652,
+  "frozen_OM": -0.4037884393495592,
+  "live_H0": -0.01295535589310802,
+  "live_OM": -0.5047630265012775
+ },
+ "published_reproduction": {
+  "H0": -0.012955355893107178,
+  "OM": -0.5047630265012782,
+  "cond": 382.5077313023852
+ },
+ "ran": [
+  "\u24c3\u24f5 the two rows of record were read at DIFFERENT points -- `0.013820` grid steps apart at worst -- so the published `H0` move from `-0.122030` to `-0.012955` is the operator AND the point together.  Every row below holds the point fixed at this revision`s live one",
+  "\u24bb\u24f5 the row this module builds, at this point with nothing frozen, IS `r7966`s published row -- `H0 -0.012955` and `Omega_m -0.504763` against `-0.012955` and `-0.504763` -- so every frozen row below differs from it by the FREEZE and by nothing else.  \u26d4 *Before the bank variables were set this returned `+0.352121` and `-0.157254`: `model3`s default bank is not the bank the published row was read on, and this gate is why that did not become a finding*",
+  "\u24bb\u24f6\u1d9c \u26d4 AND THE ORDER`S QUESTION HAS A SPLIT BEFORE IT HAS A DIRECTION: at this one point the `H0` entry moves `+0.107738` from the frozen template to the live operator, and `0.7697` of that is the live operator`s own SUM dependence -- its value at the SAME offsets differing from the frozen template`s -- against `0.2303` for its parameter response.  \u21d2 The collapse is mostly NOT the parameter response the order asks us to decompose",
+  "\u24bb\u24f6 \u26d4 THE CLAUSE READS HELD AND THE QUESTION HAS NO ADDITIVE ANSWER, which is the finding. The largest single freeze is `H0`, at `2.7595` of the all-frozen-to-live span, and the four are H0 2.7595, OM 1.6414, WB -0.5350, NS 0.5491 -- but they SUM to `4.4150`, not to one, because each is measured against the fully live operator and the four effects overlap.  \u21d2 \"Which direction carries it\" presumes a partition the operator does not provide; what is defensible is that `H0`s own freeze moves the entry most, and by more than the whole span"
+ ],
+ "revision": "r7968",
+ "rows": {
+  "frozen operator (LIVELENS=0)": {
+   "cond": 412.54271416643087,
+   "freeze": [],
+   "livelens": false,
+   "row": {
+    "H0": -0.12069360715571288,
+    "NS": 0.7640548354654892,
+    "OM": -0.41180963475183846,
+    "Sigma": 1.0,
+    "WB": 0.5825913968570935
+   }
+  },
+  "live, H0 frozen": {
+   "cond": 390.01996251681317,
+   "freeze": [
+    "H0"
+   ],
+   "livelens": true,
+   "row": {
+    "H0": -0.08142728661622453,
+    "NS": 0.7652762965273564,
+    "OM": -0.4306876832627194,
+    "Sigma": 1.0,
+    "WB": 0.5693423050552823
+   }
+  },
+  "live, NS frozen": {
+   "cond": 380.80020830505225,
+   "freeze": [
+    "NS"
+   ],
+   "livelens": true,
+   "row": {
+    "H0": -0.026580286579471566,
+    "NS": 0.7816896906309954,
+    "OM": -0.49946512945698124,
+    "Sigma": 1.0,
+    "WB": 0.5706310795427285
+   }
+  },
+  "live, OM frozen": {
+   "cond": 356.4174600263257,
+   "freeze": [
+    "OM"
+   ],
+   "livelens": true,
+   "row": {
+    "H0": -0.05368481532311745,
+    "NS": 0.7674543308585186,
+    "OM": -0.5375044346466751,
+    "Sigma": 1.0,
+    "WB": 0.5838452949273353
+   }
+  },
+  "live, WB frozen": {
+   "cond": 372.7797030163894,
+   "freeze": [
+    "WB"
+   ],
+   "livelens": true,
+   "row": {
+    "H0": 0.00031938172935064676,
+    "NS": 0.7561977239131014,
+    "OM": -0.4942072082285766,
+    "Sigma": 1.0,
+    "WB": 0.5807493338473599
+   }
+  },
+  "live, all four frozen": {
+   "cond": 402.23938571137757,
+   "freeze": [
+    "H0",
+    "NS",
+    "OM",
+    "WB"
+   ],
+   "livelens": true,
+   "row": {
+    "H0": -0.03776870784774602,
+    "NS": 0.7448482011645515,
+    "OM": -0.43938381734291343,
+    "Sigma": 1.0,
+    "WB": 0.577407766410854
+   }
+  },
+  "live, nothing frozen": {
+   "cond": 382.5077313023852,
+   "freeze": [],
+   "livelens": true,
+   "row": {
+    "H0": -0.012955355893107178,
+    "NS": 0.7787558574514518,
+    "OM": -0.5047630265012782,
+    "Sigma": 1.0,
+    "WB": 0.5715157551339652
+   }
+  }
+ },
+ "seconds": 52.8,
+ "x": [
+  0.3269057500166678,
+  -0.8683766654588453,
+  -0.1414852996969687,
+  -0.2333634469672535,
+  0.057885633198707626
+ ],
+ "x_r7954": [
+  0.32135875000346403,
+  -0.8545566666443202,
+  -0.13176713968898518,
+  -0.23176098223998906,
+  0.05778868848956292
+ ]
+}
