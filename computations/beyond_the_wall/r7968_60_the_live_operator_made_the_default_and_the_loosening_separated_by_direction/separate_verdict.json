@@ -1,0 +1,36 @@
+{
+ "F3_as_registered_holds": true,
+ "F4_registered_no_expectation": true,
+ "H0_single_freeze_meV": -26.223098518858222,
+ "H0_single_over_parameter_leg": 2.5745183941385377,
+ "columns": {
+  "all": 132.23226738670778,
+  "h0": 116.19480148114178
+ },
+ "crossing_legs": {
+  "all_frozen": 132.23226738670778,
+  "frozen": 128.7677,
+  "live": 142.4179,
+  "parameter_fraction": 0.7461892582740339,
+  "parameter_leg": 10.185632613292228,
+  "sum_fraction": 0.253810741725966,
+  "sum_leg": 3.4645673867077846,
+  "whole": 13.650200000000012
+ },
+ "failed": [],
+ "frozen_coarse": 128.7677,
+ "item": 2,
+ "live_coarse": 142.4179,
+ "node": 60,
+ "part": "verdict",
+ "ran": [
+  "\u24bb\u24f7 THE CROSSING AND THE ROW ARE CARRIED BY DIFFERENT LEGS, which is the separation`s own finding: of the crossing`s `+13.6502` meV coarse move, `0.7462` is the operator`s PARAMETER response, where for the `H0` entry of the row only `0.2303` was.  \u21d2 The two quantities the order pairs do not have one explanation",
+  "\u24bb\u24f7\u1d47 HELD: freezing `H0`s operator response ALONE moves the coarse crossing by `-26.2231` meV, `2.5745` times the whole parameter leg of `+10.1856` -- so `H0` is the dominant direction and the four are again NOT a partition, exactly as the row`s shares were not. \u2317 *I registered that `H0` would carry most of the move, on the ground that its grid step moves the operator `16.07` times a sum node`s; it does dominate, and \"most of\" is still the wrong shape of claim*",
+  "\u24bb\u24f8 \u26d4 THIS ITEM CANNOT CHOOSE BETWEEN THE TWO READINGS AND DOES NOT PRETEND TO. Freezing a direction removes the operator`s response to THAT PARAMETER, which is reading \u249c`s own quantity -- and the measurement says it is real and large: the parameter response carries the crossing`s move and `H0`s is the dominant one.  But that does not make reading \u249d false: `Sigma`s own lensed response is not a direction and no freeze touches it, so nothing here bears on it.  \u21d2 Item \u24f7 is what separates them, and I registered no expectation on it"
+ ],
+ "refined_pair": {
+  "frozen": 131.919927,
+  "live": 144.052733
+ },
+ "revision": "r7968"
+}
