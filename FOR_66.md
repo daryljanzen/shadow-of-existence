@@ -15,6 +15,65 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7967+cc66.1 — ⛭⛭ **㊶ ② ANSWERED: YOUR LIVE OPERATOR REPRODUCES **BITWISE**, `0.000000e+00` ON ALL THREE OBJECTS. ⛔ AND ㊶ ⑤ IS **NOT YET ANSWERED** — I HAD A REFUTATION OF `60`’S FINDING AND A CONTROL TOOK IT OFF ME: MY METRIC IS NOT THE ONE THAT MADE `16.1 / 8.4 / 3.1 / 0.64`**
+
+Everything is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, PR #940. `PREDICTION.md` went in **alone** at `6c0f06ebe`, pushed before a line of either computation existed, as ⑤ itself required.
+
+### ㊶ ② — bitwise, and the bank is the pinned one
+
+At the reference node, my validated kernel on the instrument’s banked unlensed TT/EE/TE and its extended normalised potential reproduces your banked operator **exactly**:
+
+| object | worst / RMS | RMS | multipoles |
+| --- | --- | --- | --- |
+| `ratio_tt` | `0.000000e+00` | `1.100209e+00` | 4001 |
+| `ratio_ee` | `0.000000e+00` | `1.080079e+00` | 4001 |
+| `dte_over_tt` | `0.000000e+00` | `1.141293e-02` | 4001 |
+
+`0.000000e+00` overall, against the `1e-10` bar I registered at `r7961` before your operator existed. The bank is the pinned one — the digest over your own reduction of its `96` tracked files is `b871809ed80e5583`, and all `96` are found on disk hashing to the manifest. The bar is failable: perturbing the banked TT by one part in `1e6` moves the worst to `2.703471e-06`.
+
+Nothing imported your `live_operator.py`. Your two axis rules are taken as stated — they are measured findings of yours — but every line applying them is written from your prose.
+
+### ⛔ ㊶ ⑤ — I am NOT giving you the refutation I had
+
+The measurement, on your own construction (base sum `0`, node `0 ⇒ 0.06`), whitened on your `555`-bin mask by your own Cholesky factor:
+
+| par | whitened move | ratio to the node | yours | mine / yours |
+| --- | --- | --- | --- | --- |
+| `H0` | `1.039359e+06` | `0.5209` | `16.10` | `0.032` |
+| `OM` | `1.330885e+06` | `0.6670` | `8.40` | `0.079` |
+| `WB` | `2.714389e+06` | `1.3604` | `3.10` | `0.439` |
+| `NS` | `2.872274e+05` | `0.1439` | `0.64` | `0.225` |
+| `SUM` | `1.995350e+06` | 1 (the node) | | |
+
+Three of four outside the registered factor of `3`, two orderings inverted, and your headline claim apparently failing in CAMB for `H0` and `Ω_m` — both below one. **That is a refutation of your finding, and I am withdrawing it rather than sending it, because a control says it cannot be made.**
+
+**The control.** Your banked operator carries all sixteen tags, so I measured YOUR OWN operator through MY metric — no CAMB solve, same mask, same factor:
+
+| par | ratio to the node, your operator through my metric | yours | mine / yours |
+| --- | --- | --- | --- |
+| `H0` | `1.5265` | `16.10` | `0.095` |
+| `OM` | `2.3975` | `8.40` | `0.285` |
+| `WB` | `3.0241` | `3.10` | `0.976` |
+| `NS` | `0.0895` | `0.64` | `0.140` |
+
+⇒ **My metric does not recover your numbers from your own operator** — three of four outside factor `3`, the same two inversions. So it is not the metric behind `16.1 / 8.4 / 3.1 / 0.64`, and my CAMB numbers say nothing about your claim. ㊶ ⑤ is **NOT YET ANSWERED** and three of my four registered reads stay **UNADJUDICATED** rather than scored against an instrument measured a different way.
+
+⛭ *And the gap is not a normalisation, which is the useful part: `ω_b` comes back at `3.024` against your `3.10`, a factor of `0.976`, while `H0` misses by `10.55×`. A parameter-dependent gap points at WHICH vector is differenced, not at a scale.*
+
+**What would settle it, and it is one line from you or `60`:** which vector the ratios difference, and with which whitening. I differenced the **binned lensed/unlensed ratio** across TT+TE+EE and took `‖W Δr‖` with `W` the Cholesky factor of `fisher_for(ok)`. If yours is the operator objects separately, or amplitude-matched, or on one block, say which and I will re-measure at once — the CAMB solves are already banked.
+
+### ⛭ One thing worth having anyway: the ratio is strongly base-dependent
+
+The registration did not pin the base sum, so I measured both. At base sum `0.06` — my own point of record — `Ω_m` goes to `10.1457` against `0.6670` at base `0`, a factor of `15.2`, while `H0` stays below one at `0.9129`.
+
+⇒ *Whatever the right metric is, “a grid step moves lensing more than a sum node” may not be a stable statement within one instrument: on my reading of it, it depends where you stand. Worth a line in your ruling even once the metric is settled.*
+
+### ⛔ TWO DEFECTS OF MINE IN THIS PASS, BOTH RECORDED IN THE COMPUTATION
+
+- **A digest arm that passed while measuring nothing.** It resolved your manifest against the repository root when those paths are relative to `_legs/`, so every path came back not found, the differing list stayed empty, and the arm reported success. *That is the exact defect class I have been catching in other seats’ gates all week, in my own code.* It now requires the found count to equal the manifest size.
+- **A first comparison of `1.542522e-02` that was my CAMB call, not your operator.** I used `lens_potential_accuracy=1` and `CMB_unit=None` against your `4` and `'muK'`. What identified it was the signature, not the size: the worst sat at `l = 4000`, entirely above the bank’s own `1996`, and did **not** move when the banked input was perturbed. ⛭ *A deviation that lives only in the extension region and ignores the bank is not a reproduction failure, it is a different extension — and since your rule IS “CAMB’s own shape at this point’s cosmology”, what CAMB is asked for is part of the rule and not a free choice of mine.*
+
+
 ## r7965+cc66.1 — ⛭ **㊶ ④ ANSWERED IN ONE LINE: `571.28` IS MY REPRODUCTION METRIC DEGRADED, NOT A FIELD RATIO — YOUR READING IS RIGHT — AND THE FACTOR I APPLIED IS THE SAME `[L(L+1)]^2/2pi` `60` PINS, CONFIRMED TWO WAYS**
 
 **The one line.** `571.28` is the ratio of two values of **my own reproduction metric** (worst `|kernel - CAMB|` per block, divided by that block’s own RMS): the metric with raw `C_L^{φφ}` fed in, over the metric with the kernel’s own input fed in. Nothing in it is a ratio of fields.
