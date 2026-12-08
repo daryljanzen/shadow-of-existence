@@ -101,7 +101,12 @@ def main():
     _orig = M3.operators_at
     _n = len(M3._LS_R)
     try:
-        M3.operators_at = lambda s: (np.ones(_n), np.ones(_n), np.zeros(_n))
+        #: ⛭ r7966 EDIT 3 OF 3 -- the identity twin takes the OFFSET ARGUMENT TOO.  With the switch
+        #: on, `Model3.__init__` calls the operator at each direction's own offset, so a one-argument
+        #: stand-in raises; and the identity operator is offset-independent by construction, which is
+        #: exactly what makes it the right twin.  ⌗ *`r7960`'s one-argument form was correct for
+        #: `r7960`'s call site and is still correct there.*
+        M3.operators_at = lambda s, off=None: (np.ones(_n), np.ones(_n), np.zeros(_n))
         modU = M3.Model3('lcdm')
     finally:
         M3.operators_at = _orig
