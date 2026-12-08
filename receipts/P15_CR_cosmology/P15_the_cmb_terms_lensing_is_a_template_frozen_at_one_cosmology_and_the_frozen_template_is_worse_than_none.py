@@ -71,13 +71,40 @@ def main():
     # ── Ⓛ  the verdict, and what it is a function of ────────────────────────────────────────────
     print('\n  Ⓛ  ITEM ①: WHERE LENSING ENTERS, READ OFF THE CODE')
     print('  ' + '-' * 98)
-    arm('Ⓛ⓵ the verdict is (b) -- a template fixed at one cosmology -- and `operators_at` takes '
-        'the sum ALONE, at `model3.py:104`, with nothing of the four parameters in its body',
+    #: ⛭⛭ r7968+60, ON ORDER r7967 ①: THE SENTENCE IS SCOPED TO WHAT IT IS ABOUT.
+    #:   As written it said, in the present tense, that `operators_at` takes the sum ALONE with
+    #:   nothing of the four parameters in its body.  That was true of the operator `r7960` read and
+    #:   it is what `r7960`'s record holds; it is FALSE of the shipped file, because `r7966` made
+    #:   the operator live in the four parameters and `r7967` ruled that path the default.
+    #: ⛔ *The arm never broke -- it reads the RECORD, which is a historical snapshot and is still
+    #:   right about what it snapshotted.  What was wrong is the scope of the sentence it prints, and
+    #:   a receipt that prints a false sentence is a receipt that says something false.*
+    #: ⌗ *The verdict (b) stands as the verdict ON THE OPERATOR `r7960` MEASURED, which is what
+    #:   item ① of `r7959` asked for and what the whole revision reasons from.  The companion arm
+    #:   below re-reads today's file rather than requoting a line number.*
+    arm('Ⓛ⓵ the verdict is (b) -- a template fixed at one cosmology -- because the operator THIS '
+        'REVISION READ took the sum ALONE, with nothing of the four parameters in its body, at the '
+        'line its own record names',
         EN['verdict'] == 'b' and EN['operators_at']['args'] == ['sum_ev']
         and EN['operators_at']['line'] == 104 and EN['operators_at']['leaked'] == [],
         'verdict (%s), args %r, line %d, leaked %r'
         % (EN['verdict'], EN['operators_at']['args'], EN['operators_at']['line'],
            EN['operators_at']['leaked']))
+    #: and the live successor, located by READING the file now, so no line number is requoted
+    _m3 = glob.glob(os.path.join(BW, 'r7842_60_*', 'model3.py'))
+    _sig, _ln = None, None
+    if _m3:
+        for i, _l in enumerate(io.open(_m3[0], encoding='utf-8').read().split('\n'), 1):
+            if _l.startswith('def operators_at('):
+                _sig, _ln = _l.strip(), i
+                break
+    arm('Ⓛ⓵ᵇ ⌗ AND THE OPERATOR THAT SHIPS TODAY IS NOT THAT OPERATOR, read off the file rather '
+        'than requoted: `%s` at line `%d`, with the four offsets in its signature, which is '
+        '`r7966`s repair and `r7967`s default.  So the verdict above is a statement about the '
+        'operator of `r7960`, not about the instrument of record'
+        % (_sig or 'not found', _ln or -1),
+        _sig is not None and 'off' in _sig and _ln is not None and _ln != 104,
+        'signature %r at line %s' % (_sig, _ln))
     arm('Ⓛ⓶ the one cosmology is six constants: `H0 67.40`, `omega_b h^2 0.02237`, '
         '`Omega_m 0.3150`, `tau 0.054`, `A_s 2.1e-09`, `n_s 0.965`',
         (abs(float(EN['operator_constants']['H0']) - 67.40) < 1e-9

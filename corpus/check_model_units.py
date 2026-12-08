@@ -69,19 +69,39 @@ def main():
     b0 = M3._bin_through(ops, *M3._load('lcdm', M3._SUM_TAGS[0.00]))[mod.ok]
     STEP = {k: float(M3.R.STEP[k]) for k in M3.KEYS4}
 
+    #: ⛭⛭ r7968+60, ON ORDER r7967 ①: THE IDENTITY IS THE SHIPPED PATH'S, WHICHEVER PATH SHIPS.
+    #:   `69` ruled the live operator the instrument of record and its default is now on, so
+    #:   `binned` bins each direction through the operator AT THAT DIRECTION'S OWN OFFSET -- and the
+    #:   bank side of the identity has to do the same, or the gate compares the model at one
+    #:   cosmology with the bank at another and fails for the reason the repair exists.
+    #: ⛔ *This is also the gate that could not catch `r7966`'s call-site defect: at offset zero the
+    #:   one-argument identity and the switch's own COINCIDE, so every direction was binned at
+    #:   offset zero, the parameter response reached nothing, and this gate passed.  `r7966` asserted
+    #:   the generalised identity one level up; from here the shipped gate asserts it itself.*
+    #: ⌗ *With `LIVELENS=0` `_ops` is the one-argument call again, so this is `r7954`'s own
+    #:   identity on the historical path, to the same tolerance.*
+    def _ops(k=None, v=0.0):
+        return (M3.operators_at(0.0, {k: v})
+                if (k is not None and getattr(M3, 'LIVELENS', False))
+                else ops)
+
+    print('\n  the operator the identity is taken through: %s'
+          % ('EACH DIRECTION AT ITS OWN OFFSET (the live default)'
+             if getattr(M3, 'LIVELENS', False) else 'the one-argument call (`LIVELENS=0`)'))
+
     print('\n  the banked directions, each one STEP from the base, against `binned` at `v = +-1`')
     print('    %-5s %-5s %16s %16s' % ('dir', 'sign', 'live form', 'the divided form'))
     worst_live, worst_old, rows = 0.0, 0.0, 0
     for j, k in enumerate(M3.KEYS4):
         for sg, v in (('p', +1.0), ('m', -1.0)):
-            bank = M3._bin_through(ops, *M3._load('lcdm', '%s%s' % (k, sg)))[mod.ok]
+            bank = M3._bin_through(_ops(k, v), *M3._load('lcdm', '%s%s' % (k, sg)))[mod.ok]
             x4 = [0.0] * 4
             x4[j] = v
             live = np.asarray(mod.binned(x4, 0.0), float)
             w_live = float(np.max(np.abs(live / bank - 1.0)))
             #: the SAME identity under the pre-r7954 divisors, rebuilt from the bank itself
-            mp = M3._bin_through(ops, *M3._load('lcdm', '%sp' % k))[mod.ok]
-            mm = M3._bin_through(ops, *M3._load('lcdm', '%sm' % k))[mod.ok]
+            mp = M3._bin_through(_ops(k, +1.0), *M3._load('lcdm', '%sp' % k))[mod.ok]
+            mm = M3._bin_through(_ops(k, -1.0), *M3._load('lcdm', '%sm' % k))[mod.ok]
             g_old = (mp - mm) / (2 * STEP[k])
             h_old = (mp - 2 * b0 + mm) / STEP[k] ** 2
             old = b0 + g_old * v + 0.5 * h_old * v * v
@@ -91,9 +111,11 @@ def main():
             rows += 1
             print('    %-5s %-5s %16.3e %16.3e' % (k, sg, w_live, w_old))
 
-    arm('Ⓜ⓵ `binned` at `v = +-1` lands ON the banked spectrum one step away, for every one of the '
-        '%d banked direction-and-sign pairs, to round-off -- so its `x4` is in GRID STEPS, the unit '
-        '`phys`, `chi2_barrier` and the BAO term all read' % rows,
+    arm('Ⓜ⓵ `binned` at `v = +-1` lands ON the banked spectrum one step away BINNED THROUGH '
+        'THE OPERATOR AT THAT DIRECTION`S OWN OFFSET, for every one of the %d banked '
+        'direction-and-sign pairs, to round-off -- so its `x4` is in GRID STEPS, the unit `phys`, '
+        '`chi2_barrier` and the BAO term all read.  ⌗ *With `LIVELENS=0` the offset is zero and '
+        'this is `r7954`s own one-argument identity* ' % rows,
         rows == 8 and worst_live < TOL,
         'worst |model/bank - 1| = %.3e over %d pair(s), against a tolerance of %.0e'
         % (worst_live, rows, TOL))

@@ -1,0 +1,37 @@
+{
+ "default_digest": "eee93ee1267f654248ad27026619fbd793d82d03ec19d9f0fd18cb9848ff879b",
+ "default_is_live": true,
+ "failed": [],
+ "freeze_all_differs_from_live": true,
+ "freeze_all_independent_of_off": true,
+ "item": 1,
+ "livelens0_digest": "c31c08642cfa94bdb461ace2593a4debcf7bbd3bfb231d956779341bc846887d",
+ "node": 60,
+ "part": "default",
+ "r7966_off_digest": "c31c08642cfa94bdb461ace2593a4debcf7bbd3bfb231d956779341bc846887d",
+ "r7966_on_digest": "eee93ee1267f654248ad27026619fbd793d82d03ec19d9f0fd18cb9848ff879b",
+ "ran": [
+  "\u24b9\u24f5 THE DEFAULT IS NOW THE LIVE PATH and it returns `r7966`s recorded ON digest bit for bit, while `LIVELENS=0` returns its recorded OFF digest bit for bit -- so the flip relabels which path is default and changes neither path",
+  "\u24bb\u24f5 with `LIVEFREEZE=all` the operator is INDEPENDENT of the offsets, bit for bit at every sum node -- the same calls with the offsets replaced by `None` give the identical digest -- and it still differs from the unfrozen live operator, so the freeze is not a no-op",
+  "\u24bb\u24f5\u1d47 and each single freeze suppresses THAT direction`s offsets exactly -- the call with its offsets is identical to the call without them -- while the other three directions` operator is bit-for-bit what the unfrozen live operator gives, for all `4` directions"
+ ],
+ "revision": "r7968",
+ "single_freezes": {
+  "H0": {
+   "others_untouched": true,
+   "suppressed": true
+  },
+  "NS": {
+   "others_untouched": true,
+   "suppressed": true
+  },
+  "OM": {
+   "others_untouched": true,
+   "suppressed": true
+  },
+  "WB": {
+   "others_untouched": true,
+   "suppressed": true
+  }
+ }
+}
