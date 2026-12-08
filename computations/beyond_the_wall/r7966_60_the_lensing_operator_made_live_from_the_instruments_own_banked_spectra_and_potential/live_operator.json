@@ -1,0 +1,330 @@
+{
+ "item": 1,
+ "kernel": "camb.correlations.lensed_cls at the inputs` own maximum",
+ "lmax": 4000,
+ "n_tags": 16,
+ "node": 60,
+ "part": "operator",
+ "points": {
+  "H0m": {
+   "cosmology": {
+    "H0": 65.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.014030033295516282,
+   "ee_departure": 0.20866182146903767,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_H0m.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07173425588331583
+  },
+  "H0p": {
+   "cosmology": {
+    "H0": 69.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01790574422415875,
+   "ee_departure": 0.2196891162993957,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_H0p.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07656686896302611
+  },
+  "NSm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.945,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017432416370250798,
+   "ee_departure": 0.21781482186524692,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_NSm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07538876288857255
+  },
+  "NSp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.985,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017055720029515227,
+   "ee_departure": 0.21080455527698838,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_NSp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07330773017816994
+  },
+  "OMm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.3,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01574137074324198,
+   "ee_departure": 0.2066010295516738,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_OMm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.0712944233198598
+  },
+  "OMp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.33,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017942917076152726,
+   "ee_departure": 0.2216125228922463,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_OMp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07723541578215576
+  },
+  "S000": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01724081738043514,
+   "ee_departure": 0.2142713452013536,
+   "finite": true,
+   "potential": "r7964_60_the_banked_potentials_provenance_searched_to_its_bound_and_the_live_lensing_operator/extended_L2500.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07433777651489759
+  },
+  "S006": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.06
+   },
+   "cte_peak": 0.016969026186499404,
+   "ee_departure": 0.21094578416180454,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_S006.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07313167122019393
+  },
+  "S015": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.15
+   },
+   "cte_peak": 0.01645909553846119,
+   "ee_departure": 0.20476563524476332,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_S015.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07086003613699532
+  },
+  "S030": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.3
+   },
+   "cte_peak": 0.015647571431119337,
+   "ee_departure": 0.1949634986022808,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_S030.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06714525474241606
+  },
+  "S045": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.45
+   },
+   "cte_peak": 0.014929585185801715,
+   "ee_departure": 0.18631133403008082,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_S045.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06374528316199468
+  },
+  "S060": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.6
+   },
+   "cte_peak": 0.01429697707538405,
+   "ee_departure": 0.17871305769003154,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_S060.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06070165888345547
+  },
+  "Sm06": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": -0.06
+   },
+   "cte_peak": 0.01666522539410148,
+   "ee_departure": 0.21140319058727974,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_Sm06.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07438723299815164
+  },
+  "Sm12": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": -0.12
+   },
+   "cte_peak": 0.015928784082952223,
+   "ee_departure": 0.20747055735832598,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_Sm12.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07409487681220361
+  },
+  "WBm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.021570000000000002,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01704168330998157,
+   "ee_departure": 0.2154555660754056,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_WBm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07409641190824567
+  },
+  "WBp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02317,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017304334618175495,
+   "ee_departure": 0.2132220161329912,
+   "finite": true,
+   "potential": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/pp_L2500/lcdm_WBp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07468307480147707
+  }
+ },
+ "potential_rule": "spline in log-log across the bank`s own reach; outside it, CAMB`s own C_L^phiphi shape at this point, rescaled to join",
+ "revision": "r7966",
+ "scored": [
+  100,
+  1996
+ ],
+ "spectrum_rule": "spline in log l across the bank`s own axis; outside it, CAMB`s own unlensed shape at THIS point`s cosmology, rescaled to join",
+ "steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "tags": [
+  "S000",
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060",
+  "Sm06",
+  "Sm12",
+  "H0p",
+  "H0m",
+  "OMp",
+  "OMm",
+  "NSp",
+  "NSm",
+  "WBp",
+  "WBm"
+ ],
+ "te_form": "additive and dimensionless: (C_TE_lensed - C_TE_unlensed) / C_TT_unlensed"
+}

@@ -1,0 +1,104 @@
+{
+ "A1_as_registered_holds": true,
+ "A2": {
+  "the acoustic peaks|H0": {
+   "denominator_frozen": 2.8855739070610844,
+   "denominator_live": 2.981587836198639,
+   "denominator_ratio": 1.0332737722997167,
+   "instrument_lensing_frozen": 0.09272374136835837,
+   "instrument_lensing_live": 0.8068918117888042,
+   "potential_frozen": 0.817783432220047,
+   "potential_live": 0.7914489403906368,
+   "potential_numerator_frozen": 2.3597745336410245,
+   "potential_numerator_live": 2.3597745336410245,
+   "template_frozen": 0.8148630972595495,
+   "template_live": 0.0782629604288872,
+   "template_ratio": 0.09604430571477818
+  },
+  "the acoustic peaks|OM": {
+   "denominator_frozen": 256.57920843275673,
+   "denominator_live": 132.84229409239433,
+   "denominator_ratio": 0.5177437988986903,
+   "instrument_lensing_frozen": 0.0793962825577637,
+   "instrument_lensing_live": 1.2950751339542037,
+   "potential_frozen": 0.6641820262228386,
+   "potential_live": 1.282839171875437,
+   "potential_numerator_frozen": 170.4152985435204,
+   "potential_numerator_live": 170.4152985435204,
+   "template_frozen": 0.6632001655564583,
+   "template_live": 0.1239413508409246,
+   "template_ratio": 0.18688377548418064
+  },
+  "the damping tail|H0": {
+   "denominator_frozen": 2.9277775808885145,
+   "denominator_live": 2.1879405718947065,
+   "denominator_ratio": 0.7473042304090313,
+   "instrument_lensing_frozen": 0.11183508140907013,
+   "instrument_lensing_live": 1.3084324244438494,
+   "potential_frozen": 1.0012549036721388,
+   "potential_live": 1.3398223413295942,
+   "potential_numerator_frozen": 2.931451659725977,
+   "potential_numerator_live": 2.931451659725977,
+   "template_frozen": 1.068481776034967,
+   "template_live": 0.10605190445918045,
+   "template_ratio": 0.0992547620725258
+  },
+  "the damping tail|OM": {
+   "denominator_frozen": 295.00222329628735,
+   "denominator_live": 119.10594806908887,
+   "denominator_ratio": 0.4037459336347579,
+   "instrument_lensing_frozen": 0.0925813188121813,
+   "instrument_lensing_live": 1.7875771234290652,
+   "potential_frozen": 0.6808682453055217,
+   "potential_live": 1.6863779634285008,
+   "potential_numerator_frozen": 200.85764613697086,
+   "potential_numerator_live": 200.85764613697086,
+   "template_frozen": 0.7392767772000276,
+   "template_live": 0.22955018522238055,
+   "template_ratio": 0.3105064196548821
+  }
+ },
+ "A2_as_registered_holds": false,
+ "A2_numerator_worst_relative_move": 0.0,
+ "A2_template_falls_everywhere": true,
+ "A2_template_ratio": {
+  "the acoustic peaks|H0": 0.09604430571477818,
+  "the acoustic peaks|OM": 0.18688377548418064,
+  "the damping tail|H0": 0.0992547620725258,
+  "the damping tail|OM": 0.3105064196548821
+ },
+ "convention": "amplitude matched",
+ "cos": {
+  "the acoustic peaks|H0": {
+   "frozen": 0.08813088583118754,
+   "live": 0.9953911034325794
+  },
+  "the acoustic peaks|OM": {
+   "frozen": 0.07212741383911367,
+   "live": 0.9954219375626322
+  },
+  "the damping tail|H0": {
+   "frozen": -0.5654581782973247,
+   "live": 0.9970732209350349
+  },
+  "the damping tail|OM": {
+   "frozen": -0.5899617894606064,
+   "live": 0.9929587683434342
+  }
+ },
+ "failed": [],
+ "frozen_cos_all_negative": false,
+ "frozen_record": "r7960_60_the_lensing_of_the_cmb_term_located_and_its_share_of_the_tail_and_peak_disagreement/share.json",
+ "item": 2,
+ "live_record": "share.json",
+ "node": 60,
+ "part": "verdict",
+ "ran": [
+  "\u24b6\u24f5 (r7966) WEAK, and HELD: the anti-alignment is REPAIRED on every block-and-parameter pair measured -- the tail `Omega_m` cosine goes `-0.589961789` to `+0.992958768`, and the lowest of the four live cosines is `+0.992958768`, so none of them stays negative and none lands near zero.  That is the registered positive: the frozen template could not move with `Omega_m` at all, so its \"response\" was the residual of a constant; the instrument`s own potential does carry it",
+  "\u24b6\u24f6 (r7966) WEAK, and REFUTED: lensing`s share of `Omega_m`s tail disagreement does not fall from `0.680868245` -- it RISES to `1.686377963`",
+  "\u24b6\u24f6\u1d47 \u26d4 AND IT WAS REFUTED BY ITS OWN STATED REASON, which is worth more than the fate. The reading `\u24b6\u24f6` names has numerator `|W lc|`, the REFERENCE`s lensing response with the instrument`s set to zero -- measured here to be unmoved across all `4` pairs, worst `0.000e+00` relative -- so no operator can move it, and the operator can move only the DENOMINATOR.  The ground I registered for the FALL was that a live operator removes part of the disagreement it was charged with; that shrinks exactly that denominator (`x 0.403746` on the tail) and therefore RAISES the ratio.  \u21d2 The direction I called contradicted the mechanism I called it from",
+  "\u24b6\u24f6\u1d9c \u2317 AND THE READING THAT DOES ANSWER IT FALLS, ON ALL `4` PAIRS: the TEMPLATE reading, whose numerator is the part the two codes` lensing parts DIFFER by, goes `0.739277` to `0.229550` on the tail `Omega_m` -- `0.3105` of its frozen value -- and the worst of the four is `0.3105`.  Beside it, the instrument`s own lensing response goes from `0.092581` to `1.787577` of the disagreement, so it has acquired one of the right size where it had almost none.  \u21d2 The repair did what it was aimed at; the metric the call named was the wrong one, and that is the correction this revision makes to its own registration",
+  "\u24b6\u24f6\u1d48 and the registration`s own quoted figure is the frozen record`s, not a number from elsewhere: `0.680868245` against the record`s `0.680868245`"
+ ],
+ "revision": "r7966"
+}

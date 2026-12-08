@@ -1,0 +1,119 @@
+{
+ "calibrated": {
+  "frozen": 131.91992667888752,
+  "live": 144.05273268313871,
+  "move": 12.132806004251194,
+  "order_quotes": 131.92
+ },
+ "direction": {
+  "all_one_way": true,
+  "loosened": [
+   "free|calibrated",
+   "free|minimised",
+   "held at the LANDED values|both_held",
+   "held at the LANDED values|ns_held",
+   "held at the LANDED values|wb_held",
+   "held at the OPTIMUM|both_held",
+   "held at the OPTIMUM|ns_held",
+   "held at the OPTIMUM|wb_held"
+  ],
+  "tightened": []
+ },
+ "failed": [],
+ "gn": {
+  "condition_frozen": 415.4873706055469,
+  "condition_live": 382.5077313023872,
+  "frozen": {
+   "H0": -0.1220300386497652,
+   "NS": 0.7635601338305108,
+   "OM": -0.4037884393495592,
+   "Sigma": 1.0,
+   "WB": 0.5809875809744539
+  },
+  "live": {
+   "H0": -0.01295535589310802,
+   "NS": 0.7787558574514515,
+   "OM": -0.5047630265012775,
+   "Sigma": 1.0,
+   "WB": 0.5715157551339644
+  },
+  "r7958_OM": -0.4037864469820367,
+  "r7958_sign_agreement_OM": false,
+  "signs_same": {
+   "H0": true,
+   "NS": true,
+   "OM": true,
+   "Sigma": true,
+   "WB": true
+  }
+ },
+ "hold_tightens": {
+  "at_the_landed_values": {
+   "both_held": false,
+   "ns_held": false,
+   "wb_held": false
+  },
+  "at_the_optimum": {
+   "both_held": true,
+   "ns_held": true,
+   "wb_held": true
+  },
+  "free_live": 144.05273268313871
+ },
+ "item": 3,
+ "moves": {
+  "free|calibrated": {
+   "frozen": 131.91992667888752,
+   "live": 144.05273268313871,
+   "move": 12.132806004251194
+  },
+  "free|minimised": {
+   "frozen": 114.09957943755678,
+   "live": 126.68093091979851,
+   "move": 12.581351482241729
+  },
+  "held at the LANDED values|both_held": {
+   "frozen": 153.41465034011526,
+   "live": 157.1060533818778,
+   "move": 3.6914030417625554
+  },
+  "held at the LANDED values|ns_held": {
+   "frozen": 153.54096593933733,
+   "live": 156.9298057969584,
+   "move": 3.3888398576210648
+  },
+  "held at the LANDED values|wb_held": {
+   "frozen": 144.7242463077089,
+   "live": 155.79045911162618,
+   "move": 11.066212803917267
+  },
+  "held at the OPTIMUM|both_held": {
+   "frozen": 108.99,
+   "live": 113.56295656045016,
+   "move": 4.572956560450166
+  },
+  "held at the OPTIMUM|ns_held": {
+   "frozen": 114.16,
+   "live": 120.0358211972858,
+   "move": 5.875821197285802
+  },
+  "held at the OPTIMUM|wb_held": {
+   "frozen": 120.82,
+   "live": 128.15406649524186,
+   "move": 7.334066495241871
+  }
+ },
+ "node": 60,
+ "part": "verdict",
+ "ran": [
+  "\u24c7\u24f5 (r7966) WEAK, and HELD: the calibrated crossing moves by `+12.1328` meV, well past the `1` meV I registered -- so the operator`s parameter dependence is NOT inert where the crossing lives.  \u2317 *Item \u2460 measured why it could not be: one grid step in `H0` moves the live operator `16.07` times as far as a whole sum node does*",
+  "\u24c7\u24f5\u1d47 and the order`s two free figures are the frozen record`s own, not numbers from elsewhere: `131.92` and `114.10` against `131.919927` and `114.099579`",
+  "\u24c7\u24f6 (r7966) WEAK, and HELD: the `Omega_m` entry stays NEGATIVE -- `-0.403788` to `-0.504763`, and it does not weaken but strengthens by a factor of `1.2501`.  That is the registered positive: `r7958` \u2462 established the sign as a property of the two codes rather than of the point, and a lensing operator is not what sets it.  \u2317 *`r7958`s own row at the re-derived point reads `-0.403786`, and its `sign_agreement` for `Omega_m` is `False` -- the sign that survives IS the disagreement with the reference*",
+  "\u24c7\u24f6\u1d47 \u2317 AND ONE ENTRY NEARLY VANISHES, which is not a registered call and is reported: `H0` goes `-0.122030` to `-0.012955`, a factor of `0.1062`, while the row`s condition number falls `415.5` to `382.5` -- so the operator does not only move `Omega_m``s entry, it reshapes the row",
+  "\u24c7\u24f7 (r7966) NO EXPECTATION WAS REGISTERED, and the measurement is unanimous: ALL `8` columns across the three constructions move the SAME way -- every crossing LOOSENS, by `+12.5814` meV at worst -- and a larger crossing is FURTHER from the reference, whose own free figure is `33.98` meV.  \u21d2 This is the fifth repair on this instrument and the fifth time the limit moves away.  \u2317 *I declined to call the direction because four earlier repairs had moved it away and one toward; the record is now five and one, and I still have no mechanism for it -- which is why this stays a report and not a finding*",
+  "\u24c7\u24f7\u1d47 \u2317 AND THE TWO \"HELD\" CONSTRUCTIONS PART COMPANY, which one word would hide: against this revision`s own free crossing `144.0527`, holding at the LANDED values LOOSENS all three (`156.9298, 155.7905, 157.1061`) while holding at the free column`s own OPTIMUM TIGHTENS all three (`120.0358, 128.1541, 113.5630`).  Both are right about their own object: the landed values are no longer the free column`s optimum on this surface, and a hold away from the optimum can only loosen, while a hold AT it restricts the same minimisation and must tighten.  \u21d2 The structural reading `r7940` made survives, on the construction that was ever entitled to it"
+ ],
+ "reference_free_meV": 33.98,
+ "revision": "r7966",
+ "worst_move_meV": 12.581351482241729
+}

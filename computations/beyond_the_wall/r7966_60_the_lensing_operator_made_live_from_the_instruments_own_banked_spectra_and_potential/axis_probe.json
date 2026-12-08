@@ -1,0 +1,41 @@
+{
+ "bank_axis": {
+  "hi": 1996,
+  "lo": 100,
+  "n": 238,
+  "step": 8
+ },
+ "better_rule": "camb_shape",
+ "dense_n": 4001,
+ "failed": [],
+ "frozen_tt_departure_at_zero": 0.073472195,
+ "item": 1,
+ "lmax_input": 4000,
+ "lmax_kernel": 4000,
+ "node": 60,
+ "part": "axis",
+ "ran": [
+  "\u24cd\u24f5 THE BANK`S AXIS IS NOT A DENSE SPECTRUM: it holds 238 of the 4001 multipoles the kernel reads below its own reach, and nothing below `l = 100` or above `l = 1996`",
+  "\u24cd\u24f6 the two rules are SEPARATED by the measurement rather than by taste: `camb_shape` is the better by a factor of `71386.774` on the worst of the three",
+  "\u24cd\u24f7 AND THE VERDICT ON WHETHER THE ORDER`S CONSTRUCTION IS BUILDABLE FROM THE BANK`S AXIS: the better rule reproduces CAMB`s own lensing ratio to `8.039363e-06` on the scored range, against the operator`s own size -- the frozen TT operator departs from identity by `0.073472195` at the zero node, so a rule error of this size is `1.094e-04` of what the operator does"
+ ],
+ "revision": "r7966",
+ "rule_error_over_operator_size": 0.00010942047594464785,
+ "rules": {
+  "camb_shape": {
+   "REE": 4.271799988186942e-06,
+   "RTT": 8.718261954587803e-07,
+   "c_TE": 8.039362545597976e-06
+  },
+  "flat": {
+   "REE": 0.08341484339529748,
+   "RTT": 0.03401532211320912,
+   "c_TE": 0.5739041563673143
+  }
+ },
+ "scored": [
+  100,
+  1996
+ ],
+ "worst_for_better_rule": 8.039362545597976e-06
+}

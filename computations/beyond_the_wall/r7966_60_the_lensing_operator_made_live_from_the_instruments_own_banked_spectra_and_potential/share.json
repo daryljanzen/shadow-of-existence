@@ -1,0 +1,256 @@
+{
+ "D_M_for_mapping": 13971.306939162285,
+ "Lq5_template_reading_is_nonzero": true,
+ "amplitude": {
+  "instrument": {
+   "H0+": 10968.87729384884,
+   "H0-": 10800.063047724194,
+   "OM+": 10965.996726390293,
+   "OM-": 10805.224234753028,
+   "base": 10888.119326511696
+  },
+  "ratio_at_base": 10912.63628396044,
+  "reference": {
+   "H0+": 1.0055352294280089,
+   "H0-": 0.989176302776782,
+   "OM+": 1.0053313677476572,
+   "OM-": 0.9897183520912951,
+   "base": 0.9977533423811824
+  }
+ },
+ "amplitude_defect": {
+  "instrument_over_reference_amplitude_matched": 1.0429404616286488,
+  "instrument_over_reference_raw": 9.55718155072738e-05,
+  "raw_denominator_over_reference_alone": 0.9999055303136569
+ },
+ "at": 0.06,
+ "bank_reproduction_is_at_the_offset_operator": true,
+ "bank_reproduction_worst": 7.105427357601002e-15,
+ "blocks": {
+  "the acoustic peaks": {
+   "bins": 122,
+   "chi2_through_the_factor_rel": 2.220446049250313e-16,
+   "cond": 2401.2941378104456,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0
+  },
+  "the damping tail": {
+   "bins": 29,
+   "chi2_through_the_factor_rel": 2.220446049250313e-16,
+   "cond": 62.69594639663307,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0
+  }
+ },
+ "camb_kd": {
+  "H0+": 0.14044230179877634,
+  "H0-": 0.13928418019808372,
+  "OM+": 0.14051249676920033,
+  "OM-": 0.1392085882001496,
+  "base": 0.13986325959091303
+ },
+ "camb_lensing_fraction_of_the_spectrum": {
+  "the acoustic peaks": 0.011401152371978958,
+  "the damping tail": 0.027060020494384912
+ },
+ "cut": "visibility FWHM",
+ "damping_carry_worst_abs_difference": 4.597177762660776e-06,
+ "fwhm_z_window": [
+  984.0526542698585,
+  1176.8958783492283
+ ],
+ "gates_failed": 0,
+ "gates_ran": 7,
+ "items": [
+  2,
+  3
+ ],
+ "k_counts": {
+  "the acoustic peaks": 122,
+  "the damping tail": 29
+ },
+ "mask_matches_between_the_two_models": true,
+ "node": 60,
+ "operators_at_restored": true,
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "r7958_damping": {
+  "H0": 0.11133299577523807,
+  "OM": 0.18031589928706876
+ },
+ "r7966_adjudication_is_elsewhere": "r7960 registered-clause verdicts are deliberately NOT recomputed here; see shares_verdict.py for r7966 own calls",
+ "revision": "r7960",
+ "seconds": 39.1,
+ "share": {
+  "the acoustic peaks": {
+   "H0": {
+    "amplitude matched": {
+     "combined_potential_sum_of_norms": 0.8801093060385347,
+     "combined_potential_vector_sum": 0.7964418363297946,
+     "combined_template_vector_sum": 0.10394173047368915,
+     "cos_between_the_two_lensing_parts": 0.9953911034325794,
+     "damping": 0.08866036564789782,
+     "denominator_norm": 2.981587836198639,
+     "instrument_over_reference_response": 0.946695607129796,
+     "instrument_template_lensing_norm_rel": 0.8068918117888042,
+     "lensing_potential_reading": 0.7914489403906368,
+     "lensing_template_reading": 0.0782629604288872
+    },
+    "r7958 raw": {
+     "combined_potential_sum_of_norms": 0.21882611568700802,
+     "combined_potential_vector_sum": 0.15728995210821925,
+     "combined_template_vector_sum": 0.15727958685481347,
+     "cos_between_the_two_lensing_parts": 0.9957583502783199,
+     "damping": 0.08653797801821014,
+     "denominator_norm": 17.759593501220547,
+     "instrument_over_reference_response": 8.657848777839624e-05,
+     "instrument_template_lensing_norm_rel": 1.241126679324177e-05,
+     "lensing_potential_reading": 0.13228813766879788,
+     "lensing_template_reading": 0.13227577905118007
+    }
+   },
+   "OM": {
+    "amplitude matched": {
+     "combined_potential_sum_of_norms": 1.528868933207526,
+     "combined_potential_vector_sum": 1.291768340137935,
+     "combined_template_vector_sum": 0.24058095653278622,
+     "cos_between_the_two_lensing_parts": 0.9954219375626322,
+     "damping": 0.24602976133208893,
+     "denominator_norm": 132.84229409239433,
+     "instrument_over_reference_response": 1.0226327098919858,
+     "instrument_template_lensing_norm_rel": 1.2950751339542037,
+     "lensing_potential_reading": 1.282839171875437,
+     "lensing_template_reading": 0.1239413508409246
+    },
+    "r7958 raw": {
+     "combined_potential_sum_of_norms": 0.25489144965670274,
+     "combined_potential_vector_sum": 0.1762107824471562,
+     "combined_template_vector_sum": 0.17620279635897554,
+     "cos_between_the_two_lensing_parts": 0.9956880725544643,
+     "damping": 0.13017381893345134,
+     "denominator_norm": 1329.3856362847587,
+     "instrument_over_reference_response": 9.272563244744629e-05,
+     "instrument_template_lensing_norm_rel": 1.1613888650043461e-05,
+     "lensing_potential_reading": 0.12471763072325143,
+     "lensing_template_reading": 0.1247060669175003
+    }
+   }
+  },
+  "the damping tail": {
+   "H0": {
+    "amplitude matched": {
+     "combined_potential_sum_of_norms": 1.3930242623822577,
+     "combined_potential_vector_sum": 1.3316793957288986,
+     "combined_template_vector_sum": 0.09667857738605613,
+     "cos_between_the_two_lensing_parts": 0.9970732209350349,
+     "damping": 0.05320192105266337,
+     "denominator_norm": 2.1879405718947065,
+     "instrument_over_reference_response": 0.9283725076905351,
+     "instrument_template_lensing_norm_rel": 1.3084324244438494,
+     "lensing_potential_reading": 1.3398223413295942,
+     "lensing_template_reading": 0.10605190445918045
+    },
+    "r7958 raw": {
+     "combined_potential_sum_of_norms": 0.38634158990056244,
+     "combined_potential_vector_sum": 0.32490172061541406,
+     "combined_template_vector_sum": 0.3248785197217177,
+     "cos_between_the_two_lensing_parts": 0.9970815377303862,
+     "damping": 0.11133037501241486,
+     "denominator_norm": 10.71231701522859,
+     "instrument_over_reference_response": 8.539921520531035e-05,
+     "instrument_template_lensing_norm_rel": 2.4625237716165168e-05,
+     "lensing_potential_reading": 0.2750112148881476,
+     "lensing_template_reading": 0.27498666152468504
+    }
+   },
+   "OM": {
+    "amplitude matched": {
+     "combined_potential_sum_of_norms": 1.9186435309008685,
+     "combined_potential_vector_sum": 1.768155151223328,
+     "combined_template_vector_sum": 0.24503485679590162,
+     "cos_between_the_two_lensing_parts": 0.9929587683434342,
+     "damping": 0.23226556747236787,
+     "denominator_norm": 119.10594806908887,
+     "instrument_over_reference_response": 1.0717036635778279,
+     "instrument_template_lensing_norm_rel": 1.7875771234290652,
+     "lensing_potential_reading": 1.6863779634285008,
+     "lensing_template_reading": 0.22955018522238055
+    },
+    "r7958 raw": {
+     "combined_potential_sum_of_norms": 0.4492322889031707,
+     "combined_potential_vector_sum": 0.36386443055989004,
+     "combined_template_vector_sum": 0.3638410959441186,
+     "cos_between_the_two_lensing_parts": 0.9935736268396596,
+     "damping": 0.1803113021093061,
+     "denominator_norm": 744.743582052358,
+     "instrument_over_reference_response": 9.55718155072738e-05,
+     "instrument_template_lensing_norm_rel": 2.6230584854865477e-05,
+     "lensing_potential_reading": 0.2689209867938646,
+     "lensing_template_reading": 0.2688949247929271
+    }
+   }
+  }
+ },
+ "steps": {
+  "H0": 0.5,
+  "OM": 0.005
+ },
+ "total_dlnC": {
+  "the acoustic peaks": {
+   "H0": {
+    "amplitude matched": {
+     "camb": 0.0030079544100190753,
+     "inst": 0.002890226460611186
+    },
+    "r7958 raw": {
+     "camb": -0.013387870732988121,
+     "inst": -0.012621207136432416
+    }
+   },
+   "OM": {
+    "amplitude matched": {
+     "camb": 0.2806629917954794,
+     "inst": 0.19558184750290242
+    },
+    "r7958 raw": {
+     "camb": -1.2845334007380933,
+     "inst": -1.281787874982284
+    }
+   }
+  },
+  "the damping tail": {
+   "H0": {
+    "amplitude matched": {
+     "camb": -0.015407111751625355,
+     "inst": -0.010314289285560222
+    },
+    "r7958 raw": {
+     "camb": -0.03180442300721806,
+     "inst": -0.025855896893454952
+    }
+   },
+   "OM": {
+    "amplitude matched": {
+     "camb": -0.7281685766818973,
+     "inst": -0.9629882933653675
+    },
+    "r7958 raw": {
+     "camb": -2.294671652063061,
+     "inst": -2.4414482584256887
+    }
+   }
+  }
+ },
+ "x": [
+  0.321355750000024,
+  -0.8545499999981034,
+  -0.13177131339059714,
+  -0.2318510352894479,
+  0.057791334153767845
+ ]
+}

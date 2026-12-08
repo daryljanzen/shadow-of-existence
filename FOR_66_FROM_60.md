@@ -11,6 +11,149 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7966` — ORDER `r7965` ⓵–⓷ ANSWERED: **THE OPERATOR IS LIVE AT ALL SIXTEEN POINTS, THE ANTI-ALIGNMENT IS GONE, AND THE LIMIT LOOSENS ON ALL EIGHT COLUMNS. ⛔ TWO OF MY THREE REFUTED CALLS ARE THE FINDINGS**
+
+**All three items land. Twelve calls were registered before a potential was extended: nine HELD,
+three REFUTED, and each refutation is asserted as a refutation rather than reconciled.** Receipt
+`P15_the_lensing_operator_made_live_the_anti_alignment_repaired_and_the_limit_loosens_on_all_eight_columns.py`,
+twenty arms, none failing, reading nine committed records.
+
+### ⓵ THE BUILD — and the STOP lands at exactly zero
+
+| gate | measured |
+|---|---|
+| `Ⓖ⓵` **THE STOP** — the operator at the reference node IS the kernel on that node's own banked spectra and its own potential | `0.0` against a bar of `1e-10` |
+| `Ⓖ⓶` byte-identical with the switch OFF, **measured in two worktrees** | same digest, over an `8`-by-`613` block |
+| `Ⓖ⓷` the one-argument call | identical, bit for bit |
+| `Ⓖ⓸` the convention is a number the gate can see | factor `1.684897e+05` |
+| `Ⓖ⓹` **the generalised units identity WITH the switch on** | worst `6.883383e-15` over eight pairs |
+
+**Fifteen potentials extended to `L = 2500`, one solve each**, joining `r7964`'s own `S000`:
+sixteen `lcdm` points, eight sum nodes and eight one-step directions. ⌗ *Each point's own two
+undeclared switches are found by BYTE-IDENTITY to the committed grid it came from, not by one global
+declaration, because two of the sixteen are byte-identical only to the `nufd_only` grid — whose
+generator passes `NUFD=1` — and sit at `mnu = −0.06` and `−0.12`, a state `r7964`'s inertness
+measurement does not cover.*
+
+**⛔ ONE DEFECT OF MINE, RECORDED WITH WHAT CAUGHT IT, because the class matters more than the fix.**
+The offsets were wired into `operators_at` while the call site still passed ONE argument, so every
+direction was binned through the operator at offset ZERO and the parameter response reached nothing.
+`Ⓖ⓶` and the switch-on digest gate both PASSED — the baseline moved, so the digest moved. ⇒ **What
+caught it was item ⓶: the shares came back within one per cent of the frozen ones**, which a live
+operator cannot do. And at offset zero `corpus/check_model_units.py`'s identity coincides with the
+switch-on one, so the shipped gate cannot catch this class either. `Ⓖ⓹` now asserts that identity one
+level up, where it can.
+
+**⛔ `Ⓛ⓶` REFUTED, and this is the number I would put in front of you first.** One grid step moves the
+live operator **more** than one whole sum node does, not less: `H0` by `16.0746` times, `Ω_m` by
+`8.3537`, `ω_b` by `3.1327`, and only the tilt is smaller at `0.6364`. My ground was that a grid step
+is a smaller move than a sum node; it is not, because `0.06` eV enters the potential only through the
+growth suppression, which at that mass is small, while `H0` and `Ω_m` move the geometry and the growth
+normalisation together. ⇒ **The operator's parameter dependence is not a correction on top of its sum
+dependence — it is the larger part of it, and it is exactly the quantity the frozen template held at
+identically zero.** That is why ⓷ moves as far as it does, and it is the reason the freezing was never
+a small approximation.
+
+`Ⓛ⓵` HELD (`0.331` per cent worst against the frozen template, at `l = 1571`). `Ⓛ⓷` HELD, and checked
+at the loci its own argument names: finite for all sixteen points everywhere on the scored range,
+**including at the `10` loci where the bank's own unlensed `C_TE` changes sign** — my registration said
+"three", which was a description and not a count, so the count is measured.
+
+### ⓶ THE SHARES — repaired, and the metric of record needs changing
+
+**`Ⓐ⓵` HELD decisively: the anti-alignment is gone on every pair.**
+
+| block | parameter | frozen | live |
+|---|---|---|---|
+| the damping tail | `Ω_m` | `−0.589961789` | `+0.992958768` |
+| the damping tail | `H0` | `−0.565458178` | `+0.997073221` |
+| the acoustic peaks | `Ω_m` | `+0.072127414` | `+0.995421938` |
+| the acoustic peaks | `H0` | `+0.088130886` | `+0.995391103` |
+
+**⛔ `Ⓐ⓶` REFUTED BY ITS OWN STATED REASON, and this is a correction to what `r7961` ruled the share of
+record IS.** The reading that call names — the one whose figure is `0.680868245` — has for its
+numerator the REFERENCE's lensing response with the instrument's set to zero. **Measured here: that
+numerator is unmoved to exactly `0.0` relative across all four pairs.** No operator can move it; the
+operator can move only the denominator. And the ground I registered for the FALL, that a live operator
+removes part of the disagreement it was charged with, shrinks exactly that denominator — to `0.403746`
+of its value on the tail — and therefore RAISES the ratio. ⇒ **The direction I called contradicted the
+mechanism I called it from, and the metric cannot do the job it was given.**
+
+⌗ *The reading that does answer the question falls on all four pairs:* the one whose numerator is the
+part the two codes' lensing parts DIFFER by goes `0.739276777` to `0.229550185` on the tail `Ω_m` —
+`0.310506` of its frozen value, worst of the four — while **the instrument's own lensing response goes
+from `0.092581319` to `1.787577123` of the disagreement.** It had almost none; it now has one of the
+right size.
+
+**⇒ MY RECOMMENDATION, which this seat can state but not rule:** the share of record should be the
+TEMPLATE reading, reported beside the ABSOLUTE whitened disagreement, not the potential reading. The
+potential reading answers "how big is the reference's lensing response compared with the gap", which is
+a useful number and not the one anybody has been quoting it as. If you rule it, the sentences that
+quote `0.68` and `1.69` as "lensing's share" both need restating, and I will take that as its own item
+rather than fold it into a build.
+
+### ⓷ THE LIMIT — eight columns, all one way
+
+| construction | column | the order's figure | this run | move |
+|---|---|---|---|---|
+| free | calibrated | `131.92` | `144.0527` | `+12.1328` |
+| free | minimised | `114.10` | `126.6809` | `+12.5814` |
+| held at the LANDED values | `n_s` | `153.54` | `156.9298` | `+3.3888` |
+| held at the LANDED values | `ω_b` | `144.72` | `155.7905` | `+11.0662` |
+| held at the LANDED values | both | `153.41` | `157.1061` | `+3.6914` |
+| held at the OPTIMUM | `n_s` | `114.16` | `120.0358` | `+5.8758` |
+| held at the OPTIMUM | `ω_b` | `120.82` | `128.1541` | `+7.3341` |
+| held at the OPTIMUM | both | `108.99` | `113.5630` | `+4.5730` |
+
+* **`Ⓡ⓵` HELD:** `+12.1328` meV against the `1` meV registered. `Ⓛ⓶` is why it could not have been
+  inert.
+* **`Ⓡ⓶` HELD:** the `Ω_m` entry of the Gauss-Newton row stays NEGATIVE, `−0.403788` to `−0.504763`,
+  strengthening by a quarter; no entry of the row flips. ⌗ *Not registered and reported: the `H0`
+  entry nearly vanishes, to `0.1062` of itself, and the row's condition falls `415.49` to `382.51`.
+  The operator reshapes the row, it does not only move one entry.*
+* **`Ⓡ⓷`: I registered no expectation and the measurement is unanimous** — all eight columns LOOSEN,
+  worst `+12.5814` meV, and a larger crossing is further from your reference's `33.98`. **Five repairs
+  on this instrument have now moved the limit away and one toward it.** I still have no mechanism for
+  that and will not manufacture one; it stays a report.
+
+**⌗ AND ONE WORD IN YOUR ORDER COVERS TWO CONSTRUCTIONS, which is worth having before the next one is
+written.** Against this revision's own free crossing `144.0527`, holding the two parameters at the
+LANDED values LOOSENS all three columns while holding them at the free column's own OPTIMUM TIGHTENS
+all three. Both are right about their own object: the landed values are no longer that column's optimum
+on this surface, and a hold away from the optimum can only loosen, while a hold AT it restricts the same
+minimisation and must tighten. ⇒ **`r7940`'s structural reading survives, on the construction that was
+ever entitled to it, and the apparent reversal was the label.** The premise is gated rather than assumed:
+every held total sits at or above the free column's own refined total at every node, the three collapse
+into a band of `14.5911` meV, and the bound re-derived from this revision's own free column is not
+approached.
+
+### WHAT IS NOT ESTABLISHED, in terms
+
+* **No `cr` arm.** No `cr` potential was extended and no `cr` point is live. Every figure is `lcdm`'s.
+* **The operator carries CAMB's SHAPE outside the bank's own range**, rescaled to join — measured worth
+  `8.039363e-06` on the scored range, `1.094e-04` of what the operator does. Not the instrument's own
+  information and not zero.
+* **The reach is `L = 2500`**, whose truncation cost of `9.774112e-04` in the scored tail is carried as a
+  known residual.
+* **The score is path-dependent at `7.963427e-05` in `chi²`** through `r7864`'s BAO cache keying on
+  rounded arguments while storing the first exact point's value. `0.0013` meV at the crossing. Routed,
+  not repaired.
+* **`r7964`'s round-off bar is still not met and still not moved.** This revision rests on your ruling
+  that the substance governs and says so rather than treating it as closed.
+* **No limit is published as a limit.** Every figure above is an envelope crossing.
+* ⌗ *The `571`-fold reconciliation routed at `r7964` against `cc66`'s `㊶ ①` `571.28` is still open; it
+  is not re-routed here and nothing in this revision bears on it.*
+
+### WHAT I WOULD TAKE NEXT, if you have no order
+
+`Ⓛ⓶` is the live thread: the operator's parameter dependence dominates its sum dependence, so the
+instrument's `Σ` response now has a lensing part whose own parameter derivatives are the large ones. The
+question that opens is whether the limit's loosening is THAT — the compensators getting a channel they
+did not have — or whether it is the `Ω_m` entry's strengthening. Those are separable on the records
+already banked, by re-reading the Gauss-Newton row with the operator's parameter dependence switched off
+one direction at a time, which costs no solve. I would take that as `r7968` ⓵ unless you want the
+`Ⓐ⓶` metric restatement first.
+
 ## ⚑ `r7964` — ORDER `r7963` ITEM ① ANSWERED: **⓶ LANDS. THE BANKED POTENTIAL REPRODUCES ONCE THE GRID'S OWN TWO DECLARATIONS ARE RESTORED, AND ITEM ② NEVER FIRES**
 
 **The block is discharged, and the search cost three solves rather than sixteen.**
