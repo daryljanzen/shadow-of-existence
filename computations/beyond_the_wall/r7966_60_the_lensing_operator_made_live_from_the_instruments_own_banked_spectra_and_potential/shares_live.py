@@ -3,18 +3,26 @@
 
 ⚑ ** NOT RETYPED: THIS IS `r7960`'s OWN `share.py`, RUN WITH `LIVELENS=1`. **  Order `r7965` ② asks
 for the shares "on your `r7960` ② construction", so the construction must be the SAME construction
-and not a second one that resembles it.  This file is that file, with the switch on and with the two
-gates that lock to a FROZEN-operator figure restated as MOVEMENT gates -- the only two edits, each
-marked `⛭ r7966` where it is made.  ⇒ A difference between these numbers and `r7960`'s is the
-OPERATOR and not the method.
+and not a second one that resembles it.  This file is that file, with the switch on and with
+THREE marked edits, each `⛭ r7966` at its own site.  ⇒ A difference between these numbers and
+`r7960`'s is the OPERATOR and not the method.
 
-** WHY THOSE TWO GATES COULD NOT BE LEFT AS THEY WERE. **  `r7960`'s `Ⓝ⓵` asserts that under
-`r7958`'s own convention this construction reproduces `r7958`'s damping shares to `1e-9`.  That
-assertion is TRUE OF THE FROZEN OPERATOR and is what localised the amplitude defect.  With the
-operator live the instrument's own response changes, so the denominator changes, so the share moves
--- and a gate that demanded it not move would be asserting that the repair did nothing.  ⇒ Both are
-restated to MEASURE the move and to assert only that the frozen figure is reproduced by the frozen
-run, which `r7960`'s own record already carries.
+⒜ the identity twin takes the OFFSET ARGUMENT too, because with the switch on the call site passes
+   one and a one-argument stand-in raises;
+⒝ the bank-reproduction identity is taken through the operator AT EACH DIRECTION'S OWN OFFSET, which
+   is the switch's own identity -- the one-argument form is the off path's and coincides at offset
+   zero, which is why it reads as no change with the switch off;
+⒞ and `r7960`'s OWN registered-clause adjudication -- its `Ⓝ` and `Ⓟ` block, every gate of which
+   ends "the clause as registered reads HELD/REFUTED" -- is REMOVED rather than re-run.
+
+** WHY THAT BLOCK HAD TO GO RATHER THAN BE RESTATED. **  Those gates adjudicate `r7960`'s
+registration, and they were adjudicated there, on the frozen operator, on `r7960`'s own record.
+Re-running them against THIS revision's numbers would settle one revision's calls with another's
+measurement, which is the category error the guard names: a gate must assert the clause its own
+argument reasons from.  ⛔ *And they printed FALSE SENTENCES with the operator live -- the carried
+prose says the template reading "is the LARGER" from a hardcoded word, where live it is the smaller.*
+⇒ What replaces them MEASURES and RECORDS, and says neither HELD nor REFUTED about anything;
+`r7966`'s own two calls are adjudicated in `shares_verdict.py`, in `r7966`'s own words.
 
 ⌗ Everything else -- the two ranges and their own whitenings, the amplitude matching, the two
   lensing readings, the alignment cosines, the import of `r7958`'s worker -- is untouched.
@@ -101,7 +109,7 @@ def main():
     _orig = M3.operators_at
     _n = len(M3._LS_R)
     try:
-        #: ⛭ r7966 EDIT 3 OF 4 -- the identity twin takes the OFFSET ARGUMENT TOO.  With the switch
+        #: ⛭ r7966 EDIT 1 OF 3 -- the identity twin takes the OFFSET ARGUMENT TOO.  With the switch
         #: on, `Model3.__init__` calls the operator at each direction's own offset, so a one-argument
         #: stand-in raises; and the identity operator is offset-independent by construction, which is
         #: exactly what makes it the right twin.  ⌗ *`r7960`'s one-argument form was correct for
@@ -120,7 +128,7 @@ def main():
 
     #: the bank-reproduction identity, carried from `r7958` as the standing check that the repair
     #: is in force and the point is the re-derived one
-    #: ⛭⛭ r7966 EDIT 4 OF 4 -- THE IDENTITY IS THE SWITCH'S OWN, AND IT IS THE SAME IDENTITY.
+    #: ⛭⛭ r7966 EDIT 2 OF 3 -- THE IDENTITY IS THE SWITCH'S OWN, AND IT IS THE SAME IDENTITY.
     #:   `r7960` compared against the bank binned through the ONE-ARGUMENT operator, which is the
     #:   off path's identity and the one `corpus/check_model_units.py` ships.  With the switch on,
     #:   each direction is binned through the operator AT ITS OWN OFFSET, so the bank side has to be
@@ -368,7 +376,7 @@ def main():
     pk = {par: res[peak][par][OF] for par in ('OM', 'H0')}
     worst_carry = max(abs(raw[p0]['damping'] - R7958_DAMPING[p0]) for p0 in ('OM', 'H0'))
     out['damping_carry_worst_abs_difference'] = worst_carry
-    # ── ⛭⛭ r7966 EDIT 1 OF 4 -- `r7960`'s REGISTERED-CLAUSE ADJUDICATION IS REMOVED, NOT RERUN ──
+    # ── ⛭⛭ r7966 EDIT 3 OF 3 -- `r7960`'s REGISTERED-CLAUSE ADJUDICATION IS REMOVED, NOT RERUN ──
     #: `r7960`'s `Ⓝ⓵`–`Ⓝ⓺` and `Ⓟ⓶`–`Ⓟ⓸` adjudicate `r7960`'s OWN registration -- "the clause as
     #: registered reads HELD/REFUTED" -- and they were adjudicated there, on the frozen operator, on
     #: `r7960`'s record.  Re-running them against THIS revision's numbers would adjudicate one
