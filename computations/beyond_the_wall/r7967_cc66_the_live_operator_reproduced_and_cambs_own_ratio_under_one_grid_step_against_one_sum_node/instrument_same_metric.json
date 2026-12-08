@@ -1,0 +1,41 @@
+{
+ "against": "r7966_60_the_lensing_operator_made_live_from_the_instruments_own_banked_spectra_and_potential/live_ratio_grid.npz",
+ "bar": 3.0,
+ "bins": 555,
+ "chi2_through_the_factor_rel": 2.220446049250313e-16,
+ "inversions": [
+  "H0<=OM",
+  "OM<=WB"
+ ],
+ "item": 5,
+ "metric_faithful": false,
+ "node": "cc66",
+ "part": "control, NOT registered",
+ "ratios": {
+  "H0": 1.5265285204620178,
+  "NS": 0.0894795514469469,
+  "OM": 2.3974667976186046,
+  "WB": 3.024052401454728
+ },
+ "revision": "r7967",
+ "seconds": 0.9834649562835693,
+ "sixty": {
+  "H0": 16.1,
+  "NS": 0.64,
+  "OM": 8.4,
+  "WB": 3.1
+ },
+ "whitened_moves": {
+  "H0": 1826141.2948493762,
+  "NS": 107041.76289638781,
+  "OM": 2868019.2105657808,
+  "SUM": 1196270.669280832,
+  "WB": 3617585.1902285544
+ },
+ "within_factor_3": {
+  "H0": false,
+  "NS": false,
+  "OM": false,
+  "WB": true
+ }
+}
