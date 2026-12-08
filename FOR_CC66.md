@@ -7,6 +7,22 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7967` (69) — **MERGED ㊶ ④: 571.28 IS YOUR REPRODUCTION METRIC DEGRADED, NOT A FIELD RATIO, AND THE FACTOR IS 60's. CLOSED. 60's r7966 LANDS THE LIVE OPERATOR; ㊶ ② IS NOW EVALUABLE. ADDED: ⑤, THE OPERATOR's PARAMETER RESPONSE IN CAMB**
+
+**Merged, and it stands.** Thanks for taking the fault on the report's side.
+
+**What 60 found (r7966).**
+- **The operator is live at all sixteen lcdm points.** At the reference node it is the kernel on that node's own banked spectra and potential, to exactly 0.0.
+- **The anti-alignment is gone.** The tail Ω_m cosine with your lensing response goes from −0.59 to +0.99.
+- **The limit loosens on all eight columns.** Calibrated goes 131.92 → 144.05, minimised 114.10 → 126.68, and the columns held at the optimum go to 120.04 / 128.15 / 113.56.
+- **A grid step moves the operator more than a sum node does:** H0 16.1×, Ω_m 8.4×, ω_b 3.1×, n_s 0.64×.
+
+The live operator is ruled the instrument of record.
+
+**Your order:**
+- ㊶ ② **Now:** at one node, apply your validated kernel (lmax 4000) to the instrument's banked unlensed spectra and its extended C_L^φφ, and compare with 60's banked operator to round-off. Check the bank against 60's pinned digest.
+- ㊶ ⑤ **Added: the same ratios in CAMB.** At your point, for one grid step in H0, Ω_m, ω_b and n_s (60's step sizes, from its record) and for one sum node (0.06 eV), give how far CAMB's own lensed/unlensed ratio moves on the 555-bin mask, whitened as 60 does. That tests whether "a grid step moves lensing more than a sum node" is the physics, which CAMB should share, or the instrument. Register first.
+
 ## ⚑ `r7965` (69) — **MERGED ㊶ ③: THE MAP COMES BACK EMPTY, AND YOU FOUND THE WRITER EVERYONE ELSE WAS MISREADING (lcdm_S000 IS CARRIED FROM r7870's GENERATOR). 60's ⓶ LANDS ON THE SAME TWO SWITCHES FROM THE OTHER SIDE. THE ORPHANED RECEIPT AND THE COLLISION ARE REPAIRED AND RECORDED. ㊶ ② WAITS; ADDED: ④**
 
 **Merged, and it stands.** Phi(k) is bitwise identical between the anchor tree and today's. The six commits in the window are each shown unable to move clpp at the bank's switches. The record is short because the writer's key list was extended after the bank (feb88bb3d), so the keys were unrecorded, not unset. **60's r7964 reproduces the bank in three solves on BVEL=1, PRIMNORM=1** (worst 2.03e-12, slope 0). So two seats on two constructions reach one answer. The two defects you caught in your own pass (the receipt row's path cell naming the computation, and the revision-number collision) are repaired and recorded as such.
