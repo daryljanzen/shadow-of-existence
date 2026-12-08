@@ -250,8 +250,19 @@ class Model3:
             ops = operators_at(float(s))
             b = _bin_through(ops, *base0)[self.ok]
             for k in KEYS4:
-                mp = _bin_through(ops, *raw[k]['p'])[self.ok]
-                mm = _bin_through(ops, *raw[k]['m'])[self.ok]
+                #: ⛭⛭ r7966+60: WITH `LIVELENS=1` EACH DIRECTION IS BINNED THROUGH THE OPERATOR AT
+                #:   ITS OWN OFFSET, and that is the whole point of the switch rather than a detail.
+                #:   ⛔ *The first run of `r7966` wired the offsets into `operators_at` and left THIS
+                #:   call site at one argument, so every direction was binned through the operator at
+                #:   offset ZERO -- the baseline moved, the switch-on digest changed, and the
+                #:   parameter response the repair exists to create never entered the series at all.
+                #:   The shares came back within one per cent of the frozen ones, which is what
+                #:   caught it.*  With the switch off both lines are the one-argument call they were,
+                #:   so the off path is untouched.
+                ops_p = operators_at(float(s), {k: +1.0}) if LIVELENS else ops
+                ops_m = operators_at(float(s), {k: -1.0}) if LIVELENS else ops
+                mp = _bin_through(ops_p, *raw[k]['p'])[self.ok]
+                mm = _bin_through(ops_m, *raw[k]['m'])[self.ok]
                 # ⛔⛭⛭ r7954 (60), ON ORDER r7953's RULING ⓵ OF THE r7952 FORK -- THE UNITS REPAIR.
                 #   ** `binned` expands this series in `x4`, and `phys`, `chi2_barrier` and the BAO
                 #   term `chi2` adds all read that SAME `x4` as an offset in GRID STEPS.  The two

@@ -1,6 +1,7 @@
 {
  "convention_factor": 168489.71114975744,
  "failed": [],
+ "generalised_units_worst_on": 6.8833827526759706e-15,
  "item": 1,
  "node": 60,
  "off_digest_origin_main": "c31c08642cfa94bdb461ace2593a4debcf7bbd3bfb231d956779341bc846887d",
@@ -17,6 +18,7 @@
   "\u24bc\u24f6 BYTE-IDENTICAL OFF, measured across two trees: the binned rows this tree returns with the switch unset have the same digest as the ones `origin/main``s pre-switch model returns",
   "\u24bc\u24f8\u1d43 the switch ON changes what the model returns -- so it is not a no-op wired in the wrong place",
   "\u24bc\u24f5 THE STOP: with the switch on, the operator the module serves at the reference node is the grid`s own row carried onto the module`s axis, to `0.000e+00` against a bar of `1e-10`",
+  "\u24bc\u24f9 THE GENERALISED UNITS IDENTITY WITH THE SWITCH ON: `binned` at `v = \u00b11` lands on the bank`s own one-step spectrum binned through the operator AT THAT OFFSET, for all `8` direction-and-sign pairs, worst `6.883e-15`",
   "\u24bc\u24f8 the convention is applied as a number the gate can see: the normalised field lenses by `0.074337777` and the raw field by `4.412006882e-07`, a factor of `1.684897e+05`"
  ],
  "reference_node_bar": 1e-10,

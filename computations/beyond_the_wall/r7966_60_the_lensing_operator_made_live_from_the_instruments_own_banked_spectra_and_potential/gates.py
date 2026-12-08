@@ -149,6 +149,40 @@ def main():
             rec['reference_node_worst'] = worst
             rec['reference_node_bar'] = BAR_G1
 
+    # ── Ⓖ⓹  the generalised units identity, WITH THE SWITCH ON ─────────────────────────────────
+    #: `corpus/check_model_units.py` asserts `binned(v=±1) == bank(±1) through operators_at(s)` --
+    #: the ONE-argument operator -- which is the identity of the OFF path and the shipped default.
+    #: ⛔ *With the switch on that identity is a different one, because each direction is now binned
+    #: through the operator AT ITS OWN OFFSET.  The corpus gate is left alone, since it tests what
+    #: ships; this gate asserts the same identity one level up, so the switch-on path is not
+    #: unasserted.*  And it is what would have caught the call-site slip: at offset zero the two
+    #: identities coincide, so the corpus gate passed while the response was missing.
+    if os.path.exists(os.path.join(HERE, 'live_ratio_grid.npz')):
+        code = (
+            'import sys, json; import numpy as np; sys.path.insert(0, %r); import model3 as M; '
+            'm = M.Model3("lcdm"); out = {}\n'
+            'for k in M.KEYS4:\n'
+            '    for sg, v in (("p", 1.0), ("m", -1.0)):\n'
+            '        want = M._bin_through(M.operators_at(0.0, {k: v}), '
+            '*M._load("lcdm", k + sg))[m.ok]\n'
+            '        x = {kk: 0.0 for kk in M.KEYS4}; x[k] = v\n'
+            '        got = m.binned([x[kk] for kk in M.KEYS4], 0.0)\n'
+            '        out[k + sg] = float(np.max(np.abs(got / want - 1.0)))\n'
+            'print(json.dumps(out))' % mod)
+        env = dict(os.environ)
+        env['LIVELENS'] = '1'
+        try:
+            res = json.loads(subprocess.check_output([sys.executable, '-c', code], env=env,
+                                                     stderr=subprocess.DEVNULL).decode())
+            worst = max(res.values())
+            g('Ⓖ⓹ THE GENERALISED UNITS IDENTITY WITH THE SWITCH ON: `binned` at `v = ±1` lands on '
+              'the bank`s own one-step spectrum binned through the operator AT THAT OFFSET, for all '
+              '`%d` direction-and-sign pairs, worst `%.3e`' % (len(res), worst),
+              worst < 1e-10, 'worst %.6e over %d pair(s)' % (worst, len(res)))
+            rec['generalised_units_worst_on'] = worst
+        except Exception as exc:                                   # noqa: BLE001
+            g('Ⓖ⓹ the generalised units identity could not be read', False, repr(exc)[:120])
+
     # ── Ⓖ⓸  the convention, read from the probe's own record ───────────────────────────────────
     pj = os.path.join(HERE, 'live_probe.json')
     if os.path.exists(pj):
