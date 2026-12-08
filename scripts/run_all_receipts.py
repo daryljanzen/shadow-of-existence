@@ -198,6 +198,29 @@ LONG = {
     #     in this class and its route to a red is the other one.  Reported, not declared.*
     'S54_a_ledger_change_scopes_five_receipts_and_none_of_the_forty_four_that_read_the_ledger_because_the_read_index_is_a_list_of_spellings_without_tsv_on_it.py': 3900,  # r7963 (69): 2153 / 2114 / 2165 s of 2400 on the slow heavy runners of 12-03, 12-04 and 12-07 (70's r7953+70.3); x1.7 on 2165 -> 3900.  # measured 917s alone, one thread (r7412); r7895 (69): over 1800 in the four-job scoped suite of 393 receipts (run 46104336875), as S55 went over 2100 -- both read a range that grows, so the step goes to 2400
     'S55_the_previous_repairs_own_written_safety_argument_was_the_defect_because_a_shrinking_population_is_safe_for_a_restraint_and_fatal_for_the_non_vacuity_read_off_the_same_range.py': 3300,  # measured 1191s alone, one thread (r7412); r7885 (69): 1722s passing in the four-job scoped suite (run 46014280995), then over 2100 there (run 46040073029) -- its population grows with the range it reads, so the step goes to 2700; r7933 (69): 2462 s on the heavy runner in the 12-01 nightly (91 per cent of 2700, node 70), so 3300
+    # ⛭ ADDED r7968+60.1 (60), on this branch's own scoped suite at `9f7e1fb5b9` (run 48085745810):
+    # `521 pass, 0 fail, 1 over timeout`, the one being `S51` -- KILLED at the 600s default with every
+    # arm it had reached printing OK.  ** A kill is not a verdict, so that run carried a red asserting
+    # nothing at all, which is the hole this runner exists to close. **
+    #   ** MEASURED ON THIS CONTAINER, ALONE, ONE THREAD, NOTHING ELSE RUNNING: 196s.  AND MEASURED
+    #   FOUR-WAY on the same container, the runner itself at `--jobs 4` against C59 and two of the
+    #   heaviest P15 receipts: 231s. **  Both well inside the cap it crossed.
+    #   ⇒ *** SO NEITHER LOCAL FIGURE REPRODUCES THE KILL, and the contention spread measured here is
+    #       1.18x rather than the 1.7x the rule carries.  The only reading of this file ON THE RUNNER
+    #       is the kill, and a kill is a LOWER BOUND and not a cost: over 600s. ***  The rule is
+    #       therefore applied to that bound rather than to a local number that cannot see it:
+    #       600 x 1.7 = 1020 -> 1200, the next 300s step.  ⌗ *Nothing here claims 600s IS the cost; a
+    #       later reading on the runner can raise this, as it raised the two entries above.*
+    # ⌗ AND THE MECHANISM IS `F1`'s RATHER THAN GENERIC CONTENTION: this receipt RUNS SEVEN CLOSED
+    #   RECEIPTS as subprocesses, serially, inside its own wall.  Timed one at a time here: 149.5s of
+    #   the 196s is those seven, and 137.4s of that is a single one of them, whose own cost grows with
+    #   the registry it reads.  *So this budget is a function both of how busy the runner is and of how
+    #   large the corpus has got -- the class that wants a declaration rather than a repair.*
+    # ⌗ *Exposed rather than caused by this revision: the appendices an INDEX row regenerates are in
+    #   this receipt's own arbiter text set, so the push selected 522 receipts into the scoped suite
+    #   against the 414 of main at `c4abff55f5`, whose record reads `0 over timeout` with this same
+    #   receipt in its scope list.*
+    'S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py': 1200,  # r7968+60.1 (60): over 600 on the runner (run 48085745810); measured 196s alone and 231s four-way, one container
     # ⛭ RE-DECLARED r7017+70.1 (70), 1800 -> 2100, on ⑧'s sweep of the class.  This entry was
     # "measurement plus headroom" and predates the 1.7x rule every entry below uses.  It is the ONE
     # declaration whose number sits below its own rule's product: 1302 x 1.7 = 2213.
