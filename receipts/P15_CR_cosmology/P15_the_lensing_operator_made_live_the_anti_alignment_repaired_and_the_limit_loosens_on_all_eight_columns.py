@@ -240,13 +240,21 @@ def main():
         m = LV['moves'][k]
         print('    %-40s %11.4f -> %11.4f   %+9.4f'
               % (k.replace('|', '  '), m['frozen'], m['live'], m['move']))
-    want = {'free|calibrated': (131.919927, 144.052733),
-            'free|minimised': (114.099579, 126.680931),
-            'held at the OPTIMUM|ns_held': (114.16, 120.035821),
-            'held at the OPTIMUM|wb_held': (120.82, 128.154066),
-            'held at the OPTIMUM|both_held': (108.99, 113.562957)}
-    ok = all(abs(float(LV['moves'][k]['frozen']) - a) < 5e-6
-             and abs(float(LV['moves'][k]['live']) - b) < 5e-6 for k, (a, b) in want.items())
+    #: ⛔ EACH SIDE OF EACH FIGURE IS ITS OWN LITERAL COMPARISON, not a table walked by a
+    #:   comprehension.  A constant reached through a loop variable is not a literal the figure gate
+    #:   can see, and the INDEX row prints all ten of these at two decimals -- which is exactly the
+    #:   shape `check_figures_pinned` exists to catch.
+    M = LV['moves']
+    ok = (abs(float(M['free|calibrated']['frozen']) - 131.919927) < 5e-6
+          and abs(float(M['free|calibrated']['live']) - 144.052733) < 5e-6
+          and abs(float(M['free|minimised']['frozen']) - 114.099579) < 5e-6
+          and abs(float(M['free|minimised']['live']) - 126.680931) < 5e-6
+          and abs(float(M['held at the OPTIMUM|ns_held']['frozen']) - 114.16) < 5e-6
+          and abs(float(M['held at the OPTIMUM|ns_held']['live']) - 120.035821) < 5e-6
+          and abs(float(M['held at the OPTIMUM|wb_held']['frozen']) - 120.82) < 5e-6
+          and abs(float(M['held at the OPTIMUM|wb_held']['live']) - 128.154066) < 5e-6
+          and abs(float(M['held at the OPTIMUM|both_held']['frozen']) - 108.99) < 5e-6
+          and abs(float(M['held at the OPTIMUM|both_held']['live']) - 113.562957) < 5e-6)
     arm('Ⓡ⓵ THE FIVE FIGURES THE ORDER NAMES, each against this run`s own: calibrated `131.919927` '
         'to `144.052733`, minimised `114.099579` to `126.680931`, and the three held at the free '
         'column`s own optimum `114.16` to `120.035821`, `120.82` to `128.154066`, `108.99` to '
