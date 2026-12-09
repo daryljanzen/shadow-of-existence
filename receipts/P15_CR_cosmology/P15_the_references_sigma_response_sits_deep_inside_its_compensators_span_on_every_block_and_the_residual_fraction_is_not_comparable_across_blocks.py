@@ -167,7 +167,11 @@ def main():
     print('\n  %d arm-check(s), %d failed' % (len(_ran), len(_bad)))
     if _bad:
         print('  FAILED: ' + '; '.join(_bad))
-        return 1
+    #: the failure path is an EXPLICIT assert and not a `return 1` on a list named `_bad`:
+    #: `corpus/acting_check.py`'s collection clause reads `fail\w*\.append`, so a receipt that
+    #: collects into any other name and exits through its return value reads as carrying NO CHECK
+    #: AT ALL -- which is what the fast job's assertion census caught on this file at `e1e5b06dd`.
+    assert len(_bad) == 0, 'arms failed: %s' % _bad
     print('  VERDICT: the reference side of the Sigma geometry is banked, one registered read is '
           'refuted and recorded as refuted, and the cross-block comparison it rested on is shown '
           'not to be available')
