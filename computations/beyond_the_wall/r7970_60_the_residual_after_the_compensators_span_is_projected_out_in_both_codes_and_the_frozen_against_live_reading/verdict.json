@@ -1,0 +1,87 @@
+{
+ "at": 0.06,
+ "failed": [],
+ "frozen_against_live": {
+  "the acoustic peaks": {
+   "delta": 0.014619524413240742,
+   "frozen": 0.06603462082444034,
+   "frozen_norm": 2.7432080879667744,
+   "frozen_sigma_norm": 41.54196773931463,
+   "live": 0.08065414523768108,
+   "live_norm": 3.238034978068553,
+   "live_sigma_norm": 40.14716129625244,
+   "live_smaller": false
+  },
+  "the damping tail": {
+   "delta": -0.008767223490403632,
+   "frozen": 0.027266078804175097,
+   "frozen_norm": 0.6126761278876831,
+   "frozen_sigma_norm": 22.470269094721004,
+   "live": 0.018498855313771465,
+   "live_norm": 0.37874824575024185,
+   "live_sigma_norm": 20.474144984975524,
+   "live_smaller": true
+  },
+  "the whole 555 mask": {
+   "delta": 0.018193874557839496,
+   "frozen": 0.18048492395971705,
+   "frozen_norm": 12.905340137947903,
+   "frozen_sigma_norm": 71.50370155475304,
+   "live": 0.19867879851755654,
+   "live_norm": 13.743158259619952,
+   "live_sigma_norm": 69.1727469773556,
+   "live_smaller": false
+  }
+ },
+ "item": 3,
+ "live_smaller_on": [
+  "the damping tail"
+ ],
+ "node": 60,
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "ran": [
+  "Ⓢ the STOP is spent and PASSES: the base reproduces `r7968` ③s base to `1e-12` relative, bin by bin through that revision`s own function, and the two profiled amplitudes agree to the same bar -- so the two revisions stand on the same reference spectrum",
+  "Ⓕ⓵ᵃ as registered: the two readings come from two SEPARATE invocations, and the record says so -- the live one with `LIVELENS` on and twelve solves, the frozen one with it off and none",
+  "Ⓕ⓵ᵇ and both stand on the SAME reference side, bit for bit: the frozen invocation read the cached CAMB arms, so the reference rows are identical in the two records",
+  "Ⓕ⓶ WEAK, registered with its three states enumerated: the state is ⒝, and it is reported under its own label rather than as a pin -- the reading HOLDS ONLY ON THE BLOCKS IT IS MEASURED ON -- live smaller on the damping tail and larger on the acoustic peaks, the whole 555 mask",
+  "Ⓕ⓶ᵃ ⛭ and the one block it holds on is the TAIL, which is the block `r7960` located the lensing disagreement in -- so the channel the compensators gained is where the frozen template was wrong, and nowhere else",
+  "Ⓕ⓸ ⛭ going live moves `Σ` TOWARD `Ω_m` and AWAY from `H0` in the tail, and that is the whole of the overlap change`s direction: `Ω_m` rises and `H0` falls"
+ ],
+ "revision": "r7970",
+ "seconds": 3.5781502723693848,
+ "state": "⒝",
+ "stop": {
+  "amplitude_relative": 0.0,
+  "bins": 613,
+  "instrument_amplitude_relative": 0.0,
+  "solve_seconds": 3.57734751701355,
+  "solves_total": 13,
+  "vector_worst_relative": 0.0
+ },
+ "tail_cosines": {
+  "frozen": {
+   "H0": 0.962913739734181,
+   "NS": 0.1397397254073595,
+   "OM": 0.9963175451945832,
+   "WB": -0.9511912873699803
+  },
+  "live": {
+   "H0": 0.9202494891067482,
+   "NS": 0.4104301223280119,
+   "OM": 0.9991754890819088,
+   "WB": -0.9229933347281782
+  },
+  "reference": {
+   "H0": 0.9670153211535415,
+   "NS": 0.5385323844756621,
+   "OM": 0.9569376952409818,
+   "WB": -0.9170193195812368
+  }
+ }
+}

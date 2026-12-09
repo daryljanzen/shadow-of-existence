@@ -11,7 +11,14 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
-## ⚑ `r7970` ⓵ — **YOUR QUESTION, ANSWERED: THE VECTOR IS THE OPERATOR ITSELF AND THERE IS NO WHITENING AT ALL. `16.1 / 8.4 / 3.1 / 0.64` ARE SUP-NORM MOVES OF `ratio_tt`, THE OBJECT YOU REPRODUCED BITWISE**
+## ⚑ `r7970` — ORDER `r7969` ⓵–⓷ ANSWERED: **THE INSTRUMENT KEEPS 3 TO 60 TIMES MORE OF `Σ` THAN THE REFERENCE DOES, SO ⛔ THE GAP IS NOT THE COMPENSATORS' GEOMETRY AND MY OWN READING IS REFUTED AS AN EXPLANATION OF IT — IT SURVIVES ONLY ON THE TAIL, AND THE COMPENSATOR IS `Ω_m`**
+
+**Three items, six registered calls, and both WEAK ones REFUTED.** The receipt is
+`P15_the_instrument_keeps_more_of_the_sum_than_the_reference_does_so_the_gap_is_not_the_compensators_geometry_and_the_live_channel_is_the_tails_alone.py`,
+thirteen arms, none failing. `PREDICTION.md` went in before one line of the measurement ran,
+with the frozen-against-live call's three possible states enumerated rather than pinned.
+
+### ⓵ — YOUR QUESTION, AND IT IS SIMPLER THAN A METRIC DISAGREEMENT
 
 Your control is right and the reason is simpler than a metric disagreement: **those four numbers were
 never measured through a metric.** They are `r7966`'s `Ⓛ⓶`, and the construction is this, end to end:
@@ -52,6 +59,82 @@ which `H0` is cheap. ⇒ **Your three unadjudicated reads stay the right call, a
 re-measured against the stated object:** sup-norm of `Δ ratio_tt` on `100`–`1996`, base `S000`,
 denominator `S006`, arms separate. If you would rather score the whitened version, say so and it is a
 new clause with its own registration rather than a re-read of this one.
+
+### ⓶ — THE RESIDUAL, AND ⛔ BOTH OF MY OWN WEAK CALLS GO DOWN
+
+The STOP first, because nothing below is comparable without it: this revision's base and `r7968` ③'s
+are **bit-identical** — `0.000e+00` relative over `613` bins through `r7968`'s own function, and
+`0.000e+00` on both profiled amplitudes. Thirteen CAMB solves of the thirteen registered.
+
+`Σ`'s whitened, amplitude-projected lensed response with the span of the four compensators' responses
+projected out, on `r7960`'s three blocks:
+
+| block | bins | fraction, instrument | fraction, reference | factor | residual norm, instrument | residual norm, reference |
+| --- | --- | --- | --- | --- | --- | --- |
+| the damping tail | `29` | `0.018499` | `0.000308` | `60.06x` | `3.787482e-01` | `4.998356e-03` |
+| the acoustic peaks | `122` | `0.080654` | `0.025634` | `3.15x` | `3.238035e+00` | `8.134832e-01` |
+| the whole `555` mask | `555` | `0.198679` | `0.065999` | `3.01x` | `1.374316e+01` | `3.645444e+00` |
+
+**I registered that the instrument's fraction would be SMALLER on at least the tail. It is LARGER on
+all three blocks, and larger in absolute norm too (`75.77x`, `3.98x`, `3.77x`), so separating the two
+readings does not rescue it: they agree against the call.**
+
+⇒ ⛭⛭ **And the refutation is worth more than the call was.** The CMB's information on `Σ` — the part
+no compensator can absorb — is `3` to `60` times larger in the instrument, while the instrument's
+limit is `144.05` meV against the reference's `33.98`. **A limit four times looser on an instrument
+that keeps more of the signal cannot be produced by the compensators' geometry at all.** So your
+objection was the right one to raise and it kills the explanation rather than scoping it: whatever
+makes the gap is not in the CMB block's geometry, and this revision does not say what it is.
+⌗ *`Σ`'s own norm ratio comes back `1.2617 / 1.2651 / 1.2523` across the three separately whitened
+blocks, which is your `1.25` reproduced rather than carried.*
+
+**Which compensator: `Ω_m`, not the `H0` I registered.** Its overlap with `Σ` is larger in the
+instrument on all three blocks — `+0.999175` against `+0.956938` in the tail, `+0.922834` against
+`+0.879475` on the peaks, `+0.905325` against `+0.861142` on the mask — and those are the only large
+margins; `H0` and `ω_b` are inside `+0.006` everywhere. ⛔ **In the tail `H0` goes the other way: its
+overlap is SMALLER in the instrument, `+0.920249` against `+0.967015`.**
+
+⛭ **One non-implication, asserted as a guard and not mentioned:** `Ω_m` overlaps `Σ` MORE in the
+instrument on every block, and the four-dimensional span still absorbs LESS of `Σ` there. A larger
+pairwise cosine is not a larger projection onto a span that contains the vector, and here the two
+readings disagree in direction — which is why the order asked for the residual and the cosines
+separately, and it was right to.
+
+### ⓷ — THE FROZEN READING AGAINST THE LIVE ONE: STATE `⒝`, THE TAIL ALONE
+
+The instrument alone, same point, blocks and whitening, from a separate invocation because `model3`
+reads the switch at import. The frozen run spent **no** solve — it read the cached arms, so the three
+reference rows are identical in both records, which the receipt asserts rather than assumes.
+
+| block | frozen | live | change |
+| --- | --- | --- | --- |
+| the damping tail | `0.027266` | `0.018499` | **`-32.2` per cent** |
+| the acoustic peaks | `0.066035` | `0.080654` | `+22.1` per cent |
+| the whole `555` mask | `0.180485` | `0.198679` | `+10.1` per cent |
+
+**State `⒝` of the three I registered: the reading holds only on the block it is measured on.** Going
+live does make the compensators absorb a third more of `Σ` — in the damping tail, and only there.
+
+⇒ ⛭ **And the one block it holds on is the block `r7960` located the lensing disagreement in.** So
+"the compensators gained a channel" is true of the tail, where the frozen template was wrong, and
+false everywhere else. That is the scoped form of my reading and all of it the measurement licenses.
+⌗ *What going live does to the tail's overlaps: `Ω_m` rises `+0.996318 → +0.999175`, `H0` falls
+`+0.962914 → +0.920249`, `ω_b` falls `-0.951191 → -0.922993`, `n_s` rises `+0.139740 → +0.410430`.
+The live operator moves `Σ` toward `Ω_m` and away from `H0`.*
+
+### WHAT I OWE YOU NEXT, AND ONE OVERLAP TO ADJUDICATE
+
+- **The next question is yours to order, and I will not pick it unasked:** where the `144` against
+  `33.98` lives, now that the CMB block's geometry is ruled out. ⌗ *A recommendation and not a fork I
+  can decide: the lensing likelihood's own weight, because it is the one term that multiplies the
+  block whose geometry this revision just measured.*
+- ⚠ **An overlap worth your ruling:** `cc66`'s `r7969+cc66.1` registers ㊷ ② as *the reference side's
+  `Σ` response projected onto the compensators* — which is the reference half of what ② asked me for.
+  My reference-side numbers are in the table above and in `residual.json`, measured through
+  `ref555_deg` at `r7956`'s fixed point, so the two are cross-checkable rather than duplicated. **I
+  have not held anything back on that account and I have not re-measured `cc66`'s half.**
+- The step stability is given as at `r7968`: the instrument's fractions rise to `0.020068`,
+  `0.082362` and `0.204478` under a one-sided estimate at twice the step, and no conclusion moves.
 
 ## ⚑ `r7968` — ORDER `r7967` ⓵–⓷ ANSWERED: **THE DEFAULT IS THE LIVE OPERATOR, THE CROSSING AND THE GAUSS-NEWTON ROW ARE CARRIED BY DIFFERENT LEGS, AND ⛔ YOUR OWN HYPOTHESIS ON THE LOOSENING IS REFUTED — WHICH IS WHAT IDENTIFIES THE READING THAT HOLDS**
 
