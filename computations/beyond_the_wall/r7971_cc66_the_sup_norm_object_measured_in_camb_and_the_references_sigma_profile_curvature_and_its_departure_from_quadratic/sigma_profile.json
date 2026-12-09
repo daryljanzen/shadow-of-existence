@@ -1,0 +1,163 @@
+{
+ "arms_failed": [],
+ "arms_run": 6,
+ "camb_solves": 0,
+ "cross": 2.71,
+ "curvature_is_one_sided": true,
+ "free_terms": {
+  "0.000": {
+   "chi2_bao": 11.495753887380225,
+   "chi2_cmb": 584.4197284984292,
+   "chi2_lens": 8.985762128346666,
+   "total": 605.0004734033787
+  },
+  "0.030": {
+   "chi2_bao": 12.01520473654101,
+   "chi2_cmb": 585.7524929917054,
+   "chi2_lens": 9.293226809362357,
+   "total": 607.2820871363915
+  },
+  "0.050": {
+   "chi2_bao": 12.548816481962145,
+   "chi2_cmb": 586.887032906922,
+   "chi2_lens": 9.64190860606757,
+   "total": 609.4346434551376
+  },
+  "0.100": {
+   "chi2_bao": 13.870269015450305,
+   "chi2_cmb": 589.397503313925,
+   "chi2_lens": 10.729271191059313,
+   "total": 614.7116537363396
+  }
+ },
+ "item": 2,
+ "minimum_is_at_the_sampled_boundary": true,
+ "node": "cc66",
+ "revision": "r7971",
+ "rows": {
+  "both_held": {
+   "C_four": 530.8985157294666,
+   "C_ratio": 0.35596006783492495,
+   "C_spread": 1.8093038808604396,
+   "C_three": 1491.4552605818376,
+   "a_four": 87.95552720627717,
+   "a_three": 67.16049554910073,
+   "closer_to": "linear",
+   "crossing_meV": 30.189485187385397,
+   "delta": [
+    0.0,
+    2.6859697337348507,
+    5.222343853182338,
+    11.427053249531241
+   ],
+   "gaussian_95_meV": 42.59521229745921,
+   "gaussian_relative_miss": 0.41092874002560054,
+   "linear_k": 110.77623952420046,
+   "linear_rms": 0.3963667623504769,
+   "measured_at_tenth": 11.427053249531241,
+   "min_at": 0.0,
+   "one_sigma_meV": 25.893746077482803,
+   "quadratic_at_tenth": 14.173325857819261,
+   "quadratic_crossing_meV": 60.28295435456317,
+   "quadratic_crossing_relative_miss": 0.996819554238449,
+   "quadratic_k": 1211.8789920477266,
+   "quadratic_overshoots_at_tenth": true,
+   "quadratic_rms": 1.399206175061757
+  },
+  "free": {
+   "C_four": 453.40247478116345,
+   "C_ratio": 0.35899958678345795,
+   "C_spread": 1.7855185265246056,
+   "C_three": 1262.960993475036,
+   "a_four": 74.63545689555741,
+   "a_three": 57.1093761983017,
+   "closer_to": "linear",
+   "crossing_meV": 33.980256063513636,
+   "delta": [
+    0.0,
+    2.2816137330128186,
+    4.434170051758883,
+    9.711180332960907
+   ],
+   "gaussian_95_meV": 46.288268287967654,
+   "gaussian_relative_miss": 0.3622106967483911,
+   "linear_k": 94.12499611003129,
+   "linear_rms": 0.33806403665397494,
+   "measured_at_tenth": 9.711180332960907,
+   "min_at": 0.0,
+   "one_sigma_meV": 28.138764916697664,
+   "quadratic_at_tenth": 12.02574258720535,
+   "quadratic_crossing_meV": 65.509558794282,
+   "quadratic_crossing_relative_miss": 0.9278712518185821,
+   "quadratic_k": 1029.8027350898356,
+   "quadratic_overshoots_at_tenth": true,
+   "quadratic_rms": 1.187244296811179
+  },
+  "ns_held": {
+   "C_four": 520.0917146853304,
+   "C_ratio": 0.35283867116360984,
+   "C_spread": 1.8341564622215236,
+   "C_three": 1474.0212941233021,
+   "a_four": 83.73863205339924,
+   "a_three": 63.087071477268616,
+   "closer_to": "linear",
+   "crossing_meV": 31.262440762885326,
+   "delta": [
+    0.0,
+    2.555921726673546,
+    4.996880191517562,
+    10.951488357982157
+   ],
+   "gaussian_95_meV": 42.84636898439897,
+   "gaussian_relative_miss": 0.37053819019998113,
+   "linear_k": 106.09481322196268,
+   "linear_rms": 0.38883766387753677,
+   "measured_at_tenth": 10.951488357982157,
+   "min_at": 0.0,
+   "one_sigma_meV": 26.04642491452825,
+   "quadratic_at_tenth": 13.678813618343373,
+   "quadratic_crossing_meV": 60.63840432835132,
+   "quadratic_crossing_relative_miss": 0.9396567525956274,
+   "quadratic_k": 1161.100444728392,
+   "quadratic_overshoots_at_tenth": true,
+   "quadratic_rms": 1.3325962955477157
+  },
+  "wb_held": {
+   "C_four": 456.0123363462623,
+   "C_ratio": 0.36589937904180553,
+   "C_spread": 1.732991793040856,
+   "C_three": 1246.2779727597215,
+   "a_four": 81.6025003602524,
+   "a_three": 64.49409004002479,
+   "closer_to": "linear",
+   "crossing_meV": 31.87460596753411,
+   "delta": [
+    0.0,
+    2.4956477889426196,
+    4.782551967950894,
+    10.42139578497006
+   ],
+   "gaussian_95_meV": 46.59705212055957,
+   "gaussian_relative_miss": 0.4618863733726155,
+   "linear_k": 101.20422466886784,
+   "linear_rms": 0.3390417019038206,
+   "measured_at_tenth": 10.42139578497006,
+   "min_at": 0.0,
+   "one_sigma_meV": 28.3264754532277,
+   "quadratic_at_tenth": 12.680798867801087,
+   "quadratic_crossing_meV": 65.94656569439026,
+   "quadratic_crossing_relative_miss": 1.0689374407188015,
+   "quadratic_k": 1106.0752921691217,
+   "quadratic_overshoots_at_tenth": true,
+   "quadratic_rms": 1.2970229477682893
+  }
+ },
+ "source": "r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test",
+ "sums": [
+  0.0,
+  0.03,
+  0.05,
+  0.1
+ ],
+ "target_meV": 33.980256063513636
+}

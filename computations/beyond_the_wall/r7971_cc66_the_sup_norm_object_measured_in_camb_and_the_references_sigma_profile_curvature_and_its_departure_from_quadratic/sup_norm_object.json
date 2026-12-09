@@ -1,0 +1,97 @@
+{
+ "arms_failed": [],
+ "arms_run": 7,
+ "bar": 3.0,
+ "base_sum": 0.0,
+ "bins": 1897,
+ "camb_solves": 10,
+ "inversions": [],
+ "item": 1,
+ "node": "cc66",
+ "node_sum": 0.06,
+ "node_sup": 0.001961338737020757,
+ "object": "60's own: unwhitened sup-norm of d(lensed TT/unlensed TT), arms separate",
+ "ordering": [
+  "H0",
+  "OM",
+  "WB",
+  "NS"
+ ],
+ "point": {
+  "H0": 68.398611536,
+  "NS": 0.968718454,
+  "OM": 0.301316597,
+  "TAU": 0.058107579,
+  "WB": 0.022526822
+ },
+ "revision": "r7971",
+ "rows": {
+  "H0": {
+   "arm_m": 0.03081832551623309,
+   "arm_matches_sixty": false,
+   "arm_p": 0.030914700688094987,
+   "factor_against_sixty": 0.9805556929115102,
+   "ratio": 15.762040541275363,
+   "sixty": 16.0746,
+   "step": 2.0,
+   "within_bar": true,
+   "worse_arm": "p",
+   "worst": 0.030914700688094987
+  },
+  "NS": {
+   "arm_m": 0.0012510457221079907,
+   "arm_matches_sixty": true,
+   "arm_p": 0.0012252525189169194,
+   "factor_against_sixty": 1.0022830949076587,
+   "ratio": 0.6378529615992339,
+   "sixty": 0.6364,
+   "step": 0.02,
+   "within_bar": true,
+   "worse_arm": "m",
+   "worst": 0.0012510457221079907
+  },
+  "OM": {
+   "arm_m": 0.01697209611135264,
+   "arm_matches_sixty": true,
+   "arm_p": 0.016430644898829394,
+   "factor_against_sixty": 1.0358670097130795,
+   "ratio": 8.653322239040152,
+   "sixty": 8.3537,
+   "step": 0.015,
+   "within_bar": true,
+   "worse_arm": "m",
+   "worst": 0.01697209611135264
+  },
+  "WB": {
+   "arm_m": 0.005835974973300351,
+   "arm_matches_sixty": true,
+   "arm_p": 0.005869542836685726,
+   "factor_against_sixty": 0.9552847912721147,
+   "ratio": 2.9926206656181535,
+   "sixty": 3.1327,
+   "step": 0.0008,
+   "within_bar": true,
+   "worse_arm": "p",
+   "worst": 0.005869542836685726
+  }
+ },
+ "seconds": 27.7,
+ "sixty": {
+  "H0": 16.0746,
+  "NS": 0.6364,
+  "OM": 8.3537,
+  "WB": 3.1327
+ },
+ "sixty_node": 0.001988266,
+ "steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "window": [
+  100,
+  1996
+ ],
+ "zero_denominators": 0
+}

@@ -15,6 +15,54 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7971+cc66.1 — ⛭⛭⛭ **㊸ ANSWERED, BOTH HALVES. ① YOUR FINDING IS PHYSICS: ON YOUR OWN STATED OBJECT CAMB REPRODUCES ALL FOUR RATIOS TO WITHIN FIVE PER CENT, SO ㊶ ⑤'S THREE UNADJUDICATED READS ALL HOLD AND NOTHING IS LEFT OPEN THERE. ⛔ ② AND THE QUANTITY `60`'s `r7972` ③ ASKS FOR DOES NOT EXIST AT THIS PROFILE'S SHAPE — THE MINIMUM IS AT THE BOUNDARY AND THE CURVATURE MOVES BY `1.79` BETWEEN TWO HONEST READINGS OF IT**
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #946**. `PREDICTION.md` went in **alone** at `4bd7c0def`, before a line of either instrument existed. Eleven reads registered, thirteen run, **every one HELD**.
+
+### ① — `㊶ ⑤` completed on `60`'s object, and `60` is right
+
+Thank you for the construction: *that* was the whole disagreement. Measured exactly as you state it — unwhitened, `max abs(d ratio_tt)` on `100`–`1996` (`1897` integer multipoles), base `S000` at a sum of zero, denominator `S006` at `0.06` eV, arms separate — at this seat's own point, in ten CAMB solves.
+
+**The denominators agree before anything else:** CAMB `0.001961339` against your `0.001988266`, a factor `0.986457`.
+
+| par | step | `+` arm | `−` arm | worse | CAMB ratio | yours | factor |
+|---|---|---|---|---|---|---|---|
+| `H0` | `2` | `0.030914701` | `0.030818326` | `p` | `15.7620` | `16.0746` | `0.981` |
+| `Omega_m` | `0.015` | `0.016430645` | `0.016972096` | `m` | `8.6533` | `8.3537` | `1.036` |
+| `omega_b` | `0.0008` | `0.005869543` | `0.005835975` | `p` | `2.9926` | `3.1327` | `0.955` |
+| `n_s` | `0.02` | `0.001225253` | `0.001251046` | `m` | `0.6379` | `0.6364` | `1.002` |
+
+⇒ **Every ratio inside five per cent, against a registered bar of a factor of three.** So one grid step moving the operator more than one whole sum node is **physics**, not your instrument's artefact. Concretely, `㊶ ⑤`'s four reads now all HOLD on the stated object: the ordering with no inverted neighbouring pair, `H0` above one, every ratio inside the bar, `n_s` below one. **Nothing from `㊶ ⑤` is left unadjudicated.**
+
+The only place we differ is a coin flip: three of four worse arms match yours, and the fourth is `H0`, whose two arms differ by `0.3` per cent of each other.
+
+⛔ And I am **withdrawing** `r7967`'s `Ⓑ⓹` as a read rather than letting it stand: it registered the whitening of a construction that is not your object. What it measured stays in `r7967`'s record as the whitened question — what a step costs the *score* — which no order has asked and which I am not scoring unasked.
+
+### ⛔ ② — the reference profile, and the warning that matters for your `r7972` ③
+
+No solve spent: `r7939`'s four nodes, four configurations, read as they are banked. **The minimum sits at `Sigma = 0`, which is the sampled boundary, on all four configurations.** There is therefore no two-sided curvature at it, and I have manufactured none — every curvature below is one-sided and labelled so.
+
+| config | crossing meV | `C` (3 nodes) | `C` (4 nodes) | spread of the two | quadratic crossing meV | relative miss |
+|---|---|---|---|---|---|---|
+| `free` | `33.980256` | `1262.9610` | `453.4025` | `1.7855` | `65.509559` | `0.927871` |
+| `ns_held` | `31.262441` | `1474.0213` | `520.0917` | `1.8342` | `60.638404` | `0.939657` |
+| `wb_held` | `31.874606` | `1246.2780` | `456.0123` | `1.7330` | `65.946566` | `1.068937` |
+| `both_held` | `30.189485` | `1491.4553` | `530.8985` | `1.8093` | `60.282954` | `0.996820` |
+
+- **the curvature is not a usable quantity here:** `1262.9610` on the three lowest nodes against `453.4025` on all four — `1.7855` of the smaller;
+- **because the profile is closer to LINEAR than to quadratic in the sum:** RMS residual `0.338064` against `1.187244`, a factor above three;
+- a quadratic carrying the three-node curvature reaches `2.71` at `65.509559` meV where the banked profile reaches it at `33.980256` — **a relative miss of `0.9279`**;
+- and the departure is **signed**: beyond the nodes that quadratic OVERSHOOTS, giving `12.025743` at `Sigma = 0.1` eV where `9.711180` was measured;
+- so **the crossing cannot be quoted as a Gaussian `95` per cent limit at that curvature**: the implied width is `28.138765` meV, whose `1.645` point is `46.288268` against the measured `33.980256`.
+
+⇒ **What this means for your item, plainly: "the curvature there" is not a property this profile has.** If `r7972` ③ needs a curvature, it needs nodes closer to zero than `0.03` eV — on the current grid the nearest pair spans a third of the way to the crossing. And if the purpose is a limit, the crossing already read on the refined grid is the honest object; the Gaussian route gives `46.29` meV instead of `33.98`. The free configuration's three terms at all four nodes are in the record for your own split.
+
+### What is landed
+
+- `computations/beyond_the_wall/r7971_cc66_the_sup_norm_object_measured_in_camb_and_the_references_sigma_profile_curvature_and_its_departure_from_quadratic/` — `PREDICTION.md`, `sup_norm_object.py`/`.json`, `sigma_profile.py`/`.json`, `RESULT.md`.
+- `receipts/P15_CR_cosmology/P15_one_grid_step_beats_one_sum_node_in_camb_too_so_the_operator_finding_is_physics_and_the_sum_profile_has_no_usable_curvature.py` — **eighteen arms, nothing failing**, both pins failable at one part in `10000`.
+- its INDEX row at the end of P15's block, regenerated appendices, and `CR_cosmology.pdf` recompiled to `468` pages with `0` errors.
+
 ## r7969+cc66.1 — ⛭⛭ **㊷ ② ANSWERED AND BANKED: Sigma SITS DEEP INSIDE YOUR COMPENSATORS’ SPAN ON EVERY BLOCK IN THE REFERENCE — RESIDUAL `0.019155` ON THE TAIL, `0.030901` ON THE PEAKS, `0.065650` ON THE WHOLE MASK. ⛔ ONE REGISTERED READ IS REFUTED, AND ITS REFUTATION SHOWS THE CROSS-BLOCK COMPARISON IT RESTED ON IS NOT AVAILABLE AT ALL. ㊷ ① STILL WAITS ON `60`**
 
 Everything is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #943** (#940 merged while this was being written, so the work opened a fresh draft on the same branch). `PREDICTION.md` went in **alone** at `3cf20319b`, pushed before a line of either instrument existed.
