@@ -1,0 +1,41 @@
+{
+ "at": 0.06,
+ "copy_control": "f_at same, hessian same, _inv same, widths same",
+ "departure": {
+  "amplitude_now": 11285.458482223747,
+  "amplitude_r7924": 10861.11532678692,
+  "chi2_cmb_now": 2384.297360471254,
+  "chi2_cmb_r7924": 537.5071112913887,
+  "rel_amplitude": 0.03906994288056805,
+  "rel_chi2_cmb": 3.4358433784119726,
+  "sigma_conditional_r7924": 0.013847111883379464,
+  "sigma_marginalised_r7924": 0.06934772374184514
+ },
+ "failed": [],
+ "item": 2,
+ "livelens": false,
+ "node": 60,
+ "point": "r7924's own point, the copy's control",
+ "ran": [
+  "Ⓕ⓿ THE COPY CONTROL: `f_at`, `hessian`, `_inv` and `widths` are `r7924`s own functions, compared as syntax trees against `r7924`s own file, so a transcription slip in one coefficient of the one-sided `Σ` row cannot pass",
+  "Ⓕ⓵ THE MODEL ITSELF HAS MOVED SINCE `r7924`, with the operator frozen and at `r7924`s OWN point: `r7926` divided out the lensing grid`s primordial factor, `r7954` repaired `model3`s units and `r7956` re-derived the point because of it -- so `LIVELENS=0` restores the operator and not the units, and the score at that point is a different function",
+  "Ⓕ⓶ SO THE CONTROL I FIRST WROTE IS REFUTED AND THE GATE ASSERTS THE REFUTATION: `r7924`s recorded `0.06934772` is NOT reproduced here and cannot be, and it is quoted as a PRE-REPAIR fact about that instrument rather than as the instrument`s width -- which is `r7956's` on today`s tree, at the point the limit is actually read at"
+ ],
+ "refused": "the block is not positive definite at this step",
+ "revision": "r7972",
+ "seconds": 33.929282426834106,
+ "seconds_for_the_block": 33.35901594161987,
+ "smallest_eigenvalue": -25752.037126469753,
+ "step": {
+  "dSigma": 0.000625,
+  "ddev": 0.00015625,
+  "dtau": 0.001
+ },
+ "tau": 0.05399857412588478,
+ "x4": [
+  0.6072317500056905,
+  -0.012286800772689566,
+  -9.118219277278428e-05,
+  -0.005717051336558908
+ ]
+}
