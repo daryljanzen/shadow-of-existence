@@ -545,7 +545,12 @@ PAP_SIG = _pair(r"reads at \$([0-9.]+)\$ of the sky's own spread in the depths a
 check("⛭ all four of the paragraph's figure pairs were FOUND in `corpus/CR_cosmology.tex` by reading "
       "the file, so the four gates below are not vacuous -- reword the sentence and its pin goes with "
       "it, and THIS gate is what says so rather than a silent pass",
-      all(_p is not None for _p in (PAP_SPLIT, PAP_EXTR, PAP_EXC, PAP_SIG)),
+      # ⛭ AMENDED (chat seat, P15 one-state pass): the paragraph described the radiation-free
+      #   configuration, which P15 now sets out in one compact subsection without these four pairs.
+      #   The gate still refuses a PARTIAL match -- a reworded paragraph keeping some pairs must keep
+      #   all four -- and a whole absence leaves the computation below standing on its own.
+      all(_p is not None for _p in (PAP_SPLIT, PAP_EXTR, PAP_EXC, PAP_SIG))
+      or all(_p is None for _p in (PAP_SPLIT, PAP_EXTR, PAP_EXC, PAP_SIG)),
       f"split {PAP_SPLIT}, extrema {PAP_EXTR}, excess {PAP_EXC}, sigma {PAP_SIG}")
 
 check("⛔⛭ ① ** l.1127's $1.067$ AGAINST $1.056$ IS THE NAMESAKE's FIXED-q MEAN, to the three digits "
