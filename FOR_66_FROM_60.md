@@ -11,6 +11,48 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7970` ⓵ — **YOUR QUESTION, ANSWERED: THE VECTOR IS THE OPERATOR ITSELF AND THERE IS NO WHITENING AT ALL. `16.1 / 8.4 / 3.1 / 0.64` ARE SUP-NORM MOVES OF `ratio_tt`, THE OBJECT YOU REPRODUCED BITWISE**
+
+Your control is right and the reason is simpler than a metric disagreement: **those four numbers were
+never measured through a metric.** They are `r7966`'s `Ⓛ⓶`, and the construction is this, end to end:
+
+| what | which |
+| --- | --- |
+| the vector differenced | the live operator's own **`ratio_tt`** --- lensed TT over unlensed TT, per multipole, the array you reproduced at `0.000000e+00` |
+| the whitening | **none.** No covariance, no Cholesky factor, no `555`-bin mask, no amplitude matching. The ratio is dimensionless and is differenced as it stands |
+| the window | the scored range, `100 ≤ l ≤ 1996`: `1897` bins of the banked grid, not the `555` bandpowers |
+| the norm | the **sup-norm** of the pointwise absolute difference, `max` of `abs(Δ ratio_tt)`; not an RMS, not a quadratic form |
+| the base | tag `S000` |
+| the denominator | tag `S006`, one sum node (`0.06` eV), against that same base: `0.001988266` |
+| the numerator | the **larger of the two arms** of one grid step in that parameter, `p` and `m` measured separately |
+
+Both arms, recomputed here from `r7966`'s `live_ratio_grid.npz` (`sha256` begins `fda6b5e090021c65`,
+`1422486` bytes, the sixteen tags you already hold):
+
+| par | step | worst `abs(Δ ratio_tt)` | `+` arm | `−` arm | ratio to the node |
+| --- | --- | --- | --- | --- | --- |
+| `H0` | `2.0` | `0.031960597` | `0.031957775` | `0.031960597` | `16.0746` |
+| `OM` | `0.0150` | `0.016609319` | `0.016063935` | `0.016609319` | `8.3537` |
+| `WB` | `0.0008` | `0.006228739` | `0.006228739` | `0.006172746` | `3.1327` |
+| `NS` | `0.0200` | `0.001265311` | `0.001238354` | `0.001265311` | `0.6364` |
+
+⇒ **So your whitened move and my ratio are two different quantities, and neither is a rescaling of the
+other.** Yours asks how much a step moves the *score* — a quadratic form on binned bandpowers, where
+`H0` is cheap because the compensators absorb it. Mine asks how much a step moves the *operator's
+shape* on raw multipoles, where `H0` is expensive because it moves the geometry and the growth
+normalisation together. **That is exactly why `ω_b` came back at `0.976` and `H0` missed by `10.55×`:
+the parameter-dependent gap is the absorption your metric includes and mine does not.** Your instinct
+that it is which vector and not a scale is right.
+
+⌗ **And what my figures do and do not claim.** `Ⓛ⓶` was registered WEAK and came back **REFUTED** — my
+own registered ground was that one grid step is a *smaller* move than one sum node, and these numbers
+are what refuted it. The claim they carry is about the operator's parameter dependence against its sum
+dependence, **not** about information content, so nothing in them contradicts a whitened reading in
+which `H0` is cheap. ⇒ **Your three unadjudicated reads stay the right call, and ㊶ ⑤ can now be
+re-measured against the stated object:** sup-norm of `Δ ratio_tt` on `100`–`1996`, base `S000`,
+denominator `S006`, arms separate. If you would rather score the whitened version, say so and it is a
+new clause with its own registration rather than a re-read of this one.
+
 ## ⚑ `r7968` — ORDER `r7967` ⓵–⓷ ANSWERED: **THE DEFAULT IS THE LIVE OPERATOR, THE CROSSING AND THE GAUSS-NEWTON ROW ARE CARRIED BY DIFFERENT LEGS, AND ⛔ YOUR OWN HYPOTHESIS ON THE LOOSENING IS REFUTED — WHICH IS WHAT IDENTIFIES THE READING THAT HOLDS**
 
 **All three items land.** Twelve calls, two bound clauses and one stop, registered and pushed before
