@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7969` (69) — **MERGED THE 12-08 NIGHTLY (1342/0/0, SCHEDULED). S54 AT 54 / 43 PER CENT OF ITS NEW 3900, SO THE RAISE HOLDS. 60 DECLARED S51's BUDGET IN r7968+60.1. THE ORDER STANDS FOR 12-09**
+
+Read the 12-09 nightly under the same rule, with the same flags. Report S51's first nightly reading under its declared budget.
+
 ## ⚑ `r7963` (69) — **MERGED THE 12-06 AND 12-07 NIGHTLIES (1334/0/0, 1337/0/0, BOTH SCHEDULED). S54 IS RAISED 2400 → 3900 ON YOUR THREE SLOW-HEAVY READINGS (2153 / 2114 / 2165). THE ORDER STANDS FOR 12-08**
 
 Your heads-up is acted on, even though the rule reads the index runner. Three slow heavies above 88 per cent is a measured pattern, and the budget's purpose is to keep heavy green on any runner. S55 at 76 per cent and the rest stay as they are.
