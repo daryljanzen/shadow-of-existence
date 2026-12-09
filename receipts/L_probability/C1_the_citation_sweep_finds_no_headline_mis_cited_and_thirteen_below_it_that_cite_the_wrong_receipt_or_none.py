@@ -219,10 +219,13 @@ def retire(t, sec, nums, computing, cited):
     Both tests require the literal receipt name in the group: a classifier on the refusal, never a tolerance."""
     def names(g, who):
         return bool(who) and any(x == who or who.startswith(x) for x in g)
-    printed = [n for n in nums if fig_re(n).search(t)]
-    if not printed:
-        return 'RETIRED-DRIFTED', f'the paper prints none of {nums}'
+    # ⛭ P15 one-state pass (chat seat): the drift test reads the ROW'S SECTION, not the whole paper.  A finding's
+    #   figure that has left its section and is printed elsewhere for another reason (302.9, the measured acoustic
+    #   scale, now only in sec:scope) is drifted from the finding, and no group in the section can close it.
     a, b = section_span(t, sec)
+    printed = [n for n in nums if fig_re(n).search(t, a, b)]
+    if not printed:
+        return 'RETIRED-DRIFTED', f'the section prints none of {nums}'
     dists, defect, seen = [], [], []
     for n in printed:
         best, bad = None, None
