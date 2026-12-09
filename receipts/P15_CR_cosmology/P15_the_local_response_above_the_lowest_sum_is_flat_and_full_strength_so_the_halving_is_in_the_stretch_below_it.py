@@ -62,8 +62,19 @@ R7922 = glob.glob(os.path.join(BW, 'r7922_60_*'))[0]
 #:   is the TRACKED one that carries a zero node and the four directions -- the hierarchy bank has
 #:   neither, which is itself one of the arms below.
 os.environ['POL_DIR'] = CARRIED
+#: ⛭⛭ r7968+60, ON ORDER r7967 ①: THE SURFACE THIS RECEIPT RE-DERIVES IS NAMED, NOT INHERITED.
+#:   `69` ruled the live lensing operator the instrument of record and its default is now ON.  Every
+#:   figure below re-derives `r7922`'s, which were measured on the FROZEN operator -- so the frozen
+#:   path is what this receipt has to ask for, by name, at import time.
+#: ⛔ *Inheriting the default instead would silently re-measure `r7922`'s claim on a surface
+#:   `r7922` never touched, and the ten arms that compare against its record would fail for a reason
+#:   that has nothing to do with what they assert.  Measured: they do, before this line existed.*
+#: ⌗ *This is not a defence of the frozen operator.  It is the same rule as everywhere else in this
+#:   line -- a figure is a property of the surface it was measured on, and the surface is stated.*
+os.environ['LIVELENS'] = '0'
 sys.path.insert(0, R7842)
 import model3 as M3                                                         # noqa: E402
+assert M3.LIVELENS is False, 'this receipt re-derives the FROZEN surface and says so above'
 
 #: ⛭ THE RECORD-REPRODUCTION TOLERANCE, SET BY WHAT THE CLAIM NEEDS AND NOT BY THE ROUND-OFF FLOOR.
 #:   What those arms assert is that the record is not a SEPARATE claim -- that the figures in it are

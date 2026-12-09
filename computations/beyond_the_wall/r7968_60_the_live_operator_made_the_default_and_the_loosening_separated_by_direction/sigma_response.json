@@ -1,0 +1,94 @@
+{
+ "T2_as_registered_holds": true,
+ "T3_as_registered_holds": false,
+ "amplitudes": {
+  "camb": {
+   "+": 0.997592204916973,
+   "++": 0.9974331176997495,
+   "-": 0.9979070468718181,
+   "0": 0.9977533423811824
+  },
+  "instrument": {
+   "+": 10886.794810528874,
+   "++": 10885.30484446935,
+   "-": 10889.28765309873,
+   "0": 10888.119326511696
+  }
+ },
+ "at": 0.06,
+ "blocks": {
+  "the acoustic peaks": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0
+  },
+  "the damping tail": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0
+  }
+ },
+ "camb_solves": 4,
+ "failed": [],
+ "freeze": [],
+ "h_sigma": 0.01,
+ "h_wide": 0.02,
+ "item": 3,
+ "livelens": true,
+ "node": 60,
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "ran": [
+  "\u24c9\u24f5 both codes` `d C_lensed / dSigma` are finite and nonzero on both blocks, on `r7960`s own whitenings -- tail `29` bins `ell 1504`-`1980`, peaks `122` bins `ell 406`-`1495`",
+  "\u24c9\u24f6 WEAK, and HELD: the cosine between the two codes` `Sigma` lensed responses is `+0.995844474` on the tail and `+0.994660030` on the peaks.  \u2317 *I registered POSITIVE on both, on the ground that the operator is now built from the instrument`s own potential through the same kernel and `r7966` `\u24b6\u24f5` measured the two codes` lensing parts at `+0.99`*",
+  "\u24c9\u24f7 WEAK, and REFUTED: the instrument`s whitened `Sigma` lensed response is `1.249843` of the reference`s on the tail and `1.264299` on the peaks.  \u21d2 `r7967`s hypothesis -- that a weaker `Sigma` response where the reference`s is strong IS the looseness -- is NOT supported, because the instrument`s response is at least as large on the tail",
+  "\u24c9\u24f8 \u2317 AND THE READING IS NOT AN ARTEFACT OF ONE DIFFERENCE: at twice the step, one-sided, the tail ratio is `1.148264` against `1.249843` -- `0.0813` relative -- and the cosine `+0.996661996` against `+0.995844474`.  A reading that moved by order one between the two would not be a measurement of anything"
+ ],
+ "revision": "r7968",
+ "rows": {
+  "central h=0.01|the acoustic peaks": {
+   "cos": 0.9946600304823292,
+   "norm_instrument": 40.208526233412876,
+   "norm_ratio": 1.264298509747002,
+   "norm_reference": 31.803032213855076
+  },
+  "central h=0.01|the damping tail": {
+   "cos": 0.9958444736963812,
+   "norm_instrument": 26.86051830857388,
+   "norm_ratio": 1.2498427899189064,
+   "norm_reference": 21.491117543124503
+  },
+  "one-sided h=0.02|the acoustic peaks": {
+   "cos": 0.9961259835051377,
+   "norm_instrument": 37.63189563576285,
+   "norm_ratio": 1.1584475588407968,
+   "norm_reference": 32.48476406944074
+  },
+  "one-sided h=0.02|the damping tail": {
+   "cos": 0.9966619956200503,
+   "norm_instrument": 25.23486744582563,
+   "norm_ratio": 1.148264185341389,
+   "norm_reference": 21.97653446652007
+  }
+ },
+ "seconds": 14.5,
+ "step_stability": {
+  "ratio_rel_move": 0.0812731052231842,
+  "tail_cos_central": 0.9958444736963812,
+  "tail_cos_wide": 0.9966619956200503,
+  "tail_ratio_central": 1.2498427899189064,
+  "tail_ratio_wide": 1.148264185341389
+ },
+ "x": [
+  0.321355750000024,
+  -0.8545499999981034,
+  -0.13177131339059714,
+  -0.2318510352894479,
+  0.057791334153767845
+ ]
+}

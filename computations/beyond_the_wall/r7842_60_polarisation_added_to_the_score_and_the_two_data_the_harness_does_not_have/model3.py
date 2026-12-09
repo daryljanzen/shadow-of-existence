@@ -114,10 +114,33 @@ _DTE0 = _DTE[0]
 #:   `camb.correlations.lensed_cls`, and the four offsets enter to FIRST ORDER in GRID STEPS from
 #:   the eight direction points -- the same units `binned` expands the spectra in, which is the
 #:   convention `r7954`'s units repair fixed and `check_model_units` asserts.
-#: ⚠ ** THE ONE-ARGUMENT CALL IS UNCHANGED, with the switch off OR on. **  `check_model_units`
-#:   calls `operators_at(0.0)` with one argument; `off=None` means the four offsets are zero, which
-#:   at the switch's own reference point is exactly what that gate reads.
-LIVELENS = os.environ.get('LIVELENS', '0') == '1'
+#: ⚠ ** THE ONE-ARGUMENT CALL IS UNCHANGED, with the switch off OR on. **  `off=None` means the
+#:   four offsets are zero, which at the switch's own reference point is what a one-argument caller
+#:   reads.  ⛔ *But the IDENTITY a gate can build on it is the OFF path's: at offset zero the
+#:   one-argument identity and the switch's own coincide, which is why `r7966`'s call-site defect
+#:   passed the shipped gate while every direction's response was missing.  `check_model_units`
+#:   therefore asserts the identity AT EACH DIRECTION'S OWN OFFSET from `r7968` forward, which
+#:   reduces to the one-argument identity exactly when the switch is off.*
+#: ⛭⛭ ** DEFAULT ON since `r7968`+60, on order `r7967`: `69` RULED THE LIVE OPERATOR THE INSTRUMENT
+#:   OF RECORD. **  The frozen template held the operator's parameter response at IDENTICALLY ZERO
+#:   where `r7966`'s `Ⓛ⓶` measured it to be the larger part of the operator's behaviour -- one `H0`
+#:   grid step moves the operator `16.07` times as far as a whole sum node does.  So the off path is
+#:   kept, reachable with `LIVELENS=0`, as the HISTORICAL surface that earlier revisions measured on,
+#:   and every receipt that re-derives one of their figures asks for it by name.
+#:   ⌗ *The flip is a relabelling of which path is default and nothing else: `r7968`'s `Ⓣ⓵` asserts
+#:   each path returns bit for bit what it returned under the opposite default.*
+LIVELENS = os.environ.get('LIVELENS', '1') == '1'
+#: ⛭⛭ ** `LIVEFREEZE` -- r7968+60, ON ORDER r7967 ②: THE OPERATOR'S PARAMETER DEPENDENCE SWITCHED
+#:   OFF ONE DIRECTION AT A TIME, ITS SUM DEPENDENCE KEPT. **  A comma-separated list of the four
+#:   direction keys, or `all`.  A frozen direction's offset contributes NOTHING to the operator, so
+#:   that direction sees the operator the frozen template gave it -- a function of the sum alone --
+#:   while the others keep their live response.  ⛔ *It changes nothing when `LIVELENS` is off, where
+#:   the operator has no parameter dependence to freeze.*
+LIVEFREEZE = frozenset(
+    k for k in (x.strip().upper() for x in os.environ.get('LIVEFREEZE', '').split(','))
+    if k and k != 'ALL') or (frozenset(('H0', 'OM', 'WB', 'NS'))
+                             if os.environ.get('LIVEFREEZE', '').strip().lower() == 'all'
+                             else frozenset())
 _LIVE = None
 
 
@@ -194,6 +217,10 @@ def operators_at(sum_ev, off=None):
         cte = cte + L['spl_te'](edge, 1) * (s - edge)
     if off:
         for k, v in off.items():
+            #: ⛭ r7968: a direction named in `LIVEFREEZE` contributes nothing, so it sees the
+            #: operator as a function of the sum alone while the others stay live
+            if k in LIVEFREEZE:
+                continue
             if k in L['dirs'] and v:
                 ftt, fee, dte = L['dirs'][k]
                 rtt = rtt * (1.0 + float(v) * ftt)
