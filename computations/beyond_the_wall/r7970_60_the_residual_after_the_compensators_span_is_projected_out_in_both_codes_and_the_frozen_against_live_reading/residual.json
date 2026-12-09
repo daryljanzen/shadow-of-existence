@@ -1,0 +1,341 @@
+{
+ "amplitudes": {
+  "camb": {
+   "0": 0.9977533423811824,
+   "H0+": 0.9977860581057577,
+   "H0-": 0.9977206140489271,
+   "NS+": 0.9977496425439611,
+   "NS-": 0.9977570419485697,
+   "OM+": 0.9977767554840032,
+   "OM-": 0.9977299233466049,
+   "S+": 0.997592204916973,
+   "S++": 0.9974331176997495,
+   "S-": 0.9979070468718181,
+   "WB+": 0.9977534013438437,
+   "WB-": 0.9977532809434166
+  },
+  "instrument": {
+   "0": 10888.119326511696,
+   "H0+": 10888.457035027399,
+   "H0-": 10887.781501548307,
+   "NS+": 10888.722166830636,
+   "NS-": 10887.516516838148,
+   "OM+": 10888.360335327074,
+   "OM-": 10887.878272544547,
+   "S+": 10886.794810528874,
+   "S++": 10885.30484446935,
+   "S-": 10889.28765309873,
+   "WB+": 10888.120245861877,
+   "WB-": 10888.11840146979
+  }
+ },
+ "at": 0.06,
+ "blocks": {
+  "the acoustic peaks": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0
+  },
+  "the damping tail": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0
+  },
+  "the whole 555 mask": {
+   "bins": 555,
+   "ell_hi": 1980.0,
+   "ell_lo": 100.0
+  }
+ },
+ "camb_solves": 12,
+ "compensator_named": "OM",
+ "compensator_steps": {
+  "H0": 0.002,
+  "NS": 2e-05,
+  "OM": 1.5e-05,
+  "WB": 8.000000000000001e-07
+ },
+ "did_camb": true,
+ "failed": [
+  "Ⓡ⓶ WEAK, as registered: the instrument`s residual FRACTION is smaller than the reference`s on at least the tail -- which is my reading`s own prediction, and that is REFUTED on this construction",
+  "Ⓒ⓶ WEAK, as registered: that compensator is `H0`, and it is NOT -- it is `Omega_m`"
+ ],
+ "freeze": [],
+ "h_frac": 0.001,
+ "h_sigma": 0.01,
+ "h_wide": 0.02,
+ "instrument_absolute_residual_larger": {
+  "the acoustic peaks": true,
+  "the damping tail": true,
+  "the whole 555 mask": true
+ },
+ "instrument_fraction_smaller_on": [],
+ "instrument_fraction_smaller_on_wide": [],
+ "item": 2,
+ "livelens": true,
+ "node": 60,
+ "overlap_larger_in_the_instrument": [
+  {
+   "block": "the damping tail",
+   "instrument": 0.9991754890819088,
+   "par": "OM",
+   "reference": 0.9569376952409818
+  },
+  {
+   "block": "the damping tail",
+   "instrument": 0.9229933347281782,
+   "par": "WB",
+   "reference": 0.9170193195812368
+  },
+  {
+   "block": "the acoustic peaks",
+   "instrument": 0.9234603645616061,
+   "par": "H0",
+   "reference": 0.9221042013131918
+  },
+  {
+   "block": "the acoustic peaks",
+   "instrument": 0.9228338796513668,
+   "par": "OM",
+   "reference": 0.8794748481174114
+  },
+  {
+   "block": "the acoustic peaks",
+   "instrument": 0.9375538770604879,
+   "par": "WB",
+   "reference": 0.9367723231880805
+  },
+  {
+   "block": "the whole 555 mask",
+   "instrument": 0.9175245613994765,
+   "par": "H0",
+   "reference": 0.9118071590233459
+  },
+  {
+   "block": "the whole 555 mask",
+   "instrument": 0.9053249544985514,
+   "par": "OM",
+   "reference": 0.8611423265766892
+  },
+  {
+   "block": "the whole 555 mask",
+   "instrument": 0.8751642455395184,
+   "par": "WB",
+   "reference": 0.8696287664104769
+  }
+ ],
+ "point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "ran": [
+  "Ⓡ⓵ as registered: every residual is a strictly positive fraction of `Σ`s own norm, and every projector is idempotent to `1e-10` in the whitened metric",
+  "Ⓡ⓶ WEAK, as registered: the instrument`s residual FRACTION is smaller than the reference`s on at least the tail -- which is my reading`s own prediction, and that is REFUTED on this construction",
+  "Ⓡ⓷ as registered: the fraction and the absolute residual are reported separately, and where they disagree in direction that is said in those terms",
+  "Ⓒ⓵ as registered: all four signed cosines are reported per block and per code, on the amplitude-projected whitened vectors, and the compensator whose overlap with `Σ` is larger in the instrument than in the reference is NAMED with its block",
+  "Ⓒ⓶ WEAK, as registered: that compensator is `H0`, and it is NOT -- it is `Omega_m`",
+  "Ⓕ⓷ as registered: the step stability is given, and the conclusion of `Ⓡ⓶` does not change under the one-sided estimate at twice the step"
+ ],
+ "revision": "r7970",
+ "rows": {
+  "the acoustic peaks|instrument": {
+   "bins": 122,
+   "block": "the acoustic peaks",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9234603645616061,
+    "NS": -0.3280369467310818,
+    "OM": 0.9228338796513668,
+    "WB": -0.9375538770604879
+   },
+   "idempotence": 3.552713678800501e-15,
+   "residual_fraction": 0.08065414523768108,
+   "residual_norm": 3.238034978068553,
+   "sigma_norm": 40.14716129625244
+  },
+  "the acoustic peaks|reference": {
+   "bins": 122,
+   "block": "the acoustic peaks",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9221042013131918,
+    "NS": -0.32865096391812604,
+    "OM": 0.8794748481174114,
+    "WB": -0.9367723231880805
+   },
+   "idempotence": 1.7763568394002505e-15,
+   "residual_fraction": 0.025634239034655573,
+   "residual_norm": 0.8134831935701822,
+   "sigma_norm": 31.734243894285832
+  },
+  "the damping tail|instrument": {
+   "bins": 29,
+   "block": "the damping tail",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9202494891067482,
+    "NS": 0.4104301223280119,
+    "OM": 0.9991754890819088,
+    "WB": -0.9229933347281782
+   },
+   "idempotence": 8.881784197001252e-16,
+   "residual_fraction": 0.018498855313771465,
+   "residual_norm": 0.37874824575024185,
+   "sigma_norm": 20.474144984975524
+  },
+  "the damping tail|reference": {
+   "bins": 29,
+   "block": "the damping tail",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9670153211535415,
+    "NS": 0.5385323844756621,
+    "OM": 0.9569376952409818,
+    "WB": -0.9170193195812368
+   },
+   "idempotence": 2.6645352591003757e-15,
+   "residual_fraction": 0.000308016052195367,
+   "residual_norm": 0.004998355821375831,
+   "sigma_norm": 16.227582250179278
+  },
+  "the whole 555 mask|instrument": {
+   "bins": 555,
+   "block": "the whole 555 mask",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9175245613994765,
+    "NS": -0.2385812273951492,
+    "OM": 0.9053249544985514,
+    "WB": -0.8751642455395184
+   },
+   "idempotence": 3.552713678800501e-15,
+   "residual_fraction": 0.19867879851755654,
+   "residual_norm": 13.743158259619952,
+   "sigma_norm": 69.1727469773556
+  },
+  "the whole 555 mask|reference": {
+   "bins": 555,
+   "block": "the whole 555 mask",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9118071590233459,
+    "NS": -0.2544759581189686,
+    "OM": 0.8611423265766892,
+    "WB": -0.8696287664104769
+   },
+   "idempotence": 4.440892098500626e-15,
+   "residual_fraction": 0.06599863408517212,
+   "residual_norm": 3.645444203001633,
+   "sigma_norm": 55.23514620464931
+  }
+ },
+ "seconds": 43.910019874572754,
+ "step": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "wide": {
+  "the acoustic peaks|instrument": {
+   "bins": 122,
+   "block": "the acoustic peaks",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9195252825967225,
+    "NS": -0.33329493613838923,
+    "OM": 0.9189083521179987,
+    "WB": -0.9381147004414407
+   },
+   "idempotence": 3.552713678800501e-15,
+   "residual_fraction": 0.0823620019772872,
+   "residual_norm": 3.093872568099312,
+   "sigma_norm": 37.564319635558434
+  },
+  "the acoustic peaks|reference": {
+   "bins": 122,
+   "block": "the acoustic peaks",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9249589110708544,
+    "NS": -0.3259819603637427,
+    "OM": 0.8829655198094103,
+    "WB": -0.9373007225512516
+   },
+   "idempotence": 1.7763568394002505e-15,
+   "residual_fraction": 0.02381039665347504,
+   "residual_norm": 0.7717008522578427,
+   "sigma_norm": 32.41024765310728
+  },
+  "the damping tail|instrument": {
+   "bins": 29,
+   "block": "the damping tail",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9181984270504211,
+    "NS": 0.4125044329228662,
+    "OM": 0.9992392492461302,
+    "WB": -0.9211763592851057
+   },
+   "idempotence": 1.7763568394002505e-15,
+   "residual_fraction": 0.020067965346821672,
+   "residual_norm": 0.3853077528905832,
+   "sigma_norm": 19.200140434346903
+  },
+  "the damping tail|reference": {
+   "bins": 29,
+   "block": "the damping tail",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9687068832978573,
+    "NS": 0.5351505420777448,
+    "OM": 0.9588673235314968,
+    "WB": -0.9196288706997046
+   },
+   "idempotence": 2.6645352591003757e-15,
+   "residual_fraction": 0.000462346460716881,
+   "residual_norm": 0.007673466335510654,
+   "sigma_norm": 16.596788312411284
+  },
+  "the whole 555 mask|instrument": {
+   "bins": 555,
+   "block": "the whole 555 mask",
+   "code": "instrument",
+   "cosines": {
+    "H0": 0.9132120154820002,
+    "NS": -0.245157752318908,
+    "OM": 0.90074587176001,
+    "WB": -0.8743597631716935
+   },
+   "idempotence": 3.552713678800501e-15,
+   "residual_fraction": 0.20447752384371898,
+   "residual_norm": 13.248872840671286,
+   "sigma_norm": 64.79378560353325
+  },
+  "the whole 555 mask|reference": {
+   "bins": 555,
+   "block": "the whole 555 mask",
+   "code": "reference",
+   "cosines": {
+    "H0": 0.9140338050927519,
+    "NS": -0.25445386055411984,
+    "OM": 0.8638693495146555,
+    "WB": -0.8688073309761315
+   },
+   "idempotence": 4.440892098500626e-15,
+   "residual_fraction": 0.0632868015542418,
+   "residual_norm": 3.570576362265005,
+   "sigma_norm": 56.41897322310938
+  }
+ },
+ "x": [
+  0.321355750000024,
+  -0.8545499999981034,
+  -0.13177131339059714,
+  -0.2318510352894479,
+  0.057791334153767845
+ ]
+}
