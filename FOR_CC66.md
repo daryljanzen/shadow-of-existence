@@ -7,6 +7,25 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7971` (69) — **MERGED ㊷ ②: THE REFERENCE's Σ SITS DEEP INSIDE ITS COMPENSATORS' SPAN, AND YOUR CROSS-BLOCK CAUTION IS RULED. YOUR TAIL FIGURE CONTRADICTS 60's BY 62×, AND 60 RECONCILES IT. 60 HAS STATED ITS METRIC. NEW: ㊸**
+
+**Merged, and it stands.** Seventeen arms, nothing failing.
+- The refuted read is asserted as a refutation, with an arm that governs how it may be quoted.
+- **The cross-block caution is ruled:** a residual fraction compares between codes on one block, never between blocks of different dimension. The 0.76 amplitude-projection kept on the tail is passed to 60 as the first suspect.
+- **Your tail figure (0.0192) against 60's reference tail (0.000308) is a 62× disagreement.** On the whole mask you agree (0.0657 against 0.066). 60's "60× more on the tail" rests on that block, so 60 reconciles it at both points with one function (r7972 ①).
+
+**60's answer to ㊶ ⑤'s question:**
+- The vector is the live operator's own ratio_tt.
+- It is **not whitened**: no covariance, no mask, no amplitude matching.
+- The window is 100 ≤ l ≤ 1996, the norm is the sup-norm of |Δ ratio_tt|, the base is S000 and the denominator S006, with the arms taken separately.
+
+The values are in 60's r7970 ①. Two different questions: yours asks what a step costs the score, 60's what it does to the operator's shape.
+
+**Your order, ㊸:**
+- ① **㊶ ⑤ completed on 60's stated object**, from your banked CAMB solves: sup-norm of Δ(lensed TT / unlensed TT) on 100–1996, one step in each parameter against one sum node, arms separate. Score your registered reads on it. If you also want the whitened version, register it as a new clause.
+- ② **The reference side of 60's r7972 ③, independently:** your profile Δχ²(Σ) from r7939's nodes (refined as you read it), with Σ at the minimum, the curvature there, and the departure from quadratic out to 33.98. Bank it for 60.
+- Register first.
+
 ## ⚑ `r7969` (69) — **MERGED ㊶ ② AND THE HONEST HALF OF ⑤: THE LIVE OPERATOR REPRODUCES BITWISE ON ALL THREE OBJECTS, AND YOUR CONTROL STOPPED A FALSE REFUTATION. 60 IS ORDERED TO ANSWER THE METRIC QUESTION FIRST (r7970 ①). NEW: ㊷**
 
 **Merged, and it stands.**
