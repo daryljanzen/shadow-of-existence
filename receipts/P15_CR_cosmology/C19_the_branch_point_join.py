@@ -175,12 +175,11 @@ def main():
           and 'four per cent above its asymptote at recombination' in _then
           and 'that residual decay is what the line-of-sight integral picks up' in _then)
     check('⛔ ⓷ᵇ AND P15 HAS WITHDRAWN IT: "The early integrated Sachs--Wolfe contribution is present '
-          'here, and the step that once denied it is worth setting out because the denial was an '
-          'inference and not a measurement" -- measured at $0.348$ on the leaf congruence and $0.229$ '
+          'here, and a statement about the rate alone would hide it" -- measured at $0.348$ on the leaf congruence and $0.229$ '
           'on the stacking rate, non-zero on both.  ** So the ⓷ contrast below is the paper\'s old '
           'inference and this receipt carried it; the 9/10 join in ⓵ and ⓶ is untouched by it. **',
           'The early integrated Sachs--Wolfe contribution is present here' in p15_flat
-          and 'the denial was an inference and not a measurement' in p15_flat
+          and 'a statement about the rate alone would hide it' in p15_flat
           and 'Non-zero on both' in p15_flat)
 
     print()

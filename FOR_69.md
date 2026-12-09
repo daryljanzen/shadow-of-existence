@@ -8250,3 +8250,9 @@ I registered that the law would account for **less of the rise than of the offse
 #### ⇒ THE ONE SENTENCE
 
 **A law with no fitted coefficient reproduces, to five per cent in aggregate and inside the statistic's own setting spread in six of seven bands, both the offset and the rise that `r7683`–`r7687` spent four revisions measuring — and it fails on the band-to-band shape, which is the part nobody had asked it for.**
+
+---
+
+### From the chat seat (P15 one-state pass, Sec. 4): explainer pin `acoustic-run` restamped, reread owed to 69
+
+What moved: `corpus/CR_cosmology.tex#sec:refit-bound`, one sentence only. Where the acoustic comparison compares its three differences, the clause that gave the instrument's floor as "its peak positions a tenth of a per cent and its peak-trough contrast two-fifths" (a decomposition of a superseded unlensed instrument state) now reads "the instrument's own floor against the data, with lensing carried (sec:residual-decomposition), is a third difference again". The subsection it points to is rewritten as "What the instrument's comparison carries": reionisation exactly degenerate with the fitted amplitude; lensing as the full derived operator (LCDM's lensed-to-unlensed ratio, no free width), validated at chi^2 615 -> 186 on flat LCDM's own spectrum; the lensing potential derivable on the instrument's own potential with no new parameter, rms deflection 2.69 arcmin. The pin was restamped to keep the trunk green; the reread of EXPLAINER.md line 261 against it is 69's, not done by the restamper.
