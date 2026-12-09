@@ -1,0 +1,110 @@
+{
+ "as_registered": {
+  "expected_instrument": "cmb",
+  "expected_reference": "lens",
+  "held_instrument": false,
+  "held_reference": false
+ },
+ "control": {
+  "nodes": {
+   "0.06": {
+    "additivity": 0.0,
+    "bao": 12.35640819008222,
+    "cmb": 537.853709359203,
+    "lens": 8.746359680369778,
+    "tau": 0.30812541540615257,
+    "total": 559.2646026450611
+   },
+   "0.14": {
+    "additivity": 0.0,
+    "bao": 11.43737855903612,
+    "cmb": 538.074268500168,
+    "lens": 11.190778656939074,
+    "tau": 1.0300596938312765,
+    "total": 561.7324854099745
+   },
+   "0.15": {
+    "additivity": 0.0,
+    "bao": 11.349589529999207,
+    "cmb": 538.2536139797254,
+    "lens": 11.585378411526335,
+    "tau": 1.141268878150413,
+    "total": 562.3298507994014
+   }
+  },
+  "worst_additivity": 0.0,
+  "worst_total_difference": 7.434826352437085e-05
+ },
+ "crossing": {
+  "instrument": 144.05273268313871,
+  "reference": 33.980256063513636
+ },
+ "dchi2": 2.71,
+ "failed": [],
+ "fourpi_halving": true,
+ "item": 4,
+ "largest": {
+  "instrument": "lens",
+  "reference": "cmb"
+ },
+ "livelens": true,
+ "node": 60,
+ "ran": [
+  "Ⓚ⓿ THE CONTROL: the per-term split is taken at the record`s OWN banked minimiser, with the ruler attached as the calibrated column attaches it, and my evaluation of the whole score reproduces the record`s own total at every node used -- to `7.4e-05`, a residual I do not claim to have located -- while the four terms sum back to that total exactly.  So a share below is a share OF the number the crossing was read from",
+  "Ⓚ⓵ as registered: the shares are taken at EACH code`s own crossing and not at a common `Σ`, each term interpolated linearly inside the same segment the crossing of record was interpolated in -- and the four terms reconstruct `2.71` from both sides, which is the control that makes them shares of the crossing",
+  "Ⓚ⓶ ⛔ REFUTED, AND EXACTLY INVERTED -- THE GATE ASSERTS THE REFUTATION.  I registered WEAK that LENSING would carry the larger share at the reference`s crossing and the CMB at the instrument`s.  Measured: the CMB leads on the REFERENCE (`57.51` per cent) and LENSING leads on the INSTRUMENT (`96.10` per cent).  Each code`s limit is paid for by the term I assigned to the other",
+  "Ⓚ⓷ ⛭⛭ AND ONE SHARE IS NEGATIVE, WHICH IS REPORTED AND NOT NORMALISED AWAY: along the instrument`s calibrated column the BAO term FALLS by `0.954608` out to its own crossing, a share of `-35.23` per cent, so `BAO` PAYS the instrument to raise `Σ` and the `2.71` is what is left after that credit.  On the reference side the same term COSTS `0.625646` (`+23.09` per cent).  ⌗ *A share set containing a negative member is not a decomposition into causes; it is a balance, and it is stated as one.*",
+  "Ⓥ⓵ as registered, in one sentence: THE GAP SITS IN ITEM ③ -- it is WHERE each profile sits, not how wide it is: `location` carries `54.5` per cent of the `+110.07` meV and the reference`s `Σ = 0` boundary another `37.5`, while `width` carries `8.4` once both widths are taken on the model their own crossing is read on; item ④ adds that the two limits are not even paid for by the same term (`lensing 96.1` per cent in the instrument against `CMB 57.5` in the reference, with the instrument`s `BAO` in CREDIT); and WHAT REMAINS UNEXPLAINED is upstream of all four -- the instrument`s profile minimises at `+0.060` eV while the reference`s unconstrained parabola minimises at `-0.045219` eV, `105.2` meV apart, and nothing in ①-④ says why two fits of the same data put `Σ` in two different places"
+ ],
+ "revision": "r7972",
+ "rows": {
+  "instrument": {
+   "crossing_meV": 144.05273268313871,
+   "delta": {
+    "bao": -0.9546081777659915,
+    "cmb": 0.2932430696225928,
+    "lens": 2.6043397087867257,
+    "tau": 0.76700438802066
+   },
+   "share": {
+    "bao": -0.352256671272795,
+    "cmb": 0.10820861373805739,
+    "lens": 0.9610184136780554,
+    "tau": 0.28302964385668217
+   },
+   "total": 2.709978988663987
+  },
+  "reference": {
+   "crossing_meV": 33.980256063513636,
+   "delta": {
+    "bao": 0.6256464184245137,
+    "cmb": 1.5585524621181104,
+    "lens": 0.3768568227943291,
+    "tau": 0.1489442966630465
+   },
+   "share": {
+    "bao": 0.2308658370570162,
+    "cmb": 0.5751116096376792,
+    "lens": 0.13906155822668972,
+    "tau": 0.05496099507861496
+   },
+   "total": 2.7099999999999995
+  }
+ },
+ "seconds": 0.5971617698669434,
+ "verdict": {
+  "gap_meV": 110.07247661962508,
+  "minimum_separation_meV": 105.2186381791295,
+  "paid_by": {
+   "instrument": "lens",
+   "reference": "cmb"
+  },
+  "shares_per_cent": {
+   "boundary": 37.47239067210524,
+   "location": 54.50953938952479,
+   "nonlinearity": -0.34388129962485353,
+   "width": 8.361951237994816
+  },
+  "sits_in": "item 3 -- location, and a physical boundary"
+ }
+}

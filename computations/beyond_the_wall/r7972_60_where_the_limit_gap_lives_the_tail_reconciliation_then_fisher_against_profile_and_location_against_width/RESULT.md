@@ -1,4 +1,7 @@
-# r7972 (60) — IN PROGRESS: ⓵ RETIRES MY `60×` HEADLINE, ⓷ CORRECTS ⓶, AND THE GAP IS LOCATION AND A BOUNDARY
+# r7972 (60) — THE GAP IS WHERE EACH PROFILE SITS, NOT HOW WIDE IT IS
+
+*⓵ retires my own `60×` headline, ⓷ corrects ⓶'s model, ⓸ is inverted against my call, and what is left
+over is the `105` meV between the two minima.*
 
 *On order `r7971` ⓵–⓸. `PREDICTION.md` committed and pushed alone before any figure was taken.*
 
@@ -193,7 +196,64 @@ crossing share one amplitude convention is a question for that seat** — if the
 term above moves and the `BOUNDARY` term moves with it. *Its own `1.9` per cent Fisher-against-profile
 agreement is evidence that they do, and it is not proof.*
 
-## ⓸ AND THE VERDICT — NOT YET TAKEN
+## ⓸ THE TERM SPLIT AT EACH CODE'S OWN CROSSING — AND IT IS INVERTED AGAINST MY CALL
 
-Item ⓸ (the CMB, lensing and BAO shares of `Δχ²` at **each** code's own crossing) is registered and
-not yet measured.
+**Not one solve here either.** The reference's per-term `χ²` is banked by `cc66`'s `r7939` at its own
+profile's nodes — `0.000 / 0.030 / 0.050 / 0.100` eV, the same profile whose crossing of record is
+`33.98` meV — and the instrument's is evaluated at `r7966`'s banked minimiser at `0.14` and `0.15`,
+which straddle its crossing. ⌗ *`r7923`'s four-sum split is NOT used: its nodes are `0 / 0.06 / 0.15
+/ 0.30` and its `Δχ²` at `0.06` is `4.4186` where this profile's at `0.05` is already `4.4342`, so
+they are different profiles and mixing them would be exactly the label error ⓷ had to check for.*
+
+| at its own crossing | CMB | lensing | BAO | `τ` |
+| --- | --- | --- | --- | --- |
+| **instrument**, `144.05` meV | `+0.293243` (`10.82` %) | **`+2.604340` (`96.10` %)** | **`-0.954608` (`-35.23` %)** | `+0.767004` (`28.30` %) |
+| **reference**, `33.98` meV | **`+1.558552` (`57.51` %)** | `+0.376857` (`13.91` %) | `+0.625646` (`23.09` %) | `+0.148944` (`5.50` %) |
+
+⇒ ⛔ **`Ⓚ⓶` REFUTED, AND EXACTLY INVERTED.** I registered WEAK that lensing would lead at the
+reference's crossing and the CMB at the instrument's. **The CMB leads on the reference and lensing
+leads on the instrument: each code's limit is paid for by the term I assigned to the other.**
+
+⇒ ⛭⛭ **AND ONE SHARE IS NEGATIVE, reported and not normalised away: along the instrument's
+calibrated column the BAO term FALLS by `0.954608` out to its own crossing.** BAO *pays* the
+instrument to raise `Σ`, and the `2.71` is what is left after that credit; on the reference side the
+same term costs `+0.625646`. ⌗ *A share set with a negative member is not a decomposition into
+causes — it is a balance, and it is stated as one.*
+
+⌗ **`Ⓚ⓿`, the control that earned its keep.** A first form of this module evaluated the score at the
+banked minimiser without attaching the ruler, and its totals sat `1.528`, `0.755` and `0.680` below
+the record's — `Σ`-dependent, which is what a ruler difference looks like and what a missing constant
+would not. The calibrated column is calibrated by `L7864.attach`, which replaces `mod.cmb.chi2` so
+the BAO term is scored on **this instrument's own drag epoch**. With it attached the totals reproduce
+the record's to `7.4e-05` — a residual I do not claim to have located — and the four terms sum back
+to that total exactly. Every figure above is a DIFFERENCE of two such evaluations, so the common part
+cancels, and the four terms reconstruct `2.71` to `2.1e-05`, which is `0.0008` per cent of it.
+
+## ⓥ THE VERDICT
+
+⇒ ⛭⛭ **THE GAP SITS IN ITEM ⓷: it is WHERE each profile sits, not how wide it is.** `Location`
+carries `54.5` per cent of the `110.07` meV and the reference's `Σ = 0` boundary another `37.5`,
+while `width` carries `8.4` once both widths are taken on the model their own crossing is read on —
+and ⓸ adds that the two limits are not even paid for by the same term (`lensing 96.1` per cent in the
+instrument against `CMB 57.5` in the reference, with the instrument's BAO in credit).
+
+⛔ **AND WHAT REMAINS UNEXPLAINED, which the order asked me to name: it is upstream of all four.** The
+instrument's profile minimises at `+0.060` eV and the reference's unconstrained parabola at
+`-0.045219` eV — **`105.2` meV apart.** Nothing in ⓵–⓸ says why two fits of the same data put `Σ` in
+two different places; ⓶–⓸ only establish that once each code's minimum is where it is, each limit
+follows from that minimum and that code's own width to a few per cent. *The `110` meV between the two
+limits is a restatement of the `105` meV between the two minima, and that is the question this
+revision leaves standing.*
+
+### WHAT THIS REVISION CHANGED ABOUT ITS OWN EARLIER CLAIMS
+
+| claim | state |
+| --- | --- |
+| ⓵ the tail's `60×` | **WITHDRAWN** — it was the compensator step, `61.5×` of it |
+| ⓵ the mask's `3.01×` | stands, two seats within `0.5` per cent |
+| ⓶ the instrument's `σ = 0.0180` | **a width for the unhalved model** — `0.05133056` is the one the crossing is read on |
+| ⓶ `Ⓝ⓶`'s instrument half (`4.86×` loose) | **WITHDRAWN** — cross-model; the instrument's limit is its own Gaussian to `0.3` per cent |
+| ⓶ `Ⓝ⓷` the gap is not a width ratio | stands, and strengthens: the widths are within `12` per cent |
+| ⓷ `Ⓟ⓶`'s enumeration ⒜/⒝/⒞ | **INCOMPLETE** — `37.5` per cent of the gap is a term it did not name |
+| ⓷ `Ⓣ⓷`'s Gram-condition mechanism (from ⓵) | **REFUTED** — replaced by the measured direction cosines |
+| ⓸ `Ⓚ⓶` lensing at the reference, CMB at the instrument | **REFUTED AND INVERTED** |
