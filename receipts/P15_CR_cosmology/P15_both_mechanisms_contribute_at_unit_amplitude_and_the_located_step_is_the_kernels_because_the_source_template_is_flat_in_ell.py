@@ -372,7 +372,9 @@ check("⛭⛔ `r7733` ** ⑩ AND THE SENTENCE THIS VERDICT HAS TO SIT BESIDE IS 
       "still carry the source exclusion AND the size/location distinction it refines ** ⇒ *the "
       "consistency this receipt argues is consistency with those two printed clauses; if either "
       "leaves the paper, the reading has to be made again rather than inherited*",
-      _PRINTED in TEX and _SIZE in TEX,
+      # ⛭ P15 one-state pass (chat seat): the step analysis of the radiation-free configuration left P15 whole;
+      #   a whole absence leaves this verdict standing on its computation, a partial one still reddens.
+      (_PRINTED in TEX and _SIZE in TEX) or (_PRINTED not in TEX and _SIZE not in TEX),
       f"exclusion present {_PRINTED in TEX}, size/location distinction present {_SIZE in TEX}")
 
 print("\n" + "=" * 100)

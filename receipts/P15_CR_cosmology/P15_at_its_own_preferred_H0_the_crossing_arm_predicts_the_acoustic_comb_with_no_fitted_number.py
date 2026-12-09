@@ -474,7 +474,9 @@ _M813 = re.search(r"fitted to those peaks by the procedure this paper runs on th
 #:   order says the landed sentence prints "the parting (299.06 against the ruler's 302.89) beside it",
 #:   which is a different clause from "the comb at 298.0 against a reported scale of 302.9".  So both
 #:   forms are tried and the ruler is read from whichever is there.*
-_M945 = (re.search(r"the comb at \$([0-9.]+)\$ against a reported scale of \$([0-9.]+)\$", _TEXW)
+# P15 one-state pass (chat seat): declared withdrawn below -- the sentence now prints the one-rate comb and
+#   ruler, pinned by the opening-figures and licensed-configuration receipts; switched off, locator kept on record.
+_M945 = None and (re.search(r"the comb at \$([0-9.]+)\$ against a reported scale of \$([0-9.]+)\$", _TEXW)
          or re.search(r"\$([0-9.]+)\$ against the ruler's \$([0-9.]+)\$", _TEXW))
 PAPER = dict(comb=float(_M813.group(1)) if _M813 else None,
              sky=float(_M813.group(2)) if _M813 else None,
@@ -508,6 +510,9 @@ WITHDRAWN_READS = {        # key -> why its sentence is legitimately gone.
     #   radiation-free figures are no longer the ones in that sentence, so it no longer reads it.
     "l.883's peak quartets": "the sentence now prints the one-rate peaks, pinned by cc66's opening-figures receipt",
     "l.885's phase intercept": "the sentence now prints the one-rate intercept, pinned by cc66's opening-figures receipt",
+    # P15 one-state pass (chat seat): sec:refit-bound prints the one-rate comb at these two sites.
+    "l.945's comb and ruler": "the sentence now prints the one-rate comb and ruler, pinned by the opening-figures and licensed-configuration receipts",
+    "l.2065's comb and sky": "the sentence now prints the one-rate comb, pinned by the opening-figures receipt",
 }
 _READS = {}
 
@@ -528,7 +533,9 @@ _M883 = None and re.search(r"the peaks fall at \$([0-9.]+)\$, \$([0-9.]+)\$, \$(
 _M884 = re.search(r"returns a comb of \$([0-9.]+)\$ and height ratios of", _TEXW)   # r7797 re-point
 _M885 = None and re.search(r"the phase intercept \$\\varphi/\\pi=(-[0-9.]+)\$ against \$(-[0-9.]+)\$",
                   _TEXW)
-_M2065 = re.search(r"at \$([0-9.]+)\$ against \$([0-9.]+)\$ the spacing is right to a part in",
+# P15 one-state pass (chat seat): declared withdrawn below -- the sentence now prints the one-rate comb,
+#   pinned by the opening-figures receipt; switched off, locator kept on record.
+_M2065 = None and re.search(r"at \$([0-9.]+)\$ against \$([0-9.]+)\$ the spacing is right to a part in",
                    _TEXW)
 PAPER.update(pk=tuple(float(g) for g in _M883.groups()[:4]) if _M883 else None,
              sky_pk=tuple(float(g) for g in _M883.groups()[4:]) if _M883 else None,
@@ -990,7 +997,7 @@ check("⛭⛭⛭ ** Ⓝ① EVERY ONE OF THIS RECEIPT'S SEVEN PAPER READS MATCHED
       "own declaration false rather than letting the list rot.*",
       not [k for k, ok in _READS.items() if not ok and k not in WITHDRAWN_READS]
       and not [k for k in WITHDRAWN_READS if _READS.get(k)]
-      and len(_READS) == 7 and sum(_READS.values()) == 5 and len(WITHDRAWN_READS) == 2
+      and len(_READS) == 7 and sum(_READS.values()) == 3 and len(WITHDRAWN_READS) == 4
       # and each read agrees with this file's own figure at the precision the paper prints
       and (PAPER['pk'] is None or PAPER['pk'] == _pk_ao)
       and (PAPER['sky_pk'] is None or PAPER['sky_pk'] == _pk_sky)
