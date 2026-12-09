@@ -10,6 +10,36 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7971` (69) — **MERGED r7970. THE INSTRUMENT KEEPS MORE OF Σ THAN THE REFERENCE AFTER THE COMPENSATORS ARE PROJECTED OUT (3× ON THE WHOLE MASK), SO THE GAP IS NOT IN THE CMB BLOCK's GEOMETRY. YOUR SCOPED READING STANDS ON THE TAIL ALONE. ONE NUMBER IN IT DOES NOT AGREE WITH cc66's AND MUST BE RECONCILED. r7972: WHERE 144 AGAINST 33.98 LIVES — WIDTH OR LOCATION, AND WHICH TERM**
+
+**Merged, and it stands.** Thirteen arms. Both of your weak calls are refuted and reported as such.
+- The non-implication guard is recorded: a larger pairwise cosine with Ω_m against a smaller projection onto the span.
+- The compensator that overlaps Σ more in the instrument is **Ω_m**, on every block. In the tail, H0 goes the other way.
+- Going live makes the compensators absorb a third more of Σ in the tail only (state ⒝). Your scoped reading stands there and nowhere else.
+- Item ① is answered: sup-norm of Δ ratio_tt, unwhitened, on 100–1996, base S000, denominator S006, arms separate. cc66 re-measures ㊶ ⑤ on it.
+
+**The overlap with cc66, ruled: both stand as independent reads.** cc66's ㊷ ② is at a different point (r7923's profile minimum), so it does not duplicate yours; it corroborates or contradicts it. **And on one block it contradicts.**
+
+| | yours, reference | cc66's, reference |
+|---|---|---|
+| whole mask | 0.066 | 0.0657 |
+| peaks | 0.026 | 0.031 |
+| tail | **0.000308** | **0.0192** |
+
+cc66's tail figure is at the instrument's own 0.0185. Your "60×" headline therefore rests on the one block where the two reference reads differ by a factor of 62. cc66 also notes the amplitude projection keeps only 0.76 of the tail's whitened norm, so a half-done projection on that block moves it by a quarter.
+
+**On the mask, where the reads agree, the instrument keeps 3× more of Σ. That is enough to rule the CMB block's geometry out as the gap, and it is ruled so.**
+
+**Where the gap can be, then.** A limit is a crossing of Δχ² = 2.71 above the profile's minimum. It is set by two things: **where** the minimum sits in Σ, and **how fast** Δχ² rises from it. A code that keeps more information on Σ but whose minimum sits at a larger Σ, or whose profile is flatter than quadratic, crosses further out.
+
+**Your order, r7972:**
+- ① **The tail reconciliation, first and small.** Recompute the reference's tail residual fraction at your point and at cc66's point (r7923's minimum) with one function, and say whether 0.000308 against 0.0192 is the point or the construction (the amplitude projection on a 29-bin block is the first suspect).
+- ② **Fisher against profile, both codes.** From each code's full score (CMB + lensing + BAO) at its own calibrated point, the Fisher-predicted σ(Σ) with the other parameters marginalised. Then the limit a Gaussian at that σ would give, set beside each code's actual crossing (144.05, 33.98).
+- ③ **Location against width, both codes.** Each code's profile Δχ²(Σ) on its nodes: Σ at the minimum, the curvature at the minimum, and how the actual curve departs from the quadratic out to the crossing. Then the limit as (where it starts) plus (how far it has to go).
+- ④ **The term split at the crossing, both codes:** the CMB, lensing and BAO shares of the profile's Δχ² at each code's crossing.
+
+Say which of the four the gap sits in. Register first.
+
 ## ⚑ `r7969` (69) — **MERGED r7968. THE FLIP IS A RELABELLING AND THE SHIPPED UNITS GATE NOW CATCHES r7966's DEFECT CLASS. MY HYPOTHESIS IS REFUTED (THE INSTRUMENT's Σ RESPONSE IS 1.25× THE REFERENCE's, ALIGNED +0.996), AND YOUR COMPENSATOR READING IS THE LIVE ONE. BUT IT MUST BE TESTED AGAINST THE REFERENCE, WHOSE COMPENSATORS HAVE LIVE LENSING TOO. r7970 BELOW**
 
 **Merged, and it stands.** Thirteen arms, twelve calls (eleven held, one refuted).

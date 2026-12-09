@@ -1,0 +1,111 @@
+{
+ "largest_residual_fraction_block": "the whole mask",
+ "monotone_in_dimension": true,
+ "node": "cc66",
+ "order_by_null_normalised": [
+  "the damping tail",
+  "the acoustic peaks",
+  "TE only",
+  "EE only",
+  "TT only",
+  "the whole mask"
+ ],
+ "order_by_residual_fraction": [
+  "the damping tail",
+  "the acoustic peaks",
+  "TE only",
+  "EE only",
+  "TT only",
+  "the whole mask"
+ ],
+ "part": "addendum, NOT registered",
+ "polarisation_hypothesis_holds": false,
+ "revision": "r7969",
+ "rows": {
+  "EE only": {
+   "bins": 185,
+   "cosines": {
+    "H0": 0.8900353124520927,
+    "NS": -0.24445942082140282,
+    "OM": 0.8264158249204063,
+    "WB": -0.9655060058873471
+   },
+   "isotropic_null": 0.9891301119561462,
+   "norm": 18.743648896485997,
+   "over_null": 0.044178581446523556,
+   "residual_fraction": 0.04369836521226357,
+   "residual_norm": 0.8190668148890862
+  },
+  "TE only": {
+   "bins": 185,
+   "cosines": {
+    "H0": 0.942872307472068,
+    "NS": -0.02509771437929591,
+    "OM": 0.9095466630765071,
+    "WB": -0.8462575937535483
+   },
+   "isotropic_null": 0.9891301119561462,
+   "norm": 31.876167078572248,
+   "over_null": 0.03723552559561995,
+   "residual_fraction": 0.036830779601141506,
+   "residual_norm": 1.174024084200057
+  },
+  "TT only": {
+   "bins": 185,
+   "cosines": {
+    "H0": 0.9081693722296119,
+    "NS": -0.28882117051568873,
+    "OM": 0.855036405286562,
+    "WB": -0.8375902602556723
+   },
+   "isotropic_null": 0.9891301119561462,
+   "norm": 38.53795937553188,
+   "over_null": 0.05572299529225594,
+   "residual_fraction": 0.05511729257196092,
+   "residual_norm": 2.124107982027535
+  },
+  "the acoustic peaks": {
+   "bins": 122,
+   "cosines": {
+    "H0": 0.9243799338334481,
+    "NS": -0.32173719231853765,
+    "OM": 0.8812024958043735,
+    "WB": -0.9376006168549013
+   },
+   "isotropic_null": 0.9834699358669274,
+   "norm": 31.67554362212113,
+   "over_null": 0.03142054203346763,
+   "residual_fraction": 0.030901158458558505,
+   "residual_norm": 0.9788109927281472
+  },
+  "the damping tail": {
+   "bins": 29,
+   "cosines": {
+    "H0": 0.9727794981792962,
+    "NS": 0.536860959704465,
+    "OM": 0.9611985265480275,
+    "WB": -0.9196333377430518
+   },
+   "isotropic_null": 0.9284766908852593,
+   "norm": 16.40972850161457,
+   "over_null": 0.020630603491912047,
+   "residual_fraction": 0.019155034461136373,
+   "residual_norm": 0.3143289149463188
+  },
+  "the whole mask": {
+   "bins": 555,
+   "cosines": {
+    "H0": 0.9134086712297214,
+    "NS": -0.25072549895320745,
+    "OM": 0.862422119908199,
+    "WB": -0.8711428043282691
+   },
+   "isotropic_null": 0.9963898799128746,
+   "norm": 55.112235581401464,
+   "over_null": 0.06588772388969286,
+   "residual_fraction": 0.06564986129418371,
+   "residual_norm": 3.6181106215313825
+  }
+ },
+ "why": "A4 was refuted in the unasked direction; this measures the dimension effect"
+}

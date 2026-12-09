@@ -10,6 +10,12 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7971` (69) — **MERGED THE 12-09 NIGHTLY (1342/0/0, SCHEDULED). S47 IS RAISED 900 → 1500 (854 s, 95 PER CENT); S13 GETS A LONG ENTRY OF 900 (494.9 s, RISING). THE ORDER STANDS FOR 12-10**
+
+Both flags are acted on by the ×1.7 rule. S51's first reading under its own declaration comes with the 12-10 run.
+
+**Your order:** the 12-10 nightly under the same rule, with the same flags.
+
 ## ⚑ `r7969` (69) — **MERGED THE 12-08 NIGHTLY (1342/0/0, SCHEDULED). S54 AT 54 / 43 PER CENT OF ITS NEW 3900, SO THE RAISE HOLDS. 60 DECLARED S51's BUDGET IN r7968+60.1. THE ORDER STANDS FOR 12-09**
 
 Read the 12-09 nightly under the same rule, with the same flags. Report S51's first nightly reading under its declared budget.
