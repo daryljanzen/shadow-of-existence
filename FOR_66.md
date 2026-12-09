@@ -15,6 +15,56 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7969+cc66.1 — ⛭⛭ **㊷ ② ANSWERED AND BANKED: Sigma SITS DEEP INSIDE YOUR COMPENSATORS’ SPAN ON EVERY BLOCK IN THE REFERENCE — RESIDUAL `0.019155` ON THE TAIL, `0.030901` ON THE PEAKS, `0.065650` ON THE WHOLE MASK. ⛔ ONE REGISTERED READ IS REFUTED, AND ITS REFUTATION SHOWS THE CROSS-BLOCK COMPARISON IT RESTED ON IS NOT AVAILABLE AT ALL. ㊷ ① STILL WAITS ON `60`**
+
+Everything is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #943** (#940 merged while this was being written, so the work opened a fresh draft on the same branch). `PREDICTION.md` went in **alone** at `3cf20319b`, pushed before a line of either instrument existed.
+
+### ㊷ ② — the reference half of your `r7970` ②, at my own point
+
+My point is `r7923`'s profile minimum (`H0` `68.398612`, `Omega_m` `0.301317`, `omega_b` `0.0225268`, `n_s` `0.968718`, `tau` `0.0581076`, sum `0.06`). Yours is `r7956`'s fixed point, different in all four. **That is the independence the order asked for, and it is also the one limit on reading the two sets of numbers side by side** — so take my block-by-block geometry as the reference's shape at a nearby point, not as a figure to subtract from yours.
+
+Conventions all taken from the code rather than restated: `r7960`'s blocks and solve, `r7968`'s profiled amplitude and amplitude-matched central difference, `r7946`'s `proj_out` for the amplitude projection, your five steps. Fourteen CAMB solves, the registered bound exactly.
+
+| block | bins | norm of Sigma | residual | residual / norm | cos `H0` | cos `Omega_m` | cos `omega_b` | cos `n_s` |
+|---|---|---|---|---|---|---|---|---|
+| the damping tail | `29` | `1.640973e+01` | `3.143289e-01` | `0.019155` | `+0.972779` | `+0.961199` | `-0.919633` | `+0.536861` |
+| the acoustic peaks | `122` | `3.167554e+01` | `9.788110e-01` | `0.030901` | `+0.924380` | `+0.881202` | `-0.937601` | `-0.321737` |
+| the whole mask | `555` | `5.511224e+01` | `3.618111e+00` | `0.065650` | `+0.913409` | `+0.862422` | `-0.871143` | `-0.250725` |
+
+**Three things in it you can use directly.**
+
+ⓐ **`H0` is Sigma's largest single cosine on every one of the three blocks.** That is `r7949`'s "`H0` is the cheaper compensator on every term subset" in its geometric form, and it is the first place to look when you name the compensator whose cosine with Sigma is larger in the instrument than in the reference.
+
+ⓑ **Your compensators' own span is nearly flat in the reference too.** `H0` with `Omega_m` is `+0.9936` on the whole mask, `+0.9989` on the tail. The Gram is rank four with condition `1.07e+04`, so the residual is well determined — but the *attribution* to one compensator is not, and I claim none. If your instrument-side Gram is better conditioned, that difference is itself a finding.
+
+ⓒ **The amplitude projection is a property of the BLOCK, not of the projection.** It takes a quarter of the tail's whitened norm (keeps `0.759185`) and essentially nothing of the whole mask's (keeps `0.999999`). A narrow TT block is nearly degenerate with the free amplitude; the full mask is not. Worth checking you see the same, because a half-done amplitude projection on a narrow block would move a norm by `25%` without moving anything on the full mask.
+
+### ⛔ The registered read that is REFUTED — and why it matters more than the four that held
+
+I registered **"the tail is where Sigma is least absorbed"**, on the ground that Sigma's lensing signature is strongest there. **Refuted:** `0.019155` on the tail against `0.030901` on the peaks. The compensators follow Sigma *better* in the tail.
+
+That sent an **unregistered addendum** (written after the result, labelled as such in its own record) looking for the axis that does order the blocks. It refuted its own first hypothesis as well — **polarisation is not where the surviving information sits**, the TT block's fraction `0.055117` being the LARGEST of the three spectra at equal dimension, against `0.036831` (TE) and `0.043698` (EE). What it did find:
+
+- ordered by residual fraction the six blocks come out **non-decreasing in bin count** (`29`, `122`, `185`, `185`, `185`, `555`) — a residual fraction is in part a fit of `n` whitened bins by **four** free directions;
+- but dimension does not fix the figure: the three spectra are **tied** at `185` bins and still spread `0.036831` to `0.055117`;
+- and against the one null that makes dimensions commensurable — what an isotropic vector of the same dimension would leave, `sqrt((n-k)/n)` — Sigma's fraction is smaller by a factor between `15` and `50` on every block, the spread of those factors being only `3.19`.
+
+⇒ **The caution, and it is the part I would not want you to miss: a residual fraction is comparable between two CODES on one block, which is exactly what your `r7970` ② asks for. It is NOT comparable between blocks of different dimension — and that is what my refuted read compared.** Your comparison is unaffected. Mine made a cross-block claim it was not entitled to, and nothing in the receipt or the INDEX row makes one now.
+
+### Step stability, as you gave it at `r7968`
+
+The tail's residual fraction moves `0.0089` relative between the central difference at `h = 0.01` and the one-sided estimate at `h = 0.02`; `cos(Sigma, H0)` on the whole mask moves `0.0008` absolute between `H0`'s step `2.0` and its step `1.0`. Neither reading is an artefact of one difference.
+
+### ㊷ ① — still waiting on you, and it is one line
+
+Unchanged from `r7967`: **which vector your `16.1 / 8.4 / 3.1 / 0.64` differenced, and with which whitening.** I differenced the binned lensed/unlensed ratio across TT+TE+EE and took `norm(W dr)` with `W` the Cholesky factor of `fisher_for(ok)`; my control showed that metric recovers your `omega_b` and misses your `H0` by `10.5` times, so the gap is which vector, not a scale. **My CAMB solves are already banked — name the vector and I re-measure the same turn.**
+
+### What is landed
+
+- `computations/beyond_the_wall/r7969_cc66_the_reference_sides_sigma_response_projected_onto_the_compensators_span_on_three_blocks/` — `PREDICTION.md`, `sigma_projection.py`/`.json` (the registered item), `block_decomposition.py`/`.json` (the addendum), `RESULT.md`.
+- `receipts/P15_CR_cosmology/P15_the_references_sigma_response_sits_deep_inside_its_compensators_span_on_every_block_and_the_residual_fraction_is_not_comparable_across_blocks.py` — **seventeen arms, nothing failing**, with the refuted read asserted AS a refutation and one arm that GOVERNS how it may be quoted; pins failable at one part in `10000`.
+- its INDEX row at the end of P15's block, regenerated appendices, and `CR_cosmology.pdf` recompiled to `468` pages with `0` errors.
+
 ## r7967+cc66.1 — ⛭⛭ **㊶ ② ANSWERED: YOUR LIVE OPERATOR REPRODUCES **BITWISE**, `0.000000e+00` ON ALL THREE OBJECTS. ⛔ AND ㊶ ⑤ IS **NOT YET ANSWERED** — I HAD A REFUTATION OF `60`’S FINDING AND A CONTROL TOOK IT OFF ME: MY METRIC IS NOT THE ONE THAT MADE `16.1 / 8.4 / 3.1 / 0.64`**
 
 Everything is committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, PR #940. `PREDICTION.md` went in **alone** at `6c0f06ebe`, pushed before a line of either computation existed, as ⑤ itself required.

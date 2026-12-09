@@ -1,0 +1,236 @@
+{
+ "arms_failed": [
+  "\u24b6\u24f8 the tail is where Sigma is least absorbed: the residual fraction on the damping tail exceeds the one on the acoustic peaks"
+ ],
+ "arms_run": 5,
+ "blocks": {
+  "the acoustic peaks": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0,
+   "per_block": [
+    122,
+    0,
+    0
+   ]
+  },
+  "the damping tail": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0,
+   "per_block": [
+    29,
+    0,
+    0
+   ]
+  },
+  "the whole mask": {
+   "bins": 555,
+   "ell_hi": 1980.0,
+   "ell_lo": 100.0,
+   "per_block": [
+    185,
+    185,
+    185
+   ]
+  }
+ },
+ "camb_solves": 14,
+ "compensator_pairwise_cosines": {
+  "the acoustic peaks": {
+   "H0|NS": -0.09572178422292493,
+   "H0|OM": 0.9946998689991562,
+   "H0|WB": -0.8817065345595025,
+   "OM|NS": -0.026360848572479507,
+   "OM|WB": -0.8374451549887711,
+   "WB|NS": 0.3649510403128935
+  },
+  "the damping tail": {
+   "H0|NS": 0.42126162935111927,
+   "H0|OM": 0.9989013695931588,
+   "H0|WB": -0.9824331501822111,
+   "OM|NS": 0.3922591168920615,
+   "OM|WB": -0.9878007228743843,
+   "WB|NS": -0.29250466654710366
+  },
+  "the whole mask": {
+   "H0|NS": 0.010421867543663595,
+   "H0|OM": 0.9935915521102152,
+   "H0|WB": -0.8449555335780312,
+   "OM|NS": 0.08671426269559689,
+   "OM|WB": -0.8073684429873205,
+   "WB|NS": 0.03173944317712751
+  }
+ },
+ "conventions": {
+  "amplitude": "own profiled amplitude on the whole mask",
+  "projection": "r7946 proj_out against the whitened base spectrum",
+  "residual": "least squares onto the four compensator directions",
+  "response": "amplitude-matched central difference",
+  "solve": "ref555_deg._params + lensed_scalar, CMB_unit muK"
+ },
+ "cos_sigma_h0_half_step": {
+  "the acoustic peaks": 0.9231772869496718,
+  "the damping tail": 0.96890963018658,
+  "the whole mask": 0.9125969337172497
+ },
+ "half_h0_step": 1.0,
+ "item": 2,
+ "node": "cc66",
+ "point": {
+  "H0": 68.398611536,
+  "NS": 0.968718454,
+  "OM": 0.301316597,
+  "SUM": 0.06,
+  "TAU": 0.058107579,
+  "WB": 0.022526822
+ },
+ "revision": "r7969",
+ "rows": {
+  "the acoustic peaks": {
+   "coefficients": {
+    "H0": 11.916023602146666,
+    "NS": 0.0044329828474152,
+    "OM": -0.13410109846401272,
+    "WB": 0.0009464549802619234
+   },
+   "cosines": {
+    "H0": 0.9243799338334481,
+    "NS": -0.32173719231853765,
+    "OM": 0.8812024958043735,
+    "WB": -0.9376006168549013
+   },
+   "gram_condition": 12164.37831981128,
+   "norm_projected": 31.67554362212113,
+   "norm_raw": 31.757493150262704,
+   "projection_ratio": 0.9974195215046154,
+   "residual_fraction": 0.030901158458558505,
+   "residual_norm": 0.9788109927281472,
+   "span_rank": 4
+  },
+  "the damping tail": {
+   "coefficients": {
+    "H0": 12.072707607830642,
+    "NS": -0.07084932000577535,
+    "OM": -0.12647390327164232,
+    "WB": 0.0018239989477538596
+   },
+   "cosines": {
+    "H0": 0.9727794981792962,
+    "NS": 0.536860959704465,
+    "OM": 0.9611985265480275,
+    "WB": -0.9196333377430518
+   },
+   "gram_condition": 16703.796701596366,
+   "norm_projected": 16.40972850161457,
+   "norm_raw": 21.614916737272303,
+   "projection_ratio": 0.7591853672662076,
+   "residual_fraction": 0.019155034461136373,
+   "residual_norm": 0.3143289149463188,
+   "span_rank": 4
+  },
+  "the whole mask": {
+   "coefficients": {
+    "H0": 10.448954483796959,
+    "NS": 0.008268215932651706,
+    "OM": -0.11803357547714671,
+    "WB": 0.00035032035767097427
+   },
+   "cosines": {
+    "H0": 0.9134086712297214,
+    "NS": -0.25072549895320745,
+    "OM": 0.862422119908199,
+    "WB": -0.8711428043282691
+   },
+   "gram_condition": 10656.270420416833,
+   "norm_projected": 55.112235581401464,
+   "norm_raw": 55.112287274897724,
+   "projection_ratio": 0.9999990620331904,
+   "residual_fraction": 0.06564986129418371,
+   "residual_norm": 3.6181106215313825,
+   "span_rank": 4
+  }
+ },
+ "rows_wide_sum_step": {
+  "the acoustic peaks": {
+   "coefficients": {
+    "H0": 12.003006244865789,
+    "NS": 0.0039231614280270805,
+    "OM": -0.13467362141401232,
+    "WB": 0.0009481414938192127
+   },
+   "cosines": {
+    "H0": 0.9264685034887628,
+    "NS": -0.32012691523114795,
+    "OM": 0.8837793874173235,
+    "WB": -0.9380337893686774
+   },
+   "gram_condition": 12164.37831981128,
+   "norm_projected": 32.37853733465491,
+   "norm_raw": 32.46635863812792,
+   "projection_ratio": 0.9972950060568272,
+   "residual_fraction": 0.03131888130052803,
+   "residual_norm": 1.0140595674687725,
+   "span_rank": 4
+  },
+  "the damping tail": {
+   "coefficients": {
+    "H0": 12.121010395161052,
+    "NS": -0.07203170492362475,
+    "OM": -0.12643218798861694,
+    "WB": 0.0018242092776135108
+   },
+   "cosines": {
+    "H0": 0.9741246035805281,
+    "NS": 0.5337628302038777,
+    "OM": 0.9628065190650478,
+    "WB": -0.9218824947527294
+   },
+   "gram_condition": 16703.796701596366,
+   "norm_projected": 16.78285886642529,
+   "norm_raw": 22.106615918935763,
+   "projection_ratio": 0.7591781088506483,
+   "residual_fraction": 0.018984597948325854,
+   "residual_norm": 0.3186158280025799,
+   "span_rank": 4
+  },
+  "the whole mask": {
+   "coefficients": {
+    "H0": 10.556816212350514,
+    "NS": 0.007596181638310318,
+    "OM": -0.1187987634343255,
+    "WB": 0.0003677034952846344
+   },
+   "cosines": {
+    "H0": 0.9153690062389279,
+    "NS": -0.25075238711412806,
+    "OM": 0.8648609618032266,
+    "WB": -0.8702598791201122
+   },
+   "gram_condition": 10656.270420416833,
+   "norm_projected": 56.286601835922475,
+   "norm_raw": 56.28687045858352,
+   "projection_ratio": 0.9999952276142046,
+   "residual_fraction": 0.06453090362954389,
+   "residual_norm": 3.6322252787084217,
+   "span_rank": 4
+  }
+ },
+ "seconds": 52.9,
+ "step_stability": {
+  "cos_absolute_move": 0.0008117375124716553,
+  "cos_sigma_h0_step_1": 0.9125969337172497,
+  "cos_sigma_h0_step_2": 0.9134086712297214,
+  "relative_move": 0.008897739816460137,
+  "tail_residual_fraction_central": 0.019155034461136373,
+  "tail_residual_fraction_wide": 0.018984597948325854
+ },
+ "steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "SUM": 0.01,
+  "WB": 0.0008
+ },
+ "wide_sum_step": 0.02
+}
