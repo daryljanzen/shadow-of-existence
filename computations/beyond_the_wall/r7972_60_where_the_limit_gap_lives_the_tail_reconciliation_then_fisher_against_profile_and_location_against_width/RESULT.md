@@ -1,4 +1,4 @@
-# r7972 (60) — IN PROGRESS: ⓵ RETIRES MY OWN `60×` HEADLINE, AND ⓶ RULES THE WIDTH OUT AS THE GAP
+# r7972 (60) — IN PROGRESS: ⓵ RETIRES MY `60×` HEADLINE, ⓷ CORRECTS ⓶, AND THE GAP IS LOCATION AND A BOUNDARY
 
 *On order `r7971` ⓵–⓸. `PREDICTION.md` committed and pushed alone before any figure was taken.*
 
@@ -66,33 +66,35 @@ compensators' two arms at the full step. The eight are taken from the twenty-fou
 so the revision's total of twenty-eight is unchanged, and cell **D** is declared not spent for that
 reason. *Recorded here rather than quietly absorbed.*
 
-## ⓶ FISHER AGAINST PROFILE — THE TWO WIDTHS ARE WITHIN A FACTOR OF TWO AND THE TWO LIMITS ARE NOT
+## ⓶ FISHER AGAINST PROFILE — AND IT TURNED UP A CONVENTION DEFECT OF MY OWN
 
-**The instrument, at `r7956`'s calibrated point with the operator live, from the FULL score (`555`
-CMB bins + nine lensing bandpowers + BAO + the `τ` prior), marginalised over the other five:**
+⛔ **Read ⓷ with this item: ⓷ found that the width I first reported was taken on a different model
+from the crossing I compared it with, and the figures below are the corrected ones.**
 
-| | marginalised `σ(Σ)` | conditional | the cost of marginalising |
-| --- | --- | --- | --- |
-| the instrument, here | `0.01802462` eV | `0.01062338` eV | `1.697×` |
-| the reference, `cc66`'s `r7923`, read | `0.04573480` eV (`0.03577241` at an eighth) | — | — |
+**The instrument's marginalised `σ(Σ)` from the FULL score (`555` CMB bins + nine lensing bandpowers
++ BAO + the `τ` prior) at `r7956`'s calibrated point with the operator live, marginalised over the
+other five — taken BOTH WAYS, because the two ways are two models:**
 
-⌗ *And it is quoted on a plateau, swept `r7924`'s way — one axis at a time with the other two at the
-record: one rung up in `Σ`'s step reads `0.01802479` (`0.001` per cent) and one rung up in the
-parameter step `0.01802463` (`0.000` per cent).*
-
-**The limit a Gaussian at each width would give, beside each code's actual crossing:**
-
-| | `σ` | `1.645 σ` from the node | from zero | the actual crossing | |
+| the model | marginalised `σ(Σ)` | conditional | cost of marginalising | `Σmin + 1.645 σ` | against the crossing `144.05` meV |
 | --- | --- | --- | --- | --- | --- |
-| instrument | `0.018025` | `89.65` meV | `29.65` meV | `144.05` meV | **`4.86×` LOOSER than its width allows** |
-| reference | `0.045735` | `135.23` meV | `75.23` meV | `33.98` meV | **`2.21×` TIGHTER than its width allows** |
+| **FOURPI-halved — the model every crossing is read on** | **`0.05133056`** eV | `0.01400761` | `3.664×` | **`144.43`** meV | **`0.3` per cent** |
+| unhalved — the model every Fisher of record is taken on | `0.01802462` eV | `0.01062338` | `1.697×` | `89.65` meV | `37.8` per cent |
 
-⇒ ⛭⛭ **`Ⓝ⓶` HELD, and it holds harder than registered: neither crossing is within `10` per cent of
-its own Gaussian limit on either reading — and the two miss in OPPOSITE DIRECTIONS.** ⇒ ⛭⛭ **`Ⓝ⓷`:
-the widths are within a factor of two of each other (ratio `0.3941`) while the crossings differ by
-`4.24×`. So the `4.2×` between the two limits is NOT a width ratio.** It is where each profile sits
-and how it departs from a parabola — which is exactly item ⓷, and ⓷ now has a sign to check on each
-side rather than one gap to attribute.
+⌗ *Both are on a plateau, swept `r7924`'s way — one axis at a time with the other two at the record:
+one rung up in `Σ`'s step moves the halved width by `0.008` per cent and the unhalved by `0.001`.*
+
+**The reference's, read from `cc66`'s `r7923` and not re-solved:** marginalised `0.04573480` at one
+step and `0.03577241` at an eighth, local profile `σ` `0.04486636` — the two agree to `1.9` per cent.
+
+⇒ ⛭⛭ **`Ⓝ⓶` HELD AS REGISTERED ON THE ARITHMETIC I FIRST DID, AND I WITHDRAW HALF OF IT.** The
+instrument's `4.86×` looseness was a CROSS-MODEL comparison: a width from the unhalved model against
+a crossing read on the halved one. On one model the instrument's limit **is** its own Gaussian, to
+`0.3` per cent. The reference's miss stands — `75.23` meV of Gaussian rise against a `33.98` meV
+crossing — and ⓷ resolves it at the physical boundary.
+
+⇒ ⛭ **`Ⓝ⓷` survives and sharpens:** on the model the crossings are read on the two widths are
+`0.051331` and `0.045735` — **within `12` per cent of each other**, against a `4.24×` ratio between
+the crossings. *The gap between the two limits is not a width ratio. It never was.*
 
 ### ⛔ THE CONTROL I WROTE FOR THIS ITEM IS UNREACHABLE, AND THE GATE NOW ASSERTS WHY
 
@@ -114,18 +116,84 @@ control refuses, and the refusal is a fact about the paper and not about the cop
   lensing OPERATOR; it does not un-repair the units and it does not move the point back.**
 
 ⇒ **So `r7924`'s `0.06934772` is a PRE-REPAIR fact about that instrument and is never quoted as the
-instrument's width.** Today's width at the point the limit is actually read at is `0.01802462` —
-**`3.85×` narrower** — and the comparison with the reference changes SIGN: pre-repair the instrument
-was the wider of the two codes (`0.0693` against `0.0457`), today it is the narrower (`0.0180`).
+instrument's width.** ⌗ *The guard this cost: a defence against a paper state changing must enumerate
+the states it may produce, and a control that pins one number from a superseded state pins the wrong
+thing. The replacement pins the construction (`Ⓕ⓿`) and asserts the departure (`Ⓕ⓵`–`Ⓕ⓶`), which is
+reachable in every state the repairs can leave the tree in.*
 
-⌗ *The guard this cost: **a defence against a paper state changing must enumerate the states it may
-produce** — and a control that pins one number from a superseded state pins the wrong thing. The
-replacement pins the construction (`Ⓕ⓿`) and asserts the departure (`Ⓕ⓵`–`Ⓕ⓶`), which is reachable in
-every state the repairs can leave the tree in.*
+## ⓷ LOCATION AGAINST WIDTH — LOCATION, THEN A BOUNDARY I HAD NOT ENUMERATED
 
-## ⓷–⓸ AND THE VERDICT — NOT YET TAKEN
+**Not one solve is spent here. Both profiles are of record and are read:** the instrument's is
+`r7966`'s refined `calibrated` column with the live operator — the one `r7968` made the default,
+`15` nodes, minimum at `0.06`, crossing `144.05273268` meV; the reference's is `cc66`'s `r7957`
+`channel_reread['free']` — `4` nodes, minimum at `0.0`, crossing `33.98025606` meV, re-derived there
+from that record's own raw per-(configuration, sum) files to `0.000e+00` meV.
 
-Items ⓷ (location against width) and ⓸ (the term split at each crossing) are registered and not yet
-measured. ⓶ has sharpened ⓷'s question: the two codes depart from their own Gaussian limits in
-opposite directions, so ⓷ reads each one's `Δχ²(Σ)` on its own nodes and asks where each minimum sits
-and how far from a parabola each profile runs out to its own crossing.
+⌗ **The labels are checked and not trusted.** `r7966` writes `free` for both its `calibrated` and
+`minimised` columns — they differ by the RULER, not by what is held — and `cc66`'s `33.9803`
+supersedes its published `30.5579`, which is its own `rd_camb` calibrated reading interpolated across
+the wide `0`–`0.05` gap. *Both numbers are the free column on the calibrated ruler. Nothing is held in
+either.* ⛔ *And the two meshes are not alike: `0.01` through the crossing on the instrument, `0.02`
+on the reference, whose every curvature here is a three-point estimate on `0 / 0.03 / 0.05`.*
+
+| | `Σ` at the minimum | curvature there | `σ` from it | the parabola's vertex | crossing |
+| --- | --- | --- | --- | --- | --- |
+| instrument | `0.060` eV | `815.49` per eV² | `0.04952290` | `+0.057853` eV, interior | `144.05` meV |
+| reference | `0.000` eV | `1262.96` per eV² | `0.03979422` | **`-0.045219` eV, BELOW ZERO** | `33.98` meV |
+
+**Neither limit is a nonlinearity:** each profile crosses within `5` per cent of where its own local
+parabola does (`1.0333×` and `0.9883×`). ⌗ *Two ratios answer "the departure from the quadratic" and
+I state which: the instrument reads `0.8950` in HEIGHT and `1.0333` in PLACE, and a limit is a place.*
+
+⇒ ⛭⛭ **`Ⓟ⓵ᵃ` FISHER AGAINST PROFILE, WHICH IS WHAT FOUND THE CONVENTION DEFECT.** The instrument's
+profile curvature gives `0.04952` where ⓶'s unhalved block gave `0.01802` — a factor of `2.75` for
+one code at one point, which is not a thing a converged Fisher and a converged profile may differ by.
+The cause is in the profile's own source: `r7884`'s `limits_nuhier`, `r7956`'s fixed point and
+`r7966`'s refined columns — **every module that produces a crossing** — wrap `amp_cmb` in `/ 2.0`,
+*"the FOURPI halving, as `r7862` ran it"* in `r7890`'s words, and `r7924`'s Fisher does not. Re-taken
+with it on: `0.05133056` against the profile's `0.04952290`, a ratio of `1.0365`. **On the reference
+side `cc66`'s own two readings already agreed** — Fisher `0.04573480` against profile `0.04486636`,
+`1.0194`.
+
+### THE GAP, DECOMPOSED EXACTLY — IT CLOSES TO `0.000e+00` meV
+
+| term | meV | share | what it is |
+| --- | --- | --- | --- |
+| **LOCATION** | **`+60.00`** | `54.5` % | each minimum's own node, `0.060` eV against `0.000` |
+| **BOUNDARY** | **`+41.25`** | `37.5` % | the reference's rise is short of `1.645 σ`: `33.98` against `75.23` |
+| WIDTH | `+9.20` | `8.4` % | `1.645 σ`, each on its own model: `84.43` against `75.23` |
+| NONLINEARITY | `-0.38` | `-0.4` % | what the instrument's rise has beyond `1.645 σ` |
+| **the gap** | **`+110.07`** | | `144.05` meV against `33.98` |
+
+⇒ ⛭⛭ **`Ⓟ⓶` HELD, state ⒜: LOCATION carries more of the gap than WIDTH, by a factor of `6.5`.** And
+it holds only because ⓷ corrected ⓶'s model: on the unhalved width the WIDTH term reads `-45.58` meV
+and carries the gap the wrong way.
+
+⇒ ⛔ **AND MY ENUMERATION WAS STILL INCOMPLETE, WHICH I OWN: the second largest term is one `⒜`/`⒝`/
+`⒞` did not name.** `37.5` per cent of the gap is the reference's minimum being **pinned at the
+physical boundary with its unconstrained vertex `45.2` meV below zero** — so `1.2912` of the `2.71` is
+already spent before `Σ` starts, and the remaining climb costs `33.98` meV where an interior minimum
+of the same curvature would have cost `65.51`.
+
+### `Ⓟ⓷` THE PHYSICAL BOUNDARY — IT BITES ON ONE SIDE ONLY
+
+The reference's minimum node **is** `Σ = 0`, its `Δχ²` rises from there with slope `+57.11` per eV,
+and its own local parabola puts the unconstrained vertex at `-0.045219` eV — outside the physical
+region. **So the reference's limit is an upcrossing read FROM THE PHYSICAL BOUNDARY and not from a
+minimum the fit found, and it is said in those terms and not smoothed over.** The instrument's
+minimum is interior at `0.060` eV and nothing there is read from a boundary.
+
+⌗ *The mechanism is an OFFSET, not a nonlinearity: the reference's profile is its own parabola to
+`1.5` per cent at the crossing — it simply starts partway up it.*
+
+⚑ **ONE LEG I CANNOT CLOSE FROM THIS SEAT, AND IT IS ROUTED RATHER THAN ASSUMED.** The halving is
+`model6`'s own FOURPI convention and there is no warrant to apply it to another code, so the
+reference's width is `cc66`'s as banked. **Whether `cc66`'s reference Fisher and its reference
+crossing share one amplitude convention is a question for that seat** — if they do not, the `WIDTH`
+term above moves and the `BOUNDARY` term moves with it. *Its own `1.9` per cent Fisher-against-profile
+agreement is evidence that they do, and it is not proof.*
+
+## ⓸ AND THE VERDICT — NOT YET TAKEN
+
+Item ⓸ (the CMB, lensing and BAO shares of `Δχ²` at **each** code's own crossing) is registered and
+not yet measured.

@@ -2,6 +2,7 @@
  "at": 0.06,
  "copy_control": "f_at same, hessian same, _inv same, widths same",
  "failed": [],
+ "fourpi_halving": false,
  "gaussian": {
   "instrument": {
    "crossing": 144.05,
@@ -27,7 +28,7 @@
    "conditional": 0.010623411179361327,
    "marginalised": 0.01802478913806291,
    "move": 9.256019072655031e-06,
-   "seconds": 0.06412649154663086,
+   "seconds": 0.06277275085449219,
    "step": 0.00125
   },
   {
@@ -35,7 +36,7 @@
    "conditional": 0.01062337608442911,
    "marginalised": 0.018024634627197826,
    "move": 6.838080993619045e-07,
-   "seconds": 0.06243085861206055,
+   "seconds": 0.06608176231384277,
    "step": 0.0003125
   }
  ],
@@ -47,8 +48,8 @@
   "Ⓕ⓿ THE COPY CONTROL: `f_at`, `hessian`, `_inv` and `widths` are `r7924`s own functions, compared as syntax trees against `r7924`s own file, so a transcription slip in one coefficient of the one-sided `Σ` row cannot pass",
   "Ⓛ⓵ the instrument`s width is quoted ON A PLATEAU and not on a drift: one rung up in `Σ`s step and one rung up in the parameter step each move the marginalised width by under `5` per cent, swept one axis at a time as `r7924` swept them",
   "Ⓝ⓵ as registered: each code`s marginalised width is reported with the step it was taken at, A SECOND STEP BESIDE IT ON BOTH SIDES -- `Ⓛ`s two rungs on the instrument, `cc66`s eighth on the reference -- and the one-sided `95` per cent Gaussian limit computed from the node AND from zero, because which one applies is exactly what item ③ decides",
-  "Ⓝ⓶ WEAK, as registered: NEITHER crossing is reproduced by its own Gaussian limit to `10` per cent on either reading, and the reference`s is the worse of the two",
-  "Ⓝ⓷ ⛭ and the widths themselves are within a factor of two of each other (`0.018025` against `0.045735`, a ratio of `0.3941`), so the `4.2x` between the two crossings is NOT a width ratio and has to come from where each profile starts"
+  "Ⓝ⓶ WEAK, as registered -- AND ON THE INSTRUMENT SIDE IT IS AN ARTEFACT OF MY OWN, WITHDRAWN BY `fisher_halved.json`: on THIS block, taken on the unhalved amplitude, neither crossing is reproduced by its own Gaussian limit to `10` per cent and the reference`s is the worse of the two -- but the instrument`s crossing is read on the FOURPI-HALVED model, and with the halving on the same construction gives `0.05133056` and lands on `144.05` meV to `0.3` per cent.  ⇒ The instrument`s miss below is a CROSS-MODEL comparison and not a property of its profile; the reference`s own miss stands and item ③ resolves it at the physical boundary",
+  "Ⓝ⓷ ⛭ and the widths themselves are within a factor of two of each other (`0.018025` against `0.045735`, a ratio of `0.3941`) -- and on the model the crossings are read on they are within `12` per cent (`0.051331` against `0.045735`) -- so the `4.2x` between the two crossings is NOT a width ratio and has to come from where each profile sits"
  ],
  "reference": {
   "read_from": "r7923 (cc66)",
@@ -58,8 +59,8 @@
  },
  "revision": "r7972",
  "rho_sigma_ns": 0.46670000197532835,
- "seconds": 33.08018708229065,
- "seconds_for_the_block": 32.3147189617157,
+ "seconds": 33.95161008834839,
+ "seconds_for_the_block": 33.20056200027466,
  "sigma_conditional": 0.01062337608442911,
  "sigma_marginalised": 0.018024622301815108,
  "sigma_with_each_held": {

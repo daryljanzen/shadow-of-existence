@@ -1,0 +1,87 @@
+{
+ "boundary": {
+  "minimum_node_at_zero": {
+   "instrument": false,
+   "reference": true
+  },
+  "reference_slope_at_zero": 57.10937619830171,
+  "vertex_below_zero": {
+   "instrument": false,
+   "reference": true
+  }
+ },
+ "dchi2": 2.71,
+ "decomposition": {
+  "boundary_meV": 41.246788461367615,
+  "gap_meV": 110.07247661962508,
+  "location_meV": 60.0,
+  "nonlinearity_meV": -0.37851866312882976,
+  "residual_meV": 0.0,
+  "width_meV": 9.204206821386293
+ },
+ "failed": [],
+ "instrument_sigma_unhalved": 0.018024622301815108,
+ "instrument_width_is": "the FOURPI-halved block, the model the crossing is read on",
+ "item": 3,
+ "node": 60,
+ "ran": [
+  "Ⓟ⓿ both curves are the FREE column of their own record ON THE CALIBRATED RULER -- the label is checked and not trusted: `r7966` writes `free` for both `calibrated` and `minimised` and the two differ by the RULER, the calibrated one attaching this instrument`s own drag epoch; `cc66`s `33.9803` supersedes its published `30.5579`, which is its `rd_camb` calibrated reading interpolated across the wide `0`-`0.05` gap.  Nothing is held in either, each `Δχ²` is referenced to its own minimum over `Σ ≥ 0`, and the reference`s own re-derivation arm says all four of its readings are upcrossings out of the SAME minimum node in the SAME `0.03`-`0.05` segment",
+  "Ⓟ⓵ as registered: each code`s `Δχ²` on its OWN nodes out to its own crossing, `Σ` at the minimum, the curvature there from the three nodes that straddle it, and the departure from the local parabola reported as a ratio AT the crossing",
+  "Ⓟ⓵ᵇ and NEITHER limit is a nonlinearity: each profile crosses within `5` per cent of where its own local parabola does -- instrument `1.0333x`, reference `0.9883x` -- so what separates them is where each parabola SITS and not a departure from one",
+  "Ⓟ⓵ᵃ ⛭⛭ FISHER AGAINST PROFILE, EACH ON ITS OWN SIDE, AND THE INSTRUMENT`S AGREE ONLY ON THE MODEL THE CROSSING IS READ ON: the halved block`s `0.05133056` against the profile curvature`s `0.04952290` is `1.0365`, where item ②`s unhalved `0.01802462` is `0.3640` of it.  On the reference side `cc66`s own two readings already agree -- Fisher `0.04573480` against its local profile `0.04486636`, a ratio of `1.0194`",
+  "Ⓟ⓶ as registered, and ⒜ HOLDS once the width is taken on the model the crossing is read on: LOCATION carries `+60.00` meV of the `+110.07` meV gap and WIDTH `+9.20`, a factor of `6.5` apart, so location carries more of the gap than width does",
+  "Ⓟ⓶ᵃ ⛔ AND MY ENUMERATION WAS STILL INCOMPLETE: the SECOND largest term is one I did not put in it -- the reference`s minimum is pinned at the physical boundary with its vertex below zero, which spends `1.2912` of the `2.71` before `Σ` starts and shortens its rise by `+41.25` meV.  ⒜ holds on the two terms I registered, but `37` per cent of the gap sits in a term the enumeration did not name",
+  "Ⓟ⓷ as registered, and it bites on ONE side only: the reference`s minimum node IS `Σ = 0`, its `Δχ²` rises from there with slope `+57.11` per eV, and its own local parabola puts the unconstrained vertex at `-0.045219` eV -- BELOW ZERO, outside the physical region -- so its limit is an upcrossing read FROM THE PHYSICAL BOUNDARY and not from a minimum the fit found, and it is said in those terms.  The instrument`s minimum is interior at `0.060` eV and nothing there is read from a boundary.  ⌗ *The mechanism is an OFFSET and not a nonlinearity: the reference`s profile is its own parabola to `1.5` per cent at the crossing, but it starts `1.2912` of the `2.71` up that parabola, so the remaining climb costs `33.98` meV where an interior minimum of the same curvature would have cost `65.51`.*"
+ ],
+ "reference_sigma_profile": 0.04486635848720526,
+ "revision": "r7972",
+ "rows": {
+  "instrument": {
+   "crossing_meV": 144.05273268313871,
+   "crossing_over_parabola": 1.0333301061982816,
+   "curvature": 815.4885250122776,
+   "dchi2_already_spent_at_the_minimum": 0.0018794398131077351,
+   "departure_ratio": 0.8950342891524341,
+   "gaussian_rise_meV": 84.43125134626754,
+   "gradient_at_lowest": -22.71384930701682,
+   "interior_counterfactual_meV": 81.52498284754736,
+   "min_at_eV": 0.06,
+   "parabola_crossing_meV": 139.40630570914288,
+   "parabola_dchi2_at_the_crossing": 3.027816959466742,
+   "rise_meV": 84.05273268313871,
+   "sigma_from_curvature": 0.049522900246416965,
+   "triple": [
+    0.03,
+    0.06,
+    0.1
+   ],
+   "vertex_eV": 0.05785305814900933
+  },
+  "reference": {
+   "crossing_meV": 33.980256063513636,
+   "crossing_over_parabola": 0.9883214341092456,
+   "curvature": 1262.9609934750388,
+   "dchi2_already_spent_at_the_minimum": 1.2912041094733977,
+   "departure_ratio": 1.0150819796898187,
+   "gaussian_rise_meV": 75.22704452488125,
+   "gradient_at_lowest": 57.10937619830171,
+   "interior_counterfactual_meV": 65.50955879428193,
+   "min_at_eV": 0.0,
+   "parabola_crossing_meV": 34.38178601695446,
+   "parabola_dchi2_at_the_crossing": 2.669735109304277,
+   "rise_meV": 33.980256063513636,
+   "sigma_from_curvature": 0.03979422297362203,
+   "triple": [
+    0.0,
+    0.03,
+    0.05
+   ],
+   "vertex_eV": -0.0452186381791295
+  }
+ },
+ "seconds": 0.001314401626586914,
+ "sigma": {
+  "instrument": 0.05133055608282311,
+  "reference": 0.0457347956634324
+ }
+}

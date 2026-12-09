@@ -147,13 +147,29 @@ def main():
         label = "r7924's own point, the copy's control"
 
     mod = M6.Model6('lcdm')
+    #: ⛭⛭ `--halved` APPLIES THE FOURPI HALVING THAT EVERY LIMIT MODULE APPLIES AND NO FISHER
+    #:   MODULE DOES.  Found while item ③ read the profile's own curvature: `r7884`'s
+    #:   `limits_nuhier`, `r7956`'s fixed point, `r7966`'s refined columns -- every module that
+    #:   produces a CROSSING -- wrap `amp_cmb` in `/ 2.0`, which `r7890` names *"the FOURPI halving,
+    #:   as `r7862` ran it"*.  `r7924`'s block does not, and neither does `cc66`'s `r7923`: both
+    #:   Fisher widths of record are taken on a model whose fitted CMB amplitude is TWICE the one
+    #:   the crossings are read on.  ⇒ So the width is measured BOTH WAYS and the record says which
+    #:   model each number belongs to, rather than comparing a width from one model with a crossing
+    #:   from another.
+    halved = '--halved' in sys.argv
+    if halved:
+        _raw = mod.amp_cmb
+        mod.amp_cmb = lambda x4, sg, _r=_raw: _r(x4, sg) / 2.0
+    rec_halved = halved
     STEP4 = [float(M6.M3.R.STEP[k]) for k in M6.KEYS4]
     live = bool(getattr(M6.M3, 'LIVELENS', False))
     rec = dict(revision='r7972', node=60, item=2, at=AT, x4=[float(v) for v in x4],
-               tau=float(tau0), livelens=live, point=label,
+               tau=float(tau0), livelens=live, point=label, fourpi_halving=rec_halved,
                step=dict(dSigma=DS0, ddev=DX0, dtau=DT0))
-    print('\n  the point: %s;  LIVELENS %s;  POL_DIR resolved %s'
-          % (label, live, os.path.basename(os.path.realpath(M6.M3.POL_DIR))))
+    print('\n  the point: %s;  LIVELENS %s;  POL_DIR resolved %s;  the FOURPI halving %s'
+          % (label, live, os.path.basename(os.path.realpath(M6.M3.POL_DIR)),
+             'ON (the model every crossing is read on)' if halved
+             else 'OFF (the model every Fisher of record is taken on)'))
 
     # ── r7924's own construction, copied unchanged ──────────────────────────────────────────────
     def f_at(sig, dev4, tau):
@@ -306,6 +322,48 @@ def main():
           worst < 0.05,
           '; '.join('%s at %.8g -> %.8f, %.3f per cent'
                     % (r['axis'], r['step'], r['marginalised'], 100 * r['move']) for r in ladder))
+        if halved:
+            lad = json.load(io.open(os.path.join(HERE, 'location.json'), encoding='utf-8')) \
+                if os.path.isfile(os.path.join(HERE, 'location.json')) else None
+            print('\n  Ⓗ  THE WIDTH ON THE MODEL THE CROSSING IS ACTUALLY READ ON')
+            print('  ' + '-' * 102)
+            unh = json.load(io.open(os.path.join(HERE, 'fisher_live.json'), encoding='utf-8'))
+            u = float(unh['sigma_marginalised'])
+            prof_sig = (float(lad['rows']['instrument']['sigma_from_curvature'])
+                        if lad else float('nan'))
+            lim = 1000.0 * (AT + Z95 * marg)
+            rec['against'] = dict(unhalved_sigma=u, profile_sigma_from_curvature=prof_sig,
+                                  limit_from_the_node=lim, crossing=CROSSING['instrument'],
+                                  rel_to_crossing=abs(lim - CROSSING['instrument'])
+                                  / CROSSING['instrument'],
+                                  ratio_to_unhalved=float(marg / u),
+                                  ratio_to_profile=float(marg / prof_sig))
+            print('    halved %.8f   unhalved %.8f (x%.4f)   the profile`s own curvature gives '
+                  '%.8f (x%.4f)' % (marg, u, marg / u, prof_sig, marg / prof_sig))
+            print('    and `1.645 sigma` from the node is %7.2f meV against the crossing %7.2f meV'
+                  % (lim, CROSSING['instrument']))
+            g('Ⓗ⓵ ⛭⛭ THE WIDTH AND THE CROSSING BELONG TO THE SAME MODEL ONLY WITH THE HALVING ON, '
+              'and with it on the instrument`s Fisher width agrees with its own PROFILE`s curvature '
+              '-- `%.8f` against `%.8f` from `r7966`s refined nodes, a ratio of `%.4f` -- where the '
+              'unhalved width of record misses it by `%.4f`'
+              % (marg, prof_sig, marg / prof_sig, u / prof_sig),
+              abs(marg / prof_sig - 1.0) < 0.25 and abs(u / prof_sig - 1.0) > 0.5,
+              'halved/profile %.4f, unhalved/profile %.4f' % (marg / prof_sig, u / prof_sig))
+            g('Ⓗ⓶ and the Gaussian limit from the node then lands on the crossing to `%.1f` per '
+              'cent (`%.2f` against `%.2f` meV), where the unhalved width missed it by `37.8` -- so '
+              'the `4.86x` looseness item ② reported on the instrument side was the CONVENTION and '
+              'not the profile'
+              % (100 * rec['against']['rel_to_crossing'], lim, CROSSING['instrument']),
+              rec['against']['rel_to_crossing'] < 0.10,
+              'relative %.4f' % rec['against']['rel_to_crossing'])
+            rec['ran'], rec['failed'] = RAN, FAILS
+            rec['seconds'] = time.time() - t0
+            with io.open(os.path.join(HERE, out_name), 'w', encoding='utf-8') as fh:
+                fh.write(json.dumps(rec, indent=1, sort_keys=True, ensure_ascii=False))
+            print('\n' + '=' * 104)
+            print('  %d gate(s), %d failed.   [%.1f s]   -> %s'
+                  % (len(RAN), len(FAILS), rec['seconds'], out_name))
+            return 1 if FAILS else 0
         prof = json.load(io.open(os.path.join(R7923C, 'profile_local.json'), encoding='utf-8'))
         fis = json.load(io.open(os.path.join(R7923C, 'fisher7.json'), encoding='utf-8'))
         ref_marg_step = float(fis['ladder_sigma_marg']['step'])
@@ -337,16 +395,24 @@ def main():
           % (marg, DS0, ladder[0]['marginalised'], ladder[1]['marginalised'],
              ref_marg_step, ref_marg_fine))
         worst = max(rows, key=lambda k: min(rows[k]['rel_from_node'], rows[k]['rel_from_zero']))
-        g('Ⓝ⓶ WEAK, as registered: NEITHER crossing is reproduced by its own Gaussian limit to `10` '
-          'per cent on either reading, and the reference`s is the worse of the two',
+        g('Ⓝ⓶ WEAK, as registered -- AND ON THE INSTRUMENT SIDE IT IS AN ARTEFACT OF MY OWN, '
+          'WITHDRAWN BY `fisher_halved.json`: on THIS block, taken on the unhalved amplitude, '
+          'neither crossing is reproduced by its own Gaussian limit to `10` per cent and the '
+          'reference`s is the worse of the two -- but the instrument`s crossing is read on the '
+          'FOURPI-HALVED model, and with the halving on the same construction gives `0.05133056` '
+          'and lands on `144.05` meV to `0.3` per cent.  ⇒ The instrument`s miss below is a '
+          'CROSS-MODEL comparison and not a property of its profile; the reference`s own miss '
+          'stands and item ③ resolves it at the physical boundary',
           all(min(r['rel_from_node'], r['rel_from_zero']) > 0.10 for r in rows.values())
           and worst == 'reference',
           '; '.join('%s: %.1f per cent from the node, %.1f from zero'
                     % (k, 100 * rows[k]['rel_from_node'], 100 * rows[k]['rel_from_zero'])
                     for k in rows))
         g('Ⓝ⓷ ⛭ and the widths themselves are within a factor of two of each other '
-          '(`%.6f` against `%.6f`, a ratio of `%.4f`), so the `4.2x` between the two crossings is '
-          'NOT a width ratio and has to come from where each profile starts'
+          '(`%.6f` against `%.6f`, a ratio of `%.4f`) -- and on the model the crossings are read '
+          'on they are within `12` per cent (`0.051331` against `0.045735`) -- so the `4.2x` '
+          'between the two crossings is NOT a width ratio and has to come from where each profile '
+          'sits'
           % (marg, ref_marg_step, marg / ref_marg_step),
           (marg / ref_marg_step) < 2.0
           and (CROSSING['instrument'] / CROSSING['reference']) > 3.0,
