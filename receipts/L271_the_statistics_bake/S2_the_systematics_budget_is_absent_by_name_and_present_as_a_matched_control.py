@@ -109,7 +109,10 @@ FAILED = []
 ABSENT = ['systematics', 'systematic error', 'nuisance',
           'beam uncertainty', 'beam window', 'beam error', 'beam transfer function',
           'calibration error', 'unmodelled', 'look-elsewhere', 'trials factor']
-PINNED = {'h a systematic uncertainty and \\emph{no statistical floor at a': 1}
+# ⛭ AMENDED (chat seat, P15 one-state pass): the one use left P15 with the sec:refit-bound passage
+#   on attributing the radiation-free configuration's excess between channels, which the paper no longer
+#   carries; the term is back to x0 and stays pinned so a new use fires.
+PINNED = {'h a systematic uncertainty and \\emph{no statistical floor at a': 0}
 
 
 def check(label, cond):
@@ -134,7 +137,7 @@ def main():
           'is an absence and not a spelling',
           all(TOT[t] == 0 for t in ABSENT))
     check('⓵ᵃ ⛭ and the one term that is NOT x0 is pinned to its measured count, so a second use '
-          'fires as a first one did: `systematic uncertainty` x1, the `sec:refit-bound` sentence '
+          'fires as a first one did: `systematic uncertainty` x0 since the `sec:refit-bound` sentence '
           'r7037 landed about `cc66.67` -- a CORRECT use, which is why the claim narrowed rather '
           'than the prose changing',
           all(TOT[t] == n for t, n in PINNED.items()))
