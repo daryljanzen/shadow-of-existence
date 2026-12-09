@@ -183,14 +183,14 @@ check("every withdrawn figure is absent from the paper", all(n == 0 for n in _hi
 # ======================================================= Ⓕ⑥ THE lD CHAIN
 head("Ⓕ⑥ THE l_D CHAIN IS ARITHMETIC AND IS NAMED WITH ITS CONFIGURATION AT EVERY SITE")
 _LD = re.search(r'\$\\ell_D=([0-9.]+)\$ at \$\\alpha=([0-9.]+)\$ is the exponent-one form at '
-                r'\$\\ell_D=([0-9.]+)\$, and \$([0-9.]+)\$ after the', FLAT)
+                r'\$\\ell_D=([0-9.]+)\$, and \$([0-9.]+)\$ on the rate', FLAT)
 print(f"      the chain sentence found: {_LD is not None}")
 _chain_ok = False
 if _LD:
     _hdr, _a, _one, _inf = (float(_LD.group(i)) for i in (1, 2, 3, 4))
     _derived = _hdr / _a ** 0.5
     print(f"      {_hdr} / sqrt({_a}) = {_derived:.4f}   printed exponent-one {_one}")
-    print(f"      and {_inf} after the one-rate move")
+    print(f"      and {_inf} on the rate the universe has")
     _chain_ok = abs(_derived - _one) < 5.0e-3 and _inf < _one
 check("the exponent-one scale is the header scale divided by sqrt(alpha), and the in-force one is "
       "lower still -- OR the chain sentence has moved", _chain_ok or _LD is None)

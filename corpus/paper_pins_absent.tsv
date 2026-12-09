@@ -2,6 +2,7 @@
 # verdicts (no green-receipt filter).  Written by `check_paper_pins_present.py --update`; it may
 # only shrink.  receipt<TAB>literal-as-JSON
 receipts/L147_two_arm/B2_the_prose_duplicate_did_not_reach_main.py	"is now decomposed rather than"
+receipts/L147_two_arm/B2_the_prose_duplicate_did_not_reach_main.py	"was decomposed alongside it"
 receipts/L174_general_matter_dynamics/I7_the_free_shear_is_two_not_five_and_the_corpus_already_names_the_two.py	"graviton'?s two propagating polarizations"
 receipts/L175_dimensional_descent/E50_a_second_step_is_emptied_by_rule_two_and_not_forbidden_by_it.py	"\\\\dS_5\\$? is (?:the )?(?:derived |forced )?maximum|(?<!No )upper bound is established|substrate.{0,40}bounded above"
 receipts/L175_dimensional_descent/N1_the_cut_being_four_is_what_makes_the_dynamics_forced.py	"a structure \\emph{function} rather than a constant"

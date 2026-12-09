@@ -81,7 +81,7 @@ site read individually, and four whole receipts re-run under a patched solver.
 
 | # | what the field found | where it landed |
 |---|---|---|
-| **`Q2`** | ***"validated" was carrying a margin it did not state*** — $0.28\%$ against an $8.2\%$ signature, adequate by thirty times | `P15`, `\ldg{numerical_analysis}` |
+| **`Q2`** | ***"validated" was carrying a margin it did not state*** — $0.28\%$ against the adjudicated signature of under one per cent, a third of it | `P15`, `\ldg{numerical_analysis}` |
 | **`Q1`** | ***CONFIRMATION, not a bite***: 24 of 24 ODE receipts state their tolerances, and on a re-run at 100× tighter every sampled conclusion survives unchanged | the receipt itself; no paper claims it |
 
 ### ⌗ WHAT BOUNCED — two, with their blind spots
@@ -232,7 +232,7 @@ with the field's actual content in `R1`.*** *Scored at the close either way.*
 |---|---|
 | **row** | **R1** and **R2** of the locator |
 | **verdict** | ⛭⛭ **CONFIRMED on enforcement — and `R1`'s "a measurable fraction are insensitive" is REFUTED, which the row said in advance was the outcome to want** |
-| **landed** | `P15` `sec:diffusion-scale`, extending `Q2`'s own sentence — `\ldg{numerical_analysis}` |
+| **landed** | in this ledger and its receipt; `P15` carries `Q2`'s margin sentence (the `\ldg{numerical_analysis}` marker sits there), and a receipts-wide tolerance census is not physics-paper content |
 | **the receipt** | `receipts/L_numerics/Q50_the_tolerance_comparisons_gate_the_verdict_and_a_third_of_them_are_not_tolerances.py` |
 | **the instrument** | `scripts/tolerance_audit.py` — three AST rewrites, five controls of its own |
 
@@ -288,8 +288,7 @@ a mutated run is worth nothing without the un-mutated one beside it.***
 
 | verdict | papers | count |
 |---|---|---|
-| ⛭ **LANDING** | `P15` — `Q50`'s clause in `sec:diffusion-scale`, extending `Q2`'s own sentence | **1** |
-| ⛭ **WORKED, EARLIER** | `P15` — `Q2`, from the v1 pass, in the same sentence | **—** |
+| ⛭ **LANDING** | `P15` — `Q2`'s margin sentence in `sec:coherence`, carrying `\ldg{numerical_analysis}` | **1** |
 | ⛭ **CONFIRMED, NOTHING OWED** | `P16` *(truncation not swept, and it is honest about it)* · `P03` *(the exactness class, and it became the harness's control)* | **2** |
 | ⟐ **OPEN, WITH ITS CHECK NAMED** | `P05` — *the monodromy continuation is unswept in step size and radius* | **1** |
 | ⛭ **CHECKED-NEGATIVE on the prose, each measured on the receipts side** | the other thirteen | **13** |

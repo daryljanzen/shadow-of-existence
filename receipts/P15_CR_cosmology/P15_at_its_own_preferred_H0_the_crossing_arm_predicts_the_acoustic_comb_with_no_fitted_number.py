@@ -198,6 +198,10 @@ for nm, s in (('control (LCDM)', CTL), ('the arm as coded, H0 = 73.0', CODED),
 g_sky = np.diff(SKY)
 print(f"  {'THE SKY':>34} {SKY_P12:>8.3f} {'':>8} {SKY_P13:>8.3f} {'':>8} "
       f"{g_sky[1] / g_sky[0]:>8.4f} {g_sky[2] / g_sky[1]:>8.4f}")
+# P15 prints this arm's P1/P2 as 2.264: pinned to half its last printed digit
+P12_PINNED = abs(NEW['p12'] - 2.264) < 5e-4
+if not P12_PINNED:
+    fail.append(f"P1/P2 = {NEW['p12']:.4f}, against the 2.264 P15 prints")
 for lab, got, want, tol in (('P1/P2', NEW['p12'], SKY_P12, 0.05),
                             ('P1/P3', NEW['p13'], SKY_P13, 0.05),
                             ('g2/g1', NEW['g21'], g_sky[1] / g_sky[0], 0.03),
