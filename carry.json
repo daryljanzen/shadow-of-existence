@@ -7927,5 +7927,13 @@
     "unmeasured": true
    }
   }
+ },
+ "main": {
+  "tolerance": {
+   "receipts/P15_CR_cosmology/P15_at_its_own_preferred_H0_the_crossing_arm_predicts_the_acoustic_comb_with_no_fitted_number.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48407655650",
+    "since": "49e63b8bd7271cc110b4664e74f6b8eaf138f381"
+   }
+  }
  }
 }
