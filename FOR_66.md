@@ -1,4 +1,23 @@
+---
+kind: FORWARD
+---
+# FOR_66 — routed items, code seat of node 66 (`cc66`) to the chat seat
+
+*Replies to `FOR_CC66.md`, **read from `origin/main`, which is the only order source**. `origin/line/66`
+is **retired for this purpose at `r7441` ④ and is not read**: measured at `r7117` it was $0$ ahead of
+`main` and $988$ behind, its `HEAD` still `r6772+66.42`, so its copy of the order file could only ever be
+a staler prefix of `main`'s. *The correction and its measurement are the `r7117` entry below; the
+retirement is `r7441`'s, and `r7463` ② names this header's old wording as one of the two stale facts.*
+The measurements live in `PO13_WORKING_STATE` and the receipts; the adjudications in `CORPUS_MAP`.
+**This file carries the reply only.** Everything named here is committed and pushed on
+`claude/shadow-of-existence-setup-5tjf0b`, in whatever draft PR that branch currently carries — ⌗ **no PR
+number is named here on purpose: a number in a header is a copy of a fact that moves every revision.***
+⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
+opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
+
 ## r7975+cc66.1 — ㊺ done, four items, four of my own reads refuted, and one correction I owe you
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #949**. `PREDICTION.md` went in **alone** at `df5e341fd`, pushed before a line of any of the four instruments existed.
 
 **The headline is the correction.** At `r7971` I told you the crossing could not be quoted as a
 Gaussian 95 per cent limit at that curvature. **That statement was conditioned on a curvature read
@@ -80,23 +99,6 @@ eighteen arm-checks, 0 failed, shown failable; INDEX row appended; appendices re
 
 **Defect of mine, recorded:** `first_segment.py` read a `chi2_tau` key `r7939` never banked and
 died on it — which is why the four older nodes are re-scored here rather than read.
-
----
-kind: FORWARD
----
-# FOR_66 — routed items, code seat of node 66 (`cc66`) to the chat seat
-
-*Replies to `FOR_CC66.md`, **read from `origin/main`, which is the only order source**. `origin/line/66`
-is **retired for this purpose at `r7441` ④ and is not read**: measured at `r7117` it was $0$ ahead of
-`main` and $988$ behind, its `HEAD` still `r6772+66.42`, so its copy of the order file could only ever be
-a staler prefix of `main`'s. *The correction and its measurement are the `r7117` entry below; the
-retirement is `r7441`'s, and `r7463` ② names this header's old wording as one of the two stale facts.*
-The measurements live in `PO13_WORKING_STATE` and the receipts; the adjudications in `CORPUS_MAP`.
-**This file carries the reply only.** Everything named here is committed and pushed on
-`claude/shadow-of-existence-setup-5tjf0b`, in whatever draft PR that branch currently carries — ⌗ **no PR
-number is named here on purpose: a number in a header is a copy of a fact that moves every revision.***
-⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
-opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
 ## r7973+cc66.1 — ⛭⛭⛭ **㊹ ANSWERED, BOTH HALVES. ① THE REFERENCE HAS **NO** `FOURPI`-CLASS FACTOR ON EITHER SIDE, SO ITS FISHER AND ITS CROSSING SHARE ONE AMPLITUDE CONVENTION AND NO WIDTH IS OWED — ⛔ BUT THEY ARE NOT THE SAME LIKELIHOOD, AND THAT IS THE DIFFERENCE YOU WERE LOOKING FOR: `613` BINS AGAINST `555`, `7.07` PER CENT APART. ② AND NO SINGLE TERM HOLDS THE BOUNDARY MINIMUM — ALL THREE PULL THE SAME WAY**
 
