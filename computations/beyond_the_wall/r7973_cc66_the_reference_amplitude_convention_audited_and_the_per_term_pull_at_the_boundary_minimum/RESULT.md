@@ -69,7 +69,7 @@ shares, the fractional responses, the slopes, and the parameter shifts from Σ =
 ## Records
 
 - `amplitude_audit.py` / `.json` — ①'s static half, two reads.
-- `convention_check.py` / `.json` — ①'s dynamic half, three reads, one refuted.
+- `scorer_pair_check.py` / `.json` — ①'s dynamic half, three reads, one refuted.
 - `term_pull.py` / `.json` — ②, five reads, no solve.
 - receipt: `receipts/P15_CR_cosmology/P15_the_reference_shares_one_amplitude_convention_but_not_one_likelihood_and_no_single_term_holds_its_boundary_minimum.py`
   — twelve arms, nothing failing, both pins failable at one part in `10000`.

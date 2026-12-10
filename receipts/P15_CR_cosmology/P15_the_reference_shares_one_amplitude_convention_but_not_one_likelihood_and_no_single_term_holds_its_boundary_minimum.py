@@ -43,7 +43,7 @@ def arm(label, ok):
 
 def main():
     AU = json.load(io.open(os.path.join(DIR, 'amplitude_audit.json'), encoding='utf-8'))
-    CV = json.load(io.open(os.path.join(DIR, 'convention_check.json'), encoding='utf-8'))
+    CV = json.load(io.open(os.path.join(DIR, 'scorer_pair_check.json'), encoding='utf-8'))
     TP = json.load(io.open(os.path.join(DIR, 'term_pull.json'), encoding='utf-8'))
 
     # ---- item 44(1): the audit, and what makes it an audit rather than a grep ------------------

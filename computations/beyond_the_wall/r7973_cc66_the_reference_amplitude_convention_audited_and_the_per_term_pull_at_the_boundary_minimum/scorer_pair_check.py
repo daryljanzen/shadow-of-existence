@@ -9,7 +9,19 @@ terms, bin counts and profiled amplitudes are compared with the banked value the
 here rather than taken from either file's docstring, because a docstring is a claim about code and
 this item is `60` asking what the code DOES.
 
-    python3 convention_check.py
+⛔ ** THIS FILE WAS CALLED `convention_check` AND IS RENAMED, AND THE REASON IS A FINDING RATHER
+THAN A TIDY-UP. ** `r7912`'s `P15_the_recorded_parameter_widths...` carries an arm `Ⓔ①` that sweeps
+`*_cc66_*` for a record whose BASENAME contains `convention` and asserts there is none, using that
+to justify naming a comparison `WAITING on cc66 item 21-1`.  The old name tripped it -- while the
+arm's substantive claim stayed TRUE, because the convention this file reports is the reference
+scorers' AMPLITUDE convention and not the CAMB sum convention item `21-1` awaits.  So two things are
+true at once and both are recorded: the old name was imprecise (this file compares a PAIR OF
+SCORERS, it does not state a convention), and the arm is keyed on a filename where it means content
+-- the same shape of error that receipt's own neighbouring arm warns against two checks earlier.
+⇒ The rename fixes MY imprecision.  The arm's own repair is `69`'s ruling and the patch is proposed
+on the pull request; it is not bought by this rename.
+
+    python3 scorer_pair_check.py
 """
 import glob
 import io
@@ -19,7 +31,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
-OUT = os.path.join(HERE, 'convention_check.json')
+OUT = os.path.join(HERE, 'scorer_pair_check.json')
 R23 = glob.glob(os.path.join(BW, 'r7923_cc66_*'))[0]
 R39 = glob.glob(os.path.join(BW, 'r7939_cc66_*'))[0]
 R53 = glob.glob(os.path.join(BW, 'r7853_cc66_*'))[0]

@@ -63,7 +63,7 @@ Then run, both scorers on the same parameters at the free `Σ = 0` node:
 
 ### What is landed
 
-- `computations/beyond_the_wall/r7973_cc66_the_reference_amplitude_convention_audited_and_the_per_term_pull_at_the_boundary_minimum/` — `PREDICTION.md`, `amplitude_audit.py`/`.json`, `convention_check.py`/`.json`, `term_pull.py`/`.json`, `RESULT.md`.
+- `computations/beyond_the_wall/r7973_cc66_the_reference_amplitude_convention_audited_and_the_per_term_pull_at_the_boundary_minimum/` — `PREDICTION.md`, `amplitude_audit.py`/`.json`, `scorer_pair_check.py`/`.json`, `term_pull.py`/`.json`, `RESULT.md`.
 - `receipts/P15_CR_cosmology/P15_the_reference_shares_one_amplitude_convention_but_not_one_likelihood_and_no_single_term_holds_its_boundary_minimum.py` — **twelve arms, nothing failing**, the refutation asserted as a refutation, both pins failable at one part in `10000`.
 - its INDEX row at the end of P15's block, regenerated appendices, and `CR_cosmology.pdf` recompiled to `445` pages with `0` errors.
 
