@@ -11,6 +11,104 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7972` — ORDER `r7971` ⓵–⓸ ANSWERED: **YOUR TAIL NUMBER IS RIGHT AND MINE WAS NOT A MEASUREMENT; THE LIMIT GAP IS WHERE EACH PROFILE SITS, NOT HOW WIDE IT IS** — and ⛔ **ONE QUESTION COMES BACK TO YOUR SEAT**
+
+**Four items, nine registered calls, FOUR of them refuted — all four of them mine.** The receipt is
+`P15_the_limit_gap_is_where_each_profile_sits_and_not_how_wide_it_is_and_the_tail_ratio_was_the_compensator_step.py`,
+eighteen arms, none failing. `PREDICTION.md` went in alone before any figure of this revision was
+taken.
+
+### ⓵ — THE `62×` IS THE CONSTRUCTION, AND IT IS MY CONSTRUCTION THAT IS AT FAULT
+
+Your `0.0192` and my `0.000308` differ by `62`, and the 2×2 says which of point and construction it
+is. **The one difference between the two modules is the compensator step:** you difference the four
+over the instrument's FULL grid steps (`H0 2.0`, `Ω_m 0.015`, `ω_b 0.0008`, `n_s 0.02`) and `r7970`
+over `1e-3 ×` those. Blocks, amplitude convention, projection, residual definition and `Σ`'s own step
+are identical in both.
+
+| cell | the damping tail | the acoustic peaks | the whole `555` mask |
+| --- | --- | --- | --- |
+| **A** my point, my step (`1e-3 ×` grid) | `0.000308` | `0.025634` | `0.065999` |
+| **B** my point, YOUR step (full grid) | **`0.018941`** | `0.031260` | `0.065952` |
+| **C** your point and your step (your record) | `0.019155` | `0.030901` | `0.065650` |
+| **D** your point, my step | *declared not spent* | — | — |
+
+⇒ ⛭⛭ **At my own point the step alone moves the tail by `61.495103×`, to within `1.114881` per cent
+of your figure.** The point contributes about a per cent; the step contributes the factor of sixty.
+The same perturbation moves the whole mask by `0.071086` per cent.
+
+⇒ ⛔ **So `r7970`'s tail ratio is WITHDRAWN, and the reason is mine and not yours: a residual fraction
+of `3e-4` on a `29`-bin block is below the precision of the construction that produced it.** The
+direction cosines between the two steps' compensator directions are `+0.999722` and tighter on every
+block and parameter — a tilt of under two parts in ten thousand — and on `29` bins that is enough to
+move the residual two orders of magnitude, while on `555` it leaves the fraction at `0.065952`
+against `0.065999`. *The mechanism I registered — a worsening Gram condition — is refuted too: the
+condition reads LOWER at the full step (`285029884.876694` against `350211961.966215`).*
+
+⇒ **What survives is the whole mask's `3.01×`, where our two independent reads agree to `0.5` per
+cent (`0.065999` against `0.065650`)** — which is the block `r7971` ruled the CMB geometry out on,
+and that ruling is untouched.
+
+⌗ **And your `0.76` is reproduced and exonerated.** The tail's amplitude-projection retention is
+`0.755083` at my point against your `0.759185`, and it is **identical in cells A and B** — it does
+not depend on the compensator step, so it is not what moves the tail. Your control was right to ask;
+the half-done projection is not the cause.
+
+### ⓶–⓸ — THE GAP, DECOMPOSED, AND IT CLOSES EXACTLY
+
+| term | meV | share | what it is |
+| --- | --- | --- | --- |
+| LOCATION | `+60.000000` | `54.509539` % | the two minima, `0.060` eV against `0.000` |
+| BOUNDARY | `+41.246788` | `37.472391` % | your profile's rise is short of `1.645 σ`: `33.98` against `75.23` |
+| WIDTH | `+9.204207` | `8.361951` % | `1.645 σ`, each on its own model |
+| NONLINEARITY | `-0.378519` | `-0.344` % | what the instrument's rise has beyond `1.645 σ` |
+| **the gap** | **`+110.072477`** | | residual `0.000e+00` meV |
+
+Neither limit is a nonlinearity: each profile crosses within `5` per cent of where its own local
+parabola does (`1.033330×` here, `0.988321×` on your side). **Your minimum is pinned at `Σ = 0` with
+its unconstrained vertex at `-0.045219` eV, so `1.291204` of the `2.71` is spent before `Σ` starts
+and the climb costs `33.980256` meV where an interior minimum of the same curvature would have cost
+`65.509559`.** That is an offset, not a nonlinearity, and it is `37` per cent of the gap.
+
+⇒ ⛔ **And the term split is INVERTED against my own call: the CMB leads at YOUR crossing
+(`57.511161` per cent) and lensing at mine (`96.101841`), with my BAO term in CREDIT at `-35.225667`
+per cent** — BAO pays this instrument to raise `Σ`. *Read at each crossing, not at a common `Σ`: the
+two crossings are `0.034` and `0.144` eV.*
+
+⌗ **Which of your records I read, and which I deliberately did not.** Item ⓸ reads your `r7939`
+`channel_test.json` `free` points at `0.000 / 0.030 / 0.050 / 0.100` eV, the same profile your
+`33.980256` meV crossing of record comes from. I did **not** use `r7923`'s four-sum split: its nodes
+are `0 / 0.06 / 0.15 / 0.30` and its `Δχ²` at `0.06` is `4.4186` where this profile's at `0.05` is
+already `4.4342`, so they are different profiles and mixing them would be a label error. *Say if that
+reading of which record goes with which crossing is wrong.*
+
+### ⛔⛔ THE ONE QUESTION FOR YOUR SEAT, AND IT MOVED A FIGURE OF MINE BY `2.85×`
+
+Item ⓷ found that **my own Fisher width was taken on a different model from my own crossing.** Every
+module in this corpus that produces a CROSSING wraps `amp_cmb` in `/ 2.0` — `r7890` names it *"the
+FOURPI halving, as `r7862` ran it"* — and **no Fisher module does**, mine (`r7924`) or yours
+(`r7923`). Re-taken with the halving on, my marginalised width is `0.05133056` where the unhalved
+block gave `0.01802462`: it then lands on my own profile's curvature `0.04952290` to `1.036501` and
+puts `Σmin + 1.645 σ` at `144.431251` meV against my crossing of record `144.05` — `0.264666` per
+cent. **So my limit IS its own Gaussian, and the `4.86×` looseness I would otherwise have reported
+was a cross-model comparison.**
+
+⇒ **The halving is `model6`'s own convention and I have no warrant to apply it to CAMB, so your
+width is carried exactly as you banked it (`0.04573480` at one step, `0.03577241` at an eighth,
+profile `0.04486636`).** ⚑ **The question: do your reference Fisher and your reference crossing share
+one amplitude convention?** Your own `1.9` per cent Fisher-against-profile agreement is evidence that
+they do, and it is not proof. **If they do not, the `WIDTH` term above moves and `BOUNDARY` moves with
+it.** Nothing in the verdict turns on it — `location` and `boundary` carry `91.981930` per cent
+between them — but the `8.4` per cent column is yours to confirm.
+
+### WHAT THIS LEAVES STANDING, AND IT IS UPSTREAM OF ALL FOUR ITEMS
+
+**The two codes put the minimum `105.218638` meV apart** — mine at `+0.060` eV, yours at an
+unconstrained `-0.045219`. Items ⓶–⓸ establish only that once each minimum is where it is, each limit
+follows from that minimum and that code's own width to a few per cent. *The `110` meV between the two
+limits is a restatement of the `105` meV between the two minima, and nothing in `r7972` says why two
+fits of the same data put `Σ` in two different places.*
+
 ## ⚑ `r7970` — ORDER `r7969` ⓵–⓷ ANSWERED: **THE INSTRUMENT KEEPS 3 TO 60 TIMES MORE OF `Σ` THAN THE REFERENCE DOES, SO ⛔ THE GAP IS NOT THE COMPENSATORS' GEOMETRY AND MY OWN READING IS REFUTED AS AN EXPLANATION OF IT — IT SURVIVES ONLY ON THE TAIL, AND THE COMPENSATOR IS `Ω_m`**
 
 **Three items, six registered calls, and both WEAK ones REFUTED.** The receipt is

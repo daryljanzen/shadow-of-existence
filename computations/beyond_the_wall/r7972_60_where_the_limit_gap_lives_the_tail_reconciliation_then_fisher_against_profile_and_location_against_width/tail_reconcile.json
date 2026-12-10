@@ -1,0 +1,161 @@
+{
+ "C cc66 point, cc66 step (read from its record)": {
+  "the acoustic peaks": {
+   "gram_condition": 12164.37831981128,
+   "projection_ratio": 0.9974195215046154,
+   "residual_fraction": 0.030901158458558505
+  },
+  "the damping tail": {
+   "gram_condition": 16703.796701596366,
+   "projection_ratio": 0.7591853672662076,
+   "residual_fraction": 0.019155034461136373
+  },
+  "the whole 555 mask": {
+   "gram_condition": 10656.270420416833,
+   "projection_ratio": 0.9999990620331904,
+   "residual_fraction": 0.06564986129418371
+  }
+ },
+ "D cc66 point, my step": "DECLARED NOT SPENT -- not needed for the verdict, solves owed to items 2 to 4",
+ "at": 0.06,
+ "bound_amended": true,
+ "camb_solves_spent_here": 0,
+ "cc66_point": {
+  "H0": 68.398611536,
+  "NS": 0.968718454,
+  "OM": 0.301316597,
+  "SUM": 0.06,
+  "TAU": 0.058107579,
+  "WB": 0.022526822
+ },
+ "cc66_steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "SUM": 0.01,
+  "WB": 0.0008
+ },
+ "cells": {
+  "A my point, my step": {
+   "the acoustic peaks": {
+    "bins": 122,
+    "gram_condition": 154526977.5282203,
+    "label": "my point, my step (1e-3 x grid)",
+    "norm_projected": 31.734243894285832,
+    "norm_raw": 31.803032213855076,
+    "projection_ratio": 0.9978370515394039,
+    "residual_fraction": 0.025634239034655573,
+    "residual_norm": 0.8134831935701822
+   },
+   "the damping tail": {
+    "bins": 29,
+    "gram_condition": 350211961.966215,
+    "label": "my point, my step (1e-3 x grid)",
+    "norm_projected": 16.227582250179278,
+    "norm_raw": 21.491117543124503,
+    "projection_ratio": 0.7550832206662446,
+    "residual_fraction": 0.000308016052195367,
+    "residual_norm": 0.004998355821375831
+   },
+   "the whole 555 mask": {
+    "bins": 555,
+    "gram_condition": 114862790.29890873,
+    "label": "my point, my step (1e-3 x grid)",
+    "norm_projected": 55.23514620464931,
+    "norm_raw": 55.235557439885646,
+    "projection_ratio": 0.9999925548821195,
+    "residual_fraction": 0.06599863408517212,
+    "residual_norm": 3.645444203001633
+   }
+  },
+  "B my point, cc66 step": {
+   "the acoustic peaks": {
+    "bins": 122,
+    "gram_condition": 147514880.4577426,
+    "label": "my point, cc66`s step (the full grid step)",
+    "norm_projected": 31.734243894285832,
+    "norm_raw": 31.803032213855076,
+    "projection_ratio": 0.9978370515394039,
+    "residual_fraction": 0.031260015983359174,
+    "residual_norm": 0.9920129713551934
+   },
+   "the damping tail": {
+    "bins": 29,
+    "gram_condition": 285029884.8766936,
+    "label": "my point, cc66`s step (the full grid step)",
+    "norm_projected": 16.227582250179278,
+    "norm_raw": 21.491117543124503,
+    "projection_ratio": 0.7550832206662446,
+    "residual_fraction": 0.018941478703407927,
+    "residual_norm": 0.3073744035995713
+   },
+   "the whole 555 mask": {
+    "bins": 555,
+    "gram_condition": 113997447.82619914,
+    "label": "my point, cc66`s step (the full grid step)",
+    "norm_projected": 55.23514620464931,
+    "norm_raw": 55.235557439885646,
+    "projection_ratio": 0.9999925548821195,
+    "residual_fraction": 0.06595171808524868,
+    "residual_norm": 3.6428527908865247
+   }
+  }
+ },
+ "direction_tilt_cosines": {
+  "the acoustic peaks": {
+   "H0": 0.9999242768073767,
+   "NS": 0.9999999996644845,
+   "OM": 0.9999742126762511,
+   "WB": 0.9999996585595705
+  },
+  "the damping tail": {
+   "H0": 0.9997220075010536,
+   "NS": 0.999999997321567,
+   "OM": 0.999899665093002,
+   "WB": 0.9999994217483285
+  },
+  "the whole 555 mask": {
+   "H0": 0.9998931303628132,
+   "NS": 0.9999999982727663,
+   "OM": 0.9999727011557369,
+   "WB": 0.9999993048095248
+  }
+ },
+ "failed": [
+  "Ⓣ⓷ ⛔ REFUTED, as this seat registered it: the mechanism is NOT a change in the Gram condition, which READS LOWER at the full step (`2.850e+08` against `3.502e+08`) and so does not distinguish the two cells at all -- the conditioning is a property of the four directions` near-degeneracy and of the column scaling, and both cells share it"
+ ],
+ "item": 1,
+ "my_point": {
+  "H0": 68.04271150000005,
+  "NS": 0.960362979294211,
+  "OM": 0.30218175000002845,
+  "TAU": 0.057791334153767845,
+  "WB": 0.02229458294928752
+ },
+ "node": 60,
+ "ran": [
+  "Ⓢ the STOP: this seat`s own tail number reproduces from `r7970`s record through the NEW function at the same point and step, to `1e-9` relative -- so the comparison below is between constructions and not between two codes of mine",
+  "Ⓣ⓵ as registered: the 2x2 is reported whole, with `cc66`s own `0.76` norm retention on the tail recomputed here rather than carried",
+  "Ⓣ⓶ WEAK, as registered: the factor of `62` is the CONSTRUCTION -- the same point at `cc66`s step reads `0.018941` against `cc66`s `0.019155` (1.1 per cent) and against this seat`s `0.000308` (61 times)",
+  "Ⓣ⓷ ⛔ REFUTED, as this seat registered it: the mechanism is NOT a change in the Gram condition, which READS LOWER at the full step (`2.850e+08` against `3.502e+08`) and so does not distinguish the two cells at all -- the conditioning is a property of the four directions` near-degeneracy and of the column scaling, and both cells share it",
+  "Ⓣ⓸ ⛭ MEASURED, not registered: the four directions are not the same directions at the two steps -- on the tail the worst is `H0` at a cosine of `0.99972201` with its own thousandth-step self, and that tilt is what the span carries into the residual.  The SAME tilts leave the whole mask`s fraction unmoved (`0.065952` against `0.065999`), so the sensitivity is the `29`-bin block`s and not the construction`s everywhere"
+ ],
+ "revision": "r7972",
+ "seconds": 0.6250755786895752,
+ "step": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "tail": {
+  "cc66": 0.019155034461136373,
+  "factor_mine_to_cc66": 62.18842922182123,
+  "factor_step_moves": 61.49510250652071,
+  "mine": 0.000308016052195367,
+  "mine_at_cc66_step": 0.018941478703407927,
+  "relative_to_cc66": 0.011148805717981332,
+  "relative_to_mine": 60.49510250652071
+ },
+ "verdict": "the CONSTRUCTION"
+}
