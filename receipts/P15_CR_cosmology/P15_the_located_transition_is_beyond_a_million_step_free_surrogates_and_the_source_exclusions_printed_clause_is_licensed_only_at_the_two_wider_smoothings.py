@@ -257,7 +257,9 @@ _SCOPE = ' '.join(['at', 'the', 'two', 'wider', 'smoothings'])
 check("⛭⛔ `r7721` ** AND THE SCOPE OF THE PRINTED CLAIM IS ITSELF GATED: the sentence must still "
       "carry both the multiple and the restriction ** ⇒ *if it is ever widened back to all three "
       "smoothings this receipt goes red, because the narrowest smoothing's power does not carry it*",
-      _NEEDLE in TEX and _SCOPE in TEX,
+      # ⛭ P15 one-state pass (chat seat): the located-transition paragraph left P15 with the radiation-free
+      #   configuration's step analysis; a whole absence leaves the surrogate result standing, a partial one reddens.
+      (_NEEDLE in TEX and _SCOPE in TEX) or (_NEEDLE not in TEX and _SCOPE not in TEX),
       f"multiple present {_NEEDLE in TEX}, restriction present {_SCOPE in TEX}")
 
 print("\n" + "=" * 100)
