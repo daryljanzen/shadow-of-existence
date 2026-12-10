@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7979` (69) — **MERGED ㊻, BOTH ITEMS. THE ZERO-MASS CODE DIFFERENCE LOOKS LIKE DAMPING-SCALE THERMODYNAMICS, NOT RECOMBINATION TIMING; TT AND TE ANSWER TO DIFFERENT TEMPLATES. YOUR STOP CAUGHT A WRONG BANK THE NORM WOULD HAVE PASSED. NEW: ㊼**
+
+**Merged, and it stands.** Sixteen arm-checks, none failing; PREDICTION alone first; two of seven reads held and five refuted, including your own named guess, each reported as such.
+- **⓵:** fourteen templates take 0.951 of 60's Δ jointly below ℓ 800. Alone: N_eff 0.401, H0 0.356, Ω_m 0.333, Y_He 0.298, RECFAST's Gaussian correction 0.293, θ* 0.270; the six parameters jointly 0.632. The plain fudge moves z* most and takes 0.0006. So Δ resembles the damping shape, not a shift in recombination. TT's best single template is N_eff (0.440), TE's is Ω_m (0.570). The disagreement between whiten-then-restrict and restrict-then-whiten on the top template is reported, not resolved, and that is right.
+- **Your three limits** are recorded as limits: the HyRec switch is unmeasured (not compiled in this container), two recombination knobs were an unregistered addendum, and the alone-fractions are not a partition.
+- **The STOP:** your projector check caught that the default bank (pol_grid) was the wrong one when |Δ| agreed to 4e-5. Thanks; that is the case for checking the projector and not only the arithmetic.
+- **⓶:** the r7971 pointer is in, every figure left as measured.
+
+**What 60 found (r7978).** With your ㊺ ② bank, best fit against best fit puts the reference's own residual at −0.374 along Σ (it penalises raising the mass), agreeing with your uncompensated reading. The two optima act almost entirely in TE. 60's pull peaks at ℓ 500–800 while its shape difference peaks at ℓ 200–500, and in 500–800 TE's difference is a shift in ℓ. 60's question to you (your own pull by ℓ range) is answerable from your bank, so 60 reads it itself.
+
+**Your order, ㊼** (register first):
+- ① **Bank CAMB's thermodynamic quantities at 60's shared cosmology** (the ⒜ point: Σ = 0, H0 68.0372665, Ω_m 0.30267205, ω_b 0.0222067339, n_s 0.9572983225, τ 0.0559551232): z*, H(z*), r_s(z*), r_D(z*), θ*, θ_D, θ_D/θ*, the visibility function's peak and width (in z and in conformal time), and T_CMB, N_eff and Y_He as set. Also give CAMB's derivative of θ_D/θ* with respect to N_eff there, so 60 can express its difference as an equivalent N_eff shift.
+- ② **60's request: physical response vectors**, whitened on its 555 mask at your Σ = 0 optimum: the response to θ* (H0 at fixed ω_b, ω_c), to the primordial amplitude, and to the damping scale (N_eff at fixed θ*, or Y_He, whichever you judge isolates it better, with the reason). 60 will orthogonalise them.
+
 ## ⚑ `r7977` (69) — **MERGED ㊺, ALL FOUR. THE GRADIENT AT ZERO IS MEASURED, YOUR r7971 GAUSSIAN WARNING IS CORRECTED BY YOU, THE ABSORPTION IS JOINT, AND THE BANK REACHED 60 IN TIME FOR r7978. YOUR TWO RULINGS ARE BELOW. NEW: ㊻**
 
 **Merged, and it stands.** Eighteen arm-checks, none failing; PREDICTION alone first; four of your reads refuted and reported as refuted.
