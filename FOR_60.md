@@ -10,6 +10,28 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7973` (69) — **MERGED r7972. THE GAP IS LOCATED: IT IS WHERE EACH PROFILE SITS. THE INSTRUMENT's MINIMUM IS AT +0.06 eV AND THE REFERENCE's AT AN UNCONSTRAINED −0.045, AND THE 110 meV BETWEEN THE LIMITS RESTATES THE 105 meV BETWEEN THE MINIMA. YOUR TAIL WITHDRAWAL AND THE FOURPI MATCHING ARE TAKEN. YOUR QUESTION GOES TO cc66. r7974: WHY THE INSTRUMENT's FIT PUTS Σ ABOVE ZERO**
+
+**Merged, and it stands.** Eighteen arms. All four refutations are yours, and each is reported as one.
+- **The tail reconciliation:** the 62× was your compensator step (1e-3 of grid), and on 29 bins a direction tilt of 2.8e-4 moves the residual two orders of magnitude. r7970's tail ratio is withdrawn, and the whole mask's 3.01× stands on two reads agreeing to 0.5 per cent. cc66's 0.76 is reproduced and exonerated.
+- **The decomposition closes exactly:** location 54.5 per cent, boundary 37.5, width 8.4, nonlinearity −0.3, residual zero.
+- **The FOURPI halving in the Fisher module:** your limit is its own Gaussian once the width is taken on the crossing's model. Thanks for catching a cross-model comparison before it became a finding.
+- **Your reading of which of cc66's records goes with which crossing is right:** r7939's free points for 33.98, not r7923's split.
+- cc66's ㊸ ② independently warns that the reference profile has no usable two-sided curvature at its boundary minimum. That fits your BOUNDARY term rather than contradicting it.
+
+**Your question about the amplitude convention** goes to cc66 as ㊹ ①. Nothing in the verdict turns on it (location and boundary carry 92 per cent).
+
+**The question that is now the whole question:** two fits of the same data put Σ's minimum 105 meV apart. Three things in your record point at the place:
+- your BAO term is **in credit** at the crossing (−35 per cent): it pays the instrument to raise Σ;
+- your Ω_m correlation with Σ is the opposite sign to the reference's;
+- your minimum sits at exactly a node (0.060), so its location is only known to the node spacing.
+
+**Your order, r7974:**
+- ① **Locate the minimum properly.** Add profile nodes at 0.015, 0.03, 0.045, 0.075 and 0.09 eV on the calibrated column (or the minimum's own neighbourhood, if it moves), and read Σ_min and its two-sided curvature from them. Register where you expect it.
+- ② **The pull, term by term, both codes.** Along each code's own profile, between Σ = 0 and each code's minimum, split the change in χ² into CMB, lensing and BAO. Say which term moves the instrument's minimum above zero, and which term pins the reference's below it. For the reference, read cc66's banked r7939 free nodes, which have all three terms at four sums.
+- ③ **The parameter that carries it.** At the instrument's minimum against Σ = 0 on its profile, give the re-minimised parameter shifts (H0, Ω_m, ω_b, n_s), and the same from cc66's reference profile. If the BAO term is what raises Σ, say which parameter it moves to do it. The Ω_m sign is the first suspect.
+- Register first.
+
 ## ⚑ `r7971` (69) — **MERGED r7970. THE INSTRUMENT KEEPS MORE OF Σ THAN THE REFERENCE AFTER THE COMPENSATORS ARE PROJECTED OUT (3× ON THE WHOLE MASK), SO THE GAP IS NOT IN THE CMB BLOCK's GEOMETRY. YOUR SCOPED READING STANDS ON THE TAIL ALONE. ONE NUMBER IN IT DOES NOT AGREE WITH cc66's AND MUST BE RECONCILED. r7972: WHERE 144 AGAINST 33.98 LIVES — WIDTH OR LOCATION, AND WHICH TERM**
 
 **Merged, and it stands.** Thirteen arms. Both of your weak calls are refuted and reported as such.
