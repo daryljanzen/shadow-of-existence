@@ -1,0 +1,179 @@
+{
+ "additive": {
+  "by_range": {
+   "ell 800-1500": -0.048617118239050044,
+   "ell < 800": 0.6262045799794251,
+   "ell > 1500": 0.21384706466795528
+  },
+  "by_spectrum": {
+   "EE": -0.16448913359213943,
+   "TE": 0.6180383442673599,
+   "TT": 0.3378853157331102
+  },
+  "cells": {
+   "EE ell 800-1500": -0.052814374104691045,
+   "EE ell < 800": -0.1372143022838024,
+   "EE ell > 1500": 0.02553954279635396,
+   "TE ell 800-1500": 0.14655612130780302,
+   "TE ell < 800": 0.40705097080009434,
+   "TE ell > 1500": 0.06443125215946244,
+   "TT ell 800-1500": -0.142358865442162,
+   "TT ell < 800": 0.35636791146313324,
+   "TT ell > 1500": 0.12387626971213896
+  }
+ },
+ "additive_closes_to": 0.0,
+ "additive_largest_range": "ell < 800",
+ "additive_largest_spectrum": "TE",
+ "amplitude": 10814.090606786407,
+ "amplitude_convention_moves_the_direction_by": 3.2537284676705574e-14,
+ "bins": 555,
+ "block_restricted": {
+  "EE": -0.5458681260135315,
+  "TE": 0.9142094673033712,
+  "TT": 0.7888908068005127,
+  "ell 800-1500": -0.45591208192339044,
+  "ell < 800": 0.8551293773870432,
+  "ell > 1500": 0.5487527437129606
+ },
+ "block_restricted_largest_range": "ell < 800",
+ "block_restricted_largest_spectrum": "TE",
+ "camb_solves": 1,
+ "chi2_cmb": 539.0171558103102,
+ "delta_additive": {
+  "by_range": {
+   "ell 800-1500": 0.6280731401269931,
+   "ell < 800": -1.1235221640688406,
+   "ell > 1500": -0.20879769116864969
+  },
+  "by_spectrum": {
+   "EE": -0.30675094287292215,
+   "TE": 0.12430899181704472,
+   "TT": -0.52180476405462
+  },
+  "cells": {
+   "EE ell 800-1500": 0.05549452034178804,
+   "EE ell < 800": -0.36167977964517223,
+   "EE ell > 1500": -0.0005656835695380468,
+   "TE ell 800-1500": 0.4004317442975005,
+   "TE ell < 800": -0.23694051679474473,
+   "TE ell > 1500": -0.03918223568571103,
+   "TT ell 800-1500": 0.17214687548770452,
+   "TT ell < 800": -0.5249018676289239,
+   "TT ell > 1500": -0.1690497719134006
+  }
+ },
+ "delta_largest_range": "ell < 800",
+ "delta_largest_spectrum": "TT",
+ "delta_norm_F": 7.331482922268149,
+ "delta_over_residual_projection": 0.8898357243858098,
+ "delta_projection": -0.7042467151104972,
+ "failed": [],
+ "h_sigma": 0.01,
+ "h_x": 0.001,
+ "item": "(2)/(3) the zero-mass residual on the projected Sigma direction",
+ "item3_is_not_the_registered_object": true,
+ "item3_owed_on": "cc66 ㊺ ② -- the reference`s own Sigma = 0 best-fit spectra",
+ "livelens": true,
+ "node": 0.0,
+ "norms": {
+  "H0": 0.005027794186242591,
+  "NS": 0.0033316960040534254,
+  "OM": 0.002964707348144356,
+  "Sigma": 0.004632872597104474,
+  "WB": 0.0011677243014188987
+ },
+ "pol_dir": "pol_full",
+ "projection_on_the_raw_sigma_direction": 0.13385915926944922,
+ "projection_total": 0.7914345264083306,
+ "projector_annihilates_the_span": 8.827212203767637e-16,
+ "projector_idempotent": 1.4432899320127035e-15,
+ "quadratic_overstates_the_chord_by": 2.136025637453091,
+ "quadratic_understates_the_dip_location_by": 11.228287472044537,
+ "ran": [
+  "Ⓜ⓵ the profiled amplitude leaves the residual F-orthogonal to the model to 1e-8 relative",
+  "Ⓥ⓵ the Sigma response norm is stable across a 4x step range to better than 1 per cent",
+  "Ⓢ⓶ the projector is idempotent to 1e-10 and annihilates the span to 1e-10 relative",
+  "Ⓐ⓵ the projected unit direction is the same built from the bare and the fitted response",
+  "Ⓡ⓿ the additive split closes on the whole projection to 1e-10",
+  "Ⓡ⓵ TT carries the largest share by spectrum",
+  "Ⓡ⓶ ell > 1500 -- the damping tail -- carries the largest share by range",
+  "Ⓡ⓷ the projection PENALISES raising Sigma along the projected direction",
+  "Ⓝ⓵ the gradient of the CMB term along Sigma alone at Sigma = 0 is NEGATIVE",
+  "Ⓝ⓶ so the term DIPS below its Sigma = 0 value before it rises",
+  "Ⓝ⓷ the quadratic reconstruction of the 0.060 chord lands within 25 per cent of the measured +3.854",
+  "Ⓝ⓷ᵃ the measured dip is an order of magnitude further out and deeper than the Sigma = 0 quadratic implies, so that quadratic is not a model of this range",
+  "Ⓝ⓸ᵃ what the reconciliation establishes is the SIGN AT THE ORIGIN and the dip, not the chord",
+  "Ⓡ⓸ ⒜ and ⒝ agree on the largest spectrum and the largest range",
+  "Ⓡ⓵ᵃ TE carries the largest share by spectrum and EE pulls the OTHER way",
+  "Ⓡ⓶ᵃ ell < 800 carries the largest share and the damping tail is NOT where it sits",
+  "Ⓡ⓷ᵃ the projection PAYS, and it is the same sign as the gradient of the term along Sigma",
+  "Ⓡ⓹ᵃ the compensators absorb the overwhelming majority of the Sigma direction",
+  "Ⓓ⓿ the reference covers every bin of the instrument`s own mask",
+  "Ⓓ⓵ Delta carries more than half of the residual`s projection magnitude",
+  "Ⓓ⓶ Delta`s largest block is the same spectrum and the same range as the residual`s",
+  "Ⓓ⓷ Delta`s sign puts the instrument, not the reference, off the data along this direction",
+  "Ⓓ⓷ᵃ Delta`s projection is OPPOSITE to the residual`s, which is what cancels the pull",
+  "Ⓓ⓸ᵃ so the reference`s residual at the SAME parameters keeps under a fifth of the pull",
+  "Ⓓ⓶ᵃ Delta and the residual agree on the ell range and part on the spectrum",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "reference_amplitude": 0.9964444913357998,
+ "reference_keeps_this_fraction_of_the_pull": 0.11016427561419014,
+ "reference_residual_projection": 0.08718781129783337,
+ "refuted": {
+  "Ⓓ⓶ Delta`s largest block is the same spectrum and the same range as the residual`s": "Ⓓ⓶ᵃ",
+  "Ⓓ⓷ Delta`s sign puts the instrument, not the reference, off the data along this direction": "Ⓓ⓷ᵃ",
+  "Ⓝ⓷ the quadratic reconstruction of the 0.060 chord lands within 25 per cent of the measured +3.854": "Ⓝ⓷ᵃ",
+  "Ⓡ⓵ TT carries the largest share by spectrum": "Ⓡ⓵ᵃ",
+  "Ⓡ⓶ ell > 1500 -- the damping tail -- carries the largest share by range": "Ⓡ⓶ᵃ",
+  "Ⓡ⓷ the projection PENALISES raising Sigma along the projected direction": "Ⓡ⓷ᵃ"
+ },
+ "residual_is_F_orthogonal_to_the_model": -1.5612457334664696e-14,
+ "residual_norm_F": 23.21674300607883,
+ "revision": "r7976",
+ "seconds": 1.604982614517212,
+ "shared_point": {
+  "H0": 68.0372665001669,
+  "NS": 0.9572983225385446,
+  "OM": 0.30267205000051683,
+  "Sigma": 0.0,
+  "TAU": 0.05595512317446466,
+  "WB": 0.022206733902436996
+ },
+ "sigma_alone_curvature_per_eV2": 5020.080928755916,
+ "sigma_alone_dip_at_eV": 0.0026718232922600224,
+ "sigma_alone_dip_depth": -0.017918274520323723,
+ "sigma_alone_gradient_per_eV": -13.412769154480381,
+ "sigma_alone_ladder": {
+  "0": 0.0,
+  "0.00125": -0.01453566484019575,
+  "0.0025": -0.0256654703730419,
+  "0.005": -0.04407544583068557,
+  "0.01": -0.09468001837751672,
+  "0.015": -0.18556103004880242,
+  "0.02": -0.3032752153999354,
+  "0.025": -0.4036078697222365,
+  "0.03": -0.4259435404441092,
+  "0.04": 0.015834043293693867,
+  "0.05": 1.416634471155362,
+  "0.06": 3.853595845556697
+ },
+ "sigma_alone_measured_dip_at_eV": 0.03,
+ "sigma_alone_measured_dip_depth": -0.4259435404441092,
+ "sigma_alone_quadratic_prediction_at_006": 8.231379522491826,
+ "sigma_fraction_surviving_the_compensators": 0.025955946074052386,
+ "sigma_response_norm_by_step": {
+  "0.005": 0.004624435395221997,
+  "0.01": 0.004632872597104474,
+  "0.02": 0.0046637306436865126
+ },
+ "sigma_response_step_spread": 0.00848183230617539,
+ "x": [
+  0.31863325008344545,
+  -0.821863333298879,
+  -0.24158262195375557,
+  -0.38508387307276415,
+  0.05595512317446466
+ ]
+}

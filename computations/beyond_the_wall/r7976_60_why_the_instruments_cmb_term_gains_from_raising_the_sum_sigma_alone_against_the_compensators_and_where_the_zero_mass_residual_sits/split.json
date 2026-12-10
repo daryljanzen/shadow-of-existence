@@ -1,0 +1,76 @@
+{
+ "blind": false,
+ "blind_note": "the two top-level halves were printed by an unregistered probe before PREDICTION.md was pushed and are reported as SEEN; the per-parameter split is blind",
+ "by_parameter": {
+  "H0": 1.994201467539142,
+  "NS": -0.23484715906181464,
+  "OM": -3.355673262725304,
+  "WB": -3.9523839177472837
+ },
+ "closure_compensators": 0.0,
+ "closure_total": 0.0,
+ "cmb_at_hi": 537.8535715523316,
+ "cmb_at_lo": 539.0171558103102,
+ "compensators": -5.017180103535338,
+ "failed": [],
+ "h0_charges_the_cmb_term": true,
+ "halving_is_inert_on_the_cmb_term": true,
+ "interaction": 0.5315227684599222,
+ "item": "(1) the CMB fall, Sigma alone against the compensators",
+ "largest": "WB",
+ "livelens": true,
+ "node_hi": 0.06,
+ "node_lo": 0.0,
+ "ns_plus_wb_share_of_magnitude": 0.43904630623930846,
+ "pol_dir": "pol_full",
+ "r7974_fall": -1.16358426,
+ "ran": [
+  "Ⓦ⓵ the CMB term is BIT-IDENTICAL with the FOURPI halving on and off",
+  "Ⓞ⓵ n_s is the largest single contributor by magnitude",
+  "Ⓞ⓶ n_s and omega_b together carry more than half the share by magnitude",
+  "Ⓞ⓷ the interaction remainder is smaller than the largest single share",
+  "Ⓞ⓵ᵃ omega_b is the largest single contributor and n_s is the SMALLEST of the four",
+  "Ⓞ⓶ᵃ omega_b and Omega_m -- the geometric pair -- carry more than half by magnitude",
+  "Ⓞ⓸ᵃ H0 moves the CMB term AGAINST the compensator share, so it is not paying this term",
+  "Ⓞ⓹ᵃ Sigma ALONE raises the CMB term, so the term does not gain from Sigma at all",
+  "Ⓢ⓵ the parts close to 1e-10 and the total reproduces r7974 to 1e-6 relative",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "ranking": [
+  "WB",
+  "OM",
+  "H0",
+  "NS"
+ ],
+ "refuted": {
+  "Ⓞ⓵ n_s is the largest single contributor by magnitude": "Ⓞ⓵ᵃ",
+  "Ⓞ⓶ n_s and omega_b together carry more than half the share by magnitude": "Ⓞ⓶ᵃ"
+ },
+ "relative_against_r7974": 1.737182862914011e-09,
+ "revision": "r7976",
+ "seconds": 0.5880255699157715,
+ "sigma_alone": 3.853595845556697,
+ "steps_in_grid_units": {
+  "H0": 0.008270500066995201,
+  "NS": 0.15168082000975724,
+  "OM": -0.046513332854800526,
+  "WB": 0.10009357462268717
+ },
+ "the_tilt_is_the_smallest": true,
+ "total": -1.1635842579786413,
+ "wb_plus_om_share_of_magnitude": 0.766276198283582,
+ "x_hi": [
+  0.32690375015044065,
+  -0.8683766661536795,
+  -0.1414890473310684,
+  -0.2334030530630069,
+  0.05788676634887289
+ ],
+ "x_lo": [
+  0.31863325008344545,
+  -0.821863333298879,
+  -0.24158262195375557,
+  -0.38508387307276415,
+  0.05595512317446466
+ ]
+}
