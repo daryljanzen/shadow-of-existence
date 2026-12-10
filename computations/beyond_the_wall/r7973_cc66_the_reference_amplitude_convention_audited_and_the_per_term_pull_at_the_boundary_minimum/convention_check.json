@@ -1,0 +1,35 @@
+{
+ "amplitude_ratio": 0.999951825753291,
+ "arms_failed": [
+  "\u24b6\u24f7 the two sides are the SAME likelihood on the same mask: equal bin counts and a CMB term agreeing to better than one part in a million"
+ ],
+ "arms_run": 3,
+ "banked": {
+  "amplitude": 0.9987037004747259,
+  "chi2_cmb": 584.4197284984292
+ },
+ "cmb_term_relative_difference": 0.07074599174133589,
+ "crossing": {
+  "amplitude": 0.9987037004747259,
+  "chi2_cmb": 584.4197284984292
+ },
+ "crossing_reproduces_its_own_bank_rel": 0.0,
+ "fisher": {
+  "amplitude": 0.99865558867627,
+  "chi2_cmb": 543.0743752126056,
+  "nb": 555
+ },
+ "item": 1,
+ "node": "cc66",
+ "part": "the dynamic half",
+ "point": {
+  "H0": 68.62531028212106,
+  "NS": 0.9681191319566581,
+  "OM": 0.29899472289103174,
+  "TAU": 0.056205043213159986,
+  "WB": 0.022497665426709966,
+  "sum": 0.0
+ },
+ "revision": "r7973",
+ "same_bin_count": false
+}
