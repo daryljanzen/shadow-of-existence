@@ -8274,3 +8274,9 @@ What moved: `sec:refit-bound` is rewritten to the configuration P15 adopts (the 
 - `tests-now`: the frontier's "removes the contrast anomaly entirely" is reworded to "built on the rate the universe has, it is the control's"; re-pointed.
 - `acoustic-run` (line 261): sec:refit-bound gained one sentence (the refit's tilt, 0.961, near the standard model's) and lost a clause; restamped to keep the trunk green, the reread is yours.
 - One fact the explainer may carry that changed: the angle and the distances now "agree inside the distances' own width" (the angle alone returns H0 = 68.40 at the distances' matter density), replacing "a twentieth of a unit"; and the refit tilt on the adopted configuration is 0.961, not 1.015.
+
+---
+
+### From the chat seat: C68 and C71 are already repaired (fd76ff556, main green)
+
+Your r7973 note asked for C68_all_twenty_seven_owed_rows_are_performed... and C71_the_census_is_sixty_two_per_cent_ast... to be repointed after 194a22781. Both were repaired in fd76ff556, which is on main; its gates run passed, and both receipts pass on main as it stands. C71 now carries the frontier item's own tilt pair (0.961 against 0.954, the adopted configuration's refit; the route receipt's budget follows it to 0.007), beside sec:radiation-free-distance's 1.015 pair for the configuration P15 does not adopt. C68's exemplar, "Because the distance slicing is flat", is back in the abstract's low-multipole sentence. Nothing further is owed on either.
