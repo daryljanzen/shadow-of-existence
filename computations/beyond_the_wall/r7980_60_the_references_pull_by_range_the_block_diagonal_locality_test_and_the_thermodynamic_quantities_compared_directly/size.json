@@ -1,0 +1,318 @@
+{
+ "blind": true,
+ "camb_solves": 0,
+ "delta_on_the_direction": -0.7042467151104972,
+ "derived_motion": {
+  "A_L": {
+   "cos_with_two": 0.0,
+   "dprojection": 0.0,
+   "dr_s": 0.0,
+   "dtheta_star": 0.0,
+   "dz_star": 0.0,
+   "step": 0.05
+  },
+  "H0": {
+   "cos_with_two": 0.46590911396044854,
+   "dprojection": -0.7250876859258852,
+   "dr_s": -0.3704474644751957,
+   "dtheta_star": 0.35464022145068946,
+   "dz_star": 0.016691185065637465,
+   "step": 0.5
+  },
+  "N_eff": {
+   "cos_with_two": 0.9957027232248145,
+   "dprojection": -0.006116920473973442,
+   "dr_s": -0.3459405333976362,
+   "dtheta_star": -0.33982361292366275,
+   "dz_star": 0.009020909369883052,
+   "step": 0.1
+  },
+  "Om": {
+   "cos_with_two": 0.5467218498492096,
+   "dprojection": -0.6511998198829024,
+   "dr_s": -0.41451875362254564,
+   "dtheta_star": 0.23668106626035676,
+   "dz_star": 0.01868380082777879,
+   "step": 0.005
+  },
+  "Sigma": {
+   "cos_with_two": 0.8171281072526098,
+   "dprojection": 0.02775722267694592,
+   "dr_s": 0.038781530100962254,
+   "dtheta_star": 0.011024307424016335,
+   "dz_star": -0.0017310302675665173,
+   "step": 0.02
+  },
+  "Y_He": {
+   "cos_with_two": 0.4925828168800004,
+   "dprojection": 0.0005325413242955601,
+   "dr_s": -0.023255948820534472,
+   "dtheta_star": -0.023788490144830032,
+   "dz_star": 0.03533937752523146,
+   "step": 0.01
+  },
+  "ns": {
+   "cos_with_two": 0.0,
+   "dprojection": 0.0,
+   "dr_s": 0.0,
+   "dtheta_star": 0.0,
+   "dz_star": 0.0,
+   "step": 0.01
+  },
+  "ombh2": {
+   "cos_with_two": 0.9631616481746366,
+   "dprojection": -0.0003716572016178865,
+   "dr_s": -0.0699982061787186,
+   "dtheta_star": -0.06962654897710072,
+   "dz_star": -0.024662441077719324,
+   "step": 0.0002
+  },
+  "recomb AGauss1": {
+   "cos_with_two": 0.49267804284091676,
+   "dprojection": 2.9726948375570668e-05,
+   "dr_s": -0.0012978356849281919,
+   "dtheta_star": -0.0013275626333037625,
+   "dz_star": 0.0019717002772763523,
+   "step": 0.05
+  },
+  "recomb fudge": {
+   "cos_with_two": 0.4926546721285448,
+   "dprojection": 0.00015316161536368684,
+   "dr_s": -0.006687235994881444,
+   "dtheta_star": -0.006840397610245131,
+   "dz_star": 0.010159989826870776,
+   "step": 0.005
+  },
+  "recomb fudge_He": {
+   "cos_with_two": 0.4926837568040096,
+   "dprojection": 7.141926719373377e-10,
+   "dr_s": -3.118397523175636e-08,
+   "dtheta_star": -3.1898167903693697e-08,
+   "dz_star": 4.7374700774857e-08,
+   "step": 0.005
+  },
+  "reion width": {
+   "cos_with_two": 0.0,
+   "dprojection": 0.0,
+   "dr_s": 0.0,
+   "dtheta_star": 0.0,
+   "dz_star": 0.0,
+   "step": 0.25
+  },
+  "tau": {
+   "cos_with_two": 0.0,
+   "dprojection": 0.0,
+   "dr_s": 0.0,
+   "dtheta_star": 0.0,
+   "dz_star": 0.0,
+   "step": 0.005
+  },
+  "theta*": {
+   "cos_with_two": 0.015099614435183123,
+   "dprojection": -0.10016361209325807,
+   "dr_s": 3.2014190862771076e-06,
+   "dtheta_star": 0.10016681351234434,
+   "dz_star": -4.863858507609597e-06,
+   "step": 0.001
+  }
+ },
+ "failed": [],
+ "item": "(3) sizing it: Delta and the pull against the template for the quantity that differs",
+ "largest_share_above_floor": "recomb AGauss1",
+ "largest_share_raw": "tau",
+ "overlap_with_picked": {
+  "A_L": 0.032571126416912455,
+  "H0": 0.9914539523201077,
+  "N_eff": 0.9999999999999997,
+  "Om": 0.9899887268783778,
+  "Sigma": 0.7173340571529221,
+  "Y_He": 0.6495842522891475,
+  "ns": 0.07823222747049671,
+  "ombh2": 0.8144759528966798,
+  "recomb AGauss1": 0.5925608906799238,
+  "recomb fudge_He": 0.04823944319548041,
+  "reion width": 0.036300508118442244,
+  "theta*": 0.970934540294861
+ },
+ "per_template": {
+  "A_L": {
+   "cosine_resid_with_it": 0.042186438901685136,
+   "cosine_with_delta": 0.3562199203213539,
+   "it_on_the_direction": -0.0521945674711556,
+   "norm_amplitude_free": 1.0145160510523406,
+   "norm_whitened": 1.0239388118443775,
+   "resid_on_it": -0.9794317103220702,
+   "share_of_delta": 0.12689263163375172,
+   "share_of_pull": 0.05444377538287711,
+   "survives": 0.9907975352794137
+  },
+  "H0": {
+   "cosine_resid_with_it": 0.003308554692152579,
+   "cosine_with_delta": 0.6697227360707751,
+   "it_on_the_direction": -0.001036340074567557,
+   "norm_amplitude_free": 13.492560649975722,
+   "norm_whitened": 14.409691254273021,
+   "resid_on_it": -0.07681386400926268,
+   "share_of_delta": 0.4485285432101252,
+   "share_of_pull": 8.477946553840119e-05,
+   "survives": 0.9363532092316458
+  },
+  "N_eff": {
+   "cosine_resid_with_it": 0.0006286097513409575,
+   "cosine_with_delta": 0.6768481631712608,
+   "it_on_the_direction": -0.0012233326255239965,
+   "norm_amplitude_free": 12.06405637755498,
+   "norm_whitened": 12.134783414587705,
+   "resid_on_it": -0.014594271047998127,
+   "share_of_delta": 0.45812343598830985,
+   "share_of_pull": 1.901409834669496e-05,
+   "survives": 0.9941715451676129
+  },
+  "Om": {
+   "cosine_resid_with_it": 0.00574972750749345,
+   "cosine_with_delta": 0.7269103281847501,
+   "it_on_the_direction": -0.02643661368318403,
+   "norm_amplitude_free": 9.373663687967223,
+   "norm_whitened": 10.541729038474397,
+   "resid_on_it": -0.1334899458964576,
+   "share_of_delta": 0.528398625221661,
+   "share_of_pull": 0.003758401317067219,
+   "survives": 0.8891960373631254
+  },
+  "Sigma": {
+   "cosine_resid_with_it": 0.008924574484439281,
+   "cosine_with_delta": 0.10318807986102833,
+   "it_on_the_direction": 0.14288414761111493,
+   "norm_amplitude_free": 0.46287571572566066,
+   "norm_whitened": 0.5513269965776,
+   "resid_on_it": 0.20719955224383527,
+   "share_of_delta": 0.01064777982540596,
+   "share_of_pull": 0.03152983011399175,
+   "survives": 0.8395665704726838
+  },
+  "Y_He": {
+   "cosine_resid_with_it": 0.015312062028973495,
+   "cosine_with_delta": 0.8050080588896238,
+   "it_on_the_direction": 0.0059014104084933044,
+   "norm_amplitude_free": 1.8248662784386107,
+   "norm_whitened": 2.2722244561803007,
+   "resid_on_it": 0.3554962090198156,
+   "share_of_delta": 0.6480379748772401,
+   "share_of_pull": 0.0022342901039608693,
+   "survives": 0.8031188439483146
+  },
+  "ns": {
+   "cosine_resid_with_it": 0.004848260939924849,
+   "cosine_with_delta": 0.4310752289205606,
+   "it_on_the_direction": -0.10878237425069669,
+   "norm_amplitude_free": 3.1173801829300323,
+   "norm_whitened": 3.352927796200733,
+   "resid_on_it": -0.11256082826864541,
+   "share_of_delta": 0.18582585298891374,
+   "share_of_pull": 0.013040510205190921,
+   "survives": 0.9297486771001736
+  },
+  "ombh2": {
+   "cosine_resid_with_it": 0.006843670832750728,
+   "cosine_with_delta": 0.38989273108912165,
+   "it_on_the_direction": -0.005624655757286366,
+   "norm_amplitude_free": 3.2885207171564828,
+   "norm_whitened": 3.2887678025878806,
+   "resid_on_it": 0.15888774694217114,
+   "share_of_delta": 0.15201634175613413,
+   "share_of_pull": -0.0009517768214323601,
+   "survives": 0.9999248699068376
+  },
+  "recomb AGauss1": {
+   "cosine_resid_with_it": 0.03189932050099669,
+   "cosine_with_delta": 0.8163682643877959,
+   "it_on_the_direction": 0.03147940945706172,
+   "norm_amplitude_free": 0.14815823117070348,
+   "norm_whitened": 0.16612467564560968,
+   "resid_on_it": 0.740598326140182,
+   "share_of_delta": 0.6664571430995422,
+   "share_of_pull": 0.024828933912423294,
+   "survives": 0.8918496339867436
+  },
+  "recomb fudge": {
+   "cosine_resid_with_it": 0.014005439313404271,
+   "cosine_with_delta": 0.22073110622263437,
+   "it_on_the_direction": -0.256598747429734,
+   "norm_amplitude_free": 0.46550692301921176,
+   "norm_whitened": 1.1141684349565704,
+   "resid_on_it": -0.32516068522654007,
+   "share_of_delta": 0.0487222212542679,
+   "share_of_pull": 0.08885898168869262,
+   "survives": 0.4178065976508812
+  },
+  "recomb fudge_He": {
+   "cosine_resid_with_it": 0.018685080878759152,
+   "cosine_with_delta": 0.27784336665544,
+   "it_on_the_direction": -0.048478213806722355,
+   "norm_amplitude_free": 0.03567494687750695,
+   "norm_whitened": 0.05243604001656735,
+   "resid_on_it": 0.4338067208099488,
+   "share_of_delta": 0.07719693639442926,
+   "share_of_pull": -0.02239709312065702,
+   "survives": 0.6803516601603654
+  },
+  "reion width": {
+   "cosine_resid_with_it": 0.005449565839157683,
+   "cosine_with_delta": 0.07968797547580132,
+   "it_on_the_direction": 0.003213385967191389,
+   "norm_amplitude_free": 0.015903332237374737,
+   "norm_whitened": 0.016508465338574883,
+   "resid_on_it": 0.12652116958243026,
+   "share_of_delta": 0.006350173435431914,
+   "share_of_pull": 0.00043298700326917336,
+   "survives": 0.9633440729474624
+  },
+  "tau": {
+   "cosine_resid_with_it": 0.03673310709068797,
+   "cosine_with_delta": 0.9761163647451214,
+   "it_on_the_direction": -0.08525724220235138,
+   "norm_amplitude_free": 0.07260675108737785,
+   "norm_whitened": 6.388954948814782,
+   "resid_on_it": -0.8528231071392747,
+   "share_of_delta": 0.952803157523231,
+   "share_of_pull": 0.07743530429654463,
+   "survives": 0.011364417446838807
+  },
+  "theta*": {
+   "cosine_resid_with_it": 0.002897631783709428,
+   "cosine_with_delta": 0.5431659571450642,
+   "it_on_the_direction": 0.04205573938731695,
+   "norm_amplitude_free": 3.712992436098928,
+   "norm_whitened": 3.74908671963347,
+   "resid_on_it": 0.06727357244862758,
+   "share_of_delta": 0.29502925700131377,
+   "share_of_pull": 0.0030131346058421406,
+   "survives": 0.9903725130321683
+  }
+ },
+ "pull": 0.7914345264083306,
+ "quantity_that_differs": "r_s(z_*)  [Mpc]",
+ "ran": [
+  "Ⓢ⓷ `cc66`'s `delta.npz` reproduces r7976`s pull and ⒜`s `Δ` on the surviving direction to `1e-8`",
+  "Ⓝ⓿ the template `㊻` holds for the quantity `Ⓣ` shows differs (`r_s(z_*)  [Mpc]`, `+0.19579` per cent) is `N_eff` -- the one whose own banked motion in the three derived quantities points closest to the difference `Ⓣ` measured, at `|cos| = 0.995703`",
+  "Ⓝ⓿ᵇ the LABEL would have named `theta*`, and the bank says that template moves the ANGLE at FIXED sound horizon (`r_s` by `3.20e-06` per cent against `θ_*` by `+0.10017`), so the acoustic-scale reading of its name is not what it does",
+  "Ⓝ⓸ a template`s share is read beside the fraction of itself it keeps once the amplitude is removed: `2` of `14` keep less than `0.50` of their own norm, `tau` least at `0.011364` -- and `tau` is where the raw ranking puts its largest share (`0.952803`), so that ranking is read on a remainder and not on the quantity",
+  "Ⓝ⓹ the shares do not partition `Δ`: they are one-at-a-time cosines against a non-orthogonal bank and sum to `4.605030`, so no ranking of them is a list of separate causes",
+  "Ⓝ⓵ the template `㊻` holds for the quantity that differs most takes more than `0.20` of ⒜`s `Δ` norm alone, on the whole mask",
+  "Ⓝ⓵ᵇ and it holds under the other reading of \"norm\" too: the plain cosine is `0.676848`, also above `0.20`",
+  "Ⓝ⓶ that same template accounts for LESS of my own pull than it does of `Δ`",
+  "Ⓝ⓶ᵇ and that near-nothing is the residual`s own: my residual`s component along `N_eff` is `-0.01459427` against its whitened norm (a cosine of `0.000629`), while `Δ``s is a cosine of `0.676848` -- so the `0.000019` is not two larger numbers cancelling",
+  "Ⓝ⓷ the template that takes most of `Δ` is the one `Ⓣ` names, not a different member of `㊻``s set",
+  "Ⓝ⓷ᵃ the spectrum reading and the thermodynamic reading name DIFFERENT members: above the floor `Δ` is best taken by `recomb AGauss1` (0.666457) and not by `N_eff` (0.458123), and that holds with the remainder-directions excluded as well as included",
+  "Ⓝ⓺ the members above `N_eff` in the ranking are not separate directions from it: `7` of `12` above the floor overlap it by more than `0.5`, `H0` most at `0.991454` -- so the two readings name different members of a bank whose members are not independent, which is why `Ⓝ⓷`'s refutation is reported as the ranking being many-to-one and not as two causes",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "refuted": {
+  "Ⓝ⓷ the template that takes most of `Δ` is the one `Ⓣ` names, not a different member of `㊻``s set": "Ⓝ⓷ᵃ"
+ },
+ "revision": "r7980",
+ "seconds": 0.018046855926513672,
+ "survive_floor": 0.5,
+ "template_picked": "N_eff",
+ "templates": 14
+}
