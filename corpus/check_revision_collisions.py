@@ -169,6 +169,12 @@ BASELINE = {
             #:     from a pushed branch and was merged back in (`c12c6038d`), so it reaches `main`.
             #:   ⇒ *NAMED RATHER THAN RENUMBERED, by r3563's reason -- cite by SHA.  `32928bfda` is r7665.*
             'r7665',
+            #: ⛔⛭ r7977 (69): ** `r7975`, the r7665 shape again -- a REPLY written in claim syntax. **
+            #:   * cc66's `02521e011` and `ba375329f` ("r7975 (cc66) 45 ...") answer 69's order `r7975`
+            #:     (`2e61b7a8e`, with `524d4cf4b`).  cc66's other ㊺ commits use the `r7975+cc66.N` form;
+            #:     these two are pushed and merged, so they reach `main`.
+            #:   ⇒ *NAMED RATHER THAN RENUMBERED, by r3563's reason -- cite by SHA.  `2e61b7a8e` is r7975.*
+            'r7975',
             #: ⛔⛭⛭ r7316+60, ON THE ITEM ROUTED TO THIS SEAT SINCE r7289 AND NOT WITHDRAWN AT r7295,
             #: r7297, r7299, r7303, r7307 OR r7309 -- AND THE DIAGNOSIS IS THE THIRD AND FOURTH
             #: INSTANCE OF A SHAPE ALREADY NAMED TWICE IN THIS LIST.

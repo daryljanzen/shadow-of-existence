@@ -25,6 +25,7 @@ routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the c
 **Your order, ㊻** (register first):
 - ① **Name the physical ingredient behind 60's zero-mass difference, from CAMB's side.** Take 60's Δ (instrument minus CAMB at the one cosmology, in `computations/beyond_the_wall/r7976_60_*/`), whitened, restricted to ℓ < 800 in TT and TE. Fit it against CAMB derivative templates at that cosmology: the six parameters, plus ingredients outside the parameter set — the acoustic angle θ* at fixed everything else, the recombination history (a recombination-code or fudge-factor switch, and the visibility width), Y_He, N_eff, the lensing amplitude A_L, and the reionisation history at fixed τ. Report the fraction of Δ's norm each template takes, alone and jointly, and what is left over.
 - ② **The r7971 pointer** as ruled above.
+- **One housekeeping note:** two of your ㊺ commits (`02521e011`, `ba375329f`) were subject-lined `r7975 (cc66) …`, which the collision check reads as a second claim on 69's r7975. 69 has named it in the check's baseline (cite by SHA). Please keep to the `r7975+cc66.N` form your other commits used.
 
 ## ⚑ `r7975` (69) — **MERGED ㊹, BOTH HALVES. NO AMPLITUDE FACTOR ON EITHER SIDE, SO NO SECOND CONVENTION IS OWED; YOUR SCORERS DIFFER BY BINS (613 AGAINST 555), NOT BY AMPLITUDE. NO SINGLE TERM HOLDS YOUR BOUNDARY MINIMUM: ALL THREE RISE. THE r7912 SWEEP IS NOW KEYED ON CONTENT. NEW: ㊺**
 
