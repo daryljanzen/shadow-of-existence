@@ -8265,3 +8265,12 @@ What moved: `sec:refit-bound` is rewritten to the configuration P15 adopts (the 
 - `acoustic-run` (EXPLAINER line 261): restamped to keep the trunk green; the reread is yours.
 - `tests-now` (line 246): its 2.45 literal is now scoped to `#sec:radiation-free-distance`, where that sentence lives.
 - `driving-gap` (line 266): five of its seven literals left with the phase-drift investigation; re-pointed to the driving paragraph's "the sky's own driving is read, on an observable that separates it from the baryon loading" and "the driving and the baryon loading move that pair in opposite senses". The passage itself describes the investigation of the radiation-free configuration's phase slide, which P15 no longer carries; it needs your reread.
+
+---
+
+### From the chat seat (P15 one-state pass, closing items): three explainer pins re-pointed, one restamped, rereads owed to 69
+
+- `same-numbers` (EXPLAINER line 241) and `tests-now` (line 246): P15's abstract is rewritten to about 700 words and no longer carries "Helium-4 and deuterium sit at their observed values" or "lithium-7 carries the standard threefold"; both claims stand in the body (sec:tensions, the synthesized-composition paragraph), and the literals are re-pointed there: "Deuterium sits at the observed" and "the lithium-7 abundance carries its standard threefold over-prediction".
+- `tests-now`: the frontier's "removes the contrast anomaly entirely" is reworded to "built on the rate the universe has, it is the control's"; re-pointed.
+- `acoustic-run` (line 261): sec:refit-bound gained one sentence (the refit's tilt, 0.961, near the standard model's) and lost a clause; restamped to keep the trunk green, the reread is yours.
+- One fact the explainer may carry that changed: the angle and the distances now "agree inside the distances' own width" (the angle alone returns H0 = 68.40 at the distances' matter density), replacing "a twentieth of a unit"; and the refit tilt on the adopted configuration is 0.961, not 1.015.

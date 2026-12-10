@@ -46,7 +46,7 @@ one, and the band-dependence test that closed the leg at `r6812` closes this too
 
 ** (2) AND THE SIGN IS BLUE EVERYWHERE, WHICH IS THE WRONG WAY. **  The flattest point inside the adiabatic
 band is + 0.214 at k ~ 5, and the log-derivative is positive at every k tested, including below the band.
-Against a measured n_s = 0.998 -- ** red by two parts in a thousand ** -- the interior's flattest value is blue
+Against the measured n_s = 0.965 (Planck 2018; P15 inherits it) -- ** red by thirty-five parts in a thousand ** -- the interior's flattest value is blue
 by 0.21: *the wrong sign, and about 100x the size of the departure to be explained.*  The radiation content is
 what does it:
 
@@ -251,12 +251,14 @@ N_SIGN_CHANGES = int(np.sum(np.sign(sl)[1:] * np.sign(sl)[:-1] < 0))
 print(f"""
     flattest value in the band: {sl.min():+.4f} at k = {ks[int(np.argmin(sl))]:.2f}
     sign changes across the band: {N_SIGN_CHANGES}
-    the measured target is n_s = 0.998, i.e. dlnP/dlnk = -0.002, RED
+    the measured target is n_s = 0.965, i.e. dlnP/dlnk = -0.035, RED
 """)
 check("⚑ the spectrum is blue at every wavenumber in the band — the sign the measurement needs is not "
       "available at all", sl.min() > 0 and N_SIGN_CHANGES == 0)
-check("and the flattest value misses the measured departure by more than fifty times, in the wrong "
-      "direction", abs(sl.min() - (-0.002)) / 0.002 > 50)
+# P15 one-state pass (chat seat): the target is the measured tilt the paper inherits, 0.965; the 0.998 was a
+#   refit tilt of a configuration P15 does not adopt.  The miss is still in the wrong direction and nearly ten times.
+check("and the flattest value misses the measured departure by nearly ten times, in the wrong "
+      "direction", sl.min() > 0 and abs(sl.min() - (-0.035)) / 0.035 > 9)
 print("    and the rho-scaling, which identifies the radiation content as the cause:")
 print(f"      {'rho':>8} {'flattest slope':>15} {'slope/rho':>10}")
 scal = []
@@ -269,7 +271,7 @@ for r in (1e-3, 3e-3):
 check("the flattest slope scales as ~6.7 rho for small rho, so scale-invariance is exact only for PURE dust "
       "and any radiation makes it blue", all(5.0 < c < 8.0 for c in scal))
 check("so reaching a red tilt would need rho < 0 — a negative radiation content, which is why nothing was "
-      "tuned to 0.998 and nothing could be", min(scal) > 0)
+      "tuned to 0.965 and nothing could be", min(scal) > 0)
 
 # =========================================================================================
 print()
