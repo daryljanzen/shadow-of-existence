@@ -1,0 +1,218 @@
+{
+ "blind": true,
+ "camb": {
+  "DAstar": 13.955744866597168,
+  "H_of_zstar": 1552893.5274618866,
+  "N_eff": 3.044,
+  "T_CMB": 2.7255,
+  "Y_He": 0.2455852541506838,
+  "camb_own_over_like_for_like": 3.1415926535897936,
+  "k_D": 0.13995210915690492,
+  "kd": 0.13995210915690492,
+  "proj_comoving": 13955.744866597168,
+  "r_D": 7.145301389340743,
+  "rstar": 145.1200839817595,
+  "theta_D_like_for_like": 0.0005119971350610527,
+  "theta_d": 0.0016084864381668243,
+  "theta_d_camb_own": 0.0016084864381668243,
+  "theta_star": 0.010398591072634317,
+  "zdrag": 1059.3972317567766,
+  "zstar": 1089.923737170305
+ },
+ "camb_Neff_step": 0.1,
+ "camb_dthetastar_dNeff": -0.00035336867876182773,
+ "camb_solves": 1,
+ "camb_thetastar_identity": 0.0,
+ "camb_vs_cc66_thetastar_relative": 0.0,
+ "failed": [],
+ "instrument": {
+  "D_M": 13956.127095471105,
+  "ETA_LS_W": 38.0480288147084,
+  "H0": 68.0372665001669,
+  "MNU": 0.0,
+  "OM": 0.30267205000051683,
+  "OMBH2": 0.022206733902436996,
+  "ONU": 0.0,
+  "OR": 8.965084410442469e-05,
+  "R_S": 145.40421940023816,
+  "Z_REC": 1089.9,
+  "asked_OM": 0.30267205000051683,
+  "eff": {
+   "0.5": {
+    "k": 0.06997391587625616,
+    "rD_eff": 9.943801303652029,
+    "suppression": 0.6162226192139377
+   },
+   "1": {
+    "k": 0.13994783175251232,
+    "rD_eff": 8.150901273748161,
+    "suppression": 0.27220531024232597
+   },
+   "2": {
+    "k": 0.27989566350502465,
+    "rD_eff": 6.706299222173013,
+    "suppression": 0.029499866986259473
+   }
+  },
+  "eta_0": 14238.304894016885,
+  "eta_LS": 282.14568916010614,
+  "eta_rec": 282.1777985457799,
+  "k_peak": 0.13994783175251232,
+  "kd2_peak": 51.058452930896166,
+  "kd2_vis": 3270143.2259835145,
+  "proj_peak": 13956.159204856778,
+  "proj_vis": 13944.2930792187,
+  "rD_peak": 7.145519780316627,
+  "rD_vis": 8.150901273748161,
+  "rb_cancellation": 2.220446049250313e-16,
+  "tag": "r7980 (2) zero mass",
+  "theta_d|as_is": 0.0005119975829617914,
+  "theta_d|b_and_c": 0.0005845331296066575,
+  "theta_d|b_numerator": 0.000584036134448196,
+  "theta_d|c_projection": 0.0005124332757295281,
+  "theta_star": 0.010418665465394278,
+  "vis_norm": 0.9999652054967139,
+  "window": {
+   "0.0001": {
+    "W": 0.9990573787572213,
+    "eta_hi": 1086.8437191384717,
+    "eta_lo": 236.27470114985022,
+    "n": 2393,
+    "proj_vis": 13942.571139190086,
+    "rD_naive": 112.39380279402869
+   },
+   "0.001": {
+    "W": 0.9953291027363657,
+    "eta_hi": 610.354386318759,
+    "eta_lo": 240.89735885631012,
+    "n": 1040,
+    "proj_vis": 13944.2930792187,
+    "rD_naive": 46.39544058043081
+   },
+   "0.01": {
+    "W": 0.9793831817733362,
+    "eta_hi": 399.490077093319,
+    "eta_lo": 246.9423727801423,
+    "n": 430,
+    "proj_vis": 13946.968886060376,
+    "rD_naive": 17.37526970759268
+   }
+  },
+  "z_LS_computed": 1090.0661727798513
+ },
+ "instrument_runs": 1,
+ "instrument_thetastar_identity": 0.0,
+ "item": "(2) the thermodynamic quantities, code against code",
+ "largest_difference": "r_s(z_*)  [Mpc]",
+ "neff_equivalent": 0.002790441707921352,
+ "radiation": {
+  "camb": {
+   "N_eff": 3.044,
+   "T_CMB": 2.7255,
+   "Y_He": 0.2455852541506838
+  },
+  "instrument": {
+   "N_eff": null,
+   "T_CMB": 2.7255,
+   "Y_He": null
+  }
+ },
+ "ran": [
+  "Ⓩ⓵ `r7948`s module-level mass default is overridden to ZERO for this item, and the override is asserted rather than assumed",
+  "Ⓩ⓶ and this revision`s own CAMB solve reproduces `cc66`s banked `DERIVED::base` `θ*` to 1e-6 relative, so the one solve is cross-checked against the other seat`s",
+  "Ⓩ⓷ CAMB`s own `θ_*` equals `r_s` over the comoving projection to 1e-6 relative, which pins the distance convention (`DAstar` is in Gpc and already comoving) instead of assuming it",
+  "Ⓩ⓸ and the instrument`s `θ_*` equals its own `R_S/D_M` to 1e-9, so the two sides` angles are built the same way out of the same two pieces",
+  "Ⓩ⓹ and `θ_D/θ_*` equals `r_D/r_s` to 1e-9 on CAMB`s side, so the projection distance drops out of the ratio and the ratio`s difference is a difference of two LENGTHS alone",
+  "Ⓣ⓵ `θ_*` agrees between the codes to better than 0.5 per cent",
+  "Ⓣ⓶ `θ_D/θ_*` differs by MORE than `θ_*` does and by more than 1 per cent",
+  "Ⓣ⓷ `z_*` differs by LESS than `θ_D/θ_*` does",
+  "Ⓣ⓹ the ratio difference converts to an equivalent `N_eff` shift of magnitude above 0.05",
+  "Ⓣ⓵ᵃ `θ_*` agrees to `+0.19305` per cent, which is the acoustic scale the instrument was built to reproduce holding to two parts in a thousand",
+  "Ⓣ⓶ᵃ ⛔ THE DAMPING LENGTH AGREES TO `+0.00306` PER CENT -- `63x` TIGHTER THAN `θ_*` ITSELF -- so the damping scale does NOT part the codes, and the two large differences a first form of this module reported (`-68` per cent from `pi/k_D`, then `+8.9` from `DAstar*(1+z*)`) were both unit conventions, each caught by `r7138`s change-of-clock guard",
+  "Ⓣ⓷ᵃ ⛭ SO THE ONE QUANTITY THAT DIFFERS IS THE SOUND HORIZON, `r_s(z_*)` at `+0.19579` per cent, and `θ_*` inherits it exactly: `r_s` minus the projection`s `+0.00297` leaves `θ_*`s `+0.19305`. The damping is `+0.00306`, the timing `+0.01307`, and `θ_D/θ_*` -- which IS `r_D/r_s` -- is `-0.19259`, the sound horizon`s difference with its sign turned round",
+  "Ⓣ⓸ the radiation content is the same WHERE BOTH CODES EXPOSE IT -- `T_CMB` is `2.7255` on each side -- and `N_eff` and `Y_He` are NOT EXPOSED as scalars by the instrument`s own worker, so they are carried as owed on `㊼ ①` rather than assumed equal; CAMB`s are `3.0440` and `0.245585`",
+  "Ⓣ⓹ᵃ ⛔ AND THE EQUIVALENT `N_eff` SHIFT IS `+0.002790`, twenty times below the `0.05` registered: the thermodynamic difference is far too small to read as a radiation-content equivalent at all. ⇒ `cc66`s `㊻` ranking of `N_eff` as the template that takes most of `Δ` therefore CANNOT be a thermodynamic `N_eff` difference between the codes -- the template resembles `Δ`, and the quantity it moves does not differ",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "ratio_is_rD_over_rs": 0.0,
+ "refuted": {
+  "Ⓣ⓶ `θ_D/θ_*` differs by MORE than `θ_*` does and by more than 1 per cent": "Ⓣ⓶ᵃ",
+  "Ⓣ⓹ the ratio difference converts to an equivalent `N_eff` shift of magnitude above 0.05": "Ⓣ⓹ᵃ"
+ },
+ "reused": false,
+ "revision": "r7980",
+ "seconds": 1.6720128059387207,
+ "shared_point": {
+  "H0": 68.0372665001669,
+  "NS": 0.9572983225385446,
+  "OM": 0.30267205000051683,
+  "Sigma": 0.0,
+  "TAU": 0.05595512317446466,
+  "WB": 0.022206733902436996
+ },
+ "table": {
+  "r_D  = 1/k_D [Mpc]": {
+   "camb": 7.145301389340743,
+   "instrument": 7.145519780316627,
+   "per_cent": 0.0030564277695876996
+  },
+  "r_s(z_*)  [Mpc]": {
+   "camb": 145.1200839817595,
+   "instrument": 145.40421940023816,
+   "per_cent": 0.1957933117750832
+  },
+  "the projection [Mpc]": {
+   "camb": 13955.744866597168,
+   "instrument": 13956.159204856778,
+   "per_cent": 0.0029689440697699965
+  },
+  "theta_*": {
+   "camb": 0.010398591072634317,
+   "instrument": 0.010418665465394278,
+   "per_cent": 0.19304916040778775
+  },
+  "theta_D  (as_is)": {
+   "camb": 0.0005119971350610527,
+   "instrument": 0.0005119975829617914,
+   "per_cent": 8.748110253975483e-05
+  },
+  "theta_D/theta_*": {
+   "camb": 0.049237164100861826,
+   "instrument": 0.049142338302577956,
+   "per_cent": -0.192589886147021
+  },
+  "z_*": {
+   "camb": 1089.923737170305,
+   "instrument": 1090.0661727798513,
+   "per_cent": 0.013068401456783896
+  }
+ },
+ "theta_d_four_readings": {
+  "as_is": {
+   "per_cent": 8.748110253975483e-05,
+   "ratio_per_cent": -0.192589886147021,
+   "value": 0.0005119975829617914
+  },
+  "b_and_c": {
+   "per_cent": 14.167265708812081,
+   "ratio_per_cent": 13.947291419419482,
+   "value": 0.0005845331296066575
+  },
+  "b_numerator": {
+   "per_cent": 14.070195798762253,
+   "ratio_per_cent": 13.850408540953097,
+   "value": 0.000584036134448196
+  },
+  "c_projection": {
+   "per_cent": 0.0851842009669701,
+   "ratio_per_cent": -0.10765712825860918,
+   "value": 0.0005124332757295281
+  }
+ },
+ "visibility": {
+  "Z_REC": 1089.9,
+  "norm": 0.9999652054967139,
+  "peak_eta_LS": 282.14568916010614,
+  "width": 38.0480288147084
+ }
+}
