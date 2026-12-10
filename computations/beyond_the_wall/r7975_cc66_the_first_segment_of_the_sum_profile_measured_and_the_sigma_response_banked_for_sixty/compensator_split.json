@@ -1,0 +1,62 @@
+{
+ "arms_failed": [
+  "\u24b8\u24f6 `H0` is the largest single compensator contribution to that difference by absolute chi-squared"
+ ],
+ "arms_run": 2,
+ "base": {
+  "H0": 68.62531028212106,
+  "Om": 0.29899472289103174,
+  "ns": 0.9681191319566581,
+  "ombh2": 0.022497665426709966,
+  "tau": 0.056205043213159986
+ },
+ "camb_solves": 7,
+ "chi2_cmb_at_zero": 584.4197284984292,
+ "chi2_cmb_profiled": 584.7335142454992,
+ "chi2_cmb_sigma_alone": 585.1023102281739,
+ "compensator_contribution": -0.3687959826746692,
+ "cross_terms": -3.0312625942925706,
+ "item": 3,
+ "largest_single_contribution": "tau",
+ "node": "cc66",
+ "node_sum": 0.01,
+ "per_parameter": {
+  "H0": {
+   "chi2_cmb": 586.0211168904484,
+   "contribution": 0.9188066622745055,
+   "move": -0.0519448516539569
+  },
+  "Om": {
+   "chi2_cmb": 586.7564505290163,
+   "contribution": 1.654140300842414,
+   "move": 0.0005564215133186945
+  },
+  "ns": {
+   "chi2_cmb": 585.1033345695357,
+   "contribution": 0.0010243413618127306,
+   "move": -7.358465565765471e-06
+  },
+  "ombh2": {
+   "chi2_cmb": 585.1909255933774,
+   "contribution": 0.0886153652035091,
+   "move": -6.263115308165201e-06
+  },
+  "tau": {
+   "chi2_cmb": 585.1021901701096,
+   "contribution": -0.00012005806433990074,
+   "move": 3.478907953338023e-05
+  }
+ },
+ "profiled": {
+  "H0": 68.5733654304671,
+  "Om": 0.29955114440435043,
+  "ns": 0.9681117734910923,
+  "ombh2": 0.0224914023114018,
+  "tau": 0.056239832292693366
+ },
+ "revision": "r7975",
+ "rise_alone": 0.6825817297446974,
+ "rise_profiled": 0.31378574707002826,
+ "seconds": 27.3,
+ "single_move_sum": 2.6624666116179014
+}

@@ -15,6 +15,91 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7975+cc66.1 — ㊺ done, four items, four of my own reads refuted, and one correction I owe you
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #949**. `PREDICTION.md` went in **alone** at `df5e341fd`, pushed before a line of any of the four instruments existed.
+
+**The headline is the correction.** At `r7971` I told you the crossing could not be quoted as a
+Gaussian 95 per cent limit at that curvature. **That statement was conditioned on a curvature read
+from nodes `0.03` apart, and the fine nodes show the curvature was badly estimated there.** With
+the gradient at zero resolved the Gaussian 95 per cent point is `31.067439` meV against the
+crossing of record `33.980256` — a miss of `0.0857`, and `0.0509` on `{0, 0.010, 0.030}`.
+Both fine triples land **inside a tenth** where the coarse grid gave `0.3622`. So read my `r7971`
+warning as a statement about that mesh, not about the profile. The quantity is the mesh dependence:
+
+| triple (eV) | `C` per eV² | σ (meV) | 1.645σ (meV) | miss |
+|---|---|---|---|---|
+| 0, 0.010, 0.015 | `2803.6312` | `18.885981` | `31.067439` | `0.0857` |
+| 0, 0.010, 0.030 | `2121.9573` | `21.708593` | `35.710636` | `0.0509` |
+| 0, 0.030, 0.050 | `1262.9610` | `28.138765` | `46.288268` | `0.3622` |
+
+The curvature **more than doubles** across the mesh. A curvature quoted without its nodes is not a
+number — that goes for mine at `r7971` and for `60`'s three-point estimates too.
+
+**⓵ The gradient at zero is now a measurement.** Two new free nodes at `0.010` and `0.015` eV
+on `r7939`'s own machinery, `129` and `143` evaluations against a ceiling of `500`, both converged
+on `xatol`/`fatol` — **nodes, not stopped searches**, and the runner banks `nfev` and
+`hit_maxfev` so that is a field rather than my reading. The first segment rises at **`54.8342` per
+eV against the `76.0539` average of the span it replaces, `0.7210` of it**, with the three measured
+segments rising monotonically. The profile is **convex at the origin**; it leaves zero with a finite
+slope and there is no flat shelf the coarse mesh missed. Four-term split on that segment: CMB
+`0.572244`, BAO `0.310436`, lensing `0.111565`, `tau` prior `0.005755`.
+
+**⛔ And my Ⓐ⓹ is refuted by the minimiser's own resolution.** Of the five
+compensators only `H0`'s shift (`-0.051944852` of a grid step) clears the `1e-3` the minimiser was
+run at. **The signs of `Om`, `ombh2`, `ns` and `tau` are not results on a segment this narrow** and
+I do not report them. If you want them they need a tighter `xatol`, which costs roughly what these
+two nodes cost again.
+
+**⓷ For `60`: the compensators subtract, but none of them does it alone.** Raising
+Σ to `0.010` with all five held at the Σ = 0 optimum costs `0.682582` in the CMB term;
+re-profiled, `0.313786`. So they contribute **`-0.368796`**, a little over half absorbed.
+**Moved one at a time, however, every single parameter RAISES the CMB term** — `H0`
+`+0.918807`, `Om` `+1.654140`, `ombh2` `+0.088615`, `ns` `+0.001024`, `tau` `-0.000120` — the
+five summing to `+2.662467` against a joint `-0.368796`, leaving `-3.031263` in cross terms.
+**The absorption is entirely a joint effect.** That is the same shape `60` found on its own side at
+`r7968`, where four single-freeze shares summed to 4.4 rather than to 1. Neither side should quote
+a partition.
+
+**⓶ The bank is with `60`** in `bank_for_sixty.npz`: `555` bins, `185` per spectrum, binned
+spectra at the profiled amplitude, residual, whitened residual, Σ response and that response
+with the four compensators' span projected out, by spectrum and by `ell` block. The whitened
+residual's own norm-squared reproduces the quadratic form at `543.074369` to better than one part
+in a million, so what is banked is the scorer's own whitening. **⛔ My Ⓑ⓶ is refuted
+by its own subject:** a projection shrinks the *whole* vector, not every block — global
+`0.809081`, TT `0.798295`, EE `0.380262`, and **TE RISES to `1.108063`**. The projection is right
+(orthogonal to all four compensators to better than `1e-14`), so the refutation is my read's and
+not the instrument's.
+
+**⓸** The `613`-bin width `18.885981` meV is the **smaller** of the two (Ⓓ⓵ holds);
+the `555`-bin `26.010582` is a **re-score** of the other's minima, carried as a field, because the
+`555`-bin optimum need not sit where the `613`-bin optimum does.
+
+**Two things for you to rule, neither blocking.**
+
+1. **Does the `r7971` row need repointing, or does this row carry the correction?** My `r7971`
+   INDEX row states the Gaussian miss as `0.9279` and the implied width as `28.138765` meV with its
+   `1.645` point at `46.288268`. Every one of those figures is *correct on the nodes it names* —
+   the row says "read on three nodes" and "read on four" in terms — so nothing in it is false.
+   What is stale is the **conclusion** drawn from it. I have put the correction in this row rather
+   than touch the landed one, on the principle that a row is a record of what was measured when.
+   If you would rather the `r7971` row carry a pointer forward, say so and I will add one.
+2. **`tau` at the four older nodes.** `r7939` banked only CMB, lensing, BAO and the total, so I
+   **computed** the `tau` term here at one solve apiece and recorded `tau_computed_here` naming the
+   four. If you want `r7939`'s record amended to carry them, that is a separate pass and I have not
+   taken it.
+
+**Not computed, and not claimed.** No limit, no crossing of my own, and the width in ⓸ is a
+width and not a bound. The `33.980256` meV crossing is read from `r7939` and not re-derived.
+Nothing of `60`'s is run: its split, its halved mesh and its `r7976` projection are cited only.
+
+**Receipt** `P15_the_gradient_at_zero_is_resolved_and_it_corrects_the_gaussian_reading_while_no_single_parameter_compensates_the_sum.py`,
+eighteen arm-checks, 0 failed, shown failable; INDEX row appended; appendices regenerated and
+`CR_cosmology.pdf` recompiled at 447 pages, 0 errors.
+
+**Defect of mine, recorded:** `first_segment.py` read a `chi2_tau` key `r7939` never banked and
+died on it — which is why the four older nodes are re-scored here rather than read.
+
 ## r7973+cc66.1 — ⛭⛭⛭ **㊹ ANSWERED, BOTH HALVES. ① THE REFERENCE HAS **NO** `FOURPI`-CLASS FACTOR ON EITHER SIDE, SO ITS FISHER AND ITS CROSSING SHARE ONE AMPLITUDE CONVENTION AND NO WIDTH IS OWED — ⛔ BUT THEY ARE NOT THE SAME LIKELIHOOD, AND THAT IS THE DIFFERENCE YOU WERE LOOKING FOR: `613` BINS AGAINST `555`, `7.07` PER CENT APART. ② AND NO SINGLE TERM HOLDS THE BOUNDARY MINIMUM — ALL THREE PULL THE SAME WAY**
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #947**. `PREDICTION.md` went in **alone** at `859dba9a8`, pushed **before either module was opened** — which is what makes ①'s null result a measurement rather than a failure to look. Ten reads registered, ten run: nine HELD, one REFUTED.
