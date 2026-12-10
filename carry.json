@@ -3076,46 +3076,6 @@
   }
  },
  "claude/shadow-of-existence-setup-6awafl": {
-  "suite": {
-   "receipts/L257_the_label_did_double_duty/V1_a_strike_that_reads_as_done_and_a_paper_that_says_otherwise.py": {
-    "gates": [
-     "\u24f9\u1d47"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48368125422",
-    "since": "e132545ca029e9dc274bd3904135db6e242debbb"
-   },
-   "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
-    "gates": [
-     "(ii) CR_cosmology sec:refit-bound: ['#"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48368125422",
-    "since": "e132545ca029e9dc274bd3904135db6e242debbb"
-   },
-   "receipts/P15_CR_cosmology/P15_at_its_own_preferred_H0_the_crossing_arm_predicts_the_acoustic_comb_with_no_fitted_number.py": {
-    "gates": [
-     "\u26ed\u26ed\u26ed ** AND HERE IS THE PARTING `cc#.#`",
-     "\u26ed\u26ed\u26ed ** \u24c3\u2460 EVERY ONE OF THIS RECEIPT'S SE"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48368125422",
-    "since": "e132545ca029e9dc274bd3904135db6e242debbb"
-   },
-   "receipts/P15_CR_cosmology/P15_both_mechanisms_contribute_at_unit_amplitude_and_the_located_step_is_the_kernels_because_the_source_template_is_flat_in_ell.py": {
-    "gates": [
-     "# of # gates; # failure(s): \u26ed\u26d4 `r#`",
-     "\u26ed\u26d4 `r#` ** \u2469 AND THE SENTENCE THIS VE"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48376787295",
-    "since": "fe7f09679dcdab2584963d9158e495d0db6786a6"
-   },
-   "receipts/P15_CR_cosmology/P15_the_located_transition_is_beyond_a_million_step_free_surrogates_and_the_source_exclusions_printed_clause_is_licensed_only_at_the_two_wider_smoothings.py": {
-    "gates": [
-     "# of # gates; # failure(s): \u26ed\u26d4 `r#` *",
-     "\u26ed\u26d4 `r#` ** AND THE SCOPE OF THE PRINT"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48368125422",
-    "since": "e132545ca029e9dc274bd3904135db6e242debbb"
-   }
-  },
   "tolerance": {
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48389778326",
