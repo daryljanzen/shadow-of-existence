@@ -1,0 +1,32 @@
+{
+  "amplitude": 10814.090606786407,
+  "arms_failed": [],
+  "arms_run": 3,
+  "banked_norm": 7.331482922268149,
+  "banked_projection": -0.7042467151104972,
+  "bins": 555,
+  "camb_solves": 0,
+  "delta_norm_F": 7.331482922268149,
+  "delta_projection": -0.7042467151104972,
+  "delta_whitened_norm_all": 7.33148292226815,
+  "delta_whitened_norm_in_window": 3.693529995982956,
+  "item": "(1) step one: rebuild 60`s Delta and spend the STOP",
+  "livelens": true,
+  "norm_relative": 0.0,
+  "point": {
+    "TAU": 0.05595512317446466,
+    "x1": 0.31863325008344545,
+    "x2": -0.821863333298879,
+    "x3": -0.24158262195375557,
+    "x4": -0.38508387307276415
+  },
+  "pol_dir": "pol_full",
+  "projection_relative": 0.0,
+  "reference_amplitude": 0.9964444913357998,
+  "residual_projection": 0.7914345264083306,
+  "revision": "r7977",
+  "seconds": 1.3033220767974854,
+  "window_TE": 78,
+  "window_TT": 78,
+  "window_bins": 156
+}
