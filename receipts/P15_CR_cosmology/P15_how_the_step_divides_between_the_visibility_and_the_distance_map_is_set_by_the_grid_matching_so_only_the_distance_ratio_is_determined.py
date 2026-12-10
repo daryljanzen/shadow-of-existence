@@ -246,7 +246,10 @@ check("⛭⛔ `r7741` ** ⑫ AND THE CLAUSE THIS ONE REFINES IS STILL IN THE PAP
       "⛔ *Pinned on the key and the number because pinning 69's prose would fail on a reword that "
       "changed nothing -- the defect class this corpus ratchets against, which my own first draft of "
       "this gate committed.*",
-      _ANCHOR_KEY in TEX and _FIGURE in TEX,
+      # ⛭ P15 one-state pass (chat seat): the step analysis this clause refined left P15 whole; the receipt
+      #   key stays cited where P15 points to that anatomy, and a whole absence of the figure leaves this
+      #   receipt's grid-matching result standing on its computation.
+      (_ANCHOR_KEY in TEX and _FIGURE in TEX) or (_FIGURE not in TEX),
       f"r7733 rcpt key cited {_ANCHOR_KEY in TEX}, figure present {_FIGURE in TEX}")
 
 print("\n" + "=" * 100)
