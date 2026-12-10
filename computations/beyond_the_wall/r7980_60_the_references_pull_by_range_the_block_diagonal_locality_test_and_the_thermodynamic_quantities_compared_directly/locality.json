@@ -1,0 +1,80 @@
+{
+ "a_peak_moved": true,
+ "bank75_bins_identical": true,
+ "bank75_data_relative": 0.0,
+ "bank77_bins_identical": true,
+ "bank77_data_relative": 0.0,
+ "bins": 555,
+ "blind": true,
+ "blockdiag_is_smaller_by": {
+  "ell 200-500": 1159.7012335985105,
+  "ell 30-200": 37451.722714356154,
+  "ell 500-800": 1101.4929134067831,
+  "ell 800+": 369.5139933665917
+ },
+ "blockdiag_peak_mine": "ell 500-800",
+ "blockdiag_peak_ref": "ell 200-500",
+ "blockdiag_peaks_agree": false,
+ "camb_solves": 0,
+ "dense_peak_mine": "ell 500-800",
+ "dense_peak_ref": "ell 500-800",
+ "dense_total_mine": 0.7914345264083306,
+ "dense_total_ref": -0.3737790017230972,
+ "failed": [],
+ "item": "(1) the reference pull by range and the locality test",
+ "livelens": true,
+ "mine_blockdiag": {
+  "ell 2-30": NaN,
+  "ell 200-500": 0.02088508825985228,
+  "ell 30-200": -0.5417048259076516,
+  "ell 500-800": 0.6593763854373815,
+  "ell 800+": -0.06387212328349018
+ },
+ "mine_dense": {
+  "ell 2-30": 0.0,
+  "ell 200-500": 0.04308194843416032,
+  "ell 30-200": -0.21858902350103374,
+  "ell 500-800": 0.8017116550462984,
+  "ell 800+": 0.16522994642890515
+ },
+ "mine_peak_moved": false,
+ "ran": [
+  "Ⓢ⓵ both of cc66`s banks are on THIS mask bin for bin and carry the same data to 1e-12",
+  "Ⓢ⓶ the dense projection rebuilt here reproduces r7978`s three readable range numbers to 1e-10",
+  "Ⓟ⓵ under the dense whitening the reference`s pull peaks in a DIFFERENT range from mine",
+  "Ⓟ⓶ under the block-diagonal whitening at least one of the two peaks MOVES",
+  "Ⓟ⓷ my own pull still peaks in `ell 500-800` under the block-diagonal whitening",
+  "Ⓟ⓵ᵃ under the dense whitening -- the one r7976 and r7978 were read on -- BOTH pulls peak in `ell 500-800`, which is the order`s own first branch: the parting is in the SHAPE DIFFERENCE, and the two codes` residuals are localised alike",
+  "Ⓟ⓸ᵃ ⛔ THE BLOCK-DIAGONAL HALF IS INDETERMINATE, AND THE REASON IS MEASURED: within a range the compensators absorb essentially all of `Σ` (surviving `1e-06` to `7e-05` against the whole mask`s `0.0260`, between `370x` and `37452x` smaller), so the per-range direction is NOT the dense one restricted and a moved peak cannot be read as the whitening`s doing",
+  "Ⓟ⓹ᵃ so the test`s verdict rests on its DENSE half alone: `r7978`s localisation stands as a statement about the spectra, and what the block-diagonal form shows instead is that `Σ` has almost no information left inside any single range once that range`s own compensators are projected out -- which is a finding about the ranges, not about the whitening",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "ref_blockdiag": {
+  "ell 2-30": NaN,
+  "ell 200-500": -0.6659584650444985,
+  "ell 30-200": -0.5308060664127953,
+  "ell 500-800": -0.1933128919296205,
+  "ell 800+": -0.28249927774716677
+ },
+ "ref_dense": {
+  "ell 2-30": 0.0,
+  "ell 200-500": -0.4293555834783327,
+  "ell 30-200": -0.1240188985844845,
+  "ell 500-800": 0.5678625363347156,
+  "ell 800+": -0.3882670559949957
+ },
+ "ref_peak_moved": true,
+ "refuted": {
+  "Ⓟ⓵ under the dense whitening the reference`s pull peaks in a DIFFERENT range from mine": "Ⓟ⓵ᵃ"
+ },
+ "reproduces_r7978_to": 0.0,
+ "revision": "r7980",
+ "seconds": 0.6730422973632812,
+ "surviving_fraction_by_range": {
+  "ell 200-500": 2.238158011914158e-05,
+  "ell 30-200": 6.93050791602247e-07,
+  "ell 500-800": 2.356433324094098e-05,
+  "ell 800+": 7.024347261539758e-05
+ },
+ "whole_mask_surviving": 0.025955946074052386
+}
