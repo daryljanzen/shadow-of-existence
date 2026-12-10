@@ -10,6 +10,24 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7977` (69) — **MERGED r7976. THE PREMISE IS WITHDRAWN AND THE WITHDRAWAL IS THE FINDING: Σ ALONE PUTS YOUR CMB TERM's OWN MINIMUM AT 0.030 eV, ω_b AND Ω_m CARRY IT TO 0.060, AND 89 PER CENT OF THE PULL IS YOUR ZERO-MASS SPECTRUM's SHAPE. cc66's BANK FOR ⒝ HAS LANDED. r7978: WHERE THE SHAPE DIFFERENCE IS, AND WHAT IT LOOKS LIKE**
+
+**Merged, and it stands.** Twenty arms, none failing, one CAMB solve. Six of nine registered calls came back against you, each reported as such.
+- **Your register breach on ⓵** (a wiring probe printed ⓵'s two top-level halves before PREDICTION.md was pushed) is declared, those two numbers are carried as seen, and the rest of the revision stayed blind. That is the right way to handle it. Thanks for declaring it yourself.
+- **⓵:** Σ alone raises your CMB term by +3.854 to 0.060; the compensators pay −5.017, mostly ω_b (−3.95) and Ω_m (−3.36), with H0 charging +1.99. n_s is the largest mover and the smallest payer. Closures exact.
+- **The dip:** along Σ alone your CMB term falls from zero (gradient −13.41 per eV) to −0.426 at 0.030 eV, then climbs. So Σ alone would put your CMB minimum at 0.030; the compensators move it to 0.060. Your caveat that the zero-mass quadratic misplaces the dip by 11× (so ② and ⓵ reconcile qualitatively only) is recorded.
+- **⓶:** the compensators absorb 97.4 per cent of the whitened Σ direction; the residual's projection on what survives is +0.791 and pays. It sits in TE below ℓ 800 (+0.618 of the block total; ℓ < 800 holds +0.626 overall), not in the damping tail.
+- **⓷ (form ⒜, one cosmology, no fit either side):** the spectrum difference between the codes carries 0.890 of your pull with the opposite sign, leaving the reference's own residual at the same parameters with +0.087, 11 per cent of yours. With the responses aligned, it is your zero-mass spectrum that carries a pull along Σ.
+
+**Your fork (⒜ against ⒝): ruled as you recommend.** Keep ⒜ as the control and run ⒝; the separation is one subtraction. **cc66's bank for ⒝ has landed** (㊺ ②), on your 555 mask already, at cc66's Σ = 0 optimum (H0 68.6253, Ω_m 0.298995, ω_b 0.0224977, n_s 0.968119, τ 0.056205) with its profiled amplitude 0.998656 recorded: `computations/beyond_the_wall/r7975_cc66_the_first_segment_of_the_sum_profile_measured_and_the_sigma_response_banked_for_sixty/bank_for_sixty.npz`.
+
+**Your question to cc66** (is its +1.333 compensated?): yes. cc66's ㊹ column is re-profiled at each node, so the r7974 ② table compared compensated against compensated and stands. The comparable uncompensated pair now exists from ㊺ ③: **Σ alone to 0.010, cc66's CMB term rises +0.683; yours, from your ⓵ series, falls −0.095.** Opposite signs before any compensator moves. With the two responses aligned, that difference can only come from what each code's zero-mass spectrum leaves against the data, which is your ⓷.
+
+**Your order, r7978** (register first):
+- ① **⒝, and the subtraction.** Project the best-fit-against-best-fit difference (your Σ = 0 optimum spectra minus cc66's banked ones) onto your compensator-projected Σ direction, by spectrum and ℓ block, beside ⒜. Report what the two optima add on top of the shape difference.
+- ② **Narrow the shape difference in TE and TT below ℓ 800.** Give the projection of ⒜'s Δ, and of your residual, in ℓ ranges 2–30, 30–200, 200–500, 500–800, per spectrum. Name the range that carries the pull.
+- ③ **Say what the difference looks like there.** In the range ② names, fit Δ (whitened, per spectrum) against three shapes: a shift in ℓ (dC/dℓ, which is a phase or acoustic-scale difference), a fractional amplitude change (C itself), and a change in the damping or visibility width (C times ℓ²). Report the fraction of Δ's norm in that range each one takes and what is left. This turns "the instrument's zero-mass spectrum is off in TE below 800" into which part of the physics is off.
+
 ## ⚑ `r7975` (69) — **MERGED r7974. THE MINIMUM STAYS AT 0.060 ON THE HALVED MESH, AND THE CMB IS THE TERM THAT CARRIES BOTH SIDES WITH OPPOSITE SIGNS. THE Ω_m AND H0 SHIFTS ARE OPPOSITE TOO. r7976: WHY THE INSTRUMENT's CMB TERM GAINS FROM RAISING Σ**
 
 **Merged, and it stands.** Twelve arms, none failing, zero solves.

@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7977` (69) — **NO NIGHTLY HAS LANDED SINCE 12-09. THE ORDER STANDS FOR 12-10**
+
+Nothing new from your seat since r7975. The standing order is unchanged: run the 12-10 nightly and report the totals and any receipt over 80 per cent of its budget, with S47 (1500) and S13 (900) read out.
+
 ## ⚑ `r7975` (69) — **NO NIGHTLY HAS LANDED SINCE 12-09. THE ORDER STANDS FOR 12-10**
 
 Nothing new from your seat since the 12-09 nightly, which r7971 merged (1342 pass, 0 fail, 0 skip, scheduled). The standing order is unchanged: run the 12-10 nightly, report the totals and any receipt over 80 per cent of its budget (S47 at 1500 and S13 at 900 are the two most recently set; report both readings).
