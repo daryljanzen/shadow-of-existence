@@ -1,0 +1,222 @@
+\documentclass[aps,prd,reprint,superscriptaddress,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{amsthm}
+\usepackage{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+
+\begin{document}
+
+\title{The microwave background of a universe continued from gravitational collapse:\\ coherent acoustic phases without inflation, an inherited spectrum, and a low-multipole floor}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\begin{abstract}
+We derive the cosmology of a construction in which gravitational collapse continues, through the branch point $r=0$ of the comoving law, as the expanding Kantowski--Sachs region of the degenerate (Nariai) Schwarzschild--de~Sitter geometry, whose comoving areal radius follows the flat-$\Lambda$CDM law $r\propto\sinh^{2/3}(3\tilde\tau/2\alpha)$ exactly. Read as a flat Friedmann universe carrying measured content, its expansion history is flat $\Lambda$CDM with radiation; the amplitude of the law is fixed by $\Lambda$, the matter-to-$\Lambda$ ratio is a clock, $\Omega_m=2/(x_0^{3}+2)$ with $x_0$ the present areal radius in units of the degenerate horizon, and acceleration begins exactly when the comoving areal radius passes that horizon. Approaching the branch point on the collapsing interior the comoving Hubble rate diverges, so every mode is outside the Hubble radius when the plasma is handed over: one datum per mode crosses, and the acoustic phases are coherent with no inflationary epoch. The collapse leg near the branch point is a matter-dominated contraction, whose vacuum transfer is scale-invariant but some $10^{103}$ short of the observed amplitude at the mass the construction allows; the primordial spectrum is therefore classical content inherited from the collapse, with no inflationary consistency relation, and the tensor floor, $\sim5\times10^{-111}$, puts primordial $B$-modes a hundred orders below any sensitivity, an observed signal measuring the parent's tensor-to-scalar ratio. Run through a Boltzmann transfer from the handover, the temperature spectrum sits level with flat $\Lambda$CDM's against Planck~2018, the angle and the baryon-acoustic distances agreeing inside the distances' own width; the exposed signature is the diffusion-scale ratio $\theta_D/\theta_*$. If the primordial source is carried by the closed layer of the construction while photons propagate on its flat slicing, the low multipoles show a parameter-free deficit with its minimum at $\ell=4$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+The hot big bang needs four things from its initial conditions that its own dynamics do not supply: correlations on scales outside the Hubble radius at recombination, a common temporal phase for the acoustic modes of each wavenumber, spatial flatness, and a nearly scale-invariant spectrum of a definite amplitude. Inflation supplies all four by an added epoch of accelerated expansion. The second is the sharpest of them observationally: the regular comb of acoustic peaks requires that the modes of a given wavenumber oscillate in phase, which they do if each was frozen outside the Hubble radius and released with no independent velocity~\cite{AlbrechtCoulsonFerreiraMagueijo1996,HuWhite1996,Dodelson2003}. A contracting phase can freeze modes as well as an expanding one can, because in contraction the comoving Hubble rate grows; this is the basis of the bouncing alternatives~\cite{BrandenbergerPeter2017,BattefeldPeter2015}, among them the matter bounce, whose contracting matter-dominated phase is the dual of de~Sitter expansion for the spectrum it freezes from vacuum~\cite{Wands1999,FinelliBrandenberger2002}. Those alternatives carry two standing difficulties: a bounce in general relativity needs the null energy condition violated, and what passes through it depends on how the perturbations are matched across it~\cite{DurrerVernizzi2002,Lyth2002}.
+
+This paper derives the cosmology of a construction in which collapse continues as an expanding universe with no bounce~\cite{JanzenP7}. The collapse does not turn around at a finite density. Its comoving law is one analytic curve that runs through the branch point $r=0$, where the areal radius vanishes, onto the expanding Kantowski--Sachs region of the degenerate Schwarzschild--de~Sitter member, and the expanding branch is the flat-$\Lambda$CDM scale factor exactly. Nothing is reflected, and no energy condition is violated: the continuation is analytic, a body is not carried through the branch point, and what is carried through is the frozen perturbation content~\cite{JanzenP7}. The question this paper answers is what that arrangement gives for the observable universe.
+
+The paper is hypothetico-deductive. The assumptions are stated in Sec.~\ref{sec:assumptions} and are not argued for here; everything after them is derived with standard tools, and the computations behind every figure quoted are in the public repository of the programme~\cite{JanzenCR}. The results are these.
+
+\begin{enumerate}
+\item The expansion history is flat $\Lambda$CDM with radiation. The amplitude of the comoving law is set by $\Lambda$, so the matter-to-$\Lambda$ ratio is a reading of cosmic epoch, and the onset of acceleration is the epoch at which the comoving areal radius passes the degenerate horizon $\alpha/\sqrt3$ (Sec.~\ref{sec:history}).
+\item Approaching the branch point on the collapsing interior, every mode is outside the comoving Hubble radius, whatever its wavenumber and whatever the radiation content. What is handed to the expanding universe is one datum per mode, so the acoustic phases are coherent without an inflationary epoch (Sec.~\ref{sec:handover}).
+\item The vacuum cannot be the source of the spectrum. The collapse leg near the branch point is a matter-dominated contraction and freezes a scale-invariant spectrum from vacuum, but at the mass the construction allows it falls short of the observed amplitude by some $10^{103}$. The primordial spectrum is classical content inherited from the collapse, as the baryon-to-photon ratio is, with no inflationary consistency relation, and the tensor floor puts primordial $B$-modes a hundred orders below any sensitivity (Sec.~\ref{sec:amplitude}).
+\item The degenerate horizon isotropizes what passes it: every harmonic above the monopole is a heavy field of its $\mathrm{dS}_2$ factor (Sec.~\ref{sec:isotropy}).
+\item Run through a Boltzmann transfer from the handover, the temperature spectrum sits level with flat $\Lambda$CDM's against Planck~2018, and the exposed signature is the ratio of the diffusion and acoustic angles (Sec.~\ref{sec:spectrum}).
+\item If the primordial source is carried by the closed layer of the construction while photons propagate on its flat slicing, the low multipoles show a parameter-free deficit whose minimum falls at $\ell=4$ (Sec.~\ref{sec:lowell}).
+\end{enumerate}
+
+Units are $G=c=1$ where not stated, and $\alpha=\sqrt{3/\Lambda}$ is the de~Sitter radius.
+
+\section{Assumptions}\label{sec:assumptions}
+
+\emph{(B1) The construction.} Gravitational collapse continues as in Ref.~\cite{JanzenP7}: the collapse is continued through the branch point $r=0$ of its comoving law onto the expanding Kantowski--Sachs region of the Schwarzschild--de~Sitter geometry
+\begin{equation}
+\dd s^{2}=-f(r)\,\dd t^{2}+f(r)^{-1}\dd r^{2}+r^{2}\dd\Omega^{2},\qquad f(r)=1-\frac{2M}{r}-\frac{r^{2}}{\alpha^{2}},
+\label{eq:SdS}
+\end{equation}
+with the degenerate member selected, $9\Lambda M^{2}=1$, $M=\alpha/3\sqrt3$, whose horizons coincide at $r_{N}=\alpha/\sqrt3$. The comoving congruence is the radial geodesics of unit Killing energy, along which
+\begin{equation}
+\Bigl(\frac{\dd r}{\dd\tilde\tau}\Bigr)^{2}=\frac{2M}{r}+\frac{r^{2}}{\alpha^{2}},\qquad r(\tilde\tau)=\bigl(2M\alpha^{2}\bigr)^{1/3}\sinh^{2/3}\!\Bigl(\frac{3\tilde\tau}{2\alpha}\Bigr),
+\label{eq:law}
+\end{equation}
+and in comoving coordinates $\tilde\tau=\tau+\chi$ the metric is
+\begin{equation}
+\dd s^{2}=-\dd\tau^{2}+\bigl(\partial_{\chi}r\bigr)^{2}\dd\chi^{2}+r^{2}\dd\Omega^{2},\qquad r=r(\tau+\chi),
+\label{eq:lemaitre}
+\end{equation}
+whose slices of constant $\tau$ are Euclidean~\cite{Lemaitre1949,Podolsky1999,JanzenP7}. The selection of the member is derived in Ref.~\cite{JanzenP7} from the way the collapse meets its horizon; here it is taken as given.
+
+\emph{(B2) The observables.} The observable universe is read along the comoving congruence on its Euclidean slicing: as a spatially flat Friedmann universe whose scale factor is the comoving areal radius $r(\tilde\tau)$, whose cosmic time is $\tilde\tau$, and whose redshift is $1+z=r(\tilde\tau_0)/r(\tilde\tau_e)$.
+
+\emph{(B3) The content.} Radiation, baryons, cold dark matter and neutrinos are measured content, and their perturbations evolve on the background of (B2) by the Einstein equations and standard microphysics. Radiation does $p\,\dd V$ work on the Misner--Sharp mass of each comoving sphere~\cite{MisnerSharp1964}, so that mass is not constant when radiation is present.
+
+\emph{(B4) The inheritance.} The baryon-to-photon ratio, and the amplitude and tilt of the primordial curvature spectrum, are boundary data that the collapse hands over at the branch point; they are measured, not derived.
+
+\emph{(B5) The closed layer.} Used in Sec.~\ref{sec:lowell} only: the primordial source is carried by the closed layer of the construction, a three-sphere of radius $r(\tilde\tau)$, and so has that sphere's discrete harmonic spectrum, while photons propagate on the flat slicing of (B2).
+
+(B1) is the construction of the companion paper, and its motivation lies in the programme of which both are part~\cite{JanzenCR}. (B2) is the statement that the universe we observe is the comoving congruence's: on the slicing of constant $\tau$ the geometry is flat, the congruence is geodesic, and each member reads the same law~\eqref{eq:law}. (B3) and (B4) are what the standard cosmology assumes of its content and its primordial spectrum. (B5) is the one assumption that has no counterpart in the standard cosmology; the result that rests on it is kept to its own section, and nothing else in the paper depends on it.
+
+\section{The expansion history}\label{sec:history}
+
+\emph{The law and its amplitude.} By (B2), $H=\dd\ln r/\dd\tilde\tau$, and Eq.~\eqref{eq:law} is the Friedmann equation of matter and a cosmological constant,
+\begin{equation}
+H^{2}=\frac{2M}{r^{3}}+\frac{1}{\alpha^{2}},
+\label{eq:friedmann}
+\end{equation}
+with the mass term in the role of the matter density. In the standard cosmology the scale factor is normalised arbitrarily and the matter density is an initial condition. Here $r$ is an areal radius and the mass is fixed by the selection, so the amplitude of the law is a length set by $\Lambda$ alone, $(2M\alpha^{2})^{1/3}=2^{1/3}/\sqrt\Lambda$, and Eq.~\eqref{eq:friedmann} has one parameter and no free initial condition.
+
+\emph{The matter density is a clock.} Write the present areal radius in units of the degenerate horizon, $x_0=r(\tilde\tau_0)/r_{N}$. Since $2M\alpha^{2}=2r_{N}^{3}$ at the selected mass, Eq.~\eqref{eq:friedmann} gives at the present epoch
+\begin{equation}
+\frac{\Omega_m}{\Omega_\Lambda}=\frac{2}{x_0^{3}}=\operatorname{csch}^{2}\!\Bigl(\frac{3\tilde\tau_0}{2\alpha}\Bigr),\qquad \Omega_m=\frac{2}{x_0^{3}+2},
+\label{eq:clock}
+\end{equation}
+so $\Omega_m$ records the epoch at which it is measured rather than an independent density, and
+\begin{equation}
+H^{2}(z)=\frac{1}{\alpha^{2}}\Bigl(1+\frac{2(1+z)^{3}}{x_0^{3}}\Bigr).
+\label{eq:rate}
+\end{equation}
+Equation~\eqref{eq:rate} is the flat-$\Lambda$CDM rate written in the construction's parameters, $\alpha$ and the epoch $x_0$.
+
+\emph{Acceleration begins at the degenerate horizon.} Differentiating Eq.~\eqref{eq:law}, $\ddot r=-M/r^{2}+r/\alpha^{2}$, which vanishes at $r^{3}=M\alpha^{2}$. At the selected mass $M\alpha^{2}=r_{N}^{3}$, so the expansion turns from decelerating to accelerating exactly when the comoving areal radius equals $r_{N}=\alpha/\sqrt3$, the radius of the degenerate horizon, which is also the photon-sphere radius $3M$ and the radius at which $f$ attains its maximum. The redshift of the onset is
+\begin{equation}
+1+z_{\mathrm{acc}}=x_0,
+\label{eq:zacc}
+\end{equation}
+a reading of the epoch with no density in it. In flat $\Lambda$CDM the onset is $(2\Omega_\Lambda/\Omega_m)^{1/3}-1$; Eqs.~\eqref{eq:clock} and~\eqref{eq:zacc} are that relation, and what the construction adds is that the radius at which it happens is a fixed fraction of the de~Sitter radius.
+
+\emph{Radiation.} The vacuum function $f$ carries $M$ and $\alpha$ and no radiation term, so the construction does not fix the radiation density, which is measured from the temperature of the microwave background. By (B3) radiation does work on each comoving sphere: the Misner--Sharp mass $m$ of the sphere of areal radius $r$ obeys $\dd m=-p\,\dd V=-4\pi r^{2}p\,\dd r$ along the congruence, and with $p=\rho/3$ the mass falls as one over the areal radius, $2m=2M+K/r$. The comoving law becomes $(\dd r/\dd\tilde\tau)^{2}=2m/r+r^{2}/\alpha^{2}$, and
+\begin{equation}
+H^{2}(z)=\frac{1}{\alpha^{2}}\Bigl(1+\frac{2(1+z)^{3}}{x_0^{3}}\Bigr)+H_0^{2}\,\Omega_r(1+z)^{4},
+\label{eq:rate-rad}
+\end{equation}
+with $K=H_0^{2}\Omega_r r_0^{4}$. This is the rate every quantity below is computed on. It returns Eq.~\eqref{eq:rate} to within one per cent below $z\approx67$; at recombination the radiation term is some thirty per cent of the matter term, and it dominates before equality.
+
+\emph{The distances.} Equation~\eqref{eq:rate-rad} is the flat-$\Lambda$CDM rate, so the construction meets the late-time data as flat $\Lambda$CDM does. Against the thirteen baryon-acoustic measurements of DESI DR2~\cite{DESI2025}, with the sound horizon accumulated on Eq.~\eqref{eq:rate-rad} from the handover, the fit is at $\chi^{2}/\mathrm{dof}=0.88$ with $H_0=68.5$ and $\Omega_m\simeq0.30$, and it degrades steeply toward higher $H_0$ ($10.7$ per degree of freedom at $H_0=73$). The construction therefore leaves the discrepancy with the local distance ladder~\cite{Riess2022} where the standard model leaves it. The acoustic angle computed on the same background agrees with the distances inside their own width: the measured angle~\cite{Planck2018} moves some $24$ of its standard deviations per unit of $H_0$, so at the matter density the distances fix it returns $H_0=68.40$, and at their $H_0$ it asks for $\Omega_m=0.2945$, a third of the distance fit's standard deviation in $\Omega_m$ from its best value. The angle is the sharper of the two measurements, and the two agree.
+
+\section{The handover}\label{sec:handover}
+
+The expanding universe begins at the branch point $r=0$, where $\tilde\tau=0$ and the redshift diverges. A comoving worldline cannot be continued through it; the curvature in a comoving observer's own time approaches $64/(27\tilde\tau^{4})$ at every mass~\cite{JanzenP7}. What is continued is the analytic comoving law, and what crosses on it is the perturbation content the collapse brings, provided that content arrives frozen. This section shows that it does, and what follows.
+
+The collapsing matter of the parent is, near its end, a closed or flat Friedmann interior of dust and radiation contracting toward $r=0$, the time reverse of Eq.~\eqref{eq:law} with radiation's term, $r\propto(\tilde\tau_{c}-\tilde\tau)^{2/3}$ while the dust dominates and $r\propto(\tilde\tau_{c}-\tilde\tau)^{1/2}$ once radiation does.
+
+\begin{proposition}[Every mode is frozen at the handover]\label{prop:census}
+On a Friedmann interior of dust and radiation contracting to $r=0$, and on the expanding universe of Eq.~\eqref{eq:rate-rad} leaving it, the comoving Hubble rate grows without bound as $r\to0$: on the expanding side it is $|\dd r/\dd\tilde\tau|=\bigl(2M/r+K/r^{2}+r^{2}/\alpha^{2}\bigr)^{1/2}$, in units in which the comoving scale factor is $r$, and on the collapsing side it has the same form with the interior's own constants and a curvature term. For every comoving wavenumber $k$ and every sound speed $c_s\le1$, $c_sk/|\dd r/\dd\tilde\tau|\to0$ at the branch point: every mode is outside the sound horizon and the Hubble radius there, on both sides.
+\end{proposition}
+
+\begin{proof}
+On either side the radicand diverges as the mass term over $r$ when there is no radiation and as the radiation term over $r^{2}$ when there is, while the curvature and $\Lambda$ terms stay bounded and $c_sk$ is bounded.
+\end{proof}
+
+The proposition is the contracting counterpart of horizon exit during inflation. A mode that was inside the Hubble radius earlier in the collapse oscillated; as the contraction accelerated it left the Hubble radius and froze, and it arrives at the branch point in its non-oscillating solutions. On the radiation-dominated stretch the exit happens at a fixed value of $kc_s\eta$ for every $k$, with $\eta$ the conformal time, so every mode leaves with the same phase and the collapse leg multiplies the frozen amplitude by a single, wavenumber-independent factor: in the potential, $0.4835\,\Psi_i$ against the $\Psi_i/2$ of a free oscillator released from rest. A frozen amplitude is a constant, and the analytic continuation of Ref.~\cite{JanzenP7} carries a constant unchanged.
+
+\begin{proposition}[Coherence]\label{prop:coherence}
+Each mode of wavenumber $k$ re-enters the Hubble radius on the expanding branch in one solution, the cosine mode of the acoustic oscillation, fixed up to a single amplitude, so the modes of a given $k$ share one temporal phase at recombination.
+\end{proposition}
+
+\begin{proof}
+By Proposition~\ref{prop:census} every mode leaves the branch point outside the Hubble radius. There the general solution for the curvature perturbation is a constant plus a decaying solution, and whatever amplitude the crossing gives the decaying one, it has decayed by re-entry, the scale factor having grown from zero by many orders in between. What survives is one number per mode, with no independent velocity, and the acoustic oscillation it seeds on re-entry is fixed up to that number. A second, independently specifiable datum per mode is what an incoherent source supplies, and its absence is what makes the phases common~\cite{AlbrechtCoulsonFerreiraMagueijo1996,HuWhite1996}.
+\end{proof}
+
+The proposition does not depend on how the growing solution of the contracting side is matched across the branch point, the question on which bouncing models divide~\cite{DurrerVernizzi2002,Lyth2002}: that question bears on the amplitude and the tilt of what survives, which Sec.~\ref{sec:amplitude} takes up, and not on its phase.
+
+The demonstration is quantitative and simple. Evaluating the tightly coupled mode function at last scattering with a common phase gives a sharp comb, while drawing the phase independently per mode leaves flat power, with a peak-to-trough contrast of order one~\cite{JanzenCR}. The positions of the peaks are not fixed by this argument; they are fixed by the transfer of Sec.~\ref{sec:spectrum}, which starts from the frozen state with nothing chosen per mode and returns the observed comb.
+
+\emph{Where the acoustic driving lives.} Every mode is outside the Hubble radius at the branch point, so each re-enters on the expanding side at its own epoch and meets there the rate of Eq.~\eqref{eq:rate-rad}. The modes entering while radiation dominates, all those above $\ell_{\mathrm{eq}}\simeq144$ at the epoch the distances fix, are driven by the decaying potential, as in the standard cosmology. On a radiation-free rate the potential equation of a pressureless component,
+\begin{equation}
+\Phi''+3\mathcal{H}(1+w)\Phi'+\bigl[2\mathcal{H}'+(1+3w)\mathcal{H}^{2}\bigr]\Phi+wk^{2}\Phi=0,
+\end{equation}
+contains no $k$ once $w=0$, and nothing would be imprinted; the driving is a consequence of the measured radiation and of nothing in the construction.
+
+\emph{The sound horizon has no lower endpoint to place.} The sound horizon $r_s=\int_{z_*}^{\infty}c_s\,\dd z/H$ is accumulated by the plasma from the handover, with $c_s$ the ordinary baryon-loaded sound speed and $H$ the rate of Eq.~\eqref{eq:rate-rad}. Because every mode is outside the horizon there and the comoving Hubble rate diverges, the integral converges at its upper end in redshift, and the acoustic scale is an output of the rate of Eq.~\eqref{eq:rate-rad} rather than a calibration of it. Integrated from the branch point, the comb of the computed spectrum falls at a spacing of $298.5$ in multipole against the sky's $298.4$, with the background fixed by the distance data alone.
+
+\emph{What crosses does not include a phase.} Proposition~\ref{prop:census} leaves the branch point nothing oscillating to carry, and the observed peak positions exclude a carried phase independently. A phase carried across from the collapse leg would add the leg's accumulated conformal time, some $5\times10^{3}$ to $10^{4}$~Mpc, to the effective sound horizon, against the $144$~Mpc the plasma accumulates; reproducing the measured acoustic scale would then require a distance to last scattering $21$ to $41$ times the actual one.
+
+\emph{What crosses does not include a scale.} The transmission of a spectrum's shape depends on how a mode approaches the locus it crosses. At a non-degenerate horizon, $f\simeq2\kappa(r-r_h)$, the tortoise coordinate $r_*=\int\dd r/f$ diverges logarithmically, the approach is exponential, $r-r_h\propto e^{2\kappa r_*}$, and the horizon stamps its own thermal scale $\kappa$ on what passes, which is how a de~Sitter horizon imprints a scale-invariant spectrum. At a degenerate horizon, $f\simeq-\Lambda(r-r_{N})^{2}$, the approach is a power law, $r-r_{N}\propto1/(\Lambda r_*)$, and no scale is carried. The branch point is neither: there $f\simeq-2M/r$ diverges, $1/f$ is integrable, and the tortoise length to it is finite. Nothing at the crossing carries a scale, so nothing there can tilt the spectrum; the collapse leg contributes the wavenumber-independent factor above. A tilt $\dd\ln P/\dd\ln k$ of a product is the sum of the factors' logarithmic derivatives, and with the leg's factor and the crossing both constant in $k$ the observed tilt is the parent's.
+
+\section{The amplitude and the tensors}\label{sec:amplitude}
+
+Proposition~\ref{prop:coherence} fixes the phase of what crosses and says nothing of its size. Two vacua could supply it: the de~Sitter vacuum of the background, and the parent's own vacuum, amplified on the way to the branch point. Neither does.
+
+\emph{The background's vacuum.} The curvature scale of the de~Sitter background is the cosmological-constant scale, $\Lambda\ell_P^{2}\approx3\times10^{-122}$, and the power of its vacuum metric fluctuations is of the same order, $(H_\Lambda/M_{\mathrm{Pl}})^{2}\sim10^{-122}$ with $H_\Lambda=\sqrt{\Lambda/3}$. Against the observed $A_s\approx2.1\times10^{-9}$~\cite{Planck2018} it is short by $\sim10^{113}$, whatever the factors of $2\pi$.
+
+\emph{The parent's vacuum.} Near its end the collapsing interior is a closed Friedmann universe of dust and radiation, $a=M(1-\cos\sigma)+\sqrt{B}\sin\sigma$ in conformal time $\sigma$ measured from the crunch, with $B$ the radiation constant, so that near the crunch
+\begin{equation}
+a(\sigma)=M\bigl(\rho\,|\sigma|+\tfrac12\sigma^{2}\bigr)
+\label{eq:crunch}
+\end{equation}
+with $\rho=\sqrt{B}/M$. The Mukhanov--Sasaki potential of the curvature perturbation~\cite{MukhanovFeldmanBrandenberger1992} on Eq.~\eqref{eq:crunch} is $z''/z=2/\bigl(|\sigma|(|\sigma|+2\rho)\bigr)$, independent of the mass, so the mass enters only through the final division $\zeta=v/z$. The passage has three stages, and each contributes one factor of $1/\rho$. On the dust-dominated stretch, $a\propto\sigma^{2}$, the contraction is the matter-dominated one that is Wands's dual of de~Sitter expansion~\cite{Wands1999,FinelliBrandenberger2002}: a mode leaving the sound horizon from vacuum freezes as $v\to D_k/|\sigma|$ with $D_k=\sqrt{\hbar/2}\,k^{-3/2}$, scale-invariant. Through the interior's equality the $k=0$ solution $v=a\int\dd\sigma/a^{2}$, known in closed form, carries that growing solution to a constant. At the crunch, where radiation dominates, the residue completes the passage. With the hydrodynamical variable in place of the scale factor the result is
+\begin{equation}
+\mathcal{P}_\zeta=\frac{18\,k^{3}D_k^{2}}{M^{2}\rho^{6}},\qquad A_s=9\Bigl(\frac{\ell_P}{M}\Bigr)^{2}\rho^{-6}
+\label{eq:transfer}
+\end{equation}
+on vacuum data. The $k^{3}$ cancels the $k^{-3}$ identically, so the matter-bounce mechanism is present and its spectrum is exactly scale-invariant. Its amplitude is fixed, and it is small. The selection bounds the mass, $M\le\alpha/3\sqrt3$, so $(\ell_P/M)^{2}\ge27(\ell_P/\alpha)^{2}\approx2.6\times10^{-121}$, and with the radiation content of the parent that the companion analysis of the collapse determines, $\rho\simeq5.45\times10^{-2}$~\cite{JanzenCosmogenesis}, Eq.~\eqref{eq:transfer} gives $A_s\sim10^{-112}$: short of the observed value by $\sim10^{103}$. Run backwards, the vacuum would reach the observed amplitude only at $\rho\simeq3\times10^{-19}$, seventeen orders below the parent's radiation content. In a matter bounce the amplitude is set by the energy scale of the bounce, which is free; here there is no bounce scale, the passage being fixed by $M$ and $\rho$, and neither can be moved far enough.
+
+\emph{So the spectrum is inherited.} The observed amplitude and tilt are classical content the collapse hands over, boundary data in exactly the sense that the baryon-to-photon ratio is in the standard cosmology: measured, and not generated by a quantum fluctuation in either universe. Equation~\eqref{eq:transfer} is then the construction's multiplier for whatever amplitude arrives, and the observed $A_s$ measures the parent's content rather than its mass. There is no inflationary consistency relation: $r=-8n_t$ presupposes that scalar and tensor spectra are one vacuum stretched by one expansion, and here neither is a vacuum.
+
+\emph{Tensors, without qualification.} The scalar law depends on the parent's fluid through the hydrodynamical variable, whose equation of state and sound speed change across the parent's equality. For tensors that dependence is absent: $z_T=aM_{\mathrm{Pl}}/2$ for any content, so $z_T''/z_T=a''/a$ identically and the same passage applies with nothing assumed. It gives
+\begin{equation}
+\mathcal{P}_T=144\pi\Bigl(\frac{\ell_P}{M}\Bigr)^{2}\rho^{-6}\simeq5\times10^{-111},
+\label{eq:tensor}
+\end{equation}
+a hundred orders below the observational ceiling, $\mathcal{P}_T\lesssim7\times10^{-11}$~\cite{BICEPKeck2021,Tristram2022}. The construction generates no primordial $B$-modes at any conceivable sensitivity. What the crossing does to an inherited tensor-to-scalar ratio is a fixed constant, free of $k$, since every wavenumber-dependent factor of the passage is shared by the two sectors: the passage multiplies the ratio by six, $r_{\mathrm{out}}=6\,r_{\mathrm{in}}$~\cite{JanzenCR}. An observed tensor signal would therefore measure the parent's ratio, and the present bound $r<0.032$~\cite{Tristram2022} already says that the parent's was below $5\times10^{-3}$.
+
+\section{Isotropy at the degenerate horizon}\label{sec:isotropy}
+
+Bouncing cosmologies meet a shear problem: anisotropy grows in a contraction faster than the matter density does, and must be removed before the bounce~\cite{BrandenbergerPeter2017,BattefeldPeter2015}. The construction meets the collapse at a degenerate horizon, and the geometry there isotropizes what it passes.
+
+\begin{proposition}[The degenerate throat]\label{prop:throat}
+At $9\Lambda M^{2}=1$ the metric function satisfies $f(r_{N})=f'(r_{N})=0$ and $f''(r_{N})=-2\Lambda$, and the near-horizon geometry is $\mathrm{dS}_2\times S^{2}$ with both radii equal to $1/\sqrt\Lambda$~\cite{Nariai1951,GinspargPerry1983}. A field of degree $\ell$ on the $S^{2}$ is a $\mathrm{dS}_2$ field of mass $m^{2}=\ell(\ell+1)\Lambda$, with index $\nu^{2}=\tfrac14-\ell(\ell+1)$: the monopole has $\nu=\tfrac12$, and every $\ell\ge1$ has $\nu^{2}<0$, in the heavy principal series, oscillating and decaying.
+\end{proposition}
+
+\begin{proof}
+At the selected mass $rf=-(r-r_{N})^{2}(r+2r_{N})/\alpha^{2}$, which gives the derivatives. The $S^{2}$ has radius $r_{N}=1/\sqrt\Lambda$, and the $\mathrm{dS}_2$ has radius squared $-2/f''(r_{N})=1/\Lambda$. A massless field separates in $S^{2}$ harmonics, the degree-$\ell$ harmonic contributing $\ell(\ell+1)/r_{N}^{2}$ to the $\mathrm{dS}_2$ mass, and the index follows with $H_{\mathrm{dS}_2}^{2}=\Lambda$.
+\end{proof}
+
+The $\mathrm{dS}_2$ factor is a positive-$\Lambda$ epoch, and the de~Sitter no-hair theorem~\cite{Wald1983} damps exactly the anisotropic content: every harmonic above the monopole decays through the throat, and the isotropic monopole passes. The same holds for the rotating degenerate member. Its near-horizon geometry is a warped product, $\mathrm{dS}_2$ fibred over a deformed sphere, but a massless field still separates, the warp cancelling between the transverse eigenvalue and the $\mathrm{dS}_2$ operator, and the axisymmetric transverse problem is a spheroidal deformation of Legendre's. Above the monopole the transverse eigenvalue stays at least two, so $\nu^{2}$ stays below $-\tfrac74$, and the fibration adds a non-negative term to the mass: rotation only deepens the damping, the marginal member being the non-rotating one~\cite{JanzenCR}. The degree $\ell$ here is the harmonic degree on the horizon sphere, of areal radius $1/\sqrt\Lambda$, and not a multipole of the microwave sky; the map between the two is the subject of Sec.~\ref{sec:lowell}, and the statement here is that the throat passes an isotropic state. It bounds the anisotropy the collapse carries in at the horizon; it is not a statement about the interior's dynamics between the horizon and the branch point.
+
+\begin{acknowledgments}
+Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{AlbrechtCoulsonFerreiraMagueijo1996} A.~Albrecht, D.~Coulson, P.~Ferreira, and J.~Magueijo, Causality, randomness, and the microwave background, Phys.\ Rev.\ Lett.\ \textbf{76}, 1413 (1996).
+\bibitem{HuWhite1996} W.~Hu and M.~White, Acoustic signatures in the cosmic microwave background, Astrophys.\ J.\ \textbf{471}, 30 (1996).
+\bibitem{Dodelson2003} S.~Dodelson, Coherent phase argument for inflation, AIP Conf.\ Proc.\ \textbf{689}, 184 (2003).
+\bibitem{BrandenbergerPeter2017} R.~Brandenberger and P.~Peter, Bouncing cosmologies: progress and problems, Found.\ Phys.\ \textbf{47}, 797 (2017).
+\bibitem{BattefeldPeter2015} D.~Battefeld and P.~Peter, A critical review of classical bouncing cosmologies, Phys.\ Rep.\ \textbf{571}, 1 (2015).
+\bibitem{Wands1999} D.~Wands, Duality invariance of cosmological perturbation spectra, Phys.\ Rev.\ D \textbf{60}, 023507 (1999).
+\bibitem{FinelliBrandenberger2002} F.~Finelli and R.~Brandenberger, On the generation of a scale-invariant spectrum of adiabatic fluctuations in cosmological models with a contracting phase, Phys.\ Rev.\ D \textbf{65}, 103522 (2002).
+\bibitem{DurrerVernizzi2002} R.~Durrer and F.~Vernizzi, Adiabatic perturbations in pre-big bang models: matching conditions and scale invariance, Phys.\ Rev.\ D \textbf{66}, 083503 (2002).
+\bibitem{Lyth2002} D.~H.~Lyth, The primordial curvature perturbation in the ekpyrotic universe, Phys.\ Lett.\ B \textbf{524}, 1 (2002).
+\bibitem{JanzenP7} D.~Janzen, Gravitational collapse continued as an expanding universe: the degenerate Schwarzschild--de~Sitter member and the flat-$\Lambda$CDM expansion law, companion paper.
+\bibitem{JanzenCR} D.~Janzen, \emph{Cosmological Relativity}, the papers and their computational receipts, \url{https://github.com/daryljanzen/shadow-of-existence}.
+\bibitem{Lemaitre1949} G.~Lema\^itre, Cosmological application of relativity, Rev.\ Mod.\ Phys.\ \textbf{21}, 357 (1949).
+\bibitem{Podolsky1999} J.~Podolsk\'y, The structure of the extreme Schwarzschild--de~Sitter space-time, Gen.\ Relativ.\ Gravit.\ \textbf{31}, 1703 (1999).
+\bibitem{MisnerSharp1964} C.~W.~Misner and D.~H.~Sharp, Relativistic equations for adiabatic, spherically symmetric gravitational collapse, Phys.\ Rev.\ \textbf{136}, B571 (1964).
+\bibitem{DESI2025} DESI Collaboration (M.~Abdul-Karim et al.), DESI DR2 results II: measurements of baryon acoustic oscillations and cosmological constraints, arXiv:2503.14738 (2025).
+\bibitem{Riess2022} A.~G.~Riess et al., A comprehensive measurement of the local value of the Hubble constant with 1~km\,s$^{-1}$\,Mpc$^{-1}$ uncertainty from the Hubble Space Telescope and the SH0ES team, Astrophys.\ J.\ Lett.\ \textbf{934}, L7 (2022).
+\bibitem{Planck2018} Planck Collaboration (N.~Aghanim et al.), Planck 2018 results. VI. Cosmological parameters, Astron.\ Astrophys.\ \textbf{641}, A6 (2020).
+\bibitem{MukhanovFeldmanBrandenberger1992} V.~F.~Mukhanov, H.~A.~Feldman, and R.~H.~Brandenberger, Theory of cosmological perturbations, Phys.\ Rep.\ \textbf{215}, 203 (1992).
+\bibitem{JanzenCosmogenesis} D.~Janzen, Cosmogenesis: the big bang from the continued collapse, and the primordial light-element abundances, companion paper.
+\bibitem{BICEPKeck2021} BICEP/Keck Collaboration (P.~A.~R.~Ade et al.), Improved constraints on primordial gravitational waves using Planck, WMAP, and BICEP/Keck observations through the 2018 observing season, Phys.\ Rev.\ Lett.\ \textbf{127}, 151301 (2021).
+\bibitem{Tristram2022} M.~Tristram et al., Improved limits on the tensor-to-scalar ratio using BICEP and Planck data, Phys.\ Rev.\ D \textbf{105}, 083524 (2022).
+\bibitem{Nariai1951} H.~Nariai, On a new cosmological solution of Einstein's field equations of gravitation, Sci.\ Rep.\ T\^ohoku Univ.\ Ser.\ I \textbf{35}, 62 (1951).
+\bibitem{GinspargPerry1983} P.~Ginsparg and M.~J.~Perry, Semiclassical perdurance of de~Sitter space, Nucl.\ Phys.\ B \textbf{222}, 245 (1983).
+\bibitem{Wald1983} R.~M.~Wald, Asymptotic behavior of homogeneous cosmological models in the presence of a positive cosmological constant, Phys.\ Rev.\ D \textbf{28}, 2118 (1983).
+\end{thebibliography}
+
+\end{document}
