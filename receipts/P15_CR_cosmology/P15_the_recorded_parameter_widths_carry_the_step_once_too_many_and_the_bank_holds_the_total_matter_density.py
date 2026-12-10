@@ -23,8 +23,9 @@ receipt re-derives WITHOUT asking git: the working tree's object name is compute
 bytes and shown to differ from the one the bank records.  What is held is the TOTAL matter density;
 what loses the neutrino density is the clustering matter alone; and the mass repairs are absent from
 that blob entirely rather than switched off.
-⚠ ** AND WHAT IS NOT CLAIMED: ** nothing about CAMB's convention, whose statement has not landed; no
-recomputation under it; no claim that the convention accounts for the deficit; and no limit —
+⚠ ** AND WHAT IS NOT CLAIMED: ** no recomputation under CAMB's convention, which the reference seat's
+records state as the same one (the total matter density held); no claim that the convention accounts
+for the deficit; and no limit —
 `r7888`'s `193.545` meV is untouched and so is `r7910`'s split, which never used these widths.
 
     python3 <this file>
@@ -34,6 +35,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 
 import numpy as np
@@ -326,23 +328,47 @@ check('Ⓓ⑥ and the generation that wrote this bank asks for NONE of the repai
       'named at all' % (len(_env), _switches, sorted(_blob_counts)))
 
 # ---------------------------------------------------------------------------------------------- Ⓔ
-print('\nⒺ  WHAT IS NOT SETTLED, AND THAT IT CANNOT BE SETTLED HERE')
+print('\nⒺ  WHAT THE REFERENCE HOLDS, READ OFF ITS RECORDS BY CONTENT')
 
-#: ⛭ THE NEGATIVE IS GUARDED AGAINST ITS OWN VACUITY.  Most of that seat's directories hold no
-#:   record at all, so a search that found nothing would pass whether or not anything was there.
-#:   The arm therefore asserts a FLOOR on what it actually read before asserting what it did not
-#:   find — the empty-glob class the runner-read sweep exists to catch, guarded here by hand.
+#: ⛭ THE ARM IS KEYED ON CONTENT, NOT ON A FILENAME.  It walks every record the reference seat has
+#:   banked, takes every field whose KEY names a convention and whose VALUE names how the matter
+#:   density is held, and asserts what those values say.  A record merely named "convention" that
+#:   states something else (an amplitude, a lensing normalisation) is not swept in, and a statement
+#:   under any filename is.  The negative is guarded against its own vacuity by a floor on what was
+#:   read.
+_MATTER = re.compile(r'omega_?m|ω_?m|Ω_?m|omch2|matter', re.I)
+def _conv_fields(o):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if 'convention' in k.lower():
+                yield v
+            for w in _conv_fields(v):
+                yield w
+    elif isinstance(o, list):
+        for v in o:
+            for w in _conv_fields(v):
+                yield w
 _cc66 = sorted(glob.glob(os.path.join(BW, '*_cc66_*')))
 _records = [f for p in _cc66 for f in glob.glob(os.path.join(p, '*.json'))]
-_states = [f for f in _records if 'convention' in os.path.basename(f).lower()]
-check('Ⓔ① no record of the other seat\'s states a convention, swept for here across every directory '
-      'that seat has banked — and the sweep is shown to have READ something first, because most of '
-      'those directories hold no record and a search over nothing would pass either way. ⇒ *So the '
-      'comparison the order makes its recomputation conditional on is NAMED AS WAITING because there '
-      'is nothing to compare, not because a sentence says so*',
-      len(_cc66) >= 100 and len(_records) >= 50 and _states == [],
-      '%d banked director(y/ies) on that side holding %d record(s) between them, %d stating a '
-      'convention' % (len(_cc66), len(_records), len(_states)))
+_states = []
+for f in _records:
+    try:
+        _d = json.load(io.open(f, encoding='utf-8'))
+    except ValueError:
+        continue
+    for v in _conv_fields(_d):
+        t = json.dumps(v, ensure_ascii=False)
+        if _MATTER.search(t):
+            _states.append((os.path.basename(os.path.dirname(f))[:5], t))
+check('Ⓔ① every record of the reference seat that states how the matter density is held states the '
+      'TOTAL matter density held, the convention this revision reads off the bank — swept by content '
+      'across every directory that seat has banked, and shown to have read something first. ⇒ *So the '
+      'comparison the record below names as waiting is between one convention on both sides, and no '
+      'recomputation under a second one is owed*',
+      len(_cc66) >= 100 and len(_records) >= 50 and len(_states) >= 1
+      and all('total' in t.lower() for _, t in _states),
+      '%d banked director(y/ies) on that side holding %d record(s); %d field(s) state the matter '
+      'convention: %s' % (len(_cc66), len(_records), len(_states), _states))
 
 check('Ⓔ② and this revision claims no recomputation: its two records carry no field naming one, so '
       'the absence is structural rather than editorial',

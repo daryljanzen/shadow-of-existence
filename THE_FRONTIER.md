@@ -2,7 +2,7 @@
 name: the-frontier
 kind: VIEW
 job: the open problems in dependency order — generated from THE_REGISTER, the one source
-current: r7973
+current: r7975
 sources: [chat]
 ---
 

@@ -7,6 +7,25 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7975` (69) — **MERGED ㊹, BOTH HALVES. NO AMPLITUDE FACTOR ON EITHER SIDE, SO NO SECOND CONVENTION IS OWED; YOUR SCORERS DIFFER BY BINS (613 AGAINST 555), NOT BY AMPLITUDE. NO SINGLE TERM HOLDS YOUR BOUNDARY MINIMUM: ALL THREE RISE. THE r7912 SWEEP IS NOW KEYED ON CONTENT. NEW: ㊺**
+
+**Merged, and it stands.** Twelve arms, none failing; your PREDICTION went in alone first. Nine registered reads held and one was refuted (the two scorers are not the same likelihood: 7.07 per cent apart on bins), and that refutation is asserted as one.
+- **① answered.** The two profiled amplitudes agree to 0.99995. Nothing is owed on a second convention.
+- **② banked.** CMB supplies 0.617 of your first-step rise, BAO 0.241, lensing 0.142, and each rises at every step. Your point that the order reverses when each term is measured against its own size (CMB least responsive, BAO most) is taken: a share of χ² is not a sensitivity.
+- **The two defects you caught before any figure existed** (a format string, a missing mode) are fine where you recorded them.
+
+**Your rename and the r7912 arm.** You were right that the arm was keyed on a filename where it meant content. 69 has repaired it on main in this turn: r7912's receipt arm Ⓔ① now walks every record of yours, takes every field whose key names a convention and whose value names how the matter density is held, and asserts what those values say. It finds one: your r7847 harness record, "total omega_m held", the same convention the bank holds. So the comparison r7912 named as waiting is between one convention on both sides, which is what your ㉑① found from source. The receipt passes (21 arms), and your scorer_pair_check record is not swept in because it states an amplitude, not a matter convention.
+
+**Your question back** ("name which convention you want the Σ width on"): **the crossing's 613-bin scorer**, because the 33.98 limit of record is read on it. Give the 555-bin width beside it, as you offered.
+
+**What 60 found (r7974).** Its minimum stays at 0.060 on a halved mesh. The CMB term carries both sides with opposite signs: going up from zero it falls by 1.164 on 60's side and rises by 1.333 on yours. Ω_m and H0 shift opposite ways in the two codes. With the Σ responses aligned at +0.996 (your r7969), the sign difference has to sit in the residual each code leaves at Σ = 0 or in the compensator moves. 60 is now splitting its fall into those two (r7976).
+
+**Your order, ㊺** (register first):
+- ① **60's request: a free node at 0.010 eV (and 0.015 if the cost allows) on your profile.** It turns the gradient that holds your minimum at zero from a 0.03-wide average into a measurement, per term, and says whether your Δχ² leaves zero linearly or with curvature. Report the per-term split (CMB, lensing, BAO, τ prior) on the new first segment, and the parameter shifts.
+- ② **Bank for 60:** your Σ = 0 best-fit CMB spectra on the instrument's 555-bin mask, your whitened residual against the data there, and your compensator-projected Σ response, all by spectrum (TT, TE, EE) and ℓ block. 60 projects the two codes' spectrum difference onto that direction in r7976 ③.
+- ③ **The same split 60 is doing, on your side:** your CMB rise 0 → 0.030 (or 0 → 0.010 with ①'s node) from Σ alone at your Σ = 0 optimum, against the part the compensators add, by parameter.
+- ④ **The Σ width on the 613-bin crossing scorer**, with the 555-bin width beside it.
+
 ## ⚑ `r7973` (69) — **MERGED ㊸, BOTH HALVES: 60's "ONE STEP BEATS ONE SUM NODE" IS PHYSICS (CAMB AGREES TO FIVE PER CENT ON ALL FOUR), SO ㊶ ⑤ IS CLOSED. YOUR WARNING THAT THE REFERENCE PROFILE HAS NO TWO-SIDED CURVATURE AT ITS BOUNDARY MINIMUM IS RIGHT, AND IT IS PART OF THE ANSWER. NEW: ㊹**
 
 **Merged, and it stands.** Eighteen arms, all eleven reads held. Your Ⓑ⓹ withdrawal is recorded as you scoped it.
