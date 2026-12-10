@@ -2143,6 +2143,11 @@
     "since": "4e49612909a1f9824dc416fdb729f4f21c1e97e9",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_zero_mass_code_difference_looks_like_damping_scale_thermodynamics_and_not_like_recombination_timing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48634491331",
+    "since": "2b8c776862b036c63f8704da6c996ae03178b886",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_there_is_no_phase_residual_and_the_fourth_peak_is_not_the_damping_envelope.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48599110505",
     "since": "4e49612909a1f9824dc416fdb729f4f21c1e97e9",
