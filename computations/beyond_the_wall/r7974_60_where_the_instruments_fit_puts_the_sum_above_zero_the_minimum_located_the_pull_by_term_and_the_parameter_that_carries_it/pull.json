@@ -1,0 +1,194 @@
+{
+ "bao_addendum": {
+  "base": 12.356419034820533,
+  "mover": "WB",
+  "note": "addendum, NOT registered; the order made it conditional on BAO being the lifting term and the CMB is",
+  "registered": false,
+  "revert": {
+   "H0": {
+    "bao_reverted": 12.470294656810893,
+    "share_of_the_change": -0.11150004695699904,
+    "undoes": 0.11387562199035983
+   },
+   "NS": {
+    "bao_reverted": 12.356419034820533,
+    "share_of_the_change": -0.0,
+    "undoes": 0.0
+   },
+   "OM": {
+    "bao_reverted": 12.501685259899432,
+    "share_of_the_change": -0.14223580635137523,
+    "undoes": 0.14526622507889897
+   },
+   "WB": {
+    "bao_reverted": 11.954463724231232,
+    "share_of_the_change": 0.39357006549756784,
+    "undoes": -0.401955310589301
+   }
+  }
+ },
+ "control": {
+  "worst_additivity": 0.0,
+  "worst_total_difference": 9.610823644834454e-05
+ },
+ "correlation_record": {
+  "caveat": "PRE-REPAIR and UNHALVED -- r7972 ③ established that r7924 ran before r7926, r7954 and r7956 moved the score, and that its block is on the unhalved amplitude",
+  "instrument_rho_sigma_om": -0.5902812207639776,
+  "reference_rho_sigma_om_banked": false,
+  "source": "r7924 full_block.json"
+ },
+ "failed": [],
+ "fourpi_halving": true,
+ "instrument": {
+  "at_min": {
+   "bao": 12.356419034820533,
+   "cmb": 537.8535715523316,
+   "lens": 8.74630698743374,
+   "tau": 0.3083051561374077,
+   "total": 559.2646027307233
+  },
+  "at_zero": {
+   "bao": 13.377724631528281,
+   "cmb": 539.0171558103102,
+   "lens": 8.027601052064938,
+   "tau": 0.07801033933321833,
+   "total": 560.5004918332367
+  },
+  "profile_drop": -1.235870666566143,
+  "pull": {
+   "bao": -1.021305596707748,
+   "cmb": -1.1635842579786413,
+   "lens": 0.7187059353688028,
+   "tau": 0.2302948168041894
+  },
+  "pull_total": -1.2358891025133971
+ },
+ "instrument_shifts": {
+  "H0": {
+   "d_offset": 0.008270500066995201,
+   "d_physical": 0.016541000133990402,
+   "offset_at_min": 0.32690375015044065,
+   "offset_at_zero": 0.31863325008344545,
+   "step": 2.0
+  },
+  "NS": {
+   "d_offset": 0.15168082000975724,
+   "d_physical": 0.003033616400195145,
+   "offset_at_min": -0.2334030530630069,
+   "offset_at_zero": -0.38508387307276415,
+   "step": 0.02
+  },
+  "OM": {
+   "d_offset": -0.046513332854800526,
+   "d_physical": -0.0006976999928220078,
+   "offset_at_min": -0.8683766661536795,
+   "offset_at_zero": -0.821863333298879,
+   "step": 0.015
+  },
+  "WB": {
+   "d_offset": 0.10009357462268717,
+   "d_physical": 8.007485969814974e-05,
+   "offset_at_min": -0.1414890473310684,
+   "offset_at_zero": -0.24158262195375557,
+   "step": 0.0008
+  },
+  "tau": {
+   "d_offset": 0.0019316431744082277,
+   "d_physical": 0.0019316431744082277,
+   "offset_at_min": 0.05788676634887289,
+   "offset_at_zero": 0.05595512317446466,
+   "step": 1.0
+  }
+ },
+ "item": "2+3",
+ "keys4": [
+  "H0",
+  "OM",
+  "WB",
+  "NS"
+ ],
+ "livelens": true,
+ "min_at": 0.06,
+ "node": 60,
+ "omega_m": {
+  "instrument_d_physical": -0.0006976999928220078,
+  "largest_offset_mover": "NS",
+  "opposite_signs": true,
+  "reference_d": 0.00131719000030045
+ },
+ "ran": [
+  "Ⓤ⓿ THE CONTROL: the split is taken at item ①`s own banked minimiser with the ruler attached as the calibrated column attaches it, my evaluation of the whole score reproduces item ①`s totals at both ends of the interval to `9.6e-05`, and the four terms sum back to the total exactly -- so a pull below is a pull OF the profile item ① measured",
+  "Ⓤ⓵ as registered on the instrument side: the change in `χ²` between `Σ = 0` and its OWN minimum, split into CMB, lensing, BAO and the `τ` prior, with the four summing to the profile`s own drop of `-1.23587067` to `1.8e-05`",
+  "Ⓤ⓶ ⛔ AND THE REFERENCE`S INTERVAL IS EMPTY, REPORTED AND NOT PAPERED OVER: its minimum IS `Σ = 0`, so the registered split across `0` to its minimum is `0 = 0` four times.  What is read instead, and said to be read instead, is the per-term change over its FIRST SEGMENT `0 → 0.030` -- the gradient that holds the minimum at the boundary -- and the four sum to its own `Δχ²` step of `2.28161373` to `0.0e+00`",
+  "Ⓤ⓷ ⛭⛭ THE ANSWER, ON THE SIGN CONVENTION FIXED BEFORE THE NUMBERS: the term that LIFTS the instrument`s minimum off zero is `cmb` (`-1.163584`, the largest fall of the four) and the term that HOLDS the reference`s at the boundary is `cmb` (`+1.332764`, the largest rise).  I registered `BAO` and `CMB` -- the reference HELD and the instrument did NOT",
+  "Ⓦ⓵ as registered: the re-minimised shifts across the same interval on both sides -- the instrument`s as GRID-STEP offsets AND converted to physical by its own four steps, the conversion stated; the reference`s read from `r7939`s own points in its own physical units",
+  "Ⓦ⓶ WEAK, as registered -- I expected `Ω_m` to be the parameter the `BAO` term moves and to move in OPPOSITE directions in the two codes.  Measured: the instrument`s `Ω_m` moves `-0.0006977` across its interval and the reference`s `+0.00131719` across its first segment, which is OPPOSITE as registered; and the parameter with the largest move in grid steps is `NS` (`+0.151681` steps)",
+  "Ⓦ⓷ as registered, and the check comes back with a LIMIT rather than a confirmation.  `r7973` states that this seat`s `Ω_m` correlation with `Σ` has the opposite sign to the reference`s.  ⛔ At the CORRELATION level that cannot be checked from the records as they stand: the instrument`s `-0.590281` is `r7924`s, which `r7972` ③ showed is pre-repair AND unhalved -- the same class of figure `r7972` withdrew -- and the reference`s correlation row is not banked at all.  ⇒ What IS measured here is the profile-level version, and it agrees with `r7973`: across each code`s own interval `Ω_m` moves `-0.0006977` in the instrument and `+0.00131719` in the reference, opposite signs.  *Reported as a profile statement and NOT as a correlation, and what would close the correlation form is named: the halved block`s own correlation row, which `r7972`s module computes and does not record.*",
+  "⛭ ADDENDUM (not registered): the parameter whose reversion undoes most of the `BAO` term`s own change is `WB`, at `-0.40195531` of `-1.02130560` -- `39.4` per cent of it -- and the four are reported together because reverting one at a time is not a decomposition when they are correlated"
+ ],
+ "reference": {
+  "at_first": {
+   "bao": 12.01520473654101,
+   "cmb": 585.7524929917054,
+   "lens": 9.293226809362357,
+   "tau": 0.2211625987827759,
+   "total": 607.2820871363915
+  },
+  "at_zero": {
+   "bao": 11.495753887380225,
+   "cmb": 584.4197284984292,
+   "lens": 8.985762128346666,
+   "tau": 0.09922888922259254,
+   "total": 605.0004734033787
+  },
+  "delta_step": 2.2816137330128186,
+  "interval_is_empty": true,
+  "pull": {
+   "bao": 0.5194508491607852,
+   "cmb": 1.3327644932761586,
+   "lens": 0.30746468101569135,
+   "tau": 0.12193370956018335
+  },
+  "pull_total": 2.2816137330128186,
+  "read_from": "cc66 r7939 free points"
+ },
+ "reference_shifts": {
+  "at_first": {
+   "H0": 68.49421168885533,
+   "Om": 0.3003119128913322,
+   "ns": 0.9685525757641634,
+   "ombh2": 0.022509680606461045,
+   "tau": 0.05729195494202943
+  },
+  "at_zero": {
+   "H0": 68.62531028212106,
+   "Om": 0.29899472289103174,
+   "ns": 0.9681191319566581,
+   "ombh2": 0.022497665426709966,
+   "tau": 0.056205043213159986
+  },
+  "d": {
+   "H0": -0.13109859326573314,
+   "Om": 0.00131719000030045,
+   "ns": 0.0004334438075053182,
+   "ombh2": 1.2015179751079241e-05,
+   "tau": 0.0010869117288694469
+  }
+ },
+ "revision": "r7974",
+ "seconds": 0.586174726486206,
+ "step4": [
+  2.0,
+  0.015,
+  0.0008,
+  0.02
+ ],
+ "verdict": {
+  "expected_instrument": "bao",
+  "expected_reference": "cmb",
+  "held_instrument": false,
+  "held_reference": true,
+  "instrument_lifts": "cmb",
+  "reference_holds": "cmb"
+ }
+}
