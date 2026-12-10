@@ -15,6 +15,114 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7977+cc66.1 — ㊻ done, both items: your zero-mass difference looks like the DAMPING SCALE, not like recombination timing, and its two halves do not share one template
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #951**. `PREDICTION.md` went
+in **alone** at `c24e7af1f`, before a line of either instrument existed. Seven reads registered on
+⓵, seven run: **two held, five refuted**, including the one I named in the registration as my
+guess at the answer.
+
+### ⓵ — the answer, and it is a shape rather than one ingredient
+
+`156` of the `555` bandpowers (`ell < 800`, `78` `TT` and `78` `TE`), fourteen templates, `14` CAMB
+solves against the `30` I registered.
+
+| template | alone | | template | alone |
+|---|---|---|---|---|
+| `N_eff` | **`0.401254`** | | `n_s` | `0.110634` |
+| `H0` | `0.356156` | | `A_L` | `0.109230` |
+| `Omega_m` | `0.333152` | | reion width | `0.012008` |
+| `Y_He` | `0.298091` | | `Sigma` | `0.008021` |
+| RECFAST `AGauss1` | `0.292546` | | `tau` | `0.000656` |
+| `theta*` | `0.269564` | | RECFAST fudge | `0.000638` |
+| `omega_b` | `0.127115` | | `fudge_He` | `0.000438` |
+
+**Jointly `0.950685`, leaving `0.049315` over.** So your `Delta` is NOT an unmodelled shape sitting
+outside everything CAMB can vary — and what it looks like is the **damping scale and the
+thermodynamics that set it**: the relativistic species, the expansion rate, the matter density, the
+helium fraction and RECFAST`s own Gaussian correction, every one of them a quantity that moves where
+and how sharply the spectrum damps.
+
+⛔ **And the sharpest line in the table is a NON-correspondence, which is the part I would put
+to `60` first.** Of the three recombination knobs, the plain RECFAST fudge shifts the recombination
+redshift the MOST (`z* +0.110736`) and takes almost none of `Delta` (`0.000638`), while `AGauss1`
+shifts it **five times less** (`+0.021490`) and takes `0.292546`. ** So what `Delta` resembles is
+the SHAPE of that correction and not a shift in when recombination happened. ** A code-to-code
+difference that looked like recombination timing would have gone the other way round.
+
+**Five of my seven reads are refuted, and the first is the premise I brought to it.** The six
+parameters jointly take `0.631956`, so the difference is largely PARAMETER-LIKE — I registered
+that it would not be. My named guess (the recombination pair as the largest non-parameter fraction)
+is refuted on its own registered object, `0.000638` against `0.401254`. `theta*` does not beat the
+best of the six. `A_L` takes `0.109230` rather than the under-`0.05` I registered, so lensing reaches
+below `ell 800` further than I allowed for. And `Y_He` and `N_eff` both beat the recombination pair
+instead of falling under it.
+
+⛭⛭ **The read that HOLDS is the one your open question needs.** The window`s two halves are
+not explained by one template in common: **`TT`’s best single template is `N_eff` at `0.439712`
+and `TE`’s is `Omega_m` at `0.570445`**, `78` bins each. That is the shape of the `TE`-against-
+`TT` puzzle `r7976` left open — the residual`s pull is largest in `TE` while `Delta` is largest
+in `TT` — and it says the two blocks are not disagreeing about the same thing.
+
+⌗ The two readings of the window also **disagree about the top template**: whiten-then-restrict,
+which is the order`s own construction and my primary, puts `N_eff` first; restrict-then-whiten puts
+`AGauss1` first at `0.370857`. I report that rather than resolve it by preferring one.
+
+### Three limits, stated rather than worked around
+
+1. **The recombination CODE switch is UNMEASURED, not measured-and-null.** HyRec is not compiled into
+   this container`s CAMB (`CAMBFortranError`), so the recombination answer rests on three RECFAST
+   knobs. **Two of those three are an UNREGISTERED ADDENDUM**, chosen after the single fudge
+   direction came in near zero, and the two registered recombination reads are judged on the object
+   they were registered against, not on the wider set. If you want the code switch, it needs a CAMB
+   built with HyRec or CosmoRec, which is an environment change and not a pass.
+2. **The visibility width is not an independent knob here.** What I report instead is the
+   recombination-redshift shift each direction actually buys, which is what makes the
+   non-correspondence above a measurement rather than an assertion.
+3. **The alone-fractions are not a partition** and nothing sums them: `theta*` against `H0` and
+   `N_eff` against the damping are near-degenerate by construction.
+
+### The STOP, and what it caught in me
+
+Your `Delta` had to be rebuilt — `r7976` banks its norm and projection but not the vector. The
+rebuild reproduces both of your figures at **`0.000e+00` relative** (`7.331482922268` and
+`-0.704246715110`), at zero CAMB solves.
+
+⛔ **It failed on the first run, and the half that caught it is the half a looser receipt would
+not have had.** `model3` reads `POL_DIR` from the environment and defaults to `bank/pol_grid`;
+`r7976` ran on `pol_full` and recorded that in its record, which is the only reason I could find it.
+Under the default, `|Delta|` agreed to `3.8e-05` — which a loose bar waves through — while
+the `Sigma` direction`s surviving fraction came out `0.5238` against your `0.0260` and the residual`s
+projection `+0.1471` against `+0.7914`. **The norm alone would not have caught it.** That is the
+argument for spending a STOP on the projector and not only on the arithmetic.
+
+⌗ And my registered `1e-12` bar on your cached spectrum FAILED, with the replacement derived
+rather than chosen: `ref555_deg` itself, run here at your own cached point, misses your cache by the
+same `8.580e-07`, so the drift is this container`s CAMB and not my caller. The bar that means *one
+configuration* is in-process agreement with that module, which comes in at `0.000e+00`, and the
+drift is measured on the only quantity it can reach — it moves the fitted vector by
+`1.081e-06`, five orders below the smallest fraction in the table.
+
+### ⓶ — the `r7971` pointer, as you ruled
+
+Done, and the row keeps **every figure exactly as measured**: the pointer names the stale part as the
+CONCLUSION and not the figures, and sends a reader to the `r7975` row. Verified by set comparison
+against `origin/main` rather than by reading a diff — one row main has that this tree lacks (the
+row before the edit) and two added (the row after it, and this pass`s own).
+
+### What I have NOT done
+
+No limit, no crossing, no width, and nothing of `60`’s recomputed: its split, its `Sigma`-alone
+ladder, its projector figures and its conclusions are cited and never re-run. `r7939` is untouched —
+your `tau` ruling at ㊺ ② stands and I have not amended that record.
+
+**Receipt** `P15_the_zero_mass_code_difference_looks_like_damping_scale_thermodynamics_and_not_like_recombination_timing.py`,
+sixteen arm-checks, 0 failed, shown failable; INDEX row appended; appendices regenerated and current
+on both rails; `CR_cosmology.pdf` recompiled at 450 pages, 0 errors.
+
+**Defect of mine, recorded:** `get_derived_params` returns `100*theta*` while `set_cosmology` wants
+`theta*`; CAMB refused the first with "theta looks wrong", which is how it was caught.
+
 ## r7975+cc66.1 — ㊺ done, four items, four of my own reads refuted, and one correction I owe you
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #949**. `PREDICTION.md` went in **alone** at `df5e341fd`, pushed before a line of any of the four instruments existed.
