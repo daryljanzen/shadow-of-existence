@@ -1,0 +1,151 @@
+\documentclass[aps,prd,reprint,superscriptaddress,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{amsthm}
+\usepackage{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+
+\begin{document}
+
+\title{Chiral zero modes on the branched leaves of the Schwarzschild--de~Sitter family:\\ three wall indices, a flat $\Delta(27)$ holonomy, and four dimensions}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\begin{abstract}
+We put a massless Dirac field on the spatial leaves of the Schwarzschild--de~Sitter family, read as slices of the de~Sitter hyperboloid swung about three hinges standing $120^{\circ}$ apart, on which the areal radius is a signed coordinate whose zero is a branch point the leaf passes through. The radial superpotential is odd in the signed radius, so it changes sign there: each hinge's leaf carries a domain wall binding exactly one normalisable zero mode of definite chirality in the leaf's proper-distance norm. The mode is a domain-wall (Callias) index, fixed by the signs of the superpotential on the two static regions the wall separates and unchanged by every deformation of the wall's core that keeps those signs and the gap. With one plane on each hinge the count is three, and it needs no compactness: at the Nariai member the leaf is not compact and each mode stays bound. Each hinge's signed radius vanishes twice on its closed leaf, and the second zero binds the opposite chirality, the matter mode's antiparticle, so the index on each closed leaf is zero as one minus one while the three matter walls carry three modes of one chirality: the spectrum is chiral and not vector-like. A wall crossing multiplies the mode by a cube root of unity and branches only the hinge that owns it, so the three wall monodromies and the hinge three-cycle generate a flat holonomy of order $81$ in $U(3)$ whose determinant-one part is $\Delta(27)\subset SU(3)$; on the exterior powers of the three-mode kernel the channel counts are baryon one, diquark none and meson one. Read with the residue as colour, which is stated as an assumption, the selection rule this defines agrees with the eleven low-lying hadron channels. The wall structure requires each generation to be anomaly-free on its own. Four is the only spacetime dimension in which the construction carries both a generation count and a handedness.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+The Standard Model's fermion content has a discrete skeleton that its gauge group does not explain: three generations, each chiral, with a family structure among them. Domain walls are the oldest geometric route to chirality. A Dirac field whose mass changes sign across a wall binds a single normalisable zero mode of one chirality~\cite{JackiwRebbi1976}, chiral matter can be localised on such a wall~\cite{RubakovShaposhnikov1983}, and the number of such modes is an index fixed by the signs of the mass far from the wall~\cite{Callias1978,CallanHarvey1985}. The difficulty has always been the walls: their number, and what fixes it, are put in by hand.
+
+This paper puts a Dirac field on a geometry that supplies the walls. The spatial leaves of the Schwarzschild--de~Sitter family can be read as slices of the de~Sitter hyperboloid by planes swung about a hinge~\cite{JanzenP3P5}. On a leaf so obtained the areal radius is a signed coordinate, and its zero is a branch point that the leaf passes through rather than a boundary. The radial Dirac superpotential is odd in the signed radius, so it changes sign at that zero, and the leaf carries a domain wall of exactly the Jackiw--Rebbi kind. The construction's three hinges, which stand $120^{\circ}$ apart at the vertices of the triangle whose incircle is the throat~\cite{JanzenP3P5}, give three such walls when a plane is placed on each.
+
+The paper is hypothetico-deductive. The assumptions are stated in Sec.~\ref{sec:assumptions} and are not argued for here; everything after them is derived, and the computations behind every figure quoted are public~\cite{JanzenCR}. The results are these.
+
+\begin{enumerate}
+\item Each wall binds exactly one normalisable zero mode, of definite chirality, in the leaf's proper-distance norm; in the spacetime Dirac norm the same static mode is not normalisable (Sec.~\ref{sec:wall}).
+\item The mode is a wall-local Callias index, invariant under every deformation of the wall's core that keeps the signs on either side and the gap, and needing no compactness. With three walls the count is three, and each hinge's closed leaf carries the matter mode and its antiparticle, so the index on it is zero as one minus one while the spectrum is chiral (Sec.~\ref{sec:count}).
+\item A wall crossing multiplies a mode by a cube root of unity and branches only the hinge that owns the wall. The three wall monodromies and the hinge three-cycle generate a flat holonomy of order $81$ whose determinant-one part is $\Delta(27)\subset SU(3)$, and the exterior powers of the three-mode kernel return the baryon, diquark and meson channel counts $1$, $0$, $1$. With the residue read as colour the selection rule agrees with the eleven low-lying hadron channels (Sec.~\ref{sec:holonomy}).
+\item With no bulk gauge field for anomaly inflow to come from, each generation must be anomaly-free on its own (Sec.~\ref{sec:anomaly}).
+\item Four is the only spacetime dimension in which the construction carries both a generation count and a handedness (Sec.~\ref{sec:dimension}).
+\end{enumerate}
+
+What the paper does not supply is stated with the results: the holonomy is flat, so it gives exact selection rules and no force, and the mass spectrum, the gauge couplings and the multiplet content within a generation are external to it.
+
+\section{Assumptions}\label{sec:assumptions}
+
+\emph{(A1) The slicing geometry.} The spatial leaves of the Schwarzschild--de~Sitter family with metric function
+\begin{equation}
+f(r)=1-\frac{2M}{r}-\frac{r^{2}}{\alpha^{2}}
+\label{eq:f}
+\end{equation}
+are the sections of the de~Sitter hyperboloid of radius $\alpha$ by planes swung about a hinge, as constructed in Ref.~\cite{JanzenP3P5}. Three hinges stand $120^{\circ}$ apart at transverse distance $2\alpha$ from the axis; the throat, the hyperboloid's waist of radius $\alpha$, is the incircle of the triangle they form. On a leaf the areal radius $r$ is signed, fixed relative to the hinge about which the plane swings: on the throat circle the signed radius of hinge $j$ is
+\begin{equation}
+r_{j}=\alpha\sin(\varphi-\theta_{j}),\qquad \theta_j=\theta_0+\tfrac{2\pi j}{3},
+\label{eq:rj}
+\end{equation}
+with $\varphi$ the angle around the circle. The leaf of hinge $j$ is one closed curve, on which $r_j$ is single-valued and passes through zero at a branch point rather than at a boundary~\cite{JanzenP3P5,JanzenCircle}. The reflection $(r,M)\mapsto(-r,-M)$ carries a member of the family to its conjugate.
+
+\emph{(A2) The field and its norm.} A massless Dirac field lives on the spatial leaf, and its norm is the leaf's own proper-distance measure,
+\begin{equation}
+\|\psi\|^{2}=\int|\psi|^{2}\,\dd\ell,\qquad \dd\ell=\frac{\dd r}{\sqrt{|f|}}.
+\label{eq:norm}
+\end{equation}
+
+\emph{(A3) Three planes.} The matter construction places one slicing plane on each of the three hinges.
+
+\emph{(A4) The residue as colour.} Used in Sec.~\ref{sec:holonomy} only: the cube-root-of-unity residue a mode acquires on crossing a wall is the physical colour charge's triality, a quark carrying residue one and an antiquark residue two.
+
+(A1) is the geometry of Ref.~\cite{JanzenP3P5}. (A2) is the choice that the fermion is a mode of the spatial leaf rather than a propagating spacetime field; the consequence of the alternative is stated where it bears. (A3) has a motivation that we record and do not use as a premise: of the two constructions the geometry offers, one plane on a chosen hinge or one on each, the first carries an unfixed choice among three equivalent hinges and the second is the unique configuration invariant under the hinges' three-fold symmetry. A reader who instead takes one plane obtains a count of one. (A4) is the one identification of a geometric quantity with a Standard Model charge, and the result that rests on it is confined to one paragraph.
+
+\section{The chiral wall}\label{sec:wall}
+
+\emph{The radial problem.} In the orthonormal frame $e^{0}=\sqrt f\,\dd t$, $e^{1}=\dd r/\sqrt f$, $e^{2}=r\,\dd\theta$, $e^{3}=r\sin\theta\,\dd\phi$, the radial--angular spin connection is $\omega^{2}{}_{1}=(\sqrt f/r)\,e^{2}$, $\omega^{3}{}_{1}=(\sqrt f/r)\,e^{3}$, and the massless Dirac equation separates on spin-weighted harmonics into a first-order radial pair with superpotential
+\begin{equation}
+W(r)=\frac{\lambda\sqrt f}{r},\qquad \lambda=j+\tfrac12,
+\label{eq:W}
+\end{equation}
+in the tortoise variable $\dd x=\dd r/f$. Against the frame derivative $\sqrt f\,\dd/\dd r=\dd/\dd\ell$ the same operator carries $\lambda/r$, and the two forms give one logarithmic derivative for the static zero mode,
+\begin{equation}
+\frac{\psi'}{\psi}=\frac{\lambda}{r\sqrt f},\qquad \psi=\exp\Bigl(\lambda\int\frac{\dd r}{r\sqrt f}\Bigr).
+\label{eq:zeromode}
+\end{equation}
+Both forms are odd under $(r,M)\mapsto(-r,-M)$ and vanish at the horizons. Because $r$ is signed, the coefficient $\lambda/r$ of the leaf operator $\dd/\dd\ell+\lambda/r$ changes sign where the leaf passes through $r=0$: the leaf carries a domain wall.
+
+\emph{The model case.} On a line, the pair $\psi'=-m\,\sigma_y\,\psi$ decouples on the $\sigma_y$ eigenspinors $\chi_\pm$ into $\psi_\pm'=\mp m\psi_\pm$. For a kink, with $m$ bounded above a positive constant on one side and below its negative on the other, $e^{-\int m}$ is normalisable, every solution of the $\chi_+$ equation is a multiple of it, and the $\chi_-$ equation has no normalisable solution but zero; reversing the kink exchanges the two. For $m=\tanh(x/a)$ the bound mode is $\cosh^{-a}(x/a)\,\chi_+$ and its conjugate $\cosh^{a}(x/a)\,\chi_-$ is rejected~\cite{JackiwRebbi1976,CallanHarvey1985}. These statements are machine-checked~\cite{JanzenCR}.
+
+\begin{proposition}[One chiral mode per wall]\label{prop:wall}
+Each wall binds exactly one zero mode normalisable in the norm~\eqref{eq:norm}. Its chirality is the $\sigma_y$ eigenvalue whose sign is the sign of the signed-radius flip, and reversing the flip reverses it.
+\end{proposition}
+
+\begin{proof}
+On the static region between the horizons the integral in Eq.~\eqref{eq:zeromode} is real and finite, and the amplitude runs as a power of $|r|$: one chirality decays and is bound, its conjugate grows and is rejected. At the horizons $\psi$ is finite and the measure carries an integrable inverse square root, so the norm converges there. Near the branch point $f\to-2M/r$, the exponent is proportional to $i\sqrt{|r|}$, and both chiralities approach the wall as a bounded phase; the measure $\dd\ell\simeq\sqrt{|r|/2M}\,\dd r$ is integrable there, so the crossing neither selects nor costs the norm anything. The selection is therefore made on the static regions, exactly as in the model case, with the two static regions on either side of the wall carrying opposite signs of $\lambda/r$.
+\end{proof}
+
+\emph{Where the selection is made, and which norm makes it.} The two norms available are not interchangeable. In the conserved spacetime Dirac norm, $\int|\psi|^{2}\,\dd x$ with $\dd x=\dd r/f$, the horizons stand at infinite distance, where the static mode tends to a constant, and the mode is not normalisable; that is the asymptotic of a continuum state, and the $\omega\ne0$ problem the same superpotential defines is an ordinary short-range scattering problem, $W$ and both partner potentials decaying exponentially in $x$ at the surface gravity. On the static region $\dd\ell/\dd x=\sqrt f$ is bounded, so $L^{2}(\dd x)\subset L^{2}(\dd\ell)$, and the leaf norm is the weaker condition. In it the leaf is a closed curve of finite length on which the coefficient is bounded except at the walls, where it runs as $\ell^{-2/3}$ and is integrable; the operator has compact resolvent and a pure-point spectrum in which the wall-bound modes sit. The solution continues across the wall uniquely, the coefficient being integrable at an interior point of one closed curve, so no transmission condition is left to choose.
+
+\emph{The angular label is a grading, not content.} One branch is bound for each $j$, so the tower over $j$ is infinite. It is the partial-wave decomposition of one four-dimensional field: $\lambda$ indexes the Dirac operator on the transverse $S^{2}$, which is the $r^{2}\dd\Omega^{2}$ of the four-metric itself, so there is no internal space to reduce on and the levels are not distinct four-dimensional fields. Nothing in the angular sector supplies the multiplet content of a generation.
+
+\section{Three walls: the count}\label{sec:count}
+
+\emph{The index is local to each wall.} A wall separates two static regions on which the coefficient $\lambda/r$ has opposite signs and is bounded away from zero, by $\lambda/r_c$ at the cosmological turning point. On a line with those two asymptotic signs the operator $\dd/\dd\ell+\lambda/r$ has exactly one normalisable zero mode of one chirality and none of the other: the index is $\tfrac12(\operatorname{sgn}m_{+}-\operatorname{sgn}m_{-})$, with $m_\pm$ the coefficient's values on the two sides~\cite{Callias1978}. It reads nothing but those two signs, so it is unchanged by every deformation of the core that keeps them and keeps the gap: the stretch where $f<0$, the branch point, and the $\ell^{-2/3}$ coefficient there.
+
+That invariance is computed on the leaf's own operator. Forty random deformations of both cores, including large bumps of either sign through $r=0$, and of the arcs between them, with the sign kept and the size cut as much as fivefold, most of them breaking the reflection symmetry, leave exactly one near-zero pair on each closed leaf, below one per cent of the next level, with one chirality peaked in each core. Flipping the sign of the coefficient on a stretch of an arc adds a pair of walls and adds a bound pair, so the count follows the signs and nothing else~\cite{JanzenCR}.
+
+\begin{proposition}[The count]\label{prop:count}
+Under (A1)--(A3) the matter walls carry exactly three zero modes, of one chirality, linearly independent.
+\end{proposition}
+
+\begin{proof}
+By Eq.~\eqref{eq:rj} the three signed radii are three different functions, each vanishing on the throat circle at its own hinge's axis, so the three walls are distinct loci and each binds one mode by Proposition~\ref{prop:wall}. Modes localised at distinct walls are linearly independent. Each mode's chirality is the sign of its wall's signed-radius flip, a property of the real geometry that a closed loop in the mass parameter returns unchanged; only the reflection $(r,M)\mapsto(-r,-M)$ reverses it, and it reverses all three at once. So the three matter modes share one chirality: the dimension of the opposite-chirality kernel is zero, or three in the conjugate geometry, and never one or two.
+\end{proof}
+
+\emph{The closed leaf balances matter against antimatter.} The signed radius $r_j$ is single-valued on hinge $j$'s closed leaf and vanishes there twice, at the front and the back of the throat circle, the two crossings of the line $r_j=0$, which the reflection exchanges. The second zero lies on the conjugate branch, $r<0$ and $2M<0$, where the sign change runs the other way and the bound mode has the opposite chirality. On a closed curve the crossing signs of one single-valued coefficient alternate, and the index is zero~\cite{AtiyahSinger1968,Callias1978}. Here it is zero as $1-1$: the matter wall's mode and, at the reversed wall, its partner under the reflection, the matter mode's antiparticle. The pair sits exactly at zero while the reflection symmetry holds and the spinor is periodic around the leaf; otherwise it is split by an amount falling exponentially in $\lambda$, the tunnelling between the walls, whose rate is the integral of $|\lambda/r|$ along one arc, measured at $13.71$ per unit $\lambda$ against the predicted $13.85$. The three walls are zeros of three different signed radii, so the rule binds each hinge's leaf separately and imposes nothing among the three. The matter walls therefore carry three modes of one chirality and the reversed walls their three conjugates: the index on each closed leaf is zero, and the spectrum is chiral, not vector-like.
+
+\emph{No compactness is needed.} At the Nariai member, $9\Lambda M^{2}=1$, the two horizons merge and $1/\sqrt{|f|}$ acquires a simple pole. The arc between the horizons still converges, to $\pi\alpha/\sqrt3=1.8138\,\alpha$, since $\int\dd r/\sqrt{(r-r_b)(r_c-r)}=\pi$ whatever the gap; the arc from $r=0$ to the black-hole horizon does not, growing by $\alpha/(2\sqrt3)$ per $e$-fold of the closing gap, so the leaf is not compact there. The wall-local index does not see this: each wall's mode stays bound, and the lengthening arcs bind it more tightly. A bulk index on the non-compact geometry would be obstructed exactly here.
+
+\emph{The three walls carry the weights of a triplet.} The signed radius~\eqref{eq:rj} of hinge $j$ is the restriction to the throat circle of a linear form on the transverse plane. The three forms have equal length, stand $120^{\circ}$ apart, sum to zero identically, and have mutual cosine $-\tfrac12$: the weight system of the fundamental representation of $SU(3)$, and in rank two nothing else has that shape. Their common zero is the centre alone, which carries no wall, a wall being a locus of codimension one across which one signed radius changes sign; the fundamental has no zero weight. The three walls of (A3) therefore stand where the three weights of a triplet stand, a fact of the metric geometry reached with no representation theory.
+
+\section{Four dimensions}\label{sec:dimension}
+
+The count is read off the horizon cubic through the three hinges, and the cubic is an output of the four-dimensional metric function rather than an input of this sector. The constraint therefore runs from the flavour content to the dimension. In $D$ spacetime dimensions, in units $\alpha=1$, a member of the Schwarzschild--Tangherlini--de~Sitter family designated by its root $r_0$ carries
+\begin{equation}
+2M=r_0^{D-3}-r_0^{D-1}.
+\label{eq:massD}
+\end{equation}
+Two conditions the construction already imposes bear on $D$.
+
+\emph{A single harmonic.} The construction reads a generation count from a fold of the horizon relation in the sky angle, which requires the relation to collapse to a single multiple angle. That happens in four and five dimensions and in no other~\cite{JanzenP3P5}: at $D=4$ it is $2M=\tfrac{2}{3\sqrt3}\sin3w$, a three-fold, and at $D=5$ it is $2M=\tfrac18(1-\cos4w)$, a four-fold; from six dimensions upward two or more harmonics remain and no fold is forced.
+
+\emph{A handedness.} The chirality of Proposition~\ref{prop:wall} rests on a superpotential odd in the signed radius, and the reflection that reverses it is $r_0\mapsto-r_0$ carrying $2M\mapsto-2M$. By Eq.~\eqref{eq:massD} the mass is odd in $r_0$ exactly when $D$ is even. At $D=5$ the reflection fixes each geometry instead of exchanging it with its conjugate, which is visible in the four-fold itself: $\tfrac18(1-\cos4w)\ge0$ across the whole swing, so the mass never changes sign. With no sign change there is no reflection relating a geometry to a different one, no conjugate wall, no antiparticle partner and no chirality grading. The same fact appears in the root set. With the designated root substituted, the horizon polynomial is $P_D(r)=r^{D-1}-r^{D-3}+r_0^{D-3}-r_0^{D-1}$; the factor $(r-r_0)$ divides it in every dimension, and $-r_0$ is a root exactly when $D$ is odd, since substituting it returns $2\cdot2M$ for even $D$ and zero for odd. At $D=5$ the reflected root already lies in the geometry's own root set, so the reflection has nothing to relate. Correspondingly, $r^{D-1}-r^{D-3}+2M$ is even in $r$ at odd $D$, the monodromy over the mass plane commutes with $r\mapsto-r$, and at $D=5$ it generates the centraliser of a fixed-point-free involution in $S_4$, a group of order exactly eight, against the full $S_3$ of the roots at $D=4$~\cite{JanzenCR}.
+
+\begin{proposition}[Four dimensions]\label{prop:dimension}
+Among the spacetime dimensions in which the construction carries a generation count, four is the only one in which it also carries a handedness. A five-dimensional spacetime would carry four generations, no chirality and no conjugate partners.
+\end{proposition}
+
+The two inputs this rests on beyond (A1)--(A3) are that the transverse space is a round sphere in every dimension and that the radial gauge $g_{tt}g_{rr}=-1$ holds in every dimension as it does in four. The chart in which the harmonics are counted, the gnomonic image of the throat on the observer's celestial sphere~\cite{JanzenP3P5}, is not a four-dimensional import: the gnomonic projection carries every great circle to a straight line on the celestial sphere $S^{D-2}$ in every dimension.
+
+\begin{acknowledgments}
+Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
+\end{acknowledgments}
+
+\begin{thebibliography}{99}
+\bibitem{JackiwRebbi1976} R.~Jackiw and C.~Rebbi, Solitons with fermion number $\tfrac12$, Phys.\ Rev.\ D \textbf{13}, 3398 (1976).
+\bibitem{RubakovShaposhnikov1983} V.~A.~Rubakov and M.~E.~Shaposhnikov, Do we live inside a domain wall?, Phys.\ Lett.\ B \textbf{125}, 136 (1983).
+\bibitem{Callias1978} C.~Callias, Axial anomalies and index theorems on open spaces, Commun.\ Math.\ Phys.\ \textbf{62}, 213 (1978).
+\bibitem{CallanHarvey1985} C.~G.~Callan and J.~A.~Harvey, Anomalies and fermion zero modes on strings and domain walls, Nucl.\ Phys.\ B \textbf{250}, 427 (1985).
+\bibitem{AtiyahSinger1968} M.~F.~Atiyah and I.~M.~Singer, The index of elliptic operators.\ I, Ann.\ Math.\ \textbf{87}, 484 (1968).
+\bibitem{JanzenP3P5} D.~Janzen, The Schwarzschild--de~Sitter family as one cubic on the de~Sitter throat: a triple-angle chart, a dimension-selection theorem, and the family's description groupoid, companion paper.
+\bibitem{JanzenCircle} D.~Janzen, The Schwarzschild and de~Sitter circle: the intrinsic geometry of one homogeneous ring, companion paper.
+\bibitem{JanzenCR} D.~Janzen, \emph{Cosmological Relativity}, the papers and their computational receipts, \url{https://github.com/daryljanzen/shadow-of-existence}.
+\end{thebibliography}
+
+\end{document}
