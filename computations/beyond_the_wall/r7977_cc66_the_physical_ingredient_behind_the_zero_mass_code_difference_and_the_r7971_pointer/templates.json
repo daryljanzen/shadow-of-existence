@@ -1,0 +1,181 @@
+{
+  "addendum": "recomb AGauss1 and recomb fudge_He are unregistered additions, chosen after the single fudge direction came in near zero; \u24b6\u24f6 and \u24b6\u24fa are judged on the registered object and the wider set is reported beside them",
+  "alone": {
+    "A_L": {
+      "coefficient": 0.29997029618825677,
+      "cosine": 0.45445537391230795,
+      "fraction": 0.10923049383006811
+    },
+    "H0": {
+      "coefficient": 0.20652692645924933,
+      "cosine": 0.7651570879438214,
+      "fraction": 0.35615636155248753
+    },
+    "N_eff": {
+      "coefficient": -0.05257049350351767,
+      "cosine": 0.8009390530192991,
+      "fraction": 0.40125411621577844
+    },
+    "Om": {
+      "coefficient": 0.002567742305844436,
+      "cosine": 0.7451933864695036,
+      "fraction": 0.3331515788710957
+    },
+    "Sigma": {
+      "coefficient": 0.02692005272878182,
+      "cosine": 0.12640571545344012,
+      "fraction": 0.008021373667404075
+    },
+    "Y_He": {
+      "coefficient": -0.03127980803288219,
+      "cosine": 0.7122663014296069,
+      "fraction": 0.29809066408275475
+    },
+    "ns": {
+      "coefficient": 0.009569141769171563,
+      "cosine": 0.45719513469099515,
+      "fraction": 0.11063359136130901
+    },
+    "ombh2": {
+      "coefficient": -0.0001849725602574984,
+      "cosine": 0.48792530414544927,
+      "fraction": 0.12711461372378874
+    },
+    "recomb AGauss1": {
+      "coefficient": -2.0991369358511918,
+      "cosine": 0.7067594440465587,
+      "fraction": 0.29254605220481
+    },
+    "recomb fudge": {
+      "coefficient": 0.001099141739656943,
+      "cosine": 0.03572681348732994,
+      "fraction": 0.0006384063823337005
+    },
+    "recomb fudge_He": {
+      "coefficient": 0.05173047011685884,
+      "cosine": 0.029581398517247504,
+      "fraction": 0.0004376253270815811
+    },
+    "reion width": {
+      "coefficient": 8.658348365932333,
+      "cosine": 0.1545041421292227,
+      "fraction": 0.012007859310149693
+    },
+    "tau": {
+      "coefficient": -0.00017438827020480613,
+      "cosine": 0.036202535727790065,
+      "fraction": 0.0006555266541581339
+    },
+    "theta*": {
+      "coefficient": 0.0015060282495056132,
+      "cosine": 0.6829808300792575,
+      "fraction": 0.2695637017889593
+    }
+  },
+  "arms_failed": [
+    "\u24b6\u24f5 the six-parameter span alone takes LESS THAN HALF of Delta`s norm in the window",
+    "\u24b6\u24f6 among the ingredients OUTSIDE the parameter set the recombination pair takes the largest single fraction",
+    "\u24b6\u24f7 theta* alone takes a larger fraction than any single one of the six parameters",
+    "\u24b6\u24f9 A_L takes under 5 per cent alone, the window being below where lensing bites",
+    "\u24b6\u24fa Y_He and N_eff each take less than the recombination pair"
+  ],
+  "arms_run": 9,
+  "base_reproduces_ref_full": 8.579653048013114e-07,
+  "base_vs_ref555_deg_in_process": 0.0,
+  "cache_drift_on_the_fitted_vector": 1.0812160122343083e-06,
+  "camb_solves": 2,
+  "delta_whitened_norm": 3.693529995982956,
+  "halves": {
+    "TE": {
+      "best": "Om",
+      "bins": 78,
+      "fraction": 0.5704447776993584,
+      "norm": 2.603247030990595
+    },
+    "TT": {
+      "best": "N_eff",
+      "bins": 78,
+      "fraction": 0.43971242940394684,
+      "norm": 2.6201657823245657
+    }
+  },
+  "item": "(1) step two: the templates against 60`s Delta",
+  "joint": 0.9506853151398265,
+  "joint_coefficients": {
+    "A_L": 0.26258749491886746,
+    "H0": -2.644569112118643,
+    "N_eff": 0.06774089972204161,
+    "Om": 0.02805109956970421,
+    "Sigma": 0.02174019966357077,
+    "Y_He": -0.06850061794385191,
+    "ns": 0.0027130980960363075,
+    "ombh2": 5.035833696078987e-05,
+    "recomb AGauss1": 1.4780304113111364,
+    "recomb fudge": 0.014758404298563798,
+    "recomb fudge_He": -0.46871253570304494,
+    "reion width": 0.25093351280828113,
+    "tau": 0.0015646587290961017,
+    "theta*": 0.0074548589874551185
+  },
+  "joint_leftover": 0.04931468486017351,
+  "primary_best": "N_eff",
+  "recomb_model_available": false,
+  "recombination_registered_fraction": 0.0006384063823337005,
+  "recombination_set": {
+    "recomb AGauss1": {
+      "d_z_star": 0.021490029347887685,
+      "fraction": 0.29254605220481,
+      "z_star": 1089.945227199653
+    },
+    "recomb fudge": {
+      "d_z_star": 0.11073614081715277,
+      "fraction": 0.0006384063823337005,
+      "z_star": 1090.0344733111222
+    },
+    "recomb fudge_He": {
+      "d_z_star": 5.163481091585709e-07,
+      "fraction": 0.0004376253270815811,
+      "z_star": 1089.923737686653
+    }
+  },
+  "recombination_widest_fraction": 0.29254605220481,
+  "ref555_deg_vs_cache": 8.579653048013114e-07,
+  "revision": "r7977",
+  "secondary_alone": {
+    "A_L": 0.17671283317480724,
+    "H0": 0.23638241075375777,
+    "N_eff": 0.28875487472941386,
+    "Om": 0.23563246914300762,
+    "Sigma": 0.0007243608355521625,
+    "Y_He": 0.3112673794866244,
+    "ns": 0.17380595430208012,
+    "ombh2": 0.07295222018205538,
+    "recomb AGauss1": 0.37085704794733554,
+    "recomb fudge": 0.008646101674921414,
+    "recomb fudge_He": 0.026802371041428352,
+    "reion width": 0.0010226114302563927,
+    "tau": 3.1047019932728404e-06,
+    "theta*": 0.15072951791514566
+  },
+  "secondary_best": "recomb AGauss1",
+  "seconds": 3.073181390762329,
+  "six_parameter_span": 0.6319563408184565,
+  "steps": {
+    "A_L": 0.05,
+    "H0": 0.5,
+    "N_eff": 0.1,
+    "Om": 0.005,
+    "Sigma": 0.02,
+    "Y_He": 0.01,
+    "ns": 0.01,
+    "ombh2": 0.0002,
+    "recomb AGauss1": 0.05,
+    "recomb fudge": 0.005,
+    "recomb fudge_He": 0.005,
+    "reion width": 0.25,
+    "tau": 0.005,
+    "theta*": 0.001
+  },
+  "thetastar_base": 1.0398591072634318,
+  "window_bins": 156
+}
