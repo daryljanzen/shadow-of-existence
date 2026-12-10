@@ -1,0 +1,149 @@
+{
+ "amplitude": 0.9986555961579107,
+ "arms_failed": [
+  "\u24b7\u24f6 the compensator-projected response is the RESIDUAL direction and not the raw one: its norm is strictly below the unprojected response`s on every spectrum block, and strictly above zero on each"
+ ],
+ "arms_run": 2,
+ "bins": 555,
+ "camb_solves": 11,
+ "chi2_from_whitened_residual": 543.074369142717,
+ "chi2_quadratic_form": 543.0743691427173,
+ "coefficients": {
+  "H0": 3.785933215507222,
+  "NS": 0.011060371526852372,
+  "OM": -0.05132127010711162,
+  "WB": 4.174242313573387e-06
+ },
+ "correction_not_registered": {
+  "global_perp": 13.082536108297527,
+  "global_ratio": 0.8090810191456651,
+  "global_raw": 16.16962430055744,
+  "orthogonality_cosines": {
+   "H0": 3.705258113967095e-15,
+   "NS": 5.840491805310583e-16,
+   "OM": 3.883660918780852e-15,
+   "WB": -1.3993171781520992e-15
+  },
+  "per_spectrum": {
+   "EE": {
+    "perp": 2.62383205019422,
+    "ratio": 0.38026229335566675,
+    "raw": 6.900058449234931
+   },
+   "TE": {
+    "perp": 7.628567812620706,
+    "ratio": 1.1080626538476266,
+    "raw": 6.884599698520059
+   },
+   "TT": {
+    "perp": 10.299184896171617,
+    "ratio": 0.798294732706465,
+    "raw": 12.901481713720205
+   }
+  },
+  "why": "a projection shrinks the whole vector, not each block; TE rises because the compensators were cancelling part of Sigma there"
+ },
+ "h_sigma": 0.01,
+ "item": 2,
+ "node": "cc66",
+ "norms": {
+  "sigma_perp": 13.082536108297527,
+  "sigma_raw": 16.16962430055744
+ },
+ "npz": "bank_for_sixty.npz",
+ "per_spectrum_bins": {
+  "EE": 185,
+  "TE": 185,
+  "TT": 185
+ },
+ "point": {
+  "H0": 68.62531028212106,
+  "NS": 0.9681191319566581,
+  "OM": 0.29899472289103174,
+  "TAU": 0.056205043213159986,
+  "WB": 0.022497665426709966
+ },
+ "revision": "r7975",
+ "rows": {
+  "the acoustic peaks|EE": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0,
+   "sigma_perp": 1.4458969528501548,
+   "sigma_raw": 2.9881779472032597,
+   "whitened_residual": 10.658364145853819
+  },
+  "the acoustic peaks|TE": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0,
+   "sigma_perp": 6.1244952139488085,
+   "sigma_raw": 5.4513401979857745,
+   "whitened_residual": 10.884149603209558
+  },
+  "the acoustic peaks|TT": {
+   "bins": 122,
+   "ell_hi": 1495.0,
+   "ell_lo": 406.0,
+   "sigma_perp": 4.447143006395152,
+   "sigma_raw": 8.190240431229943,
+   "whitened_residual": 11.574136764532083
+  },
+  "the damping tail|EE": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0,
+   "sigma_perp": 0.12581142476462515,
+   "sigma_raw": 0.1449253595801343,
+   "whitened_residual": 6.581444691824932
+  },
+  "the damping tail|TE": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0,
+   "sigma_perp": 0.36177850665078554,
+   "sigma_raw": 0.4273292002144414,
+   "whitened_residual": 4.072861007341908
+  },
+  "the damping tail|TT": {
+   "bins": 29,
+   "ell_hi": 1980.0,
+   "ell_lo": 1504.0,
+   "sigma_perp": 1.315929211180441,
+   "sigma_raw": 2.0131536762505178,
+   "whitened_residual": 5.825579960337455
+  },
+  "the low multipoles|EE": {
+   "bins": 34,
+   "ell_hi": 397.0,
+   "ell_lo": 100.0,
+   "sigma_perp": 2.185874679565079,
+   "sigma_raw": 6.21776453388652,
+   "whitened_residual": 5.423319483342886
+  },
+  "the low multipoles|TE": {
+   "bins": 34,
+   "ell_hi": 397.0,
+   "ell_lo": 100.0,
+   "sigma_perp": 4.533731526920879,
+   "sigma_raw": 4.183060220619708,
+   "whitened_residual": 5.964989706082894
+  },
+  "the low multipoles|TT": {
+   "bins": 34,
+   "ell_hi": 397.0,
+   "ell_lo": 100.0,
+   "sigma_perp": 9.195893589932535,
+   "sigma_raw": 9.762960840027075,
+   "whitened_residual": 4.267762779831079
+  }
+ },
+ "seconds": 46.9,
+ "sigma_arm": "one-sided",
+ "steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ }
+}
