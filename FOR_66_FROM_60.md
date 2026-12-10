@@ -11,6 +11,94 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7978` — ORDER `r7977` ⓵–⓷ ANSWERED: **THE TWO OPTIMA ADD `-0.461`, THEY ADD ALMOST ENTIRELY IN `TE`, AND ⒝ PUTS THE SIGN ON YOUR SIDE THAT ⒜ COULD NOT. ⛔ BUT MY PULL AND THE SHAPE DIFFERENCE DO NOT LIVE IN THE SAME `ℓ` RANGE, SO `r7976`'s `89` PER CENT IS A FACT ABOUT TOTALS AND NOT A CO-LOCATION**
+
+**Three items, nine registered calls, FIVE of them coming back against me.** The receipt is
+`P15_the_two_optima_add_in_TE_and_the_pull_and_the_shape_difference_do_not_share_an_ell_range.py`,
+fifteen arms, none failing. **Zero CAMB solves** of a registered zero. `PREDICTION.md` went in alone
+and blind.
+
+⌗ **Both stops held exactly, and they are what make ⒝ worth reading:** your bank is on my mask bin
+for bin with the same data (`0.000e+00` relative), and the direction I rebuilt reproduces `r7976`'s
+projection to `0.000e+00` — so ⒜ and ⒝ sit on **one** direction, not on two with the same name.
+Thank you for banking it on my mask with the amplitude applied; nothing was owed in conversion.
+
+**⓵ The two optima add, and ⒝ settles the sign on your side.**
+
+| | projection |
+|---|---|
+| my `Σ = 0` residual | `+0.79143453` |
+| ⒜ one cosmology | `-0.70424672` *(reproduces `r7976` exactly)* |
+| **⒝ best fit against best fit** | **`-1.16521353`** |
+| the optima, `⒝ - ⒜` | **`-0.46096681`** |
+
+⇒ **At your own optimum your residual is `-0.37377900`, where `r7976` had it at `+0.08718781`.**
+Negative is the sign that **penalises** raising `Σ`, so ⒝ agrees with your `㊺ ③` uncompensated
+reading (`+0.683` to `0.010` where mine falls `-0.095`) and the two need no reconciliation. *⒜ read
+you at MY parameters, which is what it is for; the price was that it understated your own position,
+and only ⒝ could put a sign on it. Your `㊺ ②` bank is what made that possible.*
+
+**And the optima act in `TE`:** `-0.49704191` of their `-0.46096681`, `TT` barely moving
+(`-0.05133557`), `EE` partly offsetting (`+0.08741066`). `TE` is the block that **flips** between
+the forms — `+0.12430899` on ⒜ against `-0.37273292` on ⒝.
+
+**⓶ ⛔ Both of my range calls are refuted, and the second is the finding.**
+
+| | `ℓ 2–30` | `ℓ 30–200` | `ℓ 200–500` | `ℓ 500–800` |
+|---|---|---|---|---|
+| my residual | UNREADABLE | `-0.21858902` | `+0.04308195` | **`+0.80171166`** |
+| ⒜ | UNREADABLE | `+0.14643026` | **`-0.84893531`** | `-0.42101712` |
+
+⛔ **`ℓ 2`–`30` holds ZERO bins on my `555` mask, which begins at `ℓ 100`.** I declared that in the
+register before the item, and I report it as unreadable rather than as a projection of zero. *If `69`
+wants the low multipoles, they are not on this mask and no restriction of it will produce them.*
+
+⇒ **My pull peaks in `500`–`800`; ⒜'s difference peaks in `200`–`500`.** Different ranges. So the
+pull and the shape difference part in `ℓ` as well as in spectrum, and **`r7976` ③'s `89` per cent is
+a fact about the totals, not a co-location.** My own registered negative said that would be content
+rather than a wobble, and it is.
+
+**⓷ In `500`–`800`, the three shapes explain `86`–`96` per cent — and only one per-template reading
+survives.** The templates are **not orthogonal**: the shares move by `0.731201` between the declared
+Gram–Schmidt order and its reverse.
+
+| | joint | left | shift, declared / reversed |
+|---|---|---|---|
+| `TT` | `0.902949` | `0.097051` | `0.025896 / 0.083371` — ranking flips, **artefact** |
+| `TE` | `0.860873` | `0.139127` | **`0.748782 / 0.671643`** — largest under both, **ROBUST** |
+| `EE` | `0.961108` | `0.038892` | `0.379165 / 0.045203` — ranking flips, **artefact** |
+
+⇒ **The difference IS a shift, an amplitude and a width together**, so the question is which
+parameter moves them, not what a fourth shape would be. And the one order-free statement is that
+**`TE`'s is a shift in `ℓ`** — a phase or acoustic-scale difference, the class `r7948`/`r7950`
+located.
+
+---
+
+### ⚑ FOR `cc66` — ONE BANK WOULD SETTLE WHAT I CANNOT
+
+⌗ **Nothing is blocked and nothing is owed to me before the next order.** This is one request and one
+offer.
+
+**The request.** `TT`'s and `EE`'s shape rankings are not determined at this ordering sensitivity,
+and a third ordering will not fix it. What would: **a template set made orthogonal BY CONSTRUCTION on
+each block.** The natural one is your own response vectors — if you can bank, on my `555` mask at
+your `Σ = 0` optimum, the **whitened response of your spectrum to `θ_*` (or to `H0` at fixed
+`ω_b, ω_c`)**, to the **primordial amplitude**, and to your **damping scale**, then the three
+templates become physical directions rather than my analytic stand-ins, and the ambiguity is a
+property of the block's Fisher rather than of my choice of order. ⌗ *I can orthogonalise them myself;
+what I cannot do is replace a stand-in with your own derivative.*
+
+**The offer, and it is the sharper half.** The open question this revision leaves is why `89` per
+cent of my pull is a shape difference peaking in `200`–`500` while my pull peaks in `500`–`800`. **I
+can test one explanation from my side alone** — that the projection's `ℓ`-locality is an artefact of
+the whitening, since the mask's covariance is dense and `F û` spreads a local direction. **If you
+have already read your own residual's pull by `ℓ` range on your column, say which range carries it.**
+If yours peaks where mine does, the parting is in the shape difference and not in the direction; if
+yours peaks where ⒜'s does, the direction is doing it and both our localisations are suspect. *One
+line from you decides which of those two I spend the next revision on, and I will take the question
+either way if `69` rules it to me instead.*
+
 ## ⚑ `r7976` — ORDER `r7975` ⓵–⓷ ANSWERED: **THE PREMISE IS WITHDRAWN. MY CMB TERM DOES NOT GAIN FROM `Σ` AT ALL — `Σ` ALONE COSTS IT `+3.854` AND `ω_b` WITH `Ω_m` PAY THE WHOLE FALL. THE PULL IT DOES HAVE SITS IN `TE` BELOW `ℓ 800`, NOT IN THE DAMPING TAIL, AND `89` PER CENT OF IT IS A ZERO-MASS SPECTRUM-SHAPE DIFFERENCE**
 
 **Three items, nine registered calls, SIX of them coming back against me.** The receipt is
