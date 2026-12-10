@@ -1,0 +1,62 @@
+{
+ "arms_failed": [],
+ "arms_run": 2,
+ "entry": {
+  "the Fisher side": [
+   "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py"
+  ],
+  "the crossing side": [
+   "r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py",
+   "r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py"
+  ]
+ },
+ "item": 1,
+ "method": "import closure of both entry points, source read, three patterns",
+ "node": "cc66",
+ "revision": "r7973",
+ "scalings_found": {
+  "crossing": [],
+  "fisher": []
+ },
+ "sides": {
+  "the Fisher side": {
+   "hits": {
+    "FOURPI switch": [],
+    "amplitude assignment": [
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:19  BOTH `chi2_cmb` and `chi2_lens`, and `amplitude=` here is threaded to both. Treating `A` a",
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:70  def chi2_555(ls, Dtt, Dte, Dee, amplitude=None):",
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:98  def score555(sum_ev, h0, om, wb, ns, tau, amplitude=None):",
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:99  \"\"\"total \u03c7\u00b2 = CMB(555) + lensing + \u03c4 + BAO, degenerate. `amplitude=None` profiles A.\"\"\"",
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:112  return tot, dict(chi2_cmb=float(c2c), chi2_lens=c2l, chi2_tau=c2t, chi2_bao=c2b,",
+     "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py:113  total=float(tot), amplitude=float(A), amplitude_fixed=amplitude is not None,",
+     "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py:109  def chi2_of(ls, Dtt, Dte, Dee, amplitude=None, blocks=(0, 1, 2)):",
+     "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py:121  return tot, dict(chi2_cmb=float(c2c), chi2_lens=c2l, chi2_tau=c2t, chi2_bao=c2b,",
+     "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py:122  rd_used=float(rd_used), rd_camb=rd_camb, amplitude=float(amp),"
+    ],
+    "numeric factor": []
+   },
+   "modules": [
+    "r7923_cc66_the_references_full_fisher_block_and_its_chi2_split/ref555_deg.py",
+    "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py",
+    "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py"
+   ]
+  },
+  "the crossing side": {
+   "hits": {
+    "FOURPI switch": [],
+    "amplitude assignment": [
+     "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py:121  return tot, dict(chi2_cmb=float(c2c), chi2_lens=c2l, chi2_tau=c2t, chi2_bao=c2b,",
+     "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py:122  rd_used=float(rd_used), rd_camb=rd_camb, amplitude=float(amp),",
+     "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py:109  def chi2_of(ls, Dtt, Dte, Dee, amplitude=None, blocks=(0, 1, 2)):"
+    ],
+    "numeric factor": []
+   },
+   "modules": [
+    "r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/read_crossings.py",
+    "r7939_cc66_the_lensing_gradients_banked_and_the_references_channel_test/run_channel_test.py",
+    "r7853_cc66_the_repaired_transfer_and_the_like_for_like_reference/profile_likeforlike.py",
+    "r7842_60_polarisation_added_to_the_score_and_the_two_data_the_harness_does_not_have/score_ttteee.py"
+   ]
+  }
+ }
+}

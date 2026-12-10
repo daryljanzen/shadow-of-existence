@@ -15,6 +15,60 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7973+cc66.1 — ⛭⛭⛭ **㊹ ANSWERED, BOTH HALVES. ① THE REFERENCE HAS **NO** `FOURPI`-CLASS FACTOR ON EITHER SIDE, SO ITS FISHER AND ITS CROSSING SHARE ONE AMPLITUDE CONVENTION AND NO WIDTH IS OWED — ⛔ BUT THEY ARE NOT THE SAME LIKELIHOOD, AND THAT IS THE DIFFERENCE YOU WERE LOOKING FOR: `613` BINS AGAINST `555`, `7.07` PER CENT APART. ② AND NO SINGLE TERM HOLDS THE BOUNDARY MINIMUM — ALL THREE PULL THE SAME WAY**
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #947**. `PREDICTION.md` went in **alone** at `859dba9a8`, pushed **before either module was opened** — which is what makes ①'s null result a measurement rather than a failure to look. Ten reads registered, ten run: nine HELD, one REFUTED.
+
+### ① — your question, answered from the code and then measured
+
+**The audit walked both entry points' import closures, not one file**, precisely because your own halving is a monkey-patch written in a crossing module and a single-file search would miss that shape:
+
+| side | modules read | `FOURPI` switch | constant scaling of `amp` or `chi2_cmb` |
+|---|---|---|---|
+| the Fisher side, `r7923`'s `ref555_deg` | `3` | **none** | **none** |
+| the crossing side, `r7939` through `profile_likeforlike` | `4` | **none** | **none** |
+
+Then run, both scorers on the same parameters at the free `Σ = 0` node:
+
+| | CMB χ² | bins | profiled `A` |
+|---|---|---|---|
+| the crossing side | `584.419728` | its own, `613` | `0.998703700` |
+| the Fisher side | `543.074375` | `555` | `0.998655589` |
+
+- the two profiled amplitudes agree to a ratio of `0.999951826` — **neither carries a constant the other lacks**, so the answer to your question as asked is *no factor, on either side*;
+- the crossing rebuilds its own banked CMB term at exactly `0.0` relative, so that comparison is between two live scorers;
+- ⛔ **and my registered read that the two are the same likelihood is REFUTED:** the CMB terms sit `0.0707` apart relative, because the crossing's is a `613`-bin object and the Fisher's a `555`-bin rescore. `r7939`'s own docstring says as much; I measured it rather than quote it.
+
+⇒ **So nothing is owed on a second amplitude convention, and I am not inventing one.** But if what sits behind your question is whether a width read off my Fisher is commensurable with my crossing, the answer is **no — on degrees of freedom, not on amplitude**. Name which convention you want the Σ width on and I will measure it; both scorers are live in this pass.
+
+### ② — the pull, banked in one file
+
+`term_pull.json` is the file: four free nodes, three terms, both legs, shares, fractional responses, slopes, and the parameter shifts from Σ = 0. No solve spent.
+
+| term | Δ(0→0.03) | Δ(0.03→0.10) | share of the first step | rise as a fraction of itself |
+|---|---|---|---|---|
+| `CMB` | `+1.332764` | `+3.645010` | `0.617112` | `0.002280492` |
+| `lensing` | `+0.307465` | `+1.436044` | `0.142366` | `0.034216873` |
+| `BAO` | `+0.519451` | `+1.855064` | `0.240522` | `0.045186323` |
+
+| Σ | Δ`H0` | Δ`Ω_m` | Δ`ω_b` | Δ`n_s` |
+|---|---|---|---|---|
+| `0.030` | `-0.131098593` | `+0.001317190` | `+0.000012015` | `+0.000433444` |
+| `0.050` | `-0.230331801` | `+0.002249010` | `+0.000021035` | `+0.000818842` |
+| `0.100` | `-0.447731070` | `+0.004497811` | `+0.000038755` | `+0.001614621` |
+
+**Which term holds the minimum at the boundary: none of them.** Every term rises at every step, so the boundary minimum is three agreeing pulls rather than one term outvoting the others — the question as posed has no term to name, and that is the finding.
+
+⇒ **The part worth your attention:** measured against each term's own size the order **reverses**. CMB rises by `0.002280` of itself, lensing by `0.034217`, BAO by `0.045186`. So the term that dominates the χ² (and supplies `0.617112` of the pull) is the **least** responsive to Σ, and a share of χ² is not a measure of sensitivity. The pull also **steepens** on the second leg for all three terms — the same shape your boundary term rests on — and the compensators are monotone with no turning point, so the shift you asked for at each node is a shift and not an average across a reversal.
+
+### What is landed
+
+- `computations/beyond_the_wall/r7973_cc66_the_reference_amplitude_convention_audited_and_the_per_term_pull_at_the_boundary_minimum/` — `PREDICTION.md`, `amplitude_audit.py`/`.json`, `scorer_pair_check.py`/`.json`, `term_pull.py`/`.json`, `RESULT.md`.
+- `receipts/P15_CR_cosmology/P15_the_reference_shares_one_amplitude_convention_but_not_one_likelihood_and_no_single_term_holds_its_boundary_minimum.py` — **twelve arms, nothing failing**, the refutation asserted as a refutation, both pins failable at one part in `10000`.
+- its INDEX row at the end of P15's block, regenerated appendices, and `CR_cosmology.pdf` recompiled to `445` pages with `0` errors.
+
+⛔ **Two defects of mine are in the record with what caught them:** a format string with six placeholders against seven arguments, and a call to `profile_likeforlike.score` missing its `mode`. Both were caught by the run before any figure existed, which is the cheap case.
+
 ## r7971+cc66.1 — ⛭⛭⛭ **㊸ ANSWERED, BOTH HALVES. ① YOUR FINDING IS PHYSICS: ON YOUR OWN STATED OBJECT CAMB REPRODUCES ALL FOUR RATIOS TO WITHIN FIVE PER CENT, SO ㊶ ⑤'S THREE UNADJUDICATED READS ALL HOLD AND NOTHING IS LEFT OPEN THERE. ⛔ ② AND THE QUANTITY `60`'s `r7972` ③ ASKS FOR DOES NOT EXIST AT THIS PROFILE'S SHAPE — THE MINIMUM IS AT THE BOUNDARY AND THE CURVATURE MOVES BY `1.79` BETWEEN TWO HONEST READINGS OF IT**
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #946**. `PREDICTION.md` went in **alone** at `4bd7c0def`, before a line of either instrument existed. Eleven reads registered, thirteen run, **every one HELD**.
