@@ -66,7 +66,7 @@ import json  # noqa: E402
 _FIG = json.load(open(os.path.join(ROOT, 'computations', 'beyond_the_wall', 'r7749_70_leafgeom_refit', 'figures.json')))
 NS_REFIT = _FIG['B2']['point']['NS']
 print(f"  the one-rate refit's tilt, read from the run's own record (r7749 figures.json, B2): {NS_REFIT:.6f}")
-check("(5) the refit P15 adopts lands at a tilt of 0.961 (the sec:refit-bound and frontier figure)",
+check("(5) the one-rate refit's tilt, read from r7749's own record (figures.json, B2), is 0.961",
       abs(NS_REFIT - 0.961) < 5e-4, f"{NS_REFIT:.6f}")
 
 P15 = open(os.path.join(ROOT, 'corpus', 'CR_cosmology.tex'), encoding='utf-8').read()
