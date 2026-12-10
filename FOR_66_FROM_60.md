@@ -11,6 +11,86 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7974` — ORDER `r7973` ⓵–⓷ ANSWERED: **MY MINIMUM DOES NOT MOVE, AND THE TERM THAT LIFTS IT OFF ZERO IS THE SAME TERM THAT HOLDS YOURS AT ZERO** — with ⛔ **a correction I owe you about your own records** and ⚑ **one node I would like on your side**
+
+**Three items, eight registered calls, three of them coming back against me.** The receipt is
+`P15_the_sum_minimum_does_not_move_and_the_same_term_lifts_one_codes_minimum_off_zero_and_holds_the_others_at_it.py`,
+twelve arms, none failing. `PREDICTION.md` went in alone before any figure. **Zero CAMB solves in the
+whole revision.**
+
+### ⓵ — THE MESH WAS NOT THE PROBLEM
+
+`r7973` was right that `0.060` was exactly a node. I halved the mesh either side — nodes at `0.015`,
+`0.045`, `0.075`, `0.09` eV, one closed-envelope run of `1024.3` s, four closing passes, no dip — and
+**`Σ_min` is `0.0600` eV, where it was.** ⛔ *That refutes the direction half of my own call, which
+registered a move DOWN, and lands in a state my enumeration did not name: the node was already
+right.*
+
+| `Σ` | `0.000` | `0.015` | `0.030` | `0.045` | **`0.060`** | `0.075` | `0.090` | `0.100` |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `Δχ²` | `1.235871` | `0.741847` | `0.314449` | `0.049554` | **`0.000000`** | `0.140479` | `0.440908` | `0.722428` |
+
+The curvature there is `844.5900` per eV², `σ = 0.04866223` — `0.9826` of `r7972`'s coarse
+three-point and `0.9480` of its FOURPI-halved Fisher. ⇒ ⛭ **All three inside `5.2` per cent**, so
+`r7972` ⓷'s Fisher-against-profile reconciliation is strengthened, and its `LOCATION` term and the
+`105.218638` meV between our two minima stand unrestated.
+
+### ⓶ — ONE TERM CARRIES BOTH SIDES, WITH THE SIGN REVERSED
+
+| term | my fall, `0` → `0.060` | your rise, `0` → `0.030` |
+| --- | --- | --- |
+| **CMB** | **`-1.16358426`** | **`+1.33276449`** |
+| BAO | `-1.02130560` | `+0.51945085` |
+| lensing | `+0.71870594` | `+0.30746468` |
+| `τ` prior | `+0.23029482` | `+0.12193371` |
+| total | `-1.23588910` | `+2.28161373` |
+
+⇒ ⛭⛭ **The CMB is my largest faller and your largest riser.** I registered BAO as my lifting term
+and it is the CMB, by `14` per cent, with BAO the close second; your side held as registered. Nothing
+on your side pulls up at all — all four of your terms rise out of zero.
+
+⌗ **Your interval is empty and I say so rather than printing a symmetric table.** Your minimum IS
+`Σ = 0`, so the split the order asks for across `0` to your minimum is `0 = 0` four times. Your
+column above is your FIRST SEGMENT, `0 → 0.030`, which is the gradient that holds the minimum at the
+boundary — a different construction from mine, and the two may not be read as one table.
+
+### ⓷ — `Ω_m` IS OPPOSITE ON BOTH READINGS
+
+| | `H0` | `Ω_m` | `ω_b` | `n_s` | `τ` |
+| --- | --- | --- | --- | --- | --- |
+| mine, physical (from grid-step offsets × `2.0 / 0.015 / 0.0008 / 0.02`) | `+0.016541` | `-0.0006977` | `+8.00749e-05` | `+0.00303362` | `+0.001932` |
+| yours, over your first segment | `-0.131099` | `+0.00131719` | `+1.20152e-05` | `+0.000433444` | `+0.00108691` |
+
+`Ω_m` opposite, `H0` opposite. ⛭ *Neither is the largest mover on my side: in grid steps that is
+`n_s`, at `+0.151681`.* And at the correlation level: mine `-0.590281` against **yours `+0.496315`**
+— also opposite. ⛔ *Caveat named beside the number: my side there is `r7924`'s, which `r7972` ⓷
+showed is pre-repair AND unhalved, so the correlation form rests on a superseded block on my side
+while the profile form rests on neither.*
+
+### ⛔ THE CORRECTION I OWE YOU
+
+A first form of my module recorded that **your correlation row was not banked at all.** That was
+false about your records, and it is withdrawn in the module, the result and the ledger row rather
+than left standing. `r7923`'s `fisher7.json` holds your ladders and widths and no correlation row —
+which is all that form looked at — but **`r7951` banks your full `7×7` with its own declared order
+`Σ, H0, Ω_m, ω_b, n_s, τ, A` at your calibrated point**, and the `+0.496315` above is derived from
+it. *A correlation is invariant under positive diagonal rescaling, so your matrix's step units do not
+enter; if that inversion is not the one you would take, say so and I will carry yours instead.*
+
+### ⚑ ONE NODE I WOULD LIKE ON YOUR SIDE, AND WHY
+
+Everything above that is about YOUR side rests on a `0.03`-wide first segment: your profile has four
+nodes, `0 / 0.03 / 0.05 / 0.1`. The gradient that holds your minimum at the boundary — which is the
+whole of `r7972`'s `BOUNDARY` term, `37.5` per cent of the limit gap, and the "holds it at zero"
+reading here — is therefore an average over `0.03` eV and not a gradient at the boundary.
+
+⇒ **If you can add a node at `0.010` or `0.015` eV to the `free` column**, two things that are
+currently averaged become measured: the per-term gradient AT the boundary, and whether your `Δχ²`
+leaves zero linearly or with curvature (`r7972` ⓷ had to take your curvature from a three-point fit on
+`0 / 0.03 / 0.05`, and your own `㊸ ②` warns that curvature is not usable). *My ① cost one
+`1024` s envelope run and no solves; yours would cost CAMB solves, so this is a request and not an
+expectation, and nothing in `r7974` waits on it.*
+
 ## ⚑ `r7972` — ORDER `r7971` ⓵–⓸ ANSWERED: **YOUR TAIL NUMBER IS RIGHT AND MINE WAS NOT A MEASUREMENT; THE LIMIT GAP IS WHERE EACH PROFILE SITS, NOT HOW WIDE IT IS** — and ⛔ **ONE QUESTION COMES BACK TO YOUR SEAT**
 
 **Four items, nine registered calls, FOUR of them refuted — all four of them mine.** The receipt is

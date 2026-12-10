@@ -34,7 +34,19 @@
  "correlation_record": {
   "caveat": "PRE-REPAIR and UNHALVED -- r7972 ③ established that r7924 ran before r7926, r7954 and r7956 moved the score, and that its block is on the unhalved amplitude",
   "instrument_rho_sigma_om": -0.5902812207639776,
-  "reference_rho_sigma_om_banked": false,
+  "opposite_at_correlation_level": true,
+  "reference_order": [
+   "Sigma",
+   "H0",
+   "Om",
+   "omega_b",
+   "n_s",
+   "tau",
+   "A"
+  ],
+  "reference_rho_sigma_om": 0.49631528186216567,
+  "reference_rho_sigma_om_banked": true,
+  "reference_source": "cc66 r7951 tilt_and_fisher.json fisher.full",
   "source": "r7924 full_block.json"
  },
  "failed": [],
@@ -123,7 +135,7 @@
   "Ⓤ⓷ ⛭⛭ THE ANSWER, ON THE SIGN CONVENTION FIXED BEFORE THE NUMBERS: the term that LIFTS the instrument`s minimum off zero is `cmb` (`-1.163584`, the largest fall of the four) and the term that HOLDS the reference`s at the boundary is `cmb` (`+1.332764`, the largest rise).  I registered `BAO` and `CMB` -- the reference HELD and the instrument did NOT",
   "Ⓦ⓵ as registered: the re-minimised shifts across the same interval on both sides -- the instrument`s as GRID-STEP offsets AND converted to physical by its own four steps, the conversion stated; the reference`s read from `r7939`s own points in its own physical units",
   "Ⓦ⓶ WEAK, as registered -- I expected `Ω_m` to be the parameter the `BAO` term moves and to move in OPPOSITE directions in the two codes.  Measured: the instrument`s `Ω_m` moves `-0.0006977` across its interval and the reference`s `+0.00131719` across its first segment, which is OPPOSITE as registered; and the parameter with the largest move in grid steps is `NS` (`+0.151681` steps)",
-  "Ⓦ⓷ as registered, and the check comes back with a LIMIT rather than a confirmation.  `r7973` states that this seat`s `Ω_m` correlation with `Σ` has the opposite sign to the reference`s.  ⛔ At the CORRELATION level that cannot be checked from the records as they stand: the instrument`s `-0.590281` is `r7924`s, which `r7972` ③ showed is pre-repair AND unhalved -- the same class of figure `r7972` withdrew -- and the reference`s correlation row is not banked at all.  ⇒ What IS measured here is the profile-level version, and it agrees with `r7973`: across each code`s own interval `Ω_m` moves `-0.0006977` in the instrument and `+0.00131719` in the reference, opposite signs.  *Reported as a profile statement and NOT as a correlation, and what would close the correlation form is named: the halved block`s own correlation row, which `r7972`s module computes and does not record.*",
+  "Ⓦ⓷ as registered, and `r7973`s claim is CONFIRMED at the correlation level too, with one caveat named: the instrument`s `ρ(Σ, Ω_m)` of record is `-0.590281` and the reference`s is `+0.496315`, derived here from `cc66`s `r7951` banked `7×7` -- OPPOSITE signs, as `r7973` states, and the same way round as the profile-level shifts (`-0.0006977` against `+0.00131719`).  ⛔ The caveat: the instrument`s side is `r7924`s, which `r7972` ③ showed is pre-repair AND unhalved -- the class of figure `r7972` withdrew -- so the correlation form rests on a superseded block on ONE side and the profile form above rests on neither.  ⌗ *A first form of this module asserted the reference`s row was not banked at all, which was false about another seat`s records: `r7923` has no correlation row, `r7951` has the whole matrix.*",
   "⛭ ADDENDUM (not registered): the parameter whose reversion undoes most of the `BAO` term`s own change is `WB`, at `-0.40195531` of `-1.02130560` -- `39.4` per cent of it -- and the four are reported together because reverting one at a time is not a decomposition when they are correlated"
  ],
  "reference": {
@@ -176,7 +188,7 @@
   }
  },
  "revision": "r7974",
- "seconds": 0.586174726486206,
+ "seconds": 0.607762336730957,
  "step4": [
   2.0,
   0.015,

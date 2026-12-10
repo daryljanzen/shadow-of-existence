@@ -268,29 +268,46 @@ def main():
     r24 = json.load(io.open(os.path.join(glob.glob(os.path.join(BW, 'r7924_60_*'))[0],
                                          'full_block.json'), encoding='utf-8'))
     rho_om = float(r24['marginal_correlation_with_sigma']['OM'])
+    #: ⛭⛭ THE REFERENCE`S CORRELATION IS DERIVABLE AFTER ALL, AND A FIRST FORM OF THIS MODULE SAID
+    #:   IT WAS NOT.  `cc66`s `r7923` holds ladders and widths and no correlation row -- which is
+    #:   what that form checked -- but its `r7951` banks the reference`s FULL `7x7` Fisher with its
+    #:   own declared order, at its own calibrated point.  A correlation is invariant under positive
+    #:   diagonal rescaling, so the matrix`s step units do not enter.  ⇒ The claim "not banked at
+    #:   all" was false about another seat`s records and is withdrawn here rather than left standing.
+    r51 = json.load(io.open(glob.glob(os.path.join(BW, 'r7951_cc66_*'))[0]
+                            + '/tilt_and_fisher.json', encoding='utf-8'))
+    F51 = np.asarray(r51['fisher']['full'], float)
+    ordr = list(r51['fisher']['order'])
+    _s = 1.0 / np.sqrt(np.diag(F51))
+    C51 = np.linalg.inv(F51 * np.outer(_s, _s)) * np.outer(_s, _s)
+    iS, iO = ordr.index('Sigma'), ordr.index('Om')
+    rho_ref = float(C51[iS, iO] / np.sqrt(C51[iS, iS] * C51[iO, iO]))
     rec['correlation_record'] = dict(
         instrument_rho_sigma_om=rho_om, source='r7924 full_block.json',
         caveat='PRE-REPAIR and UNHALVED -- r7972 ③ established that r7924 ran before r7926, r7954 '
                'and r7956 moved the score, and that its block is on the unhalved amplitude',
-        reference_rho_sigma_om_banked=False)
-    print('\n  Ⓦ⓷  AGAINST `r7972`s CORRELATION RECORD, AND WHAT THAT RECORD CAN BEAR')
+        reference_rho_sigma_om=rho_ref, reference_source='cc66 r7951 tilt_and_fisher.json fisher.full',
+        reference_order=ordr, reference_rho_sigma_om_banked=True,
+        opposite_at_correlation_level=bool(rho_om * rho_ref < 0.0))
+    print('\n  Ⓦ⓷  AGAINST THE CORRELATION RECORD ON BOTH SIDES')
     print('  ' + '-' * 102)
-    print('    the instrument`s rho(Sigma, OM) of record is %+.6f, from `r7924` -- which `r7972` ③ '
-          'established is PRE-REPAIR and UNHALVED' % rho_om)
-    print('    the reference`s rho(Sigma, Om) is NOT in `cc66`s banked `r7923` block (it holds the '
-          'ladders and the widths, no correlation row)')
-    g('Ⓦ⓷ as registered, and the check comes back with a LIMIT rather than a confirmation.  `r7973` '
-      'states that this seat`s `Ω_m` correlation with `Σ` has the opposite sign to the reference`s.  '
-      '⛔ At the CORRELATION level that cannot be checked from the records as they stand: the '
-      'instrument`s `%+.6f` is `r7924`s, which `r7972` ③ showed is pre-repair AND unhalved -- the '
-      'same class of figure `r7972` withdrew -- and the reference`s correlation row is not banked at '
-      'all.  ⇒ What IS measured here is the profile-level version, and it agrees with `r7973`: '
-      'across each code`s own interval `Ω_m` moves `%+.6g` in the instrument and `%+.6g` in the '
-      'reference, opposite signs.  *Reported as a profile statement and NOT as a correlation, and '
-      'what would close the correlation form is named: the halved block`s own correlation row, which '
-      '`r7972`s module computes and does not record.*'
-      % (rho_om, om_i, om_r), opposite, 'rho of record %+.6f (pre-repair, unhalved); profile shifts '
-      '%+.6g against %+.6g, opposite %s' % (rho_om, om_i, om_r, opposite))
+    print('    the instrument`s rho(Sigma, OM) of record %+.6f, from `r7924` -- PRE-REPAIR and '
+          'UNHALVED, as `r7972` ③ established' % rho_om)
+    print('    the reference`s rho(Sigma, Om) %+.6f, derived here from `cc66`s `r7951` banked 7x7 '
+          'in its own declared order %s' % (rho_ref, ordr))
+    g('Ⓦ⓷ as registered, and `r7973`s claim is CONFIRMED at the correlation level too, with one '
+      'caveat named: the instrument`s `ρ(Σ, Ω_m)` of record is `%+.6f` and the reference`s is '
+      '`%+.6f`, derived here from `cc66`s `r7951` banked `7×7` -- OPPOSITE signs, as `r7973` states, '
+      'and the same way round as the profile-level shifts (`%+.6g` against `%+.6g`).  ⛔ The caveat: '
+      'the instrument`s side is `r7924`s, which `r7972` ③ showed is pre-repair AND unhalved -- the '
+      'class of figure `r7972` withdrew -- so the correlation form rests on a superseded block on '
+      'ONE side and the profile form above rests on neither.  ⌗ *A first form of this module '
+      'asserted the reference`s row was not banked at all, which was false about another seat`s '
+      'records: `r7923` has no correlation row, `r7951` has the whole matrix.*'
+      % (rho_om, rho_ref, om_i, om_r),
+      opposite and (rho_om * rho_ref < 0.0),
+      'instrument %+.6f (pre-repair, unhalved), reference %+.6f; profile shifts %+.6g against %+.6g'
+      % (rho_om, rho_ref, om_i, om_r))
 
     # ── an ADDENDUM, NOT REGISTERED: which parameter the BAO term moves ──────────────────────────
     print('\n  ⛭ ADDENDUM, NOT REGISTERED -- WHICH PARAMETER THE `BAO` TERM MOVES')
