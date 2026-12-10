@@ -1,0 +1,63 @@
+{
+  "H_at_z_star": 1552893.5274618866,
+  "N_eff": 3.044,
+  "T_CMB": 2.7255,
+  "Y_He": 0.2455852541506838,
+  "arms_failed": [
+    "\u24b6\u24f5 the visibility peak sits at a HIGHER redshift than CAMB`s z*",
+    "\u24b6\u24f6 theta_D/theta* lands between 0.2 and 0.5",
+    "\u24b6\u24f9 the visibility FWHM in z is between 50 and 150"
+  ],
+  "arms_run": 5,
+  "camb_solves": 3,
+  "cross_checks": {
+    "grid_peak_vs_camb_tau_maxvis": 0.00015871599477967901,
+    "ratio_from_angles": 0.1546831130228626,
+    "ratio_from_lengths": 0.1546831130228626,
+    "ratio_relative_gap": 0.0
+  },
+  "d_ratio_d_Neff": {
+    "one_sided": 0.0037404313171826575,
+    "relative_gap": 0.004500791760017497,
+    "step": 0.1,
+    "two_sided": 0.0037573423325927557
+  },
+  "eta_0": 14237.372581171045,
+  "eta_at_z_star": 281.62771575545327,
+  "eta_maxvis": 281.88245500971107,
+  "hundred_theta_D": 0.16084864381668243,
+  "hundred_theta_star": 1.0398591072634318,
+  "item": "(1) CAMB`s thermodynamics at 60`s shared point",
+  "k_D": 0.13995210915690492,
+  "note": "the visibility in z and in conformal time are different functions, differing by dz/deta, so their peaks are two measurements and not one",
+  "point": {
+    "H0": 68.0372665001669,
+    "Om": 0.30267205000051683,
+    "Sigma": 0.0,
+    "ns": 0.9572983225385446,
+    "ombh2": 0.022206733902436996,
+    "tau": 0.05595512317446466
+  },
+  "r_D": 22.44762635243782,
+  "r_drag": 147.85028371729044,
+  "r_s_at_z_star": 145.1200839817595,
+  "revision": "r7979",
+  "seconds": 1.5923311710357666,
+  "theta_D_over_theta_star": 0.1546831130228626,
+  "visibility_in_conformal_time": {
+    "amplitude": 0.02107617992094753,
+    "fwhm": 38.767065478731524,
+    "half_hi": 304.3369376776559,
+    "half_lo": 265.5698721989244,
+    "peak": 281.83771575545325
+  },
+  "visibility_in_z": {
+    "amplitude": 0.02107618026352537,
+    "fwhm": 196.77065256473747,
+    "half_hi": 1178.567168473409,
+    "half_lo": 981.7965159086716,
+    "peak": 1088.823737170305
+  },
+  "z_drag": 1059.3972317567766,
+  "z_star": 1089.923737170305
+}
