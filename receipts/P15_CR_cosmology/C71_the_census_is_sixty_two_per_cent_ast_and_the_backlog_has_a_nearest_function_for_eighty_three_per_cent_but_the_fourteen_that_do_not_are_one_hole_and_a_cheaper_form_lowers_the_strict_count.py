@@ -142,7 +142,11 @@ ZM_SCRIPTLESS = ('baryon_edge/L110_the_count_specified.py',
 TILT_PAPER = ('1.015', '0.954')    # r7649 (69): the arm-of-record landing; it was ('0.998', '0.954')
 TILT_WAS = ('0.995', '0.956')
 TILT_GRID = ('0.9915', '0.9530')      # the response-model refit, a DIFFERENT quantity
-BUDGET_WAS, BUDGET_NOW = '0.044', '0.061'    # r7649: the landing moved it from 0.044 (and 0.039 before r7261)
+# P15 one-state pass (chat seat): the frontier item now quotes the ADOPTED configuration's refit, 0.961 against
+#   0.954 (r7749 figures.json), while sec:radiation-free-distance keeps the radiation-free arm's 1.015 pair; the
+#   route receipt's budget follows the frontier, 0.061 -> 0.007.
+TILT_ITEM = ('0.961', '0.954')
+BUDGET_WAS, BUDGET_NOW = '0.061', '0.007'    # r7649: the landing moved it from 0.044 (and 0.039 before r7261)
 DRIFT_OUT, DRIFT_IN = 3, 1
 
 
@@ -352,7 +356,7 @@ head("D.  Ⓖ ORDER ②: ONE QUANTITY, TWO VALUE PAIRS IN ONE PAPER -- AND A THI
 _p15 = open(os.path.join(ROOT, 'corpus', 'CR_cosmology.tex'), encoding='utf-8').read()
 _BOUND = ('arm prefers $', TILT_PAPER[0], '$ against the control', "'", 's $', TILT_PAPER[1],
           '$, bluer by $0.0', '61$')
-_ITEM = ('prefers a tilt of $', TILT_PAPER[0], '$ here against $', TILT_PAPER[1],
+_ITEM = ('prefers a tilt of $', TILT_ITEM[0], '$ here against $', TILT_ITEM[1],
          '$ on the standard one')
 gate(f"Ⓖ①  `sec:refit-bound` still reports the pair it computed, {TILT_PAPER[0]} against "
      f"{TILT_PAPER[1]}, with its own difference stated and reconciling", _count(_p15, *_BOUND) == 1)
@@ -379,10 +383,10 @@ _route = os.path.join(ROOT, 'receipts', 'P15_CR_cosmology', [
 _rs = open(_route, encoding='utf-8').read()
 gate("Ⓗ①  the receipt that PINNED the l.2728 sentence now pins the repaired one, so the paper and the "
      "receipt moved together",
-     _has(_rs, 'a tilt of $', TILT_PAPER[0], '$ here')
-     and _has(_rs, 'against $', TILT_PAPER[1], '$ on the standard one'))
+     _has(_rs, 'a tilt of $', TILT_ITEM[0], '$ here')
+     and _has(_rs, 'against $', TILT_ITEM[1], '$ on the standard one'))
 gate(f"Ⓗ②  its tilt budget follows the paper: {BUDGET_WAS} -> {BUDGET_NOW}",
-     _has(_rs, "mp.mpf('", TILT_PAPER[0], "') - mp.mpf('", TILT_PAPER[1], "')")
+     _has(_rs, "mp.mpf('", TILT_ITEM[0], "') - mp.mpf('", TILT_ITEM[1], "')")
      and _has(_rs, "mp.mpf('", BUDGET_NOW, "')"))
 gate("Ⓗ③  ⚠ and the correction makes its own figure SMALLER -- the shift's multiple of the budget "
      "goes 7550 -> 6692 -- which the receipt says in its own text rather than quietly restating",
