@@ -3,10 +3,11 @@
   "\u24b9\u24f6 neither width reproduces the crossing of record under a Gaussian reading: `1.645 sigma` differs from the `2.71` crossing of `33.980256` meV by more than ten per cent relative on both scorers"
  ],
  "arms_run": 2,
- "camb_solves": 5,
+ "camb_solves": 6,
  "delta_555": [
   0.0,
   0.4657842691866563,
+  0.7541046485823699,
   1.9006010240307205,
   3.8118804796373524,
   9.394642707261823
@@ -14,48 +15,51 @@
  "delta_613": [
   0.0,
   0.5483421787578209,
+  0.9276494376886149,
   2.2816137330128186,
   4.434170051758883,
   9.711180332960907
  ],
  "gaussian_relative_miss": {
-  "555-bin, re-scored": 0.18197627735501976,
-  "613-bin, profiled": 0.05092308628391229
+  "555-bin, re-scored": 0.259184374284408,
+  "613-bin, profiled": 0.08572085434378474
  },
  "item": 4,
  "node": "cc66",
  "nodes": [
   "0.000",
   "0.010",
+  "0.015",
   "0.030",
   "0.050",
   "0.100"
  ],
  "revision": "r7975",
- "seconds": 17.1,
+ "seconds": 9.3,
  "the_555_is_a_rescore": true,
  "total_555": [
   563.6571886829888,
   564.1229729521755,
+  564.4112933315712,
   565.5577897070195,
   567.4690691626262,
   573.0518313902506
  ],
  "widths": {
   "555-bin, re-scored": {
-   "C": 1677.494054902506,
-   "a": 38.19095664415307,
-   "gaussian95_meV": 40.16385656552219,
-   "quadratic_crossing_meV": 56.841973579904405,
-   "sigma_meV": 24.415718276913182,
+   "C": 1478.0865280636162,
+   "a": 39.18799427834753,
+   "gaussian95_meV": 42.78740746935938,
+   "quadratic_crossing_meV": 60.5549589332448,
+   "sigma_meV": 26.010582048242785,
    "slope_first_segment": 46.57842691866563
   },
   "613-bin, profiled": {
-   "C": 2121.95732246452,
-   "a": 44.224431263459444,
-   "gaussian95_meV": 35.710635574985375,
-   "quadratic_crossing_meV": 50.53954419350771,
-   "sigma_meV": 21.708593054702355,
+   "C": 2803.6311880502312,
+   "a": 40.81606193553091,
+   "gaussian95_meV": 31.067439482928677,
+   "quadratic_crossing_meV": 43.96825218721252,
+   "sigma_meV": 18.88598144858886,
    "slope_first_segment": 54.83421787578209
   }
  }
