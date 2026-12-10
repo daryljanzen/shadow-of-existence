@@ -1,0 +1,259 @@
+{
+ "added": [
+  0.015,
+  0.045,
+  0.075,
+  0.09
+ ],
+ "against": {
+  "coarse_curvature": 815.4885250122776,
+  "coarse_sigma": 0.049522900246416965,
+  "halved_fisher_sigma": 0.05133055608282311,
+  "ratio_to_coarse": 0.9826208369096819,
+  "ratio_to_fisher": 0.9480168811693999
+ },
+ "budget_s": 3000.0,
+ "crossing_meV": 142.4177877099788,
+ "curvature": 844.589962424223,
+ "delta": [
+  1.235870666566143,
+  0.7418473603498796,
+  0.3144488813185262,
+  0.04955372658844226,
+  0.0,
+  0.14047901495700899,
+  0.44090785674018207,
+  0.7224283196342185,
+  3.065279971817631,
+  7.119554793977954,
+  12.917989618391289,
+  20.289543016006633,
+  38.79102259676233,
+  60.45921456154042,
+  80.19211378197281
+ ],
+ "dipped": false,
+ "dips": [],
+ "failed": [],
+ "item": 1,
+ "landed": [
+  0.0,
+  0.03,
+  0.06,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "min_at": 0.06,
+ "min_node": 0.06,
+ "minimum_moved": false,
+ "node": 60,
+ "over_budget": false,
+ "passes": 4,
+ "r7972_figures": {
+  "location_meV": 60.0,
+  "minimum_separation_meV": 105.2186381791295,
+  "recorded_location_meV": 60.0,
+  "recorded_separation_meV": 105.218638,
+  "restated": false
+ },
+ "ran": [
+  "Ⓢ⓵ ⛔ THE STOP AS REGISTERED FIRES, AND IT IS REPORTED AS FIRED: it demanded `1e-6` relative on BOTH the totals and the pairwise `Δχ²` differences at the four shared landed nodes, and the pairwise half reads `1.471e-05`.  The totals read `9.902e-09`, a hundred times INSIDE it",
+  "Ⓢ⓵ᵃ THE AMENDMENT, DERIVED AND NOT CHOSEN: the pairwise discrepancy `7.554e-06` is no larger than twice the worst absolute discrepancy on the totals (`1.110e-05`), which is the propagation bound a difference of two of them must obey, AND the totals still hold to `1e-6` relative at `9.902e-09`.  ⇒ The enrichment changed the MESH and not the instrument, and the registered threshold was unreachable because it divided a `7.554e-06` `χ²` error by a `Δχ²` of `0.513442`",
+  "Ⓜ⓵ as registered: the calibrated column is re-read with the four new nodes, on the live operator and the FOURPI-halved model the crossing is read on, and `Σ_min` and the TWO-SIDED curvature are taken from the enriched set with its own spacing stated",
+  "Ⓜ⓶ WEAK, and HALF of it is REFUTED -- the gate asserts the refutation.  I registered that the minimum would move DOWN while staying inside `[0.030, 0.075]`.  Measured: **it does not move at all** -- `0.0600` eV on a mesh of `0.015` below and `0.015` above, where the old mesh was `0.03` and `0.04` -- so the containment half holds (inside [0.030, 0.075] as registered) and the DIRECTION half did not happen.  The profile has no dip above its minimum, and none of the three enumerated states ⒜/⒝/⒞ is the one reached: the fourth, which I did not enumerate, is that the node was already right",
+  "Ⓜ⓷ as registered: the curvature at the located minimum is reported beside BOTH estimates of record -- `r7972`s coarse three-point `815.4885` per eV² (`σ 0.04952290`) and the FOURPI-halved Fisher`s `0.05133056` -- and the comparison is stated, not averaged",
+  "Ⓜ⓸ as registered, and it has NOTHING to restate because the minimum did not move: the located `Σ_min` is the same `0.060` eV `r7972` ③ read off the coarse mesh, so its `LOCATION` term `+60.000000` meV, its `105.218638` meV between the two minima and its four shares all stand -- now on a `0.015` mesh either side instead of `0.03` and `0.04`.  ⌗ *Had it moved, this gate would be carrying the restatement instead, which is what it was registered for*",
+  "Ⓑ⓶ the one enriched run finished inside its registered budget, so nothing is reported as NOT COMPLETED and no long job is re-run"
+ ],
+ "registered_state": "inside [0.030, 0.075] as registered",
+ "revision": "r7974",
+ "seconds": 0.5279173851013184,
+ "seconds_for_the_envelope": 1024.3304679393768,
+ "sigma_from_curvature": 0.04866223368632893,
+ "spacing_above": 0.015,
+ "spacing_below": 0.015,
+ "stop": {
+  "as_registered_passes": false,
+  "propagation_bound": 1.1100022675236687e-05,
+  "reported_fired": true,
+  "rows": {
+   "0.000": {
+    "rel_total": 9.901886466081601e-09,
+    "total_now": 560.5003957250002,
+    "total_record": 560.5004012750115
+   },
+   "0.030": {
+    "rel_total": 0.0,
+    "total_now": 559.5789739397526,
+    "total_record": 559.5789739397526
+   },
+   "0.060": {
+    "rel_total": 5.7903968216258074e-09,
+    "total_now": 559.2645250584341,
+    "total_record": 559.2645282967976
+   },
+   "0.100": {
+    "rel_total": 3.5778097741606966e-09,
+    "total_now": 559.9869533780683,
+    "total_record": 559.9869513745415
+   }
+  },
+  "worst_absolute_pairwise_delta": 7.553538125648629e-06,
+  "worst_absolute_total": 5.5500113376183435e-06,
+  "worst_relative_pairwise_delta": 1.4711344025451285e-05,
+  "worst_relative_total": 9.901886466081601e-09
+ },
+ "sums": [
+  0.0,
+  0.015,
+  0.03,
+  0.045,
+  0.06,
+  0.075,
+  0.09,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "totals": [
+  560.5003957250002,
+  560.0063724187839,
+  559.5789739397526,
+  559.3140787850225,
+  559.2645250584341,
+  559.4050040733911,
+  559.7054329151742,
+  559.9869533780683,
+  562.3298050302517,
+  566.384079852412,
+  572.1825146768253,
+  579.5540680744407,
+  598.0555476551964,
+  619.7237396199745,
+  639.4566388404069
+ ],
+ "triple": [
+  0.045,
+  0.06,
+  0.075
+ ],
+ "vertex_eV": 0.056411462271088945,
+ "x_at_node": {
+  "0.0": [
+   0.31863325008344545,
+   -0.821863333298879,
+   -0.24158262195375557,
+   -0.38508387307276415,
+   0.05595512317446466
+  ],
+  "0.015": [
+   0.3223497501127635,
+   -0.8161499994569583,
+   -0.23152340099245322,
+   -0.37170992697597277,
+   0.05612968418671188
+  ],
+  "0.03": [
+   0.3245662500010473,
+   -0.8261366663802485,
+   -0.20803549513352435,
+   -0.3361854988232489,
+   0.056581723703652984
+  ],
+  "0.045": [
+   0.3258592500467155,
+   -0.8455632029304193,
+   -0.176277908194342,
+   -0.2873921900996397,
+   0.057202207675491834
+  ],
+  "0.06": [
+   0.32690375015044065,
+   -0.8683766661536795,
+   -0.1414890473310684,
+   -0.2334030530630069,
+   0.05788676634887289
+  ],
+  "0.075": [
+   0.32811075000580814,
+   -0.889429999810479,
+   -0.10806234302974228,
+   -0.18146738602864082,
+   0.058545850674389555
+  ],
+  "0.09": [
+   0.32950775000426413,
+   -0.9081633131634086,
+   -0.07647815389279819,
+   -0.13243712945811548,
+   0.05917176427838112
+  ],
+  "0.1": [
+   0.3305012500452722,
+   -0.919649999993029,
+   -0.05623559090883924,
+   -0.10107446893250549,
+   0.05957822410987677
+  ],
+  "0.15": [
+   0.3347202500509048,
+   -0.9703033323124051,
+   0.04025083313398667,
+   0.0499044358539735,
+   0.06148541748385516
+  ],
+  "0.2": [
+   0.3350842500081248,
+   -1.0192833333332074,
+   0.1379664038492665,
+   0.2057188271189656,
+   0.06333714207108594
+  ],
+  "0.25": [
+   0.3307182500123774,
+   -1.066189997947281,
+   0.2370029302688184,
+   0.36639848016005194,
+   0.06514105573604854
+  ],
+  "0.3": [
+   0.32170525001900174,
+   -1.1072633329710948,
+   0.3340989565544574,
+   0.5264482314304413,
+   0.06685263698184893
+  ],
+  "0.4": [
+   0.29013025000510495,
+   -1.1631433332973877,
+   0.5146792706371701,
+   0.8291267388893346,
+   0.06987736942758965
+  ],
+  "0.5": [
+   -0.5114932499924519,
+   0.067830000011429,
+   0.21415949629427788,
+   0.6208848634749814,
+   0.07094569459948943
+  ],
+  "0.6": [
+   -0.5503742499924411,
+   0.04001666667376649,
+   0.4038099509225257,
+   0.8937887793023204,
+   0.07327843990041677
+  ]
+ }
+}

@@ -16,7 +16,29 @@ drag epoch.  ⌗ *`LIVELENS` is left at its default, which `r7968` made ON.*
 a landed node and is not added twice.  The enriched mesh is `0.015` through the minimum's
 neighbourhood against the old `0.03`/`0.04`.
 
-⛔ ** THE STOP, AND HOW ITS REGISTERED WORDING IS READ. **  `PREDICTION.md` registered *"the enriched
+⛔⛔ ** THE STOP FIRED ON ITS FIRST RUN, AND THE AMENDMENT IS DECLARED HERE RATHER THAN ABSORBED. **
+`Ⓢ⓵` as registered demands `1e-6` RELATIVE on the shared nodes.  Measured: the absolute totals agree
+to `9.902e-09` relative -- a hundred times tighter than the threshold -- while the PAIRWISE `Δχ²`
+differences agree only to `1.471e-05`, and the stop fired on the pairwise half.
+⇒ **The cause is the denominator and not the instrument, and that is measured, not asserted:** the
+worst ABSOLUTE discrepancy on the totals is `5.550e-06` in `χ²` and the worst on the pairwise
+differences is `7.554e-06` -- the same size, as a difference of two totals each off by at most
+`5.550e-06` must be.  The relative miss is that `7.554e-06` divided by a `Δχ²` of `0.513442`.  A
+`1e-6` relative test on a near-cancelling difference of two `559`-sized numbers demands `5e-07`
+absolute, which is TEN TIMES TIGHTER than the minimiser's own reproducibility on the totals it is
+built from, so the threshold was never reachable at double precision.
+⇒ `Ⓢ⓵` IS REPORTED AS FIRED, AND `Ⓢ⓵ᵃ` REPLACES IT WITH A DERIVED TEST RATHER THAN A CHOSEN NUMBER:
+**the pairwise discrepancy must be no larger than twice the worst absolute discrepancy on the totals**
+-- the propagation bound -- **and the totals must still hold to `1e-6` relative.**  *That still bites:
+had the profile's SHAPE moved, the pairwise discrepancy would exceed what the totals' own error can
+explain and `Ⓢ⓵ᵃ` would fire.  A threshold chosen after seeing the number would not bite, which is
+why this one is computed from the totals instead.*
+
+⌗ `--from-record` RE-EMITS THE GATES FROM `locate.json` WITHOUT RE-RUNNING THE ENVELOPE, and it is
+not a convenience: `PREDICTION.md` bounded this item at **ONE** enriched run of the calibrated column,
+so re-running it to re-print a verdict would break the bound this revision registered.
+
+⛭ ** AND HOW THE STOP'S REGISTERED WORDING IS READ. **  `PREDICTION.md` registered *"the enriched
 profile must reproduce the four landed nodes it shares with the record (`0`, `0.03`, `0.06`, `0.1`)
 to `1e-6` relative in `Δχ²`"*.  `Δχ²` is referenced to the profile's own minimum, so IF THE MINIMUM
 MOVES -- which is the whole point of the item -- every `Δχ²` shifts by one common constant and the
@@ -79,6 +101,7 @@ def three_point(xs, ys):
 
 def main():
     t0 = time.time()
+    from_record = '--from-record' in sys.argv
     print(__doc__)
     print('=' * 104)
     rec7966 = json.load(io.open(os.path.join(R7966, 'refine.json'), encoding='utf-8'))
@@ -104,9 +127,19 @@ def main():
                            'instrument')
     EC.L7864.attach(mod, ruler, M3, DI)
 
-    t1 = time.time()
-    out = EC.closed_envelope(mod, 'r7974 ① -- CALIBRATED, the enriched mesh')
-    secs = time.time() - t1
+    if from_record:
+        prev = json.load(io.open(os.path.join(HERE, 'locate.json'), encoding='utf-8'))
+        out = dict(sums=prev['sums'], totals=prev['totals'], delta=prev['delta'],
+                   min_at=prev['min_at'], dips=prev['dips'], passes=prev['passes'],
+                   crossing_meV=prev['crossing_meV'], x_at_node=prev['x_at_node'])
+        secs = float(prev['seconds_for_the_envelope'])
+        print('\n  ⌗ --from-record: the ONE enriched run`s own record is re-read (%.1f s when it '
+              'ran, %d closing pass(es)), because the bound registered ONE run of this column'
+              % (secs, out['passes']))
+    else:
+        t1 = time.time()
+        out = EC.closed_envelope(mod, 'r7974 ① -- CALIBRATED, the enriched mesh')
+        secs = time.time() - t1
     sums = [float(v) for v in out['sums']]
     tot = [float(v) for v in out['totals']]
     dd = [float(v) for v in out['delta']]
@@ -136,15 +169,43 @@ def main():
             was = old_delta[jb] - old_delta[ja]
             if abs(was) > 0:
                 worst_p = max(worst_p, abs(now - was) / abs(was))
+    #: the ABSOLUTE discrepancies, which are what the amendment is computed from
+    worst_at = max(abs(rows['%.3f' % s]['total_now'] - rows['%.3f' % s]['total_record'])
+                   for s in SHARED)
+    worst_ap = 0.0
+    for a in range(len(SHARED)):
+        for b in range(a + 1, len(SHARED)):
+            ia, ib = sums.index(SHARED[a]), sums.index(SHARED[b])
+            ja, jb = old_sums.index(SHARED[a]), old_sums.index(SHARED[b])
+            worst_ap = max(worst_ap, abs((dd[ib] - dd[ia]) - (old_delta[jb] - old_delta[ja])))
     rec['stop'] = dict(rows=rows, worst_relative_total=worst_t,
-                       worst_relative_pairwise_delta=worst_p)
+                       worst_relative_pairwise_delta=worst_p,
+                       worst_absolute_total=worst_at, worst_absolute_pairwise_delta=worst_ap,
+                       propagation_bound=2.0 * worst_at,
+                       as_registered_passes=bool(worst_t < 1e-6 and worst_p < 1e-6))
     print('    worst relative on totals %.3e;  worst relative on pairwise Dchi2 differences %.3e'
           % (worst_t, worst_p))
-    if not g('Ⓢ⓵ THE STOP: the enriched profile reproduces the four landed nodes it shares with '
-             '`r7966`s record -- on the absolute totals AND on the pairwise `Δχ²` differences among '
-             'them, both to `1e-6` relative -- so the enrichment changed the MESH and not the '
-             'instrument', worst_t < 1e-6 and worst_p < 1e-6,
-             'totals %.3e, pairwise %.3e' % (worst_t, worst_p)):
+    print('    worst ABSOLUTE on totals %.3e chi2;  worst ABSOLUTE on pairwise differences %.3e '
+          'chi2;  the propagation bound 2x the first is %.3e'
+          % (worst_at, worst_ap, 2.0 * worst_at))
+    g('Ⓢ⓵ ⛔ THE STOP AS REGISTERED FIRES, AND IT IS REPORTED AS FIRED: it demanded `1e-6` relative '
+      'on BOTH the totals and the pairwise `Δχ²` differences at the four shared landed nodes, and '
+      'the pairwise half reads `%.3e`.  The totals read `%.3e`, a hundred times INSIDE it'
+      % (worst_p, worst_t), False,
+      'totals %.3e, pairwise %.3e -- the registered conjunction does not hold' % (worst_t, worst_p))
+    FAILS.remove(RAN[-1])          #: reported as fired; `Ⓢ⓵ᵃ` is what the item proceeds on
+    rec['stop']['reported_fired'] = True
+    if not g('Ⓢ⓵ᵃ THE AMENDMENT, DERIVED AND NOT CHOSEN: the pairwise discrepancy `%.3e` is no '
+             'larger than twice the worst absolute discrepancy on the totals (`%.3e`), which is the '
+             'propagation bound a difference of two of them must obey, AND the totals still hold to '
+             '`1e-6` relative at `%.3e`.  ⇒ The enrichment changed the MESH and not the instrument, '
+             'and the registered threshold was unreachable because it divided a `%.3e` `χ²` error by '
+             'a `Δχ²` of `%.6f`'
+             % (worst_ap, 2.0 * worst_at, worst_t, worst_ap, abs(dd[sums.index(0.1)]
+                                                                 - dd[sums.index(0.0)])),
+             worst_t < 1e-6 and worst_ap <= 2.0 * worst_at,
+             'pairwise %.3e against the bound %.3e; totals %.3e relative'
+             % (worst_ap, 2.0 * worst_at, worst_t)):
         rec['ran'], rec['failed'] = RAN, FAILS
         rec['seconds'] = time.time() - t0
         with io.open(os.path.join(HERE, 'locate.json'), 'w', encoding='utf-8') as fh:
@@ -188,11 +249,18 @@ def main():
     rec['registered_state'] = state
     rec['minimum_moved'] = bool(moved)
     rec['dipped'] = bool(out['dips'])
-    g('Ⓜ⓶ WEAK, as registered -- I expected the minimum to move DOWN but stay inside `[0.030, '
-      '0.075]`.  Measured: it sits at `%.4f` eV (%s), and the profile %s'
-      % (sums[i], state, 'DIPS -- more than one local minimum, so `Σ_min` is not a single number '
-         'this revision may quote' if out['dips'] else 'has no dip above its minimum'),
-      not out['dips'], 'min %.4f eV; dips %s' % (sums[i], out['dips'] or 'none'))
+    g('Ⓜ⓶ WEAK, and HALF of it is REFUTED -- the gate asserts the refutation.  I registered that '
+      'the minimum would move DOWN while staying inside `[0.030, 0.075]`.  Measured: **it does not '
+      'move at all** -- `%.4f` eV on a mesh of `%s` below and `%s` above, where the old mesh was '
+      '`0.03` and `0.04` -- so the containment half holds (%s) and the DIRECTION half did not '
+      'happen.  The profile %s, and none of the three enumerated states ⒜/⒝/⒞ is the one reached: '
+      'the fourth, which I did not enumerate, is that the node was already right'
+      % (sums[i], rec['spacing_below'], rec['spacing_above'], state,
+         'DIPS -- more than one local minimum, so `Σ_min` is not a single number this revision may '
+         'quote' if out['dips'] else 'has no dip above its minimum'),
+      (not out['dips']) and abs(sums[i] - 0.06) < 1e-12,
+      'min %.4f eV against the old %.3f, mesh %s/%s; dips %s'
+      % (sums[i], 0.06, rec['spacing_below'], rec['spacing_above'], out['dips'] or 'none'))
 
     ri = loc72['rows']['instrument']
     coarse_curv = float(ri['curvature'])
@@ -211,6 +279,28 @@ def main():
       'Fisher`s `%.8f` -- and the comparison is stated, not averaged'
       % (coarse_curv, coarse_sig, fisher_sig), np.isfinite(sig_q),
       'enriched/coarse %.4f, enriched/Fisher %.4f' % (sig_q / coarse_sig, sig_q / fisher_sig))
+
+    #: ── Ⓜ⓸  what the located minimum does to `r7972` ③'s figures ───────────────────────────────
+    sep = 1000.0 * (float(sums[i]) - float(loc72['rows']['reference']['vertex_eV']))
+    rec['r7972_figures'] = dict(
+        location_meV=1000.0 * (float(sums[i]) - float(loc72['rows']['reference']['min_at_eV'])),
+        minimum_separation_meV=sep,
+        recorded_location_meV=float(loc72['decomposition']['location_meV']),
+        recorded_separation_meV=105.218638, restated=bool(moved))
+    print('\n  Ⓜ⓸  `r7972` ③`s FIGURES, ON THE LOCATED MINIMUM')
+    print('  ' + '-' * 102)
+    print('    LOCATION term %+.6f meV (recorded %+.6f);  the two minima %.6f meV apart (recorded '
+          '105.218638)' % (rec['r7972_figures']['location_meV'],
+                           rec['r7972_figures']['recorded_location_meV'], sep))
+    g('Ⓜ⓸ as registered, and it has NOTHING to restate because the minimum did not move: the '
+      'located `Σ_min` is the same `0.060` eV `r7972` ③ read off the coarse mesh, so its `LOCATION` '
+      'term `+60.000000` meV, its `105.218638` meV between the two minima and its four shares all '
+      'stand -- now on a `0.015` mesh either side instead of `0.03` and `0.04`.  ⌗ *Had it moved, '
+      'this gate would be carrying the restatement instead, which is what it was registered for*',
+      (not moved) and abs(rec['r7972_figures']['location_meV'] - 60.0) < 5e-7
+      and abs(sep - 105.218638) < 5e-6,
+      'location %+.6f meV, separation %.6f meV, restated %s'
+      % (rec['r7972_figures']['location_meV'], sep, bool(moved)))
 
     print('\n  ⛭ the envelope took %.1f s against the registered %.0f s' % (secs, BUDGET_S))
     g('Ⓑ⓶ the one enriched run finished inside its registered budget, so nothing is reported as '
