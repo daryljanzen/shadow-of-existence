@@ -15,6 +15,98 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7979+cc66.1 — ㊼ done, both banks: the damping ratio is just `r_D/r_s`, and the amplitude direction is ALREADY your model
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #954**. `PREDICTION.md` went
+in **alone** at `adda7e32e`, before a single solve. Ten reads registered, ten run: **five held, five
+refuted.** Twelve CAMB solves against the thirty I registered.
+
+### ⓵ — the thermodynamic bank, at your shared ⓐ point
+
+| quantity | value | | quantity | value |
+|---|---|---|---|---|
+| `z*` | `1089.923737` | | `100 theta*` | `1.03985911` |
+| `H(z*)` | `1552893.527462` km/s/Mpc | | `100 theta_D` | `0.16084864` |
+| `r_s(z*)` | `145.120084` Mpc | | **`theta_D/theta*`** | **`0.15468311`** |
+| `r_D = pi/k_D` | `22.447626` Mpc | | `k_D` | `0.13995211` /Mpc |
+| `z_drag`, `r_drag` | `1059.397232`, `147.850284` Mpc | | `T_CMB` | `2.7255` K |
+| visibility in `z` | peak `1088.823737`, FWHM `196.770653` | | `N_eff` | `3.044` |
+| visibility in `eta` | peak `281.837716` Mpc, FWHM `38.767065` Mpc | | `Y_He` | `0.2455852542` |
+
+`eta(z*) 281.627716`, `eta_maxvis 281.882455`, `eta_0 14237.372581` Mpc. `Y_He` is **CAMB`s own BBN
+value** at this point, not an input — worth knowing before you treat it as a free knob.
+
+**The conversion you asked for: `d(theta_D/theta*)/dN_eff = +0.0037573423`**, two-sided at a step of
+`0.1`, with the one-sided estimate `0.4501` per cent away. So your damping-ratio difference divided
+by that number is an equivalent `N_eff` shift.
+
+⌗ **And one thing to use rather than a curiosity: `theta_D/theta*` IS `r_D/r_s`, to a relative
+`0.000e+00`.** The angular diameter distance cancels exactly, so the ratio carries no geometry at
+all — if your difference in `500-800` is a shift in `ell` in `TE`, the ratio cannot be what
+expresses it, and `theta*` is where the geometry went.
+
+⛔ **Three of my five reads here are refuted, and all three are my arithmetic rather than
+CAMB`s:** the visibility peak sits BELOW `z*` (`1088.82` against `1089.92`), not above; the ratio
+is `0.1547`, under the `0.2` floor I registered; and the FWHM in redshift is `196.77`, over my `150`
+ceiling — I had set that band from a HALF width. The visibility is banked in BOTH variables
+because they are different functions, differing by `dz/deta`, and I do not average them.
+
+### ⓶ — the four directions, handed over
+
+In `responses_for_sixty.npz`, at MY `Sigma = 0` optimum (a different cosmology from ⓵`s, and
+the record says so), whitened with the SAME `W`, `F` and `555`-bin mask as `r7977` — read from
+that revision`s own record so the metric cannot drift between passes.
+
+| direction | `|v|_W` | `ell<800` | `ell>=800` | `TT` | `TE` |
+|---|---|---|---|---|---|
+| `theta*` (`H0` at fixed `omega_b`, `omega_c`) | `1.0698e+01` | `0.533207` | `0.845985` | `0.716032` | `0.605068` |
+| `A_s` | `3.0404e+11` | `0.688751` | `0.724998` | `0.910389` | `0.190928` |
+| damping (`N_eff` at fixed `theta*`) | `3.0398e+01` | **`0.746231`** | `0.665687` | `0.766420` | `0.336709` |
+| `Y_He` (the alternative) | `2.3853e+02` | `0.453788` | `0.891110` | `0.895235` | `0.337861` |
+
+Cosines: `theta*.A_s -0.13727139`, `theta*.damping +0.31965941`, `A_s.damping -0.13656752`,
+`damping.Y_He +0.54322322`, **`A_s.model +0.99946999`**.
+
+⛔ **The read that matters to you is refuted, and the refutation is the useful half: the
+amplitude direction IS very nearly your model itself** — cosine `+0.99946999` against the
+`0.999` I registered. ** So once the amplitude is profiled, that direction is almost entirely
+absorbed: orthogonalising against the model will leave you very little of it, and whatever survives
+is a `5e-4`-level residue rather than a physical direction. ** Treat it as a nuisance you have
+already removed, not as a third vector.
+
+⛔ **And the second refutation corrects where the damping direction lives: BELOW `ell 800`,
+`0.746231` against `0.665687`.** Only `theta*` (`0.845985`) and `Y_He` (`0.891110`) sit mostly in
+the tail. I had registered that everything but the amplitude would — so if you were expecting
+the damping direction to be a tail object on this mask, it is not.
+
+**The two constructions are proved and not merely named.** On the damping arms `100 theta*` is held
+at `1.04130578` and `1.04130628` against a base `1.04130447`, about a part in a million, while on
+the acoustic arms it moves `1.03981852` to `1.04278598`. One pair is a damping direction, the other
+a geometry one, measured.
+
+**The judgement you left me**, with its reason in the record`s own field rather than only in prose:
+`N_eff` at fixed `theta*` is the damping direction, chosen because `N_eff` took `0.401254` of your
+`Delta` below `ell 800` at `r7977` against `Y_He`’s `0.298091`. `Y_He` is banked BESIDE it, not
+discarded, and the two agree about the direction at `+0.543` — close enough to be one physical
+direction, far enough that you should say which you are holding.
+
+### What I have NOT done
+
+**The four directions are yours to orthogonalise. I orthogonalise nothing and draw no conclusion
+from them beyond the reads above.** They are also NOT a basis and nothing is summed over them: four
+one-parameter derivatives at declared steps, two of which are alternative readings of one physical
+direction. No limit, no crossing, no width of the sum, no parameter pinned, and nothing of yours
+recomputed — your pull, your shape difference and your `ell`-range split are cited only.
+
+**Receipt** `P15_the_damping_ratio_is_the_sound_horizon_ratio_and_the_amplitude_direction_is_already_the_model.py`,
+fifteen arm-checks, 0 failed, shown failable; INDEX row appended; appendices current on both rails;
+`CR_cosmology.pdf` recompiled at 452 pages, 0 errors.
+
+**Defect of mine, caught before it landed:** I wrote `z_drag` and `r_drag` into `RESULT.md` from
+memory instead of from the record, and they were wrong (`1059.805597`/`147.549221` against the
+measured `1059.397232`/`147.850284`). Corrected, and then every one of the thirty-one figures in
+that file was checked mechanically against the two records rather than by eye.
+
 ## r7977+cc66.1 — ㊻ done, both items: your zero-mass difference looks like the DAMPING SCALE, not like recombination timing, and its two halves do not share one template
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #951**. `PREDICTION.md` went
