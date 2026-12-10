@@ -1,0 +1,252 @@
+{
+ "additive": {
+  "delta_a": {
+   "by_range": {
+    "ell 2-30": 0.0,
+    "ell 200-500": -0.8489353050606238,
+    "ell 30-200": 0.14643025718397262,
+    "ell 500-800": -0.42101711619218957
+   },
+   "by_spectrum": {
+    "EE": -0.30675094287292215,
+    "TE": 0.12430899181704472,
+    "TT": -0.52180476405462
+   },
+   "cells": {
+    "EE ell 200-500": -0.6063970960474986,
+    "EE ell 30-200": 0.13840265669530818,
+    "EE ell 500-800": 0.10631465970701827,
+    "TE ell 200-500": -0.25206744954017407,
+    "TE ell 30-200": 0.11556672201280234,
+    "TE ell 500-800": -0.10043978926737304,
+    "TT ell 200-500": 0.00952924052704874,
+    "TT ell 30-200": -0.10753912152413794,
+    "TT ell 500-800": -0.42689198663183475
+   }
+  },
+  "delta_b": {
+   "by_range": {
+    "ell 2-30": 0.0,
+    "ell 200-500": -0.47243753191249305,
+    "ell 30-200": 0.09457012491654922,
+    "ell 500-800": -0.23384911871158282
+   },
+   "by_spectrum": {
+    "EE": -0.21934028172424858,
+    "TE": -0.37273291517874296,
+    "TT": -0.5731403312284362
+   },
+   "cells": {
+    "EE ell 200-500": -0.32959981271403255,
+    "EE ell 30-200": 0.054701832065468935,
+    "EE ell 500-800": 0.049903876923390364,
+    "TE ell 200-500": -0.15914413502241562,
+    "TE ell 30-200": 0.027050512413823946,
+    "TE ell 500-800": -0.0652638780166026,
+    "TT ell 200-500": 0.01630641582395509,
+    "TT ell 30-200": 0.012817780437256333,
+    "TT ell 500-800": -0.21848911761837056
+   }
+  },
+  "optima": {
+   "by_range": {
+    "ell 2-30": 0.0,
+    "ell 200-500": 0.37649777314813077,
+    "ell 30-200": -0.051860132267423406,
+    "ell 500-800": 0.18716799748060672
+   },
+   "by_spectrum": {
+    "EE": 0.08741066114867357,
+    "TE": -0.4970419069957877,
+    "TT": -0.05133556717381621
+   },
+   "cells": {
+    "EE ell 200-500": 0.276797283333466,
+    "EE ell 30-200": -0.08370082462983926,
+    "EE ell 500-800": -0.05641078278362789,
+    "TE ell 200-500": 0.09292331451775843,
+    "TE ell 30-200": -0.0885162095989784,
+    "TE ell 500-800": 0.03517591125077042,
+    "TT ell 200-500": 0.0067771752969063475,
+    "TT ell 30-200": 0.12035690196139427,
+    "TT ell 500-800": 0.2084028690134642
+   }
+  },
+  "residual": {
+   "by_range": {
+    "ell 2-30": 0.0,
+    "ell 200-500": 0.04308194843416032,
+    "ell 30-200": -0.21858902350103374,
+    "ell 500-800": 0.8017116550462984
+   },
+   "by_spectrum": {
+    "EE": -0.16448913359213943,
+    "TE": 0.6180383442673599,
+    "TT": 0.3378853157331102
+   },
+   "cells": {
+    "EE ell 200-500": -0.018587240917304636,
+    "EE ell 30-200": -0.10005343915232053,
+    "EE ell 500-800": -0.018573622214177216,
+    "TE ell 200-500": 0.010229549656326904,
+    "TE ell 30-200": -0.030786410542397752,
+    "TE ell 500-800": 0.4276078316861652,
+    "TT ell 200-500": 0.05143963969513817,
+    "TT ell 30-200": -0.08774917380631547,
+    "TT ell 500-800": 0.39267744557431056
+   }
+  }
+ },
+ "b_over_residual": 1.4722803835958136,
+ "bank_bins_identical": true,
+ "bank_data_relative": 0.0,
+ "bins": 555,
+ "blind": true,
+ "camb_solves": 0,
+ "delta_a_matches_r7976": 0.0,
+ "direction_agrees_with_r7976_to": 0.0,
+ "failed": [],
+ "item": "(1)-(3) form b, the subtraction, the ranges and the shapes",
+ "largest_readable_range_delta_a": "ell 200-500",
+ "largest_readable_range_residual": "ell 500-800",
+ "largest_template": {
+  "EE": "amplitude",
+  "TE": "shift",
+  "TT": "amplitude"
+ },
+ "livelens": true,
+ "most_left_unexplained": 0.13912708381106187,
+ "node": 0.0,
+ "order_changes_the_shares_by": 0.7312011424473885,
+ "pol_dir": "pol_full",
+ "projection_delta_a": -0.7042467151104972,
+ "projection_delta_b": -1.165213528131428,
+ "projection_optima": -0.4609668130209303,
+ "projection_residual": 0.7914345264083306,
+ "ran": [
+  "Ⓛ⓿ `ell 2-30` holds ZERO bins on this mask and is reported as UNREADABLE, not as a zero",
+  "Ⓢ⓶ the direction is the SAME vector r7976 used: the residual`s projection on it reproduces r7976`s `+0.79143453` to 1e-12",
+  "Ⓢ⓵ cc66`s bank is on THIS mask bin for bin and carries the same data to 1e-12 relative",
+  "Ⓞ⓿ ⒜ reproduces r7976`s own `-0.70424672` to 1e-10, so the control is the same object",
+  "Ⓞ⓵ the two optima ADD to the shape difference rather than cancel it",
+  "Ⓞ⓶ ⒝ still carries more than half the residual`s pull, with the opposite sign",
+  "Ⓞ⓷ the optima`s contribution is smaller in magnitude than the shape difference",
+  "Ⓞ⓸ᵃ on ⒝ the reference`s own residual is NEGATIVE -- it PENALISES raising `Σ` where the instrument`s pays -- and ⒜ could not say so, having read it at the instrument`s parameters",
+  "Ⓞ⓹ᵃ and that is the SIGN r7977`s uncompensated pair reports from the other side, so the two readings agree rather than needing to be reconciled",
+  "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges",
+  "Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s",
+  "Ⓛ⓷ in that range TE carries more of the residual`s pull than TT",
+  "Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one",
+  "Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location",
+  "Ⓕ⓿ the templates are NOT orthogonal, and the module shows it: the joint fit is reported order-free and the per-template shares move by 0.731201 between the declared order and its reverse",
+  "Ⓕ⓵ the SHIFT template takes the largest single share in that range",
+  "Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range",
+  "Ⓕ⓷ the ranking is the same in TE and TT",
+  "Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference",
+  "Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is",
+  "Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.748782` declared and `0.671643` reversed",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "range_bin_counts": {
+  "ell 2-30": {
+   "EE": 0,
+   "TE": 0,
+   "TT": 0,
+   "total": 0
+  },
+  "ell 200-500": {
+   "EE": 33,
+   "TE": 33,
+   "TT": 33,
+   "total": 99
+  },
+  "ell 30-200": {
+   "EE": 12,
+   "TE": 12,
+   "TT": 12,
+   "total": 36
+  },
+  "ell 500-800": {
+   "EE": 33,
+   "TE": 33,
+   "TT": 33,
+   "total": 99
+  }
+ },
+ "ranking_is_order_robust": {
+  "EE": false,
+  "TE": true,
+  "TT": false
+ },
+ "reference_residual_on_a": 0.08718781129783337,
+ "reference_residual_on_b": -0.3737790017230974,
+ "refuted": {
+  "Ⓕ⓵ the SHIFT template takes the largest single share in that range": "Ⓕ⓵ᵃ",
+  "Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range": "Ⓕ⓶ᵃ",
+  "Ⓕ⓷ the ranking is the same in TE and TT": "Ⓕ⓷ᵃ",
+  "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges": "Ⓛ⓵ᵃ",
+  "Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s": "Ⓛ⓶ᵃ"
+ },
+ "revision": "r7978",
+ "seconds": 0.5984432697296143,
+ "shape_range": "ell 500-800",
+ "shapes": {
+  "EE": {
+   "bins": 33,
+   "joint_explained": 0.9611078628903919,
+   "left": 0.03889213710960815,
+   "norm": 2.063222276116715,
+   "orders": {
+    "declared: shift, amplitude, width": {
+     "amplitude": 0.5591146950253537,
+     "shift": 0.3791648246374123,
+     "width": 0.022828343227625735
+    },
+    "reversed: width, amplitude, shift": {
+     "amplitude": 0.16187495315072117,
+     "shift": 0.04520342406465652,
+     "width": 0.7540294856750143
+    }
+   }
+  },
+  "TE": {
+   "bins": 33,
+   "joint_explained": 0.8608729161889381,
+   "left": 0.13912708381106187,
+   "norm": 2.2860694809820763,
+   "orders": {
+    "declared: shift, amplitude, width": {
+     "amplitude": 0.11141926420825211,
+     "shift": 0.748781845226266,
+     "width": 0.000671806754420158
+    },
+    "reversed: width, amplitude, shift": {
+     "amplitude": 0.0002356914381435734,
+     "shift": 0.6716428220939287,
+     "width": 0.18899440265686612
+    }
+   }
+  },
+  "TT": {
+   "bins": 33,
+   "joint_explained": 0.9029486870389406,
+   "left": 0.0970513129610594,
+   "norm": 2.2024974045800114,
+   "orders": {
+    "declared: shift, amplitude, width": {
+     "amplitude": 0.7917695788432003,
+     "shift": 0.025895749035108884,
+     "width": 0.08528335916063098
+    },
+    "reversed: width, amplitude, shift": {
+     "amplitude": 0.314960537299603,
+     "shift": 0.08337110861970402,
+     "width": 0.5046170411196335
+    }
+   }
+  }
+ },
+ "unreadable_ranges": [
+  "ell 2-30"
+ ]
+}
