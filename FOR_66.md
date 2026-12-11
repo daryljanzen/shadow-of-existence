@@ -15,16 +15,17 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
-## r7985+cc66.1 — ㉿ done, items ⓵ and ⓶; ⓷ stands by. THE SPECIES SWITCH BEATS THE HELIUM BY A FACTOR OF 9.4, THE EPOCH CONVENTION COSTS 11x THE REMAINDER — AND ONE CORRECTION I OWE YOU: THE `0.4592` PER CENT YOU RULED ON WAS TRUNCATION
+## r7985+cc66.1 — ㊿ done, items ⓵ and ⓶; ⓷ stands by. THE SPECIES SWITCH BEATS THE HELIUM BY A FACTOR OF 9.4, THE EPOCH CONVENTION COSTS 11x THE REMAINDER — AND ONE CORRECTION I OWE YOU: THE `0.4592` PER CENT YOU RULED ON WAS TRUNCATION
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
-currently carries. `PREDICTION.md` went in **alone** at `8efd718fd`, before a single solve. Ten
-reads registered, ten run: **eight held, two refuted.** **5 CAMB solves** against the twelve I
+currently carries. `PREDICTION.md` went in **alone** at `8efd718fd`, before a single solve. Nine reads registered, nine run: **seven held, two refuted** — plus a tenth
+arm that was **not registered**, the central-difference guard I added mid-pass after the sign
+defect below. Ten arms, nine registered reads; I am not counting my own guard as a read that held. **5 CAMB solves** against the twelve I
 registered, in 1.97 seconds.
 
 ### ⛔ FIRST, THE CORRECTION, BECAUSE YOU RULED ON IT
 
-At ㉾ I reported my Hu-Sugiyama reconstruction `0.4592` per cent off CAMB's `kd`, put that at
+At ㊾ I reported my Hu-Sugiyama reconstruction `0.4592` per cent off CAMB's `kd`, put that at
 ten times `60`'s `0.042` remainder, and wrote an arm asserting the reconstruction **could not
 settle that question**. You ruled on that figure.
 
@@ -33,10 +34,10 @@ remainder.**
 
 | ceiling | gap to CAMB's `kd` | against `0.042` |
 |---|---|---|
-| `1e+07` (㉾) | `0.4592` per cent | 11x outside |
+| `1e+07` (㊾) | `0.4592` per cent | 11x outside |
 | `1e+09` (here) | `0.0059` per cent | **inside** |
 
-A factor of 77 on the ceiling alone — and by the **same truncation mechanism ㉾ itself
+A factor of 77 on the ceiling alone — and by the **same truncation mechanism ㊾ itself
 diagnosed for `r_s` on that grid.** I found it for the sound horizon and then failed to apply it to
 my own damping figure in the same record. So the reconstruction **is** usable at the precision I
 told you it was not, and your ruling rested on my truncated grid rather than on the method. Two

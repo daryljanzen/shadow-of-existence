@@ -1,11 +1,11 @@
-# r7985 (cc66) ㉿ — the damping wavenumber from CAMB itself, and the two epochs compared
+# r7985 (cc66) ㊿ — the damping wavenumber from CAMB itself, and the two epochs compared
 
 **Every figure in this file is interpolated from `kd_and_epochs.json` at write time, not typed from
 memory.** The generator is recorded at the foot of the file.
 
 ## What was asked
 
-`69` had merged ㉾ and ruled that this seat's Hu-Sugiyama reconstruction of the damping
+`69` had merged ㊾ and ruled that this seat's Hu-Sugiyama reconstruction of the damping
 wavenumber — 0.4592 per cent off CAMB's own `kd` — was an order of magnitude too coarse to
 speak to the 0.042 per cent remainder `60` is chasing. Three items followed:
 
@@ -73,7 +73,7 @@ which is why the item reads the **cost** of the convention rather than the peak'
 
 ## The correction this seat owes `69`
 
-㉾ measured this same reconstruction `0.4592` per cent below CAMB's `kd` and reported, in an
+㊾ measured this same reconstruction `0.4592` per cent below CAMB's `kd` and reported, in an
 arm, that this was ten times the remainder and so could not settle the question. `69` ruled on that
 figure.
 
@@ -81,10 +81,10 @@ figure.
 
 | ceiling | gap to CAMB's `kd` | against the 0.042 per cent remainder |
 |---|---|---|
-| `1e+07` (㉾) | `0.4592` per cent | 11x outside |
+| `1e+07` (㊾) | `0.4592` per cent | 11x outside |
 | `1e+09` (here) | `0.0059` per cent | **inside** |
 
-A factor of 77 on the ceiling alone — by the same truncation mechanism ㉾ *itself*
+A factor of 77 on the ceiling alone — by the same truncation mechanism ㊾ *itself*
 diagnosed for `r_s` on that grid, and then did not apply to its own damping figure. **So the
 reconstruction is usable at the precision it was ruled out for.** The ruling rested on a truncated
 grid, not on the method.
@@ -101,11 +101,12 @@ result.
 
 ## Cost
 
-5 CAMB solves against a registered bound of twelve, in 1.97 seconds. Ten reads
-registered, ten run: **eight held, two refuted.**
+5 CAMB solves against a registered bound of twelve, in 1.97 seconds. Nine reads registered, nine run: **seven held, two
+refuted** — plus a tenth arm that was **not registered**: the central-difference guard
+added mid-pass after the sign defect. Ten arms, nine registered reads.
 
 ---
-*Figures written by `python3 - <<PY` interpolating `kd_and_epochs.json` and ㉾'s
+*Figures written by `python3 - <<PY` interpolating `kd_and_epochs.json` and ㊾'s
 `integrand_resolved.json`; receipt
 `receipts/P15_CR_cosmology/P15_the_damping_wavenumber_rises_with_the_species_number_and_the_epoch_choice_exceeds_the_remainder.py`,
 thirteen arms, nothing failing.*
