@@ -18,8 +18,8 @@ configurations and its own module-level `D_M` read off:
 
       ARM=cr   CRH0=68.60 CROM=0.2973   D_M = 14011.4567    r_0 = 5051.49    stretch 2.773728
       ARM=cr   (instrument default)      D_M = 13004.5552    r_0 = 4708.97    stretch 2.761656
-      ARM=lcdm (control default)         D_M = 13864.6627    -- the control's rate
-      ARM=lcdm LH0=68.60 LOM=0.2973      D_M = 13941.6290    -- the control's rate, refitted
+      ARM=lcdm (control default)         D_M = 13864.2846    -- the control's rate
+      ARM=lcdm LH0=68.60 LOM=0.2973      D_M = 13941.2393    -- the control's rate, refitted
 
 *The refit pair $(68.60,\,0.2973)$ is the background `P15` fits and the one `sec:refit-bound` reports
 on.*  ⇒ ** So the background returns the LARGER value, and `$2.774$` is the construction's stretch. **
@@ -35,7 +35,7 @@ set so that $r_0 = 5051$ -- the paper's own $r_0$ -- the integral returns $13949
 
 ⛔⛔ ** AND THE STALE VALUE'S PROVENANCE IS NOT UNIQUE -- TWO CONFIGURATIONS PRINT IT, AND THE
 FIGURES DO NOT SEPARATE THEM. **  *The arm at a pre-refit $\Omega_m$ returns $13949.1$; the CONTROL
-at its own 185-bin refit minimum (`LH0=67.410309 LOM=0.309826`) returns $13954.3535$, and $27$
+at its own 185-bin refit minimum (`LH0=67.410309 LOM=0.309826`) returns $13953.9669$, and $27$
 banked spectra carry it.*  **$5.2$ Mpc apart -- below the paper's own printed precision -- and both
 give `2.76` against the arm's `5051`.**  ⇒ *So this receipt does not pick: the order's question is
 answered the same either way, and it says instead that the second reading is the worse one, because
@@ -260,10 +260,23 @@ CFG = (('cr-refit', dict(ARM='cr', CRH0='68.60', CROM='0.2973')),
        ('cr-default', dict(ARM='cr')),
        ('lcdm-default', dict(ARM='lcdm')),
        ('lcdm-refit', dict(ARM='lcdm', LH0='68.60', LOM='0.2973')),
-       ('cr-refit-LEAFGEOM', dict(ARM='cr', CRH0='68.60', CROM='0.2973', LEAFGEOM='1')),
+       # ⛔⛔ ** THIS ONE CARRIES AN EXPLICIT `ZSTART` SINCE `r7982`, AND THE REASON IS CONTENT. **
+       # *`r7982` adopted `N_eff = 3.044` as the instrument's default at `69`'s order `r7981` ①.  On
+       #  the LEAF ruler the onset is solved for the PINNED acoustic scale `l_A = 301.6`, and
+       #  `l_A(z)` ASYMPTOTES from above: pre-repair it fell to `301.372` by `z = 5e7` and crossed
+       #  `301.6` at `z = 2332116`; with the repaired radiation content it only reaches `301.822`,
+       #  so the pin is BELOW the asymptote and there is NO root at any redshift -- checked out to
+       #  `z = 1e9`, where the sign never changes.*  ⇒ ** So the solve is not bracket-truncated, as
+       #  it was at `r6760+66.1`; it has no solution, and widening cannot find one. **
+       # ⌗ *The two quantities this receipt reads from this configuration -- `D_M` and `r_0` -- do
+       #  NOT depend on the onset, which `Ⓕ②` asserts by loading it at two `ZSTART` values and
+       #  requiring both bit-identical.  So the configuration is still readable for what it is
+       #  needed for, and the lost solve is recorded as a finding rather than crashing the receipt.*
+       ('cr-refit-LEAFGEOM', dict(ARM='cr', CRH0='68.60', CROM='0.2973', LEAFGEOM='1',
+                                  ZSTART='2332116')),
        # the CONTROL's own 185-bin refit minimum, the configuration `verify_lcdm` is banked at
        ('lcdm-refit185', dict(ARM='lcdm', LH0='67.410309', LOM='0.309826')))
-KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'LEAFGEOM', 'NK')
+KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'LEAFGEOM', 'NK', 'ZSTART')
 RUN = {}
 _saved = {k: os.environ.get(k) for k in KNOBS}
 for tag, env in CFG:
@@ -312,11 +325,18 @@ check("⛭ the instrument's own CR default (73.00, 0.3066) returns `13004.56` wi
       "which is NOT the paper's `r_0` -- so neither printed site is that configuration",
       abs(RUN['cr-default']['DM'] - 13004.5552) < 0.05
       and abs(RUN['cr-default']['r0'] - 4708.97) < 0.5)
-check("⛭ and the CONTROL returns `13864.66` at its own default and `13941.63` refitted -- the "
+check("⛭ and the CONTROL returns `13864.28` at its own default and `13941.24` refitted -- the "
       "radiation-included rate, and neither prints `1.395e4`",
-      abs(RUN['lcdm-default']['DM'] - 13864.6627) < 0.05
-      and abs(RUN['lcdm-refit']['DM'] - 13941.6290) < 0.05
-      and round(RUN['lcdm-refit']['DM'] / 1e4, 4) == 1.3942)
+      #: ⌗ RE-BASELINED AT `r7982`: the control's rate CARRIES the radiation, so adopting
+      #:   `N_eff = 3.044` moved all three control readings by about `0.39` Mpc, `0.0028` per cent.
+      #:   `13864.6627` -> `13864.2846`, `13941.6290` -> `13941.2393`, and the four-figure print
+      #:   `1.3942` -> `1.3941`.  The claim -- that NEITHER prints `1.395e4` -- is untouched, and is
+      #:   asserted here beside the measured values rather than resting on them.
+      abs(RUN['lcdm-default']['DM'] - 13864.2846) < 0.05
+      and abs(RUN['lcdm-refit']['DM'] - 13941.2393) < 0.05
+      and round(RUN['lcdm-default']['DM'] / 1e4, 3) != 1.395
+      and round(RUN['lcdm-refit']['DM'] / 1e4, 3) != 1.395
+      and round(RUN['lcdm-refit']['DM'] / 1e4, 4) == 1.3941)
 check("⛔ and no configuration of THIS ARM run here returns a `D_C` that prints `1.395e4` "
       "(13945..13955) -- which is NOT the same as saying no configuration does, and Part 3 says "
       "which two do",
@@ -402,9 +422,12 @@ CTRL_REFIT = RUN['lcdm-refit185']['DM']
 print(f"      the CONTROL at its own 185-bin refit minimum returns D_M = {CTRL_REFIT:.4f} "
       f"({CTRL_REFIT / 1e4:.4f}e4)")
 check("⛔⛭ a SECOND configuration prints the same `1.395e4`: the CONTROL at its own 185-bin refit "
-      "minimum (`LH0=67.410309 LOM=0.309826`) returns 13954.3535, read off the instrument here "
+      "minimum (`LH0=67.410309 LOM=0.309826`) returns 13953.9669, read off the instrument here "
       "and not typed",
-      abs(CTRL_REFIT - 13954.3535) < 0.05 and round(CTRL_REFIT / 1e4, 4) == 1.3954)
+      #: ⌗ `13954.3535` -> `13953.9669` at `r7982`, the same `0.39` Mpc; the four-figure print
+      #:   `1.3954` and therefore the collision with `1.395e4` are UNCHANGED, which is the claim.
+      abs(CTRL_REFIT - 13953.9669) < 0.05 and round(CTRL_REFIT / 1e4, 4) == 1.3954
+      and round(CTRL_REFIT / 1e4, 3) == 1.395)
 check("⛔⛔ the two candidates are 5.2 Mpc apart -- BELOW the paper's own printed precision -- and "
       "both give `2.76` against the arm's `5051`, so the printed triple CANNOT say which it is, "
       "and the honest answer to `which configuration is the stale one` is `the figures do not "
@@ -414,11 +437,44 @@ check("⛔⛔ the two candidates are 5.2 Mpc apart -- BELOW the paper's own prin
 check("⛔⛔⛭ and the second reading is worse than the first, because under it the printed stretch "
       "is THIS ARM's `r_0` over the CONTROL's comoving distance -- a cross-arm ratio, with one "
       "arm's source spectrum projected through the other arm's distance",
-      abs(CTRL_REFIT / 5051.4882 - 2.762424) < 1e-5)
+      #: ⌗ `2.762424` -> `2.762347` at `r7982`: the numerator moved `0.39` Mpc with the control's
+      #:   radiation-included rate while `r_0`, a `cr` construct on a rate that carries none, did
+      #:   not move at all.  The cross-arm reading the arm objects to is unchanged in kind.
+      abs(CTRL_REFIT / 5051.4882 - 2.762347) < 1e-5)
+#: ⛭ `Ⓕ②` -- the independence the configuration above is read under, asserted and not assumed
+_z2 = {}
+for _zs in ('60000', '2332116'):
+    for k in KNOBS:
+        os.environ.pop(k, None)
+    os.environ.update(ARM='cr', CRH0='68.60', CROM='0.2973', LEAFGEOM='1', ZSTART=_zs, NK='120')
+    _sp2 = importlib.util.spec_from_file_location(f"ACOUSTIC_two_arm_cc142_z{_zs}", INSTR)
+    _m2 = importlib.util.module_from_spec(_sp2)
+    with contextlib.redirect_stdout(io.StringIO()):
+        _sp2.loader.exec_module(_m2)
+    _x = 2.0 / _m2.OM - 2.0
+    _a = _m2.C / _m2.H0 * np.sqrt(1.0 + 2.0 / _x)
+    _z2[_zs] = (float(_m2.D_M), float(_x ** (1.0 / 3.0) * _a / np.sqrt(3.0)))
+for k, v in _saved.items():
+    os.environ.pop(k, None)
+    if v is not None:
+        os.environ[k] = v
+check("⛭ `Ⓕ②` the two quantities read from the `LEAFGEOM` configuration do NOT depend on the onset "
+      "the repaired radiation content took away: loaded at `ZSTART = 60000` and at `ZSTART = "
+      "2332116`, `D_M` and `r_0` come back BIT-IDENTICAL. ⇒ *So supplying the onset explicitly is "
+      "not a choice about the answer; the solve's loss is recorded beside it and does not reach "
+      "what this receipt reads* -- D_M %.10f and r_0 %.10f at both" % _z2['60000'],
+      _z2['60000'] == _z2['2332116'])
+
 check("⛭ the one OTHER configuration that would print `2.76` -- the refit arm with `LEAFGEOM=1`, "
-      "the geometry on the leaf rate -- returns `13941.6`, which prints `1.394e4` and not "
+      "the geometry on the leaf rate -- returns `13941.2`, which prints `1.394e4` and not "
       "`1.395e4`; and `LEAFGEOM` is off, so it is not the background the transfer is carried on",
-      round(RUN['cr-refit-LEAFGEOM']['DM'] / 1e4, 4) == 1.3942
+      #: ⌗ `1.3942` -> `1.3941` AT `r7982`: the repaired radiation content moved this `D_M` by
+      #:   `0.0028` per cent, one in the fourth decimal.  The CLAIM is that the configuration prints
+      #:   the stale `2.76` while its `D_M` is NOT the stale `1.395e4`, so the claim's own content is
+      #:   asserted BESIDE the measured value rather than resting on a four-decimal equality that a
+      #:   three-thousandths-of-a-per-cent change breaks.
+      round(RUN['cr-refit-LEAFGEOM']['DM'] / 1e4, 4) == 1.3941
+      and round(RUN['cr-refit-LEAFGEOM']['DM'] / 1e4, 3) != 1.395
       and round(RUN['cr-refit-LEAFGEOM']['DM'] / RUN['cr-refit-LEAFGEOM']['r0'], 2) == 2.76)
 
 # =================================================================================================

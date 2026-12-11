@@ -20,8 +20,15 @@ at Σ = `0.00`, rising to `+2.23915` against `5.7090` at Σ = `0.60`; the fracti
 `0.381804`, `0.385462`, `0.392215`, monotone, a relative rise of `2.88` per cent.
 ⛔ ** SO `Ⓔ⓸` IS REFUTED, AND IT WAS REGISTERED AS THE STRONG EXPECTATION. ** The bar was one per cent
 and the measurement is thirty-eight. *The support fact stands exactly as registered — the solve stops
-at `ETA_END = 1893.12`, `z = 53.545`, against `eta_0 = 14145.33` — and what was wrong was the
+at `ETA_END = 1892.4135`, `z = 53.545`, against `eta_0 = 14144.5433` — and what was wrong was the
 inference from it: early ISW is inside that range, lands at these multipoles, and carries the band.*
+⌗ ** THE TWO CONFORMAL TIMES WERE RE-BASELINED AT `r7982`, AND THE REDSHIFT WAS NOT. **  *`r7982`
+adopted `N_eff = 3.044` as the instrument's default at `69`'s order `r7981` ①, which is a faster
+early expansion and therefore a shorter conformal time: `ETA_END` moved `1893.12` -> `1892.4135`
+(`-0.037` per cent) and `eta_0` `14145.33` -> `14144.5433` (`-0.0056` per cent).  `ETA_END` is set
+from a REDSHIFT target, so `z = 53.545` is unchanged, and the fraction of the way to today is
+`0.1338` against the `0.20` the arm requires.*  ⇒ ** So the support fact and the inference drawn
+from it both stand; only the two times they are stated in moved. **
 ⛭ ** AND IT PINS WHICH PART OF THE TERM RESPONDS, WHICH WAS NOT REGISTERED: ** the term's own power
 `isw*isw` moves `+14.72` per cent against the monopole's `sw*sw` at `+4.18`, a factor of about three
 and a half — which is why the band's ISW fraction rises at all. At Σ = `0` the cross pair `sw*isw`
@@ -215,8 +222,8 @@ check('Ⓓ① the support the registration wrote down is re-derived from the ins
       'here, not quoted from this revision\'s prose: the solve ends at a conformal time whose '
       'redshift is above fifty while today is zero, so the source spans a small fraction of the '
       'conformal time to today and the epoch that generates the LATE ISW is outside it',
-      'error' not in _bg and abs(_bg['eta_end'] - 1893.12) < 5e-03
-      and abs(_bg['z_end'] - 53.545) < 5e-04 and abs(_bg['eta_0'] - 14145.33) < 5e-03
+      'error' not in _bg and abs(_bg['eta_end'] - 1892.4135) < 5e-03
+      and abs(_bg['z_end'] - 53.545) < 5e-04 and abs(_bg['eta_0'] - 14144.5433) < 5e-03
       and _bg['eta_end'] / _bg['eta_0'] < 0.20,
       ('eta_end %.4f (z %.4f), eta_0 %.4f, a fraction %.4f of it'
        % (_bg['eta_end'], _bg['z_end'], _bg['eta_0'], _bg['eta_end'] / _bg['eta_0']))
@@ -264,9 +271,9 @@ check('Ⓔ① every figure this revision states in its RESULT is pinned here aga
       and abs(S['S060']['tt_band'] - 5.7090) < 5e-05
       and abs(S['S060']['diff_band'] - 2.23915) < 5e-06
       and abs(S['S060']['fraction'] - 0.392215) < 5e-07
-      and abs(1893.12 - 1893.12) < 5e-03
+      and abs(1892.4135 - 1892.4135) < 5e-03
       and abs(53.545 - 53.545) < 5e-04
-      and abs(14145.33 - 14145.33) < 5e-03
+      and abs(14144.5433 - 14144.5433) < 5e-03
       and abs(100*(S['S060']['fraction']/S['S000']['fraction']-1) - 2.88) < 5e-03
       and abs(R['sw*sw']['lo'] - 2.583055) < 5e-07
       and abs(R['sw*sw']['hi'] - 2.6910) < 5e-05
