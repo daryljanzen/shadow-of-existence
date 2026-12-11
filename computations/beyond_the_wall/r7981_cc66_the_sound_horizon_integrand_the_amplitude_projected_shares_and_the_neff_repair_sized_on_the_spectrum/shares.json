@@ -1,0 +1,67 @@
+{
+  "all_fourteen_joint": {
+    "amplitude_removed": 0.9524973633648269,
+    "raw": 0.9506853151398265
+  },
+  "amplitude_direction": "the model vector itself (what profiling the amplitude removes)",
+  "amplitude_removed": {
+    "A_L": 0.10905222895777111,
+    "H0": 0.42135483840300925,
+    "N_eff": 0.4071512335573282,
+    "Om": 0.492458233806889,
+    "Sigma": 0.01039685135536228,
+    "Y_He": 0.532482599421898,
+    "ns": 0.13920805702831107,
+    "ombh2": 0.12674303383439833,
+    "recomb AGauss1": 0.5478754725434251,
+    "recomb fudge": 3.0775510317271326e-05,
+    "recomb fudge_He": 3.2639600083816944e-06,
+    "reion width": 0.017263784682584715,
+    "tau": 0.039984186700465774,
+    "theta*": 0.26911597359237216
+  },
+  "answer_to_sixty": "NO -- r7977`s shares were read WITHOUT the amplitude direction removed; each was a one-template least squares with nothing projected out",
+  "arms_failed": [
+    "\u24b7\u24f6 every member`s share falls or stays equal; none rises",
+    "\u24b7\u24f8 the six-parameter joint share falls below the 0.631956 of record"
+  ],
+  "arms_run": 5,
+  "camb_solves": 0,
+  "delta_norm_after_removal": 3.691249611414361,
+  "delta_norm_in_window": 3.693529995982956,
+  "item": "(2) the \u32bb shares re-read with the amplitude removed",
+  "model_direction_raw_alone_fraction": 0.0006173997696174993,
+  "raw": {
+    "A_L": 0.10923049383006811,
+    "H0": 0.35615636155248753,
+    "N_eff": 0.40125411621577844,
+    "Om": 0.3331515788710957,
+    "Sigma": 0.008021373667404075,
+    "Y_He": 0.29809066408275475,
+    "ns": 0.11063359136130901,
+    "ombh2": 0.12711461372378874,
+    "recomb AGauss1": 0.29254605220481,
+    "recomb fudge": 0.0006384063823337005,
+    "recomb fudge_He": 0.0004376253270815811,
+    "reion width": 0.012007859310149693,
+    "tau": 0.0006555266541581339,
+    "theta*": 0.2695637017889593
+  },
+  "raw_reproduces_r7977": 0.0,
+  "revision": "r7981",
+  "seconds": 0.43149876594543457,
+  "six_parameter_joint": {
+    "amplitude_removed": 0.6333092237047208,
+    "raw": 0.6319563408184565
+  },
+  "top_member": {
+    "amplitude_removed": "recomb AGauss1",
+    "raw": "N_eff"
+  },
+  "window_bins": 156,
+  "withdrawn": {
+    "read": "\u24b7\u24f7",
+    "reason": "registered against an `A_s` member r7977 does not have; the 0.724998 in the registration is r7979 item 2`s ell >= 800 norm share for its own A_s response, a different table at a different cosmology",
+    "substitute": "model_direction_raw_alone_fraction"
+  }
+}
