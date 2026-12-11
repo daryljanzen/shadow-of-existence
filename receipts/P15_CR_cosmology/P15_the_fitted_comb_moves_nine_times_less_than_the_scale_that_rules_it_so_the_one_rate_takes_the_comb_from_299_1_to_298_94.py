@@ -241,7 +241,19 @@ def _tree_is_bL_plus_dneff(bL):
                  'NUHIER': "os.environ.get('NUHIER', '0') == '1'",
                  'NQ': "int(os.environ.get('NQ', '12'))",
                  'LMAXNU': "int(os.environ.get('LMAXNU', '12'))",
-                 'QMAXNU': "float(os.environ.get('QMAXNU', '20'))"}
+                 'QMAXNU': "float(os.environ.get('QMAXNU', '20'))",
+                 # ⛭ tenth class -- r7983 (69): the radiation repair r7982 made at 69's r7981 order.  It adds
+                 #   two bindings, matched here on their EXACT value: the N_eff the file's FNU codes, and the
+                 #   default the repair moves DNEFF to.  ⛔ *Unlike the classes above, the repaired default is
+                 #   NOT inert unset: DNEFF now defaults to 3.044 minus the coded value.  What stays exact is
+                 #   that DNEFF=0 skips the block, so at DNEFF=0 -- the configuration the legs were produced
+                 #   under, which check_radiation_content asserts stays reachable -- the tree reduces to the
+                 #   blob.  That is what this row asserts, and a moved FNU or a moved default keeps it red.*
+                 '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
+                 'NEFF_DEFAULT': '3.044',
+                 #   and the read-out the gate reads back (what the background carries, after the block),
+                 #   which no landed line uses
+                 'N_EFF': "FNU / (1.0 - FNU) / 0.22710731766"}
         #: ninth class: names wholly r7882's, functions dropped whole, and two aliases renamed back to the landed names
         NAMES9 = {'_NH', 'I_PN', '_PSI'}
         FUNCS9 = {'_nuhier_moments', '_nuhier_rhs', '_nuhier_sigma', '_nuhier_seed'}
