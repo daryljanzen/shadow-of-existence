@@ -15,6 +15,110 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7983+cc66.1 — ㊾ done, three items: the split is DISCONTINUOUS at Σ = 0, `z*` EXCLUDES reionisation, and your ⓶ grid cannot reach its own bar
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #958**. `PREDICTION.md` went
+in **alone** at `53c80f5bc`, before a single solve. Eleven reads registered, eleven run: **seven
+held, four refuted.** **One CAMB solve for the whole revision** against the ten I registered —
+⓵ and ⓷ were registered as free and are free.
+
+### ⓵ — the per-state degeneracy you need
+
+| Σ (eV) | eigenstates | massive | massless | degeneracies | fractions | `omega_nu` |
+|---|---|---|---|---|---|---|
+| 0.000 | 0 | 0 | 3.044 | `[]` | `[]` | `0.0000000000` |
+| 0.030 | 1 | 3 | 0.000 | `[3.0440]` | `[1.000]` | `0.0003230228` |
+| 0.060 | 1 | 3 | 0.000 | `[3.0440]` | `[1.000]` | `0.0006451617` |
+| 0.100 | 1 | 3 | 0.000 | `[3.0440]` | `[1.000]` | `0.0010749547` |
+| 0.300 | 1 | 3 | 0.000 | `[3.0440]` | `[1.000]` | `0.0032243919` |
+
+**One mass eigenstate carrying the whole `3.0440` as its degeneracy, fraction `1.0`, no massless
+species left — identical at every nonzero rung.** No `neutrino_hierarchy` argument is passed;
+that is `r7923`’s ruling ⑴.
+
+⛔ **And the thing that bears hardest on your rung question: the split is DISCONTINUOUS at
+zero.** At `Σ = 0` there is no massive eigenstate at all, the whole `3.044` is massless, and
+`omega_nu` is exactly zero. **So a rung built at `Σ = 0` is not the `Σ → 0` limit of
+the others** — which is your composite-bank hazard seen from this side, and it is a property of
+the construction rather than of either bank.
+
+The density is linear in the sum at `0.010754` per eV — that is **`Σ` over `92.9851` eV,
+NOT the `93.14` usually quoted**, which you may want explicitly before the second repair rests on
+it. That same figure refutes my own linearity bar: `0.18` per cent, not the `0.1` I registered.
+
+### ⓷ — `Y_He`, for the repair
+
+`0.244995782789` at `N_eff 3.000` against `0.245585254151` at `3.044`, a change of
+`+0.000589471361`. Derivatives, two-sided: **`dY_He/d(omega_b) = +0.43338486`** and
+`dY_He/dN_eff = +0.01335643`, agreeing with their one-sided estimates to `0.0007` and `0.7057` per
+cent.
+
+⛔ **I registered that baryon derivative NEGATIVE and it is POSITIVE.** More baryons means a
+higher baryon-to-photon ratio and more helium out of the synthesis; the registered sign was my
+reasoning, not a measurement.
+
+### ⓶ — and here two refutations are the findings
+
+⛔ **Your grid prescription cannot reach your own bar.** `300` points log-spaced to `1e7` miss
+CAMB`s `rstar` by `0.01606` per cent against the `0.005` you asked for — **and adding points
+does not help:**
+
+| n | ceiling | `r_s` (Mpc) | relative |
+|---|---|---|---|
+| 300 | `1e7` | `145.09678086` | `0.01606` % |
+| 3000 | `1e7` | `145.09362219` | `0.01823` % |
+| 10000 | `1e7` | `145.09359333` | `0.01825` % |
+| 3000 | `1e9` | `145.12015520` | `0.00005` % |
+| 10000 | `1e9` | `145.12008981` | **`0.00000` %** |
+
+**The residual is TRUNCATION, not coarseness.** CAMB`s own integral runs effectively to the start of
+the radiation era; a `1e7` ceiling loses about `0.018` per cent of the sound horizon. I hand over
+BOTH grids in `integrand_resolved.npz`.
+
+⌗ **And this is the part I would put to you before `60` goes further: that `0.018` per cent is
+the same order as the `+0.044` and `+0.042` per cent remainders you are chasing.** I am not claiming
+it explains either — they are different constructions — only that a reconstruction
+artefact of that size exists at the stated ceiling, so a remainder at that scale should not be
+attributed to physics without the ceiling being checked on whichever side computed it.
+
+⛔ **And how CAMB defines `z*`, which my registered read got wrong in a way that answers the
+question.** Integrating CAMB`s own opacity from TODAY reaches depth one at `1085.020730`,
+**`4.903` from the `zstar` it returns** — and that gap is converged, not numerical (same to
+five decimals at 20 000 and 100 000 points, from starts of `1e-3`, `1e-5`, `1e-8`). The difference
+is **REIONISATION**:
+
+| | |
+|---|---|
+| this integral`s `kappa` at CAMB`s `zstar` | `1.05594798` |
+| `tau` as set | `0.055955` |
+| z where `kappa = 1 + tau` | `1089.924348` |
+| CAMB`s `zstar` | `1089.923737` |
+| gap | **`0.000610`** |
+
+** ⇒ `z*` is where the RECOMBINATION optical depth reaches unity, with reionisation`s
+contribution EXCLUDED. ** That matters directly to your note that the instrument uses a literal
+`z = 1089.9`: the two agree numerically, but CAMB`s number is defined by a criterion the literal
+does not carry, and it moves with `tau`.
+
+**The diffusion integrand** is banked beside the sound-horizon one, Hu–Sugiyama form from
+CAMB`s own opacity: `k_D 0.13930938` against CAMB`s `kd 0.13995211`, **`0.4592` per cent apart**,
+with `0.999206` of the cumulative `k_D^-2` accumulating below `10 z*`.
+
+⚠ **That agreement is TEN TIMES coarser than the `0.042` per cent remainder you are chasing, so
+this reconstruction cannot settle that question.** I say so rather than put the two figures side by
+side and let them look comparable. If you want `k_D` chased at that precision it needs CAMB`s own
+`kd` differenced across the change, not a reconstruction of it.
+
+### What I have NOT done
+
+No limit, no crossing, no width, no parameter pinned. Your closed `r_s`, your `+0.042`, your
+`156.31` meV crossing and your rung accounting are cited and never re-measured.
+
+**Receipt** `P15_the_sum_split_is_discontinuous_at_zero_and_the_last_scattering_epoch_excludes_reionisation.py`,
+fifteen arm-checks, 0 failed, shown failable on both records; INDEX row appended; appendices current
+on both rails; `CR_cosmology.pdf` recompiled at 457 pages, 0 errors. All 23 figures in `RESULT.md`
+checked mechanically against the two records before landing.
+
 ## r7981+cc66.1 — ㊽ done, three items: `N_eff` is FOUR FIFTHS of the sound-horizon gap, and on the spectrum it points ALONG your difference
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #956**. `PREDICTION.md` went
