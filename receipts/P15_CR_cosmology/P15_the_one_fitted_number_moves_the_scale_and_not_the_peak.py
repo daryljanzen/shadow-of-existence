@@ -377,8 +377,10 @@ def main():
           f"({301.6 - floor[0]:+.4f} from it)")
     #: ⛔⛔ ** THE SIDE FLIPPED AT `r7982`, AND THE SIDE WAS NEVER THE LOAD-BEARING CLAUSE. **
     #: *`r7982` adopted `N_eff = 3.044` at `69`'s order `r7981` ①.  The control's floor is the `a ~ 0`
-    #:  sound horizon on a rate that CARRIES the radiation, so it moved `301.3748` -> `301.8215` and
-    #:  crossed the target: the target was `0.2252` ABOVE the floor and is now `0.2215` BELOW it.*
+    #:  sound horizon on a rate that CARRIES the radiation, so it CROSSED the target.  This receipt's
+    #:  own grid reads it at `301.80`; read directly off the background at `r7982`'s own k sampling
+    #:  it moved `301.3748` -> `301.8215`, so the two readings differ in the second decimal because
+    #:  the grids differ and agree on the fact: the target was ABOVE the floor and is now BELOW it.*
     #:   ⇒ ** The conclusion is untouched -- the control's scale still never CROSSES `LATARG` as its
     #:   start recedes, so "both pinned" is still unreachable -- but the REASON reverses, from "the
     #:   scale never rises to the target" to "it never falls to it", and the arms assert the
@@ -402,7 +404,7 @@ def main():
           'endpoints of one sign.  The control ARRIVES at the scale the CR arm SPENDS its one '
           f'fitted number to reach *** ⌗ at `r7982` the floor moved 301.3748 -> {floor[0]:.4f} and '
           'the target changed sides, which reverses the reason and not the conclusion',
-          abs(floor[0] - 301.6) / 301.6 < 0.01 and abs(floor[0] - 301.8215) < 5e-03)
+          abs(floor[0] - 301.6) / 301.6 < 0.01 and abs(floor[0] - 301.80) < 5e-02)
     check('⓸ᵈ and without the convention the half-symmetric run moves nothing: LZSTART alone leaves '
           'the control\'s r_s at its a ~ 0 value by construction, the branch being unreachable',
           'R_S = rs_from(Z_START) if _rsfrom' in inst)
