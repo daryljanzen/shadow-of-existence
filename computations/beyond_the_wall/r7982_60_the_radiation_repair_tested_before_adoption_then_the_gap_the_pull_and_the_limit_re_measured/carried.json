@@ -1,0 +1,370 @@
+{
+ "blind": true,
+ "by_range": {
+  "control_delta": {
+   "ell 2-30": null,
+   "ell 200-500": -0.6322143544528792,
+   "ell 30-200": 0.08469417647128365,
+   "ell 500-800": -0.17756637876324333,
+   "ell 800+": 0.13709308855157848
+  },
+  "control_own": {
+   "ell 2-30": null,
+   "ell 200-500": 0.03186897141091598,
+   "ell 30-200": -0.1543637319058082,
+   "ell 500-800": 0.611846737430973,
+   "ell 800+": 0.07387472601165024
+  },
+  "repaired_delta": {
+   "ell 2-30": null,
+   "ell 200-500": -0.7844404089059036,
+   "ell 30-200": 0.07619158928935493,
+   "ell 500-800": -0.2167925478762481,
+   "ell 800+": 0.3872451707706561
+  },
+  "repaired_on_control": {
+   "ell 2-30": null,
+   "ell 200-500": 0.29472331317944955,
+   "ell 30-200": -0.14941898716065452,
+   "ell 500-800": 0.6223612283103998,
+   "ell 800+": -0.18259702143430911
+  },
+  "repaired_own": {
+   "ell 2-30": null,
+   "ell 200-500": 0.2621116665670308,
+   "ell 30-200": -0.15021152846014804,
+   "ell 500-800": 0.5972645466891398,
+   "ell 800+": -0.29058437453392977
+  }
+ },
+ "camb_solves": 0,
+ "delta_moved_fraction_fixed": 0.03714638193901777,
+ "delta_moved_fraction_own": 0.0853704576436232,
+ "direction_cosine": 0.9961046432380635,
+ "equal_and_opposite_to": 2.220446049250313e-16,
+ "failed": [],
+ "item": "(2) re-measuring what the defect was carrying",
+ "legs": {
+  "control": {
+   "amplitude": 10814.090606786405,
+   "asked_pol": "pol_grid_bvel1_nufd_only",
+   "asked_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "bins": 555,
+   "cached_point": [
+    0.0,
+    68.0372665001669,
+    0.30267205000051683,
+    0.022206733902436996,
+    0.9572983225385446,
+    0.05595512317446466
+   ],
+   "delta_projection": -0.5879934681932606,
+   "leg": "control",
+   "livelens": true,
+   "phys": {
+    "H0": 68.0372665001669,
+    "NS": 0.9572983225385446,
+    "OM": 0.30267205000051683,
+    "WB": 0.022206733902436996
+   },
+   "pol_dir": "pol_grid_bvel1_nufd_only",
+   "pp_dir": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "pull": 0.5632267029477315,
+   "reference_amplitude": 0.9964444913357997,
+   "shapes": {
+    "EE": {
+     "bins": 33,
+     "joint_explained": 0.9611078628903924,
+     "norm": 2.0632222761167203,
+     "orders": {
+      "declared": {
+       "amplitude": 0.5591146950253554,
+       "shift": 0.37916482463741114,
+       "width": 0.02282834322762626
+      },
+      "reversed": {
+       "amplitude": 0.16187495315072004,
+       "shift": 0.045203424064656474,
+       "width": 0.754029485675016
+      }
+     }
+    },
+    "TE": {
+     "bins": 33,
+     "joint_explained": 0.8608729161889386,
+     "norm": 2.2860694809820767,
+     "orders": {
+      "declared": {
+       "amplitude": 0.11141926420825427,
+       "shift": 0.7487818452262642,
+       "width": 0.0006718067544201397
+      },
+      "reversed": {
+       "amplitude": 0.00023569143814359473,
+       "shift": 0.6716428220939265,
+       "width": 0.18899440265686868
+      }
+     }
+    },
+    "TT": {
+     "bins": 33,
+     "joint_explained": 0.9029486870389406,
+     "norm": 2.2024974045800074,
+     "orders": {
+      "declared": {
+       "amplitude": 0.7917695788431997,
+       "shift": 0.025895749035110185,
+       "width": 0.08528335916063096
+      },
+      "reversed": {
+       "amplitude": 0.3149605372996046,
+       "shift": 0.08337110861970587,
+       "width": 0.5046170411196296
+      }
+     }
+    }
+   },
+   "surviving_fraction": 0.00010407508695528918,
+   "tau": 0.05595512317446466
+  },
+  "repaired": {
+   "amplitude": 10802.19857967222,
+   "asked_pol": "pol_grid_bvel1_nufd_dneff044",
+   "asked_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+   "bins": 555,
+   "cached_point": [
+    0.0,
+    68.0372665001669,
+    0.30267205000051683,
+    0.022206733902436996,
+    0.9572983225385446,
+    0.05595512317446466
+   ],
+   "delta_projection": -0.5377961967221407,
+   "leg": "repaired",
+   "livelens": true,
+   "phys": {
+    "H0": 68.0372665001669,
+    "NS": 0.9572983225385446,
+    "OM": 0.30267205000051683,
+    "WB": 0.022206733902436996
+   },
+   "pol_dir": "pol_grid_bvel1_nufd_dneff044",
+   "pp_dir": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+   "pull": 0.4185803102620928,
+   "reference_amplitude": 0.9964444913357997,
+   "shapes": {
+    "EE": {
+     "bins": 33,
+     "joint_explained": 0.928875786884549,
+     "norm": 1.9086990907279455,
+     "orders": {
+      "declared": {
+       "amplitude": 0.9054518801210802,
+       "shift": 0.00010684662256412573,
+       "width": 0.02331706014090475
+      },
+      "reversed": {
+       "amplitude": 0.020178029733415644,
+       "shift": 0.024630332570652908,
+       "width": 0.8840674245804806
+      }
+     }
+    },
+    "TE": {
+     "bins": 33,
+     "joint_explained": 0.7763788706170529,
+     "norm": 1.3708462950434497,
+     "orders": {
+      "declared": {
+       "amplitude": 0.7178184555926395,
+       "shift": 0.05360215543529129,
+       "width": 0.004958259589121477
+      },
+      "reversed": {
+       "amplitude": 0.04261576742846093,
+       "shift": 0.017932479220929637,
+       "width": 0.7158306239676621
+      }
+     }
+    },
+    "TT": {
+     "bins": 33,
+     "joint_explained": 0.6602322834435133,
+     "norm": 1.094730437036425,
+     "orders": {
+      "declared": {
+       "amplitude": 0.42088674604475107,
+       "shift": 0.011827840593603312,
+       "width": 0.22751769680515968
+      },
+      "reversed": {
+       "amplitude": 0.1880253570926332,
+       "shift": 0.00838303519750372,
+       "width": 0.46382389115337674
+      }
+     }
+    }
+   },
+   "surviving_fraction": 0.00010564688574074161,
+   "tau": 0.05595512317446466
+  }
+ },
+ "on_each_legs_own_direction": {
+  "control_delta": -0.5879934681932606,
+  "control_pull": 0.5632267029477315,
+  "repaired_delta": -0.5377961967221407,
+  "repaired_pull": 0.4185803102620928
+ },
+ "on_the_controls_direction": {
+  "control_delta": -0.5879934681932606,
+  "control_pull": 0.5632267029477315,
+  "repaired_delta": -0.6098352981404151,
+  "repaired_pull": 0.5850685328948858
+ },
+ "peaks": {
+  "control_delta": "ell 200-500",
+  "control_own": "ell 500-800",
+  "repaired_delta": "ell 200-500",
+  "repaired_on_control": "ell 500-800",
+  "repaired_own": "ell 500-800"
+ },
+ "pull_moved_fraction_fixed": 0.03877981962297213,
+ "pull_moved_fraction_own": 0.2568173560106615,
+ "ran": [
+  "Ⓢ⓺ⁱ each leg read the bank it was ASKED for, and the two differ only in `DNEFF`",
+  "Ⓢ⓺ⁱⁱ the data, the mask and the Fisher are IDENTICAL across the legs -- they are the measurement, not the model -- so every difference below is the instrument`s",
+  "Ⓢ⓺ⁱⁱⁱ both legs sit at the SAME physical point, and it is the one `r7976`s cached reference was solved at, so `Δ` costs no CAMB solve",
+  "Ⓢ⓺ ⛔ AND THE COMPOSITE`S OWN NUMBERS ARE NOT THE BASELINE: on a PURE bank the pull is `+0.56322670` where `pol_full` gave `+0.79143453` -- a difference of `28.83` per cent -- and `Δ` is `-0.58799347` against `-0.70424672`, because the composite substitutes `nuhier` solves for the five NONZERO sums and the `Σ` direction is built across them",
+  "Ⓢ⓻ and the SHAPE fit is NOT affected by the composite: the control leg reproduces `r7978` ③`s `TE` shift share to `0.000e+00`, because that fit reads only the `Σ = 0` point and the four directions, all of which the composite took from this same pure bank",
+  "Ⓔ⓵ⁱ ⛔ ON A FIXED DIRECTION THE TWO NUMBERS ARE ONE NUMBER: `resid + Δ = d - A_ref·ref` holds nothing of the instrument, so it is bit-identical across the legs (`1.355e-20` on `555` bins) and the pull and `Δ` must move EQUAL AND OPPOSITE -- they do, to `2.220e-16`. ⇒ So the repair`s effect on the pair, read on one ruler, is `+0.02184183` and not two independent numbers",
+  "Ⓔ⓵ⁱⁱ and the two rulers differ because the DIRECTION TURNS: the control`s surviving `Σ` direction and the repaired one have a whitened cosine of `0.99610464`, so a projection read on each leg`s own direction is not a projection of the same thing",
+  "Ⓔ⓵ ⒜`s `Δ` on the surviving `Σ` direction moves by MORE than `10` per cent of its own magnitude once the repair is in",
+  "Ⓔ⓷ the pull itself changes by LESS than `5` per cent",
+  "Ⓔ⓷ᵃ ⛔ AND THE REFUTATION DOES NOT SURVIVE A CHANGE OF CLOCK, WHICH IS THE ANSWER: on ONE direction the pull moves `3.88` per cent -- INSIDE the registered `5` -- and the `25.68` per cent comes from reading each leg on its OWN direction, which turns (cosine `0.99610464`). ⇒ So the residual`s own position along `Σ` barely moves and `r7980` ③`s `1.9014e-05` is not refuted; what the repair moves is WHERE THE SURVIVING `Σ` DIRECTION POINTS",
+  "Ⓔ⓵ᵃ and on the FIXED ruler `Δ` and the pull move by the same `0.02184183` in opposite senses, so neither is the smaller mover -- the question \"which of the two the defect was carrying\" has no answer at this resolution, and the item reports that rather than ranking them",
+  "Ⓔ⓶ the pull`s peak STAYS in `ℓ 500`-`800` once the repair is in",
+  "Ⓔ⓶ᵛ `ℓ 2`-`30` is reported UNREADABLE on this mask in every column, never as a projection of zero",
+  "Ⓔ⓸ `Δ``s `TE` shift-in-`ℓ` share FALLS from `r7978` ③`s `0.748782`, since a shift is what an `r_s` difference produces and the repair removes most of one -- and it falls under BOTH Gram-Schmidt orders, `r7978` having measured the shares moving `0.731201` between them",
+  "Ⓔ⓿ every refuted registered call has a restatement that ran and passed"
+ ],
+ "refuted": {
+  "Ⓔ⓵ ⒜`s `Δ` on the surviving `Σ` direction moves by MORE than `10` per cent of its own magnitude once the repair is in": "Ⓔ⓵ᵃ",
+  "Ⓔ⓷ the pull itself changes by LESS than `5` per cent": "Ⓔ⓷ᵃ"
+ },
+ "residual_plus_delta_is_bank_independent": 1.3552527156068805e-20,
+ "revision": "r7982",
+ "seconds": 0.05203604698181152,
+ "shapes": {
+  "control": {
+   "EE": {
+    "bins": 33,
+    "joint_explained": 0.9611078628903924,
+    "norm": 2.0632222761167203,
+    "orders": {
+     "declared": {
+      "amplitude": 0.5591146950253554,
+      "shift": 0.37916482463741114,
+      "width": 0.02282834322762626
+     },
+     "reversed": {
+      "amplitude": 0.16187495315072004,
+      "shift": 0.045203424064656474,
+      "width": 0.754029485675016
+     }
+    }
+   },
+   "TE": {
+    "bins": 33,
+    "joint_explained": 0.8608729161889386,
+    "norm": 2.2860694809820767,
+    "orders": {
+     "declared": {
+      "amplitude": 0.11141926420825427,
+      "shift": 0.7487818452262642,
+      "width": 0.0006718067544201397
+     },
+     "reversed": {
+      "amplitude": 0.00023569143814359473,
+      "shift": 0.6716428220939265,
+      "width": 0.18899440265686868
+     }
+    }
+   },
+   "TT": {
+    "bins": 33,
+    "joint_explained": 0.9029486870389406,
+    "norm": 2.2024974045800074,
+    "orders": {
+     "declared": {
+      "amplitude": 0.7917695788431997,
+      "shift": 0.025895749035110185,
+      "width": 0.08528335916063096
+     },
+     "reversed": {
+      "amplitude": 0.3149605372996046,
+      "shift": 0.08337110861970587,
+      "width": 0.5046170411196296
+     }
+    }
+   }
+  },
+  "repaired": {
+   "EE": {
+    "bins": 33,
+    "joint_explained": 0.928875786884549,
+    "norm": 1.9086990907279455,
+    "orders": {
+     "declared": {
+      "amplitude": 0.9054518801210802,
+      "shift": 0.00010684662256412573,
+      "width": 0.02331706014090475
+     },
+     "reversed": {
+      "amplitude": 0.020178029733415644,
+      "shift": 0.024630332570652908,
+      "width": 0.8840674245804806
+     }
+    }
+   },
+   "TE": {
+    "bins": 33,
+    "joint_explained": 0.7763788706170529,
+    "norm": 1.3708462950434497,
+    "orders": {
+     "declared": {
+      "amplitude": 0.7178184555926395,
+      "shift": 0.05360215543529129,
+      "width": 0.004958259589121477
+     },
+     "reversed": {
+      "amplitude": 0.04261576742846093,
+      "shift": 0.017932479220929637,
+      "width": 0.7158306239676621
+     }
+    }
+   },
+   "TT": {
+    "bins": 33,
+    "joint_explained": 0.6602322834435133,
+    "norm": 1.094730437036425,
+    "orders": {
+     "declared": {
+      "amplitude": 0.42088674604475107,
+      "shift": 0.011827840593603312,
+      "width": 0.22751769680515968
+     },
+     "reversed": {
+      "amplitude": 0.1880253570926332,
+      "shift": 0.00838303519750372,
+      "width": 0.46382389115337674
+     }
+    }
+   }
+  }
+ },
+ "te_shift_control": 0.7487818452262642,
+ "te_shift_control_reversed": 0.6716428220939265,
+ "te_shift_repaired": 0.05360215543529129,
+ "te_shift_repaired_reversed": 0.017932479220929637
+}
