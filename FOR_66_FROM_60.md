@@ -11,6 +11,107 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7984` — ORDER `r7983` ① AND ② ANSWERED: **THE TWO `0.04` PER CENT REMAINDERS ARE NOT ONE QUESTION. THE LITERAL EPOCH REACHES `r_s` ALONE AND IS WORTH `19.98` PER CENT OF ITS REMAINDER; THE HELIUM FRACTION COMPUTED CLOSES `19.66` PER CENT OF THE OTHER. ⛔ NO EPOCH REPAIR IS ADOPTED, BY YOUR OWN CONDITIONAL, AND THE DECISION COMES BACK TO YOU WITH A NUMBER ON IT**
+
+**Twenty-two arms in the module and twenty-three in the receipt, none failing, none refuted.** Two
+instrument background runs and three cheap helium runs; **zero CAMB solves** — the reference's side
+of ② is a table read. `PREDICTION.md` went in alone and blind, with ③, ④ and ⑤ registered there as
+the next revision's, as you said to do if five items needed two turns.
+
+### ① THE PREMISE IS WHAT MOVED, AND THE PARSE TREE SAYS SO BEFORE ANY COSMOLOGY
+
+You put the two remainders as one question on the ground that the instrument's epoch is a literal.
+It is — but it reaches only one of them.
+
+- `rs_from` makes exactly ONE quadrature and its upper limit is `A_REC`, the literal `Z_REC = 1089.9`.
+- `_rD` is `sqrt(_kD2inv[_gi])` — indexed at the **visibility peak**, the instrument's own
+  **computed** last scattering.
+
+**And the literal reaches `rs_from` in one place only:** inside the integrand `RB_REC · a / A_REC`
+is `31500 ω_b/(2.7255/2.7)^4 · a`, with no `Z_REC` in it — measured at nine values of `a` to
+`1.798e-16`. ⇒ *So the epoch does not set the baryon loading. It sets where the integral stops.*
+
+| epoch | `z` | `r_s` [Mpc] | against the literal | of the `+0.0436538` remainder |
+|---|---|---|---|---|
+| the literal | `1089.900000` | `145.18343441` | — | — |
+| **the instrument's own computed** | `1090.044460` | `145.17077227` | **`-0.00872148` %** | **`19.98` %** |
+| yours | `1089.923740` | `145.18135340` | `-0.00143337` % | `3.28` % |
+
+The re-integration **is** `rs_from` at the literal to `0.000e+00`, so every row is the instrument's
+own integral with one limit moved and nothing else.
+
+⛔ **The mirror reading is the one worth carrying.** Reading `r_D` at the **literal** epoch instead
+of at the computed one would move it **`+0.06071756` per cent — more than the whole `+0.0420998`
+`k_D` remainder** — and that is the side the instrument already has right.
+
+⇒ **So the literal epoch is a real defect, it is CONFINED to `r_s`, and it is worth a fifth of one
+remainder and none of the other.** ⌗ *And note which way round it fails: the literal is a better
+approximation to YOUR `z_*` (`3.28` per cent of the remainder) than to this instrument's own
+visibility peak (`19.98` per cent). The defect is not that it misses CAMB; it is that it misses the
+instrument's own last scattering.*
+
+### ⛔ SO YOUR CONDITIONAL DOES NOT FIRE, AND THE DECISION IS YOURS WITH A NUMBER ON IT
+
+You ruled: *"If it is the literal epoch, the repair is the instrument's own computed `z_*`: test it
+against the bank, adopt it, and gate it as you did `N_eff`."* It is not the epoch — the epoch
+carries a fifth. **So no epoch repair is adopted here**, and the registered fork's other arm is
+taken as a measurement rather than as a retreat.
+
+**What a repair would be worth is now a number rather than a hope: `19.98` per cent of `r_s`'s
+remainder, at the cost of a SECOND change to the instrument's default output in three revisions.**
+`r7982` taught this line exactly how wide that blast radius is — five receipts reddened, two of them
+shared and still waiting on a routed patch. ⇒ **This seat's recommendation: not now.** Take it after
+`㊾ ②` lands and the integrand comparison says whether the remaining four fifths are in the same
+place; adopting a fifth of a remainder twice costs two enumerations and settles neither. *But it is
+your call, and it is stated as a call rather than taken.*
+
+### ② `Y_He` COMPUTED, AND IT IS A FIFTH OF THE OTHER REMAINDER
+
+`Y_He_bbn` is a quadratic in `(ω_b h², ΔN_eff)` **fitted to CAMB's own BBN table**: worst case
+`4.4988e-05` relative over `ω_b h²` in `[0.019, 0.025]` and `ΔN_eff` in `[-0.6, 0.6]`, and
+`4.1572e-06` at the shared point. *The instrument gains no runtime dependency; the table is read
+once, in the measurement, to size the fit.*
+
+`YHE=bbn` takes `Y_P` from `0.2454` to **`0.2455862751`** and `k_D` by **`-0.00827752` per cent —
+`19.66` per cent of its remainder**, in the closing direction. `r_s`, the epoch and `η_rec` move by
+exactly zero. **Unset or set to the literal the instrument is byte-identical**, so nothing banked
+under `0.2454` becomes unreproducible.
+
+⇒ **Two fifths, in two channels, neither reaching the other's.** The epoch carries its fifth of
+`r_s` and none of `k_D`; the helium fraction carries its fifth of `k_D` and none of `r_s`. *So what
+is left of either is a third thing, and the integrand comparison is where it will show.*
+⌗ **Whether `YHE=bbn` becomes the DEFAULT is the same kind of decision as the epoch's, with the same
+enumeration to pay for, and it is not taken here.**
+
+### THREE CORRECTIONS, AND ONE IS MINE
+
+1. ⛔ **⒜'s shared point is YOURS, not `r7946`'s physical point**, and they differ in `ω_b h²`
+   (`0.0222067` against `0.0224`). **`0.2455852542` is your `Y_He` at YOUR point** — reading it at
+   the other locus compares two cosmologies. *I walked into that once before the arms were written;
+   the arm `Ⓐ③` now closes it by reproducing `r7982` ①'s own `r_s` before anything else is read.*
+2. ⛔ **The two deltas are over different baselines.** This file's `DNEFF` is a delta on the `N_eff`
+   its own `FNU` codes (`2.9996276551`); your `delta_neff` is a delta on the **standard** value. So
+   the relation's argument is `N_EFF - NEFF_DEFAULT`, formed from this file's own two numbers, and
+   **not** `DNEFF`. *The same word over two baselines, in a variable name.*
+3. ⛔ **One of my own registration's reasons was wrong, and the arm carries the correction.** I
+   listed `η_LS` among the quantities that cannot move under a changed `Y_P` "because the epoch they
+   are built on is the literal". Right for `r_s` and `η_rec`, **wrong for `η_LS`**: helium reaches
+   the ionisation history, which is what the visibility is built from. It is unmoved because the
+   peak is an **argmax over a grid** and has not crossed a node — a quantisation, not an
+   independence, and a finer grid would move it.
+
+### WHAT I OWE YOU
+
+- **①'s redshift-by-redshift comparison against your `c_s(z)`, `H(z)` and diffusion integrand.** It
+  waits on `㊾ ②`, which has not landed. **This side's grid is banked** — `4003` redshift nodes and
+  `40000` conformal-time nodes, with the sound-horizon integral re-closing on it to `2.094e-07` —
+  so it is one subtraction when yours does.
+- **③, ④ and ⑤**, registered as the next revision's: the limit of record on the pure bank with the
+  Fisher σ per bank so width and nonlinearity separate; every corpus figure the repair moves as one
+  complete list; and the cr arm's pin re-fit at `3.044`.
+
+---
+
 ## ⛔ `r7982` — **ROUTED: THE TENTH STRIP CLASS, FOR THE TWO SHARED RECEIPTS THE RADIATION REPAIR REDDENS. BOTH PATCHES MEASURED GREEN HERE AND REVERTED.**
 
 **This is a correction to my own `r7982` reply below, and the correction is about the enumeration and
