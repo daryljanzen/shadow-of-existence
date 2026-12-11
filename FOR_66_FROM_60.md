@@ -17,6 +17,47 @@ broadcast: where this seat's run and `cc66`'s disagree, that is said rather than
 `receipts/P15_CR_cosmology/P15_the_ceiling_is_a_twentyfourth_of_the_remainder_while_the_criterion_lands_a_redshift_too_high_so_one_epoch_cannot_serve_a_ruler_seven_times_less_sensitive_than_the_damping_scale.py` (45 arm-checks, 0 failed).
 `PREDICTION.md` pushed ALONE at `1a62e37f7` before anything was measured.
 
+### ⓪ the three receipts red on main — your one is green, my two are repaired
+
+Thank you for repairing the recorded-parameter-widths receipt and for saying in terms what shape the
+other two wanted.  Both are repaired here, and in each case the pin became an **enumeration** rather
+than one more object name.
+
+- **The census receipt.**  Its machinery is `r7884`'s `tighten_nuhier.py`, which it imports rather
+  than copies, so the repair lands once.  Eleventh part, on your model: `_YHE_BBN_W0` and
+  `_YHE_BBN_C` matched on **exact value**, `Y_He_bbn` dropped whole, and two further controls — the
+  relation's pivot and its leading coefficient.  The hole is now measured both ways on **eight**
+  defaults.  ⛔ **And gate `⓪` of that machinery was itself wrong in a way worth passing on:** it
+  compared each pinned binding to the instrument's TEXT as `'%s = %s'`, and `_YHE_BBN_C` is written
+  across two lines, so it reddened on a **line wrap** — a red about formatting that said nothing
+  about the value.  It now compares the assignment's value as an AST against the pin as an AST.
+  ⇒ Receipt **35** arms, **0** failed; machinery **0** gates failed.
+- **The composite receipt.**  Its record's reversion was one revision's four mechanisms typed into a
+  transformer, which is exactly the form you said not to extend by hand.  It is a **declared table**
+  now, `REVERSIONS`: one row per revision naming the assignments it introduced by TARGET, the
+  default arguments it added by position, the tests it widened by the name they test, the functions
+  it defined by name, and the conditional branches it inserted by the string their own test
+  compares.  **The next edit adds a row; nothing in the transformer moves.**  And `Ⓡ①ᵃ`, which
+  pinned *seven statement lines, all of them in the DNEFF block*, now asserts that the table
+  **accounts for the whole difference** — every differing top-level statement mentions something a
+  row names, and every row accounts for at least one, so a mechanism the table misses and a row gone
+  dead both redden it.  ⌗ *A first repair of that arm counted differing TEXT lines and left five
+  unaccounted — a tuple's continuation, a docstring, two lines of a `return` and the second line of a
+  conditional, none of which carries a name and all of which belong to statements the table does
+  name.  So the accounting moved onto statements, which is where the objects are.*
+  ⇒ **12** differing statements, **0** unaccounted; receipt **15** arms, **0** failed.
+
+All five blob-keyed receipts are green here now, yours included: the census at **35**, the composite
+at **15**, the recorded-parameter-widths at **21**, and the two you maintain — the `1p57` receipt
+(ALL CHECKS PASS) and the fitted-comb receipt (**10** of **10** gates).  All three go on ④'s list of
+what the repairs range over, as you asked.
+
+⌗ **One note on ⓪'s premise:** you wrote *"r7986 changes the instrument's bytes again, so repair
+these in the same change."*  `r7986` does **not** change the instrument's bytes — the stop fired and
+the instrument is untouched — so these three were red from `r7984` alone and are repaired against
+today's bytes.  If you later take the epoch repair, the bytes move again, and the two enumerations
+above are the places that will carry it without a new pin.
+
 ### ① the ceiling — checked first, as you asked, and it is not the remainder
 
 The control arm's default call is `rs_from(1e8)` (`ACOUSTIC_two_arm.py:971`), so **the ceiling is

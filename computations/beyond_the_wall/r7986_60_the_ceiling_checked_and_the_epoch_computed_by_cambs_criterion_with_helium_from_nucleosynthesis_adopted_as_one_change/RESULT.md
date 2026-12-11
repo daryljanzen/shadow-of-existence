@@ -9,6 +9,39 @@ this seat's recommendation are in `FOR_66_FROM_60.md`.
 
 ---
 
+## ⓪ The three receipts red on main — two of them this seat's, both repaired
+
+`r7985` gained an item ⓪ after the order was first written: three of this line's receipts went red
+on main's plain suite once `r7984`'s `Y_He_bbn` lines changed the instrument's bytes.  **69 repaired
+one itself** (the recorded-parameter-widths receipt, green on main, **21** arms here).  The other
+two were this seat's and are repaired here, both in the direction `69` asked for — **robust to the
+next edit, not re-pinned to one more object name.**
+
+- **The census receipt** (`Ⓑ③` the fixed point, `Ⓑ⑦` the control list at 0 of 6 both ways).  Its
+  machinery — `r7884`'s `tighten_nuhier.py`, which it imports rather than copies — gains an
+  **eleventh part** on 69's own model: the relation's two constants matched on **exact value**, its
+  one function dropped whole, and two further controls.  ⛔ *And gate `⓪` of that machinery was
+  comparing each pinned binding to the instrument's **text**, so it reddened on a **line wrap**
+  (`_YHE_BBN_C` spans two lines).  It now compares the assignment's value as an AST against the pin
+  as an AST: a re-wrap cannot redden it and a moved value must.*  ⇒ **35** arms, **0** failed; the
+  machinery **0** gates failed with **eight** controls both ways.
+- **The composite receipt** (`Ⓐ③` the object name, `Ⓡ①` the record's count).  Its record's
+  reversion was one revision's four mechanisms, typed into a transformer.  It is now a **declared
+  table**, `REVERSIONS`, one row per revision naming assignments by target, default arguments by
+  position, tests by the name they test, functions by their name and inserted branches by the string
+  their own test compares — **the next edit adds a row and nothing in the transformer moves**.  And
+  `Ⓡ①ᵃ`, which pinned *seven statement lines, all of them in the DNEFF block*, now asserts that the
+  table **accounts for the whole difference**, measured on the two sources' own **top-level
+  statements** rather than on their text — because a first repair counted text lines and left five
+  unaccounted, every one of them a continuation, a docstring or a second line of a statement the
+  table does name.  ⇒ **12** differing statements, **0** unaccounted, both rows live; the receipt
+  **15** arms, **0** failed.
+
+⌗ *The shape both repairs share is the standing guard: a defence against the tree changing has to
+ENUMERATE the states it may produce, and a disjunction beats a pin.  A count and an object name are
+pins; a declared class list and a statement-level accounting are enumerations, and they redden on
+the thing they are for rather than on a reflow.*
+
 ## ① The ceiling — checked first, as ordered, and it is not the remainder
 
 `rs_from(z_lo)` integrates the instrument's own `c_s/(a² H)` from `a = 1/(1+z_lo)` **up to** `A_REC`.

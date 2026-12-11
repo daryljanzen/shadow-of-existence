@@ -74,32 +74,80 @@ def blob_of(path):
 #:   read on a bank nothing in the tree is tied to.*  ⇒ So the difference is ENUMERATED instead, and
 #:   the enumeration is checked by UNDOING it: three names this revision introduced, one default
 #:   argument it added, one test it widened -- and nothing else anywhere in the file.
-R7982_NAMES = ('_n0_file', 'NEFF_DEFAULT', 'N_EFF')
-R7982_DEFAULTED = '_dneff'
-R7982_TEST = ('DNEFF', 'DNEFF is not None')
+#: ⛭⛭⛭ r7986+60 -- THE ENUMERATION IS A DECLARED TABLE NOW, NOT ONE REVISION'S FOUR MECHANISMS.
+#:   `r7984` added CAMB's BBN helium relation to the same instrument and the single-revision
+#:   reversion stopped landing: `Ⓡ①` reddened, saying only "lands on nothing".  ⛔ *Teaching the
+#:   transformer one more revision by hand is the move 69 named as the wrong one -- it re-pins the
+#:   arm to one more set of object names and it reddens again at the next edit.*  ⇒ So the
+#:   mechanisms are DATA: one row per revision, each naming the assignments it introduced by
+#:   TARGET, the default arguments it added, the tests it widened, the functions it defined, and
+#:   the conditional branches it inserted.  The next edit adds a row; nothing in the transformer
+#:   moves.  And `Ⓡ①ᵃ` reports the statement-line difference PER ROW, so the enumeration is still
+#:   checked against a count it did not set.
+REVERSIONS = (
+    #: `r7982` moved the radiation default to the Standard Model's `N_eff = 3.044`
+    ('r7982', {'names': ('_n0_file', 'NEFF_DEFAULT', 'N_EFF'),
+               'defaulted': ('_dneff',),
+               'tests': (('DNEFF', 'DNEFF is not None'),),
+               'funcs': (),
+               'branches': ()}),
+    #: `r7984` added the BBN helium relation behind `YHE=bbn`: two constants, one function, and one
+    #: branch inserted into the `YHE` binding's own conditional
+    ('r7984', {'names': ('_YHE_BBN_W0', '_YHE_BBN_C'),
+               'defaulted': (),
+               'tests': (),
+               'funcs': ('Y_He_bbn',),
+               'branches': (('YHE', 'bbn'),)}),
+)
+#: the union the reversion applies, derived from the table and never typed twice
+_NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
+_DEFAULTED = tuple(n for _, g in REVERSIONS for n in g['defaulted'])
+_TESTS = dict(t for _, g in REVERSIONS for t in g['tests'])
+_FUNCS = tuple(n for _, g in REVERSIONS for n in g['funcs'])
+_BRANCHES = dict(b for _, g in REVERSIONS for b in g['branches'])
+
+#: ⌗ kept bound for the records and receipts that name r7982's row by these spellings
+R7982_NAMES = REVERSIONS[0][1]['names']
+R7982_DEFAULTED = REVERSIONS[0][1]['defaulted'][0]
+R7982_TEST = REVERSIONS[0][1]['tests'][0]
 
 
 def revert_r7982(src):
-    """today's source with r7982's four mechanisms undone, as a parse tree -- nothing by spelling
+    """today's source with every mechanism in `REVERSIONS` undone, as a parse tree
 
-    ⌗ *Every step is structural: an assignment is dropped by its TARGET, the default argument by
-    its position in the call, the test by the name it tests.  A textual revert would have matched
-    a comment or a docstring that merely quotes one of these lines.*
+    ⌗ *Every step is structural: an assignment is dropped by its TARGET, a default argument by its
+    position in the call, a test by the name it tests, a function by its name, and an inserted
+    branch by the name its binding assigns together with the string its own test compares.  A
+    textual revert would have matched a comment or a docstring that merely quotes one of these.*
     """
     class _Back(ast.NodeTransformer):
         def visit_Assign(self, node):
             t = node.targets[0]
-            if isinstance(t, ast.Name) and t.id in R7982_NAMES:
+            if isinstance(t, ast.Name) and t.id in _NAMES:
                 return None
-            if (isinstance(t, ast.Name) and t.id == R7982_DEFAULTED
+            if (isinstance(t, ast.Name) and t.id in _DEFAULTED
                     and isinstance(node.value, ast.Call) and len(node.value.args) == 2):
                 node.value.args = node.value.args[:1]
+            #: an inserted branch: `X = A if p else (NEW if q(s) else OLD)` goes back to
+            #: `X = A if p else OLD`, located by the target's name and by `s` in `q`'s own text
+            if isinstance(t, ast.Name) and t.id in _BRANCHES \
+                    and isinstance(node.value, ast.IfExp) \
+                    and isinstance(node.value.orelse, ast.IfExp) \
+                    and _BRANCHES[t.id] in ast.unparse(node.value.orelse.test):
+                node.value.orelse = node.value.orelse.orelse
+            self.generic_visit(node)
+            return node
+
+        def visit_FunctionDef(self, node):
+            if node.name in _FUNCS:
+                return None
+            self.generic_visit(node)
             return node
 
         def visit_If(self, node):
             self.generic_visit(node)
-            if isinstance(node.test, ast.Name) and node.test.id == R7982_TEST[0]:
-                node.test = ast.parse(R7982_TEST[1], mode='eval').body
+            if isinstance(node.test, ast.Name) and node.test.id in _TESTS:
+                node.test = ast.parse(_TESTS[node.test.id], mode='eval').body
             return node
 
     return ast.dump(_Back().visit(ast.parse(src)))
@@ -210,25 +258,59 @@ for b in (_old, _carry, _new) + ((_live,) if _live not in (_old, _carry, _new) e
 _rev = revert_r7982(SRC_OF[_live])
 _lands = {b: (_rev == ast.dump(ast.parse(_have[b]))) for b in sorted(_have)}
 check('Ⓡ① ⛭ *TODAY\'S FILE IS NOT THE NEW LEG\'S PROGRAM ANY MORE, AND THE DIFFERENCE IS ENUMERATED '
-      'RATHER THAN PINNED*: with `r7982`\'s four mechanisms undone structurally — three names '
-      'dropped by their targets, one default argument by its position, one test by the name it '
-      'tests — the working tree reduces to the new leg\'s blob EXACTLY, and to NEITHER of the older '
-      'two. ⛔ *So the five positive sums are still tied to the bytes in the tree, through a stated '
-      'difference, and a fifth mechanism would redden this*',
+      'RATHER THAN PINNED*: with every mechanism in the declared `REVERSIONS` table undone '
+      'structurally — assignments by their targets, default arguments by their position, tests by '
+      'the name they test, functions by their name, inserted branches by the string their own test '
+      'compares — the working tree reduces to the new leg\'s blob EXACTLY, and to NEITHER of the '
+      'older two. ⛔ *So the five positive sums are still tied to the bytes in the tree, through a '
+      'stated difference, and a mechanism the table does not name would redden this*',
       _live != _new and _lands.get(_new) is True
       and not any(v for b, v in _lands.items() if b != _new),
-      'the working tree is %s, the new leg names %s, and the reversion lands on %s'
-      % (_live[:12], _new[:12],
+      'the table carries %d revision(s) (%s); the working tree is %s, the new leg names %s, and '
+      'the reversion lands on %s'
+      % (len(REVERSIONS), ', '.join(r for r, _ in REVERSIONS), _live[:12], _new[:12],
          ', '.join(b[:12] for b, v in sorted(_lands.items()) if v) or 'nothing'))
 
-check('Ⓡ①ᵃ and the DIFFERENCE is the radiation default and nothing else, counted as statement lines '
-      'between the two sources with comment and blank lines dropped — so the enumeration above is '
-      'checked against a count it did not set',
-      len([l for l in difflib.unified_diff(
-          [l for l in _have[_new].splitlines() if l.strip() and not l.strip().startswith('#')],
-          [l for l in SRC_OF[_live].splitlines() if l.strip() and not l.strip().startswith('#')],
-          n=0, lineterm='') if l[:1] in '+-' and l[:3] not in ('+++', '---')]) == 7,
-      '7 statement line(s), all of them in the DNEFF block')
+#: ⛭⛭ r7986+60: the count is REPORTED and the ACCOUNTING is asserted, ON STATEMENTS.  ⛔ *This arm
+#:   used to pin the difference at seven statement lines, "all of them in the DNEFF block" — and
+#:   `r7984` reddened it by adding a second block, a red that said nothing about whether the
+#:   enumeration was complete.  A first repair counted differing TEXT lines and left five
+#:   unaccounted: a tuple's continuation, a docstring, two lines of a return, and the second line of
+#:   a conditional — none of which carries a name, all of which belong to statements the table does
+#:   name.  ⇒ So the accounting is done where the objects are, on the module's own top-level
+#:   STATEMENTS: a statement that differs must mention something a row of `REVERSIONS` names, and
+#:   every row must account for at least one.  A line wrap cannot redden this; a mechanism the table
+#:   misses must, and so must a row that has gone dead.*
+def _top_dumps(src):
+    """ast.dump of every top-level statement, with the identifiers each one mentions"""
+    out = []
+    for st in ast.parse(src).body:
+        ids = {n.id for n in ast.walk(st) if isinstance(n, ast.Name)}
+        ids |= {n.name for n in ast.walk(st)
+                if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))}
+        ids |= {n.attr for n in ast.walk(st) if isinstance(n, ast.Attribute)}
+        out.append((ast.dump(st), ids))
+    return out
+
+
+_a, _b = _top_dumps(_have[_new]), _top_dumps(SRC_OF[_live])
+_da, _db = {d for d, _ in _a}, {d for d, _ in _b}
+_diff = [(d, i) for d, i in _a if d not in _db] + [(d, i) for d, i in _b if d not in _da]
+_tokens = {r: set(g['names']) | set(g['defaulted']) | set(g['funcs'])
+           | {t[0] for t in g['tests']} | {b[0] for b in g['branches']}
+           for r, g in REVERSIONS}
+_by_row = {r: [d for d, i in _diff if i & ts] for r, ts in _tokens.items()}
+_unaccounted = [d for d, i in _diff
+                if not any(i & ts for ts in _tokens.values())]
+check('Ⓡ①ᵃ and the TABLE ACCOUNTS FOR THE WHOLE DIFFERENCE, read on the two sources\' own '
+      'TOP-LEVEL STATEMENTS rather than on their text: every statement that differs mentions '
+      'something a row of `REVERSIONS` names, and every row accounts for at least one — so a '
+      'mechanism the table misses and a row that has gone dead both redden this, while a line wrap '
+      'cannot',
+      bool(_diff) and not _unaccounted and all(_by_row.values()),
+      '%d differing top-level statement(s): %s; %d unaccounted'
+      % (len(_diff), ', '.join('%s %d' % (r, len(v)) for r, v in _by_row.items()),
+         len(_unaccounted)))
 
 check('Ⓡ② and that live instrument carries all four repairs, counted in its own bytes',
       _live in _counts and all(_counts[_live][r] > 0 for r in REPAIRS),
