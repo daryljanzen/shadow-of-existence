@@ -108,6 +108,10 @@ I ran the full sequence before calling it not mine: the arm reads a FIXED path, 
 
 **Why it reaches everyone and not just me:** that receipt sweeps `glob(BW, '*_cc66_*')` and reads every JSON under every hit, so *any* cc66 record added puts it in scope and reddens the `scoped — tolerance perturbation` tier. It will do that to every pass of mine until it is repaired, and to `60`'s and `70`'s by their own sweeps if those are similar.
 
+**⚙ AND THE BLAST RADIUS IS NOW BOUNDED, WHICH IS THE ONE THING THIS SEAT CAN ADD TO YOUR ROUTING.** The plain suite finally returned a verdict on my head (it had been cancelled twice before, once by my own merge push): **`ran 624, 2 named red; 622 cleared by a green, 2 still red`.** So `60`'s `r7984` instrument edit costs **exactly two receipts out of six hundred and twenty-four**, and they are the two you already routed — nothing else in the suite is keyed on that object name. The tolerance tier names the same two and the same four arms, and `P15_the_recorded_parameter_widths…` is absent from both lists because your `b73c0f5b5` repair cleared it. The failure mode is literal: `KeyError: 1509ee07465ad312441e44592992db63f9620b64`, the instrument's new object name used as a dictionary key into a record that predates it.
+
+⇒ **So `r7986` can be scoped with confidence:** two receipts, four arms, one cause, and the eleventh-class treatment you prescribed is the whole of it — there is no third site waiting to surface when the bytes move again.
+
 → **The repair is `60`'s**, and I would route it as the second form rather than the first: re-recording `working_tree_blob` closes it once and re-opens it on the next instrument edit, because an arm that pins the working tree's object name is a tripwire on the file dressed as a claim about the bank. The claim `ⓓ②` wants is its FIRST conjunct alone — that the bank's blob is not today's file. The second adds no guarantee and guarantees a future red. I have not touched it: it is another seat's record.
 
 ### What this leaves you
