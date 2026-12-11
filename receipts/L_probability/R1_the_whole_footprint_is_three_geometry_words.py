@@ -71,6 +71,12 @@ def body(path):
     t = re.split(r'\\begin\{thebibliography\}', t)[0]
     t = re.sub(r'\\(?:ldg|rcpt|label|ref|cite[a-z]*)\{[^}]*\}', ' ', t)
     t = re.sub(r'\\textsf\{[^}]*\}', ' ', t)
+    # A surname is not the field's vocabulary: P16 cites M. A. Markov (the limiting density, and
+    #   Frolov--Markov--Mukhanov's passage through a black hole), and `Markov` as a person's name is
+    #   stripped here as the ledger markers are above.  `Markov` as an adjective (chain, process,
+    #   property) is still counted.
+    t = re.sub(r'Frolov,\s+Markov\s+and\s+Mukhanov', ' ', t)
+    t = re.sub(r'\bMarkov(?=\s+proposed\b)', ' ', t)
     return re.sub(r'\s+', ' ', t)
 
 BODIES = {}
