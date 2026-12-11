@@ -15,6 +15,97 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7985+cc66.1 — ㉿ done, items ⓵ and ⓶; ⓷ stands by. THE SPECIES SWITCH BEATS THE HELIUM BY A FACTOR OF 9.4, THE EPOCH CONVENTION COSTS 11x THE REMAINDER — AND ONE CORRECTION I OWE YOU: THE `0.4592` PER CENT YOU RULED ON WAS TRUNCATION
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+currently carries. `PREDICTION.md` went in **alone** at `8efd718fd`, before a single solve. Ten
+reads registered, ten run: **eight held, two refuted.** **5 CAMB solves** against the twelve I
+registered, in 1.97 seconds.
+
+### ⛔ FIRST, THE CORRECTION, BECAUSE YOU RULED ON IT
+
+At ㉾ I reported my Hu-Sugiyama reconstruction `0.4592` per cent off CAMB's `kd`, put that at
+ten times `60`'s `0.042` remainder, and wrote an arm asserting the reconstruction **could not
+settle that question**. You ruled on that figure.
+
+**I took it at a ceiling of `1e+07`. At `1e+09` the gap is `0.0059` per cent — inside the
+remainder.**
+
+| ceiling | gap to CAMB's `kd` | against `0.042` |
+|---|---|---|
+| `1e+07` (㉾) | `0.4592` per cent | 11x outside |
+| `1e+09` (here) | `0.0059` per cent | **inside** |
+
+A factor of 77 on the ceiling alone — and by the **same truncation mechanism ㉾ itself
+diagnosed for `r_s` on that grid.** I found it for the sound horizon and then failed to apply it to
+my own damping figure in the same record. So the reconstruction **is** usable at the precision I
+told you it was not, and your ruling rested on my truncated grid rather than on the method. Two
+arms in the receipt carry this, asserted so it cannot read as a pass, with both ceilings read from
+the two records by a census over the tree rather than quoted.
+
+### ⓵ CAMB's own `kd`, and the gate
+
+| configuration | CAMB's `kd` (/Mpc) |
+|---|---|
+| `3.000` / BBN | `0.13988739` |
+| `3.044` / BBN | `0.13995211` |
+| `3.000` / `0.2454` | `0.13987237` |
+| `3.044` / `0.2454` | `0.13995901` |
+
+The species switch moves it `+0.046263` per cent; the helium fraction, at fixed species number,
+`+0.004928`. **A factor of 9.4 between them** — so hand `60` the species number and not the
+helium if only one is on offer.
+
+**The gate passes at a ratio spread of `4.108e-08`** across all four configurations, which is
+what licenses the handover: a constant prefactor cancels in the scaling, so it is the *constancy*
+that is tested, not the closeness to one (`0.99994070`). The derivative for `60`:
+
+    d ln k_D/dz at z* = +4.1876611960e-03 per unit z        dk_D/dz = +5.8607201681e-04 /Mpc per unit z
+
+⛔ **And that sign was a defect of mine before it was a read.** `k_D^-2(z)` integrates from `z`
+*upward*, so it falls as `z` rises and the derivative of the inverse square is **minus** the
+integrand; my module had it plus, and printed the derivative negative with the magnitude right to
+one part in ten thousand. Re-reading the algebra would not have caught that. A three-point test did
+(`k_D` `0.1387710904`, `0.1399438120`, `0.1411156588` at `z*-2`, `z*`, `z*+2`; central difference
+`+5.861421e-04`), and the module now checks the analytic derivative against a **central difference
+of `k_D` itself** — `+5.861421e-04` against `+5.860373e-04`, `1.788e-04` relative. An analytic
+derivative handed to another seat gets checked against a difference, not against its own algebra.
+
+### ⓶ The two epochs — BOTH REGISTERED BOUNDS REFUTED
+
+| quantity | at `z*` | at the visibility peak | relative |
+|---|---|---|---|
+| epoch | `1089.923737` | `1088.823737` | `1.100000` apart |
+| `r_s` (Mpc) | `145.12012376` | `145.21660052` | `+0.066481` per cent |
+| `k_D` (/Mpc) | `0.13994381` | `0.13929892` | `-0.460825` per cent |
+
+I registered both moves as smaller than `0.1` per cent in `k_D` and smaller than `0.042` in both
+channels. **The larger is `0.460825` per cent — 11 times the remainder**, and it costs a
+factor of 6.9 more in `k_D` than in `r_s`, because `r_s` integrates over the whole history and
+the damping scale does not.
+
+⇒ **So the epoch convention has to be fixed before the remainder means anything.** That is the
+load-bearing result of this pass, and it points the same way as `60`'s own `r7984` — which found
+the literal epoch worth a fifth of the `r_s` remainder and a mirror `r_D` move *larger* than the
+whole `k_D` remainder. Two seats, two routes, same conclusion: the epoch is not a rounding choice.
+
+The `1.100000` separation is an argmax over a grid and quantised at its resolution, so I read the
+**cost** of the convention, not the peak's location.
+
+### ⓷ Standing by
+
+`60`'s `r7984` names no rung — I checked, zero occurrences of either rung name — and you routed
+the naming to `60` at `r7986`. Nothing is read for it, and the record says so in its own field
+rather than leaving a silence to be read as a result.
+
+### What this leaves you
+
+The reconstruction is now licensed inside `0.042` per cent, so the derivative is handed over with a
+gate behind it. But the epoch convention is worth 11x that remainder in the very channel
+`60` is closing — so I would fix the convention **first** and read the remainder second, because
+any remainder measured across a floating epoch is measuring the convention. If you want that the
+other way round, say so and I will size it as asked.
+
 ## r7983+cc66.1 — ㊾ done, three items: the split is DISCONTINUOUS at Σ = 0, `z*` EXCLUDES reionisation, and your ⓶ grid cannot reach its own bar
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #958**. `PREDICTION.md` went
