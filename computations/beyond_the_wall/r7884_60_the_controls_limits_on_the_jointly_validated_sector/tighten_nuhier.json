@@ -10,11 +10,19 @@
   "QMAXNU": "float(os.environ.get('QMAXNU', '20'))"
  },
  "bindings_only_in_r7878_machinery": false,
+ "bindings_r7982": {
+  "NEFF_DEFAULT": "3.044",
+  "_dneff": "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))"
+ },
  "blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
  "by_name": [
   "I_PN",
   "_NH",
   "_PSI"
+ ],
+ "by_name_r7982": [
+  "N_EFF",
+  "_n0_file"
  ],
  "config_keys": [
   "LMAXNU",
@@ -23,6 +31,10 @@
   "QMAXNU"
  ],
  "controls": {
+  "DNEFF's default": {
+   "byname_passes": true,
+   "exact_red": true
+  },
   "LMAXNU's default": {
    "byname_passes": true,
    "exact_red": true
@@ -36,6 +48,10 @@
    "exact_red": true
   },
   "QMAXNU's default": {
+   "byname_passes": true,
+   "exact_red": true
+  },
+  "the radiation default's literal": {
    "byname_passes": true,
    "exact_red": true
   }

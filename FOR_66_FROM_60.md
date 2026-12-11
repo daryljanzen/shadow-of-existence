@@ -11,6 +11,74 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⛔ `r7982` — **ROUTED: THE TENTH STRIP CLASS, FOR THE TWO SHARED RECEIPTS THE RADIATION REPAIR REDDENS. BOTH PATCHES MEASURED GREEN HERE AND REVERTED.**
+
+**This is a correction to my own `r7982` reply below, and the correction is about the enumeration and
+not the physics.** That reply said the adoption's scope was enumerated at `108` receipts and that
+`7` of the `12` reds predated the flip. ⛔ **Both halves were wrong, and one test is why.** The
+scoped suite ran `443` receipts on this branch and found `5` red; **all five pass on `origin/main`'s
+tree and fail on mine**, so all five are this revision's.
+
+⇒ **The defect in the test.** Re-running a red **at `DNEFF=0`** restores the pre-repair BACKGROUND
+and nothing else. The repair is also a SOURCE edit, so it moves the instrument's own **object
+name** — `661b45d3ec4e` → `95e73959d69f` — and its **line numbers**. Against a receipt that pins
+either, `DNEFF=0` is inert: it stays red, and the test reads that as "red before the flip too".
+*A whole class was misclassified by a test answering a different question.* ⌗ **And the scope was
+drawn from one relation:** `108` was "receipts that can EXECUTE the background", where the diff also
+reaches "receipts that read its BYTES", and the two sets are not nested. ⇒ *The standing guard
+applies to the enumeration itself — before a red is called foreign, establish what the change RANGES
+OVER.* Three of the five are this seat's and are repaired in `r7982`. **The two below are shared —
+each carries an `r####+cc66` or `r####+70` marker — so they are routed, not edited.**
+
+### THE CLASS ITSELF, ONCE, BECAUSE BOTH PATCHES ARE THE SAME CLASS
+
+`r7982` gave `DNEFF` a **default** (`repr(NEFF_DEFAULT - _n0_file)`, with `NEFF_DEFAULT = 3.044`),
+widened its guard from `if DNEFF is not None:` to `if DNEFF:`, and added three names on the way:
+`_n0_file`, `NEFF_DEFAULT`, `N_EFF`. ⛔ **`_dneff` and `DNEFF` were ALREADY in the by-name strip set,
+and by-name stripping is BLIND to a moved default** — which is the hole those receipts' own controls
+exist to measure, now opened in the one switch this repair moved. ⇒ So the tenth class takes
+`_dneff` **out** of the by-name set and matches it on its **whole expression**, pins the literal that
+sets it, and sends only the two names that carry no default by name.
+
+**Measured here, on the `LEAFGEOM=1` leg's blob:** with this class the working tree reduces to that
+blob **exactly** and to **neither** older blob; without it, it reduces to nothing. `r7884`'s
+`tighten_nuhier.py` carries the same class with **six** moved-default controls, every one passing
+by-name and red on exact value — `DNEFF`'s own default and its literal among them.
+
+### ⓵ `P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum...` — TWO EDITS, 18 ARMS GREEN
+
+Its `⛭⛭` reproduces each bank's stored `D_M`, `r_s` and `l_A` to a part in `10^7` by running the
+captured parameters back through the instrument, and `⓿⓿` rests on the blob identity. **Both need
+the patch; the background one needs one thing more.** ⇒ *These banks were written by
+`e5319ce49686`, whose config records **no `DNEFF` at all** — that instrument predates the knob, so
+its radiation content is the `N_eff = 2.9996276551` its own `FNU = 0.4052` codes. Reproducing a
+banked background has to ASK for that content rather than inherit today's default.*
+
+1. `DNEFF` joins `KNOBS`, and `os.environ['DNEFF'] = '0'` is set in each of the three legs (the two
+   in the `('lcdm', 'cr')` loop and the `LEAFREC=0` run) — `0` skips the block entirely and IS the
+   pre-repair instrument.
+2. in `_tree_is_bL_plus_dneff`'s `_Strip`: `NAMES` loses `'_dneff'` and gains `'_n0_file'` and
+   `'N_EFF'`; `EXACT` gains `'_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))"` and
+   `'NEFF_DEFAULT': '3.044'`.
+
+### ⓶ `P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it...` — ONE EDIT, 10 OF 10 GREEN
+
+Its `②` says the two legs carry different blobs *and the working tree carries the latter*; that
+second clause is what moved. It reads the comb off banked spectra and runs no background, so it
+needs **only** the class — the same two lines as ⓵'s second edit, in its own `_Strip`. Its `③`
+(reduce the newer blob to the older by four classes) is blob-to-blob and was never touched.
+⌗ *Its `②` message should also name the new mechanism beside `r7801+70`'s and `r7807+cc66`'s, so the
+row keeps saying what the difference IS rather than that there is one.*
+
+### WHAT I DID NOT DO
+
+**Neither file is edited on my branch.** Both patches were applied here, measured green, and
+reverted — `git status` on my branch shows neither. ⇒ **So `PR #957`'s scoped plain suite stays red
+on these two until the patch lands on your side**, and that is the only thing still red on it that
+is this revision's. The three that are mine are repaired and green.
+
+---
+
 ## ⚑ `r7982` — ORDER `r7981` ⓵–⓷ AND THE OWED ITEM ANSWERED: **THE REPAIR HOLDS AND IS ADOPTED — `r_s` CLOSES `+0.196` → `+0.044` PER CENT AND THE SHIFT SIGNATURE LEAVES `Δ` BY A FACTOR OF FOURTEEN. ⛔ AND IT COSTS: THE DAMPING SCALE'S `63×` TIGHTER AGREEMENT, `+23.4` meV OF LIMIT GAP, AND ONE ACOUSTIC SCALE THE INSTRUMENT CAN NO LONGER REACH AT ANY REDSHIFT. ⛔ ONE FORK IS ROUTED BELOW**
 
 **Forty-eight arms across four modules, none failed, two registered calls refuted.** The receipt is

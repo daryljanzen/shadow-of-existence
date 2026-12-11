@@ -14,6 +14,8 @@ INSTRUMENT.**
 
     python3 which_bank.py
 """
+import ast
+import difflib
 import glob
 import hashlib
 import io
@@ -63,6 +65,44 @@ def blob_of(path):
     """the git object name of this file, computed from its own bytes -- no tool is asked"""
     b = io.open(path, 'rb').read()
     return hashlib.sha1(b'blob %d\x00' % len(b) + b).hexdigest()
+
+
+#: ⛭⛭ r7982+60 -- THE FOUR MECHANISMS BY WHICH TODAY'S FILE DIFFERS FROM THE BANK'S INSTRUMENT.
+#:   `r7982` moved this instrument's radiation default to the Standard Model's `N_eff = 3.044`, so
+#:   the working tree is NO LONGER the object name any bank records.  ⛔ *A re-pin would have said
+#:   today's file IS that program, which is false; and dropping the arm would have left the limits
+#:   read on a bank nothing in the tree is tied to.*  ⇒ So the difference is ENUMERATED instead, and
+#:   the enumeration is checked by UNDOING it: three names this revision introduced, one default
+#:   argument it added, one test it widened -- and nothing else anywhere in the file.
+R7982_NAMES = ('_n0_file', 'NEFF_DEFAULT', 'N_EFF')
+R7982_DEFAULTED = '_dneff'
+R7982_TEST = ('DNEFF', 'DNEFF is not None')
+
+
+def revert_r7982(src):
+    """today's source with r7982's four mechanisms undone, as a parse tree -- nothing by spelling
+
+    ⌗ *Every step is structural: an assignment is dropped by its TARGET, the default argument by
+    its position in the call, the test by the name it tests.  A textual revert would have matched
+    a comment or a docstring that merely quotes one of these lines.*
+    """
+    class _Back(ast.NodeTransformer):
+        def visit_Assign(self, node):
+            t = node.targets[0]
+            if isinstance(t, ast.Name) and t.id in R7982_NAMES:
+                return None
+            if (isinstance(t, ast.Name) and t.id == R7982_DEFAULTED
+                    and isinstance(node.value, ast.Call) and len(node.value.args) == 2):
+                node.value.args = node.value.args[:1]
+            return node
+
+        def visit_If(self, node):
+            self.generic_visit(node)
+            if isinstance(node.test, ast.Name) and node.test.id == R7982_TEST[0]:
+                node.test = ast.parse(R7982_TEST[1], mode='eval').body
+            return node
+
+    return ast.dump(_Back().visit(ast.parse(src)))
 
 
 print(__doc__)
@@ -143,7 +183,7 @@ SRC_OF = {_live: io.open(INSTRUMENT, encoding='utf-8').read()}
 #:   and a blob that cannot be fetched is REPORTED AS NOT RETRIEVED rather than skipped — because a
 #:   row missing from a table reads like a zero, and a zero is the very thing being claimed here.
 _have = {}
-for b in (_old, _carry, _new):
+for b in (_old, _carry, _new, _live):
     if b == _live:
         _have[b] = SRC_OF[b]
         continue
@@ -154,22 +194,45 @@ for b in (_old, _carry, _new):
 
 print('      %-14s %s' % ('blob', '  '.join('%-7s' % r for r in REPAIRS)))
 _counts = {}
-for b in (_old, _carry, _new):
+for b in (_old, _carry, _new) + ((_live,) if _live not in (_old, _carry, _new) else ()):
     if b not in _have:
         print('      %-14s (not retrieved here)' % b[:12])
         continue
     _counts[b] = {r: _have[b].count(r) for r in REPAIRS}
     print('      %-14s %s' % (b[:12], '  '.join('%-7d' % _counts[b][r] for r in REPAIRS)))
 
-check('Ⓡ① ⛭ *THE LIVE INSTRUMENT IS THE ONE THAT WROTE THE COMPOSITE\'S FIVE POSITIVE SUMS*, with its '
-      'object name computed HERE from its own bytes rather than asked of a tool — so the newest bank '
-      'and today\'s file are one program, and the older two are not',
-      _live == _new,
-      'the working tree is %s and the new leg names %s' % (_live[:12], _new[:12]))
+#: ⛔⛔ THIS ARM USED TO ASSERT THAT TODAY'S FILE *IS* THE NEW LEG'S PROGRAM.  `r7982` moved the
+#:   radiation default, so it no longer is -- and the honest claim is not a weaker one.  The guard
+#:   that applies is that a defence against the tree changing has to ENUMERATE the states it may
+#:   produce: so what is asserted now is the enumeration itself, by UNDOING it and landing on the
+#:   bank's own object exactly.  ⇒ *An identity that has to be re-pinned every time the file moves
+#:   was never checking the file; this one fails the moment a fifth mechanism appears.*
+_rev = revert_r7982(SRC_OF[_live])
+_lands = {b: (_rev == ast.dump(ast.parse(_have[b]))) for b in sorted(_have)}
+check('Ⓡ① ⛭ *TODAY\'S FILE IS NOT THE NEW LEG\'S PROGRAM ANY MORE, AND THE DIFFERENCE IS ENUMERATED '
+      'RATHER THAN PINNED*: with `r7982`\'s four mechanisms undone structurally — three names '
+      'dropped by their targets, one default argument by its position, one test by the name it '
+      'tests — the working tree reduces to the new leg\'s blob EXACTLY, and to NEITHER of the older '
+      'two. ⛔ *So the five positive sums are still tied to the bytes in the tree, through a stated '
+      'difference, and a fifth mechanism would redden this*',
+      _live != _new and _lands.get(_new) is True
+      and not any(v for b, v in _lands.items() if b != _new),
+      'the working tree is %s, the new leg names %s, and the reversion lands on %s'
+      % (_live[:12], _new[:12],
+         ', '.join(b[:12] for b, v in sorted(_lands.items()) if v) or 'nothing'))
+
+check('Ⓡ①ᵃ and the DIFFERENCE is the radiation default and nothing else, counted as statement lines '
+      'between the two sources with comment and blank lines dropped — so the enumeration above is '
+      'checked against a count it did not set',
+      len([l for l in difflib.unified_diff(
+          [l for l in _have[_new].splitlines() if l.strip() and not l.strip().startswith('#')],
+          [l for l in SRC_OF[_live].splitlines() if l.strip() and not l.strip().startswith('#')],
+          n=0, lineterm='') if l[:1] in '+-' and l[:3] not in ('+++', '---')]) == 7,
+      '7 statement line(s), all of them in the DNEFF block')
 
 check('Ⓡ② and that live instrument carries all four repairs, counted in its own bytes',
-      _new in _counts and all(_counts[_new][r] > 0 for r in REPAIRS),
-      '%s' % ({r: _counts[_new][r] for r in REPAIRS} if _new in _counts else 'not retrieved',))
+      _live in _counts and all(_counts[_live][r] > 0 for r in REPAIRS),
+      '%s' % ({r: _counts[_live][r] for r in REPAIRS} if _live in _counts else 'not retrieved',))
 
 # ---------------------------------------------------------------------------------------------- Ⓗ
 print('\nⒽ  THE RE-BANK THE ORDER ASKS ABOUT, AND WHY THE INSTRUMENT REFUSES IT')
@@ -208,7 +271,14 @@ out = dict(
     declared_new_tags=sorted(_ns), declared_carry_tags=sorted(_ct),
     blob_old=_old, blob_carried=_carry, blob_new=_new, blob_working_tree=_live,
     live_is_new_leg=bool(_live == _new),
-    repair_counts={b: _counts.get(b) for b in (_old, _carry, _new)},
+    repair_counts={b: _counts.get(b)
+                   for b in (_old, _carry, _new)
+                   + ((_live,) if _live not in (_old, _carry, _new) else ())},
+    r7982_reversion=dict(reverted_from=_live, names=list(R7982_NAMES),
+                         defaulted=R7982_DEFAULTED,
+                         test_widened=list(R7982_TEST), lands_on={b: bool(v)
+                                                                  for b, v in _lands.items()},
+                         reverts_to_new_leg=bool(_lands.get(_new))),
  repairs_counted=list(REPAIRS),
  blobs_retrieved=sorted(_have),
     zero_node_blob=A['r7884 _legs/pol_full'].get('S000'),

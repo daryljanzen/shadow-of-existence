@@ -157,11 +157,26 @@ check('Ⓐ④ and the derivation is COMPLETE and FORCED, which is what stops a s
 
 _live = hashlib.sha1(b'blob %d\x00' % os.path.getsize(INSTRUMENT)
                      + io.open(INSTRUMENT, 'rb').read()).hexdigest()
+#: ⛔⛔ THIS ARM USED TO ASSERT THAT TODAY'S FILE *IS* THE NEWEST LEG'S PROGRAM.  `r7982+60` moved
+#:   this instrument's radiation default to the Standard Model's `N_eff = 3.044`, so it no longer
+#:   is.  ⛭ *The standing guard says a defence against the tree changing has to ENUMERATE the
+#:   states it may produce rather than pin one, so the claim is now the enumeration: three names
+#:   dropped by their targets, one default argument by its position and one test by the name it
+#:   tests return the tree to the bank's own object EXACTLY — and to neither of the older two.*
+#:   ⇒ A re-pin would have said today's file is that program, which is false; dropping the arm
+#:   would have left the limits read on a bank nothing in the tree is tied to.
+_R = W['r7982_reversion']
 check('Ⓐ③ the working tree\'s own object name is computed HERE from its own bytes, so nothing is '
-      'taken on trust from a tool — and it IS the newest leg\'s blob, which is what makes today\'s '
-      'file and that bank one program',
-      _live == B['new'][0] and _live == W['blob_working_tree'] and _live == W['blob_new'],
-      'the file\'s own object name is %s' % (_live[:12],))
+      'taken on trust from a tool — it is NOT the newest leg\'s blob, and the record\'s reversion '
+      'measurement was made on EXACTLY these bytes and lands on that leg and on nothing else. ⇒ '
+      '*So today\'s file and that bank are one program THROUGH A STATED DIFFERENCE, and a fifth '
+      'mechanism in it would redden this rather than pass unnoticed*',
+      _live != B['new'][0] and _live == W['blob_working_tree']
+      and _R['reverted_from'] == _live and _R['reverts_to_new_leg'] is True
+      and [b for b, v in _R['lands_on'].items() if v] == [B['new'][0]],
+      'the file\'s own object name is %s, the leg\'s is %s, and the reversion lands on %s alone'
+      % (_live[:12], B['new'][0][:12],
+         ', '.join(b[:12] for b, v in sorted(_R['lands_on'].items()) if v) or 'nothing'))
 
 # ---------------------------------------------------------------------------------------------- Ⓑ
 print('\nⒷ  WHICH ARM CAME FROM WHICH, AND THE ASSEMBLY IT REPRODUCES')
@@ -228,10 +243,18 @@ check('Ⓡ② ⛔ AND THE TWO OLDER INSTRUMENTS ARE THE RECORD\'S OWN MEASUREMEN
       'the oldest %s; the zero node\'s %s'
       % ({k: _old_c[k] for k in REPAIRS}, {k: _carry_c[k] for k in REPAIRS}))
 
+#: ⌗ *Stated over the set the record COUNTED rather than over a named triple: `r7982` added a
+#:   fourth row -- the working tree's own object, now that it is no longer the newest leg's -- and a
+#:   claim pinned to three names would have reddened on a table that grew, which is not what this
+#:   arm is for.  The three the composite is ABOUT are still named, as a floor.*
 check('Ⓡ③ and every blob the record counted is one it says it RETRIEVED, so no row of that table is '
-      'an absence reading as a zero',
-      sorted(W['blobs_retrieved']) == sorted([W['blob_old'], W['blob_carried'], W['blob_new']]),
-      '%d blob(s) retrieved and counted' % (len(W['blobs_retrieved']),))
+      'an absence reading as a zero — over however many rows the table carries, with the three the '
+      'composite is about required among them',
+      sorted(W['blobs_retrieved']) == sorted(W['repair_counts'])
+      and all(v is not None for v in W['repair_counts'].values())
+      and {W['blob_old'], W['blob_carried'], W['blob_new']} <= set(W['repair_counts']),
+      '%d blob(s) retrieved and counted, all three of the composite\'s among them'
+      % (len(W['blobs_retrieved']),))
 
 # ---------------------------------------------------------------------------------------------- Ⓗ
 print('\nⒽ  THE REFUSAL THAT MAKES THE ORDER\'S RE-BANK UNRUNNABLE')

@@ -67,6 +67,18 @@ NOT RETRIEVED rather than skipped — because a row missing from a table reads l
 is the very thing being claimed.* The live file's own object name is computed from its own bytes, and
 it **is** the newest leg's blob.
 
+⛔⛭ **SUPERSEDED, `r7982+60`: IT IS NOT, AND THE RECORD NOW SAYS SO.** `r7982` moved this
+instrument's radiation default to the Standard Model's `N_eff = 3.044`, so the working tree is
+`95e73959d69f` where the newest leg names `661b45d3ec4e`, and `which_bank.json`'s `live_is_new_leg`
+reads `false`. ⇒ **The arm was not re-pinned to the new name, because that would have said today's
+file IS the program that wrote the bank.** *What it asserts instead is the DIFFERENCE, enumerated
+and undone: three names `r7982` introduced dropped by their targets, one default argument by its
+position and one test by the name it tests return the tree to that leg's blob EXACTLY — and to
+neither of the older two. Measured, with a seven-statement-line count beside it that the
+enumeration did not set, so a fifth mechanism reddens the row rather than passing unnoticed.*
+The repair-count table above gains a fourth row for the working tree's own object; the three the
+composite is about are unchanged, being measurements of immutable blobs.
+
 ## ⛔ AND THE RE-BANK THE ORDER PROPOSES CANNOT BE RUN
 
 The order asks whether the zero node must be re-banked with the hierarchy on, *"the hierarchy is

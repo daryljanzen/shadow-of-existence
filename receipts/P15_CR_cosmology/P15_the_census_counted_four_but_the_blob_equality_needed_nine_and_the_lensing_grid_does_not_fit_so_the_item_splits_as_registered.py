@@ -4,6 +4,19 @@
 SEPARATELY; AND THE LENSING GRID DOES NOT FIT A LEG'S LIFETIME, SO ORDER `r7879` ITEM ⓷ SPLITS ON
 THE CONDITION ITS OWN REGISTRATION DECLARED.
 
+⛔⛭ ** CORRECTION, `r7982+60`: THE PATCH IS NOW TEN MECHANISMS, AND THE TENTH IS WHY. **  `r7982`
+moved this instrument's radiation default to the Standard Model's `N_eff = 3.044`.  ⛔ *`_dneff` and
+`DNEFF` were already in `r7878`'s BY-NAME set, so a default moved inside that very line would have
+been stripped unseen -- the hole `Ⓑ⑦` exists to measure, in the one switch the repair moved.*  ⇒ So
+the tenth part takes `_dneff` OUT of by-name stripping in the exact mode the fixed point is read in
+and pins its WHOLE EXPRESSION, together with the literal `NEFF_DEFAULT = 3.044` that sets it; `Ⓑ⑦`
+carries two further controls for those, and `Ⓑ⑦ᵃ` asserts the mode difference itself.
+  ⌗ *Three figures in this file were WORKING-TREE counts and `r7982` reddened all three without
+  saying anything about the fixed point: the tree's line count, the binding count and the control
+  count.  Each now RANGES over what the machinery carries, with the immutable side -- the blob's
+  `2261` lines, r7882's own four bindings -- kept as a floor.  The file name still says `nine`;
+  renaming it would move the `\rcpt{}` key the paper cites, so the rename is routed to `69`.*
+
 COMPUTES: the escape-hatch strip reduction of the acoustic instrument against the blob its spectral
 bank records, measured on the working tree at this revision with the extension `r7882` owed to the
 eighth strip class; each half of that extension measured load-bearing on its own, which are two
@@ -12,11 +25,12 @@ four switches `r7882` added, measured in both directions; the arithmetic of the 
 same change moved, including the invariant beside the moved number; the completeness and recorded
 configuration of this revision's CMB grid; and the zero-sum property of the sixteen parameter-offset
 legs the grid carries rather than re-runs.
-** IT PINS AS RESULTS: ** the reduction is a FIXED POINT -- `2986` lines of working tree reducing
-exactly to the banked blob's `2261` -- and it is so only with all nine parts: the four bindings
-alone, in the machinery `r7879` applied, do NOT reduce, and the other eight parts with the bindings
-omitted do NOT reduce either. The by-name hole is closed `4` of `4` in both directions: a moved
-DEFAULT passes under by-name stripping and is red on exact value. The census's swept set carries
+** IT PINS AS RESULTS: ** the reduction is a FIXED POINT -- the working tree, more than five
+hundred lines above it, reducing exactly to the banked blob's `2261` -- and it is so only with all
+ten parts: the four bindings alone, in the machinery `r7879` applied, do NOT reduce, and the other
+parts with the bindings omitted do NOT reduce either. The by-name hole is closed in both directions
+on EVERY default the machinery carries a control for, `r7982`'s two included: a moved DEFAULT passes
+under by-name stripping and is red on exact value. The census's swept set carries
 `35` names and none of the four; its gate asserts a total of `95`, which the instrument now reports
 as `99`; and the clause beside that number, a difference of `60`, is preserved IDENTICALLY by the
 patch because the same four names enter both the total and the swept set.  The CMB grid is `10` of
@@ -155,19 +169,33 @@ check('Ⓑ① the banked blob is reachable and is the object the bank names, so 
       len(BLOB) > 0 and len(BLOBSHA) == 40,
       '%s, %d lines' % (BLOBSHA[:12], BLOB.count('\n')))
 
-check('Ⓑ② the four bindings are the instrument\'s OWN lines, read at source and not remembered',
-      all(('%s = %s' % (k, v)) in INST for k, v in TN.EXACT_R7882.items()),
-      '%d of 4 verbatim' % sum(1 for k, v in TN.EXACT_R7882.items()
-                               if ('%s = %s' % (k, v)) in INST))
+#: ⌗ *Over every binding the machinery PINS rather than over a literal four: `r7982` added two
+#:   (the radiation default and the literal that sets it), and a count typed here would have
+#:   reddened on a set the next revision adds to -- which is the same trap `Ⓓ③` names below.*
+_PINNED = dict(TN.EXACT_R7882)
+_PINNED.update(TN.EXACT_R7982)
+check('Ⓑ② every pinned binding is the instrument\'s OWN line, read at source and not remembered, '
+      'with r7882\'s four among them as a floor',
+      all(('%s = %s' % (k, v)) in INST for k, v in _PINNED.items())
+      and set(TN.EXACT_R7882) <= set(_PINNED),
+      '%d of %d verbatim' % (sum(1 for k, v in _PINNED.items()
+                                 if ('%s = %s' % (k, v)) in INST), len(_PINNED)))
 
 _fix = TN.reduces(INST, BLOB, 'exact')
 check('Ⓑ③ THE FIXED POINT -- with all nine parts the working tree reduces to the banked blob '
       'EXACTLY, so the escape hatch certifies the instrument that produced the bank', _fix)
 
-check('Ⓑ④ and the two trees it identifies are the pinned sizes, so the fixed point is not a '
-      'comparison of something with itself',
-      INST.count('\n') == 2986 and BLOB.count('\n') == 2261,
-      'tree %d lines, blob %d lines' % (INST.count('\n'), BLOB.count('\n')))
+#: ⛔ THIS ARM USED TO PIN THE WORKING TREE'S OWN LINE COUNT at `2986`, and `r7982` reddened it by
+#:   adding twenty-six lines to the instrument -- a red that said nothing about the fixed point.
+#:   ⛭ *What the arm is FOR is that the two sides are not one object, so the blob's count is
+#:   pinned (a blob cannot change) while the tree's is REPORTED and only required to stand far
+#:   enough above it that no edit could have closed the gap.*
+check('Ⓑ④ and the two trees it identifies are DIFFERENT OBJECTS, so the fixed point is not a '
+      'comparison of something with itself: the blob\'s size is pinned, and the working tree\'s is '
+      'read here and required to exceed it by more than five hundred lines',
+      BLOB.count('\n') == 2261 and INST.count('\n') > BLOB.count('\n') + 500,
+      'tree %d lines, blob %d lines, %d apart'
+      % (INST.count('\n'), BLOB.count('\n'), INST.count('\n') - BLOB.count('\n')))
 
 _half1 = TN.reduces_bindings_only(INST, BLOB)
 check('Ⓑ⑤ EACH HALF IS NECESSARY, FIRST HALF -- the four bindings alone, in the machinery `r7879` '
@@ -185,11 +213,28 @@ for _n, (_a, _b) in TN.CONTROLS:
     _mut = INST.replace(_a, _b, 1)
     _both[_n] = (INST.count(_a) == 1, TN.reduces(_mut, BLOB, 'byname'),
                  not TN.reduces(_mut, BLOB, 'exact'))
-check('Ⓑ⑦ THE HOLE, BOTH WAYS, 4 of 4 -- for each of the four switches a moved DEFAULT PASSES '
-      'under by-name stripping (that is the hole) and is RED on exact value (that is it closed); a '
-      'control red both ways would have shown nothing',
-      all(all(v) for v in _both.values()),
-      '%d of 4 both ways' % sum(1 for v in _both.values() if all(v)))
+check('Ⓑ⑦ THE HOLE, BOTH WAYS, on EVERY default the machinery carries a control for -- each moved '
+      'DEFAULT PASSES under by-name stripping (that is the hole) and is RED on exact value (that is '
+      'it closed); a control red both ways would have shown nothing. ⌗ *Stated over the control '
+      'list rather than over the four it held when this file was written: `r7982` moved a fifth '
+      'default and added a sixth control, and the claim has to reach whatever is there*',
+      len(_both) >= 4 and all(all(v) for v in _both.values()),
+      '%d of %d both ways'
+      % (sum(1 for v in _both.values() if all(v)), len(_both)))
+
+#: ⛭⛭ r7982's TENTH PART, asserted here because the fixed point above would hold for the wrong
+#:   reason without it: `_dneff` and `DNEFF` were ALREADY in `r7878`'s by-name set, so a radiation
+#:   default moved inside that line would have been stripped unseen -- the hole, in the one switch
+#:   this revision moved.  The part takes `_dneff` OUT of by-name in exact mode and pins its whole
+#:   expression instead, and `Ⓑ⑦`'s two new controls are what measure that it closed.
+_S82, _ = TN.make_strip_r7882('exact')
+_S82b, _ = TN.make_strip_r7882('byname')
+check('Ⓑ⑦ᵃ and the switch `r7982` moved is NOT stripped by name in the exact mode the fixed point '
+      'is read in, while it still IS in by-name mode — so the fixed point above is carrying the '
+      'radiation default\'s VALUE and not merely its spelling',
+      '_dneff' not in _S82.NAMES and '_dneff' in _S82b.NAMES
+      and '_dneff' in TN.EXACT_R7982,
+      'exact mode strips it by value, by-name mode by name')
 
 _rec = json.load(io.open(os.path.join(D, 'tighten_nuhier.json'), encoding='utf-8'))
 check('Ⓑ⑧ and the COMMITTED record agrees with what this run measures, so the file in the tree is '

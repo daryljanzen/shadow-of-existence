@@ -148,7 +148,51 @@ settled it was running the receipt long enough rather than reading its exit code
 
 **And the separation was confirmed by re-running all `108` after the re-baselines: `101` pass, `7`
 fail — the five cleared, NONE newly red, and the seven that remain are the ones that predate the
-flip.** ⇒ *So the adoption's blast radius is measured and closed, not estimated.*
+flip.**
+
+⛔⛔⛭ **CORRECTION, SAME REVISION, AFTER CI: THAT ENUMERATION WAS WRONG IN BOTH DIRECTIONS, AND THE
+TEST IS WHAT WAS WRONG.**  The scoped suite ran `443` receipts on this branch — a scope the tooling
+derives from the diff rather than from a relation chosen by hand — and found **`5`** red. All five
+**PASS on `origin/main`'s tree and FAIL on this one**, so all five are this revision's, and the
+`7 + 5` split above counted at least five of its "already red" as somebody else's.
+
+⇒ **Two separate defects, and neither is about the physics.**
+  1. ⛔ *The classification test cannot see this class.* Re-running a red **at `DNEFF=0`** restores
+     the pre-repair BACKGROUND, and nothing else. But the repair is a SOURCE edit, so it also moves
+     the instrument's own **object name** — `661b45d3ec4e` → `95e73959d69f` — and its **line
+     numbers**. Against a receipt that pins either, `DNEFF=0` is inert: it stays red, and the test
+     reads that as "red before the flip too". *Every member of a whole class was therefore
+     misclassified by a test that was answering a different question.*
+  2. ⛔ *The scope was drawn from one relation.* `108` was "registered receipts that can EXECUTE its
+     background". The diff also reaches "receipts that read its BYTES", and those two sets are not
+     nested. ⇒ **The standing guard applies to the enumeration itself: before a red is called
+     foreign, establish what the change RANGES OVER — and a test for "is this red mine?" has to
+     range over every relation by which the change can reach a receipt, not only the one the change
+     was about.**
+
+⌗ ⛔ **AND THE CLASS WAS ALREADY ON THE RECORD IN THIS LINE'S OWN FILES.** `r7948`'s `RESULT.md`
+names it in terms — *"the reds were blob identity, a line count, and the switch census"* — about an
+earlier change to this same instrument that was inert at runtime. ⇒ *So this was not an unknown
+failure mode but a known one that the classification test could not see; the thing to carry forward
+is the TEST, not another instance of the lesson.* **For the next change to this file: a red is this
+line's unless it is red on `origin/main`'s TREE — the only test that ranges over both relations.**
+
+**What the five actually are.** Three read the instrument's object name or its loci and are this
+seat's, repaired in this revision: the two-instrument composite receipt, the recorded-widths
+receipt, and the switch-census receipt whose strip reduction is a fixed point. Two are SHARED —
+each carrying an `r####+cc66` or `r####+70` marker — so the patch for them is **routed in
+`FOR_66_FROM_60.md` and not applied here**; both were measured green with it and reverted.
+
+⇒ **The repairs are not re-pins.**  A re-pin would have said today's file IS the program that wrote
+a bank, which is false. ⛭ *What each one asserts instead is the DIFFERENCE, enumerated and undone:
+three names this revision introduced, one default argument it added and one test it widened return
+the tree to the bank's own object EXACTLY and to neither older blob — measured, not asserted, and
+red the moment a fifth mechanism appears.*  And `_dneff` had to LEAVE the by-name strip set to get
+there: by-name stripping is blind to a moved default, which is the hole those receipts' own controls
+exist to measure, so the radiation default is matched on its whole expression and two further
+controls were added for it. ⌗ *Three figures that were WORKING-TREE counts — a line count, a binding
+count, a control count — were reddened by this revision while saying nothing about what they check;
+each now ranges over what the machinery carries, with the immutable side kept as a floor.*
 
 The five, each re-baselined with the reason on the record:
 

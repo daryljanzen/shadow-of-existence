@@ -29,11 +29,12 @@
  "blob_carried": "0421f6877f931f916fd06f6ea10d4df363491305",
  "blob_new": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
  "blob_old": "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68",
- "blob_working_tree": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+ "blob_working_tree": "95e73959d69fe6ea9d753dfbf165a8b9d3611047",
  "blobs_retrieved": [
   "0421f6877f931f916fd06f6ea10d4df363491305",
   "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68",
-  "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+  "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+  "95e73959d69fe6ea9d753dfbf165a8b9d3611047"
  ],
  "composite_by_blob": {
   "0421f6877f931f916fd06f6ea10d4df363491305": [
@@ -78,9 +79,29 @@
   "S060"
  ],
  "failed": [],
- "live_is_new_leg": true,
+ "live_is_new_leg": false,
  "ordered_by": "r7915",
- "ran": 9,
+ "r7982_reversion": {
+  "defaulted": "_dneff",
+  "lands_on": {
+   "0421f6877f931f916fd06f6ea10d4df363491305": false,
+   "291f4477c37ed7fbb13dea2f32ca1744f1ed4d68": false,
+   "661b45d3ec4ec512f28326a0f465a1068a9049c0": true,
+   "95e73959d69fe6ea9d753dfbf165a8b9d3611047": false
+  },
+  "names": [
+   "_n0_file",
+   "NEFF_DEFAULT",
+   "N_EFF"
+  ],
+  "reverted_from": "95e73959d69fe6ea9d753dfbf165a8b9d3611047",
+  "reverts_to_new_leg": true,
+  "test_widened": [
+   "DNEFF",
+   "DNEFF is not None"
+  ]
+ },
+ "ran": 10,
  "rebank_refused": true,
  "repair_counts": {
   "0421f6877f931f916fd06f6ea10d4df363491305": {
@@ -96,6 +117,12 @@
    "NUPERT": 0
   },
   "661b45d3ec4ec512f28326a0f465a1068a9049c0": {
+   "BVEL": 26,
+   "NUFD": 25,
+   "NUHIER": 27,
+   "NUPERT": 17
+  },
+  "95e73959d69fe6ea9d753dfbf165a8b9d3611047": {
    "BVEL": 26,
    "NUFD": 25,
    "NUHIER": 27,

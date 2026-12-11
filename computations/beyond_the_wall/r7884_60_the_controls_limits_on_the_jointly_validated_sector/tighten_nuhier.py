@@ -87,6 +87,19 @@ FUNCS_R7882 = {'_nuhier_moments', '_nuhier_rhs', '_nuhier_sigma', '_nuhier_seed'
 NAMES_R7882 = {'_NH', 'I_PN', '_PSI'}
 #: Ⓐ new name -> the landed name for the same quantity
 ALIAS_R7882 = {'I_PNH': 'NVH', '_dnp': 'dn'}
+#: ⛭⛭ r7982+60 -- THE TENTH PART.  `r7982` gave `DNEFF` a DEFAULT (the Standard Model's
+#:   `N_eff = 3.044`, as a delta on the `N_eff` this file's own `FNU` codes) and widened the guard
+#:   that reads it, adding three names on the way.  ⛔ *`_dneff` and `DNEFF` were already in
+#:   `r7878`'s by-name set, and by-name stripping is BLIND to a moved default -- which is the very
+#:   hole gate `⑦` measures.  So `_dneff` is taken OUT of the by-name set in exact mode and pinned
+#:   to its whole expression instead, and the literal that sets it is pinned too: the reduction now
+#:   holds only while today's file carries the radiation default it actually carries.*
+EXACT_R7982 = {
+    '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
+    'NEFF_DEFAULT': '3.044',
+}
+#: Ⓝ wholly r7982's, and neither of them carries a default
+NAMES_R7982 = {'_n0_file', 'N_EFF'}
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
     ("NUHIER's default", ("NUHIER = os.environ.get('NUHIER', '0') == '1'",
@@ -97,6 +110,10 @@ CONTROLS = [
                           "LMAXNU = int(os.environ.get('LMAXNU', '18'))")),
     ("QMAXNU's default", ("QMAXNU = float(os.environ.get('QMAXNU', '20'))",
                           "QMAXNU = float(os.environ.get('QMAXNU', '15'))")),
+    #: r7982's two: the radiation default itself, and the literal that sets it
+    ("DNEFF's default", ("os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
+                         "os.environ.get('DNEFF', '0.1')")),
+    ("the radiation default's literal", ('NEFF_DEFAULT = 3.044', 'NEFF_DEFAULT = 3.100')),
 ]
 FAILS = []
 
@@ -114,8 +131,12 @@ def make_strip_r7882(how):
         T.CONFIG_R7878 = _cfg0
 
     class _Strip82(base):
-        NAMES = set(base.NAMES) | NAMES_R7882 | (set(EXACT_R7882) if how == 'byname' else set())
+        NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982
+                  | (set(EXACT_R7882) | set(EXACT_R7982) if how == 'byname' else set()))
+                 - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
+        if how == 'exact':
+            EXACT82.update(EXACT_R7982)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -224,12 +245,17 @@ def main():
     print('  banked blob %s (%d lines);  working tree %d lines'
           % (bL[:12], blob.count('\n'), cur.count('\n')))
     rec = {'blob': bL, 'bindings': EXACT_R7882, 'config_keys': list(CONFIG_R7882),
-           'funcs': sorted(FUNCS_R7882), 'by_name': sorted(NAMES_R7882), 'aliases': ALIAS_R7882}
+           'funcs': sorted(FUNCS_R7882), 'by_name': sorted(NAMES_R7882), 'aliases': ALIAS_R7882,
+           'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982)}
 
-    gate('⓪ the four bindings are the instrument\'s OWN lines, read at source not remembered',
-         all(('%s = %s' % (k, v)) in cur for k, v in EXACT_R7882.items()),
-         '%d of 4 verbatim' % sum(1 for k, v in EXACT_R7882.items()
-                                  if ('%s = %s' % (k, v)) in cur))
+    #: ⌗ *Over the bindings the machinery actually PINS, not over a literal four: `r7982` added two
+    #:   and a count would have had to be edited every time the set grew.*
+    _exact_all = dict(EXACT_R7882)
+    _exact_all.update(EXACT_R7982)
+    gate('⓪ every pinned binding is the instrument\'s OWN line, read at source not remembered',
+         all(('%s = %s' % (k, v)) in cur for k, v in _exact_all.items()),
+         '%d of %d verbatim' % (sum(1 for k, v in _exact_all.items()
+                                    if ('%s = %s' % (k, v)) in cur), len(_exact_all)))
 
     rec['fixed_point'] = bool(reduces(cur, blob, 'exact'))
     gate('① THE FIXED POINT -- with the patch the tree reduces to the banked blob again, so '
