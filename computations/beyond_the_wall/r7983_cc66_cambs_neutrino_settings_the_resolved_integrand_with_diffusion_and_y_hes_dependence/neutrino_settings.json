@@ -1,0 +1,110 @@
+{
+  "Y_He": {
+    "at_3000": 0.24499578278924763,
+    "at_3044": 0.2455852541506838,
+    "change": 0.0005894713614361669,
+    "d_d_Neff": {
+      "one_sided": 0.013262170134789864,
+      "step": 0.1,
+      "two_sided": 0.013356427726193554
+    },
+    "d_d_ombh2": {
+      "one_sided": 0.4333819364325808,
+      "step": 0.0002,
+      "two_sided": 0.4333848570874099
+    },
+    "default": 0.2455852541506838
+  },
+  "arms_failed": [
+    "\u24b6\u24f7 omnuh2 is LINEAR in the sum to better than 0.1 per cent across the nonzero rungs",
+    "\u24b8\u24f6 dY_He/d(omega_b) is NEGATIVE"
+  ],
+  "arms_run": 7,
+  "camb_solves": 0,
+  "eV_per_omnuh2": 92.98510749970866,
+  "item": "(1) the neutrino settings and (3) Y_He`s dependence",
+  "ladder": {
+    "0.000": {
+      "N_eff": 3.044,
+      "YHe": 0.2455852541506838,
+      "nu_mass_degeneracies": [],
+      "nu_mass_eigenstates": 0,
+      "nu_mass_fractions": [],
+      "num_nu_massive": 0,
+      "num_nu_massless": 3.044,
+      "omnuh2": 0.0,
+      "sum_eV": 0.0
+    },
+    "0.030": {
+      "N_eff": 3.044,
+      "YHe": 0.2455852541506838,
+      "nu_mass_degeneracies": [
+        3.044
+      ],
+      "nu_mass_eigenstates": 1,
+      "nu_mass_fractions": [
+        1.0
+      ],
+      "num_nu_massive": 3,
+      "num_nu_massless": 0.0,
+      "omnuh2": 0.00032302279069876234,
+      "sum_eV": 0.03
+    },
+    "0.060": {
+      "N_eff": 3.044,
+      "YHe": 0.2455852541506838,
+      "nu_mass_degeneracies": [
+        3.044
+      ],
+      "nu_mass_eigenstates": 1,
+      "nu_mass_fractions": [
+        1.0
+      ],
+      "num_nu_massive": 3,
+      "num_nu_massless": 0.0,
+      "omnuh2": 0.0006451616715432691,
+      "sum_eV": 0.06
+    },
+    "0.100": {
+      "N_eff": 3.044,
+      "YHe": 0.2455852541506838,
+      "nu_mass_degeneracies": [
+        3.044
+      ],
+      "nu_mass_eigenstates": 1,
+      "nu_mass_fractions": [
+        1.0
+      ],
+      "num_nu_massive": 3,
+      "num_nu_massless": 0.0,
+      "omnuh2": 0.0010749547397065555,
+      "sum_eV": 0.1
+    },
+    "0.300": {
+      "N_eff": 3.044,
+      "YHe": 0.2455852541506838,
+      "nu_mass_degeneracies": [
+        3.044
+      ],
+      "nu_mass_eigenstates": 1,
+      "nu_mass_fractions": [
+        1.0
+      ],
+      "num_nu_massive": 3,
+      "num_nu_massless": 0.0,
+      "omnuh2": 0.003224391904032771,
+      "sum_eV": 0.3
+    }
+  },
+  "omnuh2_per_eV": 0.010754410323213674,
+  "omnuh2_per_eV_spread": 0.0018088712070851631,
+  "point": {
+    "H0": 68.0372665001669,
+    "Om": 0.30267205000051683,
+    "ns": 0.9572983225385446,
+    "ombh2": 0.022206733902436996,
+    "tau": 0.05595512317446466
+  },
+  "revision": "r7983",
+  "seconds": 0.008177518844604492
+}
