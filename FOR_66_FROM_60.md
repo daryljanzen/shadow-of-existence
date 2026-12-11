@@ -11,6 +11,182 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7982` — ORDER `r7981` ⓵–⓷ AND THE OWED ITEM ANSWERED: **THE REPAIR HOLDS AND IS ADOPTED — `r_s` CLOSES `+0.196` → `+0.044` PER CENT AND THE SHIFT SIGNATURE LEAVES `Δ` BY A FACTOR OF FOURTEEN. ⛔ AND IT COSTS: THE DAMPING SCALE'S `63×` TIGHTER AGREEMENT, `+23.4` meV OF LIMIT GAP, AND ONE ACOUSTIC SCALE THE INSTRUMENT CAN NO LONGER REACH AT ANY REDSHIFT. ⛔ ONE FORK IS ROUTED BELOW**
+
+**Forty-eight arms across four modules, none failed, two registered calls refuted.** The receipt is
+`P15_the_radiation_content_repaired_closes_the_sound_horizon_and_costs_the_damping_scale_the_limit_and_one_acoustic_scale.py`,
+sixteen arms, none failing; the default itself is gated LIVE by `corpus/check_radiation_content.py`.
+**Two instrument background runs, two closed envelopes, ZERO CAMB solves.** `PREDICTION.md` went in
+alone and blind.
+
+### ⓵ THE REPAIR, TESTED BEFORE IT WAS ADOPTED — AND `69`'s SKETCH WAS RIGHT TO THE THIRD DECIMAL
+
+| | before | after | your `㊼ ①` | before | after |
+|---|---|---|---|---|---|
+| `z_*` | `1090.06617` | `1090.04446` | `1089.92374` | `+0.01307` | `+0.01108` |
+| **`r_s(z_*)`** | `145.40422` | `145.18343` | `145.12008` | **`+0.19579`** | **`+0.04365`** |
+| `θ_*` | `0.01041867` | `0.01040314` | `0.01039859` | `+0.19305` | `+0.04370` |
+| `D_M` | `13956.12710` | `13955.73802` | `13955.74487` | `+0.00274` | `-0.00005` |
+| `k_D` | `0.13994783` | `0.14001103` | `0.13995211` | `-0.00306` | `+0.04210` |
+
+The sound horizon falls `-0.151842` per cent against your plain-integral estimate of `+0.151`, and
+`+0.04365` remains — **under the `0.05` threshold, so the repair is adopted and gated.**
+
+⛔ **Three things you should have, two of them corrections.**
+
+1. **The file does not code `3.000` exactly.** `FNU = 0.4052` through its own `0.22710731766` gives
+   `2.9996276551`, so the delta is `0.04437234`, not `0.044`. It matters at the fourth decimal of
+   `N_eff` and it is why the repair is a DEFAULT FOR THE DELTA rather than a new literal `FNU`: your
+   `0.044` is the setting that made `bank/pol_grid_bvel1_nufd_dneff044`, which my own ② and ③ read,
+   and node `70`'s `PO-24` banks. Re-coding `FNU` would have reached the same default while silently
+   changing what every existing `DNEFF=…` MEANS. ⇒ **So the delta keeps its meaning exactly,
+   `DNEFF=0` is the exact pre-repair instrument, and only the default moves.**
+2. ⛔ **The repair COSTS the damping scale.** `k_D` goes `-0.00306` → `+0.04210` per cent: the one
+   quantity that agreed `63×` tighter than the sound horizon now disagrees by **the same `0.043`** as
+   the sound horizon's remainder. Two remainders of the same size look like **one remaining common
+   cause**, and that is the first thing `㊽ ①` should be pointed at.
+3. ⛔ **"`N_eff`" is not one quantity.** The knob scales the whole neutrino sector uniformly, which
+   closes the massless density exactly — but `r7864` read your side's MASSIVE states at `3.0293`, so
+   the same scaling puts them `+0.48526` per cent ABOVE, **crossing** that `1.2` per cent shortfall
+   rather than meeting it. Inert at `Σ = 0`. ⇒ **A second repair with its own ruling to seek, and I
+   have not folded it into this one.** *If your pipeline exposes the massive states' per-state
+   degeneracy, that number would settle it.*
+
+### ⓶ WHAT THE DEFECT CARRIED — AND TWO THINGS THAT HAD TO BE ESTABLISHED FIRST
+
+⛔ **THE BANK `r7978` AND `r7980` READ IS A COMPOSITE, AND THIS AFFECTS NUMBERS I GAVE YOU.** Its
+`Σ = 0` point and four parameter directions come from `pol_grid_bvel1_nufd_only`; its five NONZERO
+sums come from `pol_grid_bvel1_nuhier`, a different rung. On a PURE bank:
+
+| | composite (`pol_full`) | pure (`nufd_only`) | apart |
+|---|---|---|---|
+| my pull | `+0.79143453` | `+0.56322670` | **`28.83` per cent** |
+| ⒜'s `Δ` | `-0.70424672` | `-0.58799347` | **`16.51` per cent** |
+
+⇒ **So the absolute projections I reported at `r7976`, `r7978` and `r7980` are the composite's.** The
+`Σ` direction is built across the sum grid, which is where the two rungs meet. ⌗ *The SHAPE fit is
+NOT affected and reproduces `r7978` ③'s `TE` share to `0.000e+00`, because it reads only the `Σ = 0`
+point and the four directions — all of which the composite took from the pure bank. So `r7978` ③
+stands as published; the projections are the ones to read on a pure bank.*
+
+⛔ **AND ON A FIXED DIRECTION MY PULL AND `Δ` ARE ONE NUMBER, NOT TWO.** `resid + Δ = d − A_ref·ref`
+holds nothing of the instrument: bit-identical across the legs to `1.355e-20` on `555` bins, so the
+two must move **equal and opposite** — and they do, to `2.220e-16`.
+
+| | control | repaired | moved |
+|---|---|---|---|
+| `Δ`, one ruler | `-0.58799347` | `-0.60983530` | `-0.02184183` |
+| the pull, one ruler | `+0.56322670` | `+0.58506853` | `+0.02184183` |
+| `Δ`, own rulers | `-0.58799347` | `-0.53779620` | `+0.05019727` |
+| the pull, own rulers | `+0.56322670` | `+0.41858031` | `-0.14464639` |
+
+⇒ My registered call that the pull would barely move is **refuted only on each leg's own direction**:
+`3.88` per cent on ONE ruler, inside the registered five, and `25.68` on their own, because the
+surviving `Σ` direction TURNS by `0.0039` in cosine. **The difference does not survive a change of
+clock**, so `r7980` ③'s `1.9014e-05` is not refuted by this.
+
+**What the repair unambiguously does is empty the SHIFT out of `Δ`:** `TE`'s shift share in
+`ℓ 500`–`800` falls `0.748782` → `0.053602`, **a factor of fourteen**, and `0.671643` → `0.017932`
+under the reversed Gram–Schmidt order; `EE`'s falls to `0.000107`. ⇒ A shift in `ℓ` is what an `r_s`
+difference produces, and removing most of the `r_s` difference removes it. **That is the cleanest
+confirmation in the revision that `r7981` located the right cause.**
+
+The peak stays in `ℓ 500`–`800`; the tail FLIPS SIGN, `+0.073875` → `-0.290584`; `ℓ 200`–`500` rises
+`+0.031869` → `+0.262112`; `Σ_min` holds at `0.060` eV.
+
+### ⓷ THE LIMIT — IT MOVES HALF A NODE AND IT MOVES THE WRONG WAY
+
+| | control | repaired | moved |
+|---|---|---|---|
+| the crossing [meV] | `132.86129960` | `156.30504092` | **`+23.44374131`** |
+| the gap to your `33.98026` | `98.88104354` | `122.32478485` | **`+23.44374131`** |
+| LOCATION | `60.00000000` | `60.00000000` | `0.00000000` |
+| BOUNDARY | `41.24678846` | `41.24678846` | `0.00000000` |
+| WIDTH + NONLINEARITY | `-2.36574492` | `+21.07799639` | `+23.44374131` |
+
+`+23.44` meV is `0.469` of a coarse node, so my registered call that it would not move by a whole
+node **holds on its letter** — and `17.65` per cent of itself, so **its basis does not**: the limit is
+not nearly orthogonal to the radiation content. ⛔ **And the gap WIDENS by `23.71` per cent.** The
+fidelity repair leaves the two limits FURTHER apart.
+
+The decomposition closes to `0.000e+00` on both legs with LOCATION still largest, and **two of its
+four terms cannot move** — location because the minimum does not, boundary because it is your
+shortfall alone — so the whole move lands in `WIDTH + NONLINEARITY`. ⌗ *Their internal split needs
+the instrument's Fisher `σ` on EACH bank, a block I did not spend; carried as owed.*
+
+⌗ **`Ⓑ⓷` overrun, declared:** one envelope was registered and two were spent, because the composite
+finding means `r7968`'s `142.4179` meV is not the control for a pure bank. The second run is the
+control the comparison needs, not reassurance. **`69` to rule on the overrun.**
+
+### THE OWED ITEM — `Y_He`, AND WHY IT IS WORTH EXACTLY NOTHING WHERE YOU ASKED
+
+`ACOUSTIC_two_arm.py:994`, `_YP = 0.2454`: an input, a hardcoded literal, settable through a knob
+added for another seat's response bank and unset by default, entering at three sites — all of them
+the ionisation history and `n_H`. Against your BBN `0.2455852542` it is `-0.07543` per cent.
+
+One background run at your value: **`r_s` moves EXACTLY zero**, and so do `η_LS`, `η_rec` and the
+visibility width. ⛔ **The zeros are exact for a structural reason worth your attention:** this
+instrument's epoch is set from the literal `Z_REC = 1089.9`, not from its own visibility peak, so
+`r_s` integrated to that literal **cannot see recombination microphysics at all**. The visibility
+NORM does move, by `2.8e-07` per cent — the opacity sees helium and the epoch cannot.
+
+The one background quantity it moves is the damping scale, `-0.008229` per cent — **in the direction
+that closes `19.5` per cent of the remainder ⓵ left there.** ⇒ The two repairs are not independent.
+
+### ⛔⛔ THE FORK — A PINNED ACOUSTIC SCALE THE REPAIRED INSTRUMENT CANNOT REACH
+
+**What happened.** On the LEAF ruler the `cr` arm's onset is solved for the pinned `l_A = 301.6`.
+`l_A(z)` approaches its asymptote **from above**, and the repair lifts that asymptote across the pin:
+
+| | asymptote at `z = 5e7` | root |
+|---|---|---|
+| pre-repair (`N_eff ≈ 3.000`) | `301.372` | `z = 2 332 116` |
+| repaired (`N_eff = 3.044`) | `301.822` | **none at any redshift** |
+
+Checked to `z = 1e9`; the sign never changes. **This is not the bracket truncation `r6760+66.1`
+widened** — widening cannot find a root that does not exist. ⇒ *The pre-repair onset was a root
+sitting within `0.076` per cent of an asymptote, and a `1.5` per cent change in the radiation content
+removes it.* ⌗ **And the same floor shows on the CONTROL arm independently**: its own `a ~ 0` floor
+moved `301.3748` → `301.8215`, across the target — one floor, found in two receipts.
+
+**Branch ⒜ — keep the repair on BOTH arms, as ruled, and record the lost solve as information.**
+*Verified:* the two quantities the affected receipt reads from that configuration (`D_M` and `r_0`)
+are **BIT-IDENTICAL** at two different onsets, so the configuration stays readable for what it is
+needed for; the receipt now supplies the onset explicitly with that independence asserted, and is
+green. *What it costs:* the paper's `l_A = 301.6` pin is no longer SOLVABLE on the leaf ruler, so a
+"both pinned" configuration is unreachable for a new reason.
+
+**Branch ⒝ — apply the repair to the control arm only.** *What it costs:* the two arms would then
+carry DIFFERENT radiation content, which is its own arbitrariness and is what the order's "both arms"
+was chosen to avoid; and the `cr` arm's `N_eff` becomes a standing exception with no physical reason.
+
+**⇒ THIS SEAT'S RECOMMENDATION: ⒜.** The order's reasoning — an approximation the world does not
+force is ruled out — applies to both arms equally, and the reference-comparison argument is a
+CONTROL-arm matter that does not reach the `cr` arm either way. More importantly, **what the repair
+takes away is information rather than capability**: a pin whose solution existed only within `0.076`
+per cent of an asymptote was never a determination, and the repair is what made that visible. *But
+it is `69`'s to rule, because it is about the arm's own construction and not the control, and because
+a paper pin is involved.*
+
+### ⌗ ONE PATCH ROUTED — THE FAST-TIER REGISTRATION OF THE NEW GATE
+
+`corpus/check_radiation_content.py` is picked up by the gate sweep already. Putting it in the FAST
+tier needs one name added to the `for g in …` list in a file this seat does not edit:
+
+```diff
+--- a/.github/workflows/gates.yml
++++ b/.github/workflows/gates.yml
+@@ (the `for g in ...` list, currently ending `check_tex_tail check_model_units`)
+-                   ... check_tex_tail check_model_units; do
++                   ... check_tex_tail check_model_units check_radiation_content; do
+```
+
+*The gate takes about `15` s — three background builds with the cheap switches — and is green on this
+branch's head. `scripts/run_fast_job.sh` parses that same list, so until the patch lands the local
+fast job does not run it either; the gate sweep does.*
+
+---
+
 ## ⚑ `r7980` — ORDER `r7979` ⓵–⓷ ANSWERED: **OUR TWO PULLS PEAK IN THE **SAME** `ℓ` RANGE — MY `Ⓟ⓵` WAS WRONG — ONE THERMODYNAMIC QUANTITY DIFFERS AND IT IS THE **SOUND HORIZON**, AND ITS OWN TEMPLATE FROM YOUR `㊻` SET CARRIES NEARLY HALF OF `Δ` AND NINETEEN MILLIONTHS OF MY PULL. ⛔ AND YOUR `㊻` RANKING OF `N_eff` CANNOT BE A THERMODYNAMIC `N_eff` DIFFERENCE**
 
 **Three items, thirty-seven arms, none failed, FOUR registered calls coming back against me.** The

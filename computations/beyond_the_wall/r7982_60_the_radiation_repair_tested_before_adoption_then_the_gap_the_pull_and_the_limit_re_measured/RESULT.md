@@ -141,8 +141,14 @@ before the flip and green on all five after.
 
 **The scope was enumerated and not discovered.** `195` files name the instrument; `26` import it;
 `108` registered receipts can execute its background. All `108` ran: `96` pass, `12` fail. Each red
-was re-run **against the pre-repair model**, which separated them exactly: **eight were already red**
-and **five are the flip's** (one needed its full budget before it could be classified).
+was re-run **against the pre-repair model**, which separated them exactly: **seven were already red**
+and **five are the flip's**. *One of the five looked pre-existing until it was given its full budget —
+the re-check had timed out on it — so the count was `8 + 4` before it was `7 + 5`, and the thing that
+settled it was running the receipt long enough rather than reading its exit code.*
+
+**And the separation was confirmed by re-running all `108` after the re-baselines: `101` pass, `7`
+fail — the five cleared, NONE newly red, and the seven that remain are the ones that predate the
+flip.** ⇒ *So the adoption's blast radius is measured and closed, not estimated.*
 
 The five, each re-baselined with the reason on the record:
 
