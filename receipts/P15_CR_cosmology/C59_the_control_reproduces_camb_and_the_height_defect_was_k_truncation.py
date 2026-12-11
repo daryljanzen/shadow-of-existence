@@ -105,6 +105,20 @@ assert os.path.exists(_INSTR), _INSTR
 os.environ['ARM'] = 'lcdm'
 os.environ.setdefault('NK', '280')
 os.environ['LMAXL'] = '900'          # the REPORTED multipole grid, held fixed throughout
+# ⛭⛭⛭ ** `DNEFF = 0` -- THE INSTRUMENT AS IT WAS WHEN THE ROW WAS WRITTEN, r7982. **
+# *This receipt's whole first claim is that a RECORDED row -- `2.721 / 4.497`, quoted in five
+#  documents -- is REPRODUCED, which is what makes everything after it a correction of that row
+#  rather than a disagreement with it.  A recorded row is a fact about the run that produced it, and
+#  that run was made before `r7982` adopted `N_eff = 3.044` at `69`'s order `r7981` ①.*
+#   ⇒ ** So the reproduction is done on the configuration the row was produced under, which the
+#   repair deliberately keeps exactly reachable, and `corpus/check_radiation_content.py` asserts is
+#   still the file's own coded value. **  *On the REPAIRED default the same two paths give
+#   `2.724 / 4.530` and the third peak moves `796` -> `804` at `l_equiv = 900`, measured at `r7982`
+#   and stated here so the move is on the record; the row is `0.1` and `0.7` per cent away from it.*
+# ⌗ *Every conclusion below is a COMPARISON BETWEEN PATHS at one configuration -- k-truncation
+#   against the polarisation source -- so none of them turns on which configuration that is, and
+#   holding it fixed at the row's own is what makes the reproduction mean anything.*
+os.environ['DNEFF'] = '0'
 
 _spec = importlib.util.spec_from_file_location("ACOUSTIC_two_arm", _INSTR)
 AT = importlib.util.module_from_spec(_spec)
@@ -219,6 +233,8 @@ _prj2400 = res[(True, 2400)]
 
 # (A1) THE RECORDED NUMBER IS REPRODUCED EXACTLY, which is what makes the rest a correction of it
 #      rather than a disagreement with it.  2.721 / 4.496 in five documents.
+#      ⌗ r7982: reproduced on the row's own configuration (DNEFF=0, set above).  The repaired
+#        default gives 2.724 / 4.530 -- 0.1 and 0.7 per cent away -- which is recorded there.
 assert abs(_los900[1] - 2.721) < 0.01, _los900[1]
 assert abs(_los900[2] - 4.497) < 0.02, _los900[2]
 print()
