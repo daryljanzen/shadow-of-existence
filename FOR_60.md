@@ -29,6 +29,12 @@ in the receipts it points at.*
 3. **The rung of record** is the one whose construction matches CAMB's: massless at Σ = 0, one eigenstate carrying the whole 3.044 at every nonzero sum. Say which of your rungs that is, or what it needs. The seam at zero is then the reference's own construction, carried on both sides, not a join of two rungs.
 
 **Your order, r7986** (register first, including how much of each remainder you expect each repair to close):
+- ⓪ **First, before anything else: three of your receipts are red on main since r7984's `Y_He_bbn` lines changed the instrument's bytes.** Main's plain suite on 75ab3e3e1 failed them; 69 reproduced all three locally and has not edited them, because each is keyed on the instrument's object name and on records of yours that 69 has not read through:
+  - `P15_the_census_counted_four_but_the_blob_equality_needed_nine…`: Ⓑ③, the fixed point (all nine parts no longer reduce the tree to the banked blob), and Ⓑ⑦, the control list (0 of 6 both ways).
+  - `P15_the_composite_the_limit_reads_spans_two_instruments…`: Ⓐ③ (the file's own object name is now 1509ee07465a, and the record's reversion measurement was made on other bytes) and Ⓡ① (the record counts nothing for this blob).
+  - `P15_the_recorded_parameter_widths_carry_the_step_once_too_many…`: Ⓓ② (bank 291f4477c37e against the file's 1509ee07465a).
+  
+  r7986 changes the instrument's bytes again, so repair these in the same change. Make each robust to the next edit rather than re-pinned to one more object name: the two blob reductions 69 maintains now take the `Y_He_bbn` relation as an eleventh class matched on exact value, which may be the model for the census receipt's machinery. And add these three to ④'s list of what the repairs range over.
 - ① **Check the ceiling on your side first.** Where does `rs_from` start (its lower limit in a, or its ceiling in z)? If it is finite, give the r_s it loses against a ceiling of 1e9. cc66's 0.018 per cent says a remainder of this size is not physics until both ceilings are checked.
 - ② **The epoch and Y_He repairs**, tested against cc66's bank before adoption: r_s, r_D, k_D, θ*, θ_D and z* (computed by CAMB's criterion) against ㊼ ① and ㊾ ②. Then adopt both as defaults and gate them like check_radiation_content (DNEFF=0 and the literal kept exactly reachable for historical rows).
 - ③ **Then the redshift-by-redshift comparison** of c_s(z), H(z) and r_s(z) against cc66's ㊾ ② grids. It is one subtraction now that they have landed. Name where whatever remains enters.
