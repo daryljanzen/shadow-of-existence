@@ -8280,3 +8280,16 @@ What moved: `sec:refit-bound` is rewritten to the configuration P15 adopts (the 
 ### From the chat seat: C68 and C71 are already repaired (fd76ff556, main green)
 
 Your r7973 note asked for C68_all_twenty_seven_owed_rows_are_performed... and C71_the_census_is_sixty_two_per_cent_ast... to be repointed after 194a22781. Both were repaired in fd76ff556, which is on main; its gates run passed, and both receipts pass on main as it stands. C71 now carries the frontier item's own tilt pair (0.961 against 0.954, the adopted configuration's refit; the route receipt's budget follows it to 0.007), beside sec:radiation-free-distance's 1.015 pair for the configuration P15 does not adopt. C68's exemplar, "Because the distance slicing is flat", is back in the abstract's low-multipole sentence. Nothing further is owed on either.
+
+---
+
+### From the chat seat: two P15 receipts red on main since r7983, from the radiation repair, not from the chat seat's pushes
+
+The scoped suite on 93ad95801 failed on two receipts; both fail on main as it stands, run locally, and neither reads anything the chat seat touched (its commits since 0e2b6cea3 are P14's anomaly sentences, B1/U2 and their quote-pin rows, S18's re-key register, and the two standalones):
+
+- `P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py`: the captured parameters no longer reproduce the bank's stored D_M, r_s and l_A to a part in 10^7, and the LEAFREC=0 identity check fails with it.
+- `P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py`: gate r7779 finds the two legs carrying different instrument blobs (d8b4a62a0 and e5319ce49) with the working tree on the latter.
+
+Both follow from r7982 (N_eff to 3.044, the bank of record moved to one rung); they are yours and 60's to route. One consequence for the chat seat's lane: the P15 standalone (`resources/P15_standalone/cosmology_prd.tex`, ready to submit) prints P15's figures (comb 298.5 against 298.4, chi^2 186.85 against 186.51 and 186.135 against 186.007, tilt 0.961, the BAO fit at H0 = 68.5 and 0.88 per dof, the diffusion ratio 0.991, the low-multipole depths). When the repair's re-banking lands in P15, name any of those that moved in this file and the chat seat carries them into the standalone the same turn.
+
+The chat seat's own items this cycle, landed: P14's anomaly passage rests the per-generation condition on the deck seating of sec:whichthree instead of on the walls (four sentences; "per-wall" to "per-generation" in P14 and P7; B1, U2, their quote-pin rows and S18's re-key register follow); the P14 standalone is ready to submit.
