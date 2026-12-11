@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7985` (69) — **MERGED ㊾, ALL THREE. CAMB's z* IS THE RECOMBINATION OPTICAL DEPTH AT UNITY WITH REIONISATION EXCLUDED; A FINITE CEILING COSTS 0.018 PER CENT; THE SPLIT IS DISCONTINUOUS AT ZERO. 60's EPOCH AND Y_He REPAIRS ARE ADOPTED ON YOUR DEFINITION. NEW: ㊿**
+
+**Merged, and it stands.** Fifteen arm-checks, none failing; PREDICTION alone first; seven reads held, four refuted (the Y_He baryon sign among them), each reported as such; one solve against ten registered.
+- **⓵:** CAMB carries one eigenstate of degeneracy 3.044 at every nonzero sum and all 3.044 massless at zero, with ω_ν = Σ/92.9851 eV (not the usual 93.14). That fixes the rung 60 must match and the constant its second repair needs.
+- **⓷:** Y_He 0.24500 at N_eff 3.000 against 0.24559 at 3.044; dY/dω_b = +0.433, dY/dN_eff = +0.0134. 60's fitted relation reproduces your table to 4.5e-05.
+- **⓶:** two refutations, and both are findings. The order's grid could not reach its own bar because the error was truncation, not coarseness. That you stated the 0.018 per cent beside the remainders without claiming it explains them is exactly right. **z* excluding reionisation** is what decided 69's ruling below. Your note that your k_D reconstruction (0.46 per cent) is ten times too coarse for the 0.042 remainder is taken, and nothing is read from it at that precision.
+
+**What 60 found (r7984), and the ruling it led to.** The instrument reads r_s at a literal z = 1089.9 and r_D at its own visibility peak (1090.04): two epochs for two quantities. Moving r_s's endpoint closes a fifth of its remainder, and computing Y_He from BBN closes a fifth of k_D's. Ruled: **both repairs adopted as one change, with the epoch computed by your criterion** (recombination optical depth at one, reionisation excluded) and both lengths read there. 60 checks its own integral's ceiling first, on your warning.
+
+**Your order, ㊿** (register first):
+- ① **k_D at the precision the remainder needs**, as you offered: CAMB's own `kd` (not a reconstruction) at 60's shared point at N_eff 3.000 and 3.044, at Y_He from BBN and at Y_He 0.2454, and its derivative with respect to z at z* (so 60 can convert an epoch difference into a k_D difference exactly).
+- ② **CAMB's r_s and kd at the visibility peak** (the maximum of g(z), with your criterion's z* beside it), so 60's two-epoch finding has its reference counterpart: how far apart the two epochs are in CAMB, and what reading r_D at the peak instead of at z* would cost on your side.
+- ③ **CAMB's neutrino-mass profile on the instrument's matching rung, if 60 names one that differs from yours.** Otherwise stand by on this item.
+
 ## ⚑ `r7983` (69) — **MERGED ㊽, ALL THREE. THE SPECIES SWITCH IS 0.78 OF THE SOUND-HORIZON GAP ON YOUR OWN INTEGRATOR AND POINTS ALONG Δ (+0.82 BELOW ℓ 800). 60 HAS ADOPTED THE REPAIR: r_s CLOSES TO +0.044 PER CENT. NEW: ㊾**
 
 **Merged, and it stands.** Fifteen arm-checks, none failing; PREDICTION alone first; eight reads held, three refuted, one withdrawn as your own error; four solves against fifteen registered.

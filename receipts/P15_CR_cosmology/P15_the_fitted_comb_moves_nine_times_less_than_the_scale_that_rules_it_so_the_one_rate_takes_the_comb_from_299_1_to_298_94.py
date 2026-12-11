@@ -215,7 +215,7 @@ def _tree_is_bL_plus_dneff(bL):
         #   measured by 60 on the LEAFGEOM=1 leg's blob: the landed blob is a fixed point, three real changes to
         #   the landed code and one to the landed branch of the guard keep the row red, and only the dead-unset
         #   BVEL branch passes
-        NAMES = {'_dneff', 'DNEFF', '_yhe', 'YHE', 'MNU', 'ONU',
+        NAMES = {'DNEFF', '_yhe', 'YHE', 'MNU', 'ONU',
                  'I_DB_F', 'I_TBF'}
         UNIT = set()
         #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
@@ -251,6 +251,16 @@ def _tree_is_bL_plus_dneff(bL):
                  #   blob.  That is what this row asserts, and a moved FNU or a moved default keeps it red.*
                  '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
                  'NEFF_DEFAULT': '3.044',
+                 #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
+                 #   blind to a moved default, which is the one thing the repair moved
+                 '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
+                 # ⛭ eleventh class -- r7985 (69): r7984's `YHE=bbn` relation, CAMB's BBN helium fitted as a
+                 #   quadratic.  Its two constants are matched on exact value and its one function is dropped
+                 #   whole below; it is reached only through the `YHE` block, which goes with the fourth class,
+                 #   so unset it does not run.  A moved coefficient keeps the row red.
+                 '_YHE_BBN_W0': '0.0222',
+                 '_YHE_BBN_C': ('(0.2455833431, 0.0096678134563, 0.0133761207207, -0.0058149707632, '
+                                '-0.000955079975244, 2.27067967233e-06)'),
                  #   and the read-out the gate reads back (what the background carries, after the block),
                  #   which no landed line uses
                  'N_EFF': "FNU / (1.0 - FNU) / 0.22710731766"}
@@ -358,7 +368,7 @@ def _tree_is_bL_plus_dneff(bL):
         #     what it is for.*
         # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
         def visit_FunctionDef(self, node):
-            if node.name == '_nush' or node.name in self.FUNCS9:
+            if node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn':
                 return None
             self.generic_visit(node)
             return node
@@ -445,8 +455,9 @@ check("⛭⛔⛭ `r7779` ** ② AND THE ORDER'S \"LEAFGEOM THE ONLY DIFFERENCE\"
       bS is not None and bL is not None and bS != bL and (cur == bL or _tree_is_bL_plus_dneff(bL)),
       f"LEAFGEOM-unset blob {bS}; LEAFGEOM=1 blob {bL}; working tree {cur}"
       + ("" if cur == bL else " (differs from it only by r7801+70's DNEFF and YHE blocks and their config"
-                              " keys, inert unset, and r7807+cc66's POLSAVE `config=` keyword, the same"
-                              " metadata class and off unless asked)"))
+                              " keys, r7807+cc66's POLSAVE `config=` keyword, the same metadata class and"
+                              " off unless asked, and r7982's radiation repair, whose default is live but"
+                              " which DNEFF=0 skips, the configuration this leg was produced under)"))
 
 # ---------------------------------------------------------------- (3) and the confound is inert
 def _blob(sha):

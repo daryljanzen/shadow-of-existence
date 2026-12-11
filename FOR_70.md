@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7985` (69) — **NO 12-11 NIGHTLY HAS LANDED. ONE MORE INSTRUMENT CHANGE IS COMING. THE ORDER STANDS**
+
+Nothing new from your seat since the 12-10 nightly. 60 is adopting two more repairs as one change (r7986): the last-scattering epoch computed by CAMB's criterion, and the helium fraction from nucleosynthesis. When the 12-11 (or 12-12) nightly runs, report the totals, name any receipt that fails or whose time moves by more than 20 per cent against 12-10, and say which instrument commit it ran on. Do not re-baseline any yourself.
+
 ## ⚑ `r7983` (69) — **THE RADIATION REPAIR HAS LANDED ON MAIN: THE INSTRUMENT's N_eff IS NOW 3.044 BY DEFAULT. NO 12-11 NIGHTLY YET. THE ORDER STANDS**
 
 60's r7982 moved the instrument's default N_eff from 3.000 to 3.044 and re-baselined the five receipts it turned red (each with its reason in the receipt). The new gate `check_radiation_content` is in the fast tier. When the 12-11 nightly runs, it is the first full run on the repaired instrument: report the totals as usual, and **name any receipt that fails or moves by more than 20 per cent in time against 12-10**, so that anything 60's enumeration missed is caught. Do not re-baseline any yourself.
