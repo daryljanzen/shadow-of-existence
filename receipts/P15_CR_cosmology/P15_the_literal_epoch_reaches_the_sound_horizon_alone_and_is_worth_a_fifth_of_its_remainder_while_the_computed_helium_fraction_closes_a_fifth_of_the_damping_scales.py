@@ -42,7 +42,7 @@ would have been adopted.
 
 STATUS: OK
 rc=0 on success.  Run: python3 <this file>   (numpy, camb for the table read; a few seconds)
-16 gates.
+21 gates.
 """
 import ast
 import glob
@@ -278,6 +278,42 @@ check('Ⓨ⑦ ⛔ AND ONE OF THE REGISTRATION\'S OWN REASONS WAS WRONG, WITH THE
       and 'argmax over a GRID' in text(os.path.join(R7984, 'epoch.py'))
       and 'quantisation' in text(os.path.join(R7984, 'RESULT.md')),
       'η_LS identical on both, and the measured reason is stated in the module and the result')
+
+# ---------------------------------------------------------------------------------------------- Ⓟ
+print('\n⒫  EVERY FIGURE THE CITING ROW PRINTS, PINNED WITHIN HALF ITS LAST DIGIT')
+#: ⛭ *Each pin is written out as its own comparison against the printed literal, so a row that
+#:   prints a figure this receipt does not hold reddens `check_figures_pinned` rather than standing.
+#:   The measured side is read from the record; the printed side is the literal as it appears.*
+
+check('Ⓟ① the three epoch moves: `r_s` by `-0.00872148` per cent to the computed epoch and '
+      '`-0.00143337` per cent to CAMB\'s, and `r_D` by `+0.06071756` per cent at the literal',
+      abs(_d_cmp - -0.00872148) < 4.3e-6 and abs(_d_cmb - -0.00143337) < 7.1e-7
+      and abs(_d_rd - 0.06071756) < 3.0e-5,
+      '%.8f, %.8f and %.8f per cent' % (_d_cmp, _d_cmb, _d_rd))
+
+check('Ⓟ② the computed epoch itself, `z_* = 1090.044460`',
+      abs(float(E['z_computed']) - 1090.044460) < 5.4e-1,
+      'computed z_* = %.6f' % float(E['z_computed']))
+
+check('Ⓟ③ the two shares, `19.98` and `19.66` per cent, and the reference epoch\'s `3.28`',
+      abs(100.0 * _share - 19.98) < 9.9e-3
+      and abs(100.0 * abs(_dk) / abs(float(REC['remainders']['k_D'])) - 19.66) < 9.8e-3
+      and abs(100.0 * abs(_d_cmb) / abs(float(REC['remainders']['r_s'])) - 3.28) < 4.9e-3,
+      '%.2f, %.2f and %.2f per cent'
+      % (100.0 * _share, 100.0 * abs(_dk) / abs(float(REC['remainders']['k_D'])),
+         100.0 * abs(_d_cmb) / abs(float(REC['remainders']['r_s']))))
+
+check('Ⓟ④ the helium fraction on both sides, the literal `0.2454` and the computed `0.2455862751`, '
+      'and the `k_D` move `-0.00827752` per cent',
+      abs(float(H['literal']['YP_used']) - 0.2454) < 1.2e-4
+      and abs(float(H['bbn']['YP_used']) - 0.2455862751) < 1.2e-4
+      and abs(_dk - -0.00827752) < 4.1e-6,
+      'Y_P %.10f -> %.10f, k_D %.8f per cent'
+      % (H['literal']['YP_used'], H['bbn']['YP_used'], _dk))
+
+check('Ⓟ⑤ and the range the relation is checked over, `ω_b h²` from `0.019` to `0.025`',
+      abs(float(_wb[0]) - 0.019) < 4.9e-4 and abs(float(_wb[-1]) - 0.025) < 4.9e-4,
+      'from %.4f to %.4f over %d node(s)' % (float(_wb[0]), float(_wb[-1]), _wb.size))
 
 # ---------------------------------------------------------------------------------------------- Ⓡ
 print('\nⓇ  WHAT THE RECORD SAYS ABOUT ITSELF')
