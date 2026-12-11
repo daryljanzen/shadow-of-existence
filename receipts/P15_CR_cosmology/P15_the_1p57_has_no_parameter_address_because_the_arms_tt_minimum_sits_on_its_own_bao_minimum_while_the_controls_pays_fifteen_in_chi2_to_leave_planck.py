@@ -226,12 +226,20 @@ START = {'lcdm': dict(H0=67.4000, OM=0.3150, WB=0.0224, NS=0.9650),
          'cr': dict(H0=68.6000, OM=0.2973, WB=0.0224, NS=0.9650)}
 
 KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
-         'LEAFGEOM', 'LEAFREC')
+         'LEAFGEOM', 'LEAFREC', 'DNEFF')
+# ⛭⛭⛭ ** `DNEFF = 0` -- THE INSTRUMENT AS IT WAS WHEN THESE BANKS WERE WRITTEN, r7983 (69). **
+# *Both banks' stored `D_M`, `r_s` and `l_A` are facts about the runs that produced them, made before
+#  `r7982` adopted `N_eff = 3.044` at `69`'s order `r7981`.  So the reproduction below runs on the
+#  configuration they were produced under, which the repair keeps exactly reachable and
+#  `corpus/check_radiation_content.py` asserts is still the file's own coded value.  Every claim after
+#  the reproduction is about these banked minima, so none of it turns on the repaired default.*
+_PRE_REPAIR = {'DNEFF': '0'}
 _saved = {k: os.environ.get(k) for k in KNOBS}
 for tag in ('lcdm', 'cr'):
     for k in KNOBS:
         os.environ.pop(k, None)
     os.environ.update(TTMIN[tag]['env'])
+    os.environ.update(_PRE_REPAIR)
     os.environ['NK'] = '120'                      # the background is built before NK is used
     spec = importlib.util.spec_from_file_location(f"ACOUSTIC_two_arm_cc144_{tag}", INSTR)
     AT = importlib.util.module_from_spec(spec)
@@ -255,6 +263,7 @@ for tag in ('lcdm', 'cr'):
 for k in KNOBS:
     os.environ.pop(k, None)
 os.environ.update(TTMIN['cr']['env'])
+os.environ.update(_PRE_REPAIR)
 os.environ['NK'] = '120'
 os.environ['LEAFREC'] = '0'
 spec = importlib.util.spec_from_file_location("ACOUSTIC_two_arm_cc144_cr_lr0", INSTR)
@@ -340,7 +349,19 @@ def _tree_is_bL_plus_dneff(bL):
                  'NUHIER': "os.environ.get('NUHIER', '0') == '1'",
                  'NQ': "int(os.environ.get('NQ', '12'))",
                  'LMAXNU': "int(os.environ.get('LMAXNU', '12'))",
-                 'QMAXNU': "float(os.environ.get('QMAXNU', '20'))"}
+                 'QMAXNU': "float(os.environ.get('QMAXNU', '20'))",
+                 # ⛭ tenth class -- r7983 (69): the radiation repair r7982 made at 69's r7981 order.  It adds
+                 #   two bindings, matched here on their EXACT value: the N_eff the file's FNU codes, and the
+                 #   default the repair moves DNEFF to.  ⛔ *Unlike the classes above, the repaired default is
+                 #   NOT inert unset: DNEFF now defaults to 3.044 minus the coded value.  What stays exact is
+                 #   that DNEFF=0 skips the block, so at DNEFF=0 -- the configuration the legs were produced
+                 #   under, which check_radiation_content asserts stays reachable -- the tree reduces to the
+                 #   blob.  That is what this row asserts, and a moved FNU or a moved default keeps it red.*
+                 '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
+                 'NEFF_DEFAULT': '3.044',
+                 #   and the read-out the gate reads back (what the background carries, after the block),
+                 #   which no landed line uses
+                 'N_EFF': "FNU / (1.0 - FNU) / 0.22710731766"}
         #: ninth class: names wholly r7882's, functions dropped whole, and two aliases renamed back to the landed names
         NAMES9 = {'_NH', 'I_PN', '_PSI'}
         FUNCS9 = {'_nuhier_moments', '_nuhier_rhs', '_nuhier_sigma', '_nuhier_seed'}
