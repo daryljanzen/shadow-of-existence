@@ -7,7 +7,7 @@ calculation", to follow A3--A5 in case one of those landed first.
   ⇒ ** Its premise turned out to be testable immediately, and testing it changed the item. **
 
 ** ⓵ THE ANOMALY BRIDGE IS NOT SPECULATIVE HERE -- THE CORPUS ALREADY USES IT, SUCCESSFULLY. **  P14:
-"the ** per-wall anomaly conditions ** together with the existence of the Yukawa couplings ... ** determine
+"the ** per-generation anomaly conditions ** together with the existence of the Yukawa couplings ... ** determine
 the hypercharge **."
   ⇒ *** So "an anomaly takes a representation-theoretic structure to a determined field quantity" is
       demonstrated in this corpus, for hypercharge.  A6 was never a question about whether the bridge
@@ -135,10 +135,10 @@ def main():
     #   repair that reaches the paper only through a local helper leaves the pin in force and takes it
     #   out of the counted backlog -- `routed blindness`, the class r7223 opened a bucket for.  The
     #   word-alignment is asserted beside it; the alignment is the part a helper may carry.*
-    check(f'⓵ the anomaly bridge is ALREADY USED: "the per-wall anomaly conditions together with the '
+    check(f'⓵ the anomaly bridge is ALREADY USED: "the per-generation anomaly conditions together with the '
           f'existence of the Yukawa couplings ... determine the hypercharges completely" -- RE-CUT from '
           f'a span that ended inside `hypercharges`, and word-aligned at all {_n_hc} occurrence(s)',
-          'per-wall anomaly conditions' in allp
+          'per-generation anomaly conditions' in allp
           and 'determine the hypercharges completely' in allp and _ok_hc)
     # the control: the span this replaces, shown to be the mid-word window it was called.  Routed
     # through the helper ON PURPOSE -- the retired literal must not be re-keyed to be refuted.
@@ -198,7 +198,7 @@ def main():
         print(f'  {len(FAILED)} check(s) FAILED')
         return 1
     print('  VERDICT: ** the corpus\'s own index argument stops exactly where a mod-2 index would begin. **')
-    print('  ⓵ ** The anomaly bridge is not speculative here ** -- P14 already uses per-wall anomaly')
+    print('  ⓵ ** The anomaly bridge is not speculative here ** -- P14 already uses per-generation anomaly')
     print('     conditions to DETERMINE the hypercharge.  A6 was never about whether the bridge type works.')
     print('  ⓶ ** And the corpus has already run the index argument on R: ** Atiyah--Singer needs a')
     print('     compact CONNECTED group, whose circle action kills the equivariant index; R is the')

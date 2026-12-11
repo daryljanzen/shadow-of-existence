@@ -641,7 +641,7 @@ r2089**. **Every locus confusion of the r2265–r2307 session was already covere
 ---
 
 ## ⌘ `STATE_matter_sector.md` — **READ BEFORE TOUCHING P13, P14 OR THE COLOUR QUESTION**
-*A **position**, not a log: what the corpus delivers (three generations, chirality, $S_3$, the correspondence, the per-wall anomaly condition, **hypercharge determined**); what is closed and by what (**P13's three routes**, the index obstruction, the compact-face adjudication); what is genuinely open (**the colour and isospin structure**, and the gap's exact shape — *the geometry supplies the grading, not the charging*); and **what was tried and failed, so it is not re-run**.*
+*A **position**, not a log: what the corpus delivers (three generations, chirality, $S_3$, the correspondence, the per-generation anomaly condition, **hypercharge determined**); what is closed and by what (**P13's three routes**, the index obstruction, the compact-face adjudication); what is genuinely open (**the colour and isospin structure**, and the gap's exact shape — *the geometry supplies the grading, not the charging*); and **what was tried and failed, so it is not re-run**.*
 
 *Working material for the colour input lives in `THE_QUANTUM_JOINT` **SKETCH 8**, where it can be erased. ***It does not belong in a paper until its complement exists.***
 
