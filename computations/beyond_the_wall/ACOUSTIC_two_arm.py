@@ -211,16 +211,42 @@ if _crom and ARM != 'lcdm':
 # scaled by (N0 + DNEFF)/N0, where N0 = FNU/(1 - FNU)/0.22710731766 is the N_eff this file codes
 # (FNU = 0.4052 gives N0 = 3.000), and Or and FNU are re-formed from the two -- so the expansion
 # rate's radiation term, z_eq and the free-streaming fraction all move together, as they must. **
-# *Applied after ORFAC, so the two compose.  Unset = byte-identical: nothing below runs.*
-_dneff = os.environ.get('DNEFF')
+# *Applied after ORFAC, so the two compose.*
+# ⛭⛭⛭ ** AND ITS DEFAULT IS NOW THE STANDARD MODEL's VALUE -- r7982+60, AT 69's ORDER r7981 ①.
+#    THIS CHANGES THE INSTRUMENT's DEFAULT OUTPUT. **
+# *`r7980` ② measured the one thermodynamic quantity on which this instrument and the reference
+#  differ: the SOUND HORIZON, by `+0.19579` per cent, with `theta_*` inheriting it exactly while the
+#  damping length, the projection and the timing agreed to `0.003` per cent or better.  `r7981`
+#  located the cause in this file: `FNU = 0.4052` codes `N_eff = 2.9996276551`, where the reference
+#  uses `3.044`.  Less radiation is a slower early expansion and a longer sound horizon.*
+#   ⇒ ** `r7982` ① MEASURED the repair before it was adopted: at the shared point `N_eff = 3.044`
+#   moves `r_s` by `-0.151842` per cent and leaves `+0.043654` against the reference, under the
+#   order's `0.05` adoption threshold.  3.044 is the value non-instantaneous neutrino decoupling
+#   forces; 3.000 is the instantaneous-decoupling approximation, which the world does not force, so
+#   least arbitrariness rules the approximation out and the control arm has to match the reference
+#   like for like. **
+# ⛔⛔ ** THE REPAIR IS A DEFAULT FOR THIS DELTA AND NOT A NEW LITERAL `FNU`, AND THAT CHOICE IS
+#    LOAD-BEARING. **  *`DNEFF` means "add this much to the `N_eff` this file's own `FNU` codes".
+#    Re-coding `FNU` would have kept the same default while silently changing what every existing
+#    `DNEFF=...` MEANS -- and `DNEFF=0.044` is the setting that made
+#    `bank/pol_grid_bvel1_nufd_dneff044`, which `r7982` ② and ③ read, as well as node `70`'s
+#    `PO-24` response banks.*  ⇒ ** So the delta keeps its meaning exactly, every banked
+#    configuration stays reproducible from the command that made it, and only the DEFAULT moves. **
+# ⌗ `DNEFF=0` is kept as the exact pre-repair instrument and skips this block entirely, so nothing
+#   banked before this revision becomes unreproducible; `corpus/check_radiation_content.py` asserts
+#   both ends.
+_n0_file = FNU / (1.0 - FNU) / 0.22710731766     # the N_eff this file's own FNU codes: 2.9996276551
+NEFF_DEFAULT = 3.044                             # the reference's value, cc66's `㊼ ①` bank
+_dneff = os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))
 DNEFF = None if _dneff is None else float(_dneff)
-if DNEFF is not None:
+if DNEFF:
     _og_dn = (1.0 - FNU) * OR
     _onu_dn = FNU * OR
     _n0_dn = FNU / (1.0 - FNU) / 0.22710731766
     _onu_dn = _onu_dn * (_n0_dn + DNEFF) / _n0_dn
     OR = _og_dn + _onu_dn
     FNU = _onu_dn / OR
+N_EFF = FNU / (1.0 - FNU) / 0.22710731766        # what this background actually carries
 OL = 1.0 - OM
 
 # ⛭⛭⛭ ** NUFD: THE MASSIVE-NEUTRINO BACKGROUND GIVEN ITS FERMI-DIRAC DENSITY -- r7864+60, AT 69's

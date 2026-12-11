@@ -1,0 +1,136 @@
+#!/usr/bin/env python3
+"""check_radiation_content.py -- THE INSTRUMENT's `N_eff` IS `3.044` AT ZERO MASS, BY DEFAULT.
+
+** WHY THIS GATE EXISTS. **  `r7980` ② compared this instrument's thermodynamics against the
+reference's at one shared point and found exactly ONE quantity differing: the SOUND HORIZON, by
+`+0.19579` per cent, with `theta_*` inheriting it while the damping length, the projection and the
+timing agreed to `0.003` per cent or better.  `r7981` located the cause in `ACOUSTIC_two_arm.py`:
+`FNU = 0.4052` codes `N_eff = 2.9996276551`, the INSTANTANEOUS-DECOUPLING approximation, where the
+reference uses `3.044`, the value non-instantaneous decoupling forces.  `r7982` ① measured the
+repair before it was adopted -- `r_s` moves `-0.151842` per cent and the gap falls to `+0.043654`,
+under the order's `0.05` threshold -- and `r7981` ruled it adopted as the DEFAULT on both arms.
+
+*** SO THE THING THIS GATE PROTECTS IS A DEFAULT, AND A DEFAULT IS EXACTLY WHAT NOTHING ELSE
+CHECKS. ***  Every receipt that reads the background reads it through whatever default is in force;
+none of them asserts what that default IS.  A later edit that re-codes `FNU`, reorders the block, or
+drops the delta's default would move every spectrum in the corpus and no gate would say so.
+
+** AND THE REPAIR IS A DEFAULT FOR THE DELTA, NOT A NEW LITERAL `FNU` -- WHICH IS THE SECOND THING
+THIS GATE ASSERTS. **  `DNEFF` means "add this much to the `N_eff` this file's own `FNU` codes".
+Re-coding `FNU` would have reached the same default while silently changing what every existing
+`DNEFF=...` MEANS, and `DNEFF=0.044` is the setting that made `bank/pol_grid_bvel1_nufd_dneff044`
+and node `70`'s `PO-24` response banks.  ⇒ *So the gate checks three configurations and not one:*
+
+  * UNSET          -> `N_eff = 3.044`           the repaired default
+  * `DNEFF=0`      -> `N_eff = 2.9996276551`    the exact pre-repair instrument, still reachable
+  * `DNEFF=0.044`  -> `N_eff = 3.0436276551`    the delta's meaning unchanged, so the banks taken
+                                                 at that setting stay reproducible from it
+
+** AND IT CARRIES ITS OWN FAILABILITY rather than asserting it. **  The three readings must DIFFER
+from one another; a gate that only checked the default would pass on a tree where the knob had been
+removed and every setting collapsed onto one number.
+
+⌗ The background is built with the cheap switches (`NOPROJ`, `NK=1`) so this costs seconds, and at
+`MNU=0`, which is where the order states the requirement.
+
+rc=0 green, rc=1 red.  Imports the live module in three subprocesses; writes nothing.
+"""
+import os
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+BW = os.path.join(ROOT, 'computations', 'beyond_the_wall')
+TARGET = 3.044
+CODED = 2.9996276550606042           #: FNU = 0.4052 through the file's own 0.22710731766
+BANKED_DELTA = 0.044                 #: the setting that made pol_grid_bvel1_nufd_dneff044
+#: ⌗ `N_eff` is computed from `FNU` through the file's OWN conversion rather than read off a name
+#:   the file may or may not export, so this gate works on a tree from either side of the repair.
+WORKER = (
+    'import json, ACOUSTIC_two_arm as A\n'
+    'n = float(A.FNU) / (1.0 - float(A.FNU)) / 0.22710731766\n'
+    'print("@@" + json.dumps(dict(n_eff=n, fnu=float(A.FNU), orad=float(A.OR),'
+    ' exported=getattr(A, "N_EFF", None),'
+    ' dneff=(None if A.DNEFF is None else float(A.DNEFF)), mnu=float(A.MNU))))\n')
+FAILS = []
+
+
+def arm(name, ok, got=None):
+    print('  [%s] %s%s' % ('PASS' if ok else 'FAIL', name,
+                           ('   (%s)' % got) if got is not None else ''))
+    if not ok:
+        FAILS.append(name)
+    return bool(ok)
+
+
+def read(label, extra):
+    env = dict(os.environ)
+    for k in ('DNEFF', 'NEFF', 'YHE', 'ORFAC', 'LH0', 'LOM', 'WBH2', 'NS'):
+        env.pop(k, None)
+    env.update(ARM='lcdm', MNU='0.0', NOPROJ='1', NK='1', BVEL='1', NUFD='1', HIER='1',
+               OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1', MKL_NUM_THREADS='1')
+    env.update({k: str(v) for k, v in extra.items()})
+    p = subprocess.run([sys.executable, '-c', WORKER], cwd=BW, env=env,
+                       capture_output=True, text=True, timeout=900)
+    if p.returncode != 0:
+        print('  ⛔ the background would not build for %s:\n%s' % (label, p.stderr[-1500:]))
+        return None
+    import json
+    lines = [ln for ln in p.stdout.splitlines() if ln.startswith('@@')]
+    return json.loads(lines[-1][2:]) if lines else None
+
+
+def main():
+    print(__doc__)
+    print('=' * 100)
+    got = {}
+    for label, extra in (('unset', {}), ('DNEFF=0', {'DNEFF': '0'}),
+                         ('DNEFF=%g' % BANKED_DELTA, {'DNEFF': repr(BANKED_DELTA)})):
+        got[label] = read(label, extra)
+        if got[label] is None:
+            arm('the background builds for `%s`' % label, False)
+            return 1
+        print('    %-14s  N_eff %.10f   FNU %.10f   Omega_r %.12e   MNU %.4f'
+              % (label, got[label]['n_eff'], got[label]['fnu'], got[label]['orad'],
+                 got[label]['mnu']))
+
+    u, z, b = got['unset'], got['DNEFF=0'], got['DNEFF=%g' % BANKED_DELTA]
+    arm('⓵ the DEFAULT is the reference`s value: with nothing set the background carries '
+        '`N_eff = %.10f` against the required `%.3f`' % (u['n_eff'], TARGET),
+        u['n_eff'] is not None and abs(u['n_eff'] - TARGET) < 1e-09,
+        'at MNU %.4f, with the delta defaulting to %.10f'
+        % (u['mnu'], u['dneff'] if u['dneff'] is not None else float('nan')))
+    arm('⓶ the PRE-REPAIR instrument is still exactly reachable: `DNEFF=0` returns the file`s own '
+        'coded `%.10f`, so nothing banked before the repair becomes unreproducible' % CODED,
+        abs(z['n_eff'] - CODED) < 1e-09,
+        'it came back %.10f' % z['n_eff'])
+    arm('⓷ the DELTA`S MEANING is unchanged: `DNEFF=%g` returns `%.10f`, which is the coded value '
+        'PLUS the delta, so `bank/pol_grid_bvel1_nufd_dneff044` and node `70`s `PO-24` banks stay '
+        'reproducible from the command that made them'
+        % (BANKED_DELTA, b['n_eff']),
+        abs(b['n_eff'] - (CODED + BANKED_DELTA)) < 1e-09,
+        'coded + %g = %.10f, read %.10f' % (BANKED_DELTA, CODED + BANKED_DELTA, b['n_eff']))
+    arm('⓸ and the gate CAN FAIL: the three settings return three different backgrounds, so a tree '
+        'where the knob had been removed and they collapsed onto one number would be caught here '
+        'and not pass as green',
+        len({round(v['n_eff'], 12) for v in (u, z, b)}) == 3
+        and len({round(v['orad'], 18) for v in (u, z, b)}) == 3,
+        'N_eff %.10f / %.10f / %.10f' % (u['n_eff'], z['n_eff'], b['n_eff']))
+    arm('⓹ the repaired default is NOT the banked delta`s setting either, and the difference is '
+        'the `3.7e-04` the file`s coded value sits away from `3.000`: `%.10f` against `%.10f`'
+        % (u['n_eff'], b['n_eff']),
+        abs(u['n_eff'] - b['n_eff']) > 1e-06
+        and abs(abs(u['n_eff'] - b['n_eff']) - abs(TARGET - CODED - BANKED_DELTA)) < 1e-12,
+        'they differ by %.3e' % abs(u['n_eff'] - b['n_eff']))
+
+    print('\n  %d arm(s) checked, %d failed' % (5, len(FAILS)))
+    if FAILS:
+        print('  ⛔ THE INSTRUMENT`S RADIATION CONTENT IS NOT WHAT `r7981` RULED.')
+        return 1
+    print('  the instrument carries N_eff = %.10f by default, at zero mass.' % u['n_eff'])
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
