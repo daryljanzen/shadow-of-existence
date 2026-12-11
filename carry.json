@@ -6434,6 +6434,11 @@
     "since": "47217e8df9cfe5b63f2fadd797ae44f1f940ec92",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_residual_does_not_sit_at_ell_A_it_sits_four_per_cent_off_and_the_visibility_width_candidate_predicts_an_ell_dependence_the_ratio_does_not_have.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48850034143",
+    "since": "0b0377ef7bd8ba2d2be8d28a105457f7f52a98c4",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_residual_is_contrast_and_the_lensing_potential_is_derived.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48834884726",
     "since": "47217e8df9cfe5b63f2fadd797ae44f1f940ec92",
