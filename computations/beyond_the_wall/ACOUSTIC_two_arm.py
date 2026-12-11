@@ -1021,8 +1021,37 @@ _YP = 0.2454
 # ⛭ ** YHE: THE PRIMORDIAL HELIUM FRACTION, MADE SETTABLE -- r7801+70 (70), for PO-24's Y_He response bank. **
 # *Helium enters this instrument only here: through the ionisation history and n_H, so through the
 # opacity and the diffusion damping, which is the channel `r7801` names.  Unset = byte-identical.*
+# ⛭⛭⛭ ** AND `YHE=bbn` COMPUTES IT FROM NUCLEOSYNTHESIS INSTEAD OF READING A LITERAL -- r7984+60,
+#    AT 69's ORDER r7983 ②. **
+# *`0.2454` is a fixed approximation of a quantity the reference COMPUTES: CAMB takes `Y_He` from its
+#  BBN table as a function of `omega_b h^2` and the departure of `N_eff` from the Standard Model's
+#  value.  At the shared point the literal sits `-0.07543374` per cent below the reference's
+#  `0.2455852542`.*  ⇒ `Y_He_bbn` below is a quadratic in `(omega_b h^2, Delta N_eff)` FITTED TO
+#  CAMB's OWN TABLE, so the instrument needs no new runtime dependency; `r7984` ② measures the fit
+#  against the table over `omega_b h^2` in `[0.019, 0.025]` and `Delta N_eff` in `[-0.6, 0.6]` at a
+#  worst-case `4.4988e-05` relative, and gates it at the shared point.
+#  ⛔ ** THE TWO DELTAS ARE OVER DIFFERENT BASELINES AND THAT IS A TRAP. **  *This file's `DNEFF` is a
+#  delta on the `N_eff` its own `FNU` codes (`2.9996276551`).  CAMB's `delta_neff` is a delta on the
+#  STANDARD value.  So the argument below is `N_EFF - NEFF_DEFAULT`, formed from this file's own two
+#  numbers, and NOT `DNEFF`.*
+#  ⌗ *Default unset = byte-identical: nothing computes unless `YHE=bbn` is asked for, so every
+#  configuration banked under the literal stays reproducible from the command that made it.*
+_YHE_BBN_W0 = 0.0222
+_YHE_BBN_C = (0.2455833431, 0.0096678134563, 0.0133761207207,
+              -0.0058149707632, -0.000955079975244, 2.27067967233e-06)
+
+
+def Y_He_bbn(ombh2, dneff):
+    """CAMB's BBN helium mass fraction, as a quadratic in (omega_b h^2, Delta N_eff) fitted to it"""
+    u = (ombh2 - _YHE_BBN_W0) / _YHE_BBN_W0
+    c = _YHE_BBN_C
+    return (c[0] + c[1] * u + c[2] * dneff
+            + c[3] * u * u + c[4] * dneff * dneff + c[5] * u * dneff)
+
+
 _yhe = os.environ.get('YHE')
-YHE = None if _yhe is None else float(_yhe)
+YHE = None if _yhe is None else (Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT)
+                                 if _yhe.strip().lower() == 'bbn' else float(_yhe))
 if YHE is not None:
     _YP = YHE
 # ⛭⛭⛭ ** LEAFREC: RECOMBINATION'S OWN RATE, SPLIT OUT OF `LEAFGEOM` AT r7095's ORDER. **
