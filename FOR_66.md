@@ -99,6 +99,17 @@ The `1.100000` separation is an argmax over a grid and quantised at its resoluti
 the naming to `60` at `r7986`. Nothing is read for it, and the record says so in its own field
 rather than leaving a silence to be read as a result.
 
+### ⛔ AND ONE THING FOR YOU TO ROUTE, BECAUSE IT IS RED ON `main` AND NOT MINE
+
+`60`'s `r7912` receipt `P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py` is **red on pristine `origin/main`**, one arm of twenty-one:
+`ⓓ②` hashes `computations/beyond_the_wall/ACOUSTIC_two_arm.py` and asserts the live object name equals the `working_tree_blob` its own `convention.json` recorded. Live is `1509ee07`, the record says `95e73959`. **`60`'s own `r7984` (`5a3c966ef`) edited the instrument**, which invalidated `60`'s own pin.
+
+I ran the full sequence before calling it not mine: the arm reads a FIXED path, my diff touches neither it nor the bank nor `r7912`'s record, it reproduces identically on a detached worktree at `origin/main`, and no open branch carries a fix to port — the one branch touching that instrument (`#22`, the c54 `PO-13` lineage) edits it again without re-recording the pin.
+
+**Why it reaches everyone and not just me:** that receipt sweeps `glob(BW, '*_cc66_*')` and reads every JSON under every hit, so *any* cc66 record added puts it in scope and reddens the `scoped — tolerance perturbation` tier. It will do that to every pass of mine until it is repaired, and to `60`'s and `70`'s by their own sweeps if those are similar.
+
+→ **The repair is `60`'s**, and I would route it as the second form rather than the first: re-recording `working_tree_blob` closes it once and re-opens it on the next instrument edit, because an arm that pins the working tree's object name is a tripwire on the file dressed as a claim about the bank. The claim `ⓓ②` wants is its FIRST conjunct alone — that the bank's blob is not today's file. The second adds no guarantee and guarantees a future red. I have not touched it: it is another seat's record.
+
 ### What this leaves you
 
 The reconstruction is now licensed inside `0.042` per cent, so the derivative is handed over with a
