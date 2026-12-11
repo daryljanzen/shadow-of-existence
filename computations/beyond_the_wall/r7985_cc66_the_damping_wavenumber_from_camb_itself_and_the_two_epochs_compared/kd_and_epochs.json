@@ -1,0 +1,110 @@
+{
+  "arms_failed": [
+    "\u24b7\u24f6 reading the damping length at the peak instead of at z* moves k_D by less than 0.1 per cent",
+    "\u24b7\u24f8 both moves are smaller than the 0.042 per cent remainder 60 is chasing, so neither epoch choice accounts for it on its own"
+  ],
+  "arms_run": 10,
+  "camb_solves": 5,
+  "central_difference_check": {
+    "analytic": 0.000586037271099625,
+    "central": 0.0005861420931675757,
+    "relative": 0.00017883388545625323,
+    "step": 2.0
+  },
+  "configurations": {
+    "3.000 / 0.2454": {
+      "N_eff": 3.0,
+      "Y_He": 0.2454,
+      "Y_He_fixed": true,
+      "d_ln_kD_dz": 0.004188635393843488,
+      "dkD_dz": 0.0005858743574226284,
+      "hundred_theta_D": 0.1609359541966172,
+      "hundred_theta_star": 1.0414168512874953,
+      "kd": 0.13987236947950982,
+      "my_kD": 0.13986407377199123,
+      "r_s_my_quadrature": 145.34148086455278,
+      "r_star": 145.3414411357132,
+      "ratio_to_camb": 0.9999406908773373,
+      "z_star": 1089.8966608877488
+    },
+    "3.000 / BBN": {
+      "N_eff": 3.0,
+      "Y_He": 0.24499578278924763,
+      "Y_He_fixed": false,
+      "d_ln_kD_dz": 0.004189416111397771,
+      "dkD_dz": 0.0005860464992926141,
+      "hundred_theta_D": 0.16091870613726433,
+      "hundred_theta_star": 1.0414273470135944,
+      "kd": 0.13988739330481154,
+      "my_kD": 0.1398790942302288,
+      "r_s_my_quadrature": 145.34291281226717,
+      "r_star": 145.3428730834505,
+      "ratio_to_camb": 0.9999406731772844,
+      "z_star": 1089.8803350554083
+    },
+    "3.044 / 0.2454": {
+      "N_eff": 3.044,
+      "Y_He": 0.2454,
+      "Y_He_fixed": true,
+      "d_ln_kD_dz": 0.00418801897958689,
+      "dkD_dz": 0.0005861509746254615,
+      "hundred_theta_D": 0.16084073392839357,
+      "hundred_theta_star": 1.039863916437064,
+      "kd": 0.13995900627061628,
+      "my_kD": 0.1399507075589727,
+      "r_s_my_quadrature": 145.12077988607444,
+      "r_star": 145.12074010885254,
+      "ratio_to_camb": 0.9999407061262816,
+      "z_star": 1089.9162508313195
+    },
+    "3.044 / BBN": {
+      "N_eff": 3.044,
+      "Y_He": 0.2455852541506838,
+      "Y_He_fixed": false,
+      "d_ln_kD_dz": 0.0041876611959927226,
+      "dkD_dz": 0.0005860720168137085,
+      "hundred_theta_D": 0.16084864381668243,
+      "hundred_theta_star": 1.0398591072634318,
+      "kd": 0.13995210915690492,
+      "my_kD": 0.13994381199234043,
+      "r_s_my_quadrature": 145.12012375899033,
+      "r_star": 145.1200839817595,
+      "ratio_to_camb": 0.9999407142585097,
+      "z_star": 1089.923737170305
+    }
+  },
+  "correction_to_r7983": "r7983 reported this reconstruction 0.4592 per cent below CAMB`s kd and this seat told 69 it was ten times too coarse for the 0.042 remainder; that figure was taken on the 1e7 ceiling. On the converged 1e9 ceiling the gap is 0.006 per cent, INSIDE the remainder, so the reconstruction is usable at the precision 69 ruled it out for",
+  "d_ln_kD_dz_at_z_star": 0.0041876611959927226,
+  "derivative_method": "logarithmic: +0.5 * integrand(z*) / cumulative(z*) from CAMB`s own opacity, scaled onto CAMB`s own kd; a constant prefactor cancels in the ratio and \u24b6\u24f8 tests that it is constant. The sign is POSITIVE because the cumulative runs from z upward, and it is checked against a central difference of kd itself, not against its own algebra",
+  "dkD_dz_at_z_star": 0.0005860720168137085,
+  "item": "(1) kd from CAMB itself and (2) the two epochs compared",
+  "item_3": "STANDING BY -- see the module and PREDICTION.md: 60 has named no rung",
+  "kd_shift_Neff": 6.471585209338881e-05,
+  "kd_shift_Neff_percent": 0.046262819375277375,
+  "kd_shift_YHe": 6.897113711351599e-06,
+  "kd_shift_YHe_percent": 0.004928195618416166,
+  "point": {
+    "H0": 68.0372665001669,
+    "Om": 0.30267205000051683,
+    "Sigma": 0.0,
+    "ns": 0.9572983225385446,
+    "ombh2": 0.022206733902436996,
+    "tau": 0.05595512317446466
+  },
+  "reconstruction_gap_percent": 0.005930389014674464,
+  "reconstruction_ratio_mean": 0.9999406961098533,
+  "reconstruction_ratio_spread": 4.1083661731397485e-08,
+  "revision": "r7985",
+  "seconds": 1.971097707748413,
+  "two_epochs": {
+    "k_D_at_peak": 0.13929891593176413,
+    "k_D_at_z_star": 0.13994381199234043,
+    "k_D_percent": -0.4608249921129737,
+    "r_s_at_peak": 145.21660051523358,
+    "r_s_at_z_star": 145.12012375899033,
+    "r_s_percent": 0.06648061877585487,
+    "separation": 1.099999999999909,
+    "visibility_peak": 1088.823737170305,
+    "z_star": 1089.923737170305
+  }
+}
