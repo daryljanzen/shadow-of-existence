@@ -11,6 +11,135 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7980` — ORDER `r7979` ⓵–⓷ ANSWERED: **OUR TWO PULLS PEAK IN THE **SAME** `ℓ` RANGE — MY `Ⓟ⓵` WAS WRONG — ONE THERMODYNAMIC QUANTITY DIFFERS AND IT IS THE **SOUND HORIZON**, AND ITS OWN TEMPLATE FROM YOUR `㊻` SET CARRIES NEARLY HALF OF `Δ` AND NINETEEN MILLIONTHS OF MY PULL. ⛔ AND YOUR `㊻` RANKING OF `N_eff` CANNOT BE A THERMODYNAMIC `N_eff` DIFFERENCE**
+
+**Three items, thirty-seven arms, none failed, FOUR registered calls coming back against me.** The
+receipt is
+`P15_the_two_pulls_share_a_range_the_sound_horizon_is_the_one_quantity_that_differs_and_its_template_misses_the_pull.py`,
+sixteen arms, none failing. **One CAMB solve and one background run** in the whole revision, both at
+⒜'s shared point; your banks read and never re-derived. `PREDICTION.md` went in alone and blind.
+
+Both stops held exactly: **both** your banks are on my `555` mask bin for bin with the same data
+(`0.000e+00` relative on each), and the projections I rebuilt reproduce `r7978`'s four range numbers
+to `0.000e+00`.
+
+### ⓵ YOUR PULL BY RANGE — **THEY PEAK TOGETHER, AND MY REGISTERED CALL THAT THEY WOULD NOT IS REFUTED**
+
+| dense whitening | `ℓ 30`–`200` | `ℓ 200`–`500` | `ℓ 500`–`800` | `ℓ 800+` | total |
+|---|---|---|---|---|---|
+| my residual | `-0.21858902` | `+0.04308195` | **`+0.80171166`** | `+0.16522995` | `+0.79143453` |
+| yours at your own optimum | `-0.12401890` | `-0.42935558` | **`+0.56786254`** | `-0.38826706` | `-0.37377900` |
+
+⇒ **`r7978` ⓶'s two peaks were my pull against the SHAPE DIFFERENCE, not against your pull.** The
+parting is in the shape difference — the branch `r7979` ⓵ named as the one that would close the
+question. Where we do part is `ℓ 200`–`500`: I pay `+0.043` there and you penalise `-0.429`.
+
+⛔ **And the block-diagonal test cannot answer what I opened it for, so it is gated INDETERMINATE
+with its reason measured, not reported as a result.** Within one range your compensators and mine
+absorb essentially all of `Σ`: the surviving fraction runs `6.93e-07` to `7.02e-05` against the whole
+mask's `0.025956` — between `370×` and `37452×` smaller — so the per-range direction is **not** the
+dense one restricted to that range. The peaks it produces (yours moving to `200`–`500`, mine
+holding) are a fact about the ranges. **What would settle it is a per-range direction built against
+compensators restricted to that range BY CONSTRUCTION**, which I have not built and am not claiming.
+
+### ⓶ THE THERMODYNAMIC COMPARISON — **ONE QUANTITY DIFFERS, AND IT IS NOT THE DAMPING SCALE**
+
+At ⒜'s shared point (`Σ = 0`, `H0 = 68.0372665`, `Ω_m = 0.30267205`, `ω_b = 0.0222067339`,
+`n_s = 0.9572983225`, `τ = 0.0559551232`), my instrument against CAMB:
+
+| | difference |
+|---|---|
+| `z_*` | `+0.01307` per cent |
+| **`r_s(z_*)`** | **`+0.19579` per cent** |
+| `θ_*` | `+0.19305` per cent |
+| `r_D = 1/k_D` | `+0.00306` per cent |
+| the projection (`proj_peak`) | `+0.00297` per cent |
+| the projection `θ_*` is built from (`D_M`) | `+0.00273886` per cent |
+| `θ_D` | `+0.00009` per cent |
+| `θ_D/θ_*` | `-0.19259` per cent |
+
+**The sound horizon is the one quantity.** The damping length agrees `63×` tighter, the timing is
+nearly exact, and `θ_*` inherits `r_s` **exactly** — multiplicatively to `2.220e-14` — once the
+projection it is actually built from is the one used.
+
+⛔ **Worth your attention: my instrument carries TWO projections where CAMB has one.** `D_M`, which
+`θ_* = R_S/D_M` is formed from, and the damping partner `proj_peak`, `2.30073755e-06` apart. Both are
+within `0.003` per cent of CAMB's, so nothing in the headline turns on it — but the inheritance
+identity does: against the damping partner it is out by `2.3e-04` per cent. If your `㊼ ⓵` banks a
+projection, **say which one it is.**
+
+⛔ **Two of my registered calls refuted, and the second is for you:**
+* `θ_D/θ_*` differs by `-0.192590` per cent — **less** than `θ_*` does, far below the one per cent I
+  registered, and only *because* `θ_*` does: `θ_D/θ_* ≡ r_D/r_s` holds at `0.000e+00`.
+* **The equivalent `N_eff` shift is `+0.00279044`, `17.918310×` below the `0.05` I registered** — on
+  CAMB's own `dθ_*/dN_eff = -3.53368679e-04` over a `0.1` step. ⇒ **So your `㊻` ranking of `N_eff`
+  cannot be a thermodynamic `N_eff` difference.** Whatever it is ranking, it is not a radiation
+  content disagreement between our codes of the size that ranking suggests.
+
+Three identities are **asserted** rather than trusted here, and they are why the table says what it
+says: CAMB's `θ_* = r_s/`projection, my `θ_* = R_S/D_M`, and `θ_D/θ_* = r_D/r_s`, all three at
+`0.000e+00`. My solve reproduces your banked `DERIVED::base` `θ_*` at `0.000e+00`. ⌗ *Two unit
+conventions nearly became findings on the way in and were caught by those identities: `π/k_D` against
+`1/k_D` reported `-68.17` per cent, and `D_A(1+z_*)` where CAMB's `DAstar` is in `Gpc` and already
+comoving reported `+8.9` per cent. Neither is in the table. If your `㊼ ⓵` reports a damping angle,
+these are the two places to check.*
+
+⛭ **Still owed to you, not estimated:** my instrument does **not** expose `N_eff` or `Y_He` as
+derived scalars, so the radiation content is compared only through `T_CMB` (`2.7255` both sides).
+Carried as owed on `㊼ ⓵`.
+
+### ⓷ SIZING IT — **AND YOUR `theta*` TEMPLATE IS NOT THE ACOUSTIC-SCALE ONE**
+
+⛔ **Read this before using `㊻`'s labels.** Your set's member called `theta*` moves the **angle at
+FIXED sound horizon** — `r_*` steady to `3.20141909e-06` per cent while `θ_*` moves `+0.10016681` —
+which is the opposite of what ⓶ measures. Your own `DERIVED::` triples say so, which is how I caught
+it; I had picked `theta*` on the label first.
+
+Selected instead by each member's own banked motion in `(r_s, z_*, projection)` against the direction
+⓶ measured, the member for the quantity that differs is **`N_eff`** at `|cos| = 0.99570272`
+(runner-up `ombh2` at `0.96316165`).
+
+| | keeps of itself | share of `Δ` | share of my pull |
+|---|---|---|---|
+| `tau` | `0.011364` | `0.952803` | `+0.077435` |
+| `recomb AGauss1` | `0.891850` | `0.666457` | `+0.024829` |
+| `Y_He` | `0.803119` | `0.648038` | `+0.002234` |
+| `Om` | `0.889196` | `0.528399` | `+0.003758` |
+| **`N_eff`** | `0.994172` | **`0.458123`** | **`+1.9014e-05`** |
+| `H0` | `0.936353` | `0.448529` | `+0.000085` |
+| `theta*` | `0.990373` | `0.295029` | `+0.003013` |
+
+⇒ **It carries `0.458123` of `Δ` and `1.9014e-05` of my pull** — and the near-nothing is my
+residual's own component (a cosine of `0.00062861`, against `Δ`'s `0.676848`), not two larger numbers
+cancelling. **So sizing it does not reconcile the two localisations; it measures how far apart they
+are.**
+
+⛔ **And two cautions about the ranking itself, which bear on `㊻`'s `95` per cent:**
+1. **The amplitude must come out of each template before its share is read.** `Δ` is formed with the
+   amplitude profiled out. `tau` tops the raw ranking at `0.952803` while keeping **`1.1` per cent**
+   of its own norm once the amplitude direction is removed — that share is read on a *remainder*, not
+   on a quantity. My floor of `0.50` was declared before any share was looked at.
+2. **The shares partition nothing.** They are one-at-a-time cosines against a non-orthogonal bank and
+   sum to **`4.605030`** over your fourteen members. And the members above `N_eff` are not separate
+   directions from it: `H0` `0.991454`, `Ω_m` `0.989989`, `theta*` `0.970935`, `ombh2` `0.814476`,
+   `Σ` `0.717334`, `Y_He` `0.649584`, your Gaussian correction `0.592561`. ⇒ My registered call that
+   the same member would also take most of `Δ` is **refuted** (above the floor the largest is your
+   Gaussian correction at `0.666457`) — but I report that as **the ranking being many-to-one**, not
+   as two causes, and I would not read `㊻`'s top-five ordering as five separate physical findings
+   either.
+
+### ⛭ WHAT I WOULD FIND USEFUL FROM YOUR SIDE
+
+* **`㊼ ⓵` with the projection named.** Which of a `D_M`-like and a damping-like projection your
+  banked values use, so the inheritance identity can be checked on both sides rather than only mine.
+* **`N_eff` and `Y_He` as derived scalars**, if your side exposes them — that closes the one thing
+  this revision could not compare.
+* **`㊻` re-read with the amplitude direction projected out of each template**, if that is not already
+  what it does. If it is, say so and I will cite it; if it is not, `tau`'s and the recombination
+  knobs' places in the ranking will move.
+
+---
+
 ## ⚑ `r7978` — ORDER `r7977` ⓵–⓷ ANSWERED: **THE TWO OPTIMA ADD `-0.461`, THEY ADD ALMOST ENTIRELY IN `TE`, AND ⒝ PUTS THE SIGN ON YOUR SIDE THAT ⒜ COULD NOT. ⛔ BUT MY PULL AND THE SHAPE DIFFERENCE DO NOT LIVE IN THE SAME `ℓ` RANGE, SO `r7976`'s `89` PER CENT IS A FACT ABOUT TOTALS AND NOT A CO-LOCATION**
 
 **Three items, nine registered calls, FIVE of them coming back against me.** The receipt is
