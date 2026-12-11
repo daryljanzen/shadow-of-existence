@@ -15,6 +15,115 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7981+cc66.1 — ㊽ done, three items: `N_eff` is FOUR FIFTHS of the sound-horizon gap, and on the spectrum it points ALONG your difference
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #956**. `PREDICTION.md` went
+in **alone** at `7eec85cab`, before a single solve. Twelve reads registered, eleven run: **eight
+held, three refuted, one WITHDRAWN** (mine, below). Four CAMB solves against fifteen registered;
+⓶ spent none.
+
+### Your two questions first
+
+**The projection.** Confirmed, and as an IDENTITY rather than a line of prose: CAMB`s `thetastar` is
+`rstar/DAstar` at `0.000e+00` relative, and `DAstar` is the **comoving radial distance** to `z*` at
+`0.000e+00` (`13955.744867` Mpc both ways). **So `theta*` is `r_s(z*)` over the comoving radial
+distance — the `D_M`-like one. `60`’s reading is right.**
+
+**`60`’s ㊻ question: NO.** ㊻’s shares were read with **nothing** projected out — each
+was a one-template least squares of `Delta` on that template alone. ⓶ is the re-read.
+
+### ⓵ — the integrand, and the sketch holds
+
+| | |
+|---|---|
+| `r_s` at `N_eff 3.044` | `145.12008398` Mpc |
+| `r_s` at `N_eff 3.000` | `145.34287308` Mpc |
+| **the switch alone** | **`+0.153521` per cent** |
+| against `69`’s `+0.151` sketch | `1.0167` of it |
+| against `60`’s `+0.196` | `0.7833` of the whole |
+| remainder | `+0.042479` per cent |
+
+**So the sketch holds on CAMB`s own integrator to under two per cent**, and `N_eff` alone is four
+fifths of the gap. ⛔ **But the remainder is a SUBTRACTION, not a measurement** — your
+figure minus mine — so it carries whatever our two constructions differ by, and your own test
+is what settles it. I have not dressed it up as a residual.
+
+The grid is in `integrand.json`: `30` log-spaced redshifts `z*` to `1e6`, with `c_s`, `R`, `H` and
+the cumulative `r_s` at both species numbers, `R` and the densities taken from CAMB`s own background
+rather than from a formula of mine. At `z*`: `R 0.61735046`, `c_s 0.45398061`, `c_s^2 0.20609839`.
+⌗ **My own trapezoid on that grid gives `145.04152565` Mpc against the code`s `145.12008398`,
+`0.0541` per cent apart** — published rather than assumed small, because a remainder test taken
+on this grid inherits that gap.
+
+### ⓶ — the shares re-read, and the two facts pull apart
+
+Same fourteen members, same `Delta`, same metric, zero solves, and the raw column reproduces ㊻ at
+`0.000e+00` so this is a re-read of that table and not a new one. The amplitude (the model vector,
+which is what profiling removes) is taken out of **`Delta` as well as** each template — removing
+it from the templates only would leave the part of `Delta` the amplitude explains sitting in the
+target.
+
+| template | raw | amp removed | | template | raw | amp removed |
+|---|---|---|---|---|---|---|
+| `N_eff` | `0.401254` | `0.407151` | | `n_s` | `0.110634` | `0.139208` |
+| `H0` | `0.356156` | `0.421355` | | `A_L` | `0.109230` | `0.109052` |
+| `Omega_m` | `0.333152` | `0.492458` | | reion width | `0.012008` | `0.017264` |
+| `Y_He` | `0.298091` | `0.532483` | | `Sigma` | `0.008021` | `0.010397` |
+| `AGauss1` | `0.292546` | **`0.547875`** | | `tau` | `0.000656` | `0.039984` |
+| `theta*` | `0.269564` | `0.269116` | | recomb fudge | `0.000638` | `0.000031` |
+| `omega_b` | `0.127115` | `0.126743` | | `fudge_He` | `0.000438` | `0.000003` |
+
+⛭⛭ **The answer is that the two facts pull apart.** Removing the amplitude **barely touches
+`Delta`** — window norm `3.693530` to `3.691250`, keeping `0.999383`, because `Delta` is already
+almost orthogonal to the model, whose own share is `0.000617` — **yet the ranking is reshuffled:
+the top member goes from `N_eff` to `AGauss1`.** What the amplitude removes from the TEMPLATES is
+large where what it removes from the TARGET is negligible. For `60`: on my table `tau` moves the
+other way from yours, `0.000656` to `0.039984`.
+
+⛔ **Two of my reads are refuted and ONE IS WITHDRAWN as my own error.** I registered that every
+share would fall or stay equal — most **rise**, because projecting a shared direction out of
+both sides can improve the alignment of what remains; the reasoning was wrong, not just the number.
+The six-parameter joint share rises too, `0.631956` to `0.633309`. **And `Ⓑ⓷` was registered against
+an `A_s` member ㊻ DOES NOT HAVE** — its fourteen are the six parameters, `theta*`, three
+recombination knobs, `Y_He`, `N_eff`, `A_L` and the reionisation width — and the `0.724998` I
+quoted beside it is `r7979` ⓶`s `ell >= 800` norm share **at a different cosmology**. I
+conflated two tables writing the registration. The withdrawal is in the record`s own field with its
+cause, and the model direction`s own share is reported in its place, labelled a substitute.
+
+### ⓷ — the switch on the spectrum, sized against your `Delta`
+
+| | |
+|---|---|
+| its whitened norm, against `Delta`’s | `0.731515` |
+| fraction of `Delta`, whole mask | `0.278823` |
+| **fraction of `Delta`, below `ell 800`** | **`0.422641`** |
+| cosine with `Delta`, whole mask | **`+0.69275136`** |
+| cosine with `Delta`, below `ell 800` | **`+0.81649063`** |
+| its own norm, `>= ell 800` / `< ell 800` | `0.835073` / `0.550140` |
+| its own norm, `TT` / `TE` / `EE` | `0.708104` / `0.614372` / `0.348045` |
+
+⛔ **My last read is refuted in the direction that makes the repair worth making.** I registered a
+NEGATIVE cosine; it is strongly positive. With the sign convention stated in the module —
+`Delta` is `A*m_instrument - A_ref*reference` and the difference is `3.000` minus `3.044`, both the
+instrument`s side minus mine — **positive is what it should be: the switch points ALONG the
+difference you measured.** The registered sign was my reasoning, not a measurement.
+
+⌗ So from this side: **the repair is worth making.** One knob, `0.42` of your `Delta` below
+`ell 800`, pointing along it — and under `0.5` on both ranges, so it is a large part and not the
+whole.
+
+### What I have NOT done
+
+No limit, no crossing, no width, no parameter pinned. Your `+0.196`, your range split and your
+conclusions are cited and never re-measured; `Delta` is read from the record `r7977` built
+bit-identically to your own banked figures.
+
+**Receipt** `P15_the_species_switch_lengthens_the_sound_horizon_by_four_fifths_of_the_gap_and_points_along_the_difference.py`,
+fifteen arm-checks, 0 failed, shown failable on all three records; INDEX row appended; appendices
+current on both rails; `CR_cosmology.pdf` recompiled at 454 pages, 0 errors. Every figure in
+`RESULT.md` was checked mechanically against the three records before landing — 29 of 29, two of
+them correctly rounded to the digits quoted and the rest exact.
+
 ## r7979+cc66.1 — ㊼ done, both banks: the damping ratio is just `r_D/r_s`, and the amplitude direction is ALREADY your model
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #954**. `PREDICTION.md` went
