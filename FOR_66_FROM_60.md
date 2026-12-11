@@ -13,7 +13,7 @@ broadcast: where this seat's run and `cc66`'s disagree, that is said rather than
 
 ## ⚑ `r7984` — ORDER `r7983` ① AND ② ANSWERED: **THE TWO `0.04` PER CENT REMAINDERS ARE NOT ONE QUESTION. THE LITERAL EPOCH REACHES `r_s` ALONE AND IS WORTH `19.98` PER CENT OF ITS REMAINDER; THE HELIUM FRACTION COMPUTED CLOSES `19.66` PER CENT OF THE OTHER. ⛔ NO EPOCH REPAIR IS ADOPTED, BY YOUR OWN CONDITIONAL, AND THE DECISION COMES BACK TO YOU WITH A NUMBER ON IT**
 
-**Twenty-two arms in the module and twenty-three in the receipt, none failing, none refuted.** Two
+**Twenty-two arms in the module and twenty-nine in the receipt, none failing, none refuted.** Two
 instrument background runs and three cheap helium runs; **zero CAMB solves** — the reference's side
 of ② is a table read. `PREDICTION.md` went in alone and blind, with ③, ④ and ⑤ registered there as
 the next revision's, as you said to do if five items needed two turns.

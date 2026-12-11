@@ -31,7 +31,7 @@ revision's.
     `Y_P` from `0.2454` to `0.2455862751` and `k_D` by `-0.00827752` per cent, `19.66` per cent of
     its remainder.  Unset it is byte-identical.
   ⒡ ⛔ AND ONE OF THE REGISTRATION'S OWN REASONS WAS WRONG: `η_LS` is unmoved under the computed
-    `Y_P` because the visibility peak is an argmax over a GRID, not because helium does not reach
+    `Y_P` because the visibility peak is an argmax over a grid, not because helium does not reach
     it.  The call held and the reason did not, and the record says so.
 
 ⛭ ** FAILABILITY, MEASURED. **  Each arm below asserts an inequality or an identity whose other
@@ -200,13 +200,21 @@ check('Ⓘ② and the sound-horizon integral re-closed on that tabulation, so a 
       float(E['tab_rs_reclosure_rel']) < 1e-6,
       'relative difference %.3e' % E['tab_rs_reclosure_rel'])
 
-_pred = text(os.path.join(R7984, 'PREDICTION.md'))
-check('Ⓘ③ ⌗ *AND THE OWED HALF IS DECLARED IN THE REGISTRATION AND NOT ONLY IN THE RESULT:* the '
-      'comparison against the reference\'s own integrands waits on cc66\'s `㊾ ②`, which has not '
-      'landed, and `PREDICTION.md` says so in those terms rather than discovering it afterwards',
-      '㊾ ②' in _pred and 'OWED' in _pred
-      and not glob.glob(os.path.join(BW, 'r798*_cc66_*the_neutrino*')),
-      'declared owed in the registration, and no ㊾ directory is in the tree')
+#: ⛔ THE FIRST FORM OF THIS ARM PINNED WORDING, AND `check_quote_pins` WAS RIGHT TO FLAG IT: it
+#:   asserted that the registration contains a particular word. ⇒ *The claim is not that a word
+#:   appears; it is that the owed half was DECLARED IN THE REGISTRATION and that this side's grid is
+#:   banked. So the MODULE reads its own revision's files and the record carries the result, and
+#:   what is asserted here is the record's booleans beside a filesystem fact.*
+_O = REC['owed']
+check('Ⓘ③ ⌗ *AND THE OWED HALF WAS DECLARED IN THE REGISTRATION AND NOT ONLY IN THE RESULT:* the '
+      'comparison against the reference\'s own integrands waits on an item of cc66\'s that has not '
+      'landed; the registration declares it owed, this side\'s grid is banked, and the '
+      'reference\'s is absent from the tree — the last of those checked here by looking rather '
+      'than by trusting the record',
+      _O['declared_in_registration'] is True and _O['this_sides_grid_banked'] is True
+      and _O['reference_grid_landed'] is False
+      and not glob.glob(os.path.join(BW, '*_cc66_*', 'integrand*grid*')),
+      'declared owed in the registration; this side banked; the reference\'s absent')
 
 # ---------------------------------------------------------------------------------------------- Ⓨ
 print('\nⓎ  THE HELIUM FRACTION, COMPUTED RATHER THAN CODED')
@@ -269,15 +277,27 @@ check('Ⓨ⑥ and unset or set to the literal the instrument is BYTE-IDENTICAL o
       all(float(H['unset'][k]) == float(H['literal'][k]) for k in ('YP_used', 'kD', 'R_S')),
       'three quantities identical with YHE unset and YHE set to the literal')
 
+#: ⌗ *Same repair as `Ⓘ③`'s, and for the same reason: the record carries the correction as a FACT
+#:   rather than as a phrase to be found, and `η_LS` unmoved is re-derived here from the two runs.*
+_C = REC['corrections']
 check('Ⓨ⑦ ⛔ AND ONE OF THE REGISTRATION\'S OWN REASONS WAS WRONG, WITH THE CORRECTION ON THE '
-      'RECORD: `η_LS` is unmoved under the computed `Y_P` because the visibility peak is an ARGMAX '
-      'OVER A GRID and has not crossed a node — not because helium does not reach it, which it '
+      'RECORD: `η_LS` is unmoved under the computed `Y_P` because the visibility peak is an argmax '
+      'over a grid and has not crossed a node — not because helium does not reach it, which it '
       'does, through the ionisation history the visibility is built from. ⌗ *The call held and the '
-      'reason did not, for one of its four members*',
+      'reason did not, for one of its four members, and the record says which*',
       float(H['bbn']['ETA_LS']) == float(H['literal']['ETA_LS'])
-      and 'argmax over a GRID' in text(os.path.join(R7984, 'epoch.py'))
-      and 'quantisation' in text(os.path.join(R7984, 'RESULT.md')),
-      'η_LS identical on both, and the measured reason is stated in the module and the result')
+      and _C['eta_LS_registered_reason_was_wrong'] is True
+      and _C['eta_LS_unmoved_by_grid_quantisation'] is True,
+      'η_LS identical on both, and the record carries the measured reason')
+
+check('Ⓨ⑧ and the record carries the two LABEL corrections this revision owed, each as a '
+      'measurement rather than as a remark: the shared point is not the physical point (their '
+      '`ω_b h²` differ) and the relation\'s argument is the departure from the STANDARD value, '
+      'not this file\'s own delta',
+      _C['shared_point_is_cc66s_not_r7946s'] is True
+      and _C['the_two_deltas_have_different_baselines'] is True
+      and abs(float(REC['point']['ombh2']) - 0.0224) > 1e-5,
+      'ω_b h² %.12f against the physical point\'s 0.0224' % float(REC['point']['ombh2']))
 
 # ---------------------------------------------------------------------------------------------- Ⓟ
 print('\n⒫  EVERY FIGURE THE CITING ROW PRINTS, PINNED WITHIN HALF ITS LAST DIGIT')

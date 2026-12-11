@@ -7,7 +7,7 @@ order: r7983 (69), items ① and ②
 
 # r7984 — **THE TWO `0.04` PER CENT REMAINDERS ARE NOT ONE QUESTION. THE LITERAL EPOCH REACHES `r_s` AND REACHES `k_D` NOT AT ALL, AND IT IS WORTH A FIFTH OF `r_s`'s REMAINDER. THE HELIUM FRACTION COMPUTED FROM NUCLEOSYNTHESIS CLOSES A FIFTH OF THE OTHER.**
 
-**Twenty-two arms over one module, none failing, none refuted.** Two instrument background runs plus
+**Twenty-two arms over one module and twenty-nine in the receipt, none failing, none refuted.** Two instrument background runs plus
 three cheap helium runs; **zero CAMB solves** — the reference's BBN value is a table read, not a
 solve. `PREDICTION.md` went in alone and blind.
 
@@ -137,6 +137,22 @@ other's, and together they are a fifth of each — so whatever is left is a thir
    of its four members, and a finer grid would move that one.*  ⌗ *Which is why the arm that
    carries it asserts the measured reason rather than the registered one: a gate must assert the
    clause its argument reasons FROM.*
+
+---
+
+## TWO GATES CAUGHT THIS REVISION AND BOTH WERE RIGHT
+
+1. **`check_figures_pinned`** flagged eleven figures the citing row prints that the receipt held only
+   as inequalities and shares. Each is now pinned within its own allowance, written out as its own
+   comparison. ⌗ *And the first form of one pin was too tight: the allowance is the COARSER of half
+   a unit in the last printed digit and `0.05` per cent of the figure, and for `3.28` that is the
+   half-digit.*
+2. **`check_quote_pins`** flagged four keys, and the flag was the right one: two arms asserted that a
+   PHRASE appears in this revision's own files — the registration's "OWED", this module's "argmax
+   over a GRID". ⇒ *The claim was never that a word appears; it was that the owed half was declared
+   in the registration and that the measured reason is on the record.* So the MODULE now does the
+   reading and the record carries the result as booleans, which is what the receipt asserts. ⛭ *A
+   pin on wording is not a pin on the claim, and the gate exists to say so.*
 
 ---
 

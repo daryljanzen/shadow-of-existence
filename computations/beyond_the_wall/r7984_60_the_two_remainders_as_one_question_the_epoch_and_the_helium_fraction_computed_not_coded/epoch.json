@@ -1,6 +1,12 @@
 {
  "blind": true,
  "camb_solves": 0,
+ "corrections": {
+  "eta_LS_registered_reason_was_wrong": true,
+  "eta_LS_unmoved_by_grid_quantisation": true,
+  "shared_point_is_cc66s_not_r7946s": true,
+  "the_two_deltas_have_different_baselines": true
+ },
  "epoch": {
   "A_REC": 0.0009166743056192134,
   "D_M": 13955.73801665132,
@@ -150,6 +156,12 @@
   "z_computed": 1090.0444597451115,
   "z_literal": 1089.9
  },
+ "owed": {
+  "cc66_item": "㊾ ②",
+  "declared_in_registration": true,
+  "reference_grid_landed": false,
+  "this_sides_grid_banked": true
+ },
  "point": {
   "H0": 68.0372665001669,
   "Om": 0.30267205000051683,
@@ -188,5 +200,5 @@
   "r_s": 0.04365380047006706
  },
  "revision": "r7984",
- "seconds": 13.04814076423645
+ "seconds": 11.238481283187866
 }

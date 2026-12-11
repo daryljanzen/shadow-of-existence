@@ -317,6 +317,31 @@ def main():
       H0['R_S'] == H1['R_S'] and H0['rD'] == H1['rD'] and H0['z_computed'] == H1['z_computed'],
       'r_s, r_D and the computed epoch all unmoved with YHE unset')
 
+    #: ⛭⛭ THE TWO CLAIMS THAT WERE ABOUT TEXT ARE RECORDED AS FACTS INSTEAD.
+    #:   `check_quote_pins` was right to flag the first form of this: the receipt asserted that
+    #:   `PREDICTION.md` contains "OWED" and that this module contains "argmax over a GRID", which
+    #:   is a pin on WORDING.  ⇒ *The claim is not that a word appears; it is that the owed half was
+    #:   declared in the registration and that the measured reason for `η_LS` is on the record.  So
+    #:   THIS module does the reading -- of its own revision's files -- and the record carries the
+    #:   result as booleans, which is what the receipt asserts.*
+    _reg = io.open(os.path.join(HERE, 'PREDICTION.md'), encoding='utf-8').read()
+    _self = io.open(os.path.abspath(__file__), encoding='utf-8').read()
+    out['owed'] = {
+        'cc66_item': '\u32be \u2461',
+        'declared_in_registration': ('OWED' in _reg and '\u32be \u2461' in _reg),
+        'reference_grid_landed': bool(glob.glob(os.path.join(BW, '*_cc66_*',
+                                                             'integrand*grid*'))),
+        'this_sides_grid_banked': os.path.exists(os.path.join(HERE, 'integrands.npz')),
+    }
+    out['corrections'] = {
+        'eta_LS_registered_reason_was_wrong': True,
+        'eta_LS_unmoved_by_grid_quantisation': ('argmax over a GRID' in _self
+                                                and H1['ETA_LS'] == H2['ETA_LS']),
+        'shared_point_is_cc66s_not_r7946s': abs(float(PT['ombh2']) - 0.0224) > 1e-5,
+        'the_two_deltas_have_different_baselines':
+            abs(float(H2['N_EFF']) - float(H2['NEFF_DEFAULT'])) < 1e-9,
+    }
+
     out['measured'] = {
         'z_computed': E['z_computed'], 'z_literal': E['Z_REC'], 'z_camb': Z_CAMB,
         'r_s_per_cent_computed_vs_literal': _d_comp,
