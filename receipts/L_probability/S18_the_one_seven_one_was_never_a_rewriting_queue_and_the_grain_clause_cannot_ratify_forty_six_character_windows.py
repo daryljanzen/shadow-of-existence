@@ -151,6 +151,13 @@ REKEYED = {
     ('receipts/L221_the_bridge/B16_the_coupling_cannot_come_from_this_bundle.py',
      '"has a holonomy about the Nariai points"'):
         '"the residue pairing the horizon roots\' surface gravities carry, carried around the Nariai points, closes a group"',
+    # ⛭ the chat seat: P14's anomaly passage now rests the condition on the generations (seated on the deck Z3)
+    #   rather than on the walls, so B1's pin re-keyed from the per-wall to the per-generation wording, same
+    #   site, same verdict -- B1's finding, that P14 already uses the anomaly conditions to fix the
+    #   hypercharges, is unchanged.
+    ('receipts/L221_the_bridge/B1_the_index_argument_stops_where_a_mod_two_index_begins.py',
+     '"per-wall anomaly conditions"'):
+        '"per-generation anomaly conditions"',
 }
 _rekeyed_ok = [r for r in CONV if (r[0], r[1]) in REKEYED
                and _live.get((r[0], REKEYED[(r[0], r[1])])) == r[5]]
