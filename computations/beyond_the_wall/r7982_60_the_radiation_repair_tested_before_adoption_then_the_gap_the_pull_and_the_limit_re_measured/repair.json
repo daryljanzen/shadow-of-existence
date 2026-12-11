@@ -1,0 +1,272 @@
+{
+ "DNEFF_applied": 0.04437234493939579,
+ "FNU_coded": 0.4052,
+ "N0_coded": 2.9996276550606042,
+ "blind": true,
+ "camb_bank": {
+  "H_at_z_star": 1552893.5274618866,
+  "N_eff": 3.044,
+  "T_CMB": 2.7255,
+  "Y_He": 0.2455852541506838,
+  "eta_0": 14237.372581171045,
+  "eta_at_z_star": 281.62771575545327,
+  "hundred_theta_D": 0.16084864381668243,
+  "hundred_theta_star": 1.0398591072634318,
+  "k_D": 0.13995210915690492,
+  "r_D": 22.44762635243782,
+  "r_drag": 147.85028371729044,
+  "r_s_at_z_star": 145.1200839817595,
+  "z_drag": 1059.3972317567766,
+  "z_star": 1089.923737170305
+ },
+ "camb_solves": 0,
+ "conversion": 0.22710731766,
+ "failed": [],
+ "instrument_repaired": {
+  "D_M": 13955.73801665132,
+  "ETA_LS_W": 38.04598722037565,
+  "H0": 68.0372665001669,
+  "MNU": 0.0,
+  "OM": 0.30267205000051683,
+  "OMBH2": 0.022206733902436996,
+  "ONU": 0.0,
+  "OR": 9.018820845472787e-05,
+  "R_S": 145.1834344136629,
+  "Z_REC": 1089.9,
+  "asked_OM": 0.30267205000051683,
+  "eff": {
+   "0.5": {
+    "k": 0.07000551435170582,
+    "rD_eff": 9.938075651743894,
+    "suppression": 0.6162968979954085
+   },
+   "1": {
+    "k": 0.14001102870341164,
+    "rD_eff": 8.146194344661547,
+    "suppression": 0.2722946887067677
+   },
+   "2": {
+    "k": 0.2800220574068233,
+    "rD_eff": 6.702436037144193,
+    "suppression": 0.029525807089133126
+   }
+  },
+  "eta_0": 14237.498982519106,
+  "eta_LS": 281.73307212169783,
+  "eta_rec": 281.76096586778675,
+  "k_peak": 0.14001102870341164,
+  "kd2_peak": 51.012370699456774,
+  "kd2_vis": 3270095.5887292055,
+  "proj_peak": 13955.765910397407,
+  "proj_vis": 13943.916354821604,
+  "rD_peak": 7.142294498230718,
+  "rD_vis": 8.146194344661547,
+  "rb_cancellation": 2.220446049250313e-16,
+  "tag": "r7982 (1) N_eff 3.044000",
+  "theta_d|as_is": 0.0005117809043292653,
+  "theta_d|b_and_c": 0.0005842113605224483,
+  "theta_d|b_numerator": 0.0005837153185976286,
+  "theta_d|c_projection": 0.0005122158163090971,
+  "theta_star": 0.01040313555903937,
+  "vis_norm": 0.9999651669951685,
+  "window": {
+   "0.0001": {
+    "W": 0.9990568077843556,
+    "eta_hi": 1086.032353359919,
+    "eta_lo": 235.86454547283378,
+    "n": 2392,
+    "proj_vis": 13942.193437870263,
+    "rD_naive": 112.34416159854821
+   },
+   "0.001": {
+    "W": 0.9953235987654703,
+    "eta_hi": 609.568588170168,
+    "eta_lo": 240.4869551351224,
+    "n": 1039,
+    "proj_vis": 13943.916354821604,
+    "rD_naive": 46.34490423754078
+   },
+   "0.01": {
+    "W": 0.9793993398310509,
+    "eta_hi": 399.0711635490245,
+    "eta_lo": 246.53164469349983,
+    "n": 430,
+    "proj_vis": 13946.587841031991,
+    "rD_naive": 17.373528509969496
+   }
+  },
+  "z_LS_computed": 1090.0444597451115
+ },
+ "instrument_runs": 1,
+ "instrument_unrepaired": {
+  "D_M": 13956.127095471105,
+  "ETA_LS_W": 38.0480288147084,
+  "H0": 68.0372665001669,
+  "MNU": 0.0,
+  "OM": 0.30267205000051683,
+  "OMBH2": 0.022206733902436996,
+  "ONU": 0.0,
+  "OR": 8.965084410442469e-05,
+  "R_S": 145.40421940023816,
+  "Z_REC": 1089.9,
+  "asked_OM": 0.30267205000051683,
+  "eff": {
+   "0.5": {
+    "k": 0.06997391587625616,
+    "rD_eff": 9.943801303652029,
+    "suppression": 0.6162226192139377
+   },
+   "1": {
+    "k": 0.13994783175251232,
+    "rD_eff": 8.150901273748161,
+    "suppression": 0.27220531024232597
+   },
+   "2": {
+    "k": 0.27989566350502465,
+    "rD_eff": 6.706299222173013,
+    "suppression": 0.029499866986259473
+   }
+  },
+  "eta_0": 14238.304894016885,
+  "eta_LS": 282.14568916010614,
+  "eta_rec": 282.1777985457799,
+  "k_peak": 0.13994783175251232,
+  "kd2_peak": 51.058452930896166,
+  "kd2_vis": 3270143.2259835145,
+  "proj_peak": 13956.159204856778,
+  "proj_vis": 13944.2930792187,
+  "rD_peak": 7.145519780316627,
+  "rD_vis": 8.150901273748161,
+  "rb_cancellation": 2.220446049250313e-16,
+  "tag": "r7980 (2) zero mass",
+  "theta_d|as_is": 0.0005119975829617914,
+  "theta_d|b_and_c": 0.0005845331296066575,
+  "theta_d|b_numerator": 0.000584036134448196,
+  "theta_d|c_projection": 0.0005124332757295281,
+  "theta_star": 0.010418665465394278,
+  "vis_norm": 0.9999652054967139,
+  "window": {
+   "0.0001": {
+    "W": 0.9990573787572213,
+    "eta_hi": 1086.8437191384717,
+    "eta_lo": 236.27470114985022,
+    "n": 2393,
+    "proj_vis": 13942.571139190086,
+    "rD_naive": 112.39380279402869
+   },
+   "0.001": {
+    "W": 0.9953291027363657,
+    "eta_hi": 610.354386318759,
+    "eta_lo": 240.89735885631012,
+    "n": 1040,
+    "proj_vis": 13944.2930792187,
+    "rD_naive": 46.39544058043081
+   },
+   "0.01": {
+    "W": 0.9793831817733362,
+    "eta_hi": 399.490077093319,
+    "eta_lo": 246.9423727801423,
+    "n": 430,
+    "proj_vis": 13946.968886060376,
+    "rD_naive": 17.37526970759268
+   }
+  },
+  "z_LS_computed": 1090.0661727798513
+ },
+ "item": "(1) the repair tested before it is adopted",
+ "locating": {
+  "camb_H_at_z_star": 1552893.5274618866,
+  "camb_eta_0": 14237.372581171045,
+  "camb_eta_at_z_star": 281.62771575545327,
+  "camb_eta_projection": 13955.74486541559,
+  "eta_at_z_star_per_cent": 0.037409800367815826,
+  "eta_projection_per_cent": 0.0001507979833448303,
+  "instrument_eta_0": 14237.498982519106,
+  "instrument_eta_LS": 281.73307212169783,
+  "instrument_eta_projection": 13955.765910397407,
+  "remainder_per_cent": 0.04365380047006706
+ },
+ "massive_overshoot_per_cent": 0.4852606212656374,
+ "ran": [
+  "Ⓢ⓵ the file`s coded neutrino number is read from its CONSTRUCTION: `FNU = 0.4052` with the file`s own `0.22710731766` gives `N0 = 2.9996276551`, which is `3.000` to `3.7e-04` and NOT exactly -- so the `ΔN_eff` this repair applies is `0.04437234` and not `0.044`",
+  "Ⓢ⓷ the UNREPAIRED side is `r7980` ②`s committed record and is not re-run",
+  "Ⓢ⓸ `cc66`s `㊼ ①` is the SAME CAMB configuration `r7980` ② measured for itself: `z_*`, `r_s(z_*)` and `θ_*` agree to `1e-9` relative, and it reports `N_eff = 3.044`",
+  "Ⓢ⓹ the damping length is compared on `k_D` ITSELF, because `cc66` banks `r_D` as `π/k_D` (`22.44762635`) where this seat banks `1/k_D` (`7.14530139`) -- a factor `3.14159265` -- while the two `k_D` agree to `0.000e+00` relative",
+  "Ⓩ⓵ `r7948`s module-level mass default is overridden to ZERO for this item, and the override is asserted rather than assumed",
+  "Ⓢ⓶ the repair is visible in the background the worker RETURNS: `Ω_r` comes back `9.018820845473e-05` against the analytic re-formed `9.018820845473e-05` (`0.000e+00` relative), and it differs from the unrepaired `8.965084410442e-05` by `0.599397` per cent",
+  "Ⓡ⓵ the sound horizon FALLS and the gap closes from `+0.19579` per cent to below `0.08` per cent in magnitude -- at least half of it removed, with the sign right",
+  "Ⓡ⓶ it closes to under `0.05` per cent, the order`s adoption threshold",
+  "Ⓡ⓷ `θ_*` INHERITS whatever the sound horizon does -- the identity `θ_* = R_S/D_M` holding to `1e-12` on the repaired run -- and the projection moves by less than a TENTH of what `r_s` moves",
+  "Ⓡ⓸ the instrument`s own visibility-peak `z_*` moves by less than `0.05` per cent, the neutrino number not entering the ionisation history",
+  "Ⓡ⓹ the repair does not lose the damping agreement it already had: `k_D` stays within `0.05` per cent, against the `+0.00306` per cent `r7980` ② measured on `1/k_D`",
+  "Ⓡ⓺ the uniform scaling OVERSHOOTS the reference`s massive density rather than closing on it, by about `0.49` per cent",
+  "Ⓡ⓺ᵈ and that is reported as a SECOND repair with its own ruling to seek, not folded into this one: at `Σ = 0` the massive sector carries no density at all, so nothing in this item`s table depends on it",
+  "Ⓨ⓵ the remainder is located only as far as the LANDED bank reaches -- `η(z_*)` and the conformal projection, code against code -- and the redshift-resolved comparison of the integrand, `c_s(z)` and `H(z)` that the order asks for is reported as OWED on `㊽ ①` rather than estimated from a sketch of this seat`s own",
+  "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+ ],
+ "reference_massive_N_eff": 3.0293,
+ "refuted": {},
+ "revision": "r7982",
+ "seconds": 5.470998048782349,
+ "shared_point": {
+  "H0": 68.0372665001669,
+  "NS": 0.9572983225385446,
+  "OM": 0.30267205000051683,
+  "Sigma": 0.0,
+  "TAU": 0.05595512317446466,
+  "WB": 0.022206733902436996
+ },
+ "table": {
+  "k_D  [1/Mpc]": {
+   "after": 0.14001102870341164,
+   "after_per_cent": 0.04209979175138212,
+   "before": 0.13994783175251232,
+   "before_per_cent": -0.0030563343549228073,
+   "camb": 0.13995210915690492,
+   "moved_per_cent": 0.045157506270676606
+  },
+  "r_s(z_*)  [Mpc]": {
+   "after": 145.1834344136629,
+   "after_per_cent": 0.04365380047006706,
+   "before": 145.40421940023816,
+   "before_per_cent": 0.1957933117750832,
+   "camb": 145.1200839817595,
+   "moved_per_cent": -0.15184221440475154
+  },
+  "the projection D_M [Mpc]": {
+   "after": 13955.73801665132,
+   "after_per_cent": -4.9083341047140294e-05,
+   "before": 13956.127095471105,
+   "before_per_cent": 0.0027388640132963715,
+   "camb": 13955.744866597168,
+   "moved_per_cent": -0.0027878709983442107
+  },
+  "theta_*": {
+   "after": 0.01040313555903937,
+   "after_per_cent": 0.04370290526196641,
+   "before": 0.010418665465394278,
+   "before_per_cent": 0.19304916040778775,
+   "camb": 0.010398591072634317,
+   "moved_per_cent": -0.14905849896506007
+  },
+  "theta_D  (1/k_D over D_M)": {
+   "after": 0.0005117819272408864,
+   "after_per_cent": -0.042033012575470874,
+   "before": 0.0005119987609338565,
+   "before_per_cent": 0.000317555058892971,
+   "camb": 0.0005119971350610527,
+   "moved_per_cent": -0.042350433148430344
+  },
+  "z_*": {
+   "after": 1090.0444597451115,
+   "after_per_cent": 0.01107624053768852,
+   "before": 1090.0661727798513,
+   "before_per_cent": 0.013068401456783896,
+   "camb": 1089.923737170305,
+   "moved_per_cent": -0.0019919006095214797
+  }
+ },
+ "target_N_eff": 3.044,
+ "threshold_per_cent": 0.05,
+ "uniform_scale": 1.0147926176319038
+}
