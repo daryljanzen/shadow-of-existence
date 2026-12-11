@@ -1,0 +1,74 @@
+{
+  "arms_failed": [
+    "\u24b7\u24f5 the amplitude response is NOT a pure rescaling of the model: its whitened cosine against the model vector is below 0.999",
+    "\u24b7\u24f8 each response is dominated by ell >= 800 EXCEPT the amplitude`s"
+  ],
+  "arms_run": 5,
+  "bins": 555,
+  "camb_solves": 9,
+  "cosines": {
+    "As_with_damping": -0.13656751504537593,
+    "As_with_model": 0.9994699884445458,
+    "damping_with_Y_He": 0.5432232155393396,
+    "theta_star_with_As": -0.13727139147510414,
+    "theta_star_with_damping": 0.31965941480853727
+  },
+  "damping_choice": "N_eff at fixed theta*, chosen from r7977`s own measurement -- N_eff took 0.401254 of 60`s Delta below ell 800 against Y_He`s 0.298091 -- with Y_He banked beside it",
+  "handed_over": "responses_for_sixty.npz",
+  "hundred_theta_star_base": 1.0413044693645304,
+  "hundred_theta_star_on_damping_arms": [
+    1.0413057844644922,
+    1.0413062810888412
+  ],
+  "item": "(2) the three physical response vectors for 60",
+  "optimum": {
+    "H0": 68.62531028212106,
+    "Om": 0.29899472289103174,
+    "Sigma": 0.0,
+    "ns": 0.9681191319566581,
+    "ombh2": 0.022497665426709966,
+    "tau": 0.056205043213159986
+  },
+  "revision": "r7979",
+  "seconds": 9.180405855178833,
+  "steps": {
+    "A_s": 2.1000000000000002e-11,
+    "Y_He (the alternative)": 0.01,
+    "damping (N_eff at fixed theta*)": 0.1,
+    "theta* (H0 at fixed w_b, w_c)": 0.5
+  },
+  "table": {
+    "A_s": {
+      "norm": 304043737130.25446,
+      "share_EE": 0.36706766439399385,
+      "share_TE": 0.19092818345027837,
+      "share_TT": 0.91038879525218,
+      "share_at_or_above_800": 0.7249984374722546,
+      "share_below_800": 0.6887505104628159
+    },
+    "Y_He (the alternative)": {
+      "norm": 238.52746280496993,
+      "share_EE": 0.2905237375330273,
+      "share_TE": 0.33786118191021347,
+      "share_TT": 0.895235041588562,
+      "share_at_or_above_800": 0.8911095210319881,
+      "share_below_800": 0.45378830034074336
+    },
+    "damping (N_eff at fixed theta*)": {
+      "norm": 30.398138730861014,
+      "share_EE": 0.5470166228314581,
+      "share_TE": 0.3367092638085169,
+      "share_TT": 0.7664200454134749,
+      "share_at_or_above_800": 0.6656872145191619,
+      "share_below_800": 0.746230884127506
+    },
+    "theta* (H0 at fixed w_b, w_c)": {
+      "norm": 10.697586976237293,
+      "share_EE": 0.34812403994983454,
+      "share_TE": 0.6050684255012849,
+      "share_TT": 0.7160320197242593,
+      "share_at_or_above_800": 0.8459848510322279,
+      "share_below_800": 0.5332069315228183
+    }
+  }
+}
