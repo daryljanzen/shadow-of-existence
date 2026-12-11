@@ -40,7 +40,7 @@ BARY = (GAS[0] + STARS[0], GAS[1] + STARS[1])
 # dynamical masses that do not use R0
 M_VIR = 6.3e14             # Kashibadze et al. 2020a, internal motions within 1.7 Mpc
 M_NAM = 6.3e14             # Shaya et al. 2017, numerical action
-M_SZ = (7.6e14, 8.7e14)    # Planck XL, gas mass / cosmic baryon fraction
+M_SZ = (7.6e14, 8.7e14)    # Planck XL's own total: gas mass / their adopted f_b = 0.1834
 
 rb = [r_max(m, L73) for m in BARY]
 rd = r_max(M_VIR, L73)
@@ -65,6 +65,7 @@ gas_growth = GAS[1] / GAS[0]
 print(f'Planck fitted gas profile, 2.5 -> 5 Mpc: x{gas_growth:.2f}')
 fb = 0.157
 print(f'cosmic baryon fraction x virial mass: {fb * M_VIR:.2e} Msun')
+print(f'Planck gas (1.41-1.58e14) / f_b = {fb}: {1.41e14/fb:.2e} - {1.58e14/fb:.2e} Msun')
 print(f'Planck H0 and Omega_L move every bound by x{(L73 / LPl) ** (1 / 3):.3f}')
 
 # the figures the note prints
