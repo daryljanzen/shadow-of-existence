@@ -6592,6 +6592,20 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48860218817",
     "since": "75ab3e3e13498769d1420a68c553d0fb46ec92fd"
    }
+  },
+  "tolerance": {
+   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48860218817",
+    "since": "75ab3e3e13498769d1420a68c553d0fb46ec92fd"
+   },
+   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48860218817",
+    "since": "75ab3e3e13498769d1420a68c553d0fb46ec92fd"
+   },
+   "receipts/P15_CR_cosmology/P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48860218817",
+    "since": "75ab3e3e13498769d1420a68c553d0fb46ec92fd"
+   }
   }
  }
 }
