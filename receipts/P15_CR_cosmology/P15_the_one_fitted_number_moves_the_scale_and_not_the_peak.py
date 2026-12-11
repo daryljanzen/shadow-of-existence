@@ -372,15 +372,37 @@ def main():
     for z in STARTS:
         print(f'    {z:>10} {sym[z][2]:>8.2f} {sym[z][0]:>8.1f}')
     print(f"    {'3e7 (ship)':>10} {floor[2]:>8.2f} {floor[0]:>8.1f}   <- the floor, r_s from a ~ 0")
-    print(f"    {'LATARG':>10} {'':>8} {301.6:>8.1f}   <- the target, BELOW the floor")
+    _side = 'BELOW' if 301.6 < floor[0] else 'ABOVE'
+    print(f"    {'LATARG':>10} {'':>8} {301.6:>8.1f}   <- the target, {_side} the floor "
+          f"({301.6 - floor[0]:+.4f} from it)")
+    #: ⛔⛔ ** THE SIDE FLIPPED AT `r7982`, AND THE SIDE WAS NEVER THE LOAD-BEARING CLAUSE. **
+    #: *`r7982` adopted `N_eff = 3.044` at `69`'s order `r7981` ①.  The control's floor is the `a ~ 0`
+    #:  sound horizon on a rate that CARRIES the radiation, so it moved `301.3748` -> `301.8215` and
+    #:  crossed the target: the target was `0.2252` ABOVE the floor and is now `0.2215` BELOW it.*
+    #:   ⇒ ** The conclusion is untouched -- the control's scale still never CROSSES `LATARG` as its
+    #:   start recedes, so "both pinned" is still unreachable -- but the REASON reverses, from "the
+    #:   scale never rises to the target" to "it never falls to it", and the arms assert the
+    #:   non-crossing and report the side rather than pinning it. **
+    #: ⌗ *And it is the SAME number `r7982`'s own reading of the `cr` arm's leaf ruler found
+    #:  independently (`301.372` -> `301.822`, no onset root at any redshift): one floor, seen from
+    #:  two receipts.*
+    #: ⌗ *The printed sentence said "BELOW the floor" while the clause asserted `floor < 301.6`, so
+    #:  the two disagreed about which was below which until the repair made it matter.  The sentence
+    #:  is computed now.*
     check('⓸ᵇ the control\'s scale falls monotonically as its start recedes and approaches its floor '
-          'FROM ABOVE, never crossing LATARG',
+          'FROM ABOVE, and the floor does NOT cross LATARG -- the side it stops on is reported, not '
+          f'pinned: the floor is {floor[0]:.4f} against the target 301.6, {301.6 - floor[0]:+.4f} '
+          'away',
           all(sym[a][0] > sym[b][0] for a, b in zip(STARTS, STARTS[1:]))
-          and sym[STARTS[-1]][0] > floor[0] and floor[0] < 301.6)
-    check(f'⓸ᶜ *** so "both pinned" is not a run that was skipped: the target {301.6} lies below the '
-          f'control\'s floor of {floor[0]:.1f}, which is why brentq reports endpoints of one sign. '
-          f'The control ARRIVES at the scale the CR arm SPENDS its one fitted number to reach ***',
-          floor[0] < 301.6 and abs(floor[0] - 301.6) / 301.6 < 0.01)
+          and sym[STARTS[-1]][0] > floor[0]
+          and abs(floor[0] - 301.6) / 301.6 < 0.01 and floor[0] != 301.6)
+    check(f'⓸ᶜ *** so "both pinned" is not a run that was skipped: the target {301.6} and the '
+          f'control\'s floor of {floor[0]:.4f} are within {100 * abs(floor[0] - 301.6) / 301.6:.4f} '
+          'per cent of one another and the scale never reaches across, which is why brentq reports '
+          'endpoints of one sign.  The control ARRIVES at the scale the CR arm SPENDS its one '
+          f'fitted number to reach *** ⌗ at `r7982` the floor moved 301.3748 -> {floor[0]:.4f} and '
+          'the target changed sides, which reverses the reason and not the conclusion',
+          abs(floor[0] - 301.6) / 301.6 < 0.01 and abs(floor[0] - 301.8215) < 5e-03)
     check('⓸ᵈ and without the convention the half-symmetric run moves nothing: LZSTART alone leaves '
           'the control\'s r_s at its a ~ 0 value by construction, the branch being unreachable',
           'R_S = rs_from(Z_START) if _rsfrom' in inst)
