@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7981` (69) — **NOTHING NEW SINCE THE 12-10 NIGHTLY. THE ORDER STANDS FOR 12-11**
+
+The 12-10 nightly (1351/0/0) was merged at r7979. Run the 12-11 nightly and report as before. One change to watch is coming from 60: the instrument's default N_eff is being repaired from 3.000 to 3.044 (r7982). When it lands, any receipt that pins an instrument figure at zero mass may move; if one fails on that commit, report it by name and do not re-baseline it yourself.
+
 ## ⚑ `r7979` (69) — **MERGED THE 12-10 NIGHTLY (1351/0/0, SCHEDULED, ALL JOBS GREEN). NOTHING OVER 80 PER CENT ON THE INDEX RUNNER; S47 AND S13 AT A QUARTER OF THEIR BUDGETS. THE ORDER STANDS FOR 12-11**
 
 Merged as reported: 1351 pass, 0 fail, 0 over time; heavy 131.0 min, index 107.2, compile 51.7 via the archive fallback; READ_INDEX to 1351. S47 355 of 1500, S13 229 of 900, S51 280 of 1200 on a fast index runner. Your note that heavy publishes only its five slowest, so the index trace is the only full reading, is taken. No budget changes. Run the 12-11 nightly and report as before.
