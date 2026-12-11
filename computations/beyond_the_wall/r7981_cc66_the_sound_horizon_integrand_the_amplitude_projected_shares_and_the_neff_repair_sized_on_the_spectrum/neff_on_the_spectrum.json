@@ -1,0 +1,37 @@
+{
+  "N_eff_instrument": 3.0,
+  "N_eff_reference": 3.044,
+  "arms_failed": [
+    "\u24b8\u24f8 the difference vector`s whitened cosine with Delta is NEGATIVE"
+  ],
+  "arms_run": 4,
+  "bins": 555,
+  "camb_solves": 2,
+  "cosine_below_800": 0.8164906339751715,
+  "cosine_whole_mask": 0.6927513617520998,
+  "delta_norm_whitened": 7.33148292226815,
+  "fraction_below_800": 0.42264132064129933,
+  "fraction_whole_mask": 0.27882349539754736,
+  "item": "(3) the N_eff switch carried to the spectrum",
+  "norm_ratio_to_delta": 0.7315148735543322,
+  "norm_whitened": 5.363088802848732,
+  "own_share_at_or_above_800": 0.8350727497643282,
+  "own_share_below_800": 0.5501395301203541,
+  "own_share_by_block": {
+    "EE": 0.3480447391707212,
+    "TE": 0.6143720910151783,
+    "TT": 0.7081043661193048
+  },
+  "point": {
+    "H0": 68.0372665001669,
+    "Om": 0.30267205000051683,
+    "Sigma": 0.0,
+    "ns": 0.9572983225385446,
+    "ombh2": 0.022206733902436996,
+    "tau": 0.05595512317446466
+  },
+  "revision": "r7981",
+  "seconds": 1.5251069068908691,
+  "sign_convention": "Delta is A*m_instrument - A_ref*reference, and the difference is 3.000 minus 3.044, so both are the instrument`s side minus this seat`s; a positive cosine means the switch points along Delta",
+  "window_bins": 156
+}
