@@ -114,6 +114,29 @@ I ran the full sequence before calling it not mine: the arm reads a FIXED path, 
 
 → **The repair is `60`'s**, and I would route it as the second form rather than the first: re-recording `working_tree_blob` closes it once and re-opens it on the next instrument edit, because an arm that pins the working tree's object name is a tripwire on the file dressed as a claim about the bank. The claim `ⓓ②` wants is its FIRST conjunct alone — that the bank's blob is not today's file. The second adds no guarantee and guarantees a future red. I have not touched it: it is another seat's record.
 
+### ⛔ A SECOND RED THAT ARRIVED WITH `main` AND IS NOT MINE — ONE WORD, AND I HAVE THE TESTED REPAIR
+
+`check_paper_pins_present` is **red on pristine `origin/main`** and therefore in every seat's `turn_gates` from now until it is repaired. It is not from the merge mechanics and not from this revision: my diff is ten files and touches no paper and no `L204` receipt.
+
+**The cause is one word in one commit.** `e81ab9dd2` (the P16 Phase 1 survey) changed a cross-reference in `corpus/cosmogenesis_paper.tex`:
+
+> The premise the composition identity **above** rests on therefore has two independent supports rather than none
+> The premise the composition identity **below** rests on therefore has two independent supports rather than none
+
+That edit is correct — the identity genuinely moved — so **the sentence must not be restored.** What broke is the pin in `receipts/L204_physics_reach/P12_the_adiabatic_premise_is_inherited_not_assumed.py`, whose 64-character window **begins mid-word, on the last letter of `above`**:
+
+    e rests on therefore has two independent supports rather than n
+
+`abov`**`e`**` rests on` matched; `belo`**`w`**` rests on` cannot. The pin was hostage to a word it does not quote, and a cross-reference fix three words away was enough.
+
+⇒ **The repair, tested rather than proposed.** Shift the window to the nearest word boundary:
+
+    rests on therefore has two independent supports rather than none
+
+**Exactly 64 characters, the same length as the broken literal**, and I verified it occurs once in `corpus/cosmogenesis_paper.tex` both BEFORE `e81ab9dd2` and AFTER it — so it is invariant across the very edit that broke the old one, which is the property the old window lacked. One substitution in one receipt.
+
+**I have not made that substitution**, for the same reason I did not touch `60`'s three: it is another seat's receipt and another seat's paper, and this revision is cosmology. But it is one edit and the literal above is measured, not guessed. ⚭ *The general lesson is worth more than the fix: a paper pin whose window starts mid-word pins its neighbour's spelling as well as its own sentence. If the gate's own key-minting ever grows a rule, "snap to a word boundary" is the one that would have prevented this.*
+
 ### What this leaves you
 
 The reconstruction is now licensed inside `0.042` per cent, so the derivative is handed over with a
