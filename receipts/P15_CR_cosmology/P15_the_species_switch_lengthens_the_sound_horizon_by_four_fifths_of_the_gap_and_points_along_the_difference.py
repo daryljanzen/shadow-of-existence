@@ -82,8 +82,13 @@ def main():
         'constructions differ by',
         abs(float(IN['N_eff_share_of_sixty_total']) - 0.7833) < 5e-5
         and abs(float(IN['remainder_percent_not_measured_here']) - 0.042479) < 5e-7
-        and 'NOT measured here' in open(
-            os.path.join(DIR, 'integrand.py'), encoding='utf-8').read())
+        #: the FIELD NAME carries the clause, which is why this arm reads the record's own key
+        #: and not the module's prose.  A first form of this receipt asserted the sentence "NOT
+        #: measured here" out of `integrand.py`, which MINTED A QUOTE-PIN KEY -- the ratchet
+        #: caught it on the push, and the header's claim to mint none was false while it stood.
+        #: Asserting the key is the same force without pinning anybody's wording.
+        and 'remainder_percent_not_measured_here' in IN
+        and not any(k == 'remainder_percent' or k == 'remainder' for k in IN))
     #: THE INTEGRAND FIGURES THE INDEX ROW PRINTS
     arm('the integrand is banked from CAMB`s own background and not from a formula of this seat`s: '
         'at last scattering the density ratio is `0.61735046` and the sound speed `0.45398061`, so '
