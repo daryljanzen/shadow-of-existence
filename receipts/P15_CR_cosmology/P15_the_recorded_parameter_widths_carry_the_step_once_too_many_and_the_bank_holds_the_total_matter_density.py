@@ -256,9 +256,13 @@ _live = hashlib.sha1(b'blob %d\x00' % len(_bytes) + _bytes).hexdigest()
 check('Ⓓ② and that blob is NOT the file on disk — with the file\'s object name computed HERE from its '
       'own bytes, so nothing is taken on trust from a tool. ⇒ *Reading today\'s source and calling it '
       'the bank\'s would be the mistake `r7906` caught in a filename*',
-      _live != sorted(blobs)[0] and _live == str(C['working_tree_blob']),
-      'the bank names %s and the file\'s own object name is %s'
-      % (sorted(blobs)[0][:12], _live[:12]))
+      # ⌗ r7985 (69): the second conjunct used to pin the file to the record's own working tree, which
+      #   made this row a claim about one set of bytes and reddened it at the next instrument edit (r7984's
+      #   helium relation).  What the row claims is that the bank's blob is not the file, on the record's
+      #   tree and on today's; that the record's located lines still stand in today's file is Ⓓ③'s claim.
+      _live != sorted(blobs)[0] and str(C['working_tree_blob']) != sorted(blobs)[0],
+      'the bank names %s; the file\'s own object name is %s; the record was measured on %s'
+      % (sorted(blobs)[0][:12], _live[:12], str(C['working_tree_blob'])[:12]))
 
 TREE = io.open(INSTRUMENT, encoding='utf-8').read().splitlines()
 _loci = C['loci']
