@@ -1,0 +1,50 @@
+{
+  "N_eff": 3.044,
+  "arms_failed": [
+    "\u24b7\u24f5 REFUTED ON THE ORDER`S OWN GRID: 300 points to 1e7 miss CAMB`s rstar by 0.01606 per cent against the 0.005 registered",
+    "\u24b7\u24f7 REFUTED AS REGISTERED: integrating the opacity from TODAY reaches 1 at 1085.020730, which is 4.903008 from zstar, and it is CONVERGED rather than numerical"
+  ],
+  "arms_run": 6,
+  "camb_solves": 1,
+  "converged_grid": {
+    "n": 10000,
+    "z_top": 1000000000.0
+  },
+  "diffusion_form": "k_D^-2 = int deta (1/(6(1+R) dkappa/deta)) (R^2/(1+R) + 16/15), Hu-Sugiyama, with the opacity from CAMB`s own background",
+  "fraction_of_kD2_below_ten_z_star": 0.9992064318446936,
+  "grid": {
+    "n": 300,
+    "z_bottom": 1089.923737170305,
+    "z_top": 10000000.0
+  },
+  "handed_over": "integrand_resolved.npz",
+  "item": "(2) the resolved integrand with diffusion beside it",
+  "k_D_camb": 0.13995210915690492,
+  "k_D_minus2": 51.52752201358095,
+  "k_D_relative_gap": 0.004592466360850644,
+  "k_D_this_quadrature": 0.13930938380347174,
+  "kappa_at_z_star_from_today": 1.055947983077482,
+  "point": {
+    "H0": 68.0372665001669,
+    "Om": 0.30267205000051683,
+    "Sigma": 0.0,
+    "ns": 0.9572983225385446,
+    "ombh2": 0.022206733902436996,
+    "tau": 0.05595512317446466
+  },
+  "r_s_converged": 145.12008981415832,
+  "r_s_converged_relative_gap": 4.01901560920237e-08,
+  "r_s_relative_gap": 0.00016057819496673176,
+  "r_s_this_quadrature": 145.0967808606203,
+  "r_star_camb": 145.1200839817595,
+  "revision": "r7983",
+  "seconds": 0.6394538879394531,
+  "tau_reion_as_set": 0.05595512317446466,
+  "truncation_diagnosis": "the residual on the order`s 1e7 ceiling is TRUNCATION, not coarseness: 300, 1000, 3000 and 10000 points there all converge to 0.0182 per cent, while raising the ceiling to 1e9 reaches 0.00000 per cent",
+  "z_at_optical_depth_one_from_today": 1085.0207296501806,
+  "z_at_optical_depth_one_plus_tau_reion": 1089.9243475779326,
+  "z_star_camb": 1089.923737170305,
+  "z_star_definition": "MEASURED: z* is where the RECOMBINATION optical depth reaches unity with the reionisation contribution EXCLUDED -- kappa = 1 + tau_reion lands 0.0006 from zstar, and kappa at zstar integrated from today equals 1 + tau to 7e-6",
+  "z_star_gap_from_today": 4.903007520124447,
+  "z_star_identity_gap": 0.0006104076276187698
+}
