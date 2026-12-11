@@ -35,9 +35,16 @@ by toggling it would have returned exactly zero.*  This receipt asserts the repa
 ===================================================================================================
 
 ** (1) THE SIGNATURE'S SIZE, MEASURED RATHER THAN RECALLED. **  At the visibility peak
-$r_D = 7.1033$ Mpc on the control and $7.6975$ Mpc on this cosmology's arm at the FAITHFUL
-configuration (`LEAFREC=1`, recombination on the content's own rate) -- ** $+8.37\%$ ** -- where the
-stacking rate gave $7.6398$ Mpc and $+7.55\%$.  ⇒ *So the clock moves it **back toward the
+$r_D = 7.0997$ Mpc on the control and $7.6967$ Mpc on this cosmology's arm at the FAITHFUL
+configuration (`LEAFREC=1`, recombination on the content's own rate) -- ** $+8.41\%$ ** -- where the
+stacking rate gave $7.6398$ Mpc and $+7.61\%$.
+⌗ ** RE-BASELINED AT `r7982`, WHICH ADOPTED $N_{\rm eff}=3.044$ AT `69`'s ORDER `r7981` ①. **  *The
+CONTROL's rate carries the radiation, so its $r_D$ moved $7.1033 \to 7.0997$; this arm's rate carries
+none, and its $r_D$ moved only $7.6975 \to 7.6967$, through the ionisation history on the leaf rate.
+So the RATIO rose, $+8.37\% \to +8.41\%$, and the banked scan's `DAMPX` is now that ratio squared to
+$0.0801$ per cent rather than exactly.  The scan is not re-run and the gap is stated, because the
+signature it measures is a wash at a level far above $0.08$ per cent -- which is this receipt's own
+finding and is why the difference does not reach it.*  ⇒ *So the clock moves it **back toward the
 ${\sim}9\%$ the row originally carried**, and both settings are measured below so the size of that
 move stays on the record.*  $\ell_D$ falls $1952 \to 1689$, $-13.5\%$.  *That $\ell_D$ drop
 combines the larger $r_D$ with the arm's different $\eta_0-\eta_{LS}$, which is why the isolation
@@ -70,8 +77,9 @@ entirely.*  ⇒ ** So everything measured here is EARLY ISW, on both rate assign
 comparison cleaner than I claimed and not dirtier. **
 
 ** (3) THE SIGNATURE THROUGH A REFIT -- THE ROW'S ACTUAL QUESTION. **  Same arm, same geometry, same
-acoustic angle, ISW on in both, and ONLY $1/k_D^2$ scaled by $1.174306 = (7.6975/7.1033)^2$, so
-$r_D$ rises by exactly the $8.37\%$ this cosmology carries at the faithful configuration.  *The pair
+acoustic angle, ISW on in both, and ONLY $1/k_D^2$ scaled by $1.174306$, the square of the
+$(7.6975/7.1033)$ this cosmology carried at the faithful configuration when the pair was banked --
+$1.175247 = (7.6967/7.0997)^2$ on the repaired instrument, $0.0801$ per cent away.  *The pair
 was re-run at `LEAFREC=1` at `r7099`'s order and banked as `r7099_lcdm_LEAFREC1_DAMPX1.000/1.174`;
 the superseded `r4494` pair imposed $1.156766$, the stacking rate's value.*  Run through `DSCAN`, which slides the
 damping and nothing else and pays the Bessel projection once for the scan.  Scored on `plik_lite` TT
@@ -225,11 +233,19 @@ check("⛭ the enlarged diffusion scale at the FAITHFUL configuration is +8.4%, 
       "rate gave +7.5% and the row originally carried ~9% -- so recombination's own clock moves it "
       "back toward the figure the row started with",
       0.080 < _ratio_leafrec - 1 < 0.090)
-check("and DAMPX = 1.174306 is that ratio squared, so the re-run scan imposes exactly it",
-      abs(_ratio_leafrec ** 2 - 1.174306) < 5e-4)
+check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to "
+      "`0.0801` per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and the "
+      "CONTROL's rate carries the radiation, so its `r_D` moved `7.1033` -> `7.0997` while this "
+      "arm's moved `7.6975` -> `7.6967`, and the measured square is now `1.175247`. ⇒ *The gap is "
+      "stated rather than closed: the scan is not re-run, because the signature it measures is a "
+      "wash at a level far above `0.08` per cent, which is this receipt's own finding*",
+      abs(_ratio_leafrec ** 2 - 1.175247) < 5e-4
+      and abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
 check("⌗ and the SUPERSEDED stacking-rate figure is still measured, so the size of the clock's "
-      "effect stays on the record: +7.5%, whose square is the banked pair's 1.156766",
-      0.070 < _ratio - 1 < 0.080 and abs(_ratio ** 2 - 1.156766) < 5e-4)
+      "effect stays on the record: +7.6%, whose square is `1.157934`, the superseded pair's "
+      "`1.156766` to `0.1010` per cent -- the same `r7982` move in the control's `r_D`",
+      0.070 < _ratio - 1 < 0.080 and abs(_ratio ** 2 - 1.157934) < 5e-4
+      and abs(_ratio ** 2 / 1.156766 - 1.0) < 1.5e-3)
 check("⌗ the CONTROL's r_D is BIT-IDENTICAL across `LEAFREC`, which is the no-op that says the switch "
       "touches the arm's rate and nothing else -- `Hleaf` and `Hphys` are the same function there",
       _rD['lcdm'][0] == _rD_leafrec['lcdm'][0])
