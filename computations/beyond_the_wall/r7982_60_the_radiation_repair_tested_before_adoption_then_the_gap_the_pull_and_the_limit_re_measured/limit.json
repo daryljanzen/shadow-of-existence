@@ -1,0 +1,80 @@
+{
+ "blind": true,
+ "bound_registered": 1,
+ "crossing_moved_meV": 23.443741312822198,
+ "dchi2": 2.71,
+ "envelopes_spent": 2,
+ "failed": [],
+ "item": "(3) the limit of record on the repaired instrument",
+ "largest_term": {
+  "control": "location",
+  "repaired": "location"
+ },
+ "legs": {
+  "control": {
+   "asked_pol": "pol_grid_bvel1_nufd_only",
+   "crossing_meV": 132.86129960442355,
+   "leg": "control",
+   "livelens": true,
+   "min_at": 0.06,
+   "passes": 5,
+   "pol_dir": "pol_grid_bvel1_nufd_only",
+   "pp_dir": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "seconds": 721.5155942440033
+  },
+  "repaired": {
+   "asked_pol": "pol_grid_bvel1_nufd_dneff044",
+   "crossing_meV": 156.30504091724575,
+   "leg": "repaired",
+   "livelens": true,
+   "min_at": 0.06,
+   "passes": 3,
+   "pol_dir": "pol_grid_bvel1_nufd_dneff044",
+   "pp_dir": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_dneff044",
+   "seconds": 567.4669885635376
+  }
+ },
+ "moved_in_nodes": 0.4688748262564441,
+ "node_spacing_meV": 49.999999999999986,
+ "ran": [
+  "Ⓢ⓼ each leg read the bank it was ASKED for, both on the SAME eleven-node coarse set, with the live lensing operator on in both",
+  "Ⓑ⓷ ⛔ THE BOUND IS OVERRUN AND SAYS SO: `1` envelope was registered and `2` were spent, because `Ⓢ⓺` established that the composite bank`s `142.4178` meV is not the control for a pure bank. ⇒ The second run is the control the comparison needs, not reassurance, and `69` is asked to rule on the overrun rather than told it did not happen",
+  "Ⓢ⓽ the decomposition`s identity is CHECKED on `r7972`s own record before it is used: `width + nonlinearity = rise_instrument - gaussian_rise_reference` to `0.000e+00` meV, so the pair can be read from a profile alone",
+  "Ⓛ⓵ the coarse calibrated crossing does NOT move by a whole node of the coarse set",
+  "Ⓛ⓵ᵇ ⛔ BUT THE REASONING BEHIND IT DOES NOT SURVIVE, AND THAT IS THE FINDING: the crossing moves `+23.4437` meV, `17.65` per cent of itself and `0.469` of a node. `r7980` ③`s `1.9014e-05` said the `r_s` direction carries almost none of the pull, and the limit is NOT nearly orthogonal to the radiation content -- so the call held on its letter and its basis is refuted",
+  "Ⓛ⓵ᶜ ⛔ AND IT MOVES THE WRONG WAY: the gap to the reference`s `33.98026` meV WIDENS from `98.88104` to `122.32478` meV, by `23.71` per cent. ⇒ The fidelity repair, which `69` ruled on least arbitrariness and which closes the sound horizon from `0.196` to `0.044` per cent, leaves the two limits FURTHER apart, not nearer",
+  "Ⓛ⓶ⁱ the decomposition CLOSES on both legs -- `location + boundary + (width + nonlinearity) = gap` to `0.000e+00` and `0.000e+00` meV -- so the four terms are a partition and not a ranking",
+  "Ⓛ⓶ⁱⁱ and TWO of the four cannot move: `LOCATION` is `60.0` meV on both legs because `Σ_min` stays at `0.060` eV, and `BOUNDARY` is `41.24679` meV on both because it is the reference`s shortfall alone. ⇒ So the whole `+23.44374` meV of the repair lands in `WIDTH + NONLINEARITY`, which goes `-2.36574` -> `+21.07800`",
+  "Ⓛ⓶ the gap stays decomposable as `r7972` decomposed it, with LOCATION still the largest term",
+  "Ⓛ⓶ᵒ ⛔ AND THE PAIR`S INTERNAL SPLIT IS OWED, NOT ESTIMATED: separating `WIDTH` from `NONLINEARITY` needs the instrument`s Fisher `σ` on EACH bank -- `r7972` read it from a block this revision did not spend -- so the pair is reported together and the split is carried as owed",
+  "Ⓛ⓷ the comparison is node-for-node: both legs ran the SAME `11`-node set, so the crossing is read at one coarseness and the `0.469`-of-a-node move is a move of the interpolated crossing WITHIN a node and not a jump between nodes -- readable, but near what this mesh supports, and a finer set is what would sharpen it",
+  "Ⓔ⓹ `Σ_min` stays at `0.060` on `r7974`s own node set",
+  "Ⓛ⓿ every refuted registered call has a restatement that ran and passed"
+ ],
+ "reference_crossing_meV": 33.980256063513636,
+ "refuted": {},
+ "revision": "r7982",
+ "rows": {
+  "control": {
+   "boundary_meV": 41.246788461367615,
+   "closes_meV": 0.0,
+   "crossing_meV": 132.86129960442355,
+   "gap_meV": 98.88104354090991,
+   "location_meV": 60.0,
+   "min_at": 0.06,
+   "rise_meV": 72.86129960442355,
+   "width_plus_nonlinearity_meV": -2.3657449204577006
+  },
+  "repaired": {
+   "boundary_meV": 41.246788461367615,
+   "closes_meV": 0.0,
+   "crossing_meV": 156.30504091724575,
+   "gap_meV": 122.32478485373211,
+   "location_meV": 60.0,
+   "min_at": 0.06,
+   "rise_meV": 96.30504091724575,
+   "width_plus_nonlinearity_meV": 21.077996392364497
+  }
+ },
+ "seconds": 0.0003647804260253906
+}
