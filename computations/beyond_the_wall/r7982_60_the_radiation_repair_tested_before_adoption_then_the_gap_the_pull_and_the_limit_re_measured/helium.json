@@ -1,0 +1,115 @@
+{
+ "blind": true,
+ "camb_Y_He": 0.2455852541506838,
+ "camb_solves": 0,
+ "damping_remainder_after_item_one": 0.04209979175138212,
+ "epoch_moves_per_cent": {
+  "ETA_LS_W": 0.0,
+  "eta_LS": 0.0,
+  "eta_rec": 0.0,
+  "vis_norm": 2.826692435675682e-07
+ },
+ "failed": [],
+ "helium_share_of_that_remainder": 0.195462148438673,
+ "instrument_Y_He": 0.2454,
+ "instrument_at_camb_Y_He": {
+  "D_M": 13956.127095471105,
+  "ETA_LS_W": 38.0480288147084,
+  "H0": 68.0372665001669,
+  "MNU": 0.0,
+  "OM": 0.30267205000051683,
+  "OMBH2": 0.022206733902436996,
+  "ONU": 0.0,
+  "OR": 8.965084410442469e-05,
+  "R_S": 145.40421940023816,
+  "Z_REC": 1089.9,
+  "asked_OM": 0.30267205000051683,
+  "eff": {
+   "0.5": {
+    "k": 0.06996815778167555,
+    "rD_eff": 9.944313688590205,
+    "suppression": 0.6162409764007484
+   },
+   "1": {
+    "k": 0.1399363155633511,
+    "rD_eff": 8.151383290452612,
+    "suppression": 0.2722217149401894
+   },
+   "2": {
+    "k": 0.2798726311267022,
+    "rD_eff": 6.7067539146080675,
+    "suppression": 0.029502880087441757
+   }
+  },
+  "eta_0": 14238.304894016885,
+  "eta_LS": 282.14568916010614,
+  "eta_rec": 282.1777985457799,
+  "k_peak": 0.1399363155633511,
+  "kd2_peak": 51.06685708238206,
+  "kd2_vis": 3270143.2681014426,
+  "proj_peak": 13956.159204856778,
+  "proj_vis": 13944.294481743767,
+  "rD_peak": 7.146107827508766,
+  "rD_vis": 8.151383290452612,
+  "rb_cancellation": 2.220446049250313e-16,
+  "tag": "r7982 (owed) Y_He 0.2455852542",
+  "theta_d|as_is": 0.0005120397182787871,
+  "theta_d|b_and_c": 0.0005845676381207106,
+  "theta_d|b_numerator": 0.0005840706723677895,
+  "theta_d|c_projection": 0.0005124753953571934,
+  "theta_star": 0.010418665465394278,
+  "vis_norm": 0.999965208323308,
+  "window": {
+   "0.0001": {
+    "W": 0.9990573753326434,
+    "eta_hi": 1086.8437191384717,
+    "eta_lo": 236.27470114985022,
+    "n": 2393,
+    "proj_vis": 13942.572549896338,
+    "rD_naive": 112.39394963535062
+   },
+   "0.001": {
+    "W": 0.995329049010946,
+    "eta_hi": 610.354386318759,
+    "eta_lo": 240.89735885631012,
+    "n": 1040,
+    "proj_vis": 13944.294481743767,
+    "rD_naive": 46.395658423981295
+   },
+   "0.01": {
+    "W": 0.979382695593859,
+    "eta_hi": 399.490077093319,
+    "eta_lo": 246.9423727801423,
+    "n": 430,
+    "proj_vis": 13946.97024943828,
+    "rD_naive": 17.37558650630099
+   }
+  },
+  "z_LS_computed": 1090.0661727798513
+ },
+ "instrument_runs": 1,
+ "item": "(owed) the instrument`s Y_He",
+ "knob_line": 998,
+ "moved_k_D_per_cent": -0.008228915744545873,
+ "moved_r_s_per_cent": 0.0,
+ "moved_z_star_per_cent": 0.0,
+ "neff_moved_r_s_per_cent": -0.15184168958570637,
+ "per_cent": -0.07543374349753273,
+ "ran": [
+  "Ⓞ⓵ the instrument`s `Y_He` IS AN INPUT with a value: a hardcoded literal `0.2454` at `ACOUSTIC_two_arm.py:994`, settable through the `YHE` knob at line `998` (added for another seat`s response bank, default unset) -- against CAMB`s BBN `0.2455852542`, it is `-0.07543` per cent",
+  "Ⓞ⓶ its effect on `r_s` is SMALLER than the neutrino number`s was, so it is a second repair to be ruled on rather than applied here",
+  "Ⓞ⓶ᵛ ⛔ AND THE ZEROS ARE EXACT FOR A STRUCTURAL REASON: this instrument`s last-scattering epoch is set from the LITERAL `Z_REC = 1089.9`, not from its own visibility peak, so `η_LS`, `η_rec` and the visibility width move `0.000e+00` under a change of helium while the visibility NORM does move (`+2.827e-07` per cent) -- the opacity sees it and the epoch cannot. ⇒ So `r_s`, integrated to that literal, is insensitive to recombination microphysics BY CONSTRUCTION and not because helium does not matter",
+  "Ⓞ⓷ and it is worth something where item ① LOST ground: the damping scale`s remainder after the neutrino repair is `+0.042100` per cent, and moving `Y_He` to CAMB`s value moves `k_D` by `-0.008229` -- in the CLOSING direction, about `20` per cent of that remainder",
+  "Ⓞ⓿ every refuted registered call has a restatement that ran and passed"
+ ],
+ "refuted": {},
+ "revision": "r7982",
+ "seconds": 0.8713910579681396,
+ "source_line": 994,
+ "source_text": "_YP = 0.2454",
+ "used_at_lines": [
+  1020,
+  1022,
+  1029
+ ]
+}
