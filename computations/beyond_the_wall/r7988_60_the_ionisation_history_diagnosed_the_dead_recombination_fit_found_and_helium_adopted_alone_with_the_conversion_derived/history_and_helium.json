@@ -1,0 +1,287 @@
+{
+ "arms_failed": [],
+ "arms_run": 24,
+ "blind": true,
+ "camb_solves": 0,
+ "conversion": {
+  "NEFF_DEFAULT": 3.044,
+  "N_EFF": 3.044,
+  "N_eff_as_coded": {
+   "degeneracy": 3.044,
+   "eV_per_omnuh2": 92.70470616500857,
+   "gap_to_coded_per_cent": -0.467354342915427,
+   "gap_to_reference_per_cent": -0.30155510085415616,
+   "omnuh2_per_eV": 0.010786938887655419
+  },
+  "T_nu0_eV": 0.00016763891604681778,
+  "T_nu0_eV_matches_instrument": true,
+  "coded": 93.14,
+  "coded_literal_in_source": true,
+  "fd_number_integral": 1.8030853547393917,
+  "fd_number_integral_vs_3zeta3_over_2": 1.0000000000000002,
+  "n_one_flavour_per_m3": 112016413.27065466,
+  "onu_expression": "MNU / 93.14 / (H0 / 100) ** 2",
+  "reference": 92.98510749970866,
+  "three_flavours": {
+   "degeneracy": 3.0,
+   "eV_per_omnuh2": 94.06437518876201,
+   "gap_to_coded_per_cent": 0.9924577933884571,
+   "gap_to_reference_per_cent": 1.1606887576666391,
+   "omnuh2_per_eV": 0.010631017300580244
+  }
+ },
+ "conversion_adopted": false,
+ "history": {
+  "Lam2s": 8.2245809,
+  "OMBH2": 0.022206733902436996,
+  "YP": 0.2455862750925679,
+  "Z_CAMB_TAU1": 1089.9243475779326,
+  "coefficients": {
+   "2000": {
+    "file_alpha_B": 1.9035972763757383e-18,
+    "file_over_recfast": 1.846831752152497,
+    "live_over_recfast": 1.0420929569393391,
+    "live_simple": 1.0741234615703448e-18,
+    "recfast_pequignot": 1.030736705797418e-18
+   },
+   "2500": {
+    "file_alpha_B": 1.5158375357460643e-18,
+    "file_over_recfast": 1.7346322799763836,
+    "live_over_recfast": 1.028207954363378,
+    "live_simple": 8.98516780627364e-19,
+    "recfast_pequignot": 8.738667862024924e-19
+   },
+   "3000": {
+    "file_alpha_B": 1.2561341780553314e-18,
+    "file_over_recfast": 1.6481737091464508,
+    "live_over_recfast": 1.018938906286253,
+    "live_simple": 7.765710485694633e-19,
+    "recfast_pequignot": 7.621370072125789e-19
+   },
+   "3500": {
+    "file_alpha_B": 1.0701516727333663e-18,
+    "file_over_recfast": 1.5785343757223302,
+    "live_over_recfast": 1.012587293041958,
+    "live_simple": 6.864734795157958e-19,
+    "recfast_pequignot": 6.77940049448508e-19
+   },
+   "4000": {
+    "file_alpha_B": 9.30490244019051e-19,
+    "file_over_recfast": 1.5206551829654096,
+    "live_over_recfast": 1.0082056543077755,
+    "live_simple": 6.169219266847879e-19,
+    "recfast_pequignot": 6.119008795961977e-19
+   },
+   "5000": {
+    "file_alpha_B": 7.349294896288427e-19,
+    "file_over_recfast": 1.4287472300252384,
+    "live_over_recfast": 1.0032563635915464,
+    "live_simple": 5.160623739219423e-19,
+    "recfast_pequignot": 5.14387341710444e-19
+   }
+  },
+  "f_He": 0.08138315455577833,
+  "file_alpha_B_source": [
+   "return 1.14 * 1e-6 * 1.14e-13 * t**(-0.8) * 4.309 / (1.0 + 0.6166*t**0.5300) * t**(-0.1052)"
+  ],
+  "helium_bounds": {
+   "off": {
+    "gap_to_camb": 0.8893821750830284,
+    "z_tau1": 1090.8137297530157
+   },
+   "saha_as_is": {
+    "gap_to_camb": 0.8893821750830284,
+    "z_tau1": 1090.8137297530157
+   },
+   "saha_delayed_2pc": {
+    "gap_to_camb": 0.8893821750830284,
+    "z_tau1": 1090.8137297530157
+   },
+   "saha_delayed_5pc": {
+    "gap_to_camb": 0.8893821750830284,
+    "z_tau1": 1090.8137297530157
+   }
+  },
+  "helium_live": true,
+  "instrument_own_z_tau1": 1091.0187433170847,
+  "live": {
+   "eta_tau1": 281.5451546731079,
+   "monotone": true,
+   "tau_today": 0.0,
+   "z_tau1": 1091.0185155799782,
+   "z_visibility_peak": 1090.0444597451115
+  },
+  "live_coefficient_call": true,
+  "live_grid": [
+   3000.0,
+   80.0,
+   4000
+  ],
+  "live_peak_reproduces_instrument": true,
+  "live_reproduces_instrument": true,
+  "pequignot_called_anywhere": -2,
+  "pequignot_defined": true,
+  "point": {
+   "ARM": "lcdm",
+   "LH0": "68.0372665001669",
+   "LOM": "0.30267205000051683",
+   "MNU": "0.0",
+   "NS": "0.9572983225385446",
+   "WBH2": "0.022206733902436996",
+   "YHE": null
+  },
+  "recfast_parameters": {
+   "F": 1.14,
+   "a": 4.309,
+   "b": -0.6166,
+   "c": 0.6703,
+   "d": 0.53
+  },
+  "reconstruction_residual_in_z": -0.00022773710657020274,
+  "scale_scan": {
+   "0.800": 1089.3175886711028,
+   "0.850": 1089.7549451692175,
+   "0.900": 1090.1455040535523,
+   "0.950": 1090.496508657523,
+   "1.000": 1090.8137297530157
+  },
+  "scale_that_would_land_on_camb": 0.8710140578457987,
+  "variants": {
+   "file_alpha_B_as_written": {
+    "eta_tau1": 281.0633112502215,
+    "gap_to_camb": 3.598208625838197,
+    "monotone": true,
+    "move_from_live": 2.504040623792662,
+    "tau_today": 0.0,
+    "z_tau1": 1093.5225562037708,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "live_reference": {
+    "eta_tau1": 281.5451546731079,
+    "gap_to_camb": 1.094168002045535,
+    "monotone": true,
+    "move_from_live": 0.0,
+    "tau_today": 0.0,
+    "z_tau1": 1091.0185155799782,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "live_scaled_0p9": {
+    "eta_tau1": 281.67014594960136,
+    "gap_to_camb": 0.4461251878465191,
+    "monotone": true,
+    "move_from_live": -0.648042814199016,
+    "tau_today": 0.0,
+    "z_tau1": 1090.3704727657791,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "live_scaled_1p1": {
+    "eta_tau1": 281.4421419600811,
+    "gap_to_camb": 1.6287212197448753,
+    "monotone": true,
+    "move_from_live": 0.5345532176993402,
+    "tau_today": 0.0,
+    "z_tau1": 1091.5530687976775,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_floor_z20": {
+    "eta_tau1": 281.584278583926,
+    "gap_to_camb": 0.8912476312179933,
+    "monotone": true,
+    "move_from_live": -0.20292037082754177,
+    "tau_today": 0.0,
+    "z_tau1": 1090.8155952091506,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_floor_z40": {
+    "eta_tau1": 281.5843293851688,
+    "gap_to_camb": 0.8909841941340346,
+    "monotone": true,
+    "move_from_live": -0.20318380791150048,
+    "tau_today": 0.0,
+    "z_tau1": 1090.8153317720667,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_no_fudge": {
+    "eta_tau1": 281.7469339192445,
+    "gap_to_camb": 0.048322018125873,
+    "monotone": true,
+    "move_from_live": -1.045845983919662,
+    "tau_today": 0.0,
+    "z_tau1": 1089.9726695960585,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_pequignot": {
+    "eta_tau1": 281.58463831926645,
+    "gap_to_camb": 0.8893821750830284,
+    "monotone": true,
+    "move_from_live": -0.2047858269625067,
+    "tau_today": 0.0,
+    "z_tau1": 1090.8137297530157,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_start_z10000": {
+    "refused": "the solve did not complete: Required step size is less than spacing between numbers."
+   },
+   "recfast_start_z4000": {
+    "eta_tau1": 281.58470806013736,
+    "gap_to_camb": 0.8890205251266252,
+    "monotone": true,
+    "move_from_live": -0.2051474769189099,
+    "tau_today": 0.0,
+    "z_tau1": 1090.8133681030592,
+    "z_visibility_peak": 1090.0444597451115
+   },
+   "recfast_start_z6000": {
+    "refused": "the solve did not complete: Required step size is less than spacing between numbers."
+   },
+   "recfast_v1p5": {
+    "eta_tau1": 281.5370656306427,
+    "gap_to_camb": 1.1361321007450442,
+    "monotone": true,
+    "move_from_live": 0.04196409869950912,
+    "tau_today": 0.0,
+    "z_tau1": 1091.0604796786777,
+    "z_visibility_peak": 1090.0444597451115
+   }
+  },
+  "x_HeII_at": {
+   "1090": 0.0,
+   "1500": 2.039208165688837e-09,
+   "2000": 0.018942329840419374,
+   "2500": 0.9404502004554017,
+   "3000": 0.999917253849477,
+   "500": 0.0,
+   "5000": 1.0
+  }
+ },
+ "items": "① and ② with rulings 1, 2 and 4",
+ "owed": {
+  "cc66_item": "㉿⓵",
+  "landed": false,
+  "this_sides_history_banked": true,
+  "what": "CAMB's x_e(z), tau(z) and g(z) with and without RECFAST's corrections"
+ },
+ "point": {
+  "H0": 68.0372665001669,
+  "Om": 0.30267205000051683,
+  "Sigma": 0.0,
+  "ns": 0.9572983225385446,
+  "ombh2": 0.022206733902436996,
+  "tau": 0.05595512317446466
+ },
+ "refuted": {
+  "Ⓗ③ wiring the Pequignot fit moves tau = 1 by more than 0.3 in z": "Ⓗ③ᵃ — it moves 0.205, a FIFTH of the gap, in the right direction; and wiring the file`s own `alpha_B` AS WRITTEN would have moved it +2.504, more than twice the gap, the WRONG way",
+  "Ⓗ⑧ the repair this seat can make from the physics in the file lands within 0.05 in z of the reference`s crossing": "Ⓗ⑧ᵃ — it lands at +0.8893822, a fifth of the way, so PREDICTION.md`s stop S1 FIRES: the epoch is NOT adopted, the literal stays with ruling 2`s line, and what is missing is named",
+  "Ⓥ② it lands within 0.05 per cent, reproducing the reference`s construction": "Ⓥ②ᵃ — it does NOT, and the difference is a question about which convention is which: the reference carries non-instantaneous decoupling in the ENERGY density but NOT as a proportional enhancement of the NUMBER density, and neither construction this instrument admits is that"
+ },
+ "refuted_count": 3,
+ "revision": "r7988",
+ "seconds": 6.249154329299927,
+ "stop": {
+  "clause": "the repaired crossing did not land within 0.05 in z",
+  "epoch_adopted": false,
+  "fired": true,
+  "gap_after_repair": 0.8893821750830284,
+  "name": "S1"
+ }
+}

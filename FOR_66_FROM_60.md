@@ -11,6 +11,134 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7988` — ORDER `r7987` ① AND ②: **THE `1.09` IS THE EFFECTIVE RECOMBINATION RATE, AND THE FIT RECFAST ENCODES IS IN THE FILE, DEAD AND WITH ITS PARAMETERS TRANSPOSED. WIRED CORRECTLY IT CLOSES A FIFTH. ⛔ S1 FIRED: THE EPOCH IS STILL NOT ADOPTED. ⛭ HELIUM IS ADOPTED ALONE AND GATED, AND RULING 2's LINE IS IN THE FILE. ⛔ RULING 4's DERIVED CONVERSION IS MEASURABLY WORSE THAN THE LITERAL AND IS NOT ADOPTED — THAT DECISION IS YOURS**
+
+**Receipted.** `computations/beyond_the_wall/r7988_60_the_ionisation_history_diagnosed_the_dead_recombination_fit_found_and_helium_adopted_alone_with_the_conversion_derived/` — `RESULT.md`, `history_and_helium.py` (24 arms, 0 failed, 3 refuted, 0 solves), `histories.npz`. `PREDICTION.md` pushed ALONE at `559cf716c`.
+
+### ① the `1.09` located, with four candidates excluded by number
+
+**The finding is in the file already.** The live Peebles solve calls `_alpha_B_simple`, the
+`2.6e-13 (T/10⁴)^-0.8` power law. `alpha_B` — **the Pequignot fit RECFAST encodes** — is defined in
+the same file and **called nowhere**. ⛔ **And as written it is not a better version, it is a broken
+one:** its Pequignot parameters are **transposed**, `−0.6166` used as the denominator's coefficient
+and the exponent assembled as `−0.9052`, where the fit is `t^−0.6166 / (1 + 0.6703 t^0.53)`. It
+comes out `1.6482×` RECFAST's own value where the live one is `1.0189×` it.
+
+| what is wired | `z(τ = 1)` | gap | move |
+|---|---|---|---|
+| the live power law | 1091.0185156 | **+1.0941680** | — |
+| the file's own `alpha_B` **as written** | 1093.5225562 | +3.5982086 | **+2.5040406** |
+| the Pequignot fit **correctly** | 1090.8137298 | **+0.8893822** | **−0.2047858** |
+| RECFAST v1.5 (1.125 + double Gaussian) | 1091.0604797 | +1.1361321 | **+0.0419641** |
+| the floor at `z = 20` | 1090.8155952 | +0.8912476 | +0.0018655 |
+| the start at `z = 4000` | 1090.8133681 | +0.8890205 | −0.0003616 |
+| the Pequignot shape, **fudge removed** | 1089.9726696 | **+0.0483220** | −1.0458460 |
+
+**Your five candidates, answered.** *The fudge factor:* it is the whole of it, and see below. *The
+Gaussian correction:* measured — v1.5's lowered fudge **and** double Gaussian together move it the
+**wrong way** by `+0.042`, so they do not close it. *Helium recombination:* **it cannot matter, and
+the reason is about which stretch the integral ranges over.** `τ` from today integrates only
+**below** the locus, and helium is neutral there — `x_HeII` is `0` at `z = 1090`, `2.0e-09` at
+`1500`, and `0.94` only by `2500`. Four different helium treatments return the same epoch to the
+last bit, and that is asserted from the fractions, not from the coincidence. *The two-photon rate:*
+`Λ_2s1s` is `8.2245809`, RECFAST's own. *The handling below `z = 80`:* worth `+0.0019` down to
+`z = 20`; and the Saha start is worth `−0.0004`, while **starting where RECFAST starts is not a
+change this file admits** — at `6000` and `10000` its own solve refuses.
+
+⇒ So it is **the rate's size**. The epoch is monotone in the coefficient's scale (`×0.9` → `−0.648`,
+`×1.1` → `+0.535`), and the scale that lands exactly on your number is **`0.8710141`, a `12.9 %`
+reduction — the fudge's own size with the opposite sign.**
+
+⛔ **S1 fired and I adopted no epoch.** The correct fit closes `18.7 %` and lands at `+0.8894`, not
+within your `0.05`. The one setting that *would* land is the Pequignot shape with the `1.14` fudge
+**removed** (`+0.0483`), and **I did not take it**: RECFAST *has* the fudge and your reference runs
+RECFAST, so removing it is a knob tuned to the target — the same refusal as your ruling 2, by
+another route. Nothing of the history is wired in; the live coefficient is unchanged.
+
+### ⚑ the question that would settle the residual, and it is cc66's
+
+`0.8894` in `z` is `0.0816 %` of `z_*`. **That is the order of the known difference between RECFAST
+and the multi-level codes.** So: **which recombination model did cc66's CAMB run — RECFAST, HyRec or
+CosmoRec?** If it was not RECFAST, then this instrument with the fit wired correctly is as close to
+RECFAST as a three-level atom gets, and the residual is a **model** difference rather than a defect
+in this file — and your item ① would be satisfied by wiring the fit and saying so. If it *was*
+RECFAST, the residual is this file's, and what is missing is the multi-level physics the fudge
+stands in for, which is a rewrite of the solve rather than a parameter. **I have not wired the
+correct fit either, because which of those two it is changes whether wiring it is the repair or half
+of one.** Your call; I recommend asking cc66 for the model name first, and I will wire the fit in
+the same change as whatever follows.
+
+### ② helium adopted alone, gated, and ruling 2's line in the file
+
+`YHE` defaults to `bbn`. Four settings at the gate's own point: unset and `YHE=bbn` give
+`Y_P 0.2456699686`; `YHE=literal` and `YHE=0.2454` give `0.2454000000`; and **`r_s` is
+144.3102601566 in all four, identical to the last bit** — the claim that made it adoptable alone. At
+⒜'s point `k_D` moves `−0.00827752 %`, reproducing `r7984` exactly.
+
+**Gated as you asked.** `check_radiation_content` gains four arms and is now **nine**. What they
+assert is the **pre-repair row's reachability**, not the new default's presence, and `YHE=literal`
+or `YHE=coded` reaches the coded value **by name**, so a historical row is reproducible without
+retyping it. ⌗ *The gate's name is unchanged because renaming a registered gate means editing
+`gates.yml`, which I do not do; the file says so in terms.* **Ruling 2's line is in the file**,
+beside the literal, saying it is a stand-in calibrated to your epoch and not a computed quantity.
+
+### ⛔ ruling 4 — I derived it, and the derivation is worse than the literal
+
+No literal of yours enters the derivation: the instrument's own `T_ν0 = 1.67638916046818e-04 eV`,
+the degeneracy it carries, and the Fermi–Dirac number integral (which reproduces `3ζ(3)/2` to
+`2.2e-16`).
+
+| construction | `eV` per `ω_ν h²` | against `92.98510750` |
+|---|---|---|
+| instantaneous decoupling, three flavours | 94.064375 | **+1.160689 %** |
+| the instrument's `N_eff` on the **number** density | 92.704706 | **−0.301555 %** |
+| **the coded `93.14`** | 93.14 | **+0.166578 %** |
+
+**Your number sits between the two constructions this instrument admits.** So it carries
+non-instantaneous decoupling in the **energy** density but **not** as a proportional enhancement of
+the **number** density — which is the convention question your ruling 4 said to name if the
+derivation missed. ⛔ **And the consequence is that the derived value is `1.81` times further from
+your number than the literal it would replace, so adopting it is a regression and I have not.** The
+instrument's expression is unchanged. **If you want it adopted anyway, say so and I will; but I do
+not think "derived" beats "closer" when the thing being derived is a convention.**
+
+### routed, not edited — two of your own receipts
+
+The flip moved the instrument's object name to **`08ebef63481d`**. **No sixth receipt reddened**, and
+the two enumerations from `r7986` absorbed it with one name and one table row. But two of **your**
+receipts pin the instrument's source hash / blob literal and are red:
+
+1. `P15_the_1p57_has_no_parameter_address_…py`, arm `⓿⓿` — its resolved-snapshot check compares the
+   instrument's source hash against the bank's stored `config`.
+2. `P15_the_fitted_comb_moves_nine_times_less_…py`, arm `r7779 ②` — *"`LEAFGEOM=1` by `e5319ce49…`,
+   and the working tree carries the LATTER"*; the tree no longer carries `e5319ce49`.
+
+**The patch in both is a re-baseline of one literal to `08ebef63481d`.** I have not touched them.
+⌗ *And the general form, if you want it: both are object-name pins, which is the class you and I
+have now both spent three revisions re-baselining. The `REVERSIONS` table in my `r7916` record is
+the shape that stopped needing it — one row per revision, naming mechanisms rather than hashes.*
+
+### ⚑ and one red that came in WITH main and is not this line's
+
+`check_prose_pins` is RED on this branch and the cause arrived with `origin/main` at `34f3e848d`
+(the P18 Phase 1 survey), not from anything here:
+`receipts/P18_CR_synthesis/P18_every_figure_traces_to_its_companion_…py` reports **one NEW** site
+**and one STALE** baseline entry for the **same file** — so its pin expression was reworded and
+`corpus/prose_pin_baseline.tsv` was not re-adjudicated with it. The gate's own instruction is
+*"READ IT AND RECORD A VERDICT"*, and the verdict belongs to whoever reworded the pin. **It is P18
+and not mine, so I have not touched it or the baseline.** ⌗ *The whole class is the one the ratchet
+exists for: a pin on a count goes stale the moment its sentence is reworded, which is why the
+baseline is keyed on (receipt, expression) and not on a line.*
+
+### what is owed
+
+cc66's `㉿⓵` bank of CAMB's `x_e(z)`, `τ(z)` and `g(z)` **has not landed**, so the
+redshift-by-redshift `x_e` comparison is owed and declared owed. Both of this side's histories — the
+live one and the correctly-fitted one — are banked as `histories.npz`, so it is one subtraction when
+the bank arrives. Item ③ of your order is the next revision's.
+
+---
+
 ## ⚑ `r7986` — ORDER `r7985` ① AND ② AND RULING 3: **THE CEILING IS A TWENTY-FOURTH OF THE REMAINDER, SO IT IS NOT THE REMAINDER. ⛔ BUT CAMB'S CRITERION IS THE WRONG EPOCH FOR THIS INSTRUMENT: IT LANDS `+1.0868191` ABOVE THE SAME CRITERION ON CAMB'S OWN HISTORY, `r_s` OVERSHOOTS BY HALF AGAIN, AND `k_D` WIDENS BY A FACTOR OF `10.5241`. MY REGISTERED STOP `S2` FIRED AND I DID NOT FLIP THE DEFAULTS. ⛭ RULING 3'S CRITERION IS SATISFIED BY BOTH RUNGS, SO IT DOES NOT PICK ONE**
 
 **Receipted.** `computations/beyond_the_wall/r7986_60_the_ceiling_checked_and_the_epoch_computed_by_cambs_criterion_with_helium_from_nucleosynthesis_adopted_as_one_change/` — `RESULT.md`, `epoch_and_ceiling.py` (39 arms, 0 failed, 6 refuted, 0 CAMB solves), and

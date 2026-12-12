@@ -45,6 +45,7 @@ BW = os.path.join(ROOT, 'computations', 'beyond_the_wall')
 TARGET = 3.044
 CODED = 2.9996276550606042           #: FNU = 0.4052 through the file's own 0.22710731766
 BANKED_DELTA = 0.044                 #: the setting that made pol_grid_bvel1_nufd_dneff044
+HE_CODED = 0.2454                    #: the helium literal the BBN relation replaces, r7988
 #: ⌗ `N_eff` is computed from `FNU` through the file's OWN conversion rather than read off a name
 #:   the file may or may not export, so this gate works on a tree from either side of the repair.
 WORKER = (
@@ -52,7 +53,9 @@ WORKER = (
     'n = float(A.FNU) / (1.0 - float(A.FNU)) / 0.22710731766\n'
     'print("@@" + json.dumps(dict(n_eff=n, fnu=float(A.FNU), orad=float(A.OR),'
     ' exported=getattr(A, "N_EFF", None),'
-    ' dneff=(None if A.DNEFF is None else float(A.DNEFF)), mnu=float(A.MNU))))\n')
+    ' dneff=(None if A.DNEFF is None else float(A.DNEFF)), mnu=float(A.MNU),'
+' yp=float(A._YP), yhe=(None if A.YHE is None else float(A.YHE)),'
+' rs=float(A.R_S), kd=1.0/float(A._rD))))\n')
 FAILS = []
 
 
@@ -124,11 +127,51 @@ def main():
         and abs(abs(u['n_eff'] - b['n_eff']) - abs(TARGET - CODED - BANKED_DELTA)) < 1e-12,
         'they differ by %.3e' % abs(u['n_eff'] - b['n_eff']))
 
-    print('\n  %d arm(s) checked, %d failed' % (5, len(FAILS)))
+    # ---------------------------------------------------------------- the helium content, r7988
+    #: ⛭⛭ r7988+60 at 69's RULING 1 (`r7987`): the HELIUM default is now the BBN relation, adopted
+    #:   ALONE after `r7986` refuted the epoch half of `r7985`'s one-change ruling.  ⛔ *A default is
+    #:   again exactly what nothing else checks, and the clause the adoption reasons from is that
+    #:   the PRE-REPAIR row stays reproducible -- so that is what these arms assert, not the new
+    #:   default's presence.*  ⌗ The gate's NAME is unchanged because renaming a registered gate
+    #:   means editing `.github/workflows/gates.yml`, which this seat does not do; what it covers is
+    #:   both of the defaults the reference forced, and it says so here.
+    hgot = {}
+    for label, extra in (('YHE unset', {}), ('YHE=literal', {'YHE': 'literal'}),
+                         ('YHE=bbn', {'YHE': 'bbn'}), ('YHE=0.2454', {'YHE': '0.2454'})):
+        hgot[label] = read(label, extra)
+        if hgot[label] is None:
+            arm('the background builds for `%s`' % label, False)
+            return 1
+        print('    %-14s  Y_P %.10f   r_s %.10f   k_D %.10f'
+              % (label, hgot[label]['yp'], hgot[label]['rs'], hgot[label]['kd']))
+    hu, hl, hb, hx = (hgot['YHE unset'], hgot['YHE=literal'], hgot['YHE=bbn'], hgot['YHE=0.2454'])
+    arm('⓺ the HELIUM default is the BBN relation: unset and `YHE=bbn` agree to the last bit, so '
+        'the relation is what the instrument runs when nothing is set',
+        hu['yp'] == hb['yp'] and hu['kd'] == hb['kd'],
+        'Y_P %.10f both ways' % hu['yp'])
+    arm('⓻ and the PRE-REPAIR row stays EXACTLY reachable: `YHE=literal` returns the coded '
+        '`%.4f`, and `YHE=0.2454` returns the same thing, so a historical row is reproducible '
+        'from either spelling' % HE_CODED,
+        abs(hl['yp'] - HE_CODED) < 1e-12 and hl['yp'] == hx['yp'] and hl['kd'] == hx['kd'],
+        'Y_P %.10f / %.10f' % (hl['yp'], hx['yp']))
+    arm('⓼ the repair reaches the DAMPING scale and NOT the sound horizon -- `r_s` is identical to '
+        'the last bit across all four settings, which is the claim that made it adoptable alone',
+        len({v['rs'] for v in (hu, hl, hb, hx)}) == 1
+        and len({round(v['kd'], 14) for v in (hu, hl)}) == 2,
+        'r_s %.10f everywhere; k_D %.10f against %.10f' % (hu['rs'], hu['kd'], hl['kd']))
+    arm('⓽ and THIS half of the gate can fail too: the two helium settings return two different '
+        'damping scales, so a tree where the switch had been removed and they collapsed onto one '
+        'would be caught here',
+        abs(hu['kd'] / hl['kd'] - 1.0) > 1e-06,
+        'they differ by %+.8f per cent' % (100.0 * (hu['kd'] / hl['kd'] - 1.0)))
+
+    print('\n  %d arm(s) checked, %d failed' % (9, len(FAILS)))
     if FAILS:
-        print('  ⛔ THE INSTRUMENT`S RADIATION CONTENT IS NOT WHAT `r7981` RULED.')
+        print('  ⛔ THE INSTRUMENT`S RADIATION OR HELIUM CONTENT IS NOT WHAT `r7981` AND `r7987` '
+              'RULED.')
         return 1
-    print('  the instrument carries N_eff = %.10f by default, at zero mass.' % u['n_eff'])
+    print('  the instrument carries N_eff = %.10f and Y_P = %.10f by default, at zero mass.'
+          % (u['n_eff'], hu['yp']))
     return 0
 
 

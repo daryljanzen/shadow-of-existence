@@ -149,6 +149,16 @@ if ARM == 'lcdm':
     H0 = float(os.environ.get('LH0', H0))
     OM = float(os.environ.get('LOM', OM))
     OMBH2 = float(os.environ.get('WBH2', OMBH2))
+    # ⛭⛭⛭ ** `Z_REC = 1089.9` IS A STAND-IN CALIBRATED TO THE REFERENCE'S EPOCH, NOT A COMPUTED
+    # QUANTITY -- 69's RULING 2 AT `r7987`, AND IT SAYS SO HERE BECAUSE THE FILE IS WHERE A READER
+    # LOOKS. **  *`r7986` ② computed the epoch by the reference's own criterion (the recombination
+    # optical depth at unity) and it landed `+1.09` in `z` ABOVE the same criterion on the
+    # reference's own history: read there, `r_s` overshoots and `k_D` widens tenfold.  `r7988` ①
+    # then located that `1.09` one level down, in THIS instrument's ionisation history, and could
+    # not close it from the physics the file carries.*  ⇒ So the literal stays until the history is
+    # repaired, and what it is is stated rather than implied: it happens to sit `0.024` from the
+    # reference's `z_*`, closer than anything this instrument computes for itself, and that is a
+    # calibration and not a derivation.
     FNU, Z_REC = 0.4052, 1089.9
     OR = 4.15e-5 / (H0 / 100) ** 2
     RAD_IN_RATE = True
@@ -1049,9 +1059,23 @@ def Y_He_bbn(ombh2, dneff):
             + c[3] * u * u + c[4] * dneff * dneff + c[5] * u * dneff)
 
 
-_yhe = os.environ.get('YHE')
-YHE = None if _yhe is None else (Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT)
-                                 if _yhe.strip().lower() == 'bbn' else float(_yhe))
+# ⛭⛭⛭ ** THE DEFAULT IS `bbn`, AT 69's RULING 1 (`r7987`), AND IT IS ADOPTED ALONE. **
+# *`r7984` ② added the relation behind this switch and measured it: `Y_P` goes from the literal
+# `0.2454` to `0.2455862751`, `k_D` moves `-0.00827752` per cent -- `19.66` per cent of its
+# remainder against the reference -- and `r_s` is unchanged TO THE LAST BIT, because helium enters
+# the ionisation history and the opacity and not the sound speed.*  ** `r7986` ② then measured the
+# OTHER half of `r7985`'s one-change ruling and refuted it: the epoch computed by the reference's own
+# criterion lands `+1.0868191` in `z` ABOVE the same criterion on the reference's history, and read
+# there `r_s` overshoots while `k_D` widens by a factor of `10.5241`. **  ⇒ So the two repairs do not
+# travel together, `r7987` ruling 1 took this one on its own, and the epoch waits on the ionisation
+# history (`r7988` ①).
+#   ⌗ *`YHE=literal` (or `coded`) reaches the pre-repair instrument EXACTLY, which is what
+#     `check_radiation_content` asserts -- the clause the adoption reasons from is that the old row
+#     stays reproducible, not that the new default is present.  An explicit float still works.*
+_yhe = os.environ.get('YHE', 'bbn')
+_yhe_k = _yhe.strip().lower()
+YHE = (None if _yhe_k in ('', 'literal', 'coded')
+       else (Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT) if _yhe_k == 'bbn' else float(_yhe)))
 if YHE is not None:
     _YP = YHE
 # ⛭⛭⛭ ** LEAFREC: RECOMBINATION'S OWN RATE, SPLIT OUT OF `LEAFGEOM` AT r7095's ORDER. **

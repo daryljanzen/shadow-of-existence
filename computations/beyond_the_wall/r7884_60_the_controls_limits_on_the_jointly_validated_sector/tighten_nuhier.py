@@ -114,6 +114,10 @@ EXACT_R7984 = {
 }
 #: Ⓕ the one function the relation introduces, dropped whole
 FUNCS_R7984 = {'Y_He_bbn'}
+#: ⛭ r7988+60: the flip to `bbn` as the DEFAULT added one name, `_yhe_k`, which holds the switch's
+#:   normalised key.  `_yhe` and `YHE` were already in `r7878`'s by-name set; this one joins them,
+#:   because it is wholly this revision's and carries no default of its own.
+NAMES_R7988 = {'_yhe_k'}
 
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
@@ -152,7 +156,7 @@ def make_strip_r7882(how):
         T.CONFIG_R7878 = _cfg0
 
     class _Strip82(base):
-        NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982
+        NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988
                   | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
                      if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
@@ -270,7 +274,8 @@ def main():
     rec = {'blob': bL, 'bindings': EXACT_R7882, 'config_keys': list(CONFIG_R7882),
            'funcs': sorted(FUNCS_R7882), 'by_name': sorted(NAMES_R7882), 'aliases': ALIAS_R7882,
            'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982),
-           'bindings_r7984': EXACT_R7984, 'funcs_r7984': sorted(FUNCS_R7984)}
+           'bindings_r7984': EXACT_R7984, 'funcs_r7984': sorted(FUNCS_R7984),
+           'by_name_r7988': sorted(NAMES_R7988)}
 
     #: ⌗ *Over the bindings the machinery actually PINS, not over a literal four: `r7982` added two
     #:   and a count would have had to be edited every time the set grew.*

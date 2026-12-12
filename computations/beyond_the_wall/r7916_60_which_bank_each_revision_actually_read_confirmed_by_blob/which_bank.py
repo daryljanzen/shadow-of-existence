@@ -98,6 +98,20 @@ REVERSIONS = (
                'tests': (),
                'funcs': ('Y_He_bbn',),
                'branches': (('YHE', 'bbn'),)}),
+    #: `r7988` flipped the helium switch's DEFAULT to the relation, which added one name holding
+    #: the normalised key and rewrote the binding's own conditional
+    ('r7988', {'names': ('_yhe_k',),
+               'defaulted': ('_yhe',),
+               'tests': (),
+               'funcs': (),
+               'branches': (),
+               #: ⛭ the flip rewrote the binding's whole conditional rather than inserting a
+               #:   branch into it, so the mechanism names the target and the expression the
+               #:   BANKED LEG carries.  *That expression is frozen in an immutable blob, so
+               #:   naming it is an enumeration and not a pin on anything that can move.*
+               'rewrites': {'YHE': ("None if _yhe is None else "
+                                    "(Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT) "
+                                    "if _yhe.strip().lower() == 'bbn' else float(_yhe))")}}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
@@ -105,6 +119,7 @@ _DEFAULTED = tuple(n for _, g in REVERSIONS for n in g['defaulted'])
 _TESTS = dict(t for _, g in REVERSIONS for t in g['tests'])
 _FUNCS = tuple(n for _, g in REVERSIONS for n in g['funcs'])
 _BRANCHES = dict(b for _, g in REVERSIONS for b in g['branches'])
+_REWRITES = {k: v for _, g in REVERSIONS for k, v in g.get('rewrites', {}).items()}
 
 #: ⌗ kept bound for the records and receipts that name r7982's row by these spellings
 R7982_NAMES = REVERSIONS[0][1]['names']
@@ -125,6 +140,11 @@ def revert_r7982(src):
             t = node.targets[0]
             if isinstance(t, ast.Name) and t.id in _NAMES:
                 return None
+            #: ⛭ a rewritten binding goes back to the expression ONE revision earlier carries, and
+            #:   then the EARLIER rows still apply to it -- the reversion is a composition, so a
+            #:   rewrite must not short-circuit the branch removals that sit below it in the table.
+            if isinstance(t, ast.Name) and t.id in _REWRITES:
+                node.value = ast.parse(_REWRITES[t.id], mode='eval').body
             if (isinstance(t, ast.Name) and t.id in _DEFAULTED
                     and isinstance(node.value, ast.Call) and len(node.value.args) == 2):
                 node.value.args = node.value.args[:1]
@@ -298,6 +318,7 @@ _da, _db = {d for d, _ in _a}, {d for d, _ in _b}
 _diff = [(d, i) for d, i in _a if d not in _db] + [(d, i) for d, i in _b if d not in _da]
 _tokens = {r: set(g['names']) | set(g['defaulted']) | set(g['funcs'])
            | {t[0] for t in g['tests']} | {b[0] for b in g['branches']}
+           | set(g.get('rewrites', {}))
            for r, g in REVERSIONS}
 _by_row = {r: [d for d, i in _diff if i & ts] for r, ts in _tokens.items()}
 _unaccounted = [d for d, i in _diff
