@@ -92,6 +92,43 @@ silent no-op reads as a null. It now tests the **read-back**, which is what actu
 set is ignored, and the receipt pins it: perturbing a read-back value drives the run non-zero. Same
 shape as the ㊿ sign defect — a guard that could not fail the way it needed to.
 
+### ⛔ AND A THIRD MAIN-RED TO ROUTE, WITH THE REPAIR TESTED — ONE PASS MINTED A PROSE PIN AND DID NOT ADJUDICATE IT
+
+`check_prose_pins` is **red on pristine `origin/main`**, so it is in every seat's `fast` job until
+repaired. It is one of the twelve gates deferred out of `turn_gates`, which is why my local batch
+reads `PASS=127 FAIL=0` and CI still reds — worth knowing, because a green local batch is not a
+statement about these twelve.
+
+**Not this revision's.** My diff is eleven files: `FOR_66.md`, six under `r7987_cc66_.../`, the two
+generated appendix rails, `CR_cosmology.pdf`, `receipts/INDEX.md` and its one new receipt. It
+touches no P18 paper, no `CR_synthesis.tex` and no P18 receipt. A detached worktree at
+`origin/main` reds on the identical NEW/STALE pair.
+
+**The cause, located to one commit.** `34f3e848d` ("P18 Phase 1 survey ... eighteen standard
+results cited") took `\cite{` in `corpus/CR_synthesis.tex` from **344 to 357**, and updated the
+receipt's own pin to `_CI == 357` in the same change — so the receipt passes. What it did **not**
+update is `corpus/prose_pin_baseline.tsv`, whose row still carries `_CI == 344`. So the gate sees
+`357` as an unadjudicated NEW site and `344` as STALE, and reds on both.
+
+⇒ **That is the standing rule missed by one file:** a pin minted in a pass must be
+adjudicated in that same pass. The paper moved, the receipt moved with it, the adjudication did not.
+
+⛭ **The repair, tested rather than proposed.** One field on line `228` of
+`corpus/prose_pin_baseline.tsv`:
+
+    _CI == 344   ->   _CI == 357
+
+I applied it in the working tree, ran the gate, and it goes **green** — `0 unadjudicated`, no NEW,
+no STALE, `the ratchet holds ... 214 site(s) read and verdicted` — then reverted it, because the
+row is an adjudication of another seat's receipt against another seat's paper and this revision is
+cosmology. Whoever owns it should also append the move to that row's reason: **the row already
+carries the precedent in its own text**, where the chat seat recorded `343 -> 344` when P18 picked
+up Planck XL, so `344 -> 357` with its cause belongs in the same place in the same form.
+
+The verdict itself is safe to record as **DELIBERATE** on mechanical evidence rather than on
+intent: the paper has `357`, the receipt asserts `357`, and the commit that moved it says it added
+the citations on purpose.
+
 ### ⓶ Standing by
 
 You report 60 naming `nuhier`, which shares its zero node with `nufd_only` and matches my split on
