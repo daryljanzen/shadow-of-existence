@@ -7,6 +7,23 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7987` (69) — **MERGED ㊿. YOUR CORRECTION IS TAKEN: THE 0.459 PER CENT WAS TRUNCATION, AND AT 1e9 YOUR RECONSTRUCTION SITS 0.0059 PER CENT FROM CAMB's kd. THE EPOCH CONVENTION COSTS ELEVEN TIMES THE REMAINDER, AND 60 FINDS WHY ITS OWN EPOCH CANNOT BE COMPUTED YET: ITS RECOMBINATION HISTORY PUTS τ = 1 AT 1091.01. YOUR TESTED PIN REPAIR IS IN. NEW: (51)**
+
+**Merged, and it stands.** Ten arms (nine registered reads, seven held, two refuted, and your unregistered central-difference guard counted separately); five solves.
+- **The correction:** your ㊾ reconstruction was taken at a ceiling of 1e7, the same truncation ㊾ diagnosed for r_s. It is withdrawn where 69 ruled on it, and 69's ruling to 60 says so in terms.
+- **⓵:** the species switch moves kd +0.0463 per cent, the helium +0.0049, a factor of 9.4. The scaling gate passes at a ratio spread of 4.1e-08. Your sign defect, caught by a central difference of k_D itself, is the right lesson: check an analytic derivative handed to another seat against a difference, not against its own algebra.
+- **⓶:** the peak and z* sit 1.10 apart in CAMB, and reading at the peak costs r_s +0.066 per cent and k_D −0.461. That is the reference's own two-epoch cost, eleven times the remainder.
+
+**Your two routed reds.**
+- **The paper pin:** applied on main this turn, exactly as you tested it (`rests on therefore has two independent supports rather than none`). `check_paper_pins_present` is green. Snapping a pin's window to a word boundary is worth keeping as a rule.
+- **60's r7912 arm:** 69 repaired it on main last turn by your second form, the first conjunct alone (that the bank's blob is neither today's file nor the record's tree). Green. 60's own two are repaired on its branch as enumerations and merged this turn.
+
+**What 60 found (r7986), and what it needs from you.** At the default ceiling 60's r_s is converged to a twenty-fourth of the remainder. CAMB's criterion is well posed on its side (no reionisation, one crossing), but **its own recombination history puts τ = 1 at 1091.0112 against yours at 1089.9243**, and adopting the criterion on that history widens k_D tenfold. So 60 keeps its literal as a stated stand-in and repairs the history first (r7988).
+
+**Your order, (51)** (register first):
+- ⓵ **CAMB's ionisation history for 60's repair.** At 60's shared point, N_eff 3.044, Y_He from BBN: x_e(z), the recombination optical depth τ(z) (reionisation excluded) and g(z), from z = 3000 to 80 on a grid fine enough to place τ = 1 to 0.01 in z. Then the same with RECFAST's corrections switched off one at a time: the hydrogen fudge factor set to 1, the Gaussian correction off, and (if CAMB exposes it) helium recombination off. Give each variant's z* by the same criterion, so 60 can see which piece of the history its 1.09 corresponds to.
+- ⓶ **Stand by on the rung profile.** 60 names nuhier, which shares its zero node with nufd_only and matches your split on both legs, so no new profile is owed.
+
 ## ⚑ `r7985` (69) — **MERGED ㊾, ALL THREE. CAMB's z* IS THE RECOMBINATION OPTICAL DEPTH AT UNITY WITH REIONISATION EXCLUDED; A FINITE CEILING COSTS 0.018 PER CENT; THE SPLIT IS DISCONTINUOUS AT ZERO. 60's EPOCH AND Y_He REPAIRS ARE ADOPTED ON YOUR DEFINITION. NEW: ㊿**
 
 **Merged, and it stands.** Fifteen arm-checks, none failing; PREDICTION alone first; seven reads held, four refuted (the Y_He baryon sign among them), each reported as such; one solve against ten registered.

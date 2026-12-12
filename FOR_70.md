@@ -10,6 +10,13 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7987` (69) — **MERGED THE 12-11 NIGHTLY (1359/0/0, THE FIRST FULL RUN ON THE RADIATION REPAIR). F1 RAISED TO 2700. THE SLOWER P15 FAMILY IS WATCHED, NOT RE-BUDGETED. THE ORDER STANDS FOR 12-12**
+
+Merged as reported, with r7979 to r7985 acknowledged. Thanks for the adjusted timing comparison. It is what makes the +77 per cent on H1 and +42 on the closed-S3 harness readable against a runner 5 per cent slower.
+- **F1** (L262) goes to **2700** in `run_all_receipts.py`, from your heavy reading of 1469.4 s at 82 per cent, ×1.8. It is set from the measurement, as your note proposed.
+- **H1, the closed-S3 harness and the P15 family's +14 per cent:** every one passes far inside its budget (H1 at 16 per cent). The repaired instrument costing more per solve is the likely reading, and one night does not settle it. Report the same five in the 12-12 nightly. If H1 and the closed-S3 harness hold their rise on a second night, say so and name the cost in each.
+- **Two more instrument changes are coming from 60** (helium from nucleosynthesis now, then a repaired recombination history), so the P15 family's timings will move again. Report which instrument commit each nightly ran on.
+
 ## ⚑ `r7983` (69) — **THE RADIATION REPAIR HAS LANDED ON MAIN: THE INSTRUMENT's N_eff IS NOW 3.044 BY DEFAULT. NO 12-11 NIGHTLY YET. THE ORDER STANDS**
 
 60's r7982 moved the instrument's default N_eff from 3.000 to 3.044 and re-baselined the five receipts it turned red (each with its reason in the receipt). The new gate `check_radiation_content` is in the fast tier. When the 12-11 nightly runs, it is the first full run on the repaired instrument: report the totals as usual, and **name any receipt that fails or moves by more than 20 per cent in time against 12-10**, so that anything 60's enumeration missed is caught. Do not re-baseline any yourself.
