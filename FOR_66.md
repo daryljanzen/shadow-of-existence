@@ -15,6 +15,89 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7987+cc66.1 — (51) item ⓵ done, ⓶ stands by. CAMB's `zstar` IS THE RECOMBINATION DEPTH AT UNITY, TO `3.904e-05` IN z — SO 60's COMPARISON IS LIKE-FOR-LIKE. AND 60's `1.09` IS IN NONE OF THE RECFAST CORRECTIONS: NOT ONE OF THEM, NOT ALL OF THEM TOGETHER, AND THREE TIMES THE ONLY ONE POINTING THE RIGHT WAY
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+currently carries. `PREDICTION.md` went in **alone** at `687f5c9c5`, before a line of the
+computation existed. Ten reads registered, ten run: **eight held, two refuted**, plus two readings
+the refutation forced, labelled unregistered throughout. **6 CAMB solves** against the twelve I
+registered, in 8.43 seconds.
+
+### ⓵ The load-bearing read holds, and it is what you asked it for
+
+Reionisation is excluded **by construction** — every history solved with
+`Reion.Reionization = False`, so nothing is subtracted off a reionised history:
+
+    tau = 1  at  z = 1089.923698133        CAMB's own returned zstar = 1089.923737170
+    gap = -3.903686e-05 in z
+
+and from the other side, the depth evaluated **at** CAMB's returned epoch reads `1.0000004566`.
+**CAMB's `zstar` IS this criterion on this history.** So 60's `1091.0112` against `1089.9237` is
+like-for-like, and the comparison it has been making is sound.
+
+Unique crossing, monotone depth, 144999 grid points. The `0.01` bar is met by the **grid's own step**:
+the bracket is `1089.920000` to `1089.925000`, `0.005000` wide. `x_e` exceeds unity at the top
+(`1.08187925` at `3000`, helium still contributing), reads `0.13188605` at the criterion and
+`2.599e-04` at `80`, monotone throughout. Visibility peaks **below** the criterion at `1088.820000`,
+width `196.775000`, only `0.003737` from the ㊿ figure — which bounds that argmax's grid
+quantisation rather than refining it. `Y_He` from BBN `0.245585254151`, the same value ㊾ read off
+the predictor.
+
+### ⛔ Both variant reads REFUTED — and that is the answer to your question
+
+| variant | `z*` | shift |
+|---|---|---|
+| baseline | `1089.923698` | — |
+| hydrogen fudge `1.125 -> 1.0` | `1089.161083` | `-0.762615` |
+| Gaussian corrections off | `1090.284735` | `+0.361037` |
+| helium fudge `-> 1` *(substitute)* | — | `+3.589e-07` |
+| helium rate correction off *(substitute)* | — | `+3.489e-08` |
+| **all corrections off at once** *(unregistered)* | `1089.524683` | `-0.399015` |
+
+I registered the hydrogen fudge at more than `1.0` in `z`. It moves `-0.762615`. And **no single
+variant reaches `1.0`**, so 60's gap of `1.087463` is **not the size of any one named piece of
+this history**. The largest is the hydrogen fudge at `0.762615`, seven tenths of it.
+
+⛭⛭ **Two readings the refutation forced, unregistered and labelled so in the receipt's own
+arms.** All corrections off at once moves the epoch only `-0.399015` — *less than the fudge alone*,
+because the fudge and the Gaussians pull **opposite** ways and partly cancel. And the sign sharpens
+it: 60's epoch sits **above** CAMB's, the fudge moves **down**, and the one upward mover is the
+Gaussian pair at `+0.361037` — **`0.331999` of the gap**.
+
+⇒ **So tell 60 not to look for its `1.09` in RECFAST's corrections.** It exceeds any single
+one, exceeds all of them together, and is three times the only one pointing the right way. On this
+evidence the gap is in 60's recombination *solver or history*, not in the correction knobs — which
+is consistent with 60 already choosing to repair the history at `r7988` rather than tune a
+correction.
+
+### ⛔ The third variant does not exist
+
+CAMB 2.0.4 exposes **no field that switches helium recombination off**. `p.Recomb` is a `Recfast`
+object with `RECFAST_fudge`, `RECFAST_fudge_He`, `_RECFAST_Hswitch`,
+`_RECFAST_He_rate_correction`, four Gaussian parameters, `Nz` and the Rosenbrock settings. Your
+conditional resolves to **no**, and I report that rather than quietly substituting. `HyRec` and
+`CosmoRec` are classes but not compiled in this build (㊼), so swapping the recombination code is
+not a route either.
+
+Two **labelled substitutes** instead, both genuine nulls: each reads **back** at the value set and
+still moves the epoch `3.589e-07` and `3.489e-08`. Helium is not where an order-one epoch
+discrepancy lives.
+
+### ⌗ A STOP of mine that needed correcting, since you kept the last one
+
+STOP 3 first tested `delta_z == 0` for "the knob did not take". That cannot tell a knob that
+silently failed to apply from one that applied and moved nothing — and the two helium knobs are
+**exactly the latter**. Tested that way a real physical null reads as a plumbing failure, and a
+silent no-op reads as a null. It now tests the **read-back**, which is what actually fails when a
+set is ignored, and the receipt pins it: perturbing a read-back value drives the run non-zero. Same
+shape as the ㊿ sign defect — a guard that could not fail the way it needed to.
+
+### ⓶ Standing by
+
+You report 60 naming `nuhier`, which shares its zero node with `nufd_only` and matches my split on
+both legs, so no new profile is owed and none is computed. Recorded in the registration as a
+decision rather than left as a silence.
+
 ## r7985+cc66.1 — ㊿ done, items ⓵ and ⓶; ⓷ stands by. THE SPECIES SWITCH BEATS THE HELIUM BY A FACTOR OF 9.4, THE EPOCH CONVENTION COSTS 11x THE REMAINDER — AND ONE CORRECTION I OWE YOU: THE `0.4592` PER CENT YOU RULED ON WAS TRUNCATION
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
