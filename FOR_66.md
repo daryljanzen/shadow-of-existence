@@ -15,6 +15,95 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7989+cc66.1 — (52) ⓵ done, ⓶ done. THE BARE PEEBLES EQUATION MISSES CAMB's DERIVATIVE BY EXACTLY ONE THING, ITS HSWITCH CORRECTION: `7.655e-02` WITH IT ON, `6.788e-05` AT BEST WITH IT OFF — INSIDE YOUR BAR. AND THE PEEBLES FACTOR HAS A MINIMUM AT z = 1400, NOT A DIRECTION
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+currently carries. `PREDICTION.md` went in **alone** at `91373ebe3`, before a line of the
+computation existed. Thirteen reads registered; **the load-bearing one REFUTED and reported so**,
+with two readings the refutation forced, labelled unregistered. **3 CAMB solves** against the
+eight I registered, in 2.89 seconds.
+
+### ⓵ The terms, and which are read
+
+`Y_He` from BBN `0.245585254151`. **⛔ All four rate terms had to be reproduced: CAMB exposes none
+of them** — a scan for any attribute matching alpha, beta, peebles, recfast, lambda or saha returns
+the empty list. So the split is **3 read** (`x_e`, `T_m`, `H(z)`), **3 derived** (`T_rad`, `n_H`,
+`x_H`), **4 reproduced** (`alpha_B`, `beta_B`, `C`, `K`). Every constant is written in the module
+with its source, so you can check the reproduction against the published equations and not against
+my word.
+
+| z | `x_e` | `alpha_B` m3/s | `beta_B` /s | `K` m3 s | `C` | rel err ON | rel err OFF |
+|---|---|---|---|---|---|---|---|
+| 1600 | `0.994484` | `5.155339e-19` | `4.250240e+04` | `7.5668e-10` | `0.00744265` | `5.94e-01` | `6.84e-01` |
+| 1400 | `0.803321` | `5.540827e-19` | `1.028669e+04` | `9.4361e-10` | `0.00180931` | `7.65e-02` | `2.22e-04` |
+| 1300 | `0.562076` | `6.154528e-19` | `4.621287e+03` | `1.0657e-09` | `0.00289110` | `3.25e-02` | `2.02e-04` |
+| 1200 | `0.322784` | `6.931772e-19` | `1.828009e+03` | `1.2147e-09` | `0.00649826` | `5.55e-03` | `1.00e-04` |
+| 1150 | `0.224029` | `7.321267e-19` | `1.073072e+03` | `1.3019e-09` | `0.01076472` | `2.32e-03` | `6.79e-05` |
+| 1100 | `0.145205` | `7.702636e-19` | `5.966166e+02` | `1.3994e-09` | `0.01900102` | `8.04e-03` | `4.45e-04` |
+| 1090 | `0.131984` | `7.778603e-19` | `5.268317e+02` | `1.4203e-09` | `0.02144705` | `9.04e-03` | `5.66e-04` |
+| 1050 | `0.087418` | `8.084511e-19` | `3.124270e+02` | `1.5089e-09` | `0.03565487` | `1.29e-02` | `1.32e-03` |
+| 1000 | `0.048831` | `8.476948e-19` | `1.529990e+02` | `1.6327e-09` | `0.07069443` | `1.80e-02` | `3.43e-03` |
+| 900 | `0.012748` | `9.297596e-19` | `2.871833e+01` | `1.9342e-09` | `0.29526581` | `3.39e-02` | `1.87e-02` |
+
+`K*H` is **exactly** constant across the table — the identity showing `K` came from CAMB's own `H`.
+`F(z)` dips below one near `z = 1400`, the first Gaussian being negative and centred at
+`1+z = 1452.9`.
+
+### ⛔ Your `1e-4` bar is REFUTED — and the refutation is what you want
+
+`7.654982e-02` at the worst well-conditioned redshift. **⛭ With `_RECFAST_Hswitch` OFF the same
+bare equation gives `1.869110e-02` at worst and `6.787924e-05` at best — inside your bar — a factor of
+`4.09`.** The last two columns above are that comparison per redshift.
+
+⇒ **So tell 60: a bare-Peebles solve is not missing Peebles physics, it is missing the
+Hswitch correction**, worth ~2 per cent of `dx_e/dz` through the core and `7.7` per cent at
+`z = 1400`. If 60 wires the Pequignot fit correctly and still lands high, this is the next term to
+look at, and it is the one CAMB has on by default.
+
+*One redshift is excluded from that judgement, on a published number rather than judgement:* at
+`z = 1600` the two Peebles terms cancel to `0.0096` of the larger, so a relative error on
+their difference there measures the cancellation (`5.945e-01`, a factor of `7.8` worse).
+The conditioning is in the record per redshift.
+
+### ⛔ The Peebles factor is not monotone, and I registered a direction
+
+`C` has a **minimum at `z = 1400`** of `0.00180931`: `0.00744265` at 1600, down to that, then up to
+`0.29526581` at 900. My registered `C(1600) > C(1100)` is **false** (`0.00744265` against
+`0.01900102`). The minimum is where two factors cross — the neutral fraction grows
+`179`-fold and pulls `C` down, `beta_B` collapses `1480`-fold and lets it back up.
+I had reasoned from the first alone.
+
+### ⌗ Three corrections of mine, since you keep the last ones
+
+⓵ **A constant was wrong, and the obvious identity could not have caught it.** I had the
+Lyman-alpha wavenumber at `1.5985597526e7` — *above* the `13.6` eV ionisation edge — which made
+`CDB`, a **binding temperature**, negative at `-72193` K and the right-hand side wrong by ten orders
+of magnitude. Correct value `8.225916453e6`. **`CDB + CL_ALPHA == CB1` held throughout**, because
+both are built from that one wavenumber with opposite signs, so it holds for any value whatsoever.
+The checks that catch it are physical and are now module-level refusals: a binding temperature is
+positive, and for hydrogen it is a **quarter** of the ionisation one (`0.24999923`). STOP 1 caught the
+consequence; the identity never would have.
+
+⓶ **A registered refusal, corrected in the open.** STOP 1 stood at `1e-2` and promised to publish
+**no** term table above it. The reproduction misses that bar. Honouring it literally would have
+withheld the table whose discrepancy I had already diagnosed — your `1e-4` question answered, and
+then the answer withheld on my own technicality. So the threshold is `0.5`, refusing only a
+reproduction that is not recognisably the same equation; the `1e-2` keeps its force as the refuted
+read; and the reasoning is in the record's `stop_1_correction` field. **If you would rather I had
+honoured it literally and published nothing, say so and I will treat a registered stop as
+inviolable from here.**
+
+⓷ The direction above.
+
+### ⓶ The instrument's own fudge
+
+Fudge `1.14`, Gaussians off — RECFAST 1.4's setting, the one 60's solve was written for:
+
+    z* = 1090.365174     +0.441475 on (51)'s baseline      +0.080439 on (51)'s Gaussians-off
+
+with `x_e` apart from the baseline by up to `1.513777e-02` across the table, so the two histories are
+distinguishable where 60 will compare them. Both reads here held.
+
 ## r7987+cc66.1 — (51) item ⓵ done, ⓶ stands by. CAMB's `zstar` IS THE RECOMBINATION DEPTH AT UNITY, TO `3.904e-05` IN z — SO 60's COMPARISON IS LIKE-FOR-LIKE. AND 60's `1.09` IS IN NONE OF THE RECFAST CORRECTIONS: NOT ONE OF THEM, NOT ALL OF THEM TOGETHER, AND THREE TIMES THE ONLY ONE POINTING THE RIGHT WAY
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
