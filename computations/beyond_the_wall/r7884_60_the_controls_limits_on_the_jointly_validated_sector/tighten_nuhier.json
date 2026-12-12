@@ -14,6 +14,10 @@
   "NEFF_DEFAULT": "3.044",
   "_dneff": "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))"
  },
+ "bindings_r7984": {
+  "_YHE_BBN_C": "(0.2455833431, 0.0096678134563, 0.0133761207207, -0.0058149707632, -0.000955079975244, 2.27067967233e-06)",
+  "_YHE_BBN_W0": "0.0222"
+ },
  "blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
  "by_name": [
   "I_PN",
@@ -51,6 +55,14 @@
    "byname_passes": true,
    "exact_red": true
   },
+  "the helium relation's leading coefficient": {
+   "byname_passes": true,
+   "exact_red": true
+  },
+  "the helium relation's pivot": {
+   "byname_passes": true,
+   "exact_red": true
+  },
   "the radiation default's literal": {
    "byname_passes": true,
    "exact_red": true
@@ -63,5 +75,18 @@
   "_nuhier_rhs",
   "_nuhier_seed",
   "_nuhier_sigma"
- ]
+ ],
+ "funcs_r7984": [
+  "Y_He_bbn"
+ ],
+ "pins_are_the_instruments_own_expression": {
+  "LMAXNU": true,
+  "NEFF_DEFAULT": true,
+  "NQ": true,
+  "NUHIER": true,
+  "QMAXNU": true,
+  "_YHE_BBN_C": true,
+  "_YHE_BBN_W0": true,
+  "_dneff": true
+ }
 }

@@ -100,6 +100,21 @@ EXACT_R7982 = {
 }
 #: Ⓝ wholly r7982's, and neither of them carries a default
 NAMES_R7982 = {'_n0_file', 'N_EFF'}
+#: ⛭⛭ r7986+60 -- THE ELEVENTH PART, on `69`'s model (`r7985`, which taught the same class to the
+#:   two blob reductions it maintains).  `r7984` added CAMB's BBN helium as a quadratic behind
+#:   `YHE=bbn`: two module-level constants and one function.  ⛔ *`_yhe` and `YHE` were ALREADY in
+#:   `r7878`'s by-name set -- the switch pre-dates this -- so the only NEW objects are the two
+#:   constants and the function.  The constants are matched on EXACT VALUE, because a moved
+#:   coefficient is a different relation and must redden the reduction; the function is dropped
+#:   whole, as the eighth class drops `_nush` and `Ⓕ` drops the four `_nuhier_*`.*
+EXACT_R7984 = {
+    '_YHE_BBN_W0': '0.0222',
+    '_YHE_BBN_C': ('(0.2455833431, 0.0096678134563, 0.0133761207207, -0.0058149707632, '
+                   '-0.000955079975244, 2.27067967233e-06)'),
+}
+#: Ⓕ the one function the relation introduces, dropped whole
+FUNCS_R7984 = {'Y_He_bbn'}
+
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
     ("NUHIER's default", ("NUHIER = os.environ.get('NUHIER', '0') == '1'",
@@ -114,6 +129,12 @@ CONTROLS = [
     ("DNEFF's default", ("os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
                          "os.environ.get('DNEFF', '0.1')")),
     ("the radiation default's literal", ('NEFF_DEFAULT = 3.044', 'NEFF_DEFAULT = 3.100')),
+    #: r7986's two: the helium relation's pivot and its leading coefficient.  Neither is a default
+    #: in the environment sense, but each is a VALUE the reduction now carries, and moving it must
+    #: keep the row red on exact value while by-name stripping stays blind to it.
+    ("the helium relation's pivot", ('_YHE_BBN_W0 = 0.0222', '_YHE_BBN_W0 = 0.0230')),
+    ("the helium relation's leading coefficient",
+     ('_YHE_BBN_C = (0.2455833431,', '_YHE_BBN_C = (0.2455900000,')),
 ]
 FAILS = []
 
@@ -132,11 +153,13 @@ def make_strip_r7882(how):
 
     class _Strip82(base):
         NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982
-                  | (set(EXACT_R7882) | set(EXACT_R7982) if how == 'byname' else set()))
+                  | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
+                     if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
         if how == 'exact':
             EXACT82.update(EXACT_R7982)
+            EXACT82.update(EXACT_R7984)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -144,7 +167,7 @@ def make_strip_r7882(how):
             return node
 
         def visit_FunctionDef(self, node):                                    #: Ⓕ
-            if node.name in FUNCS_R7882:
+            if node.name in FUNCS_R7882 or node.name in FUNCS_R7984:
                 return None
             return super().visit_FunctionDef(node)
 
@@ -246,16 +269,37 @@ def main():
           % (bL[:12], blob.count('\n'), cur.count('\n')))
     rec = {'blob': bL, 'bindings': EXACT_R7882, 'config_keys': list(CONFIG_R7882),
            'funcs': sorted(FUNCS_R7882), 'by_name': sorted(NAMES_R7882), 'aliases': ALIAS_R7882,
-           'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982)}
+           'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982),
+           'bindings_r7984': EXACT_R7984, 'funcs_r7984': sorted(FUNCS_R7984)}
 
     #: ⌗ *Over the bindings the machinery actually PINS, not over a literal four: `r7982` added two
     #:   and a count would have had to be edited every time the set grew.*
     _exact_all = dict(EXACT_R7882)
     _exact_all.update(EXACT_R7982)
-    gate('⓪ every pinned binding is the instrument\'s OWN line, read at source not remembered',
-         all(('%s = %s' % (k, v)) in cur for k, v in _exact_all.items()),
-         '%d of %d verbatim' % (sum(1 for k, v in _exact_all.items()
-                                    if ('%s = %s' % (k, v)) in cur), len(_exact_all)))
+    _exact_all.update(EXACT_R7984)
+    #: ⛭⛭ r7986+60: read on the PARSE TREE, not on the text.  ⛔ *The text form reddened the moment
+    #:   `r7984`'s `_YHE_BBN_C` arrived, because that tuple is written across two lines in the
+    #:   instrument and the pin is one string -- a red about LINE WRAPPING and not about the value.
+    #:   The claim the gate reasons from is that the pinned EXPRESSION is the instrument's own, so
+    #:   that is what it now compares: the assignment's value as an AST against the pin as an AST.
+    #:   This is the form that survives a re-wrap, a comment moved in, or a reflow.*
+    _tree_cur = ast.parse(cur)
+    _assigned = {}
+    for _n in ast.walk(_tree_cur):
+        if isinstance(_n, ast.Assign) and len(_n.targets) == 1 \
+                and isinstance(_n.targets[0], ast.Name):
+            _assigned.setdefault(_n.targets[0].id, ast.dump(_n.value))
+    _same = {k: (k in _assigned
+                 and _assigned[k] == ast.dump(ast.parse(v, mode='eval').body))
+             for k, v in _exact_all.items()}
+    rec['pins_are_the_instruments_own_expression'] = _same
+    gate('⓪ every pinned binding is the instrument\'s OWN expression, read off its PARSE TREE '
+         'at source and not remembered -- so a re-wrap cannot redden it and a moved value must',
+         all(_same.values()),
+         '%d of %d match as expressions%s'
+         % (sum(1 for v in _same.values() if v), len(_same),
+            '' if all(_same.values())
+            else '; not matched: ' + ', '.join(sorted(k for k, v in _same.items() if not v))))
 
     rec['fixed_point'] = bool(reduces(cur, blob, 'exact'))
     gate('① THE FIXED POINT -- with the patch the tree reduces to the banked blob again, so '

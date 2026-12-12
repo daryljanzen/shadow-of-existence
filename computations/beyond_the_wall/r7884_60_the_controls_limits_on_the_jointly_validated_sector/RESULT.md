@@ -120,3 +120,29 @@ provenance only its log can attest.
 - **The one-fitter dependency is unchanged.** `r7882` is one fitter; `r7879` required both. If
   `cc66`'s second fit disagrees beyond its own reproduction tolerance, that disagreement is the
   finding and no limit is read through either — which is a further reason the limit read waits.
+
+---
+
+## ⛭ r7986+60 — THE ELEVENTH PART, and gate ⓪ moved onto the parse tree
+
+`r7984` added CAMB's BBN helium relation to the instrument (`YHE=bbn`): two module-level constants
+and one function.  `_yhe` and `YHE` were already in `r7878`'s by-name set — the switch pre-dates
+this — so the only NEW objects are those three, and the fixed point stopped holding.  On `69`'s
+model (`r7985`, which taught the same class to the two blob reductions it maintains) the machinery
+gains an **eleventh part**: `EXACT_R7984` matches the two constants on **exact value**, because a
+moved coefficient is a different relation and must redden the reduction, and `FUNCS_R7984` drops
+`Y_He_bbn` whole, as `Ⓕ` drops the four `_nuhier_*` and the eighth class drops `_nush`.  Two further
+controls go with it — the relation's pivot and its leading coefficient — so the hole is measured in
+both directions on **eight** defaults now.
+
+⛔ **And gate ⓪ was wrong in a way worth recording.**  It compared each pinned binding to the
+instrument's text as `'%s = %s'`.  `_YHE_BBN_C` is written across two lines in the instrument, so
+the gate reddened on a **line wrap** — a red about formatting that said nothing about the value.
+The clause the gate reasons from is that the pinned EXPRESSION is the instrument's own, so that is
+what it compares now: the assignment's value as an AST against the pin as an AST.  A re-wrap, a
+reflow or a comment moved in cannot redden it; a moved value must, and the eight controls show it
+does.
+
+Measured after the part landed: gate ⓪ eight of eight as expressions, the fixed point holds, both
+halves still load-bearing, all **eight** controls both ways, **0** gates failed.  The census receipt
+that imports this machinery is **35** arms, **0** failed.

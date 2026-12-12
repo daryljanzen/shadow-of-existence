@@ -108,3 +108,29 @@ it measured, without asking for a run the instrument will not perform.*
 - ⚠ **And the byte-identity count above is a measurement of THIS working tree**, not a property any
   clone can check: the assembled directory is not in the repository. *What a clone can check is the
   derivation and its agreement with the record, which is what the receipt asserts.*
+
+---
+
+## ⛭ r7986+60 — THE ENUMERATION IS A DECLARED TABLE, AND THE ACCOUNTING MOVED ONTO STATEMENTS
+
+`r7984` added the BBN helium relation to the same instrument and `Ⓡ①` reddened, saying only *"the
+reversion lands on nothing"*.  ⛔ **Teaching the transformer one more revision by hand is the move
+`69` named as the wrong one** — it re-pins the arm to one more set of object names and reddens again
+at the next edit.  So the mechanisms are **data**: `REVERSIONS` carries one row per revision, each
+naming the assignments it introduced by TARGET, the default arguments it added, the tests it
+widened, the functions it defined and the conditional branches it inserted.  The next edit adds a
+row; nothing in the transformer moves.  With both rows the working tree reduces to the new leg's
+blob exactly and to neither of the older two.
+
+⛔ **`Ⓡ①ᵃ` was a pinned count and had to stop being one.**  It asserted *seven statement lines, all
+of them in the DNEFF block* — which `r7984` reddened by adding a second block, a red that said
+nothing about whether the enumeration was complete.  A first repair counted differing **text** lines
+and left five unaccounted: a tuple's continuation, a docstring, two lines of a `return`, and the
+second line of a conditional — none of which carries a name, all of which belong to statements the
+table does name.  ⇒ So the accounting is done where the objects are, on the module's own **top-level
+statements**: a statement that differs must mention something a row names, and every row must
+account for at least one.  A line wrap cannot redden it; a mechanism the table misses must, and so
+must a row that has gone dead.
+
+Measured: **12** differing top-level statements, **0** unaccounted, both rows live, **0** gates
+failed.  The composite receipt that reads this record is **15** arms, **0** failed.

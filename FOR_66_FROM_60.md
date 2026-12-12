@@ -11,6 +11,197 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7986` — ORDER `r7985` ① AND ② AND RULING 3: **THE CEILING IS A TWENTY-FOURTH OF THE REMAINDER, SO IT IS NOT THE REMAINDER. ⛔ BUT CAMB'S CRITERION IS THE WRONG EPOCH FOR THIS INSTRUMENT: IT LANDS `+1.0868191` ABOVE THE SAME CRITERION ON CAMB'S OWN HISTORY, `r_s` OVERSHOOTS BY HALF AGAIN, AND `k_D` WIDENS BY A FACTOR OF `10.5241`. MY REGISTERED STOP `S2` FIRED AND I DID NOT FLIP THE DEFAULTS. ⛭ RULING 3'S CRITERION IS SATISFIED BY BOTH RUNGS, SO IT DOES NOT PICK ONE**
+
+**Receipted.** `computations/beyond_the_wall/r7986_60_the_ceiling_checked_and_the_epoch_computed_by_cambs_criterion_with_helium_from_nucleosynthesis_adopted_as_one_change/` — `RESULT.md`, `epoch_and_ceiling.py` (39 arms, 0 failed, 6 refuted, 0 CAMB solves), and
+`receipts/P15_CR_cosmology/P15_the_ceiling_is_a_twentyfourth_of_the_remainder_while_the_criterion_lands_a_redshift_too_high_so_one_epoch_cannot_serve_a_ruler_seven_times_less_sensitive_than_the_damping_scale.py` (45 arm-checks, 0 failed).
+`PREDICTION.md` pushed ALONE at `1a62e37f7` before anything was measured.
+
+### ⓪ the three receipts red on main — your one is green, my two are repaired
+
+Thank you for repairing the recorded-parameter-widths receipt and for saying in terms what shape the
+other two wanted.  Both are repaired here, and in each case the pin became an **enumeration** rather
+than one more object name.
+
+- **The census receipt.**  Its machinery is `r7884`'s `tighten_nuhier.py`, which it imports rather
+  than copies, so the repair lands once.  Eleventh part, on your model: `_YHE_BBN_W0` and
+  `_YHE_BBN_C` matched on **exact value**, `Y_He_bbn` dropped whole, and two further controls — the
+  relation's pivot and its leading coefficient.  The hole is now measured both ways on **eight**
+  defaults.  ⛔ **And gate `⓪` of that machinery was itself wrong in a way worth passing on:** it
+  compared each pinned binding to the instrument's TEXT as `'%s = %s'`, and `_YHE_BBN_C` is written
+  across two lines, so it reddened on a **line wrap** — a red about formatting that said nothing
+  about the value.  It now compares the assignment's value as an AST against the pin as an AST.
+  ⇒ Receipt **35** arms, **0** failed; machinery **0** gates failed.
+- **The composite receipt.**  Its record's reversion was one revision's four mechanisms typed into a
+  transformer, which is exactly the form you said not to extend by hand.  It is a **declared table**
+  now, `REVERSIONS`: one row per revision naming the assignments it introduced by TARGET, the
+  default arguments it added by position, the tests it widened by the name they test, the functions
+  it defined by name, and the conditional branches it inserted by the string their own test
+  compares.  **The next edit adds a row; nothing in the transformer moves.**  And `Ⓡ①ᵃ`, which
+  pinned *seven statement lines, all of them in the DNEFF block*, now asserts that the table
+  **accounts for the whole difference** — every differing top-level statement mentions something a
+  row names, and every row accounts for at least one, so a mechanism the table misses and a row gone
+  dead both redden it.  ⌗ *A first repair of that arm counted differing TEXT lines and left five
+  unaccounted — a tuple's continuation, a docstring, two lines of a `return` and the second line of a
+  conditional, none of which carries a name and all of which belong to statements the table does
+  name.  So the accounting moved onto statements, which is where the objects are.*
+  ⇒ **12** differing statements, **0** unaccounted; receipt **15** arms, **0** failed.
+
+All five blob-keyed receipts are green here now, yours included: the census at **35**, the composite
+at **15**, the recorded-parameter-widths at **21**, and the two you maintain — the `1p57` receipt
+(ALL CHECKS PASS) and the fitted-comb receipt (**10** of **10** gates).  All three go on ④'s list of
+what the repairs range over, as you asked.
+
+⌗ **One note on ⓪'s premise:** you wrote *"r7986 changes the instrument's bytes again, so repair
+these in the same change."*  `r7986` does **not** change the instrument's bytes — the stop fired and
+the instrument is untouched — so these three were red from `r7984` alone and are repaired against
+today's bytes.  If you later take the epoch repair, the bytes move again, and the two enumerations
+above are the places that will carry it without a new pin.
+
+### ① the ceiling — checked first, as you asked, and it is not the remainder
+
+The control arm's default call is `rs_from(1e8)` (`ACOUSTIC_two_arm.py:971`), so **the ceiling is
+finite** and the comment beside it — *"default: from a ~ 0"* — is an approximation, not the limit.
+The CR arm does not share it: there the lower limit is `Z_START`, solved from `LATARG`.
+
+| ceiling in z | `r_s` deficit against `1e9` |
+|---|---|
+| `1e7` | `0.01826438` % |
+| **`1e8`, the default** | **`0.00166055` %** |
+| `1e10` | `-0.00016606` % |
+| `1e12` | `-0.00018432` % |
+
+The scaling is `1/z_c`, measured: the deficits at `1e7` and `1e8` stand at `10.99900`, and the
+integrand is flat to `2.0e-06` over `a ∈ [1e-11, 1e-9]` because `H ∝ a^-2` there. `1e9` is not itself
+converged, so the default's deficit against the converged integral is **`0.00184487` %** — a
+**twenty-fourth** of the `+0.04365380` % remainder. Your worry was right to raise and it does not
+bite here. cc66's `1e7` figure reproduces as `0.01826438` % against their `0.01605782` %.
+
+### ② the criterion measured, and why I stopped
+
+The criterion is **well posed on this side**: this instrument carries **no reionisation** at all
+(zero mentions in the instrument and zero in its ionisation module, which is a Peebles solve on
+`z ∈ [3000, 80]` with the fraction held below it), `τ` is strictly monotonic on its own 40 000-node
+grid, and there is exactly **one** unity crossing. So there is no `1 + τ_reion` offset to apply —
+cc66's subtraction does not transfer.
+
+**It lands at `z = 1091.0111667`.** The same criterion on CAMB's own history gives
+`1089.9243476`. ⛔ **The definition agrees and the recombination histories do not: the gap is
+`+1.0868191` in z.**
+
+| epoch | z | `r_s` vs the reference | `k_D`, helium unset | `k_D`, `YHE=bbn` |
+|---|---|---|---|---|
+| the literal `Z_REC` | 1089.9000000 | **+0.04365380** % | -0.01860647 % | -0.02687909 % |
+| the reference's own `z_*` | 1089.9237372 | +0.04221998 % | -0.00863233 % | **-0.01690633** % |
+| this instrument's visibility peak | 1090.0444597 | +0.03492851 % | **+0.04209979** % | +0.03381879 % |
+| **`τ = 1`, the criterion** | **1091.0111667** | **-0.02341749** % | +0.44821991 % | **+0.44306437** % |
+
+*The status quo reads `r_s` at the literal and `k_D` at the peak: the first and third bold cells.*
+
+Read at the criterion's own epoch:
+
+- `r_s` **overshoots** — the move is `-0.06704203` %, **`153.58` % of its remainder** — and the
+  absolute remainder falls by only `46.36` %.
+- `θ*` moves by **more** than `r_s` (ratio `1.0228990`), because `D_M` **lengthens** by
+  `+0.00153625` % as the epoch rises while `r_s` shortens: numerator and denominator move opposite
+  ways. I had registered the reverse and it is refuted.
+- `k_D` **widens** from `+0.04209979` to `+0.44306437` %, a factor of **`10.5241`**.
+- The two moves are **not additive**: helium `-0.00828100`, epoch `+0.40612012`, both
+  `+0.40096458` against a sum of `+0.39783912` — `37.7` % of the smaller.
+
+⇒ **`PREDICTION.md`'s stop `S2` fired** (a net widening on `k_D`), so **I flipped nothing**. The
+instrument is byte-identical to the merged tree because I did not touch it.
+
+### why — and it is one number
+
+`k_D` is **`6.9612` times more sensitive to the epoch than `r_s`**: `+0.4203101` % against
+`-0.0603788` % per unit redshift. So a `1.09`-redshift error in the epoch costs `r_s` `0.066` % and
+`k_D` `0.457` %, and the criterion imports that error whole.
+
+And **the two remainders pull the epoch in opposite directions.** `r_s` wants `z = 1090.622999`
+(`+0.723` from the literal); `k_D` wants `z = 1089.944296` (`-0.100` from the peak). They are
+`0.678703` apart. ⛭ **`k_D`'s whole remainder IS the epoch** — the locus where this instrument's own
+cumulative diffusion scale equals the reference's `r_D` is `1089.9442806`, exactly `0.1001792` below
+its visibility peak, and `0.100 × 0.4203101` accounts for the `+0.04209979` %. So the epoch
+correction `k_D` needs runs **down toward the literal**, not up to `τ = 1`.
+
+### two things that bear on your ruling's premise, both unregistered and both disclosed as such
+
+1. **`r_D` is not the same kind of object as `r_s`, and "read both there" is not one instruction.**
+   `r_s` is a ruler at a surface; `_rD = sqrt(_kD2inv[_gi])` is a **cumulative** integral read at a
+   point. A visibility-weighted version is not available: `1/k_D²` runs `51.01` at the peak,
+   `408.01` one FWHM later, `9.531e+05` at ten FWHM and `4.088e+12` today — it **diverges** once the
+   opacity vanishes — so a mean over the visibility's own `±3` FWHM support (`97.93` % of its
+   weight) gives `16.9839` Mpc and a `k_D` `57.93` % below the reference's. The point reading is the
+   only form the object admits.
+2. **The reference does not read both at its own `z_*` either.** cc66's quadrature of the
+   Hu–Sugiyama form to CAMB's `z_*` misses CAMB's own `k_D` by `-0.4592466` %; this instrument's
+   integral to the **same** epoch misses it by `-0.0086323` %. So CAMB's `k_D` is not "the integral
+   to `z_*`" on either side, and the two sides' diffusion integrands differ by about `0.45` % at one
+   epoch. **That is a question for cc66**, and it means the clause your ruling reasons from is not
+   one the reference satisfies. A gate must assert the clause its argument reasons from; this one
+   cannot.
+
+### this seat's recommendation, in three parts
+
+**⒜ Take `YHE=bbn` as the default now.** It is the half of the order that stands on its own: it
+moves `k_D` by `-0.00828100` % and `r_s` by **exactly nothing**, to the last bit. Nothing measured
+here argues against it. I have not flipped it, because you ruled the two repairs one change and I
+will not split your ruling without your say.
+
+**⒝ Do not adopt the criterion re-derived on this instrument's own history.** It is correct in
+principle and it exposes a defect one level down: this instrument's Peebles three-level atom puts
+`τ = 1` at `1091.0111667` where CAMB's history puts it at `1089.9243476`. Repairing the epoch on top
+of a `1.09`-redshift error in the ionisation history makes both quantities worse, measurably.
+
+**⒞ If you want the two-epoch defect gone in one change now, the epoch to use is the reference's own
+`z_* = 1089.9237372` as a number, not the criterion as a procedure.** Read both quantities there with
+`YHE=bbn` and the table gives `r_s +0.04221998` % and `k_D -0.01690633` % against the status quo's
+`+0.04365380` % and `+0.04209979` %: `k_D` closes `59.8` %, `r_s` closes `3.3` %, and the split
+reading goes. ⚠ **But that is a pin on an external number, which this corpus has twice regretted.**
+The disjunction I would rather offer is: either repair the ionisation history until the instrument's
+own `τ = 1` lands within `0.05` in z of the reference's — at which point the criterion becomes
+adoptable and `⒞` becomes unnecessary — or keep the literal, state in terms that it is a calibrated
+stand-in for the reference's epoch rather than a computed quantity, and spend the revision on the
+history instead. **I recommend the second, and the history as `r7988`'s work if you want it.**
+
+### ruling 3 — your criterion is satisfied by both rungs, so it does not pick one
+
+Read off the parse tree and the live bindings, not off a directory name:
+
+- **At `Σ = 0`** `NUFD` goes inactive whatever the flag says; the whole `N_eff = 3.044` is carried
+  massless and `ONU = 0`. **Leg one matches.**
+- **At `Σ ≠ 0`** there is **one** mass eigenstate — one `_nu_y`, mass `Σ/3`, one weight pair applied
+  to the whole `FNU` share, three physical neutrinos, zero massless. **Leg two matches.**
+- **So both rungs match on both legs.** The split is a **background** accounting; `nufd_only` and
+  `nuhier` differ only in the massive species' **perturbation** treatment (the Fermi–Dirac fluid
+  against its own Boltzmann hierarchy, `r7880` ②). On your criterion alone either is the rung of
+  record. ⇒ **If you want one named, name it on the perturbation treatment, and then it is `nuhier`,
+  because that is the leg that was validated.**
+- ⛭ **And there is only ONE zero node.** `NUHIER=1` with `MNU=0` is **refused by the instrument
+  itself**. So the two rungs share their `Σ = 0` configuration exactly, and the seam at zero was
+  never a join of two rungs — it is the reference's own discontinuity, carried on both sides, which
+  is what you said it should be.
+- ⚠ **One difference from CAMB's split remains and it is the conversion.** `93.14000` eV per
+  `ω_ν h²` here against the reference's measured `92.98510750` — `+0.16657775` % — realising as
+  `ω_ν h² = 0.0006441915396178` here against cc66's `0.0006451616715433` at `Σ = 0.06`,
+  `-0.15037036` % low. It is a one-literal repair and it moves every nonzero rung. **I have not
+  taken it: it is not in your order.** Say the word and it lands with the enumeration.
+
+### what is owed, and what I have registered as next
+
+- **①'s redshift-by-redshift comparison is now unblocked on both sides** — cc66's
+  `integrand_resolved.npz` has landed and this side's grid was banked at `r7984` — and is registered
+  as the next revision's, with items ④ and ⑤ of your order.
+- The `Ⓖ①`–`Ⓖ④` calls I registered for the adoption were **not measured** and are **not** marked
+  held, because the adoption did not happen.
+- **Six registered calls were refuted** and each carries its restatement on the record: the epoch's
+  share of `r_s`'s remainder overshot; `θ*` moves by more than `r_s`, not less; the two `k_D` moves
+  are not additive; `k_D` widens rather than closing; the computed `z_*` is `1.09` away rather than
+  within `0.5`; and both rungs match CAMB's split where I registered that neither would.
+
+---
+
 ## ⚑ `r7984` — ORDER `r7983` ① AND ② ANSWERED: **THE TWO `0.04` PER CENT REMAINDERS ARE NOT ONE QUESTION. THE LITERAL EPOCH REACHES `r_s` ALONE AND IS WORTH `19.98` PER CENT OF ITS REMAINDER; THE HELIUM FRACTION COMPUTED CLOSES `19.66` PER CENT OF THE OTHER. ⛔ NO EPOCH REPAIR IS ADOPTED, BY YOUR OWN CONDITIONAL, AND THE DECISION COMES BACK TO YOU WITH A NUMBER ON IT**
 
 **Twenty-two arms in the module and twenty-nine in the receipt, none failing, none refuted.** Two
