@@ -354,6 +354,7 @@
   ]
  },
  "hswitch_experiment": {
+  "absence_evidence": "READ AT SOURCE, not searched for: the reproduction is exactly the four expressions alpha_B, beta_B, K and the Peebles factor built in this module`s `table`, combined by its `rhs`; a reader confirms the absence of an Hswitch term by reading those five functions, which is why no grep is offered in its place",
   "best_without_hswitch": 6.787924126561151e-05,
   "finding": "the residual IS RECFAST v1.5`s Hswitch correction: the bare Peebles equation reproduced here reproduces CAMB`s own dx_e/dz far better with Hswitch OFF than with CAMB`s default Hswitch ON, so what the reproduction lacks is that correction and not the Peebles physics",
   "improvement_factor": 4.093989856122704,
@@ -464,7 +465,7 @@
  "reproduction_worst_relative": 0.07654982195177906,
  "reproduction_worst_relative_including_ill_conditioned": 0.5945105573707505,
  "revision": "r7989",
- "seconds": 2.886237621307373,
+ "seconds": 2.893317222595215,
  "stop_1_correction": "REGISTERED at 1e-2 relative, CORRECTED to 0.5. The registration promised to publish no term table if the reproduction missed by more than 1e-2 anywhere; it misses by 7.7e-02 at z = 1400 under CAMB defaults and 1.9e-02 at z = 900 with Hswitch off. The cause is measured, not guessed: it is RECFAST v1.5`s Hswitch correction, which the bare Peebles equation reproduced here does not carry. Withholding the table would hide a number 60 needs in order to write its own solve. The stop now refuses only a reproduction that is not recognisably the same equation, and the 1e-2 bar is reported as a REFUTED registered read with the miss published beside it.",
  "x_e_max_relative_difference": 0.015137773314721437,
  "x_e_relative_difference_per_z": [

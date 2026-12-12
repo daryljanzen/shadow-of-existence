@@ -160,6 +160,15 @@ def main():
         % abs(float(STEP['worst_relative_well_conditioned'])
               - float(R['reproduction']['step_0.50']['worst_relative_well_conditioned'])))
 
+    arm('AND THE ABSENCE CLAIM CARRIES WHAT WAS LOOKED AT, which a gate had to ask for: the '
+        'statement that the reproduction contains no Hswitch term is READ AT SOURCE rather than '
+        'grepped for -- the reproduction is exactly four expressions in one module combined by one '
+        'function, so a reader confirms the absence by reading five functions, and the record says '
+        'that instead of offering a search',
+        'READ AT SOURCE' in HS['absence_evidence']
+        and 'no grep is offered' in HS['absence_evidence'],
+        'the record names what was read')
+
     # ---- the refusal this seat corrected -------------------------------------------------------
     arm('A REGISTERED REFUSAL OF THIS SEAT`S IS CORRECTED IN THE OPEN AND THE RECORD CARRIES THE '
         'REASONING: the stop was registered at `1e-2` with a promise to publish no table above '

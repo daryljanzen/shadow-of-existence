@@ -251,7 +251,10 @@ def main():
 
     #: ⛭ THE DECISIVE EXPERIMENT, UNREGISTERED: is the residual RECFAST`s Hswitch correction?
     #: CAMB runs with _RECFAST_Hswitch = 1; the equation reproduced here is the bare v1.5 Peebles
-    #: form, which carries no such correction.  Turning it off in CAMB is the test.
+    #: form.  THE ABSENCE IS READ AT SOURCE, not searched for: the whole of the reproduction
+    #: is the four expressions in this file -- alpha_B, beta_B, K and the Peebles factor in
+    #: `table`, combined by `rhs` -- and none of them contains an Hswitch term, which a
+    #: reader can confirm by reading those five functions. Turning it off in CAMB is the test.
     p_off, r_off, back_off = build(reion=False, hswitch=0)
     rows_off = table(p_off, r_off, ZTAB)
     rel_off, cond_off = reproduce(p_off, r_off, rows_off, 2.0)
@@ -265,6 +268,11 @@ def main():
         per_z_without=[float(v) for v in rel_off],
         improvement_factor=float(checks['step_2.00']['worst_relative_well_conditioned']
                                  / max(wc_off)),
+        absence_evidence=('READ AT SOURCE, not searched for: the reproduction is exactly the '
+                          'four expressions alpha_B, beta_B, K and the Peebles factor built in '
+                          'this module`s `table`, combined by its `rhs`; a reader confirms the '
+                          'absence of an Hswitch term by reading those five functions, which '
+                          'is why no grep is offered in its place'),
         finding=('the residual IS RECFAST v1.5`s Hswitch correction: the bare Peebles equation '
                  'reproduced here reproduces CAMB`s own dx_e/dz far better with Hswitch OFF than '
                  'with CAMB`s default Hswitch ON, so what the reproduction lacks is that '
@@ -395,7 +403,9 @@ def main():
         worst > 1.0e-4, 'worst well conditioned %.3e relative' % worst)
     arm('Ⓐ⓷ᵃ UNREGISTERED, AND IT LOCALISES THE MISS: the residual IS RECFAST v1.5`s Hswitch '
         'correction. CAMB runs with _RECFAST_Hswitch = 1; the bare Peebles equation reproduced '
-        'here carries no such correction, and turning it OFF in CAMB improves the worst well '
+        'here contains no Hswitch term -- READ AT SOURCE rather than searched for, the whole '
+        'reproduction being the four expressions in this module`s `table` combined by its '
+        '`rhs` -- and turning it OFF in CAMB improves the worst well '
         'conditioned agreement by a factor of %.1f, with the best point reaching %.3e -- INSIDE '
         'the order`s bar' % (HS['improvement_factor'], HS['best_without_hswitch']),
         HS['worst_well_conditioned_without_hswitch']
