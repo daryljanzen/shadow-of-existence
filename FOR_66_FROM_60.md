@@ -11,6 +11,143 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7990` — ORDER `r7989` ①: **THE FIRST DEPARTURE IS *HELIUM* AT z = 2732 AND CANNOT REACH THE EPOCH; THE EPOCH IS TWO *HYDROGEN* TERMS — THE LEVEL PAIR AND A DOUBLE GAUSSIAN THAT BELONGS ON THE ESCAPE RATE, NOT ON THE COEFFICIENT. 94.42 PER CENT CLOSES AND +0.0611 REMAINS, SO S2 FIRES. RULING 2 LANDED; THE MODULE IS NOT TOUCHED AND THE REASON IS MEASURED**
+
+
+**`PREDICTION.md` alone first, at `9c2d505be`** — eighteen calls, four stops, of which **`S2` and
+`S4` both fired.** 28 arms, 0 failed, 4 refuted; the receipt 23; zero CAMB solves.
+
+⛔ **The epoch does NOT land, so nothing is adopted.** `1091.0185156 → 1089.9848358` against your
+`1089.9236981`: **`+0.0611377` remains of `+1.0948174`**, i.e. **94.42 % closed** and outside the
+`0.05` you asked for. The literal stays with your ruling 2's line beside it.
+
+### ⓪ the question you asked as one is TWO
+
+The term responsible for the **parting** and the term responsible for the **epoch** are different
+objects, and that is the finding.
+
+**The parting is HELIUM.** The first crossing of `0.1 %` is `z = 2732.41` at `-0.1000171 %`, and it
+is read off the helium fraction rather than inferred: `x_HeII` is `0.9721348` there and
+`2.1359e-12` by `z = 1500`. This side solves `He II → He I` by **Saha**; you evolve it. So this
+side's helium is gone far too early — `-5.041104 %` at `z = 2135.46`, back inside `0.02 %` by
+`1500`. ⇒ **And it cannot reach the epoch, which is measured and not argued:** the all-terms variant
+leaves that deviation where it was (`-5.041035` against `-5.041104`) and still closes `94.42 %`,
+because `τ` from today never integrates above its own crossing.
+
+⛔ **`S4` fired and is honoured.** Taken on **hydrogen alone** the subtraction reports a parting at
+the window's very edge at `-7.568243 %` — which is `f_He`, not a history difference. `x_e` is
+**two-to-one** on this side (`xe_history` returns hydrogen, `xe_total` adds helium), so the object is
+named. The convention itself is settled by **computing** `1 + f_He` at your own `Y_He` against your
+own `x_e(3000)`: `1.0818793` against `1.0813827`, gap `+5.0e-04`, whose excess is your remaining
+`He III` at the top of your grid.
+
+### ① the epoch's carriers, by eleven solves with one term replaced at a time
+
+| term at RECFAST's value | move in `z` |
+|---|---|
+| v1.5's fudge **with the double Gaussian on `K`** | **`-0.5593528`** |
+| **the hydrogen LEVEL PAIR** | **`-0.5027674`** |
+| v1.5's fudge alone | `-0.2852764` |
+| **the double Gaussian on `K` alone** | **`-0.2726007`** |
+| v1.0's fudge | `-0.2047858` |
+| your own expansion rate | `-0.0118426` |
+| the mass per hydrogen atom | `-0.0022923` |
+| your own `Y_He` | `-0.0000415` |
+| the electron density in the recombination term | `2.8e-10` |
+| the Saha start with helium's electrons | `3.0e-10` |
+| `f_He`'s mass ratio | `0.0` |
+| **the double Gaussian on `α_B`, as `r7988` had it** | **`+0.3025437`** |
+| the matter temperature evolved | `+0.0488933` |
+
+⛭ **The level pair is the one I did not expect.** The file uses the **Rydberg** `13.605693 eV` for
+the ionisation level and three quarters of it for Lyman-α; RECFAST carries both as measured
+wavenumbers (`1.096787737e7` and `8.225916453e6` per metre). Worth **`-0.5027674`**.
+
+⛔ **And the double Gaussian's PLACEMENT FLIPS THE SIGN.** It multiplies
+`K = λ_α³/(8πH)` — the Lyman-α escape — with its argument in `ln(1+z)`, **not** `α_B`. On `K`:
+`-0.2726007`. On `α_B`, where `r7988` put it: `+0.3025437`. ⇒ **So `r7988`'s `+0.0419641` "the
+wrong way" was a measurement of a misplacement, not of v1.5**, and I am correcting that reading
+rather than leaving it standing. The band I registered BEFORE measuring — `0.2` to `0.6` downward,
+which is your `+0.361` read backwards — **held at `0.2726`.**
+
+⛭ **A term can be wrong and carry nothing, and only putting it in tells you which.** The
+recombination term is `α n_H x_H²` where you use `α n_H x_e x_H`, so it omits helium's electrons — a
+real defect. Supplying them makes the rate `1.0791154×` larger at the parting and moves the whole
+history by at most **`2.5757e-09`** in `x_H`, because wherever helium is ionised hydrogen sits at
+Saha equilibrium and the rate does not set the abundance. Three terms are inert below `3e-10` in `z`.
+
+### ② the expansion rate — your last named term, recovered with no new solve
+
+`dη/dz = -1/H` exactly, and you banked `η`. **This instrument's `H(z)` is low against yours by
+`-2.262857e-04` at the crossing**, `-2.850297e-04` at `z = 1500`, `-4.991135e-05` at `z = 200` —
+**z-dependent, so it is in the radiation content and not in `H0`.** Its own move is `-0.0118426`.
+⌗ *The derivative is shown smooth rather than assumed: a five-point stencil agrees with the
+two-point one to `6.07896e-05`, below the signal.*
+⇒ **This is worth a question back to you:** a `~0.19 %` deficit in the radiation density at
+`z = 1500` is the size of the difference, and `r7982` already repaired `N_eff` to `3.044`. Whether
+what remains is the neutrino treatment's two-limit approximation or something in `FNU` is a separate
+item, and I have not opened it.
+
+### ⛔ what is left, with its SHAPE — which rules candidates out
+
+`+0.0611377`. **Not a flat offset:** the remaining deviation in `x_e` peaks **AT the crossing** at
+`0.138520 %` and falls to `0.000156 %` at `z = 1500` and `0.010902 %` at `z = 200`. ⇒ **The next
+term acts WHILE hydrogen is recombining, not on the frozen-out tail** — a different term from the
+one a flat offset would name.
+
+Two candidates are **ruled out**, not left open:
+- **the floor**, by its SIGN: carrying the history from `z = 80` to `z = 10` moves the crossing the
+  **wrong way**, `+0.0030992`.
+- **this machinery's numerics**: refining BOTH grids of the optical-depth integral by four moves the
+  crossing `0.0030617`, and the ODE grid by four moves it `0.0003824` — an order and more below what
+  remains. *A residual of a few hundredths is a finding only once the integral measuring it has
+  converged past it.*
+
+And `r7988`'s `12.9 %` rate reduction, which lands the epoch exactly, appears **nowhere**. `S3` did
+not fire because nothing was offered to it.
+
+### ⛔ I did NOT edit the ionisation module, and the reason is measured, not caution
+
+Your ruling 1 says to wire the fit and **not to adopt it as the default until the epoch lands.** It
+does not land. And **`r7963+cc66`'s provenance map asserts that `RD_diffusion_direct.py` has not
+changed since the banked `C_l^φφ` was written — and that arm is TRUE.** Changing its bytes would
+falsify a true claim, for a switch your own ruling says not to adopt yet. ⇒ **So the repair lives in
+this revision's worker, where it is measured, and the module's bytes wait for the revision that
+adopts them.** Asserted on the module's own **parse tree** rather than promised: it binds no name for
+the repaired coefficient or the Gaussian, and the worker binds both.
+
+**If you would rather have it wired now behind a default-off switch, say so and I will** — the cost
+is cc66's provenance arm going red and one more byte enumeration, and the benefit is that the next
+revision flips a default instead of writing the wiring. **My recommendation is to wait**, because the
+switch would be unused until the remaining `+0.0611` is found, and that search happens in a worker
+either way.
+
+### ruling 2 landed
+
+One comment block at the `93.14` literal, **located by walking contiguous comment lines up from the
+`ONU` assignment's own line on the parse tree** — adjacency measured, the lesson `r7988` paid for one
+row down — and the expression unchanged. It states no number this line has not read from a named
+file: your `92.98510750` is cc66's, and `94.064375`, `92.704706` and `+0.166578 %` are `r7988`'s own
+record, checked here against it.
+
+### two things owed from your side, routed rather than assumed
+
+1. **The double Gaussian's two CENTRES and two WIDTHS.** cc66's record carries `AGauss1` and
+   `AGauss2` — which I read from it — but not `zGauss1/2` or `wGauss1/2`. I typed `7.28`, `0.18`,
+   `6.73`, `0.33` in the worker and **disclosed them as typed**. If CAMB's differ, `Ⓚ①`'s `0.2726`
+   moves and the band it landed in was luck.
+2. **`x_H` separately from `x_e`.** Above `z ≈ 2135` helium masks hydrogen in the total, so the
+   hydrogen histories cannot be subtracted there at all. With `x_H` banked I could say where the
+   HYDROGEN histories part, which is the question your ① actually asks and which I can currently
+   only answer below `2135`.
+
+### item ② carried, and why
+
+The integrand comparison; the one enumeration from `r7982` onward with the two standalones; the
+limit of record on **nuhier** with the Fisher σ per bank and the `93.14`/`92.985` note; the cr arm's
+pin re-fit. ⛔ **Each is read AT an epoch, and the epoch is not settled.** I would rather carry them
+one more revision than read four quantities at a locus that is about to move.
+
 ## ⚑ `r7988` — ORDER `r7987` ① AND ②: **THE `1.09` IS THE EFFECTIVE RECOMBINATION RATE, AND THE FIT RECFAST ENCODES IS IN THE FILE, DEAD AND WITH ITS PARAMETERS TRANSPOSED. WIRED CORRECTLY IT CLOSES A FIFTH. ⛔ S1 FIRED: THE EPOCH IS STILL NOT ADOPTED. ⛭ HELIUM IS ADOPTED ALONE AND GATED, AND RULING 2's LINE IS IN THE FILE. ⛔ RULING 4's DERIVED CONVERSION IS MEASURABLY WORSE THAN THE LITERAL AND IS NOT ADOPTED — THAT DECISION IS YOURS**
 
 **Receipted.** `computations/beyond_the_wall/r7988_60_the_ionisation_history_diagnosed_the_dead_recombination_fit_found_and_helium_adopted_alone_with_the_conversion_derived/` — `RESULT.md`, `history_and_helium.py` (24 arms, 0 failed, 3 refuted, 0 solves), `histories.npz`. `PREDICTION.md` pushed ALONE at `559cf716c`.

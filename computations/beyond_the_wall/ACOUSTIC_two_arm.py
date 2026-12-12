@@ -669,6 +669,17 @@ OB = OMBH2 / (H0 / 100) ** 2
 #   that the nonrelativistic transition falls far below recombination; r7836's receipt MEASURES both
 #   rather than asserting them, and reports the range the treatment is not licensed on.
 MNU = float(os.environ.get('MNU', '0.0'))         # sum of the neutrino masses, eV
+# ⛭⛭⛭ ** `93.14` IS A PHYSICS VALUE AND NOT A FITTED ONE, AND IT IS NOT CAMB's. ** eV per
+#   `omega_nu h^2`.  It carries the NON-INSTANTANEOUS-DECOUPLING distortion of the neutrino
+#   spectrum; the reference's own construction gives `92.98510750` (cc66's measurement), and
+#   `r7988` DERIVED the two values this instrument's own temperature and degeneracy admit --
+#   `94.064375` for instantaneous decoupling with three flavours and `92.704706` for the
+#   effective count carried on the NUMBER density -- and found the reference sits BETWEEN them,
+#   so the derivation is `1.81` times further from it than this literal.  ⛔ ** THE LITERAL
+#   THEREFORE STAYS, by `r7989`'s ruling 2, which WITHDREW `r7987`'s ruling 4. ** The remaining
+#   difference, `+0.166578` per cent in `omega_nu` per eV, is a RESCALE OF THE SIGMA AXIS
+#   between the two codes and not a disagreement about physics: it is recorded beside the limit
+#   of record rather than removed, and it is worth under `0.3` meV on a `156` meV limit.
 ONU = MNU / 93.14 / (H0 / 100) ** 2               # its late density parameter
 OCDM = OM - OB - ONU
 Ob_of = CubicSpline(eg, (OB / ag ** 3) / _rt)

@@ -1,0 +1,1160 @@
+{
+ "OMBH2": 0.022206733902436996,
+ "YP": 0.2455862750925679,
+ "Z_CAMB_TAU1": 1089.9236981334402,
+ "arms_failed": [],
+ "arms_run": 28,
+ "camb_AGauss1": -0.1395272483,
+ "camb_AGauss2": 0.0729891952,
+ "camb_fudge": 1.125,
+ "camb_grid_ascends": true,
+ "cc66_Yp": 0.2455852541506838,
+ "combinations": {
+  "CAMB`s expansion rate alone, every other term left as the file has it": {
+   "gap_to_camb": 1.0829748124172056,
+   "hydrogen_window_top": 2135.4638659664915,
+   "lands_within_0p05": false,
+   "move_from_live": -0.011842633476817355,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981430021953,
+    "n_points": 142770,
+    "rel": -0.05039113606736201,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.079115420265552,
+    "n_points": 144499,
+    "rel": -0.001000170860074756,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0066729458574
+  },
+  "every term at RECFAST`s value": {
+   "gap_to_camb": 0.07316527220018543,
+   "hydrogen_window_top": 2134.7336834208554,
+   "lands_within_0p05": false,
+   "move_from_live": -1.0216521736938375,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.053122787426617,
+    "here": 1.0000977495731658,
+    "n_points": 142769,
+    "rel": -0.05035029009582226,
+    "window": [
+     200.0,
+     2134.7336834208554
+    ],
+    "z": 2134.711570523508
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 1.0,
+    "n_points": 144499,
+    "rel": -0.0756824334860603,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0795964939972529,
+    "here": 1.0785118908076397,
+    "n_points": 144499,
+    "rel": -0.0010046375619444659,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2700.9003001000333
+   },
+   "z_tau1": 1089.9968634056404
+  },
+  "every term at RECFAST`s value AND CAMB`s own expansion rate": {
+   "gap_to_camb": 0.06117904349548553,
+   "hydrogen_window_top": 2134.7336834208554,
+   "lands_within_0p05": false,
+   "move_from_live": -1.0336384023985374,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.053122787426617,
+    "here": 1.0000977495744623,
+    "n_points": 142769,
+    "rel": -0.05035029009459113,
+    "window": [
+     200.0,
+     2134.7336834208554
+    ],
+    "z": 2134.711570523508
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 1.0,
+    "n_points": 144499,
+    "rel": -0.0756824334860603,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0795964939972529,
+    "here": 1.0785118908045024,
+    "n_points": 144499,
+    "rel": -0.0010046375648504746,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2700.9003001000333
+   },
+   "z_tau1": 1089.9848771769357
+  },
+  "every term at RECFAST`s value, CAMB`s expansion rate AND CAMB`s helium fraction": {
+   "gap_to_camb": 0.061137680321508014,
+   "hydrogen_window_top": 2134.7336834208554,
+   "lands_within_0p05": false,
+   "move_from_live": -1.033679765572515,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.053122787426617,
+    "here": 1.000097748898817,
+    "n_points": 142769,
+    "rel": -0.050350290736154824,
+    "window": [
+     200.0,
+     2134.7336834208554
+    ],
+    "z": 2134.711570523508
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 1.0,
+    "n_points": 144499,
+    "rel": -0.0756824334860603,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0795964939972529,
+    "here": 1.0785114550291681,
+    "n_points": 144499,
+    "rel": -0.0010050412113393747,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2700.9003001000333
+   },
+   "z_tau1": 1089.9848358137617
+  },
+  "v1.5 on K plus the electron density": {
+   "gap_to_camb": 0.535464668313125,
+   "hydrogen_window_top": 2135.4638659664915,
+   "lands_within_0p05": false,
+   "move_from_live": -0.559352777580898,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.000098142894109,
+    "n_points": 142770,
+    "rel": -0.0503911361699918,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154199528041,
+    "n_points": 144499,
+    "rel": -0.0010001711496036014,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.4591628017533
+  },
+  "v1.5 on K plus the electron density plus T_m": {
+   "gap_to_camb": 0.5823258427801647,
+   "hydrogen_window_top": 2135.4638659664915,
+   "lands_within_0p05": false,
+   "move_from_live": -0.5124916031138582,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981428709987,
+    "n_points": 142770,
+    "rel": -0.05039113619193525,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154199533433,
+    "n_points": 144499,
+    "rel": -0.0010001711491044452,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.5060239762204
+  }
+ },
+ "control_electron_flag_is_active": {
+  "dxH_at_2732": -3.1256884654714095e-10,
+  "max_abs_dxH": 2.575729851628239e-09,
+  "n_e_over_nH_against_xH_at_2732": 1.0791154007266606
+ },
+ "convention": {
+  "camb_x_e_at_3000": 1.0818792547365472,
+  "camb_z_at_that_index": 3000.0,
+  "gap_to_one_plus_fHe_cc66": 0.0004965486382573214,
+  "gap_to_one_plus_fHe_here": 0.0004961001807688437,
+  "module_returns_hydrogen_alone": true,
+  "one_plus_fHe_here": 1.0813831545557784,
+  "one_plus_fHe_on_cc66_Yp": 1.08138270609829,
+  "xe_total_doc": "n_e / n_H  -- the quantity the opacity actually needs."
+ },
+ "expansion_rate": {
+  "at": {
+   "1000.0000": {
+    "camb_km_s_Mpc": 1351011.0885932439,
+    "here_km_s_Mpc": 1350724.7783406454,
+    "rel": -0.00021192294794314392
+   },
+   "1089.9237": {
+    "camb_km_s_Mpc": 1552893.4413495422,
+    "here_km_s_Mpc": 1552542.043786111,
+    "rel": -0.00022628568971594376
+   },
+   "1300.0000": {
+    "camb_km_s_Mpc": 2069678.750307711,
+    "here_km_s_Mpc": 2069145.4445611958,
+    "rel": -0.00025767561581047094
+   },
+   "1500.0000": {
+    "camb_km_s_Mpc": 2619394.0756260753,
+    "here_km_s_Mpc": 2618647.4704848863,
+    "rel": -0.0002850297128393908
+   },
+   "200.0000": {
+    "camb_km_s_Mpc": 109819.57948148467,
+    "here_km_s_Mpc": 109814.09823828255,
+    "rel": -4.991134757581506e-05
+   },
+   "400.0000": {
+    "camb_km_s_Mpc": 318054.61721344845,
+    "here_km_s_Mpc": 318023.4692857435,
+    "rel": -9.793263804136476e-05
+   },
+   "800.0000": {
+    "camb_km_s_Mpc": 944578.3110918947,
+    "here_km_s_Mpc": 944410.416774252,
+    "rel": -0.00017774526015601477
+   }
+  },
+  "stencil_check_max_abs_rel_200_to_1500": 6.07896325042212e-05
+ },
+ "floor": {
+  "z_lo = 10": {
+   "camb_x_e_there": 0.00019899069959431536,
+   "gap_to_camb": 0.07626449872077501,
+   "x_e_at_the_end": 0.00019899101489655508,
+   "z_tau1": 1089.999962632161
+  },
+  "z_lo = 20": {
+   "camb_x_e_there": 0.00021210057948810364,
+   "gap_to_camb": 0.07611990750160658,
+   "x_e_at_the_end": 0.00021208512875001378,
+   "z_tau1": 1089.9998180409418
+  },
+  "z_lo = 40": {
+   "camb_x_e_there": 0.00023097493929429545,
+   "gap_to_camb": 0.07556372683097834,
+   "x_e_at_the_end": 0.0002309546818057999,
+   "z_tau1": 1089.9992618602712
+  },
+  "z_lo = 80": {
+   "camb_x_e_there": 0.0002599209494834442,
+   "gap_to_camb": 0.07316527220018543,
+   "x_e_at_the_end": 0.00025989631636783104,
+   "z_tau1": 1089.9968634056404
+  }
+ },
+ "gauss_shape_typed_here": {
+  "w1": 0.18,
+  "w2": 0.33,
+  "z1": 7.28,
+  "z2": 6.73
+ },
+ "helium_free_window": {
+  "helium_share_at_2732": 0.07331505098831227,
+  "helium_share_of_n_e_there": 9.970996983037072e-05,
+  "x_HeII_at_1500": 2.1359384105865565e-12,
+  "x_HeII_at_2732": 0.9721348459093995,
+  "z_below_which_helium_cannot_fake_a_parting": 2135.4638659664915
+ },
+ "live": {
+  "gap_to_camb": 1.094817445894023,
+  "parting_in_the_hydrogen_window": {
+   "camb": 1.0531685001975075,
+   "here": 1.000098142997184,
+   "n_points": 142770,
+   "rel": -0.05039113607212031,
+   "window": [
+    200.0,
+    2135.4638659664915
+   ],
+   "z": 2135.2117372457487
+  },
+  "parting_on_xH": {
+   "camb": 1.0818792547365472,
+   "here": 0.9999999993122088,
+   "n_points": 144499,
+   "rel": -0.07568243412179776,
+   "window": [
+    200.0,
+    3000.0
+   ],
+   "z": 3000.0
+  },
+  "parting_on_xe": {
+   "camb": 1.0801958006285157,
+   "here": 1.079115420266607,
+   "n_points": 144499,
+   "rel": -0.0010001708590980929,
+   "window": [
+    200.0,
+    3000.0
+   ],
+   "z": 2732.4108036012003
+  },
+  "x_H_at_3000": 0.9999999993122088,
+  "x_H_minus_x_e_max_above_1200": 0.08129484900862827,
+  "x_e_at_3000": 1.081294848320837,
+  "z_tau1": 1091.0185155793342
+ },
+ "point": {
+  "ARM": "lcdm",
+  "LH0": "68.0372665001669",
+  "LOM": "0.30267205000051683",
+  "MNU": "0.0",
+  "NS": "0.9572983225385446",
+  "WBH2": "0.022206733902436996",
+  "YHE": null
+ },
+ "profiles": {
+  "all_recfast": {
+   "100.00": {
+    "camb": 0.0002729096389244728,
+    "here": 0.000272882952683021,
+    "rel": -9.778416605932261e-05
+   },
+   "1000.00": {
+    "camb": 0.0488305704412488,
+    "here": 0.04877562042299379,
+    "rel": -0.0011253200148689801
+   },
+   "1089.92": {
+    "camb": 0.13188127322689233,
+    "here": 0.13169859108261742,
+    "rel": -0.0013852015514032034
+   },
+   "1100.00": {
+    "camb": 0.14520518046963174,
+    "here": 0.14500109055317945,
+    "rel": -0.0014055277903460839
+   },
+   "1200.00": {
+    "camb": 0.322783756554738,
+    "here": 0.3224119173684226,
+    "rel": -0.0011519761411920015
+   },
+   "1300.00": {
+    "camb": 0.5620762927795072,
+    "here": 0.5619096650889263,
+    "rel": -0.00029645030883085344
+   },
+   "1400.00": {
+    "camb": 0.8033214832631107,
+    "here": 0.803381656468987,
+    "rel": 7.49055105955243e-05
+   },
+   "1500.00": {
+    "camb": 0.9551773073005645,
+    "here": 0.9551787940259395,
+    "rel": 1.556491515897207e-06
+   },
+   "1600.00": {
+    "camb": 0.9944835316939701,
+    "here": 0.9944600205108657,
+    "rel": -2.3641601248347577e-05
+   },
+   "1800.00": {
+    "camb": 1.003222333756476,
+    "here": 0.9998789103857454,
+    "rel": -0.0033326843494517755
+   },
+   "200.00": {
+    "camb": 0.0003377410887528928,
+    "here": 0.0003377042670251649,
+    "rel": -0.00010902353593944536
+   },
+   "2000.00": {
+    "camb": 1.0372408820395502,
+    "here": 0.9999983154764356,
+    "rel": -0.03590541715814721
+   },
+   "2135.46": {
+    "camb": 1.0531911502832703,
+    "here": 1.000099413906968,
+    "rel": -0.05041035177899322
+   },
+   "2500.00": {
+    "camb": 1.0735984633543816,
+    "here": 1.0442385516025312,
+    "rel": -0.027347199864758975
+   },
+   "2732.41": {
+    "camb": 1.0801957866279683,
+    "here": 1.0796818072341434,
+    "rel": -0.00047582058751538536
+   },
+   "3000.00": {
+    "camb": 1.0818792547365472,
+    "here": 1.0818781768400028,
+    "rel": -9.963187109773841e-07
+   },
+   "400.00": {
+    "camb": 0.0005226359123808247,
+    "here": 0.0005225704855286985,
+    "rel": -0.00012518629236202283
+   },
+   "600.00": {
+    "camb": 0.0009664476873881842,
+    "here": 0.0009663236912021603,
+    "rel": -0.00012830098063454365
+   },
+   "80.00": {
+    "camb": 0.0002599209494834442,
+    "here": 0.00025989631636783104,
+    "rel": -9.477156674797538e-05
+   },
+   "800.00": {
+    "camb": 0.0035662684149819234,
+    "here": 0.003565037540060345,
+    "rel": -0.00034514365671622915
+   },
+   "900.00": {
+    "camb": 0.012747634650440064,
+    "here": 0.012735923037714392,
+    "rel": -0.0009187283011179437
+   }
+  },
+  "live": {
+   "100.00": {
+    "camb": 0.0002729096389244728,
+    "here": 0.0002574118637399205,
+    "rel": -0.0567872034334459
+   },
+   "1000.00": {
+    "camb": 0.0488305704412488,
+    "here": 0.04813820137007941,
+    "rel": -0.014179008455418751
+   },
+   "1089.92": {
+    "camb": 0.13188127322689233,
+    "here": 0.13143143822640124,
+    "rel": -0.003410908838567095
+   },
+   "1100.00": {
+    "camb": 0.14520518046963174,
+    "here": 0.1448871184958151,
+    "rel": -0.002190431310976293
+   },
+   "1200.00": {
+    "camb": 0.322783756554738,
+    "here": 0.3254151738989901,
+    "rel": 0.008152260734365147
+   },
+   "1300.00": {
+    "camb": 0.5620762927795072,
+    "here": 0.5681054425552341,
+    "rel": 0.010726568355893917
+   },
+   "1400.00": {
+    "camb": 0.8033214832631107,
+    "here": 0.8070517635061099,
+    "rel": 0.004643570875070724
+   },
+   "1500.00": {
+    "camb": 0.9551773073005645,
+    "here": 0.9550498959121436,
+    "rel": -0.0001333903008865489
+   },
+   "1600.00": {
+    "camb": 0.9944835316939701,
+    "here": 0.9943584881657974,
+    "rel": -0.000125737153193195
+   },
+   "1800.00": {
+    "camb": 1.003222333756476,
+    "here": 0.9998768305439734,
+    "rel": -0.00333475751080603
+   },
+   "200.00": {
+    "camb": 0.0003377410887528928,
+    "here": 0.0003154112995091595,
+    "rel": -0.06611511002758341
+   },
+   "2000.00": {
+    "camb": 1.0372408820395502,
+    "here": 0.9999981989963077,
+    "rel": -0.03590552945619674
+   },
+   "2135.46": {
+    "camb": 1.0531911502832703,
+    "here": 1.0000986914981167,
+    "rel": -0.05041103770276989
+   },
+   "2500.00": {
+    "camb": 1.0735984633543816,
+    "here": 1.0439308211828422,
+    "rel": -0.02763383442152567
+   },
+   "2732.41": {
+    "camb": 1.0801957866279683,
+    "here": 1.0791153964579827,
+    "rel": -0.0010001799519679944
+   },
+   "3000.00": {
+    "camb": 1.0818792547365472,
+    "here": 1.081294848320837,
+    "rel": -0.0005401771160242763
+   },
+   "400.00": {
+    "camb": 0.0005226359123808247,
+    "here": 0.0004920033810066293,
+    "rel": -0.058611608288935524
+   },
+   "600.00": {
+    "camb": 0.0009664476873881842,
+    "here": 0.000920518980502309,
+    "rel": -0.047523220848090686
+   },
+   "80.00": {
+    "camb": 0.0002599209494834442,
+    "here": 0.0002468264019065988,
+    "rel": -0.050378961768449027
+   },
+   "800.00": {
+    "camb": 0.0035662684149819234,
+    "here": 0.0034489520301217566,
+    "rel": -0.032896117512445144
+   },
+   "900.00": {
+    "camb": 0.012747634650440064,
+    "here": 0.012435091259518036,
+    "rel": -0.024517755606624503
+   }
+  }
+ },
+ "refuted": {
+  "Ⓔ① with the fit wired correctly at v1.5`s settings and the one term the comparison names repaired, `tau = 1` lands within 0.05 in z of the reference`s": "Ⓔ①ᵃ — IT DOES NOT, and `S2` FIRES: no epoch is adopted, the literal stays with the comment `r7989` ruling 2 put beside it, and the residual is reported with its size AND its SHAPE. ⛔ With every named term at the reference`s value the remaining difference in `x_e` is NOT a flat offset: it is a DIP LOCALISED ON THE TRANSITION, -0.0296 per cent at z = 1300, -0.1385 at the crossing, -0.1125 at z = 1000 and only -0.0109 by z = 200. ⇒ *So the next term acts while hydrogen is recombining and not on the frozen-out tail, which is what rules the floor out and what the next revision should look for*",
+  "Ⓚ② the fudge is 1.125 on `alpha_B` and nowhere else, the Pequignot fit is wired with b as the EXPONENT and c as the denominator coefficient, and unset the module is byte-identical": "Ⓚ②ᵃ — THE FIT IS WIRED AND MEASURED, AND THE MODULE IS NOT TOUCHED AT ALL, so \"byte-identical unset\" is not the right claim: there is no switch to unset. ⛔ The reason is not caution but a measured cost: `r7963+cc66``s provenance map asserts that `RD_diffusion_direct.py` has NOT changed since the banked Clpp was written, and that arm is TRUE. Editing the module would make it false for a switch that `r7989` ruling 1 says not to adopt until the epoch lands — and the epoch does not land. ⇒ *So the repair stays in this revision`s worker, where it is measured, and the module`s bytes wait for the revision that adopts them*",
+  "Ⓧ① the first redshift at which the two `x_e` differ by more than 0.1 per cent lies ABOVE z = 1500, because the recombination term is written `alpha n_H x_H^2` where the reference uses `alpha n_H x_e x_H`": "Ⓧ①ᵃ — THE LOCATION HELD and the MECHANISM did not. The term is real and it is INERT: supplying it moves `tau = 1` by EXACTLY nothing and the whole history by at most 2.58e-09 in x_H, because wherever helium is ionised hydrogen sits at Saha equilibrium and the rate does not set the abundance. ⌗ *The control is what makes that a measurement rather than a guess: the recombination rate is 1.0791 times larger with the term in*",
+  "Ⓧ② the term responsible for the parting is identified by substitution, one term at a time, over the order`s six plus the seventh the source shows": "Ⓧ②ᵃ — NO substitution moves the parting redshift at all, because the parting is not in a term of the HYDROGEN equation: it is the helium MODEL. What substitution does localise is the EPOCH, and there the answer is sharp — two terms carry it and the other six carry nothing. ⇒ *The order asked for the term responsible for the parting and the term responsible for the epoch as one question; they are two, and this is the finding*"
+ },
+ "refuted_count": 4,
+ "seconds": 6.453362703323364,
+ "solve_convergence": {
+  "n=16000": {
+   "z_tau1": 1089.9852182522588
+  },
+  "n=4000": {
+   "z_tau1": 1089.9848358137617
+  },
+  "n=8000": {
+   "z_tau1": 1089.9851402045795
+  }
+ },
+ "tau_convergence": {
+  "na=16000 ne=160000": {
+   "z_tau1": 1089.9878845211215
+  },
+  "na=16000 ne=40000": {
+   "z_tau1": 1089.9848280988492
+  },
+  "na=4000 ne=160000": {
+   "z_tau1": 1089.9878897990095
+  },
+  "na=4000 ne=40000": {
+   "z_tau1": 1089.9848358137617
+  },
+  "na=8000 ne=80000": {
+   "z_tau1": 1089.987269383586
+  }
+ },
+ "terms": {
+  "mass per hydrogen atom": {
+   "gap_to_camb": 1.0925251587573257,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.0022922871366972686,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981355228185,
+    "n_points": 142770,
+    "rel": -0.05039114316914761,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993121573,
+    "n_points": 144499,
+    "rel": -0.07568243412184539,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.079115255943417,
+    "n_points": 144499,
+    "rel": -0.0010003229826204274,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0162232921975
+  },
+  "the Gaussians on K alone, the live coefficient kept": {
+   "gap_to_camb": 0.8222167305932544,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.27260071530076857,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429971199,
+    "n_points": 142770,
+    "rel": -0.050391136072181264,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.079115420266607,
+    "n_points": 144499,
+    "rel": -0.0010001708590980929,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.7459148640335
+  },
+  "the Pequignot fit at v1.0`s fudge": {
+   "gap_to_camb": 0.8900316186291093,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.20478582726491368,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429962472,
+    "n_points": 142770,
+    "rel": -0.05039113607300982,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202654654,
+    "n_points": 144499,
+    "rel": -0.0010001708601549142,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.8137297520693
+  },
+  "the Pequignot fit at v1.5`s fudge": {
+   "gap_to_camb": 0.809541004294033,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.28527644159999,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429964109,
+    "n_points": 142770,
+    "rel": -0.0503911360728545,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202655484,
+    "n_points": 144499,
+    "rel": -0.0010001708600780868,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.7332391377342
+  },
+  "the Saha start with helium`s electrons": {
+   "gap_to_camb": 1.094817446192792,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": 2.9876900953240693e-10,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429957796,
+    "n_points": 142770,
+    "rel": -0.05039113607345391,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 1.0,
+    "n_points": 144499,
+    "rel": -0.0756824334860603,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202666562,
+    "n_points": 144499,
+    "rel": -0.0010001708590524627,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.018515579633
+  },
+  "the electron density in the recombination term": {
+   "gap_to_camb": 1.09481744617824,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": 2.842170943040401e-10,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981428912612,
+    "n_points": 142770,
+    "rel": -0.05039113617269575,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154199546755,
+    "n_points": 144499,
+    "rel": -0.0010001711478710984,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0185155796185
+  },
+  "the expansion rate, CAMB`s own from the banked conformal time": {
+   "gap_to_camb": 1.0829748124172056,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.011842633476817355,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981430021953,
+    "n_points": 142770,
+    "rel": -0.05039113606736201,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.079115420265552,
+    "n_points": 144499,
+    "rel": -0.001000170860074756,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0066729458574
+  },
+  "the helium fraction the reference ran at, not this side`s own": {
+   "gap_to_camb": 1.0947759099435643,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -4.153595045863767e-05,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981423095296,
+    "n_points": 142770,
+    "rel": -0.050391136725058905,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.999999999312208,
+    "n_points": 144499,
+    "rel": -0.07568243412179854,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791149822186767,
+    "n_points": 144499,
+    "rel": -0.0010005763855127636,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0184740433838
+  },
+  "the helium-to-hydrogen mass ratio in f_He": {
+   "gap_to_camb": 1.094817445894023,
+   "hydrogen_window_top": 2134.7336834208554,
+   "move_from_live": 0.0,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.053122787426617,
+    "here": 1.00009774237289,
+    "n_points": 142769,
+    "rel": -0.05035029693289372,
+    "window": [
+     200.0,
+     2134.7336834208554
+    ],
+    "z": 2134.711570523508
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0795964939972529,
+    "here": 1.0785121375584468,
+    "n_points": 144499,
+    "rel": -0.0010044090035817854,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2700.9003001000333
+   },
+   "z_tau1": 1091.0185155793342
+  },
+  "the hydrogen binding energy": {
+   "gap_to_camb": 0.5920500733943754,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.5027673724996475,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.000098157664538,
+    "n_points": 142770,
+    "rel": -0.05039112214523778,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993192552,
+    "n_points": 144499,
+    "rel": -0.07568243411528464,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154203096796,
+    "n_points": 144499,
+    "rel": -0.0010001708192233227,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.5157482068346
+  },
+  "the matter temperature evolved": {
+   "Tm_over_Tr_minus_one_at_parting": -1.2089167147276059e-05,
+   "Tm_over_Tr_minus_one_max_above_200": 0.1558649312530359,
+   "gap_to_camb": 1.143710790313662,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": 0.048893344419639106,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429793578,
+    "n_points": 142770,
+    "rel": -0.05039113608904655,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202657447,
+    "n_points": 144499,
+    "rel": -0.0010001708598963432,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0674089237539
+  },
+  "v1.5 with the Gaussians on K, where they belong": {
+   "gap_to_camb": 0.5354646684429554,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": -0.5593527774510676,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981429992215,
+    "n_points": 142770,
+    "rel": -0.05039113607018575,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202655484,
+    "n_points": 144499,
+    "rel": -0.0010001708600780868,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1090.4591628018832
+  },
+  "v1.5 with the Gaussians on alpha, as r7988 had them": {
+   "gap_to_camb": 1.1120847564834548,
+   "hydrogen_window_top": 2135.4638659664915,
+   "move_from_live": 0.017267310589431872,
+   "parting_in_the_hydrogen_window": {
+    "camb": 1.0531685001975075,
+    "here": 1.0000981430021012,
+    "n_points": 142770,
+    "rel": -0.05039113606745138,
+    "window": [
+     200.0,
+     2135.4638659664915
+    ],
+    "z": 2135.2117372457487
+   },
+   "parting_on_xH": {
+    "camb": 1.0818792547365472,
+    "here": 0.9999999993122088,
+    "n_points": 144499,
+    "rel": -0.07568243412179776,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 3000.0
+   },
+   "parting_on_xe": {
+    "camb": 1.0801958006285157,
+    "here": 1.0791154202655484,
+    "n_points": 144499,
+    "rel": -0.0010001708600780868,
+    "window": [
+     200.0,
+     3000.0
+    ],
+    "z": 2732.4108036012003
+   },
+   "z_tau1": 1091.0357828899237
+  }
+ }
+}
