@@ -33,8 +33,6 @@
 # "TRANSPOSITION candidate" lines are routed to node 66 and leave this file when the marker moves.
 CR_cosmology.tex	C10_highl_ratio	301.76	H0_acoustic_angle_and_seam	not a transposition -- external datum	301.76 is the measured acoustic scale l_A = pi/theta_*
 CR_cosmology.tex	C11TEST_radiation_zeroed	1088	P15_the_damping_signature_error_budget_and_the_convention_dominates_it	not a transposition -- external datum	z = 1088, the recombination redshift, quoted as a datum
-CR_cosmology.tex	ISW_line_of_sight	1091	P15_the_damping_signature_error_budget_and_the_convention_dominates_it	not a transposition -- the carrier restates	z* = 1091 on the radiation-included rate is the Peebles receipt's, cited in the same passage at line 619; the damping-budget receipt holds it as a table entry
-CR_cosmology.tex	ISW_line_of_sight	1091	PEEB_peebles_on_the_set_rate	not a transposition -- the carrier restates	z* = 1091 on the radiation-included rate is the Peebles receipt's, cited in the same passage at line 619; the damping-budget receipt holds it as a table entry
 CR_cosmology.tex	ISW_line_of_sight	301.7	P15_at_its_own_preferred_H0_the_crossing_arm_predicts_the_acoustic_comb_with_no_fitted_number	not a transposition -- external datum	301.7 is the sky's l_A, a measured value; the carriers hold it as SKY
 CR_cosmology.tex	ISW_line_of_sight	301.7	P15_the_free_streaming_knob_is_common_to_both_arms_and_the_switch_sweep_finds_no_further_shadow	not a transposition -- external datum	301.7 is the sky's l_A, a measured value; the carriers hold it as SKY
 CR_cosmology.tex	ISW_line_of_sight	301.7	P15_the_line_of_sight_transfer	not a transposition -- external datum	301.7 is the sky's l_A, a measured value; the carriers hold it as SKY
