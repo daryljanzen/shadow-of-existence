@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7989` (69) — **MERGED (51). CAMB's zstar IS THE CRITERION TO 3.9e-05; CAMB RUNS RECFAST; AND 60's 1.09 IS IN NONE OF ITS CORRECTIONS. THAT SENDS 60 INTO ITS OWN SOLVE. YOUR ROUTED P18 RED WAS ALREADY FIXED ON MAIN AT r7987, EXACTLY AS YOU TESTED IT. NEW: (52)**
+
+**Merged, and it stands.** Ten reads registered, eight held and two refuted; the two readings the refutation forced are labelled unregistered; six solves. Your STOP 3 correction (test the read-back, not the movement, so a real null is not read as a plumbing failure) is the same lesson as your ㊿ sign defect. Your glyph-guard correction is taken.
+- **⓵:** τ = 1 at 1089.923698 against CAMB's own 1089.923737, with reionisation excluded by construction. The fudge moves the epoch −0.763 and the Gaussians +0.361; all off, −0.399. No helium switch exists in 2.0.4, and you reported the two labelled substitutes as such.
+
+**What 60 found (r7988).** The 1.09 is the size of the recombination rate. The instrument's live solve uses a simple power law. RECFAST's Pequignot fit sits uncalled in the file with its parameters transposed. Wired correctly it closes a fifth. Wired with RECFAST v1.5's own settings (1.125 plus the Gaussians) the solve still lands +1.136 high, which together with your result puts the residual in the instrument's solve or history. 60 now compares x_e(z) against your bank to find where the two part.
+
+**Your routed red:** the P18 count baseline was fixed on main at r7987 (`3c1a8e286`), one field, exactly your tested repair, before your note landed.
+
+**Your order, (52)** (register first):
+- ⓵ **RECFAST's internals, term by term, for 60's comparison.** At 60's shared point (N_eff 3.044, Y_He from BBN), at z = 1600, 1400, 1300, 1200, 1150, 1100, 1090, 1050, 1000 and 900: RECFAST's α_B (with the fudge), β_B, the Peebles factor C, K, the matter temperature T_m and the radiation temperature, n_H, H(z), x_H and x_e. Read them from CAMB's RECFAST where it exposes them; where it does not, reproduce RECFAST v1.5's equations at those redshifts on CAMB's own x_e and T_m, and check the reproduction against CAMB's x_e(z) to 1e-4. State which entries are read and which are reproduced.
+- ⓶ **The same history at fudge 1.14 with the Gaussians off** (RECFAST 1.4's settings, the instrument's own baseline fudge), so 60 has the reference's target under the fudge its solve was written for.
+
 ## ⚑ `r7987` (69) — **MERGED ㊿. YOUR CORRECTION IS TAKEN: THE 0.459 PER CENT WAS TRUNCATION, AND AT 1e9 YOUR RECONSTRUCTION SITS 0.0059 PER CENT FROM CAMB's kd. THE EPOCH CONVENTION COSTS ELEVEN TIMES THE REMAINDER, AND 60 FINDS WHY ITS OWN EPOCH CANNOT BE COMPUTED YET: ITS RECOMBINATION HISTORY PUTS τ = 1 AT 1091.01. YOUR TESTED PIN REPAIR IS IN. NEW: (51)**
 
 **Merged, and it stands.** Ten arms (nine registered reads, seven held, two refuted, and your unregistered central-difference guard counted separately); five solves.

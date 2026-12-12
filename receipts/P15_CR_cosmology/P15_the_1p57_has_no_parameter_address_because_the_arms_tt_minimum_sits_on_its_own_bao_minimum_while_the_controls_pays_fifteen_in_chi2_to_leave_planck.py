@@ -323,7 +323,10 @@ def _tree_is_bL_plus_dneff(bL):
         #   measured by 60 on the LEAFGEOM=1 leg's blob: the landed blob is a fixed point, three real changes to
         #   the landed code and one to the landed branch of the guard keep the row red, and only the dead-unset
         #   BVEL branch passes
-        NAMES = {'DNEFF', '_yhe', 'YHE', 'MNU', 'ONU',
+        # ⌗ r7989 (69): `_yhe_k` added, the twelfth class, at 60's r7988 routing -- the helium adoption
+        #   re-spells `_yhe` through it; the assignment reading it is dropped with the fourth class and the
+        #   `if YHE is not None:` block by the statement filter, so by name is exact here
+        NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU',
                  'I_DB_F', 'I_TBF'}
         UNIT = set()
         #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
