@@ -30,6 +30,12 @@ the SAME labelled fibre, and they could have differed.  (5) the forced hinge dis
 from the merged root alone, by the route P3 uses at D = 4, and the null separation and the
 parallel distances are then checked against it rather than assumed.
 
+COMPUTES: D = 5 at alpha = 1 and the forced varrho = 1, symbolic in the sky angle w for (1), (2),
+(4), (5); the relabelling and monodromy permutations labelled at w0 = 0.3, the monodromy by
+continuation about mu = 0 and mu = 1/4 from mu_b = mu5(w0); (4) over C(c) for symbolic c; (6) at
+D = 4, symbolic in q and the scale rho -- the sentences citing it mean D = 5 and the charged
+D = 4 family, which is what runs.
+
 ORIGIN: resources/P3P5_standalone/dial_d5_checks.py (the P3--P5 standalone's checks),
 extended here by the computed monodromy (3)."""
 
