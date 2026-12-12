@@ -1,0 +1,189 @@
+{
+ "N_eff": 3.044,
+ "arms_failed": [
+  "\u24b7\u24f5 setting the hydrogen fudge from 1.125 to 1.0 moves z* by MORE than 1.0 in z, and DOWNWARD",
+  "\u24b7\u24f8 THE QUESTION 69 ASKS: at least one single variant moves z* by more than 1.0 in z, so 60`s gap of 1.0875 is the size of ONE named piece of the history -- and the HYDROGEN FUDGE is the largest of the variants"
+ ],
+ "arms_run": 14,
+ "baseline": {
+  "Y_He_from_BBN": 0.2455852541506838,
+  "gap_of_sixty": 1.087462829694914,
+  "gap_to_camb_zstar": -3.903686479134194e-05,
+  "tau_at_camb_zstar": 1.0000004565551068,
+  "tau_equals_one": {
+   "bracket_hi": 1089.9249999997364,
+   "bracket_lo": 1089.9199999997363,
+   "bracket_width": 0.005000000000109139,
+   "crossings": 1,
+   "monotone": true,
+   "tau_hi": 1.0000152259590938,
+   "tau_lo": 0.9999567485288893,
+   "z": 1089.9236981334402
+  },
+  "tau_reion_as_set": 0.05595512317446466,
+  "visibility_fwhm": 196.77499999982103,
+  "visibility_peak": 1088.8199999997373,
+  "visibility_peak_value": 0.022288927860996715,
+  "x_e_at": {
+   "1000.00": 0.0488305704412488,
+   "1089.92": 0.13188605340807436,
+   "1200.00": 0.322783756554738,
+   "1500.00": 0.9551773073005645,
+   "200.00": 0.0003377410887528928,
+   "2000.00": 1.0372408820395502,
+   "3000.00": 1.0818792547365472,
+   "500.00": 0.0006849120462951267,
+   "80.00": 0.0002599209494834442,
+   "800.00": 0.0035662684149819234
+  },
+  "x_e_at_the_criterion": 0.131886003476369
+ },
+ "camb_solves": 6,
+ "cited": {
+  "sixty_tau1": 1091.0112,
+  "zpeak": 1088.823737170305,
+  "zstar_camb": 1089.923737170305
+ },
+ "grid": {
+  "n": 144999,
+  "step_through_the_crossing": 0.005,
+  "z_max": 3000.0,
+  "z_min": 0.0
+ },
+ "helium_variant_as_asked": "NOT EXPOSED: p.Recomb is a Recfast object with no field that switches helium recombination off, so the order`s conditional resolves to no; two substitutes are measured and labelled as substitutes",
+ "item": "(51) CAMB ionisation history and the RECFAST corrections switched off",
+ "largest_delta_z": 0.7626147890971424,
+ "largest_is_over_sixtys_gap": false,
+ "largest_upward_delta_z": 0.3610368908775854,
+ "largest_upward_variant": "Gaussian corrections off",
+ "largest_variant": "hydrogen fudge -> 1",
+ "point": {
+  "H0": 68.0372665001669,
+  "Om": 0.30267205000051683,
+  "Sigma": 0.0,
+  "ns": 0.9572983225385446,
+  "ombh2": 0.022206733902436996,
+  "tau": 0.05595512317446466
+ },
+ "recfast_defaults": {
+  "AGauss1": -0.1395272483,
+  "AGauss2": 0.0729891952,
+  "RECFAST_fudge": 1.125,
+  "RECFAST_fudge_He": 0.8472367977
+ },
+ "reionisation": "EXCLUDED BY CONSTRUCTION: every history is solved with Reion.Reionization = False, so tau is recombination-only and nothing is subtracted off a reionised history",
+ "revision": "r7987",
+ "seconds": 8.430662393569946,
+ "upward_share_of_sixtys_gap": 0.3319992932345777,
+ "variants": {
+  "ALL corrections off at once [NOT REGISTERED]": {
+   "Y_He_from_BBN": 0.2455852541506838,
+   "accounts_for_sixty": false,
+   "applied": {
+    "AGauss1": 0.0,
+    "AGauss2": 0.0,
+    "RECFAST_fudge": 1.0,
+    "RECFAST_fudge_He": 1.0
+   },
+   "delta_z": -0.39901514001076066,
+   "direction": "down",
+   "tau_equals_one": {
+    "bracket_hi": 1089.5249999997368,
+    "bracket_lo": 1089.5199999997367,
+    "bracket_width": 0.005000000000109139,
+    "crossings": 1,
+    "monotone": true,
+    "tau_hi": 1.0000037055240123,
+    "tau_lo": 0.999945259935939,
+    "z": 1089.5246829934295
+   },
+   "why": "NOT REGISTERED: added after the one-at-a-time variants all came in under 60`s gap, to bound what the whole correction set can account for",
+   "z_star": 1089.5246829934295
+  },
+  "Gaussian corrections off": {
+   "Y_He_from_BBN": 0.2455852541506838,
+   "accounts_for_sixty": false,
+   "applied": {
+    "AGauss1": 0.0,
+    "AGauss2": 0.0
+   },
+   "delta_z": 0.3610368908775854,
+   "direction": "up",
+   "tau_equals_one": {
+    "bracket_hi": 1090.284999999736,
+    "bracket_lo": 1090.279999999736,
+    "bracket_width": 0.005000000000109139,
+    "crossings": 1,
+    "monotone": true,
+    "tau_hi": 1.0000031178117466,
+    "tau_lo": 0.9999442857176882,
+    "z": 1090.2847350243178
+   },
+   "why": "the order`s second variant",
+   "z_star": 1090.2847350243178
+  },
+  "helium fudge -> 1 [SUBSTITUTE]": {
+   "Y_He_from_BBN": 0.2455852541506838,
+   "accounts_for_sixty": false,
+   "applied": {
+    "RECFAST_fudge_He": 1.0
+   },
+   "delta_z": 3.588950221455889e-07,
+   "direction": "up",
+   "tau_equals_one": {
+    "bracket_hi": 1089.9249999997364,
+    "bracket_lo": 1089.9199999997363,
+    "bracket_width": 0.005000000000109139,
+    "crossings": 1,
+    "monotone": true,
+    "tau_hi": 1.0000152217615708,
+    "tau_lo": 0.9999567443316413,
+    "z": 1089.9236984923352
+   },
+   "why": "SUBSTITUTE: CAMB exposes no switch that turns helium recombination off",
+   "z_star": 1089.9236984923352
+  },
+  "helium rate correction off [SUBSTITUTE]": {
+   "Y_He_from_BBN": 0.2455852541506838,
+   "accounts_for_sixty": false,
+   "applied": {
+    "_RECFAST_He_rate_correction": 0.0
+   },
+   "delta_z": 3.488571564957965e-08,
+   "direction": "up",
+   "tau_equals_one": {
+    "bracket_hi": 1089.9249999997364,
+    "bracket_lo": 1089.9199999997363,
+    "bracket_width": 0.005000000000109139,
+    "crossings": 1,
+    "monotone": true,
+    "tau_hi": 1.0000152255511199,
+    "tau_lo": 0.9999567481208002,
+    "z": 1089.923698168326
+   },
+   "why": "SUBSTITUTE: CAMB exposes no switch that turns helium recombination off",
+   "z_star": 1089.923698168326
+  },
+  "hydrogen fudge -> 1": {
+   "Y_He_from_BBN": 0.2455852541506838,
+   "accounts_for_sixty": false,
+   "applied": {
+    "RECFAST_fudge": 1.0
+   },
+   "delta_z": -0.7626147890971424,
+   "direction": "down",
+   "tau_equals_one": {
+    "bracket_hi": 1089.1649999997371,
+    "bracket_lo": 1089.159999999737,
+    "bracket_width": 0.005000000000109139,
+    "crossings": 1,
+    "monotone": true,
+    "tau_hi": 1.0000455093242677,
+    "tau_lo": 0.9999874121473539,
+    "z": 1089.161083344343
+   },
+   "why": "the order`s first variant",
+   "z_star": 1089.161083344343
+  }
+ }
+}
