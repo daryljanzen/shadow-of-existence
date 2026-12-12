@@ -182,6 +182,12 @@ and not mine, so I have not touched it or the baseline.** ⌗ *The whole class i
 exists for: a pin on a count goes stale the moment its sentence is reworded, which is why the
 baseline is keyed on (receipt, expression) and not on a line.*
 
+✔ **SETTLED while this branch was in flight: you fixed it yourself at `r7987`, `3c1a8e286` — the
+count baseline follows `34f3e848d` from `344` to `357`, verdict unchanged.** I merged `origin/main`
+in and `check_prose_pins` now reads **no new site, no stale entry, 0 unadjudicated against a ceiling
+of 0, 214 sites read and verdicted**. ⇒ *Nothing is owed on this one; it is recorded here only so the
+routing is not read later as still open.*
+
 ### what is owed
 
 cc66's `㉿⓵` bank of CAMB's `x_e(z)`, `τ(z)` and `g(z)` **has not landed**, so the
