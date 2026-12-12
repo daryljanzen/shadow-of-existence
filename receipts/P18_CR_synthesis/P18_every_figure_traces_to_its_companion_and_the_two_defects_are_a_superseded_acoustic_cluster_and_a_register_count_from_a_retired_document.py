@@ -6,7 +6,7 @@ against the paper or receipt its sentence cites, then checked that P18 states ea
 result as that companion NOW states it.
 
 WHY P18 IS NOT P14, AND WHY THE r7839 METHOD DOES NOT TRANSFER.  P18 carries 3271 lines and
-ZERO \rcpt sites against P14's 118 over 98 receipts, with 357 \cite sites instead, and it has
+ZERO \rcpt sites against P14's 118 over 98 receipts, with 358 \cite sites instead, and it has
 no receipts appendix at all.  It restates results it does not own, so the chain is
 P18 -> companion paper -> that paper's receipt.  "Check every figure against the receipt its
 sentence cites" has no purchase here, and assuming it did would be the first way to get this
@@ -104,7 +104,7 @@ _CI = len(re.findall(r'\\cite\{', P18))
 #   added -- so the arm passed green while the sentence a reader sees asserted the opposite of
 #   the tree.  A label is the claim; an arm whose label survives its own refutation is the same
 #   defect this revision was opened to repair, one layer out.  Only the wording is changed.
-check('Ⓐ② PINNED P18 carries 357 \\cite sites, and its \\rcpt sites are EITHER none (state A) '
+check('Ⓐ② PINNED P18 carries 358 \\cite sites, and its \\rcpt sites are EITHER none (state A) '
       'or only the section-ten counts receipt (state B, ruled r7845) -- so every OTHER figure '
       'runs P18 -> companion -> receipt and the P14 method does not transfer',
       # r7845 (69): STATE B -- r7843+cc66.1 gave P18 its first receipt sites, both citing the section-10
@@ -112,7 +112,8 @@ check('Ⓐ② PINNED P18 carries 357 \\cite sites, and its \\rcpt sites are EITH
       # chat seat 2026-11-30: 343 -> 344, P18 now cites Planck XL for the gas's SZ reach on Virgo.
       # chat seat 2026-12-11: 344 -> 357, the Phase 1 survey's literature (eighteen standard results
       #   cited where P18 used them, at twelve sites) and one JanzenBoundary cite for the real-form no-go.
-      _CI == 357 and (_RC == 0 or set(re.findall(r'\\rcpt\{([^}]*)\}', P18)) == {
+      # chat seat 2026-12-11: 357 -> 358, the five-dimensional dial's group cited to P3 and P5.
+      _CI == 358 and (_RC == 0 or set(re.findall(r'\\rcpt\{([^}]*)\}', P18)) == {
           'P18_section_tens_counts_measured_four_hold_under_the_papers_own_convention_and_two_have_no_enumerable_subject'}),
       f'{_RC} rcpt, {_CI} cite')
 

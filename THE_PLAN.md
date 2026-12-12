@@ -86,7 +86,6 @@ good part of the planned work below has landed; nothing is submitted for the sak
 4. The standalones of the work order are written and ready to submit: the cosmology paper's and P14's.
 5. What remains in this lane, complete:
    - the P18 review, (1) of its row, not drafted;
-   - the five-dimensional dial and the charged-family result worked in the P3--P5 standalone, to be carried into the corpus papers they extend (the slicing paper's dimension statement and the groupoid paper's identification of relabellings, monodromy and Galois group) and into P18's list of the ways the $S_{3}$ is worn;
    - the P16 standalones (1) and (2) of its row, not drafted;
    - the P15 standalone's figures checked against P15 once the radiation repair (r7982) is re-banked there;
    - not drafted: P6's philosophy-of-science paper and the Eddington note (P6 (2) with P17 (2)); the philosophy-of-physics paper (P10 (3), P13 (3), P17 (3)); P1's formalisation paper; the cuts paper of P8 (1) with P9 and P11 (2); P7's optical note (2); P13's charge-conjugation factorisation (2), with P7's candidate, which its standalone does not carry.
