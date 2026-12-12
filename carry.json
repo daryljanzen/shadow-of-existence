@@ -135,17 +135,5 @@
     "unmeasured": true
    }
   }
- },
- "claude/shadow-of-existence-setup-wgcmvt": {
-  "tolerance": {
-   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48889228616",
-    "since": "57d0d0a6668c88c3a7efdb1586a25fa4c76b21d3"
-   },
-   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/48889228616",
-    "since": "57d0d0a6668c88c3a7efdb1586a25fa4c76b21d3"
-   }
-  }
  }
 }
