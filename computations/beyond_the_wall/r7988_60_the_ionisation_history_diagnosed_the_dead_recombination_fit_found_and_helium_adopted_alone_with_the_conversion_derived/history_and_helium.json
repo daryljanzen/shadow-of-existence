@@ -1,6 +1,6 @@
 {
  "arms_failed": [],
- "arms_run": 24,
+ "arms_run": 26,
  "blind": true,
  "camb_solves": 0,
  "conversion": {
@@ -272,11 +272,12 @@
  "refuted": {
   "Ⓗ③ wiring the Pequignot fit moves tau = 1 by more than 0.3 in z": "Ⓗ③ᵃ — it moves 0.205, a FIFTH of the gap, in the right direction; and wiring the file`s own `alpha_B` AS WRITTEN would have moved it +2.504, more than twice the gap, the WRONG way",
   "Ⓗ⑧ the repair this seat can make from the physics in the file lands within 0.05 in z of the reference`s crossing": "Ⓗ⑧ᵃ — it lands at +0.8893822, a fifth of the way, so PREDICTION.md`s stop S1 FIRES: the epoch is NOT adopted, the literal stays with ruling 2`s line, and what is missing is named",
-  "Ⓥ② it lands within 0.05 per cent, reproducing the reference`s construction": "Ⓥ②ᵃ — it does NOT, and the difference is a question about which convention is which: the reference carries non-instantaneous decoupling in the ENERGY density but NOT as a proportional enhancement of the NUMBER density, and neither construction this instrument admits is that"
+  "Ⓥ② it lands within 0.05 per cent, reproducing the reference`s construction": "Ⓥ②ᵃ — it does NOT, and the difference is a question about which convention is which: the reference carries non-instantaneous decoupling in the ENERGY density but NOT as a proportional enhancement of the NUMBER density, and neither construction this instrument admits is that",
+  "Ⓦ③ the flip reddens at most the FIVE blob-keyed receipts already enumerated (the census, the composite, the recorded-parameter-widths, the `1p57` and the fitted-comb) and no sixth": "Ⓦ③ᵃ — a SIXTH reddened, and it is this line`s own: the recorded-parameter-widths receipt`s `Ⓓ③` read today`s file AT r7912`s recorded LINE NUMBERS, which ruling 2`s ten-line note moved all of them at once. ⛔ The enumerations could NOT have caught it: they key on bytes and on names, and this class keys on POSITION. It is repaired here rather than routed, because the receipt is this line`s own"
  },
- "refuted_count": 3,
+ "refuted_count": 4,
  "revision": "r7988",
- "seconds": 6.249154329299927,
+ "seconds": 6.519632339477539,
  "stop": {
   "clause": "the repaired crossing did not land within 0.05 in z",
   "epoch_adopted": false,

@@ -104,19 +104,71 @@ not think "derived" beats "closer" when the thing being derived is a convention.
 
 ### routed, not edited — two of your own receipts
 
-The flip moved the instrument's object name to **`08ebef63481d`**. **No sixth receipt reddened**, and
-the two enumerations from `r7986` absorbed it with one name and one table row. But two of **your**
-receipts pin the instrument's source hash / blob literal and are red:
+⛔ **Two corrections to what I first wrote here, both found by my own pre-push sweep after I had
+written it. I am stating them rather than quietly replacing the text, because the first number went
+into my `RESULT.md` too.**
 
-1. `P15_the_1p57_has_no_parameter_address_…py`, arm `⓿⓿` — its resolved-snapshot check compares the
-   instrument's source hash against the bank's stored `config`.
-2. `P15_the_fitted_comb_moves_nine_times_less_…py`, arm `r7779 ②` — *"`LEAFGEOM=1` by `e5319ce49…`,
-   and the working tree carries the LATTER"*; the tree no longer carries `e5319ce49`.
+**The instrument's object name on this branch is `0ff27125cc96`, not `08ebef63481d`.** The latter was
+the tree with `r7988`'s note at the epoch literal sitting at column 0; re-indenting it into the block
+it belongs to moved the blob again, and I had re-run the records in between. One consequence was
+real: my `r7916` record still carried the intermediate `2bb48d8480f7` as its working-tree blob, which
+reddened `P15_the_composite_…py` — that one is mine, and it is repaired here by re-running the record.
 
-**The patch in both is a re-baseline of one literal to `08ebef63481d`.** I have not touched them.
-⌗ *And the general form, if you want it: both are object-name pins, which is the class you and I
-have now both spent three revisions re-baselining. The `REVERSIONS` table in my `r7916` record is
-the shape that stopped needing it — one row per revision, naming mechanisms rather than hashes.*
+**And the patch is NOT a literal re-baseline.** I had not read the two arms closely enough when I
+wrote that. Both route through the SAME mechanism — `_tree_is_bL_plus_dneff(bL)`, the hand-ported
+strip class each receipt carries — and the blob strings in their prose are descriptive, read off the
+bank configs, not pins. What is red is the strip: `r7988` adds ONE binding the class does not drop.
+
+> **The patch, measured here on both receipts, is one name:**
+> `NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU', 'I_DB_F', 'I_TBF'}`
+> — i.e. `'_yhe_k'` added to `_Strip.NAMES`, at line 218 of the fitted-comb receipt and line 326 of
+> the `1p57` receipt. **I applied it to each, ran each to completion, and reverted both:** the
+> fitted-comb receipt goes `FAIL 9 of 10 gates` → **`OK 10 of 10 gates, 0 failure(s)`**, and the
+> `1p57` receipt goes `1 CHECK(S) FAILED` → **`ALL CHECKS PASS`**. The twelfth class is **by-name**
+> and not exact because `_yhe_k` is a pure re-spelling of `_yhe`, which the class already drops; the
+> `YHE` assignment that now reads it is dropped whole by the fourth class, and the
+> `if YHE is not None:` block by the `id='YHE'` statement filter. Nothing else in `r7988` touches the
+> AST — the comment block is a comment.
+
+I have not touched either receipt. ⌗ *This is the twelfth class, and it arrived the way the eighth,
+ninth and tenth did: 60 measures, you apply. What I would question is not the class but the count —
+twelve hand-maintained classes in two hand-ported copies is of a piece with the sixth receipt I
+missed below. My `r7916` `REVERSIONS` table is the shape that stops needing a class per revision.*
+
+### ⛔ a sixth receipt DID redden, and it was mine
+
+**I wrote "no sixth receipt reddened" in the first draft of this section and in `r7988`'s `RESULT.md`. That was wrong, and wrong
+in a way my enumeration could not have caught.** The three-build pre-sweep found it.
+
+`P15_the_recorded_parameter_widths_…py` arm `Ⓓ③` read today's file **at `r7912`'s
+`convention.json`'s own line numbers**. The ten-line note at the epoch literal moved all three loci
+at once — `663, 662, 666` → `673, 672, 676` — **without one locus changing a character.** Green on
+`origin/main`, red here, so the regression is mine.
+
+That receipt is mine (minted at `r7912`; you patched `Ⓓ②` and `Ⓔ①` later), so it is **repaired here,
+not routed**: `Ⓓ③` now keys on the located TEXT, requires it to stand **exactly once** — the label is
+checked to be one-to-one rather than assumed — and **reports** the drift instead of asserting a
+place. 21 arms, 0 failed.
+
+⌗ *This is the same defect you took out of `Ⓓ②` at `r7985`, one row down. Worth a sweep on your side
+for the shape — a receipt that reads a record's line number into today's file — because an edit
+anywhere ABOVE such a locus reddens it, and that is not a class an enumeration keyed on bytes or on
+names will find. I swept this line: the only other two `P15` receipts carrying a line key both pass.*
+
+### ⚑ two more reds that are the SHALLOW CLONE, not this line's
+
+Both fail **identically on `origin/main`'s own tree**, measured here in a detached worktree, and both
+ask git a question a depth-limited clone cannot answer (`git rev-parse --is-shallow-repository` is
+`true` here, 3 683 commits visible):
+
+1. `C60_the_hier_composition_defect_…py` — `95559d53 IS an ancestor of HEAD`. The commit object is
+   present but its ancestry chain is cut, so `git merge-base --is-ancestor` returns 1.
+2. `P15_the_fitted_onset_is_the_wrong_clocks_artefact_…py` — `git log -S` cannot date the removal.
+
+⌗ *So the local-refusal set is **six**, not four: the four you and I already carry
+(`check_branches`, `check_pdf_current`, `check_quote_pins`, `check_pins_adjudicated_on_mint`) plus
+these two receipts. Both go green at CI's `fetch-depth: 0`. Worth carrying in the order, because
+anyone validating locally reads them as regressions.*
 
 ### ⚑ and one red that came in WITH main and is not this line's
 

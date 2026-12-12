@@ -218,11 +218,54 @@ def main():
       len(_keys) == 1
       and all(w in src for w in ("'literal'", "'coded'")),
       'the clause the adoption reasons from is the old row`s reachability')
-    g('Ⓦ③ ruling 2`s line is IN THE FILE, beside the literal it describes, and says the literal is '
-      'a stand-in calibrated to the reference`s epoch rather than a computed quantity',
+    # ⌗ MISLABELLED WHEN FIRST WRITTEN, and recorded rather than quietly renumbered: this arm
+    #   carried the label `Ⓦ③`, which PREDICTION.md had already spent on the five-receipt bound.
+    #   So the registered `Ⓦ③` went UNMEASURED while a different claim passed under its name --
+    #   exactly the failure register-before-measure exists to prevent.  Ruling 2's deliverable was
+    #   never a registered call, and it is declared unregistered here rather than given a number.
+    g('Ⓦ (UNREGISTERED — ruling 2`s deliverable, not a registered call) ruling 2`s line is IN THE '
+      'FILE, beside the literal it describes, and says the literal is a stand-in calibrated to the '
+      'reference`s epoch rather than a computed quantity',
       'IS A STAND-IN CALIBRATED TO THE REFERENCE' in src
       and 'calibration and not a derivation' in src,
       'one comment block at `Z_REC`, as ruling 2 asked')
+
+    # ---- the registered Ⓦ③, measured at last, and REFUTED ------------------------------------
+    #   Tested on the one class the two enumerations cannot see: a receipt that reads a RECORD's
+    #   line number into TODAY's file.  Both enumerations key on bytes and on names; this locus
+    #   class keys on POSITION, so an edit anywhere ABOVE it moves every locus at once without one
+    #   of them changing a character.  Measured from r7912's own record against today's file.
+    _CONV = json.load(io.open(glob.glob(os.path.join(BW, 'r7912_60_*', 'convention.json'))[0],
+                              encoding='utf-8'))
+    _TREE = io.open(MODEL, encoding='utf-8').read().splitlines()
+    _loci = _CONV['loci']
+    _off = {k: (int(v['tree_line']), 1 + _TREE.index(v['text']))
+            for k, v in _loci.items() if v['text'] in _TREE}
+    _moved = sorted(k for k, (was, now) in _off.items() if was != now)
+    _WID = os.path.join(ROOT, 'receipts', 'P15_CR_cosmology',
+                        'P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_'
+                        'bank_holds_the_total_matter_density.py')
+    _wsrc = io.open(_WID, encoding='utf-8').read()
+    r('Ⓦ③ the flip reddens at most the FIVE blob-keyed receipts already enumerated (the census, '
+      'the composite, the recorded-parameter-widths, the `1p57` and the fitted-comb) and no sixth',
+      not _moved,
+      'Ⓦ③ᵃ — a SIXTH reddened, and it is this line`s own: the recorded-parameter-widths receipt`s '
+      '`Ⓓ③` read today`s file AT r7912`s recorded LINE NUMBERS, which ruling 2`s ten-line note '
+      'moved all of them at once. ⛔ The enumerations could NOT have caught it: they key on bytes '
+      'and on names, and this class keys on POSITION. It is repaired here rather than routed, '
+      'because the receipt is this line`s own',
+      '%d of %d recorded loci no longer sit at their recorded line: %s'
+      % (len(_moved), len(_loci),
+         '; '.join('%s %d->%d' % (k, _off[k][0], _off[k][1]) for k in _moved)))
+    g('Ⓦ③ᵃ and the repair is that the row no longer reads a line number at all: it keys on the '
+      'located TEXT, requires each locus to stand EXACTLY ONCE so the address is one-to-one '
+      'rather than assumed, and REPORTS the drift instead of asserting a place. ⌗ *Read off the '
+      'receipt`s own source rather than its verdict, so a receipt passing for another reason '
+      'would not satisfy this*',
+      "TREE[int(v['tree_line']) - 1]" not in _wsrc
+      and 'len(_where[k]) == 1' in _wsrc
+      and all(_TREE.count(v['text']) == 1 for v in _loci.values()),
+      'each of the %d loci stands exactly once in today`s file' % len(_loci))
 
     # ============================================================ Ⓥ ruling 4
     print('\nⓥ THE CONVERSION DERIVED, AND WHY IT IS NOT ADOPTED (ruling 4)')
@@ -275,8 +318,9 @@ def main():
       (not out['owed']['landed']) and out['owed']['this_sides_history_banked'],
       json.dumps(out['owed'], ensure_ascii=False))
     out['refuted'] = REFUTED
-    g('Ⓡ② the three refuted calls are on the record with their restatements',
-      len(REFUTED) == 3, '; '.join(sorted(REFUTED)))
+    g('Ⓡ② the FOUR refuted calls are on the record with their restatements — three measured in '
+      'the first pass, and Ⓦ③ added when the pre-sweep found the sixth receipt the bound denied',
+      len(REFUTED) == 4, '; '.join(sorted(REFUTED)))
 
     out['arms_run'] = len(RAN)
     out['arms_failed'] = FAILS

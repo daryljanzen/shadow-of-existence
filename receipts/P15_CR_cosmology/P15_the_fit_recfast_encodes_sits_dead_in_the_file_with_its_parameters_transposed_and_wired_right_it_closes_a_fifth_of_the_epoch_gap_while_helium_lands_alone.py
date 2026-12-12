@@ -69,12 +69,27 @@ def main():
 
     # ---------------------------------------------------------------- Ⓐ the two files, as coded
     print('\nⓐ WHAT THE TWO FILES DO, OFF THEIR OWN PARSE TREES')
-    _fns = {n.name for n in ast.walk(ast.parse(ION)) if isinstance(n, ast.FunctionDef)}
-    g('Ⓐ① both coefficients are DEFINED in the ionisation module, and the one the live solve calls '
-      'is the power law while the Pequignot fit is the other',
+    # ⌗ r7988: Ⓐ① and Ⓐ⑤ first asserted PRESENCE of source TEXT (`'aB = _alpha_B_simple(T)' in ION`
+    #   and `"'literal'" in SRC`), which the mutation instrument's --quote operator reports as a
+    #   quote pin, and rightly: a meaning-preserving reword of either line would leave the claim
+    #   standing and the pin red, so the pin was a proposition and not the claim.  Both now read
+    #   the CALLS and the KEY SET off the two parse trees, so a reword cannot break them and a
+    #   change of behaviour must.
+    _ITREE = ast.parse(ION)
+    _fns = {n.name for n in ast.walk(_ITREE) if isinstance(n, ast.FunctionDef)}
+    _called = {n.func.id for n in ast.walk(_ITREE)
+               if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)}
+    _xe = [n for n in ast.walk(_ITREE)
+           if isinstance(n, ast.FunctionDef) and n.name == 'xe_history']
+    _xe_calls = {n.func.id for f in _xe for n in ast.walk(f)
+                 if isinstance(n, ast.Call) and isinstance(n.func, ast.Name)}
+    g('Ⓐ① both coefficients are DEFINED in the ionisation module, and the one the LIVE SOLVE calls '
+      'is the power law while the Pequignot fit is the other — read off the module`s parse tree, '
+      'as the set of names CALLED inside `xe_history` against the set it defines',
       {'alpha_B', '_alpha_B_simple'} <= _fns
-      and 'aB = _alpha_B_simple(T)' in ION
-      and 'aB = alpha_B(T)' not in ION, 'both present; the simple one is called')
+      and '_alpha_B_simple' in _xe_calls and 'alpha_B' not in _xe_calls,
+      'defined: both; called in the live solve: %s'
+      % sorted(c for c in _xe_calls if c.endswith('alpha_B') or 'alpha_B' in c))
     g('Ⓐ② and the Pequignot fit is called NOWHERE: the only occurrences of its name are its own '
       'definition and its docstring`s mention',
       H['live_coefficient_call'] and H['pequignot_defined']
@@ -90,17 +105,57 @@ def main():
       any(isinstance(n, ast.Assign) and n.targets and isinstance(n.targets[0], ast.Name)
           and n.targets[0].id == '_yhe' and "'bbn'" in ast.unparse(n.value)
           for n in ast.walk(TREE)), "_yhe = os.environ.get('YHE', 'bbn')")
-    g('Ⓐ⑤ and the PRE-REPAIR row is reachable BY NAME, not only by a number',
-      "'literal'" in SRC and "'coded'" in SRC
+    _accept = [sorted(c.value for c in cmp.comparators[0].elts
+                      if isinstance(c, ast.Constant) and isinstance(c.value, str))
+               for cmp in ast.walk(TREE)
+               if isinstance(cmp, ast.Compare) and len(cmp.comparators) == 1
+               and isinstance(cmp.left, ast.Name) and cmp.left.id == '_yhe_k'
+               and isinstance(cmp.comparators[0], ast.Tuple)]
+    g('Ⓐ⑤ and the PRE-REPAIR row is reachable BY NAME, not only by a number: the normalised key`s '
+      'own accepted set — read off the instrument`s parse tree as the tuple it is compared '
+      'against, not sought as text — admits two names beside the empty string',
+      len(_accept) == 1 and {'literal', 'coded', ''} <= set(_accept[0])
       and any(isinstance(n, ast.Assign) and n.targets and isinstance(n.targets[0], ast.Name)
               and n.targets[0].id == '_yhe_k' for n in ast.walk(TREE)),
-      'the clause the adoption reasons from is the old row`s reachability')
-    g('Ⓐ⑥ ruling 2`s line is in the file beside the literal, and the conversion`s expression is '
-      'UNCHANGED — so what this revision adopted and what it refused are both visible in the source',
-      'IS A STAND-IN CALIBRATED TO THE REFERENCE' in SRC
-      and 'calibration and not a derivation' in SRC
+      'the accepted set is %s, so the old row is reproducible without retyping its value'
+      % (_accept[0] if _accept else 'not found'))
+    # ⌗ r7988: Ⓐ⑥ first pinned TWO spans of the comment block, whose conjunction stood in for one
+    #   disclosure -- the CO-OCCURRENCE shape the baseline names.  A comment has no behaviour to key
+    #   on, so one span survives; what is NOT taken on trust is where it sits.  The block is located
+    #   STRUCTURALLY, by walking contiguous comment lines up from the assignment's own line number on
+    #   the parse tree, so "beside the literal it describes" is measured rather than asserted.
+    # ⛔ And the label is TWO-to-one, which is measured here rather than assumed: `Z_REC` is bound at
+    #   TWO sites, in the two branches of the file's own epoch switch, so "the literal" is a pair and
+    #   the arm says which of them the block sits above AND that the other carries the same value.
+    #   A first form of this arm looked for `targets[0]` as a Name and found NOTHING, because both
+    #   bindings are tuple assignments -- it would have passed on an empty set under a weaker test.
+    _SL = SRC.splitlines()
+    _zrec = sorted((n.lineno, ast.unparse(n))
+                   for n in ast.walk(TREE)
+                   if isinstance(n, ast.Assign) and len(n.targets) == 1
+                   and isinstance(n.targets[0], ast.Tuple)
+                   and any(isinstance(e, ast.Name) and e.id == 'Z_REC'
+                           for e in n.targets[0].elts))
+    _blk, _k = [], (_zrec[0][0] - 2 if _zrec else -1)
+    while _k >= 0 and _SL[_k].strip().startswith('#'):
+        _blk.append(_SL[_k])
+        _k -= 1
+    _blk = list(reversed(_blk))
+    g('Ⓐ⑥ ruling 2`s line is in the file BESIDE the literal — the comment block located here by '
+      'walking contiguous comment lines up from the FIRST `Z_REC` binding`s own line on the parse '
+      'tree, so its adjacency is MEASURED — and the conversion`s expression is UNCHANGED, so what '
+      'this revision adopted and what it refused are both visible in the source. ⌗ *One span and '
+      'not two: a pair whose conjunction stands in for one disclosure is a co-occurrence pin, and '
+      'a comment has no behaviour to key on, so what is checked instead is where the block sits. '
+      'And the label is two-to-one — both bindings carry the same value, which is why the block '
+      'above one of them describes the literal rather than one branch of it*',
+      len(_zrec) == 2 and _zrec[0][1] == _zrec[1][1] and len(_blk) >= 8
+      and 'IS A STAND-IN CALIBRATED TO THE REFERENCE' in '\n'.join(_blk)
       and V['onu_expression'] == 'MNU / 93.14 / (H0 / 100) ** 2',
-      V['onu_expression'])
+      'a %d-line comment block ends at line %d, immediately above the first of the %d bindings '
+      '(lines %s), both reading `%s`; the conversion reads %s'
+      % (len(_blk), _zrec[0][0] - 1 if _zrec else -1, len(_zrec),
+         [ln for ln, _ in _zrec], _zrec[0][1] if _zrec else '?', V['onu_expression']))
     g('Ⓐ⑦ and NOTHING of the history is wired in: the module carries no RECFAST coefficient of this '
       'revision`s, so the pre-repair history is what RUNS and not merely what is reachable',
       'alpha_recfast' not in SRC and 'alpha_recfast' not in ION,
@@ -245,8 +300,10 @@ def main():
       and abs(float(abs(D_START)) - (0.0003616)) < (1.0e-7)
       and abs(float(D_FLOOR) - (0.0018655)) < (5e-7),
       'nine pins')
-    g('Ⓟ⑥ and the counts: 24 arms in the driver, 3 refuted, 0 failed, 0 CAMB solves',
-      W['arms_run'] == 24 and W['refuted_count'] == 3
+    g('Ⓟ⑥ and the counts: 26 arms in the driver, 4 refuted, 0 failed, 0 CAMB solves. ⌗ *Was `24` '
+      'and `3`: the fourth refutation is `Ⓦ③`, which the first pass never measured because a '
+      'different claim had taken its label*',
+      W['arms_run'] == 26 and W['refuted_count'] == 4
       and W['arms_failed'] == [] and W['camb_solves'] == 0,
       '%d arms, %d refuted' % (W['arms_run'], W['refuted_count']))
 
@@ -261,9 +318,13 @@ def main():
       W['owed']['landed'] is False and W['owed']['this_sides_history_banked'] is True
       and os.path.exists(os.path.join(R7988, 'histories.npz')),
       json.dumps(W['owed'], ensure_ascii=False)[:120])
-    g('Ⓡ③ and the three refuted calls each carry a restatement on the record',
-      len(W['refuted']) == 3 and all(v for v in W['refuted'].values()),
-      '%d refuted' % len(W['refuted']))
+    g('Ⓡ③ and the FOUR refuted calls each carry a restatement on the record, `Ⓦ③` among them — '
+      'the registered five-receipt bound, refuted by a sixth that is this line`s own and repaired '
+      'rather than routed. ⌗ *A bound this revision first reported as HELD, which is why it is '
+      'named here rather than only counted*',
+      len(W['refuted']) == 4 and all(v for v in W['refuted'].values())
+      and any(k.startswith('Ⓦ③') for k in W['refuted']),
+      '%d refuted: %s' % (len(W['refuted']), '; '.join(sorted(k.split(' ')[0] for k in W['refuted']))))
 
     print('\n' + '=' * 104)
     print('  %d arm-checks, %d failed' % (len(RAN), len(FAILS)))

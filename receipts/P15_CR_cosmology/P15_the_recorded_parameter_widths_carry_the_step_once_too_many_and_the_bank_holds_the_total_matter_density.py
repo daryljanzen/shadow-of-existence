@@ -266,16 +266,29 @@ check('Ⓓ② and that blob is NOT the file on disk — with the file\'s object 
 
 TREE = io.open(INSTRUMENT, encoding='utf-8').read().splitlines()
 _loci = C['loci']
-check('Ⓓ③ EVERY locus the record locates in the blob is CHARACTER-IDENTICAL to the line at its '
-      'stated place in today\'s file, checked here against the file itself — which is what licenses '
-      'reading today\'s source for the same convention. ⌗ *The claim is over however many loci the '
-      'record carries and not over a count of them, because a count is a claim about a set another '
-      'revision may add to*',
+# ⌗ r7988 (60): this row used to read today's file AT THE RECORD'S OWN LINE NUMBER, which made it a
+#   claim about where the instrument's lines SIT rather than about whether they still STAND: a comment
+#   inserted anywhere above them moves all three at once and reddens the row without a locus changing a
+#   character -- r7988's own note at the epoch literal did exactly that, by ten lines.  A line number is a
+#   property of the tree the record was measured on; what licenses reading today's source is that the
+#   located TEXT is still there, and uniquely -- so the label is CHECKED to be one-to-one rather than
+#   assumed to be.  The drift is reported rather than asserted, so a locus that moves stays visible
+#   without being a failure.  Same defect as the one r7985 took out of Ⓓ② one row up.
+_where = {k: [i + 1 for i, ln in enumerate(TREE) if ln == v['text']] for k, v in _loci.items()}
+check('Ⓓ③ EVERY locus the record locates in the blob STILL STANDS in today\'s file, '
+      'CHARACTER-IDENTICAL and at exactly ONE place -- checked here against the file itself and keyed on '
+      'the located text rather than on the record\'s line number, which is a property of the tree that '
+      'record was measured on and not of the locus. This is what licenses reading today\'s source for '
+      'the same convention. ⌗ *The claim is over however many loci the record carries and not over a '
+      'count of them, because a count is a claim about a set another revision may add to; the uniqueness '
+      'is what makes the text a usable address at all*',
       len(_loci) >= 3
-      and all(v['identical'] and TREE[int(v['tree_line']) - 1] == v['text'] for v in _loci.values()),
-      '%d locus/loci, each identical: %s'
+      and all(v['identical'] and len(_where[k]) == 1 for k, v in _loci.items()),
+      '%d locus/loci, each standing exactly once: %s; the record placed them at %s, today they sit at %s'
       % (len(_loci),
-         all(TREE[int(v['tree_line']) - 1] == v['text'] for v in _loci.values())))
+         all(len(w) == 1 for w in _where.values()),
+         [int(v['tree_line']) for v in _loci.values()],
+         [(_where[k][0] if len(_where[k]) == 1 else _where[k]) for k in _loci]))
 
 _cluster = [k for k, v in _loci.items()
             if 'ONU' in v['text'] and ('OCDM' in v['text'] or 'Om_of' in v['text'])]

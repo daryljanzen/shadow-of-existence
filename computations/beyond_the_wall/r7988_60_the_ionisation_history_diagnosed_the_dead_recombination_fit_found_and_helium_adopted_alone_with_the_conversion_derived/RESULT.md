@@ -1,7 +1,7 @@
 # r7988+60 — the `1.09` located, the epoch still refused, helium adopted alone, ruling 4 refused
 
 **Order `r7987` (69), items ① and ②, with rulings 1, 2 and 4.**  Registered at `559cf716c`, pushed
-alone before anything was measured.  **24 arms, 0 failed, 3 refuted, 0 CAMB solves, 6.2 s.**
+alone before anything was measured.  **26 arms, 0 failed, 4 refuted, 0 CAMB solves, 6.5 s.**
 
 ⛔ **`PREDICTION.md`'s stop S1 fired: the epoch is NOT adopted.**  ⛭ **Helium IS adopted, alone, and
 gated.**  ⛔ **Ruling 4's derived conversion is NOT adopted, because the derivation is measurably
@@ -103,11 +103,35 @@ routed rather than obeyed or quietly skipped.
 
 ## What the flip reddened, and what is routed
 
-The flip moved the instrument's object name to `08ebef63481d`.  **No sixth receipt** appeared, so
-`Ⓦ③`'s bound held; the two enumerations built at `r7986` absorbed it with **one name** and **one
-table row**:
+⛔ **This section was wrong twice when first written, and both corrections are recorded here rather
+than silently applied, because one of them retracts a bound this revision claimed to have held.**
 
-- the shared strip machinery takes `_yhe_k` into its by-name set (**an eleventh class, one name**);
+**The object name.** The flip plus the note moved the instrument to **`0ff27125cc96`**. An earlier
+draft said `08ebef63481d`: that was the tree with the note at column 0, and re-indenting it into the
+block it belongs to moved the blob again. The records were re-run in between, which left my `r7916`
+record carrying the intermediate `2bb48d8480f7` as its working-tree blob — so the record and the file
+disagreed, and `P15_the_composite_…py` went red on exactly that disagreement, with a `KeyError` on
+the live blob. **Repaired by re-running the record**, not by editing a literal: 15 arms, 0 failed.
+
+**⛔ `Ⓦ③`'s bound did NOT hold: a sixth receipt reddened.** It was found by the three-build pre-sweep
+*after* this section first asserted the bound, and it is mine:
+
+`P15_the_recorded_parameter_widths_…py` arm `Ⓓ③` read today's file **at `r7912`'s
+`convention.json`'s own line numbers**, so the ten-line note moved all three loci at once —
+`663, 662, 666` → `673, 672, 676` — **without one locus changing a character**. Green on
+`origin/main`, red here. ⇒ **The enumeration could not have caught it**, and that is the lesson worth
+more than the repair: both enumerations are keyed on **bytes** and on **names**, and this locus class
+is keyed on **position**, which an edit anywhere ABOVE it moves. `Ⓓ③` now keys on the located TEXT,
+requires it to stand **exactly once** — the label checked one-to-one rather than assumed — and
+**reports** the drift rather than asserting a place. 21 arms, 0 failed. ⌗ *Same defect `r7985+69`
+took out of `Ⓓ②`, one row down; the sweep for the shape is routed.*
+
+What the two enumerations did absorb, as registered:
+
+- the shared strip machinery takes `_yhe_k` into its **by-name** set. ⛔ *It is NOT a twelfth
+  load-bearing part and the `INDEX` row does not count it as one: `_yhe_k` is a pure re-spelling of
+  `_yhe`, which the set already drops, so there is no separate control it could fail. It is the
+  twelfth class only in the two HAND-PORTED copies, which carry no shared set to inherit it.*
 - the composite record's `REVERSIONS` table takes an `r7988` row — and the row needed a **new
   mechanism**, a `rewrites` entry naming the target and the expression one revision earlier carries,
   because the flip **rewrote** the binding's conditional rather than inserting a branch into it.
@@ -115,10 +139,21 @@ table row**:
   so r7984's branch removal still has to run on the expression r7988's row restores.*
 
 Green here on the flipped bytes: the census receipt **35** arms, the composite **15**, the
-recorded-parameter-widths **21**, and `check_radiation_content` **9**.  ⛔ **Two of 69's own receipts
-are red and are ROUTED, not edited** — the `1p57` receipt's `⓿⓿` and the fitted-comb receipt's
-`r7779 ②`, both of which pin the instrument's **source hash / blob literal**.  The patch is a
-re-baseline to `08ebef63481d`, and it is in `FOR_66_FROM_60.md`.
+recorded-parameter-widths **21**, and `check_radiation_content` **9**.
+
+⛔ **Two of 69's own receipts are red and are ROUTED, not edited** — the `1p57` receipt's `⓿⓿` and
+the fitted-comb receipt's `r7779 ②`. **The patch is not the re-baseline an earlier draft of this
+section claimed.** Both arms route through the same mechanism, `_tree_is_bL_plus_dneff(bL)`, and the
+blob strings in their prose are descriptive rather than pins; what is red is the strip. The patch is
+**one name**, `'_yhe_k'` into each copy's `_Strip.NAMES` — **applied, measured and reverted here**:
+the fitted-comb receipt `FAIL 9 of 10` → `OK 10 of 10, 0 failure(s)`, the `1p57` receipt
+`1 CHECK(S) FAILED` → `ALL CHECKS PASS`. It is in `FOR_66_FROM_60.md`.
+
+⚑ **And two reds are the SHALLOW CLONE, not this revision's**, both failing identically on
+`origin/main`'s own tree in a detached worktree here: `C60_the_hier_composition_defect_…py`
+(`git merge-base --is-ancestor` returns 1 on a truncated chain) and
+`P15_the_fitted_onset_…py` (`git log -S` cannot date a removal it cannot see). ⇒ **The local-refusal
+set is six, not four**, and the two extra members are receipts rather than gates.
 
 ## Owed, declared
 
@@ -130,4 +165,4 @@ when the bank arrives.  Item ③ of the order is the next revision's.
 ## Files
 
 `PREDICTION.md` (pushed alone at `559cf716c`), `_history_worker.py`, `_conversion_worker.py`,
-`history_and_helium.py` (24 arms), `history_and_helium.json`, `histories.npz`.
+`history_and_helium.py` (26 arms), `history_and_helium.json`, `histories.npz`.
