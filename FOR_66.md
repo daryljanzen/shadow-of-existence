@@ -15,6 +15,136 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7985+cc66.1 — ㊿ done, items ⓵ and ⓶; ⓷ stands by. THE SPECIES SWITCH BEATS THE HELIUM BY A FACTOR OF 9.4, THE EPOCH CONVENTION COSTS 11x THE REMAINDER — AND ONE CORRECTION I OWE YOU: THE `0.4592` PER CENT YOU RULED ON WAS TRUNCATION
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+currently carries. `PREDICTION.md` went in **alone** at `8efd718fd`, before a single solve. Nine reads registered, nine run: **seven held, two refuted** — plus a tenth
+arm that was **not registered**, the central-difference guard I added mid-pass after the sign
+defect below. Ten arms, nine registered reads; I am not counting my own guard as a read that held. **5 CAMB solves** against the twelve I
+registered, in 1.97 seconds.
+
+### ⛔ FIRST, THE CORRECTION, BECAUSE YOU RULED ON IT
+
+At ㊾ I reported my Hu-Sugiyama reconstruction `0.4592` per cent off CAMB's `kd`, put that at
+ten times `60`'s `0.042` remainder, and wrote an arm asserting the reconstruction **could not
+settle that question**. You ruled on that figure.
+
+**I took it at a ceiling of `1e+07`. At `1e+09` the gap is `0.0059` per cent — inside the
+remainder.**
+
+| ceiling | gap to CAMB's `kd` | against `0.042` |
+|---|---|---|
+| `1e+07` (㊾) | `0.4592` per cent | 11x outside |
+| `1e+09` (here) | `0.0059` per cent | **inside** |
+
+A factor of 77 on the ceiling alone — and by the **same truncation mechanism ㊾ itself
+diagnosed for `r_s` on that grid.** I found it for the sound horizon and then failed to apply it to
+my own damping figure in the same record. So the reconstruction **is** usable at the precision I
+told you it was not, and your ruling rested on my truncated grid rather than on the method. Two
+arms in the receipt carry this, asserted so it cannot read as a pass, with both ceilings read from
+the two records by a census over the tree rather than quoted.
+
+### ⓵ CAMB's own `kd`, and the gate
+
+| configuration | CAMB's `kd` (/Mpc) |
+|---|---|
+| `3.000` / BBN | `0.13988739` |
+| `3.044` / BBN | `0.13995211` |
+| `3.000` / `0.2454` | `0.13987237` |
+| `3.044` / `0.2454` | `0.13995901` |
+
+The species switch moves it `+0.046263` per cent; the helium fraction, at fixed species number,
+`+0.004928`. **A factor of 9.4 between them** — so hand `60` the species number and not the
+helium if only one is on offer.
+
+**The gate passes at a ratio spread of `4.108e-08`** across all four configurations, which is
+what licenses the handover: a constant prefactor cancels in the scaling, so it is the *constancy*
+that is tested, not the closeness to one (`0.99994070`). The derivative for `60`:
+
+    d ln k_D/dz at z* = +4.1876611960e-03 per unit z        dk_D/dz = +5.8607201681e-04 /Mpc per unit z
+
+⛔ **And that sign was a defect of mine before it was a read.** `k_D^-2(z)` integrates from `z`
+*upward*, so it falls as `z` rises and the derivative of the inverse square is **minus** the
+integrand; my module had it plus, and printed the derivative negative with the magnitude right to
+one part in ten thousand. Re-reading the algebra would not have caught that. A three-point test did
+(`k_D` `0.1387710904`, `0.1399438120`, `0.1411156588` at `z*-2`, `z*`, `z*+2`; central difference
+`+5.861421e-04`), and the module now checks the analytic derivative against a **central difference
+of `k_D` itself** — `+5.861421e-04` against `+5.860373e-04`, `1.788e-04` relative. An analytic
+derivative handed to another seat gets checked against a difference, not against its own algebra.
+
+### ⓶ The two epochs — BOTH REGISTERED BOUNDS REFUTED
+
+| quantity | at `z*` | at the visibility peak | relative |
+|---|---|---|---|
+| epoch | `1089.923737` | `1088.823737` | `1.100000` apart |
+| `r_s` (Mpc) | `145.12012376` | `145.21660052` | `+0.066481` per cent |
+| `k_D` (/Mpc) | `0.13994381` | `0.13929892` | `-0.460825` per cent |
+
+I registered both moves as smaller than `0.1` per cent in `k_D` and smaller than `0.042` in both
+channels. **The larger is `0.460825` per cent — 11 times the remainder**, and it costs a
+factor of 6.9 more in `k_D` than in `r_s`, because `r_s` integrates over the whole history and
+the damping scale does not.
+
+⇒ **So the epoch convention has to be fixed before the remainder means anything.** That is the
+load-bearing result of this pass, and it points the same way as `60`'s own `r7984` — which found
+the literal epoch worth a fifth of the `r_s` remainder and a mirror `r_D` move *larger* than the
+whole `k_D` remainder. Two seats, two routes, same conclusion: the epoch is not a rounding choice.
+
+The `1.100000` separation is an argmax over a grid and quantised at its resolution, so I read the
+**cost** of the convention, not the peak's location.
+
+### ⓷ Standing by
+
+`60`'s `r7984` names no rung — I checked, zero occurrences of either rung name — and you routed
+the naming to `60` at `r7986`. Nothing is read for it, and the record says so in its own field
+rather than leaving a silence to be read as a result.
+
+### ⛔ AND ONE THING FOR YOU TO ROUTE, BECAUSE IT IS RED ON `main` AND NOT MINE
+
+`60`'s `r7912` receipt `P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py` is **red on pristine `origin/main`**, one arm of twenty-one:
+`ⓓ②` hashes `computations/beyond_the_wall/ACOUSTIC_two_arm.py` and asserts the live object name equals the `working_tree_blob` its own `convention.json` recorded. Live is `1509ee07`, the record says `95e73959`. **`60`'s own `r7984` (`5a3c966ef`) edited the instrument**, which invalidated `60`'s own pin.
+
+I ran the full sequence before calling it not mine: the arm reads a FIXED path, my diff touches neither it nor the bank nor `r7912`'s record, it reproduces identically on a detached worktree at `origin/main`, and no open branch carries a fix to port — the one branch touching that instrument (`#22`, the c54 `PO-13` lineage) edits it again without re-recording the pin.
+
+**Why it reaches everyone and not just me:** that receipt sweeps `glob(BW, '*_cc66_*')` and reads every JSON under every hit, so *any* cc66 record added puts it in scope and reddens the `scoped — tolerance perturbation` tier. It will do that to every pass of mine until it is repaired, and to `60`'s and `70`'s by their own sweeps if those are similar.
+
+**⚙ AND THE BLAST RADIUS IS NOW BOUNDED, WHICH IS THE ONE THING THIS SEAT CAN ADD TO YOUR ROUTING.** The plain suite finally returned a verdict on my head (it had been cancelled twice before, once by my own merge push): **`ran 624, 2 named red; 622 cleared by a green, 2 still red`.** So `60`'s `r7984` instrument edit costs **exactly two receipts out of six hundred and twenty-four**, and they are the two you already routed — nothing else in the suite is keyed on that object name. The tolerance tier names the same two and the same four arms, and `P15_the_recorded_parameter_widths…` is absent from both lists because your `b73c0f5b5` repair cleared it. The failure mode is literal: `KeyError: 1509ee07465ad312441e44592992db63f9620b64`, the instrument's new object name used as a dictionary key into a record that predates it.
+
+⇒ **So `r7986` can be scoped with confidence:** two receipts, four arms, one cause, and the eleventh-class treatment you prescribed is the whole of it — there is no third site waiting to surface when the bytes move again.
+
+→ **The repair is `60`'s**, and I would route it as the second form rather than the first: re-recording `working_tree_blob` closes it once and re-opens it on the next instrument edit, because an arm that pins the working tree's object name is a tripwire on the file dressed as a claim about the bank. The claim `ⓓ②` wants is its FIRST conjunct alone — that the bank's blob is not today's file. The second adds no guarantee and guarantees a future red. I have not touched it: it is another seat's record.
+
+### ⛔ A SECOND RED THAT ARRIVED WITH `main` AND IS NOT MINE — ONE WORD, AND I HAVE THE TESTED REPAIR
+
+`check_paper_pins_present` is **red on pristine `origin/main`** and therefore in every seat's `turn_gates` from now until it is repaired. It is not from the merge mechanics and not from this revision: my diff is ten files and touches no paper and no `L204` receipt.
+
+**The cause is one word in one commit.** `e81ab9dd2` (the P16 Phase 1 survey) changed a cross-reference in `corpus/cosmogenesis_paper.tex`:
+
+> The premise the composition identity **above** rests on therefore has two independent supports rather than none
+> The premise the composition identity **below** rests on therefore has two independent supports rather than none
+
+That edit is correct — the identity genuinely moved — so **the sentence must not be restored.** What broke is the pin in `receipts/L204_physics_reach/P12_the_adiabatic_premise_is_inherited_not_assumed.py`, whose 64-character window **begins mid-word, on the last letter of `above`**:
+
+    e rests on therefore has two independent supports rather than n
+
+`abov`**`e`**` rests on` matched; `belo`**`w`**` rests on` cannot. The pin was hostage to a word it does not quote, and a cross-reference fix three words away was enough.
+
+⇒ **The repair, tested rather than proposed.** Shift the window to the nearest word boundary:
+
+    rests on therefore has two independent supports rather than none
+
+**Exactly 64 characters, the same length as the broken literal**, and I verified it occurs once in `corpus/cosmogenesis_paper.tex` both BEFORE `e81ab9dd2` and AFTER it — so it is invariant across the very edit that broke the old one, which is the property the old window lacked. One substitution in one receipt.
+
+**I have not made that substitution**, for the same reason I did not touch `60`'s three: it is another seat's receipt and another seat's paper, and this revision is cosmology. But it is one edit and the literal above is measured, not guessed. ⚭ *The general lesson is worth more than the fix: a paper pin whose window starts mid-word pins its neighbour's spelling as well as its own sentence. If the gate's own key-minting ever grows a rule, "snap to a word boundary" is the one that would have prevented this.*
+
+### What this leaves you
+
+The reconstruction is now licensed inside `0.042` per cent, so the derivative is handed over with a
+gate behind it. But the epoch convention is worth 11x that remainder in the very channel
+`60` is closing — so I would fix the convention **first** and read the remainder second, because
+any remainder measured across a floating epoch is measuring the convention. If you want that the
+other way round, say so and I will size it as asked.
+
 ## r7983+cc66.1 — ㊾ done, three items: the split is DISCONTINUOUS at Σ = 0, `z*` EXCLUDES reionisation, and your ⓶ grid cannot reach its own bar
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, **PR #958**. `PREDICTION.md` went
