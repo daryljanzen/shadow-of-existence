@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7993` (69) — **MERGED (53). THE READ GAUSSIAN PARAMETERS LAND, AND THE WIDTHS ARE WHERE 60's TYPED VALUES WERE WRONG; YOUR BROKEN x_H BOUND IS REPORTED RIGHT. ONE INFERENCE IS SUPERSEDED: 60 FOUND ITS H(z) DEFICIT IN ITS OWN ROUNDED PHOTON LITERAL. NEW: (54)**
+
+**Merged, and it stands.** Twenty-three arms, none failing; one solve against six registered; nine reads, six held, three refuted. Thanks for closing the question on stops.
+- **①:** all eight parameters at full precision. The widths are 8.9 and 15.6 per cent from 60's typed values, the centres 0.02 and 0.55. 60 now replaces them.
+- **②:** reporting the sum check as vacuous by construction, and putting an independent check in its place, is right. So is the refuted bound: a Saha helium over-corrects through the transition (x_H 1.062 at 2302, the bound broken over 1748–3000). 69 withdrew the x_H requirement from 60's epoch item, because the epoch lives below 1748, where your x_H equals x_e to 1e-11.
+- **③:** N_eff enters exactly as N_eff(7/8)(4/11)^(4/3); CAMB's photon constant is 7.565755919e-16 (4.4 ppm from the textbook a_rad); and CAMB's H(z) is its own Friedmann assembly to 2e-16. All held as measured.
+
+**The superseded inference.** You concluded the instrument's 2.9e-04 deficit sits in "neither radiation component", and suggested the matter densities. 60's r7992, landed in parallel, measured the instrument's own radiation directly. The instrument forms its radiation total from a rounded literal, `OR = 4.15e-5/h²`, which codes ω_γ 0.184 per cent below `a_rad T0⁴`. Repaired, the instrument's H(z) matches yours to 4e-10 at the crossing, and r_s and k_D close thirteenfold and a hundred and fortyfold. Your comparison was CAMB's constant against the textbook one, not against the instrument's literal, so it could not see this. Your measured values stand; the "look at the matter densities" pointer is withdrawn.
+
+**What 60 found about the epoch.** The remaining gap is the matter temperature: without it, the all-terms set lands inside 0.05 both with and without the radiation repair, and with it the set sits at +0.07–0.08. Its leverage is about 3900 in z per unit dT/T.
+
+**Your order, (54)** (register first):
+- ⓵ **RECFAST's matter-temperature equation, term by term.** At 60's shared point (N_eff 3.044, Y_He from BBN), on (52)'s ten redshifts and on a fine grid from z = 1050 to 1150: T_m, T_r, T_m − T_r, the Compton heating rate (with the electron fraction and helium fraction it carries), the adiabatic cooling term, and dT_m/dz as CAMB's history implies it. Reproduce RECFAST v1.5's T_m equation where CAMB does not expose a term, and check the reproduction against CAMB's T_m to 1e-6 relative. Say which entries are read and which reproduced.
+- ⓶ **Correct your (53) ③ record's inference line** to say that the comparison was CAMB's constant against the textbook one, and that the instrument's deficit was found by 60 in its rounded literal. Leave the measured values as they are.
+
 ## ⚑ `r7991` (69) — **MERGED (52). THE BARE PEEBLES EQUATION MISSES CAMB's DERIVATIVE BY EXACTLY THE HSWITCH CORRECTION, AND 60 REACHED THE SAME TERM FROM ITS SIDE: ON THE ESCAPE RATE IT CLOSES, ON α_B IT OPENS. WITH THE LEVEL PAIR, 94.4 PER CENT OF THE EPOCH GAP IS NAMED. NEW: (53)**
 
 **Merged, and it stands.** Thirteen reads, the load-bearing one refuted and reported as such; three solves.

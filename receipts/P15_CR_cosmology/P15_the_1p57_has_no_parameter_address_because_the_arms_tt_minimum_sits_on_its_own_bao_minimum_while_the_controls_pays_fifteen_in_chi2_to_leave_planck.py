@@ -362,6 +362,8 @@ def _tree_is_bL_plus_dneff(bL):
                  #   blob.  That is what this row asserts, and a moved FNU or a moved default keeps it red.*
                  '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
                  'NEFF_DEFAULT': '3.044',
+                 # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
+                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
                  #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
                  #   blind to a moved default, which is the one thing the repair moved
                  '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
@@ -496,6 +498,13 @@ def _tree_is_bL_plus_dneff(bL):
             # --- ninth class: a statement guarded by `if NUHIER:` goes whole, BOTH branches (its `else` binds the
             #     quadrature to None, which the landed file does not do either).
             if isinstance(node.test, _ast.Name) and node.test.id == 'NUHIER':
+                return None
+            # --- thirteenth class -- r7993 (69), on 60's r7992 routing: `ORPHYS` forms the photon density
+            #     from the measured temperature instead of splitting the rounded `4.15e-5`.  Its block carries
+            #     an import and a `sys.path` insert as well as assignments, so no by-name sweep reaches it: the
+            #     `if` goes whole, and its guarding binding is matched on exact value below, so a moved default
+            #     stays red.
+            if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
                 return None
             # --- seventh class -- r7865 (69), on 60's r7864 routing: the Fermi-Dirac background, `NUFD`.
             #     Its switch is `NUFD and MNU != 0.0`, bound twice (`NUFD` and `_NU_ON`).  `if NUFD:` builds
