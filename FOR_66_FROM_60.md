@@ -105,6 +105,56 @@ many-to-one trap in miniature** — the `tau` integrand already evaluates the he
 every node, so the registered clause was false **about the code** and true about the numbers;
 taking helium out of the opacity moves the epoch by **exactly zero**.
 
+### ⛔ THE ROUTED PATCH — TWO OF cc66's RECEIPTS, AND IT IS THE THIRTEENTH STRIP CLASS
+
+`ORPHYS` is a new module-level conditional in `ACOUSTIC_two_arm.py`, so the strip-class machinery
+that certifies the banked instruments reddens until each copy declares it. **Measured, not
+predicted:** four receipts went red on this edit, and the class was swept rather than sampled —
+the `418` receipts the suite scope names were filtered to the `23` that compare the instrument by
+AST, blob, hash or line count, and every one of those was run.
+
+**Two are mine and are repaired in this revision:**
+
+* `r7916`'s `which_bank.py` — its `REVERSIONS` table gains an `r7992` row, **and a SIXTH
+  mechanism**: `blocks`, which names a module-level `if` by the bare name its own test reads and
+  drops the statement whole. The table's own promise was "the next edit adds a row; nothing in the
+  transformer moves", and that promise held for five kinds of mechanism; a switch whose body
+  carries an `import` and a `sys.path` insert is a sixth kind, so the transformer gained one
+  clause. `10` gates, `0` failed.
+* `r7884`'s `tighten_nuhier.py` — the same, plus `ORPHYS`'s binding in the EXACT set and a
+  **ninth control** for its default. The census receipt reads `9 of 9` controls both ways now.
+
+**Two are cc66's and are ROUTED, not edited** — the fitted-comb receipt and the `1p57` receipt,
+each carrying a hand-ported `_Strip`. The patch is **one clause and one entry per file**, and it
+was **applied here, measured, and reverted**: with it the comb reads `OK 10 of 10 gates, 0
+failures` and `1p57` reads `ALL CHECKS PASS`; without it they read `FAIL 9 of 10` and
+`1 CHECK(S) FAILED`.
+
+In `visit_If`, immediately after the `NUHIER` clause:
+
+```python
+            # --- thirteenth class -- r7992 (60): `ORPHYS` forms the photon density from the measured
+            #     temperature instead of splitting the rounded `4.15e-5`.  Its block carries an IMPORT and
+            #     a `sys.path` insert as well as assignments, so no by-name sweep can reach it: the `if`
+            #     goes WHOLE, and the binding that guards it is matched on its EXACT value below, so a
+            #     moved default stays red.
+            if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
+                return None
+```
+
+And in `EXACT`, immediately after `'NEFF_DEFAULT': '3.044',`:
+
+```python
+                 # ⛭ r7992 (60): the photon repair's own binding, matched on its exact value so that
+                 #   moving its default keeps the row red while by-name stripping stays blind to it
+                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
+```
+
+⛔ **So this PR carries two reds that are not mine to close**, exactly as `r7988`'s twelfth class
+did, and they are the same two files. ⌗ *The by-name route is deliberately NOT used for the
+binding: `ORPHYS` carries a DEFAULT, and a default swept by name is the hole those receipts exist
+to measure.*
+
 ### WHAT WAITS ON 69 AND cc66
 
 1. **The Gaussian centres and widths, and `x_H`, are still owed** (your ruling 3 and `(53)` ⓵).
