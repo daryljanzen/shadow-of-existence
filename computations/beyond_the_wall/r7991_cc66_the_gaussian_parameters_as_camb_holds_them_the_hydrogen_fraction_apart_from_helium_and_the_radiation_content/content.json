@@ -1,0 +1,246 @@
+{
+ "N_eff": 3.044,
+ "TCMB": 2.7255,
+ "Y_He": 0.2455852541506838,
+ "against_sixtys_typed": {
+  "wGauss1": {
+   "absolute": -0.016103358999999984,
+   "read": 0.163896641,
+   "relative": 0.08946310555555548,
+   "typed": 0.18
+  },
+  "wGauss2": {
+   "absolute": -0.05141658730000004,
+   "read": 0.2785834127,
+   "relative": 0.1558078403030304,
+   "typed": 0.33
+  },
+  "zGauss1": {
+   "absolute": 0.0013061281999995344,
+   "read": 7.2813061282,
+   "relative": 0.00017941321428560641,
+   "typed": 7.28
+  },
+  "zGauss2": {
+   "absolute": 0.03670386789999913,
+   "read": 6.7667038679,
+   "relative": 0.005453769375928452,
+   "typed": 6.73
+  }
+ },
+ "arms_failed": [],
+ "arms_run": 14,
+ "camb_solves": 1,
+ "cited": {
+  "sixty_r7990": {
+   "H_short_at_1500": 0.00029,
+   "H_short_at_crossing": 0.00023,
+   "closure_percent": 94.42,
+   "helium_parting_z": 2732.0,
+   "masking_z": 2135.0,
+   "remainder": 0.061,
+   "typed": {
+    "wGauss1": 0.18,
+    "wGauss2": 0.33,
+    "zGauss1": 7.28,
+    "zGauss2": 6.73
+   }
+  }
+ },
+ "constants": {
+  "A_RAD": 7.565723e-16,
+  "CB1": 157803.09519723858,
+  "CB1_He1": 285324.61274732393,
+  "CR": 179986781154530.66,
+  "M_H": 1.673575e-27
+ },
+ "f_He": 0.08138270609828988,
+ "independent_check": {
+  "camb_x_e": 1.0818792547365472,
+  "relative": 0.0005405922693914045,
+  "saha_x_H": 1.0,
+  "saha_x_He": 0.9989149178308038,
+  "sum": 1.0812943991750217,
+  "z": 3000.0
+ },
+ "item": "(53) the Gaussians read not typed, x_H apart from helium, the radiation content",
+ "knobs_read": {
+  "AGauss1": -0.1395272483,
+  "AGauss2": 0.0729891952,
+  "RECFAST_fudge": 1.125,
+  "RECFAST_fudge_He": 0.8472367977,
+  "wGauss1": 0.163896641,
+  "wGauss2": 0.2785834127,
+  "zGauss1": 7.2813061282,
+  "zGauss2": 6.7667038679
+ },
+ "masking": {
+  "highest_z_where_mask_below_1e6": 1946.648882960987,
+  "mask_at_3000": 0.08129439917502168,
+  "max_mask": 0.08129439917502168,
+  "xH_equals_xe_below": 1.1529888155337176e-11,
+  "x_H_max": 1.0619551308995938
+ },
+ "n_H_today": 0.18802931320348235,
+ "neutrino_over_photon_expected": 0.6913146749577674,
+ "neutrino_over_photon_worst_relative": 0.0,
+ "photon_constant": {
+  "a_rad_assumed": 7.565723e-16,
+  "a_rad_implied": 7.565755918933488e-16,
+  "note": "CAMB`s photon density is NOT a_rad*T^4 with a_rad = 7.565723e-16; it departs by a constant 4.4 parts per million at every redshift, so the departure is a CONSTANT and names the value CAMB uses rather than a z-dependent error",
+  "relative_departure": 4.3510624812004295e-06,
+  "same_at_all_three": true
+ },
+ "point": {
+  "H0": 68.0372665001669,
+  "Om": 0.30267205000051683,
+  "Sigma": 0.0,
+  "ns": 0.9572983225385446,
+  "ombh2": 0.022206733902436996,
+  "tau": 0.05595512317446466
+ },
+ "radiation": [
+  {
+   "H_assembly_relative": 2.220446049250313e-16,
+   "H_camb_inv_Mpc": 0.36631950207385106,
+   "H_from_total_density_inv_Mpc": 0.36631950207385117,
+   "H_km_s_Mpc": 109819.82394005591,
+   "neutrino": 5.70657340973975e-12,
+   "neutrino_over_photon": 0.6913146749577674,
+   "photon": 8.254668411441384e-12,
+   "photon_constant_relative": 4.3510624812004295e-06,
+   "radiation_share_of_total": 0.0566065835436916,
+   "rho_photon_si_from_camb": 7.5819321834333525e-22,
+   "rho_photon_si_stefan_boltzmann": 7.581899194116233e-22,
+   "tot": 2.466363618359903e-10,
+   "total_radiation": 1.3961241821181135e-11,
+   "z": 200.0
+  },
+  {
+   "H_assembly_relative": 0.0,
+   "H_camb_inv_Mpc": 5.1804829002337796,
+   "H_from_total_density_inv_Mpc": 5.1804829002337796,
+   "H_km_s_Mpc": 1553069.7022880535,
+   "neutrino": 5.70657340973975e-12,
+   "neutrino_over_photon": 0.6913146749577674,
+   "photon": 8.254668411441384e-12,
+   "photon_constant_relative": 4.35106248075634e-06,
+   "radiation_share_of_total": 0.24567519425526374,
+   "rho_photon_si_from_camb": 6.581042087455177e-19,
+   "rho_photon_si_stefan_boltzmann": 6.581013453054456e-19,
+   "tot": 5.682804836484629e-11,
+   "total_radiation": 1.3961241821181135e-11,
+   "z": 1090.0
+  },
+  {
+   "H_assembly_relative": 0.0,
+   "H_camb_inv_Mpc": 8.73735818765365,
+   "H_from_total_density_inv_Mpc": 8.73735818765365,
+   "H_km_s_Mpc": 2619394.087503113,
+   "neutrino": 5.70657340973975e-12,
+   "neutrino_over_photon": 0.6913146749577674,
+   "photon": 8.254668411441384e-12,
+   "photon_constant_relative": 4.35106248075634e-06,
+   "radiation_share_of_total": 0.30943204237952143,
+   "rho_photon_si_from_camb": 2.3578622799474633e-18,
+   "rho_photon_si_stefan_boltzmann": 2.3578520207860006e-18,
+   "tot": 4.511892728955825e-11,
+   "total_radiation": 1.3961241821181135e-11,
+   "z": 1500.0
+  }
+ ],
+ "revision": "r7991",
+ "seconds": 0.5515232086181641,
+ "table": [
+  {
+   "helium_share": 0.08129439917502168,
+   "x_H": 1.0005848555615255,
+   "x_He": 0.9989149178308038,
+   "x_e": 1.0818792547365472,
+   "z": 3000.0
+  },
+  {
+   "helium_share": 0.07910277125007695,
+   "x_H": 1.0010858722521307,
+   "x_He": 0.9719850204359223,
+   "x_e": 1.0801886435022077,
+   "z": 2732.0
+  },
+  {
+   "helium_share": 0.043930404269973446,
+   "x_H": 1.029668059084408,
+   "x_He": 0.5398002398312554,
+   "x_e": 1.0735984633543816,
+   "z": 2500.0
+  },
+  {
+   "helium_share": 9.86985479487144e-05,
+   "x_H": 1.0530504499098818,
+   "x_He": 0.0012127705341907816,
+   "x_e": 1.0531491484578306,
+   "z": 2135.0
+  },
+  {
+   "helium_share": 1.4022194827489916e-08,
+   "x_H": 1.0032223197342813,
+   "x_He": 1.722994417334148e-07,
+   "x_e": 1.003222333756476,
+   "z": 1800.0
+  },
+  {
+   "helium_share": 1.1747077384901187e-11,
+   "x_H": 0.994483531682223,
+   "x_He": 1.443436566328191e-10,
+   "x_e": 0.9944835316939701,
+   "z": 1600.0
+  },
+  {
+   "helium_share": 1.6608936448392342e-13,
+   "x_H": 0.9551773073003984,
+   "x_He": 2.0408434721171496e-12,
+   "x_e": 0.9551773073005645,
+   "z": 1500.0
+  },
+  {
+   "helium_share": 0.0,
+   "x_H": 0.13198362588497703,
+   "x_He": 0.0,
+   "x_e": 0.13198362588497703,
+   "z": 1090.0
+  },
+  {
+   "helium_share": 0.0,
+   "x_H": 0.0035662684149819234,
+   "x_He": 0.0,
+   "x_e": 0.0035662684149819234,
+   "z": 800.0
+  },
+  {
+   "helium_share": 0.0,
+   "x_H": 0.00033774161720596246,
+   "x_He": 0.0,
+   "x_e": 0.00033774161720596246,
+   "z": 200.0
+  },
+  {
+   "helium_share": 0.0,
+   "x_H": 0.000259920962017144,
+   "x_He": 0.0,
+   "x_e": 0.000259920962017144,
+   "z": 80.0
+  }
+ ],
+ "vacuity_note": "the order asks that the sum be checked against CAMB`s x_e, but x_H is DEFINED here by subtracting the reproduced helium from that same x_e, so that sum is exact by construction and checks nothing. The check recorded as `independent_check` runs the other way: an INDEPENDENT Saha x_H plus f_He times the Saha x_He against CAMB`s own x_e, at a redshift where both are still in equilibrium",
+ "x_H_bound_violation": {
+  "count": 2504,
+  "diagnosis": "the Saha helium equilibrium reproduced here is faithful where helium is FULLY ionised or FULLY neutral, but departs from CAMB`s own evolved helium THROUGH the transition, and the subtraction then over-corrects -- so x_H from this route is NOT reliable across helium`s parting, which is exactly the redshift range 60 wanted it for. 60 needs an EVOLVED helium reproduction, not a Saha one, or CAMB`s own x_H, which it does not expose",
+  "excess": 0.06195513089959381,
+  "max_x_H": 1.0619551308995938,
+  "trustworthy_below": 1748.0826942314104,
+  "z_at_max": 2302.267422474158,
+  "z_range": [
+   1748.0826942314104,
+   3000.0
+  ]
+ }
+}

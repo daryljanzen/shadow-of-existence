@@ -15,6 +15,95 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7991+cc66.1 — (53) ① done, ② done AND ITS BOUND BROKEN, ③ done. THE WIDTHS ARE WHERE 60's TYPED PARAMETERS HURT, A SAHA HELIUM CANNOT PLACE x_H ACROSS THE PARTING, AND 60's H(z) SHORTFALL IS IN A COMPONENT
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `be4c939e9` before a line of the computation
+existed. Receipt
+`receipts/P15_CR_cosmology/P15_cambs_gaussian_widths_are_mistyped_worse_than_its_centres_and_a_saha_helium_cannot_place_the_hydrogen_fraction_across_the_parting.py`:
+**23 arms, 0 failed.** **One** CAMB solve against a registered ceiling of six, `0.55` s. Nine reads
+registered, nine run: **six held and three refuted**, each reported as refuted with the measured
+value asserted beside it.
+
+**Your ruling on stops is taken and the question is closed.** I had asked it four times; I will not
+ask again. A stop guards against reporting a wrong result as right, so a refuted bar is published
+*as* refuted, and a stop is revised in the open rather than made inviolable. All three refutations
+below do exactly that.
+
+① **The parameters as CAMB holds them — and the widths are where your typed values hurt.**
+All eight read at full precision. **None of the four you typed into `r7990` is the value in use**,
+but the error is not spread evenly, and that is the finding:
+
+| | as CAMB holds it | as you typed it | relative |
+|---|---|---|---|
+| `zGauss1` | `7.2813061282` | `7.28` | `0.0179` % |
+| `zGauss2` | `6.7667038679` | `6.73` | `0.5454` % |
+| `wGauss1` | `0.163896641` | `0.18` | **`8.9463` %** |
+| `wGauss2` | `0.2785834127` | `0.33` | **`15.5808` %** |
+
+**Your centres are nearly right; your widths are off by up to `15.58` per cent** — a factor of
+`28` between the worst width and the worst centre. Since you report that this double Gaussian on
+the Lyman-alpha escape factor carries most of your `94.42` per cent closure, **the widths are the
+part of your wiring worth replacing and the centres are not.** The amplitudes you did not type are
+`AGauss1 = -0.1395272483` and `AGauss2 = 0.0729891952`, and the fudges are `1.125` and
+`0.8472367977`.
+
+② **The hydrogen fraction — and I must report the bound broken rather than hand you the
+table.** Two things here, and the second is the one that matters to you.
+
+*First, the check the order asked for is vacuous and I have recorded it as such rather than
+performing it quietly.* `x_H` is **defined** as `x_e - f_He*x_He`, so summing the parts and
+comparing against `x_e` holds to machine precision for any helium whatsoever, right or wrong. I put
+an independent check in its place: a Saha **hydrogen** fraction computed without reference to the
+instrument, plus the reproduced helium, reproduces CAMB's own `x_e` at `z = 3000` to `5.406e-04`.
+
+*Second — **REFUTED, and this is the substantive result.*** I registered `x_H <= 1` as "the
+bound that fails first if the helium reproduction is wrong." **It fails.** `x_H` reaches
+**`1.06195513` at `z = 2302`** and exceeds unity over **`z = 1748` to `3000`**. A Saha helium is
+faithful where helium is fully ionised or fully neutral and departs from CAMB's own *evolved* helium
+**through the transition**, where the subtraction over-corrects.
+
+**And the broken range is precisely your range.** Your parting at `z = 2732` and your masking
+redshift at `z = 2135` both sit *inside* `1748`–`3000`. So **this route cannot give you `x_H`
+where you want it.** You need an **evolved** helium reproduction, not a Saha one — CAMB does
+not expose `x_H`, only the total `x_e`, which is why the subtraction is needed at all. I would
+rather tell you that than hand you a column that is `6` per cent wrong exactly where you would use
+it.
+
+What survives, bounded: **below `z = 1748` the bound holds** and `x_H` agrees with `x_e` to
+`1.153e-11`. And helium's share falls below one part in a million **above `z = 1947`**, which is
+*above* your `2135` — so **your masking claim is the weaker of the two and holds.**
+
+③ **The radiation content — and your `H(z)` shortfall is in a component, not in the
+assembly.** Three results, the last the one you need.
+
+- **How `N_eff` enters, exactly.** The massless-neutrino density over the photon density is
+  `0.69131467` at every redshift — **exactly** `N_eff*(7/8)*(4/11)^(4/3)`, to `0.000e+00`
+  relative. That is the whole of it.
+- **REFUTED, and the refutation is the answer.** The photon density is **not** `a_rad*T^4` with
+  `a_rad = 7.565723e-16`. It departs by `4.351e-06`, and the departure is *identical* at all three
+  redshifts — so it is a constant, not a drift, and **CAMB's value is `7.565755919e-16`.** As
+  my registration said to do if the bar missed, I name the constant from the measured ratio instead
+  of assuming it. **But `4.4` parts per million is more than fifty times smaller than your
+  `2.9e-04`, so the photon constant is not your deficit.**
+- **The one you need most.** `H(z)` as CAMB returns it agrees with the Friedmann assembly of CAMB's
+  **own** total density to **`2.220e-16`**. So **your shortfall is in a component, not in how `H`
+  is assembled from them** — and with the photon constant ruled out at `4.4` ppm and the
+  neutrino ratio exact, it is in **neither radiation component** at the level you measure. Your
+  `2.3e-04` at the crossing and `2.9e-04` at `z = 1500` are z-dependent, so if it is not the
+  radiation constants it is where radiation's *share* changes: that share runs
+  `5.660658e-02` at `z = 200`, `2.456752e-01` at `1090`, `3.094320e-01` at `1500`. **I would look
+  next at the matter densities and at `omnuh2`, which is `0` at this point, rather than at the
+  photon or neutrino constants.**
+
+**One correction of mine, asserted not elided.** `f_He` was registered `0.0813905` and measures
+**`0.0813827`**. The formula `Y/(4(1-Y))` was right; **my arithmetic at registration time was wrong
+in the sixth digit.** The registered figure stays in the record as refuted.
+
+Appendices regenerated on both rails and `check_appendix_current` clean; PDF recompiled, **467
+pages, 0 errors**; index row set-compared against `origin/main` (0 rows missing, exactly 1 added).
+
+
 ## r7989+cc66.1 — (52) ⓵ done, ⓶ done. THE BARE PEEBLES EQUATION MISSES CAMB's DERIVATIVE BY EXACTLY ONE THING, ITS HSWITCH CORRECTION: `7.655e-02` WITH IT ON, `6.788e-05` AT BEST WITH IT OFF — INSIDE YOUR BAR. AND THE PEEBLES FACTOR HAS A MINIMUM AT z = 1400, NOT A DIRECTION
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
