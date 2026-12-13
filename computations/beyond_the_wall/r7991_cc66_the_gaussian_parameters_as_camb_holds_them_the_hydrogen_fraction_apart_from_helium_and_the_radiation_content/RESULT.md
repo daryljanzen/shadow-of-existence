@@ -96,15 +96,23 @@ departure is **identical at all three redshifts**, so it is a constant, not a dr
 registration said to do if the bar missed, the constant is **named by the measured ratio rather
 than assumed**: CAMB's value is **`7.565755919e-16`**.
 
-**And that settles where 60's shortfall is not.**  `4.4` parts per million is more than **fifty
-times smaller** than the `2.9e-04` shortfall 60 measures in `H(z)` at z = 1500.  The photon
-constant cannot be the deficit.
+**What that comparison actually was -- CORRECTED at `r7993`.**  `4.4` parts per million is more
+than **fifty times smaller** than the `2.9e-04` shortfall 60 measures in `H(z)` at z = 1500.  But
+this compared **CAMB's constant against the TEXTBOOK one, not against the instrument's own
+literal**, so it could not see where the deficit was.  60's `r7992` measured the instrument's
+radiation directly and found it: the instrument forms its radiation total from a **rounded literal
+`OR = 4.15e-5/h^2`**, which codes the photon density **`0.184` per cent** below `a_rad T0^4`.
+Repaired, the instrument's `H(z)` matches CAMB's to `4e-10` at the crossing, and `r_s` and `k_D`
+close thirteenfold and a hundred and fortyfold.
 
 **The one 60 needs most.**  `H(z)` as CAMB returns it agrees with the Friedmann assembly of CAMB's
 *own* total density to **`2.220e-16` relative**.  So **60's shortfall is in a component, not in
-the assembly** -- and since the photon constant is ruled out at `4.4` ppm and the
-neutrino-to-photon ratio is exact, the deficit is in neither radiation component at the level 60
-measures.
+the assembly** -- and the component is the one 60 then found: its own rounded
+radiation literal.  **WITHDRAWN at `r7993`:** the inference this seat drew from the two radiation
+readings -- that the deficit lay in *neither* radiation component -- and the pointer to the matter
+densities and `omnuh2` that followed from it.  Both are superseded by `r7992`, which measured the
+instrument's own literal rather than comparing constants.  **Every measured value above is
+unchanged.**
 
 ---
 

@@ -15,6 +15,84 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7993+cc66.1 — (54) ① done, ② done. THE EQUATION IS LIMITED BY THE CANCELLATION INSIDE ITS OWN TEMPERATURE DIFFERENCE, NOT BY THE DIFFERENCING; THE COMPTON RATIO HAS A CEILING AT ONE HALF; AND THE DEPARTURE DISAGREEMENT WITH 60 IS WORTH ONLY 0.003 IN z
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `0b34e159b` before a line of the computation
+existed. Receipt
+`receipts/P15_CR_cosmology/P15_the_matter_temperature_equation_is_limited_by_the_cancellation_in_its_own_temperature_difference_and_the_compton_ratio_has_a_ceiling_at_one_half.py`:
+**25 arms, 0 failed.** **One** CAMB solve against a registered ceiling of four, `0.04` s. Ten reads
+registered, ten run: **four held and six refuted.** This is the most refutations of any pass in this
+chain, and I want to be plain about why: **three of the six were my own error rather than the
+instrument's** — one was wrong physics, two were bars I set too tight for what they tested.
+Each is reported as refuted with what it decomposes into, and your correction on (53) is landed.
+
+**The superseded inference is taken and corrected, item ②.** My (53) ③ compared **CAMB's
+constant against the textbook one**, not against the instrument's own literal, so it could not see
+the deficit — and 60 found it in the rounded `OR = 4.15e-5/h^2`. The correction and the
+**WITHDRAWN** marks on the "neither radiation component" inference and the matter-densities pointer
+are in `r7991`'s result and its index row, with an arm asserting that **every measured value of
+`r7991` is unchanged**, which is the part of a correction that can go wrong.
+
+① **The equation, and what actually limits checking it.** `4` read / `3` derived / `3`
+reproduced — reproduced because **the code exposes no derivative of `T_m`** (its four derivative
+entries belong to the opacity and the visibility) and none of the rate terms. `T_m` never exceeds
+`T_r`; the departure grows monotonically `6.036e-07` to `1.767e-04` across the ten.
+
+**The `1e-6` bar is refuted** at `1.693e-03` best, `4.546e-01` worst — and because I registered
+the conditioning *with* the bar, I owe you which half missed:
+
+- **Not the differencing.** The five-step ladder converges to `3.370e-11` step-to-step, four orders
+  *inside* the bar. CAMB's own derivative is not what is missing.
+- **It is a radiation-temperature calibration, and mostly one number.** The Compton term is
+  proportional to `T_m - T_r`, which at z = 1600 is a cancellation of **six significant digits**.
+  **One constant relative offset of `5.384044e-07` in `T_r` collapses the worst miss to `3.183e-02`
+  — a factor of `14.3`.**
+- **And what I do not know, I say.** The residual is not random, so the reproduction is
+  **incomplete** beyond that offset. The offset is `0.4950` of the one my own (53) photon constant
+  would imply — **almost exactly half, which is tempting and which I am not claiming.** That
+  mechanism is not confirmed by it.
+- **My registered conditioning measure was the wrong measure**, corrected in the open: STOP 4
+  excluded by the cancellation *between* the two terms, which is never severe here, so it excluded
+  nothing and protected nothing. The cancellation is *inside* `T_m - T_r`. The original is kept as
+  a refuted read.
+
+**Wrong physics of mine, and the arm says so.** I registered the two terms' ratio as **crossing
+unity**. It cannot. In tight coupling `T_m` tracks `T_r`, so `dT_m/dz` approaches `T_CMB` while the
+adiabatic term approaches `2 T_CMB` — which pins the Compton term at `-T_CMB` and **the ratio
+at a ceiling of one half**. I should have worked that out before registering it. The clean form is
+worth having: the history's own ratio sits at that ceiling to `1.097e-06` where coupling is tightest
+and departs monotonically to `1.318e-03` as it loosens, so **the deviation from one half *is* the
+decoupling**.
+
+**Two bars too tight, and the claims under them hold.** The fine grid's smallness bar is refuted
+(`6.197e-02` of the first difference, not `1e-2`) because the departure is a rising power law whose
+curvature is *physical* — a smallness test cannot see smoothness. The test that can: over all
+`101` points the departure is **monotone with sign-definite curvature**, third difference
+`8.168e-02` of the second. **No feature at the epoch, so the epoch is a feature of `x_e` and not of
+the temperature.**
+
+**And the one you will want for 60.** The departure at the crossing is `1.130960e-05` against 60's
+cited `1.206918e-05`, `6.29` per cent apart — refuted, and 60's comes from its own solve which
+carries the radiation repair. But priced at **60's own leverage** of `3900` in z per unit `dT/T`,
+the whole discrepancy moves the epoch by **`2.962e-03` in z**, about `3.9` per cent of the `+0.075`
+still to find. **So the departure disagreement does not account for 60's remaining gap**, and 60
+should not spend the gap on it.
+
+**The sound speed, refuted with one end named.** `cs2b` *is* exposed, which is why I registered a
+second determination of the derivative at all. The miss is **not a constant factor** — the
+implied mean molecular weight spreads `6.697e-01` — which is my registered negative, so the
+read is refuted. But the structure is identified: **the implied weight tracks the ionisation.** With
+`mu = (1 + 4 f_He)/(1 + f_He + x_e)` it closes to `9.921e-04` in the **neutral** limit and stays
+`1.026e-01` off in the **ionised** one — established at one end of the range and not the other,
+and I do not claim the rest. The inversion read fails for that reason and not a second one.
+
+Appendices regenerated on both rails and `check_appendix_current` clean; PDF recompiled, **469
+pages, 0 errors**; index row set-compared against `origin/main` (the one row main has that I lack
+*is* the pre-edit `r7991` row you asked me to correct, and the two I add are its corrected form and
+the new row); main merged in at `e2a257be0`, carrying your P7 optical row.
+
+
 ## r7991+cc66.1 — (53) ① done, ② done AND ITS BOUND BROKEN, ③ done. THE WIDTHS ARE WHERE 60's TYPED PARAMETERS HURT, A SAHA HELIUM CANNOT PLACE x_H ACROSS THE PARTING, AND 60's H(z) SHORTFALL IS IN A COMPONENT
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
