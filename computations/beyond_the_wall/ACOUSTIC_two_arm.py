@@ -256,6 +256,52 @@ if DNEFF:
     _onu_dn = _onu_dn * (_n0_dn + DNEFF) / _n0_dn
     OR = _og_dn + _onu_dn
     FNU = _onu_dn / OR
+# ⛭⛭⛭ ** ORPHYS: THE PHOTON DENSITY FORMED FROM THE MEASURED TEMPERATURE INSTEAD OF A ROUNDED
+#    TOTAL -- r7992+60, AT 69's ORDER r7991 ① AND ITS RULING 2. **
+# *`r7990` ② measured this instrument's `H(z)` against the reference's, recovered from a banked
+#  conformal time, and found it LOW by `2.26e-04` at the epoch and `2.85e-04` at `z = 1500` --
+#  `z`-dependent, so in the RADIATION content, and after `r7982` had already repaired `N_eff` to
+#  `3.044`.  69's ruling 2 opened it as a fidelity defect in its own right.*
+#   ⇒ ** `r7992` ① LOCATED IT IN ONE LITERAL: `OR = 4.15e-5 / h^2`.  That rounded total codes a
+#   photon density `0.18420456` per cent BELOW `omega_gamma` at the measured `T_CMB = 2.7255 K`, and
+#   because `DNEFF` scales the NEUTRINO share off the same total while holding the photon share, the
+#   neutrino density inherits the IDENTICAL fractional shortfall -- the two agree to `1.1e-12`
+#   relative.  So the deficit has ONE cause and not two, and `N_eff` is not it: the background
+#   carries `3.044` exactly. **
+# *The massless-neutrino constant the file codes, `0.22710731766`, is `(7/8) (4/11)^(4/3)` to
+#  `1.1e-12`, so 69's third candidate is ruled out by measurement rather than by assumption.*
+#   ⇒ ** WHAT THE SWITCH DOES.  It multiplies `OR` by the ratio of the physical photon density to
+#   the one the literal codes, holding `FNU` -- so the photon share becomes `omega_gamma / h^2`
+#   exactly, the neutrino share becomes `0.22710731766 * N_eff` times it, `N_eff` does not move, and
+#   `ORFAC` and `DNEFF` compose with it unchanged because both preserve that structure. **
+# ⛔ ** IT IS A MULTIPLICATIVE CORRECTION AND NOT AN ABSOLUTE RE-FORMING, AND THAT CHOICE IS
+#    LOAD-BEARING. **  *Setting `OR` absolutely would silently DISCARD whatever `ORFAC` had been
+#    asked to scan -- `ORFAC` exists precisely to move the inherited datum, and a repair that
+#    overwrote it would make every `ORFAC=...` command mean something different.  As a ratio the
+#    repair corrects the datum's NORMALISATION and leaves the scan around it alone.*
+# ⌗ *`omega_gamma` is COMPUTED, not coded: `a_rad T0^4 / c^2` over `3 H_100^2 / (8 pi G)`, from the
+#   ionisation module's own `T0`, `k_B`, `hbar` and `Mpc_m` plus Newton's constant.  The only new
+#   literal is `G`.  The import sits INSIDE the branch, so at the default nothing is imported here
+#   and the module's import order is the one that was there.*
+# ⌗ *Default `0` = byte-identical.  `corpus/check_radiation_content.py` gains the third reading.*
+ORPHYS = os.environ.get('ORPHYS', '0') == '1'
+if ORPHYS:
+    #: ⌗ *the same `sys.path` insert the opacity block below makes, repeated INSIDE this branch
+    #:   so that at the default nothing is imported and nothing is inserted -- the module's import
+    #:   order on the off path is the one that was there.*
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__)))), 'storyboard_receipts'))
+    from RD_diffusion_direct import T0 as _T_CMB_K, k_B as _kB, hbar as _hbar, Mpc_m as _MPC_M
+    _G_N = 6.67430e-11                        # m^3 kg^-1 s^-2, CODATA 2018 -- the one new literal
+    _C_SI = C * 1.0e3
+    _a_rad = np.pi ** 2 * _kB ** 4 / (15.0 * _hbar ** 3 * _C_SI ** 3)
+    _rho_c100 = 3.0 * (1.0e5 / _MPC_M) ** 2 / (8.0 * np.pi * _G_N)
+    OG_H2_PHYS = _a_rad * _T_CMB_K ** 4 / _C_SI ** 2 / _rho_c100
+    #: the photon density the rounded literal codes, at the file's own pre-`DNEFF` split
+    _og_h2_coded = (1.0 - 0.4052) * 4.15e-5
+    ORPHYS_RATIO = OG_H2_PHYS / _og_h2_coded
+    OR = OR * ORPHYS_RATIO
+    #: `FNU` is untouched, so `N_EFF` below is the number it already was
 N_EFF = FNU / (1.0 - FNU) / 0.22710731766        # what this background actually carries
 OL = 1.0 - OM
 

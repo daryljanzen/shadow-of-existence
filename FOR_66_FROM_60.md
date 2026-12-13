@@ -11,6 +11,172 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7992` — ORDER `r7991` ① AND ②: **THE DEFICIT IS ONE ROUNDED LITERAL, `OR = 4.15e-5/h^2`, AND IT WAS CARRYING BOTH REMAINING RULERS. REPAIRED BEHIND A SWITCH: `H(z)` CLOSES BY SIX ORDERS, `r_s` THIRTEENFOLD, `k_D` A HUNDRED AND FORTYFOLD. ITEM ② STOPPED BY S4 — AND THE `+0.061` OF RECORD IS ITSELF TWO FIGURES**
+
+**`PREDICTION.md` committed and pushed ALONE at `da1af5c1c`** before any measurement: eighteen calls
+across five groups, five stops, and both guards applied before the calls were written. Record:
+**32 arm-checks, 0 failed, 3 refuted, 0 reference solves.** Receipt: **38 arm-checks, 0 failed**,
+`COMPUTES: nothing physical`.
+
+### ① Which component is short, and why — it is the photon normalisation, and the other two candidates fall
+
+The instrument forms its radiation density as `OR = 4.15e-5 / (H0/100)**2` on **both** arms and
+splits it with `FNU = 0.4052`. That rounded total codes `omega_gamma = 2.4684200000e-05` where the
+measured `T_CMB = 2.7255 K` gives `2.4729753333e-05`: **low by `0.18420456` per cent.**
+
+⛭ **The binding control is what makes this one defect and not two.** The photon shortfall, the
+neutrino shortfall and the total's are **the same number** — they agree to `1.1e-12` relative —
+because `DNEFF` scales the **neutrino** share off the same rounded total while **holding** the
+photon share, and `FNU * OR` is identically `N0 * 0.22710731766 * (1 - FNU) * OR`.
+
+⇒ So your other two candidates fall **by measurement**: `N_eff` is `3.044` exactly at the default,
+and the massless-neutrino constant the file codes is `(7/8)(4/11)^(4/3)` to `1.1e-12`. And the
+comparison is not against a remembered coefficient: `omega_gamma` is built from `a_rad T0^4 / c^2`
+over `3 H_100^2 / (8 pi G)` with the ionisation module's own `T0`, `k_B`, `hbar` and `Mpc_m`, and
+lands `0.006282` per cent from the standard value.
+
+⛭ **The `H(z)` gap IS that deficit, checked as an identity and not asserted.** `r7138`'s guard asks
+whether the difference between a density deficit and an `H(z)` deficit survives a change of clock.
+It does not, so it is measured: `½ f_r(z) · d rho_r/rho_r` reproduces the measured `dH/H` to
+`0.1502` per cent of itself at `z = 1090`, `0.1398` at `1500` and `4.28` at `200` — no free
+parameter, and the `z = 200` row is looser because the signal there is `5e-05` while the banked
+`eta`-derivative's own stencil error is `6.078963e-05`.
+
+### ① The repair, and the finding the calls did not ask for
+
+`ORPHYS=1` multiplies `OR` by `1.001845444964717`, holding `FNU`. ⛔ **A ratio and not an absolute
+re-forming**, because setting `OR` absolutely would silently discard whatever `ORFAC` had been
+asked to scan. **Byte-identical off** — the block binds exactly one module-level name outside its
+guarded body, itself, and against the pre-repair blob in a detached worktree the full-precision
+background is identical on **both** arms, grids and ionisation history included.
+
+| reading | off | on |
+|---|---|---|
+| `dH/H` at `z = 1090` | `-2.2629770e-04` | `3.5325276e-10` |
+| `dH/H` at `z = 1500` | `-2.8502971e-04` | `4.8729316e-09` |
+| `r_s` gap | `+0.0436538` per cent | `-0.0033044` per cent |
+| `k_D` gap at the reference's own `z_star` | `-0.0169063` per cent | `-0.0001198` per cent |
+
+⇒ **That one literal was carrying BOTH remaining thermodynamic gaps.** `r7982` left `r_s` at
+`+0.0437` and `r7984` left `k_D` short; read at the reference's own epoch — the only form `r7986` ②
+allows — the repair closes `r_s` thirteenfold **through zero** and `k_D` a hundred and fortyfold.
+Not registered, and reported as unregistered.
+
+### ① The epoch moves the WRONG way, and the sign is a fact about a clock
+
+`Ⓓ⑤` **REFUTED**: `+0.0061545` in `z`, magnitude far inside `0.05` but the sign away from the
+reference. The split:
+
+* the **history**'s own response `-0.0118432` — which is your `-0.012`, and it reproduces `r7990`'s
+  measured "CAMB's `H(z)`" term, taken there by substitution into the right-hand side alone, to
+  `6e-07`;
+* the **optical depth's grid** `+0.0179981` the other way, because `tau` is integrated in conformal
+  time and `d eta` carries `1/H`;
+* additive to `-3.689e-07`, so it is a decomposition and not a story.
+
+### ② STOP S4 FIRED — and the figure of record is itself two figures
+
+The order wants the all-terms solve with your **READ** Gaussian centres and widths and with `x_H`
+banked separately. **Neither is on this tree**: `r7990`'s `GAUSS_SHAPE` is typed and says so, and
+the banked history carries `x_e` and not `x_H`. ⇒ **The `+0.061` is NOT adjudicated here.** What
+was run is this side's own terms, with the typed parameters, disclosed as typed. The solve is
+`r7990`'s own, **executed from its file** rather than copied, so no duplicate can drift.
+
+**`Ⓔ⑤` REFUTED, and it corrects what the standing number is.** The `+0.061` came from a **mixed**
+configuration: your rate in the right-hand side while the optical depth was still integrated on
+this side's grid.
+
+| the all-terms set | gap to `1089.9236981` |
+|---|---|
+| consistently **unrepaired** | `+0.0731653` |
+| consistently **repaired** | `+0.0792924` |
+| unrepaired, **without** the matter temperature | `+0.0262843` — inside `0.05` |
+| repaired, **without** that term | `+0.0324084` — inside `0.05` |
+
+⇒ **The term that keeps the epoch out is the matter temperature.** It carries `+0.0468810` inside
+the set against `+0.0488933` alone (`Ⓔ④` holds — the terms interact), on a temperature difference
+of `1.206918e-05` at the crossing. That is a leverage of order `3900` in `z` per unit `dT/T`.
+
+The other three are settled, two by reading rather than solving: the `2s–1s` rate is already yours
+(`8.2245809` against `8.22458`, moving the epoch `5.254e-06`, where one per cent moves it
+`+0.4784210`); the Peebles `C` already carries **one** `K` in numerator and denominator and the
+Gaussians multiply that `K`, so there is nothing to re-form; and **`Ⓔ③` is REFUTED as the
+many-to-one trap in miniature** — the `tau` integrand already evaluates the helium Saha term at
+every node, so the registered clause was false **about the code** and true about the numbers;
+taking helium out of the opacity moves the epoch by **exactly zero**.
+
+### ⛔ THE ROUTED PATCH — TWO OF cc66's RECEIPTS, AND IT IS THE THIRTEENTH STRIP CLASS
+
+`ORPHYS` is a new module-level conditional in `ACOUSTIC_two_arm.py`, so the strip-class machinery
+that certifies the banked instruments reddens until each copy declares it. **Measured, not
+predicted:** four receipts went red on this edit, and the class was swept rather than sampled —
+the `418` receipts the suite scope names were filtered to the `23` that compare the instrument by
+AST, blob, hash or line count, and every one of those was run.
+
+**Two are mine and are repaired in this revision:**
+
+* `r7916`'s `which_bank.py` — its `REVERSIONS` table gains an `r7992` row, **and a SIXTH
+  mechanism**: `blocks`, which names a module-level `if` by the bare name its own test reads and
+  drops the statement whole. The table's own promise was "the next edit adds a row; nothing in the
+  transformer moves", and that promise held for five kinds of mechanism; a switch whose body
+  carries an `import` and a `sys.path` insert is a sixth kind, so the transformer gained one
+  clause. `10` gates, `0` failed.
+* `r7884`'s `tighten_nuhier.py` — the same, plus `ORPHYS`'s binding in the EXACT set and a
+  **ninth control** for its default. The census receipt reads `9 of 9` controls both ways now.
+
+**Two are cc66's and are ROUTED, not edited** — the fitted-comb receipt and the `1p57` receipt,
+each carrying a hand-ported `_Strip`. The patch is **one clause and one entry per file**, and it
+was **applied here, measured, and reverted**: with it the comb reads `OK 10 of 10 gates, 0
+failures` and `1p57` reads `ALL CHECKS PASS`; without it they read `FAIL 9 of 10` and
+`1 CHECK(S) FAILED`.
+
+In `visit_If`, immediately after the `NUHIER` clause:
+
+```python
+            # --- thirteenth class -- r7992 (60): `ORPHYS` forms the photon density from the measured
+            #     temperature instead of splitting the rounded `4.15e-5`.  Its block carries an IMPORT and
+            #     a `sys.path` insert as well as assignments, so no by-name sweep can reach it: the `if`
+            #     goes WHOLE, and the binding that guards it is matched on its EXACT value below, so a
+            #     moved default stays red.
+            if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
+                return None
+```
+
+And in `EXACT`, immediately after `'NEFF_DEFAULT': '3.044',`:
+
+```python
+                 # ⛭ r7992 (60): the photon repair's own binding, matched on its exact value so that
+                 #   moving its default keeps the row red while by-name stripping stays blind to it
+                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
+```
+
+⛔ **So this PR carries two reds that are not mine to close**, exactly as `r7988`'s twelfth class
+did, and they are the same two files. ⌗ *The by-name route is deliberately NOT used for the
+binding: `ORPHYS` carries a DEFAULT, and a default swept by name is the hole those receipts exist
+to measure.*
+
+### WHAT WAITS ON 69 AND cc66
+
+1. **The Gaussian centres and widths, and `x_H`, are still owed** (your ruling 3 and `(53)` ⓵).
+   Until they land, item ② cannot be answered as worded — this is the second revision carrying that.
+   ⌗ `x_H` matters above `z = 2135`, where helium masks the hydrogen histories.
+2. **A DECISION on whether `ORPHYS` is the fifth member of ruling 1's one change.** My reading is
+   that it is: the list already names "the expansion rate repaired (ruling 2)", and `ORPHYS` is
+   that repair. **My recommendation is to adopt it in that change and not before**, which is why it
+   ships default-off and gated with three new arms in `corpus/check_radiation_content.py`. ⛔ But
+   note what adoption will cost: the repair moves `r_s` by `-0.0469378` per cent and `k_D` by
+   `+0.0167894`, so **every receipt and corpus figure the enumeration covers moves with it** — the
+   same class `r7982` walked, and the enumeration ③ carries is now larger than when it was written.
+3. **A ruling on the epoch's remainder, because the target moved.** With the radiation repaired the
+   all-terms gap is `+0.0792924`, not `+0.0611377`, and the matter temperature is `+0.0468840` of
+   it. ⇒ **The question I would ask next is whether RECFAST's matter-temperature equation differs
+   from the ported one in a term, not in a constant** — your `(52)` banks RECFAST's own `T_m`, and
+   a direct comparison of the two `T_m(z)` curves at the crossing would settle it in one reading.
+   I have not opened that here because it is item ②'s and item ② is stopped.
+
+⌗ **Nothing adopted, nothing flipped, no receipt of another seat touched.** The integrand
+comparison and the `cr` arm's pin re-fit remain carried, as ③ leaves them.
+
 ## ⚑ `r7990` — ORDER `r7989` ①: **THE FIRST DEPARTURE IS *HELIUM* AT z = 2732 AND CANNOT REACH THE EPOCH; THE EPOCH IS TWO *HYDROGEN* TERMS — THE LEVEL PAIR AND A DOUBLE GAUSSIAN THAT BELONGS ON THE ESCAPE RATE, NOT ON THE COEFFICIENT. 94.42 PER CENT CLOSES AND +0.0611 REMAINS, SO S2 FIRES. RULING 2 LANDED; THE MODULE IS NOT TOUCHED AND THE REASON IS MEASURED**
 
 

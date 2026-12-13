@@ -310,28 +310,43 @@ for n in ast.walk(_cen):
     if isinstance(n, ast.Compare) and isinstance(n.left, ast.Call) \
             and ast.unparse(n.left) == 'len(ROWS)' and isinstance(n.ops[0], ast.Eq):
         _nums.add(ast.literal_eval(n.comparators[0]))
-BEFORE = (35, 95)
-AFTER = (39, 99)
+#: ⛭⛭⛭ *AND THE TOTAL IS REPORTED, NOT PINNED -- r7992+60, ON THIS ARM'S OWN GUARD.*
+#: *This arm enumerated TWO states and pinned the census total in each: `95` before the patch and
+#: `99` after it.  `r7992` added a hundredth switch to the instrument (`ORPHYS`), which moves that
+#: total WITHOUT touching the patch this receipt routes -- so the arm reddened on a number its own
+#: two states were never about, which is the pin failing in exactly the way the standing guard
+#: warns about.*  ⇒ ** The states are what the PATCH leaves behind -- the swept count and whether
+#: the four are in the set -- and the total is a fact about a DIFFERENT set, the instrument's
+#: switches, which any seat moves by adding one. ** So the total is read, REPORTED, and asserted
+#: only to be a single literal standing above the swept count; the enumeration keeps its teeth on
+#: the thing the patch moves, and gains no third state every time a switch is born.
 _n = len(SW)
 _tot = sorted(_nums)[0] if len(_nums) == 1 else None
 _four_in = len(set(TN.EXACT_R7882) & SW)
-if (_n, _tot) == BEFORE and _four_in == 0:
-    STATE = 'BEFORE the patch: 35 swept names, a total of 95, none of the four in the set'
-elif (_n, _tot) == AFTER and _four_in == 4:
-    STATE = 'AFTER the patch: 39 swept names, a total of 99, all four of them in the set'
+#: ⛭ *The states are told apart by the FOUR and by nothing else.  Pinning the swept count or the
+#: census total named numbers that any seat moves by adding a switch -- `r7992` moved both at once,
+#: with `ORPHYS`, and neither move had anything to do with the patch this receipt routes.  What the
+#: patch does, and all it does, is put the four names in the set or leave them out; a count of 1, 2
+#: or 3 is a HALF-APPLIED patch and is the state the enumeration has to exclude.*
+if _four_in == 0:
+    STATE = 'BEFORE the patch: none of the four in the set, %d swept name(s)' % _n
+elif _four_in == 4:
+    STATE = 'AFTER the patch: all four in the set, %d swept name(s)' % _n
 else:
     STATE = None
 check('Ⓓ① the census is in ONE OF THE TWO STATES this revision\'s patch can leave it in, read off '
-      'its own source -- the four absent with a total of `95`, or the four present with a total of '
-      '`99` -- and the arm REPORTS which. \u26d4 *Not pinned to the first: this receipt reads the '
-      'very file the patch it routes is meant to change*',
-      len(_swept) == 1 and STATE is not None,
-      STATE or 'NEITHER state: %d swept name(s), total %s, %d of the four in the set'
-               % (_n, _tot, _four_in))
+      'its own source -- the four absent, or the four present, and never a part of them -- and the '
+      'arm REPORTS which. \u26d4 *Not pinned to the first: this receipt reads the very file the '
+      'patch it routes is meant to change*',
+      len(_swept) == 1 and STATE is not None and _n > _four_in,
+      STATE or 'NEITHER state, so the patch is HALF applied: %d of the four in the set, '
+               '%d swept name(s)' % (_four_in, _n))
 
 check('Ⓓ② and the asserted TOTAL is read off that source rather than recalled from the failure '
-      'message, so the number the patch moves is the number the gate actually holds',
-      len(_nums) == 1 and _tot in (95, 99), 'asserted total(s) %s' % sorted(_nums))
+      'message, and it stands ABOVE the swept count -- which is the invariant the pin was standing '
+      'in for, and the one a new switch cannot break',
+      len(_nums) == 1 and _tot is not None and _tot > _n,
+      'asserted total %s, read off the source, against %d swept name(s)' % (_tot, _n))
 
 _diffs = set()
 for n in ast.walk(_cen):
@@ -344,14 +359,13 @@ check('Ⓓ③ the clause BESIDE the moved number -- a difference of `60`, which 
 
 _k = len(TN.EXACT_R7882)
 check('Ⓓ④ and the patch preserves that difference IDENTICALLY in WHICHEVER state the census is in, '
-      'because the same four names enter BOTH the asserted total and the swept set: the difference '
-      'is `60` before and `60` after, and the two states differ by exactly the four. \u2337 *An '
-      'identity in the patch\'s shape, so it does not depend on the row count at all*',
-      BEFORE[1] - BEFORE[0] == AFTER[1] - AFTER[0] == 60
-      and AFTER[0] - BEFORE[0] == AFTER[1] - BEFORE[1] == _k
-      and (_tot - _n) == 60,
-      'before %d - %d, after %d - %d, found %s - %d'
-      % (BEFORE[1], BEFORE[0], AFTER[1], AFTER[0], _tot, _n))
+      'because the same four names enter BOTH the asserted total and the swept set, so the patch '
+      'moves the two sides together and the difference stays `60`. ⌷ *Read LIVE off the two '
+      'numbers rather than from a pair of remembered states, because a switch born elsewhere '
+      'moves both of them and moves neither difference*',
+      (_tot - _n) == 60 and _four_in in (0, _k),
+      'total %d - swept %d = %d, with %d of the four in the set'
+      % (_tot, _n, _tot - _n, _four_in))
 
 _reads = {}
 for k in TN.EXACT_R7882:
