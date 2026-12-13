@@ -112,6 +112,21 @@ REVERSIONS = (
                'rewrites': {'YHE': ("None if _yhe is None else "
                                     "(Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT) "
                                     "if _yhe.strip().lower() == 'bbn' else float(_yhe))")}}),
+    #: ⛭⛭⛭ `r7992` added `ORPHYS`, which forms the photon density from the measured
+    #:   temperature instead of splitting a rounded total.  ⛔ *It introduces a SIXTH KIND of
+    #:   mechanism, and that is why this row is not just more names: the switch is a WHOLE
+    #:   module-level conditional, carrying an import and a `sys.path` insert as well as
+    #:   assignments, so stripping its bindings by target would leave the `if` standing with a
+    #:   body the banked blob never had.*  ⇒ So the table gains `blocks`, which names a
+    #:   module-level `if` by the bare name its own test reads, and the transformer drops the
+    #:   statement whole.  The name `ORPHYS` itself is still listed under `names`, because its
+    #:   binding sits OUTSIDE the block it guards.
+    ('r7992', {'names': ('ORPHYS',),
+               'defaulted': (),
+               'tests': (),
+               'funcs': (),
+               'branches': (),
+               'blocks': ('ORPHYS',)}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
@@ -120,6 +135,7 @@ _TESTS = dict(t for _, g in REVERSIONS for t in g['tests'])
 _FUNCS = tuple(n for _, g in REVERSIONS for n in g['funcs'])
 _BRANCHES = dict(b for _, g in REVERSIONS for b in g['branches'])
 _REWRITES = {k: v for _, g in REVERSIONS for k, v in g.get('rewrites', {}).items()}
+_BLOCKS = tuple(n for _, g in REVERSIONS for n in g.get('blocks', ()))
 
 #: ⌗ kept bound for the records and receipts that name r7982's row by these spellings
 R7982_NAMES = REVERSIONS[0][1]['names']
@@ -132,8 +148,9 @@ def revert_r7982(src):
 
     ⌗ *Every step is structural: an assignment is dropped by its TARGET, a default argument by its
     position in the call, a test by the name it tests, a function by its name, and an inserted
-    branch by the name its binding assigns together with the string its own test compares.  A
-    textual revert would have matched a comment or a docstring that merely quotes one of these.*
+    branch by the name its binding assigns together with the string its own test compares, and an
+    inserted module-level conditional by the bare name its own test reads.  A textual revert would
+    have matched a comment or a docstring that merely quotes one of these.*
     """
     class _Back(ast.NodeTransformer):
         def visit_Assign(self, node):
@@ -165,6 +182,13 @@ def revert_r7982(src):
             return node
 
         def visit_If(self, node):
+            #: ⛭ a WHOLE inserted conditional goes first and WITHOUT descending into it: a
+            #:   switch's block carries imports and path inserts as well as assignments, so
+            #:   stripping its bindings one at a time would leave an `if` the banked blob never
+            #:   had.  Located by the bare name its own test reads, which is structural.
+            if (isinstance(node.test, ast.Name) and node.test.id in _BLOCKS
+                    and not node.orelse):
+                return None
             self.generic_visit(node)
             if isinstance(node.test, ast.Name) and node.test.id in _TESTS:
                 node.test = ast.parse(_TESTS[node.test.id], mode='eval').body

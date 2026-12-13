@@ -1,0 +1,427 @@
+{
+ "arms_failed": [],
+ "arms_run": 32,
+ "camb_solves": 0,
+ "cells": {
+  "deficit_off": {
+   "arm": "lcdm",
+   "background": {
+    "FNU": 0.4087439701157915,
+    "FNU_literal_before_DNEFF": 0.4052,
+    "H0": 68.0372665001669,
+    "N_eff": 3.044,
+    "N_eff_the_literal_codes": 2.9996276550606042,
+    "OL": 0.6973279499994831,
+    "OM": 0.30267205000051683,
+    "Omega_r": 9.018820845472787e-05,
+    "omega_gamma": 2.46842e-05,
+    "omega_nu": 1.7064549699574567e-05,
+    "omega_r": 4.174874969957457e-05,
+    "omega_r_before_DNEFF": 4.15e-05,
+    "photon_share_held_by_DNEFF_rel": 0.0
+   },
+   "construction": {
+    "G_newton": 6.6743e-11,
+    "H_100_per_s": 3.240779289444365e-18,
+    "T_CMB_K": 2.7255,
+    "a_rad_J_m3_K4": 7.565733264187017e-16,
+    "c_m_s": 299792458.0,
+    "nu_per_photon_exact": 0.22710731766023898,
+    "nu_per_photon_in_file": 0.22710731766,
+    "nu_per_photon_relative_error": -1.0522693827397234e-12,
+    "omega_gamma": 2.4729753332598068e-05,
+    "omega_gamma_standard": 2.47282e-05,
+    "omega_gamma_vs_standard": 6.281624210680015e-05,
+    "omega_nu_at_N_eff": 1.70960413869108e-05,
+    "omega_r_target": 4.182579471950887e-05,
+    "rho_c100_kg_m3": 1.8783416169331677e-26,
+    "rho_gamma_kg_m3": 4.645092486111064e-31
+   },
+   "deficits": {
+    "N_eff_vs_3044": 0.0,
+    "neutrino_rel": -0.0018420455720434825,
+    "photon_minus_neutrino_rel": 1.050270981295398e-12,
+    "photon_rel": -0.0018420455709932115,
+    "total_minus_photon_rel": 4.2932324362254803e-13,
+    "total_rel": -0.0018420455714225348
+   },
+   "hubble": {
+    "camb_grid_ascends": true,
+    "rows": [
+     {
+      "H_instrument_km_s_Mpc": 109814.09823828255,
+      "H_reference_km_s_Mpc": 109819.57948148467,
+      "measured_dH_over_H": -4.991134757581506e-05,
+      "miss_as_fraction_of_measured": 0.042755725178440285,
+      "predicted_dH_over_H": -5.2045343436052215e-05,
+      "radiation_share_f_r": 0.05650820397006766,
+      "z": 200.0
+     },
+     {
+      "H_instrument_km_s_Mpc": 1552718.2460488302,
+      "H_reference_km_s_Mpc": 1553069.7021571186,
+      "measured_dH_over_H": -0.00022629770434656749,
+      "miss_as_fraction_of_measured": 0.0015015629573038591,
+      "predicted_dH_over_H": -0.00022595790409639778,
+      "radiation_share_f_r": 0.24533367426072955,
+      "z": 1090.0
+     },
+     {
+      "H_instrument_km_s_Mpc": 2618647.4704848863,
+      "H_reference_km_s_Mpc": 2619394.0756260753,
+      "measured_dH_over_H": -0.0002850297128393908,
+      "miss_as_fraction_of_measured": 0.001398051619364682,
+      "predicted_dH_over_H": -0.00028463122658778866,
+      "radiation_share_f_r": 0.30903820296691126,
+      "z": 1500.0
+     }
+    ],
+    "stencil_check": 6.07896325042212e-05
+   },
+   "item": "r7992 \u2460 \u24b6 \u24b7 \u24b8 \u2014 which radiation component is short"
+  },
+  "deficit_on": {
+   "arm": "lcdm",
+   "background": {
+    "FNU": 0.4087439701157915,
+    "FNU_literal_before_DNEFF": 0.4052,
+    "H0": 68.0372665001669,
+    "N_eff": 3.044,
+    "N_eff_the_literal_codes": 2.9996276550606042,
+    "OL": 0.6973279499994831,
+    "OM": 0.30267205000051683,
+    "Omega_r": 9.035464582989749e-05,
+    "omega_gamma": 2.4729753332598064e-05,
+    "omega_nu": 1.7096041386892808e-05,
+    "omega_r": 4.182579471949088e-05,
+    "omega_r_before_DNEFF": 4.15e-05,
+    "photon_share_held_by_DNEFF_rel": 0.0018454449647169469
+   },
+   "construction": {
+    "G_newton": 6.6743e-11,
+    "H_100_per_s": 3.240779289444365e-18,
+    "T_CMB_K": 2.7255,
+    "a_rad_J_m3_K4": 7.565733264187017e-16,
+    "c_m_s": 299792458.0,
+    "nu_per_photon_exact": 0.22710731766023898,
+    "nu_per_photon_in_file": 0.22710731766,
+    "nu_per_photon_relative_error": -1.0522693827397234e-12,
+    "omega_gamma": 2.4729753332598068e-05,
+    "omega_gamma_standard": 2.47282e-05,
+    "omega_gamma_vs_standard": 6.281624210680015e-05,
+    "omega_nu_at_N_eff": 1.70960413869108e-05,
+    "omega_r_target": 4.182579471950887e-05,
+    "rho_c100_kg_m3": 1.8783416169331677e-26,
+    "rho_gamma_kg_m3": 4.645092486111064e-31
+   },
+   "deficits": {
+    "N_eff_vs_3044": 0.0,
+    "neutrino_rel": -1.0523804050421859e-12,
+    "photon_minus_neutrino_rel": 1.0522693827397234e-12,
+    "photon_rel": -1.1102230246251565e-16,
+    "total_minus_photon_rel": 4.2998937743732313e-13,
+    "total_rel": -4.3010039973978564e-13
+   },
+   "hubble": {
+    "camb_grid_ascends": true,
+    "rows": [
+     {
+      "H_instrument_km_s_Mpc": 109819.82394876338,
+      "H_reference_km_s_Mpc": 109819.57948148467,
+      "measured_dH_over_H": 2.2260809944274484e-06,
+      "miss_as_fraction_of_measured": 1.00000000546847,
+      "predicted_dH_over_H": -1.2173257129736303e-14,
+      "radiation_share_f_r": 0.056606583658611924,
+      "z": 200.0
+     },
+     {
+      "H_instrument_km_s_Mpc": 1553069.702705745,
+      "H_reference_km_s_Mpc": 1553069.7021571186,
+      "measured_dH_over_H": 3.5325276037667663e-10,
+      "miss_as_fraction_of_measured": 1.0001495600477646,
+      "predicted_dH_over_H": -5.2832499714887435e-14,
+      "radiation_share_f_r": 0.2456751946608352,
+      "z": 1090.0
+     },
+     {
+      "H_instrument_km_s_Mpc": 2619394.0883902037,
+      "H_reference_km_s_Mpc": 2619394.0756260753,
+      "measured_dH_over_H": 4.872931613775222e-09,
+      "miss_as_fraction_of_measured": 1.0000136557267647,
+      "predicted_dH_over_H": -6.654342266043962e-14,
+      "radiation_share_f_r": 0.30943204284720005,
+      "z": 1500.0
+     }
+    ],
+    "stencil_check": 6.07896325042212e-05
+   },
+   "item": "r7992 \u2460 \u24b6 \u24b7 \u24b8 \u2014 which radiation component is short"
+  },
+  "epoch_split": {
+   "cells": {
+    "history0_grid0": 1091.0187433170847,
+    "history0_grid1": 1091.036741462319,
+    "history1_grid0": 1091.00690007902,
+    "history1_grid1": 1091.0248978553639
+   },
+   "direct": {
+    "gap_off": 1.0950451836445154,
+    "gap_on": 1.1011997219236491,
+    "move": 0.006154538279133703,
+    "off": 1091.0187433170847,
+    "on": 1091.0248978553639
+   },
+   "item": "r7992 \u2460 \u24b9 \u2014 the epoch`s move, split",
+   "split": {
+    "cross_term": -3.6889036891807336e-07,
+    "grid_alone_with_the_off_history": 0.01799814523428722,
+    "history_alone_on_the_off_grid": -0.0118432380647846,
+    "sum_of_the_two": 0.006154907169502621
+   },
+   "z_camb_tau1": 1089.9236981334402
+  },
+  "repair_off": {
+   "background": {
+    "FNU": 0.4087439701157915,
+    "H0": 68.0372665001669,
+    "N_eff": 3.044,
+    "OL": 0.6973279499994831,
+    "OM": 0.30267205000051683,
+    "Omega_r": 9.018820845472787e-05,
+    "omega_gamma": 2.46842e-05,
+    "omega_nu": 1.7064549699574567e-05,
+    "omega_r": 4.174874969957457e-05
+   },
+   "epoch": {
+    "z_tau_equals_one": 1091.0187433170847
+   },
+   "omega_gamma_phys": NaN,
+   "orphys_env": "0",
+   "orphys_in_module": false,
+   "orphys_ratio": NaN,
+   "rulers": {
+    "D_M_Mpc": 13955.73801665132,
+    "eta_0_Mpc": 14237.498982519106,
+    "eta_LS_Mpc": 281.73307212169783,
+    "eta_at_the_reference_epoch_Mpc": 281.75638259480166,
+    "eta_rec_Mpc": 281.76096586778675,
+    "k_D_at_the_reference_epoch_inv_Mpc": 0.1399284483884865,
+    "k_D_gap_at_the_reference_epoch": -0.0001690633214530557,
+    "k_D_inv_Mpc": 0.1399994392676636,
+    "k_D_reference": 0.13995210915690492,
+    "l_A": 301.9851693521419,
+    "r_D_at_the_reference_epoch_Mpc": 7.146509601990851,
+    "r_D_at_visibility_peak_Mpc": 7.1428857517644015,
+    "r_s_Mpc": 145.1834344136629,
+    "r_s_gap": 0.0004365380047006706,
+    "r_s_reference": 145.1200839817595,
+    "z_eq": 3355.0046838323697,
+    "z_star_reference": 1089.923737170305
+   }
+  },
+  "repair_on": {
+   "background": {
+    "FNU": 0.4087439701157915,
+    "H0": 68.0372665001669,
+    "N_eff": 3.044,
+    "OL": 0.6973279499994831,
+    "OM": 0.30267205000051683,
+    "Omega_r": 9.035464582989749e-05,
+    "omega_gamma": 2.4729753332598064e-05,
+    "omega_nu": 1.7096041386892808e-05,
+    "omega_r": 4.182579471949088e-05
+   },
+   "epoch": {
+    "z_tau_equals_one": 1091.0248978553639
+   },
+   "omega_gamma_phys": 2.4729753332598068e-05,
+   "orphys_env": "1",
+   "orphys_in_module": true,
+   "orphys_ratio": 1.001845444964717,
+   "rulers": {
+    "D_M_Mpc": 13955.617568119342,
+    "eta_0_Mpc": 14237.249867053675,
+    "eta_LS_Mpc": 281.7154903065208,
+    "eta_at_the_reference_epoch_Mpc": 281.6277166982879,
+    "eta_rec_Mpc": 281.6322989343327,
+    "k_D_at_the_reference_epoch_inv_Mpc": 0.1399519415227373,
+    "k_D_gap_at_the_reference_epoch": -1.1977966508647242e-06,
+    "k_D_inv_Mpc": 0.13968461046808553,
+    "k_D_reference": 0.13995210915690492,
+    "l_A": 302.12437338684776,
+    "r_D_at_the_reference_epoch_Mpc": 7.145309947969068,
+    "r_D_at_visibility_peak_Mpc": 7.158984777556975,
+    "r_s_Mpc": 145.11528857082595,
+    "r_s_gap": -3.3044433285667196e-05,
+    "r_s_reference": 145.1200839817595,
+    "z_eq": 3348.8227702682834,
+    "z_star_reference": 1089.923737170305
+   }
+  },
+  "terms_off": {
+   "Tm_alone": 0.048893344419639106,
+   "Tm_inside_the_set": 0.046880960665930616,
+   "all_terms": {
+    "Tm_over_Tr_minus_one_at_the_crossing": -1.2069177783338011e-05,
+    "gap_to_camb": 0.07316527220018543,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": false,
+    "z_tau1": 1089.9968634056404,
+    "z_tau1_hydrogen_electrons_only": 1089.9968634056404
+   },
+   "all_terms_without_Tm": {
+    "gap_to_camb": 0.02628431153425481,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": true,
+    "z_tau1": 1089.9499824449745,
+    "z_tau1_hydrogen_electrons_only": 1089.9499824449745
+   },
+   "item": "r7992 \u2461 \u24ba \u2014 the terms that act while hydrogen is recombining",
+   "live": {
+    "gap_to_camb": 1.094817445894023,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": false,
+    "z_tau1": 1091.0185155793342,
+    "z_tau1_hydrogen_electrons_only": 1091.0185155793342
+   },
+   "orphys": "0",
+   "peebles_C": {
+    "K_is_the_escape_rate": true,
+    "move": 0.0,
+    "nothing_to_re_form": true,
+    "one_K_in_the_numerator": true,
+    "the_gaussians_multiply_that_K": true,
+    "the_same_K_in_the_denominator": true
+   },
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "prefix": {
+    "from": "r7990_60_the_ionisation_history_compared_redshift_by_redshift_and_the_double_gaussian_wired_onto_the_escape_rate_where_it_belongs/_compare_worker.py",
+    "gauss_shape_is_typed": {
+     "w1": 0.18,
+     "w2": 0.33,
+     "z1": 7.28,
+     "z2": 6.73
+    },
+    "lines_executed": 289,
+    "reference_banks_x_H": false
+   },
+   "two_photon_rate": {
+    "at_recfasts_figure": {
+     "Lam2s": 8.22458,
+     "move_in_the_all_terms_set": -5.2542027333402075e-06
+    },
+    "module": 8.2245809,
+    "one_per_cent_higher": {
+     "Lam2s": 8.306826709,
+     "move_in_the_all_terms_set": 0.4784210344168969
+    },
+    "one_per_cent_lower": {
+     "Lam2s": 8.142335091,
+     "move_in_the_all_terms_set": -0.48140894781113275
+    },
+    "recfast": 8.22458,
+    "relative_difference": -1.0942806827340945e-07,
+    "restored": true
+   },
+   "z_camb_tau1": 1089.9236981334402
+  },
+  "terms_on": {
+   "Tm_alone": 0.04889607818199693,
+   "Tm_inside_the_set": 0.046884020564675666,
+   "all_terms": {
+    "Tm_over_Tr_minus_one_at_the_crossing": -1.2070550813077049e-05,
+    "gap_to_camb": 0.07929241501074102,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": false,
+    "z_tau1": 1090.002990548451,
+    "z_tau1_hydrogen_electrons_only": 1090.002990548451
+   },
+   "all_terms_without_Tm": {
+    "gap_to_camb": 0.03240839444606536,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": true,
+    "z_tau1": 1089.9561065278863,
+    "z_tau1_hydrogen_electrons_only": 1089.9561065278863
+   },
+   "item": "r7992 \u2461 \u24ba \u2014 the terms that act while hydrogen is recombining",
+   "live": {
+    "gap_to_camb": 1.1009721204736707,
+    "helium_in_tau_moves": 0.0,
+    "lands_within_0p05": false,
+    "z_tau1": 1091.0246702539139,
+    "z_tau1_hydrogen_electrons_only": 1091.0246702539139
+   },
+   "orphys": "1",
+   "peebles_C": {
+    "K_is_the_escape_rate": true,
+    "move": 0.0,
+    "nothing_to_re_form": true,
+    "one_K_in_the_numerator": true,
+    "the_gaussians_multiply_that_K": true,
+    "the_same_K_in_the_denominator": true
+   },
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "prefix": {
+    "from": "r7990_60_the_ionisation_history_compared_redshift_by_redshift_and_the_double_gaussian_wired_onto_the_escape_rate_where_it_belongs/_compare_worker.py",
+    "gauss_shape_is_typed": {
+     "w1": 0.18,
+     "w2": 0.33,
+     "z1": 7.28,
+     "z2": 6.73
+    },
+    "lines_executed": 289,
+    "reference_banks_x_H": false
+   },
+   "two_photon_rate": {
+    "at_recfasts_figure": {
+     "Lam2s": 8.22458,
+     "move_in_the_all_terms_set": -5.251772108749719e-06
+    },
+    "module": 8.2245809,
+    "one_per_cent_higher": {
+     "Lam2s": 8.306826709,
+     "move_in_the_all_terms_set": 0.4783898657094596
+    },
+    "one_per_cent_lower": {
+     "Lam2s": 8.142335091,
+     "move_in_the_all_terms_set": -0.48137617834163393
+    },
+    "recfast": 8.22458,
+    "relative_difference": -1.0942806827340945e-07,
+    "restored": true
+   },
+   "z_camb_tau1": 1089.9236981334402
+  }
+ },
+ "item": "(1) the radiation deficit named, located, repaired and sized; (2) the terms that act while hydrogen is recombining, under stop S4",
+ "node": 60,
+ "order": "r7991 \u2460 and \u2461",
+ "point": {
+  "H0": 68.0372665001669,
+  "Om": 0.30267205000051683,
+  "Sigma": 0.0,
+  "ns": 0.9572983225385446,
+  "ombh2": 0.022206733902436996,
+  "tau": 0.05595512317446466
+ },
+ "refuted": {
+  "\u24b9\u2464 WEAK \u2014 ON, the epoch moves by less than 0.05 in z AND in the direction that reduces the standing gap": "\u24b9\u2464\u1d43 \u2014 the MAGNITUDE holds at 0.0061545, well under 0.05, but the SIGN does not: the move is UPWARD, away from the reference. The split says why, and it is `r7138``s clock guard: the history`s own response is -0.0118432, the reference`s own term to within 6e-07, while the optical depth`s grid carries 0.0179981 the other way, because tau is integrated in conformal time and d eta carries 1/H. So \"the radiation repair moves the epoch\" was TWO descriptions until the clock was named.",
+  "\u24ba\u2462 this side`s `tau` integrand carries HYDROGEN`s electrons alone below z = 1500, and adding helium`s moves the epoch by less than 0.01 in z": "\u24ba\u2462\u1d43 \u2014 the first clause is FALSE ABOUT THE CODE and true about the numbers, which is exactly the many-to-one trap: the integrand already evaluates the helium Saha term at every node, so it does NOT carry hydrogen`s electrons alone. Taking helium out of the OPACITY alone moves the epoch by EXACTLY zero, because helium is neutral to the last bit the integral resolves there. The registered form conflated what the code counts with what the count comes to.",
+  "\u24ba\u2464 WEAK \u2014 with every term of the all-terms set in and the radiation repair on, the epoch sits within 0.05 of the reference`s": "\u24ba\u2464\u1d43 \u2014 it does not, and the measurement also corrects what the standing figure IS. The `+0.061` of record came from a MIXED configuration: the reference`s expansion rate in the right-hand side while the optical depth was still integrated on this side`s own grid. Consistently repaired the gap is +0.0792924, and consistently UNrepaired it is +0.0731653. The matter temperature carries +0.0468840 of it, and the same set WITHOUT that term lands at +0.0324084 \u2014 inside 0.05. So the term that keeps the epoch out is the one the reference treats correctly and this instrument has only just begun to."
+ },
+ "revision": "r7992"
+}

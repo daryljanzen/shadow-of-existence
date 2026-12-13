@@ -118,6 +118,15 @@ FUNCS_R7984 = {'Y_He_bbn'}
 #:   normalised key.  `_yhe` and `YHE` were already in `r7878`'s by-name set; this one joins them,
 #:   because it is wholly this revision's and carries no default of its own.
 NAMES_R7988 = {'_yhe_k'}
+#: ⛭⛭ r7992+60: `ORPHYS` forms the photon density from the measured temperature instead of
+#:   splitting a rounded total.  ⛔ *It is a WHOLE module-level conditional and not a set of
+#:   bindings: the block carries an import and a `sys.path` insert as well as assignments, so
+#:   stripping its names one at a time would leave an `if` the banked blob never had.*  ⇒ So the
+#:   BLOCK is dropped by the bare name its own test reads (part Ⓘ, below), and the binding that
+#:   guards it is pinned by VALUE rather than swept by name -- because it carries a DEFAULT, and a
+#:   default swept by name is exactly the hole this file exists to show.
+BLOCKS_R7992 = {'ORPHYS'}
+EXACT_R7992 = {'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'"}
 
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
@@ -139,6 +148,12 @@ CONTROLS = [
     ("the helium relation's pivot", ('_YHE_BBN_W0 = 0.0222', '_YHE_BBN_W0 = 0.0230')),
     ("the helium relation's leading coefficient",
      ('_YHE_BBN_C = (0.2455833431,', '_YHE_BBN_C = (0.2455900000,')),
+    #: r7992's one: the photon repair's own default.  Moving it leaves the BLOCK still dropped by
+    #: its test's name, so the only difference is the binding -- which by-name stripping cannot
+    #: see and the exact value refuses.  That is the hole, both ways, on a switch added after the
+    #: machinery was written.
+    ("ORPHYS's default", ("os.environ.get('ORPHYS', '0') == '1'",
+                          "os.environ.get('ORPHYS', '1') == '1'")),
 ]
 FAILS = []
 
@@ -158,12 +173,14 @@ def make_strip_r7882(how):
     class _Strip82(base):
         NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988
                   | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
+                     | set(EXACT_R7992)
                      if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
         if how == 'exact':
             EXACT82.update(EXACT_R7982)
             EXACT82.update(EXACT_R7984)
+            EXACT82.update(EXACT_R7992)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -175,8 +192,13 @@ def make_strip_r7882(how):
                 return None
             return super().visit_FunctionDef(node)
 
-        def visit_If(self, node):                                             #: Ⓘ
+        def visit_If(self, node):                                             #: Ⓘ, then Ⓑ
             if isinstance(node.test, ast.Name) and node.test.id == 'NUHIER':
+                return None
+            #: Ⓑ r7992's block, dropped WHOLE and without descending: a switch's body carries
+            #:   imports and path inserts, which no by-name sweep can reach.
+            if (isinstance(node.test, ast.Name) and node.test.id in BLOCKS_R7992
+                    and not node.orelse):
                 return None
             return super().visit_If(node)
 
