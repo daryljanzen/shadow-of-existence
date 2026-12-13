@@ -143,6 +143,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L147_two_arm/B10_the_thermal_mechanism_needs_an_exponential_approach.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L147_two_arm/B8_the_zero_velocity_band_is_a_third_of_the_gap.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -153,9 +158,124 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L150_the_datum/X1_the_ratio_is_a_clock_reading_not_a_carried_datum.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L165_defining_the_sum/S1_seven_necessary_conditions_on_the_measure.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L165_defining_the_sum/S50_the_counterterm_basis_is_one_dimensional_because_the_background_family_is.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L175_dimensional_descent/N1_the_cut_being_four_is_what_makes_the_dynamics_forced.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L175_dimensional_descent/N3_the_criterion_is_the_programmes_own_and_it_is_stated.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L175_dimensional_descent/V1_the_variational_ledgers_premise_is_false.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L200_free_data_count/U1_the_count_as_the_corpus_now_states_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L202_phase_at_the_seam/Z1_the_phase_is_the_antilinear_face_and_it_is_trivial_on_reality.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L202_phase_at_the_seam/Z2_the_off_real_contour_carries_the_wings.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/C3_the_isotropy_citation_runs_in_a_loop.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P10_the_neff_commitment_is_in_the_code_and_in_no_paper.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P11_CR_fixes_the_place_not_the_couplings.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P13_the_entropy_is_the_corpuss_own_number.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P2_the_corpus_never_mentions_unruh.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P3_the_higgs_is_declined_in_print_and_never_named.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P4_the_corpus_identifies_the_higgs_mechanism_it_does_not_decline_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P5_the_two_absences_verified_independently.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P6_the_nariai_frame_does_not_exist_and_the_transplanckian_scope.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P7_the_temperature_is_taken_and_the_entropy_never_is.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P8_the_higgs_join_is_an_identity.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L204_physics_reach/P9_the_resolution_is_the_baby_universe_one_and_it_is_never_named.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L207_the_bend/W1_what_remains_between_the_wall_and_a_curve_dynamics.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L218_reader_package/C2_the_rule_is_enforceable_and_enforceable_means_severe.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L218_reader_package/R1_the_corpus_is_a_network_not_a_sequence.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L220_arrival_paths/V2_the_arrival_path_admits_no_metric.py": {
@@ -168,9 +288,44 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L221_the_bridge/B1_the_index_argument_stops_where_a_mod_two_index_begins.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B23_the_corpus_crosses_by_rotation.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B25_the_scattering_object_exists.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L221_the_bridge/B28_a_cardinality_gap.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B2_the_mod_two_prerequisite_is_already_built.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B33_the_ledger_branch_is_settled.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B35_the_continuation_is_cited_wrong.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B3_the_involution_is_quaternionic_not_real.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L221_the_bridge/B48_the_field_is_dirac_so_the_matching_is_determined.py": {
@@ -181,6 +336,11 @@
    "receipts/L221_the_bridge/B59_the_routes_are_enumerable_and_one_is_absent.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B61_the_walls_do_not_cover_the_spectral_route.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L230_computes_convention/C1_the_uptake_is_falling_and_this_line_is_why.py": {
@@ -198,6 +358,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L237_gates_check_declarations/G51_the_twelve_can_all_exit_non_zero_and_the_backlog_is_an_artefact.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L247_the_build_already_stands/B1_the_geometry_po14_asks_for_was_built_at_r2419.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -206,6 +371,21 @@
    "receipts/L248_the_strike_broke_its_readers/R1_r3001_struck_fourteen_rows_and_twelve_receipts_read_them_by_prefix.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L249_a_pin_on_a_live_register/P1_a_check_that_pins_a_live_register_punishes_the_finding_it_defends.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L250_the_break_reports_itself/Q1_a_quotation_pin_that_names_the_revision_that_removed_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L251_the_numbering_collides/N1_two_lines_numbering_from_one_counter_and_a_paper_narrating_its_own_history.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
@@ -223,6 +403,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L258_the_pin_and_the_thing_that_moves/M1_five_checks_pinned_to_things_that_move_and_one_that_no_control_could_separate.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L259_the_distance_from_the_present/D1_a_check_pinned_to_a_distance_from_the_present_is_pinned_to_the_present.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -233,6 +418,26 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L263_the_station_audit/S1_three_of_eight_stations_are_already_held_and_one_was_noticed_and_not_propagated.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L264_station_H_the_index_is_canonical/K1_the_traced_index_is_computable_and_the_computation_is_a_limit_point_test.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L265_station_G_the_sequence_is_the_object/A1_the_atiyah_sequence_is_not_missing_from_P12_it_is_P12s_object_unnamed.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L266_station_C_three_readings_of_the_dial/C1_the_degree_six_dial_has_three_readings_and_the_paper_excludes_one.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L267_the_sweep_that_did_not_run/G1_a_success_message_printed_by_a_different_command_than_the_one_it_describes.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -241,6 +446,61 @@
    "receipts/L270_the_table_that_carried_its_next_failure/V1_a_translation_table_validated_only_against_what_it_was_asked_to_render.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L271_the_statistics_bake/S1_the_first_programme_is_a_power_calculation_and_the_design_it_proposes_is_the_expensive_one.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L271_the_statistics_bake/S2_the_systematics_budget_is_absent_by_name_and_present_as_a_matched_control.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L272_the_survey_that_was_a_memory/F1_the_outstanding_bake_list_was_surveyed_once_and_three_passes_were_needed_to_trust_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L273_the_cartan_bake/C1_the_weyl_closure_is_generic_to_cubics_and_the_match_is_D3_alone.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L274_the_harmonic_bake/H1_the_low_multipole_deficit_is_two_effects_and_the_ladder_imprint_dies_where_the_transfer_is_narrow.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L275_the_functional_analysis_bake/U1_the_field_bounces_and_the_corpus_asks_its_self_adjointness_question_at_one_boundary_only.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L276_the_representation_theory_probe/R1_a_clause_that_outruns_its_own_premise_and_the_counterexample_is_the_papers_own_grading.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L277_the_unclaimed_surface/U1_a_survey_that_needs_the_list_cannot_find_what_is_missing_from_the_list.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L278_the_involution_bake/I1_so6C_has_five_real_forms_and_the_omitted_one_admits_su3.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L279_the_symmetric_space_probe/S1_so42_is_not_another_real_form_it_is_the_substrates_own_dual.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L280_the_decidable_claims/D1_ds5_is_not_the_unique_maximally_symmetric_lorentzian_five_manifold.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L280_the_ladder_waiver_is_checked/K1_the_ladder_waiver_is_checked_against_the_continuum.py": {
@@ -261,6 +521,11 @@
    "receipts/L283_the_third_source_class/T1_the_papers_cite_the_receipts_decide_and_resources_is_where_the_proofs_live.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L536_frontier_placement/F1_resolved_content_sits_in_the_frontier_sections.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L551_register_integrity/R1_a_protected_row_was_corrupt_for_368_commits_and_the_corruption_satisfied_a_gate.py": {
@@ -288,9 +553,24 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L560_pins_into_moving_prose/P1_the_last_five_failures_were_pins_into_prose_that_later_correct_work_moved.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/L561_the_probe_was_the_defect/C1_item_45_answered_against_myself_the_rehoming_lost_nothing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L562_the_pin_test/P1_the_pin_test_run_the_spacing_follows_the_pin_so_the_ratio_does_not.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L802_stability_bracket/S1_the_stability_bracket_closes_the_needed_cell_is_covered.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L803_station9_neff/S1_the_cosmology_sector_rests_on_neff_and_never_names_it.py": {
@@ -333,6 +613,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L_probability/R1_the_whole_footprint_is_three_geometry_words.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L_probability/S10_the_sweep_for_exact_counts_could_not_contain_its_own_gate_and_the_class_doubled_in_the_receipts_written_after_its_pin.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -348,9 +633,19 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L_probability/S14_four_of_the_five_uncontrolled_zeros_were_a_false_negative_of_this_seats_own_proxy_and_the_fifth_had_the_read_controlled_and_not_the_counter.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L_probability/S17_the_cross_read_leaves_six_of_twenty_seven_open_and_all_six_are_identity_pins_so_the_residual_is_one_missing_clause_and_not_two_instruments.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S18_the_one_seven_one_was_never_a_rewriting_queue_and_the_grain_clause_cannot_ratify_forty_six_character_windows.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L_probability/S19_a_markup_carrier_cannot_be_repaired_by_splitting_it_and_the_proof_is_a_live_gate_standing_on_an_arm_that_names_no_subject_while_its_only_subject_bearing_arm_was_already_dead.py": {
@@ -366,6 +661,11 @@
    "receipts/L_probability/S21_a_pre_registered_negative_can_fire_without_reaching_the_claim_it_was_written_to_test_and_mine_did_while_the_order_was_wrong_about_both_defects_in_opposite_directions.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S23_four_items_and_every_one_was_mis_described_because_five_gates_stored_a_snapshot_of_a_rule_instead_of_the_rule.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L_probability/S27_my_mode_call_is_refuted_and_the_prefix_landed_in_the_gap_my_own_bimodality_claim_says_is_empty.py": {
@@ -391,6 +691,11 @@
    "receipts/L_probability/S32_fifty_six_keys_on_this_seats_own_claim_and_four_of_eight_registered_bands_missed_every_one_of_them_in_the_same_direction.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S33_the_repair_broke_two_things_the_ledger_could_not_see_a_caller_and_a_hash_and_both_were_measured_on_the_wrong_object.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/L_probability/S34_the_blind_read_scores_one_of_seven_and_the_direction_is_the_finding_because_a_base_rate_from_one_batch_is_a_sample_too.py": {
@@ -508,6 +813,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/L_probability/S7_the_paper_pins_are_read_by_reversing_the_clause_they_quote_and_only_one_in_four_would_notice.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/L_probability/S8_the_source_half_is_the_blinder_one_and_the_class_is_mostly_a_receipt_pinning_a_ledger_not_another_receipt.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -516,6 +826,21 @@
    "receipts/L_probability/S9_the_exposure_is_zero_so_the_count_judgement_was_right_and_the_class_was_already_registered_before_it.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P01_BH_causality/P1_the_trapped_surface_theorem_is_cited_as_a_theorem_and_never_as_an_open_test.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P01_BH_causality/P1_the_unruh_case_is_what_makes_the_criterion_completion_and_not_perspective.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P03_SdS_slicing/A6_item_58_resolves_split.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P03_SdS_slicing/P03_batch3_hot_front.py": {
@@ -533,6 +858,16 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P03_SdS_slicing/P03_the_symbol_T_carries_four_structural_referents.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P03_SdS_slicing/P03_the_symbol_w_carried_two_circles.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P05_groupoid/Q4_equianharmonic_vantages.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -543,9 +878,84 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P07_CR_framework/EUCNULL_continuous_null_definition.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P07_CR_framework/I7_conserved_charge_carries_three_objects_and_one_denies_the_others.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/L8_the_pencil.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/LIFT_euclidean_filter.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/O1_photon_sphere_nariai.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/O5_kappa_and_lyapunov.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/O6_eikonal_ringdown.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_at_the_Nariai_limit_the_photon_sphere_is_the_degenerate_horizon_and_the_Lyapunov_exponent_and_both_surface_gravities_run_to_one_rate_in_every_dimension.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_back_seam_is_the_laps_one_non_degenerate_horizon_and_its_surface_gravity_is_the_beads_own_acceleration_there.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_daughter_is_not_disconnected_and_the_page_curve_is_what_unitarity_requires.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_fourth_segment_moves_two_caption_clauses_and_no_drawn_curve_because_the_shift_is_four_parts_in_ten_thousand_of_the_bands_own_extent.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_lap_is_a_collapse_read_on_the_cosmic_clock_and_the_collapse_sheets_one_horizon_is_cosmological_in_signature.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_laps_fourth_segment_is_the_mass_functions_radiation_era_and_its_inner_edge_is_the_curvature_corrected_equality_radius.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_lift_on_the_bent_cut_is_a_second_number_beside_the_vacuum_bound_and_no_bead_condition_carries_the_radiation_coefficient.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/P07_the_trio_is_a_pair_because_the_foliations_umbilicity_and_the_photon_sphere_are_one_equation_on_any_static_sphere_and_what_merges_at_the_forced_member_is_kappa_with_lambda.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P07_CR_framework/photon_cross_test.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P10_canonical_time/P10_no_rescaling_discharges_the_log_and_the_one_mass_shift_that_does_is_the_curvature_offset.py": {
@@ -608,6 +1018,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P12_algebroid/A4_the_ledger_seven_swept.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P12_algebroid/A8_the_self_protecting_falsehood.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -623,9 +1038,24 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P13_boundary/P13_the_catalogue_needs_the_fields_own_mass_as_a_ninth_entry_and_on_the_nine_no_freedom_the_face_could_close_is_left_to_it_alone.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P13_boundary/P13_the_coupled_theorys_remaining_data_fall_inside_the_nine_so_every_freedom_the_face_could_close_is_closed_elsewhere_and_the_quantum_half_rests_as_a_rhyme.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P13_boundary/P13_the_induced_coupling_route_does_not_engage_because_the_constructions_cutoff_lies_below_its_own_spectral_gap_and_no_modes_remain_to_integrate_out.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P13_boundary/P13_the_nine_cover_a_sourced_classification_of_the_data_that_define_a_free_field_so_no_free_field_freedom_is_left_to_the_face_alone.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P13_boundary/P13_the_quantum_half_carries_a_selection_test_and_it_is_unmet_in_every_slot_because_the_form_closure_selects_the_same_member.py": {
@@ -641,6 +1071,11 @@
    "receipts/P13_boundary/P13_the_spectral_triple_route_over_the_leaf_is_closed_because_a_one_dimensional_base_carries_no_two_form_and_the_face_is_left_open.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P13_boundary/P13_the_state_entry_is_an_atom_on_the_domain_the_corpus_fixes_and_the_period_lies_outside_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P13_boundary/P13_the_thermal_trace_is_not_a_spectral_action_of_the_face_triple_because_its_generator_is_not_a_function_of_the_operator_and_the_construction_supplies_only_the_scale.py": {
@@ -676,6 +1111,11 @@
    "receipts/P14_matter_sector_paper/P14_naming_a_derived_object.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P14_matter_sector_paper/P14_the_constituent_count_is_conserved_on_every_static_member_and_the_twist_alone_violates_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/BRANCHPT_transmission_character.py": {
@@ -716,6 +1156,16 @@
    "receipts/P15_CR_cosmology/C27_the_number_bracketed.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C30_the_odd_even_half_is_shared.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C31_half_one_owes_a_rule.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/C32_half_one_is_model_selection.py": {
@@ -831,6 +1281,16 @@
    "receipts/P15_CR_cosmology/C68_all_twenty_seven_owed_rows_are_performed_and_none_is_held_so_the_owed_class_was_redundant_assertion_and_six_fall_in_the_computable_class_the_negative_asked_for.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C69_the_four_hundred_and_seventy_five_are_adjudicated_and_meaning_held_takes_none_of_them_so_three_of_four_pinned_numbers_miss_on_one_error.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C70_seventy_one_per_cent_of_the_two_hundred_and_seventy_two_held_rows_are_computable_so_the_negative_misses_by_sixty_one_points_and_my_band_by_twenty_nine_and_the_cost_inverts.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/C71_the_census_is_sixty_two_per_cent_ast_and_the_backlog_has_a_nearest_function_for_eighty_three_per_cent_but_the_fourteen_that_do_not_are_one_hole_and_a_cheaper_form_lowers_the_strict_count.py": {
@@ -1003,6 +1463,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_no_paper_fixes_the_primordial_normalisation_because_three_sentences_inherit_it_and_the_L_to_ell_map_is_a_projection_whose_width_passes_the_mode_spacing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_no_statistic_this_construction_can_build_resolves_the_two_channels_and_the_phase_step_dies_on_a_matched_width_control.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -1168,6 +1633,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_bare_peebles_equation_misses_cambs_derivative_by_the_hswitch_correction_and_the_escape_factor_has_a_minimum.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_baryon_density_does_not_absorb_the_damping_signature_because_an_envelope_and_a_peak_phase_direction_do_not_overlap.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -1276,6 +1746,11 @@
    "receipts/P15_CR_cosmology/P15_the_corpus_places_every_perturbation_source_before_the_branch_point_and_everything_after_it_is_transfer_so_nothing_already_built_supplies_anisotropic_content_on_the_expansion_leg.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_corpus_tensor_assignment_and_the_segments_unit_speed_support_are_two_objects_because_on_one_chart_the_two_equations_differ_by_exactly_the_radiation_constant.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_coupling_is_measured_and_negative_and_the_contribution_is_undetermined_because_its_input_is.py": {
@@ -1678,6 +2153,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_matter_temperature_equation_is_limited_by_the_cancellation_in_its_own_temperature_difference_and_the_compton_ratio_has_a_ceiling_at_one_half.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_model_difference_is_an_acoustic_contrast_difference_and_it_is_not_one_skys_luck.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -1751,6 +2231,11 @@
    "receipts/P15_CR_cosmology/P15_the_period_difference_null_is_not_significant_because_the_control_has_no_measurable_period_and_the_offset_is_exactly_a_phase_drift_at_fixed_ell_A.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_phase_is_already_carried_into_the_projections_variable_and_the_two_statements_of_the_sound_horizon_agree_identically.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_phase_is_the_driving_and_the_undriven_arms_agree.py": {
@@ -1843,6 +2328,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_rate_rule_reaches_the_projection_only_through_the_identification_because_P7_gives_the_lapse_the_rate_and_the_shift_the_appearance_as_distance.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_ratio_is_the_onset_in_imported_units.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -1898,6 +2388,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_residual_does_not_sit_at_ell_A_it_sits_four_per_cent_off_and_the_visibility_width_candidate_predicts_an_ell_dependence_the_ratio_does_not_have.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_residual_is_contrast_and_the_lensing_potential_is_derived.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -1916,6 +2411,11 @@
    "receipts/P15_CR_cosmology/P15_the_route_from_the_handover_amplitude_to_the_spectral_parameters_is_already_in_print_as_the_hbar_sentence_so_the_tilt_passes_exactly_and_horn_two_cannot_carry_it_at_all.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_seam_sec_envelope_means_is_the_front_chart_value_and_the_collapse_leg_ends_at_the_turnaround_instead_where_the_speed_is_zero_while_every_seam_carries_it_exactly_one.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_second_arm_actually_run.py": {
@@ -2053,6 +2553,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_term_the_leaf_adds_dominates_the_matter_term_everywhere_inside_the_lap_with_equality_forced_onto_the_back_chart_value_so_the_vacuum_reading_commits_to_its_strong_form.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_third_peak_deficit_is_radiation_driving_and_both_routes_to_the_equality_agree.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -2101,6 +2606,11 @@
    "receipts/P15_CR_cosmology/P15_the_two_channels_compose_multiplicatively_and_the_pair_is_flat_where_the_excess_grows.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_two_data_are_one.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_two_instruments_hold_the_same_basis_the_step_settles_and_the_h0_sign_difference_was_the_function_and_the_locus_while_the_matter_densitys_is_not_the_geometry.py": {
@@ -2258,6 +2768,11 @@
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
     "unmeasured": true
    },
+   "receipts/P16_cosmogenesis_paper/P16_CR_makes_no_Neff_prediction_because_it_fixes_a_place_and_not_a_coupling.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
    "receipts/P16_cosmogenesis_paper/P16_Yp_freezeout.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
@@ -2296,6 +2811,16 @@
    "receipts/P18_CR_synthesis/P18_section_tens_counts_measured_four_hold_under_the_papers_own_convention_and_two_have_no_enumerable_subject.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49154020187",
     "since": "9541c988eb097bb7876d8de78a3a6fa8dec04de8",
+    "unmeasured": true
+   },
+   "receipts/RP_34_gr/G1_the_arrival_path_metric.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
+    "unmeasured": true
+   },
+   "storyboard_receipts/L8_the_pencil.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49156712726",
+    "since": "b55e977b567f3b1dc399fc2885098f937325dcba",
     "unmeasured": true
    }
   },
