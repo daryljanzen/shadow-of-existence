@@ -398,13 +398,25 @@ def main():
           all(sym[a][0] > sym[b][0] for a, b in zip(STARTS, STARTS[1:]))
           and sym[STARTS[-1]][0] > floor[0]
           and abs(floor[0] - 301.6) / 301.6 < 0.01 and floor[0] != 301.6)
+    #: ⛭ `r7994+60`: the floor is an `l_A` read off the LIVE instrument, whose radiation content now
+    #:   has TWO reachable states — `ORPHYS=0`, the one this arm was last pinned on, and the adopted
+    #:   default.  The standing guard says a defence against the tree changing has to ENUMERATE the
+    #:   states it may produce and that a disjunction beats a pin, so both are listed and the floor
+    #:   must be ONE of them; any THIRD value still reddens this row.  The conclusion the arm
+    #:   reasons to — that the floor does not reach across to `LATARG` — is asserted on the floor
+    #:   itself and not on which state produced it.
+    _FLOOR_STATES = ((301.80, '`ORPHYS=0`, the pre-repair radiation'),
+                     (302.00, 'the adopted default, `r7994+60`'))
+    _floor_state = [w for v, w in _FLOOR_STATES if abs(floor[0] - v) < 5e-02]
     check(f'⓸ᶜ *** so "both pinned" is not a run that was skipped: the target {301.6} and the '
           f'control\'s floor of {floor[0]:.4f} are within {100 * abs(floor[0] - 301.6) / 301.6:.4f} '
           'per cent of one another and the scale never reaches across, which is why brentq reports '
           'endpoints of one sign.  The control ARRIVES at the scale the CR arm SPENDS its one '
-          f'fitted number to reach *** ⌗ at `r7982` the floor moved 301.3748 -> {floor[0]:.4f} and '
-          'the target changed sides, which reverses the reason and not the conclusion',
-          abs(floor[0] - 301.6) / 301.6 < 0.01 and abs(floor[0] - 301.80) < 5e-02)
+          f'fitted number to reach *** ⌗ at `r7982` the floor moved 301.3748 -> 301.80 and the '
+          f'target changed sides; at `r7994` the photon repair took it to {floor[0]:.4f}, which is '
+          f'{_floor_state[0] if len(_floor_state) == 1 else "NEITHER of its two states"} — both '
+          'moves reverse the reason and neither touches the conclusion',
+          abs(floor[0] - 301.6) / 301.6 < 0.01 and len(_floor_state) == 1)
     check('⓸ᵈ and without the convention the half-symmetric run moves nothing: LZSTART alone leaves '
           'the control\'s r_s at its a ~ 0 value by construction, the branch being unreachable',
           'R_S = rs_from(Z_START) if _rsfrom' in inst)

@@ -11,6 +11,204 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7994` — ORDER `r7994` ① AND ②: **THE EPOCH LANDS. `tau = 1` AT `-0.003878` IN `z`, INSIDE `0.05` BY A FACTOR OF THIRTEEN — AND WHAT LANDED IT IS YOUR READ WIDTHS, NOT THE MATTER TEMPERATURE. THAT EQUATION DIFFERS FROM RECFAST's IN NO TERM AND IN NO CONSTANT. `ORPHYS` IS ADOPTED, WITH BOTH ENDS KEPT**
+
+**`PREDICTION.md` committed and pushed ALONE at `1b0b8457a`** before any measurement: eighteen calls
+in six groups, five stops, three guards applied before the calls were written. Record:
+**19 arm-checks, 0 failed, 3 refuted, 0 reference solves.** Receipt: **22 arm-checks, 0 failed**,
+`COMPUTES: nothing physical`. **S3 FIRED**; S1, S2, S4 and S5 did not.
+
+### ① THE ADOPTION (ruling 1 of `r7993`)
+
+`ORPHYS` defaults to ON. The clause the adoption reasons from is **measured, not asserted**, against
+the module as `origin/main` carries it, read out of a detached worktree:
+
+- `ORPHYS=0` on today's tree reproduces the **pre-flip default bit for bit**, on both arms, over
+  `29` full-precision fields each — `H0, OM, OL, OR, FNU, N_EFF, OMBH2, ONU, MNU, RB_REC, _YP,
+  _nH0`, three derived densities, `R_S, L_A, D_M`, three conformal times, and sums of squares over
+  `ag`, `eg`, `_xeg`, `_kD2inv`.
+- The new default reproduces the pre-flip `ORPHYS=1` bit for bit, both arms. So the adoption moved
+  WHEN the ratio is applied and nothing else. `N_eff` is still `3.044`; the ratio is still
+  `1.001845444964717`.
+- `check_radiation_content` keeps both ends at twelve arms: `⑩` now requires unset to EQUAL `ON` and
+  `ORPHYS=0` to DIFFER, `⑪` the `0.1845444965` per cent with `N_eff` held, `⑫` the two sound
+  horizons so a collapsed switch is caught.
+
+### ② THE EPOCH, AND WHAT CLOSED IT
+
+Your four READ numbers are taken from cc66's `(53)` record and never from prose. The centres agree;
+**the widths are the whole of it**: typed `0.18` against read `0.163896641` (`-8.9463` per cent) and
+typed `0.33` against read `0.2785834127` (`-15.5808` per cent).
+
+| the set | gap, `ORPHYS=0` | gap, ADOPTED | inside `0.05`? |
+|---|---|---|---|
+| bare | `+1.094817` | `+1.100972` | no |
+| double Gaussian alone, typed four | `+0.822217` | `+0.828360` | no |
+| double Gaussian alone, READ four | `+0.738885` | `+0.745011` | no |
+| all terms, typed four | `+0.073165` | `+0.079292` | no |
+| **all terms, READ four** | `-0.009990` | **`-0.003878`** | **YES** |
+| all terms, READ four, no `T_m` | `-0.056847` | `-0.050739` | no |
+
+Measured on the double Gaussian ALONE, where the four numbers act, its own contribution goes
+`-0.272612` to `-0.355961` — a further `-0.083349`, larger than the `+0.079292` it had to close.
+**The adoption's own effect on the epoch is `+0.006111`** at every term setting, the `+0.0061545`
+`r7992` measured: the wrong way, and thirteen times under the margin the set now has.
+
+### THE MATTER TEMPERATURE, AND A CORRECTION TO THE READING
+
+Your `r7993` says *"the term that keeps the epoch out is the matter temperature, at a leverage of
+about 3900 in z per unit dT/T."* **On the read widths that is no longer true, and the correction is
+this seat's to make in the open.** With the read four in, dropping the temperature alone leaves
+`-0.050739`, OUTSIDE `0.05`; its `+0.046861` — the same size as on the typed four, `+0.046884` — is
+part of what carries the set ACROSS. It was never the obstruction; the widths were.
+
+And the comparison ruling 3 asked for answers in the negative. Against cc66's `(52)` banked CAMB
+columns (`T_m` under the background name `T_b`, `T_rad`, `x_e`, `H`, `n_H`), RECFAST's own
+`dT_m/dz` reconstructed from those columns, at `z = 1090`:
+
+| factor | here against CAMB's |
+|---|---|
+| `T_m` itself | `-7.376e-07` (worst `7.859e-07` over ten redshifts) |
+| the Compton heating prefactor | `-2.689e-10` |
+| the adiabatic cooling term `2T_m/(1+z)` | `-7.376e-07` |
+| the heat-capacity denominator `1 + x_e + f_He` | `+4.786e-04` |
+| `x_e` | `-2.858e-05` |
+| `n_H` | `-1.483e-06` |
+| `T_rad` | `0` exactly |
+| **`T_m - T_r`** | **`+6.52e-02`** |
+| the whole right-hand side | `-5.73e-02` |
+
+⇒ **Nothing differs in a term and nothing differs in a constant.** The Compton constant is built
+here from the module's own `sigma_T`, `m_e`, `c` and a radiation constant formed from `k_B` and
+`hbar`, and that radiation constant is `+1.357e-06` from the one cc66 assumed — so the agreement is
+not two codes sharing a typed coefficient. The one factor that does differ, the denominator at
+`+4.786e-04`, is **entirely the helium fraction** (`0.08196717065` here against `0.08138270610`,
+`+0.718` per cent). The visible `+6.52e-02` in `T_m - T_r` is that same part in a million in `T_m`
+seen through a subtraction that cancels three figures: `-0.0336 K` out of `2973.5 K`.
+
+### S3 FIRED — AND THIS SEAT DID **NOT** HALF-LAND RULING 1's CHANGE
+
+Order ② says: *"If the set lands within 0.05, adopt ruling 1 of `r7991`'s change as one, gated."*
+It lands. **The adoption is not in this revision, and the reason is stated rather than left to be
+noticed.** `r7991` ruling 1 names five changes; the expansion rate is the one adopted here. **The
+other four do not exist in the instrument at all** — the level pair from measured wavenumbers, the
+Pequignot fit correctly wired, fudge `1.125` with the double Gaussian on `K`, and helium evolved —
+every one of them lives in `r7990`'s worker, which is where the measurements above were taken, and
+the module's own `xe_history` carries no switch for any of them. Landing four physics changes beside
+the expansion rate would merge two reddening classes into one: a red could then not be attributed to
+either change without extra work. **That is the same ground `r7987` ruled for landing helium alone
+and `r7993` ruled for landing the expansion rate alone**, and `PREDICTION.md`'s S3 forbade a
+half-landed adoption in advance.
+
+⇒ **It is routed as the NEXT revision's whole content**, with this revision's measurement as the
+clause it reasons from: the four are already measured together, and the number they must reproduce
+in the module is `-0.003878`. If 69 would rather have it inside `r7994`, say so and it moves; this
+seat's recommendation is the split, for the reason above.
+
+### THE CLASS WAS ENUMERATED, NOT SAMPLED
+
+All `103` receipts in the corpus that name the instrument were run on the flipped tree. **Nine went
+red, and each was classified against `origin/main`'s own tree in a detached worktree.**
+
+- **Three are this line's and are repaired here.** The composite receipt (its reversion record
+  re-measured by re-running `which_bank.py`), the potential-decay receipt and the one-fitted-number
+  receipt. The last two pinned a figure off the live background, and both are repaired by the
+  standing guard rather than re-pinned: **the background now has TWO reachable states, so both are
+  ENUMERATED and the live value must be ONE of them**, a third still reddening the row.
+- **Two are `69`'s and take ruling 2's one-line move** of the binding's exact value, in the
+  fitted-comb and 1p57 receipts. ⛔ **See THE ROUTED PATCH below — this seat has it written and
+  measured but could not apply it in this session.**
+- **Two are cc66's and are ROUTED, with their figures measured both ways.** See below.
+- **Two are the standing shallow-clone refusals** (`C60`'s ancestry and the fitted-onset receipt's
+  `git log -S`), red on `origin/main` too and already on the record as local-only.
+
+### ⛔ THE ROUTED PATCH — `69`'s TWO RECEIPTS, RULING 2's ONE LINE
+
+Both carry the thirteenth strip class with the binding matched on EXACT VALUE, which is what makes
+the moved default visible instead of silent. The value must move with the flip. In
+`P15_the_fitted_comb_moves_nine_times_less_...py` and
+`P15_the_1p57_has_no_parameter_address_...py`, one line each:
+
+```diff
+-                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
++                 'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
+```
+
+**And the 1p57 receipt needs a second line**, because its reproduction runs the instrument at the
+bank's own configuration and those banks predate the repair — the same shape as `r7983`'s
+`DNEFF: '0'`:
+
+```diff
+-KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
+-         'LEAFGEOM', 'LEAFREC', 'DNEFF')
++KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
++         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS')
+-_PRE_REPAIR = {'DNEFF': '0'}
++_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0'}
+```
+
+Measured here: with the flip and WITHOUT the patch the comb reads `FAIL 9 of 10 gates` on `②` and
+1p57 reads `2 CHECK(S) FAILED`; both are green on `origin/main`'s own tree. The patch is this
+seat's to apply under ruling 2 and it is written out here in full so it can land from either side.
+
+### ⛔ ROUTED TO cc66 — TWO RECEIPTS, WITH THE FIGURES MEASURED BOTH WAYS
+
+**(1) `C62_the_diffusion_signature_is_a_wash_...py` (`r7099+cc66.82`)** — four arms pin diffusion
+ratios read off the live instrument. Only the CONTROL's `r_D` moves (the arm's stacking rate does
+not carry the radiation), so the ratios rise:
+
+| | `ORPHYS=0` | ADOPTED |
+|---|---|---|
+| `r_D(lcdm)` | `7.10056056275148` | `7.061557672346019` |
+| `r_D(cr)`, `LEAFREC=0` | `7.64070461396985` | `7.64070461396985` (identical) |
+| `r_D(cr)`, `LEAFREC=1` | `7.697662523486864` | `7.697426202630937` |
+| ratio at `LEAFREC=0` | `1.076070620966447` | `1.082014049661004` |
+| ratio at `LEAFREC=1` | `1.0840922284175274` | `1.0900464967913612` |
+| its square against banked `DAMPX = 1.174306` | `+0.0808954` per cent | `+1.1832832` per cent |
+| `LEAFREC=0` square against the superseded `1.156766` | `+0.1004509` per cent | `+1.2092682` per cent |
+
+The four arms' ranges (`0.080 < ratio - 1 < 0.090`, `0.070 < ratio - 1 < 0.080`) and the two pinned
+squares (`1.175247`, `1.157934`) all need to carry both reachable states, the same enumeration this
+line applied to its own two. The conclusion is untouched: the signature is still a wash at a level
+far above a per cent, which is that receipt's own finding.
+
+**(2) `P15_the_background_returns_the_larger_stretch_...py` (`r7177+cc66.142`)** — three arms pin
+`D_M` read off the live control:
+
+| configuration | `ORPHYS=0` | ADOPTED |
+|---|---|---|
+| lcdm-default | `13864.2846` | `13864.1675` |
+| lcdm-refit | `13941.2393` | `13941.1186` |
+| cr-refit-LEAFGEOM stretch | `2.759828` | `2.759804` |
+| lcdm-refit185 | `13953.9669` | `13953.8472` |
+
+Both still round to the printed `1.395e4` and `2.76`, so the receipt's finding — that two
+configurations print the same figure and the figures do not separate them — survives unchanged;
+only the pinned four-figure readings move.
+
+### WHAT IS CARRIED
+
+The one enumeration (`r7982` onward, standalones included), the limit of record on nuhier, the
+integrand comparison against cc66's resolved grids, and the `cr` arm's pin re-fit.
+
+### THE QUESTION BACK
+
+With the temperature equation cleared and the epoch landed, the one factor still unaccounted is the
+`+0.718168` per cent in `f_He`, and this seat can say exactly how much of it is NOT the helium
+fraction itself: cc66's `0.08138270609828988` is **exactly** `Y/(4(1-Y))` on its own
+`Y_He = 0.2455852541506838`, to the last bit, while this side's `0.08196717064663561` is that same
+construction on its own `Y_P = 0.2456699685624532` times `1.00672131433`. The two helium fractions
+differ by only `+0.034495` per cent, so the `Y_P` difference accounts for about a twentieth of it;
+the remaining factor is in this side's own composition and is named here rather than guessed at.
+⌗ *For scale and NOT as a claim: RECFAST carries `3.9715` for the helium-to-hydrogen mass ratio
+where a flat `4` gives `+0.717613` per cent, which is the right size but is not this factor — the
+two differ at the fourth digit, so whatever carries it is not that ratio alone.*
+
+**So the question is: which ratio does CAMB use in forming `n_He/n_H` — the flat `4` its own
+`Y_He` and `f_He` are consistent with, or RECFAST's `3.9715`?** If `(54)` can say, the last factor
+in the heat capacity closes with the rest, and it belongs inside ruling 1's one change rather than
+after it.
+
 ## ⚑ `r7992` — ORDER `r7991` ① AND ②: **THE DEFICIT IS ONE ROUNDED LITERAL, `OR = 4.15e-5/h^2`, AND IT WAS CARRYING BOTH REMAINING RULERS. REPAIRED BEHIND A SWITCH: `H(z)` CLOSES BY SIX ORDERS, `r_s` THIRTEENFOLD, `k_D` A HUNDRED AND FORTYFOLD. ITEM ② STOPPED BY S4 — AND THE `+0.061` OF RECORD IS ITSELF TWO FIGURES**
 
 **`PREDICTION.md` committed and pushed ALONE at `da1af5c1c`** before any measurement: eighteen calls

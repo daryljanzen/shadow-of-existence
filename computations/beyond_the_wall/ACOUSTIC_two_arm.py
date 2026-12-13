@@ -283,8 +283,13 @@ if DNEFF:
 #   ionisation module's own `T0`, `k_B`, `hbar` and `Mpc_m` plus Newton's constant.  The only new
 #   literal is `G`.  The import sits INSIDE the branch, so at the default nothing is imported here
 #   and the module's import order is the one that was there.*
-# ⌗ *Default `0` = byte-identical.  `corpus/check_radiation_content.py` gains the third reading.*
-ORPHYS = os.environ.get('ORPHYS', '0') == '1'
+# ⌗ *ADOPTED AT r7994, at 69's order r7994 ① and its ruling 1 of r7993: the default is now ON.
+#   The adoption does NOT wait on the epoch, because nothing about the photon density depends on the
+#   recombination history -- the same clause that let helium land alone at r7987.  `ORPHYS=0` reaches
+#   the pre-repair instrument EXACTLY, which is the clause the adoption reasons from and the clause
+#   `corpus/check_radiation_content.py` asserts: the old rows stay reproducible from the command that
+#   made them, and only the DEFAULT moves.*
+ORPHYS = os.environ.get('ORPHYS', '1') == '1'
 if ORPHYS:
     #: ⌗ *the same `sys.path` insert the opacity block below makes, repeated INSIDE this branch
     #:   so that at the default nothing is imported and nothing is inserted -- the module's import

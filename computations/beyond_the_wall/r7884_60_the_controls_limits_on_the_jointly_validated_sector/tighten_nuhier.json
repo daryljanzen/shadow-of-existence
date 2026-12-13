@@ -54,6 +54,10 @@
    "byname_passes": true,
    "exact_red": true
   },
+  "ORPHYS's default": {
+   "byname_passes": true,
+   "exact_red": true
+  },
   "QMAXNU's default": {
    "byname_passes": true,
    "exact_red": true

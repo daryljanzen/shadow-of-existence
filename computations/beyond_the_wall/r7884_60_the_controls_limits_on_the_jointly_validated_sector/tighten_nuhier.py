@@ -126,7 +126,10 @@ NAMES_R7988 = {'_yhe_k'}
 #:   guards it is pinned by VALUE rather than swept by name -- because it carries a DEFAULT, and a
 #:   default swept by name is exactly the hole this file exists to show.
 BLOCKS_R7992 = {'ORPHYS'}
-EXACT_R7992 = {'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'"}
+#: ⛭ the VALUE moved at r7994, when 69's ruling 1 of r7993 adopted the repair: the default is now
+#:   ON, and `ORPHYS=0` is what reaches the pre-repair instrument.  Pinning the binding by VALUE is
+#:   what makes that move visible here instead of silent.
+EXACT_R7992 = {'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'"}
 
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
@@ -152,8 +155,8 @@ CONTROLS = [
     #: its test's name, so the only difference is the binding -- which by-name stripping cannot
     #: see and the exact value refuses.  That is the hole, both ways, on a switch added after the
     #: machinery was written.
-    ("ORPHYS's default", ("os.environ.get('ORPHYS', '0') == '1'",
-                          "os.environ.get('ORPHYS', '1') == '1'")),
+    ("ORPHYS's default", ("os.environ.get('ORPHYS', '1') == '1'",
+                          "os.environ.get('ORPHYS', '0') == '1'")),
 ]
 FAILS = []
 

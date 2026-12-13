@@ -169,9 +169,13 @@ def main():
     #: ⛭⛭ r7992+60 at 69's RULING 2 (`r7991`): the deficit `r7990` ② found in `H(z)` is ONE
     #:   rounded literal, `OR = 4.15e-5/h^2`, which codes a photon density `0.18420456` per cent
     #:   below `omega_gamma` at the measured `T_CMB`.  `ORPHYS=1` forms it from the temperature
-    #:   instead.  ⛔ *It is NOT the default -- `r7991` ruling 1 defers adoption to the revision
-    #:   where the epoch lands -- so what these arms assert is that the switch is INERT off and
-    #:   REACHABLE on, which is the pair a later adoption will have to keep.*
+    #:   instead.  ⛭⛭ ADOPTED at `r7994+60`, at 69's order `r7994` ① and its ruling 1 of `r7993`:
+    #:   it is now the DEFAULT, on the clause that nothing about the photon density depends on the
+    #:   recombination history, which is the same clause that let helium land alone at `r7987`.
+    #:   ⛔ *So what these arms assert is the pair the adoption REASONS FROM, not the presence of
+    #:   the new default on its own: the default is the repaired instrument, and `ORPHYS=0` still
+    #:   reaches the pre-repair one EXACTLY, so every row banked before `r7994` stays reproducible
+    #:   from the command that made it.*
     pgot = {}
     for label, extra in (('ORPHYS unset', {}), ('ORPHYS=0', {'ORPHYS': '0'}),
                          ('ORPHYS=1', {'ORPHYS': '1'})):
@@ -182,14 +186,16 @@ def main():
         print('    %-14s  Omega_r %.12e   N_eff %.10f   r_s %.10f'
               % (label, pgot[label]['orad'], pgot[label]['n_eff'], pgot[label]['rs']))
     pu, p0, p1 = pgot['ORPHYS unset'], pgot['ORPHYS=0'], pgot['ORPHYS=1']
-    arm('⑩ the photon repair is OFF by default and inert when set off: unset and `ORPHYS=0` '
-        'agree on the radiation density, `N_eff`, `r_s` and `k_D` to the last bit',
-        pu['orad'] == p0['orad'] and pu['n_eff'] == p0['n_eff']
-        and pu['rs'] == p0['rs'] and pu['kd'] == p0['kd'],
-        'Omega_r %.12e both ways' % pu['orad'])
-    arm('⑪ and it is REACHABLE on, raising the radiation density by `0.1845444965` per cent '
-        'while leaving `N_eff` at the reference`s value -- which is what makes it a photon '
-        'normalisation and not another `N_eff` knob',
+    arm('⑩ the photon repair is ON by default and the pre-repair instrument stays exactly '
+        'reachable: unset and `ORPHYS=1` agree on the radiation density, `N_eff`, `r_s` and `k_D` '
+        'to the last bit, and `ORPHYS=0` differs from both on the radiation density',
+        pu['orad'] == p1['orad'] and pu['n_eff'] == p1['n_eff']
+        and pu['rs'] == p1['rs'] and pu['kd'] == p1['kd'] and pu['orad'] != p0['orad'],
+        'Omega_r %.12e unset and on, %.12e off' % (pu['orad'], p0['orad']))
+    arm('⑪ and the adopted default carries the repair at its measured size, raising the radiation '
+        'density by `0.1845444965` per cent over `ORPHYS=0` while leaving `N_eff` at the '
+        'reference`s value -- which is what makes it a photon normalisation and not another '
+        '`N_eff` knob',
         abs(100.0 * (p1['orad'] / p0['orad'] - 1.0) - 0.1845444965) < 1e-09
         and abs(p1['n_eff'] - TARGET) < 1e-09,
         'Omega_r up %+.10f per cent, N_eff %.10f'
@@ -204,7 +210,7 @@ def main():
     print('\n  %d arm(s) checked, %d failed' % (12, len(FAILS)))
     if FAILS:
         print('  ⛔ THE INSTRUMENT`S RADIATION, PHOTON OR HELIUM CONTENT IS NOT WHAT `r7981`, '
-              '`r7987` AND `r7991` RULED.')
+              '`r7987`, `r7991` AND `r7993` RULED.')
         return 1
     print('  the instrument carries N_eff = %.10f and Y_P = %.10f by default, at zero mass.'
           % (u['n_eff'], hu['yp']))

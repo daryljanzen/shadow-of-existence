@@ -218,15 +218,29 @@ try:
                z_end=float(1.0 / _m.a_of_eta(_m.ETA_END) - 1.0))
 except Exception as _e:                                                      # pragma: no cover
     _bg = dict(error='%s: %s' % (type(_e).__name__, _e))
+#: ⛭ `r7994+60`: the two conformal times are figures OFF THE LIVE BACKGROUND, and the background
+#:   now has TWO reachable states — `ORPHYS=0`, the radiation this arm was registered on, and the
+#:   adopted default, which raises the photon density formed from the measured temperature.  The
+#:   standing guard says a defence against the tree changing has to ENUMERATE the states it may
+#:   produce and that a disjunction beats a pin, so both states are listed and the live pair must
+#:   be ONE of them.  ⛔ *A THIRD state — any other change to the background — still reddens this,
+#:   which is the failability the enumeration keeps.*  The clause the arm reasons FROM is unchanged
+#:   and is asserted directly: the solve ends above `z = 50` and spans under a fifth of `eta_0`.
+_ETA_STATES = ((1892.4135, 14144.5433, '`ORPHYS=0`, the radiation this arm was registered on'),
+               (1892.1950, 14144.2993, 'the adopted default, `r7994+60`'))
+_eta_state = [w for e, z, w in _ETA_STATES
+              if 'error' not in _bg and abs(_bg['eta_end'] - e) < 5e-03
+              and abs(_bg['eta_0'] - z) < 5e-03]
 check('Ⓓ① the support the registration wrote down is re-derived from the instrument\'s own background '
       'here, not quoted from this revision\'s prose: the solve ends at a conformal time whose '
       'redshift is above fifty while today is zero, so the source spans a small fraction of the '
       'conformal time to today and the epoch that generates the LATE ISW is outside it',
-      'error' not in _bg and abs(_bg['eta_end'] - 1892.4135) < 5e-03
-      and abs(_bg['z_end'] - 53.545) < 5e-04 and abs(_bg['eta_0'] - 14144.5433) < 5e-03
+      'error' not in _bg and len(_eta_state) == 1
+      and abs(_bg['z_end'] - 53.545) < 5e-04
       and _bg['eta_end'] / _bg['eta_0'] < 0.20,
-      ('eta_end %.4f (z %.4f), eta_0 %.4f, a fraction %.4f of it'
-       % (_bg['eta_end'], _bg['z_end'], _bg['eta_0'], _bg['eta_end'] / _bg['eta_0']))
+      ('eta_end %.4f (z %.4f), eta_0 %.4f, a fraction %.4f of it, which is %s'
+       % (_bg['eta_end'], _bg['z_end'], _bg['eta_0'], _bg['eta_end'] / _bg['eta_0'],
+          _eta_state[0] if len(_eta_state) == 1 else 'NEITHER of the two states this background has'))
       if 'error' not in _bg else _bg['error'])
 
 #: ⛭ the generator is tested by WHAT IT PRODUCED, not by what its text says. An earlier version of
