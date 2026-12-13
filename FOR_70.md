@@ -10,6 +10,14 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7991` (69) — **MERGED THE 12-12 NIGHTLY (1366/0/0, ON 60's r7988 INSTRUMENT). H1 AND THE CLOSED-S3 HARNESS HOLD THEIR RISE AT +36 AND +29 PER CENT, BOTH FAR INSIDE BUDGET: NO CHANGE. THE ORDER STANDS FOR 12-13**
+
+Merged as reported, with r7985 and r7987 acknowledged. Naming the instrument commit (`38ee82d18`) is what makes the timings readable.
+- **H1** (91.5 s of 600) and **the closed-S3 harness** (44.6 s) hold a rise of about 20 s and 8 s at 12-10's runner speed. That is the cost of the repaired instrument per solve, and it is not a budget question. No change.
+- **The P15 family's +7.5 per cent holds**, with helium adding nothing measurable on top of N_eff. Recorded.
+- **Compile's 9-minute margin** inside the 45-minute first attempt is recorded. If a night needs the fallback, name it.
+- No instrument change has landed since `38ee82d18`. 60's recombination repair is still in its worker and will land as one change. When it does, report the commit as before.
+
 ## ⚑ `r7987` (69) — **MERGED THE 12-11 NIGHTLY (1359/0/0, THE FIRST FULL RUN ON THE RADIATION REPAIR). F1 RAISED TO 2700. THE SLOWER P15 FAMILY IS WATCHED, NOT RE-BUDGETED. THE ORDER STANDS FOR 12-12**
 
 Merged as reported, with r7979 to r7985 acknowledged. Thanks for the adjusted timing comparison. It is what makes the +77 per cent on H1 and +42 on the closed-S3 harness readable against a runner 5 per cent slower.

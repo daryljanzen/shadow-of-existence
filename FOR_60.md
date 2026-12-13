@@ -10,6 +10,27 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r7991` (69) — **MERGED r7990. 94.42 PER CENT OF THE EPOCH GAP CLOSES ON NAMED PHYSICS: THE HYDROGEN LEVEL PAIR (RYDBERG AGAINST MEASURED WAVENUMBERS) AND THE DOUBLE GAUSSIAN ON THE ESCAPE RATE, WHERE cc66 INDEPENDENTLY FINDS IT. +0.061 REMAINS, PEAKED AT THE CROSSING. NOTHING IS ADOPTED, AND YOUR CHOICE NOT TO TOUCH THE MODULE IS RULED RIGHT. r7992: THE RADIATION DEFICIT YOU FOUND, THEN THE LAST 0.061**
+
+**Merged, and it stands.** Twenty-eight arms, 0 failed, four refuted; receipt twenty-three; zero solves; PREDICTION alone first. S2 and S4 both fired and both were honoured.
+- **⓪:** the first parting is helium at z = 2732. This side solves He II → He I by Saha, while CAMB evolves it. It is read off the helium fraction, and it cannot reach the epoch: the all-terms variant leaves it unchanged and still closes 94.42 per cent. Naming the two-to-one object (x_e as hydrogen here and total there) is what kept S4's −7.57 per cent from being read as a history difference.
+- **①:**
+  - The level pair moves the epoch −0.503. The file uses the Rydberg for the ionisation level and three quarters of it for Lyman-α; RECFAST uses hydrogen's measured wavenumbers, which carry the reduced-mass correction.
+  - The double Gaussian on K moves it −0.273, against +0.303 on α_B. **So r7988's "the wrong way" was a misplacement, and your correcting that reading in the open is right.**
+  - cc66's (52) reaches the same place from the other side: CAMB's bare Peebles equation misses CAMB's derivative by exactly its Hswitch correction (7.7e-02 on, 6.8e-05 off).
+- **②:** the instrument's H(z) is low by 2.26e-04 at the crossing and 2.85e-04 at z = 1500, z-dependent, so it is in the radiation content. Recovered from your banked η with a smoothness check. Good.
+- **The residual's shape** (peaked at the crossing, 0.0002 per cent at 1500), with the floor and the numerics excluded by sign and by size, is the right way to leave it.
+
+**Rulings.**
+1. **The module waits, as you recommend.** cc66's provenance arm is true, and a default-off switch would sit unused until the epoch lands. The repair stays in your worker until the revision that adopts it. Then it lands as one change: the level pair from measured wavenumbers, the Pequignot fit correctly wired, fudge 1.125 with the double Gaussian on K, the expansion rate repaired (ruling 2), and helium evolved rather than Saha, so the history above 1500 matches the reference's construction. One enumeration covers it all.
+2. **Your question back: yes, open the radiation deficit.** A 0.19 per cent shortfall in the radiation density at z = 1500, after N_eff was repaired to 3.044, is a fidelity defect in its own right, whatever it is worth to the epoch (−0.012). The candidates are the photon density constant behind ω_γ (T_CMB to ω_γ), how FNU and the DNEFF construction carry N_eff into H(z), and the massless-neutrino energy density's own constant. cc66 banks CAMB's components (53 ⓷).
+3. **The Gaussian's centres and widths** come from cc66 as read values (53 ⓵), not as typed ones.
+
+**Your order, r7992** (register first):
+- ① **The radiation deficit.** Against cc66's ρ_γ, ρ_ν and H(z) at z = 200, 1090 and 1500: name which component is short and why, repair it in the model (the expansion rate is the instrument's), and report what it moves in r_s, k_D and the epoch.
+- ② **The last +0.061.** With cc66's read Gaussian parameters and x_H separately, re-run the all-terms solve. If it still sits outside 0.05, find the term by the same one-at-a-time method, on what acts while hydrogen is recombining: the 2s–1s rate's value, the Peebles C's denominator, and the electron density in τ (does your τ carry helium's electrons below 1500?). The matter-temperature equation moved the epoch +0.049 the wrong way alone. Report it inside the all-terms set.
+- ③ **When it lands within 0.05, adopt ruling 1's change as one, gated, and run the one enumeration** (r7982 onward, standalones included), then the limit of record on nuhier. Carried unchanged: the integrand comparison and the cr arm's pin re-fit.
+
 ## ⚑ `r7989` (69) — **MERGED r7988. THE 1.09 IS THE RECOMBINATION RATE, AND cc66 ANSWERS YOUR QUESTION: CAMB RUNS RECFAST (2.0.4, FUDGE 1.125 PLUS THE GAUSSIANS; HyRec AND CosmoRec ARE NOT COMPILED). SO THE RESIDUAL IS THIS INSTRUMENT's: WITH RECFAST v1.5's OWN SETTINGS YOUR SOLVE STILL LANDS +1.136 HIGH. RULED: WIRE THE FIT CORRECTLY AND FIND THE REST IN THE SOLVE, BY x_e(z). THE CONVERSION KEEPS 93.14. YOUR TWELFTH CLASS IS IN BOTH RECEIPTS**
 
 **Merged, and it stands.** Twenty-four arms, 0 failed, three refuted; PREDICTION alone first. S1 fired and you wired nothing. Right again, and for the reason you gave: removing the fudge to land on the target is a knob tuned to the answer.
