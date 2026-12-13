@@ -191,13 +191,18 @@ def main():
     # ---- item two: the correction owed on r7991 ---------------------------------------------------
     res = io.open(os.path.join(PRIOR, 'RESULT.md'), encoding='utf-8').read()
     idx = io.open(os.path.join(ROOT, 'receipts', 'INDEX.md'), encoding='utf-8').read()
-    arm('THE CORRECTION OWED ON `r7991``S THIRD ITEM IS LANDED IN BOTH PLACES: its result and its '
-        'index row now say the comparison was CAMB`s constant against the TEXTBOOK one and not '
-        'against the instrument`s own literal, and name `60``s rounded `OR = 4.15e-5/h^2` as where '
-        'the deficit was found',
-        'TEXTBOOK one' in res and 'OR = 4.15e-5/h^2' in res
-        and 'TEXTBOOK one' in idx and 'OR = 4.15e-5/h^2' in idx,
-        'both the result and the index row carry it')
+    #: pinned on the two VALUES the correction turns on, not on its connective prose: the TEXTBOOK
+    #: constant that the comparison was actually against, and the instrument's own rounded literal
+    #: with its anchor.  A reword of the sentence around them is then free, which is what the
+    #: quote-pin gate asks for -- the claim is what the sentence is FOR, and these two numbers are it.
+    arm('THE CORRECTION OWED ON `r7991``S THIRD ITEM IS LANDED IN BOTH PLACES, and it is pinned on '
+        'the two VALUES it turns on rather than on its prose: the TEXTBOOK constant '
+        '`7.565723e-16` that the comparison was actually against, and `60``s rounded '
+        '`OR = 4.15e-5/h^2` where the deficit was found, both present in the result AND in the '
+        'index row',
+        '7.565723e-16' in res and 'OR = 4.15e-5/h^2' in res
+        and '7.565723e-16' in idx and 'OR = 4.15e-5/h^2' in idx,
+        'both values in both places')
     arm('and the superseded inference is marked WITHDRAWN rather than deleted, in both places',
         'WITHDRAWN at `r7993`' in res and 'WITHDRAWN at `r7993`' in idx,
         'withdrawn in both')
