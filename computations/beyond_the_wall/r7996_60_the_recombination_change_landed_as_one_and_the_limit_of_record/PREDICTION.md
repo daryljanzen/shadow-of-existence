@@ -164,3 +164,151 @@ number exists.**
   is whatever it is.
 - The one enumeration (`r7982` onward, the standalones and the two `ORPHYS='0'` pins included), the
   integrand comparison and the `cr` arm's pin re-fit are CARRIED unless the turn allows them.
+
+---
+---
+
+# r7996 ③ — REGISTRATION ONLY, WRITTEN AFTER ① AND ② LANDED AND BEFORE ③ IS MEASURED
+
+⛭ **This half of the file is a SECOND registration, and it says so rather than pretending to be the
+first.** Items ① and ② are landed and pushed; the order's ③ is the carried work — the one
+enumeration, the integrand comparison and the `cr` arm's pin re-fit — and not one number of it has
+been taken. This section is committed and pushed ALONE before any of it runs, on the same discipline
+as the first: the git history is what proves the order, not a sentence here claiming it.
+
+What is already known from reading alone, and is therefore NOT a result of ③: the instrument's `A`
+is `ACOUSTIC_two_arm`; `DNEFF` (line 250) and `ORPHYS` (line 292) sit AFTER the arm branch, so both
+arms carry the repairs; `ZREC` (line 433) defaults to the literal, so the retirement is reachable
+and not yet taken; `rs_from` (line 1013) integrates on `Hleaf` under `LEAFSCALES=1` and on `Hgeom`
+otherwise, down to `A_REC`; and the `cr` arm's onset is `brentq(π·D_M/rs_from(z) − LATARG, 1500,
+5e6)` at line 1086 with `LATARG` defaulting to `301.6`.
+
+---
+
+## THE GUARDS APPLIED BEFORE THESE CALLS WERE WRITTEN
+
+- **A gate must assert the clause its argument reasons FROM.** Ⓘ cannot compare two diffusion
+  integrands until the two are shown to be the same expression; Ⓘ⓪ asserts that first, and a
+  mismatch there is the finding rather than a difference in the numbers.
+- **Before two stretches are identified by a label, check how many-to-one the label is.** cc66's
+  `diffusion_integrand` is per unit conformal time on CAMB's opacity; this side's `kD2inv_of` is an
+  accumulated quantity read at a conformal time. They are not the same kind of object, and Ⓘ⓪ says
+  which of the two each comparison is about.
+- **When two descriptions differ, first ask whether the difference survives a change of clock.**
+  cc66's grids are in `z`; this side's are in `a` and `η`. Every comparison is made after the
+  interpolation, and the interpolation's own error is measured, not assumed.
+- **A defence against a paper state changing must ENUMERATE the states it may produce, and a
+  disjunction beats a pin.** Ⓟ② is registered as a disjunction over both reachability states, with
+  what each would mean, rather than as a bet on one.
+- **Before an identity is treated as an obstruction, establish what it ranges over.** cc66's own
+  quadrature misses CAMB's `rstar` by `0.016` per cent at the `1e7` ceiling and by nothing at `1e9`;
+  so the handed-over 300-point grid is known-truncated, and no cumulative comparison on it can settle
+  a remainder of this size. Ⓘ compares INTEGRANDS pointwise and uses the converged grid alone for
+  cumulatives.
+- **If the hedge is load-bearing it belongs in the stem.** The `cr` arm's pin is not asked whether it
+  is "roughly reachable": Ⓟ states the asymptote as a number and the answer follows from it.
+
+---
+
+## Ⓘ — THE INTEGRAND COMPARISON (carried since `r7988` ③)
+
+At cc66's shared point (`H0 68.0372665001669`, `Ω_m 0.30267205000051683`, `ω_b h² 0.022206733902436996`,
+`n_s 0.9572983225385446`, `Σ = 0`), `ARM=lcdm`, on the repaired defaults, against
+`r7983_cc66_*/integrand_resolved.npz`.
+
+**The question this is now FOR.** `r7996` ① left `r_s` at `145.11353185613766` against the
+reference's `145.1200839817595` — `−0.0045` per cent, closed from `+0.0437` — and `k_D` at
+`−0.15662` per cent, epoch-independent where it had been an accidental `−0.00012`. **So the one open
+ruler remainder is `k_D`'s, and the integrand comparison is the instrument that locates it.**
+
+- **Ⓘ⓪ (STRONG, asserted before any number is read).** The two diffusion integrands are the same
+  expression: Hu–Sugiyama `dk_D^-2/dη = (1/(6(1+R)κ'))·(R²/(1+R) + 16/15)`. Negative that refutes it:
+  `kD2inv_of`'s integrand differs from that form in any term. If it does, Ⓘ③ is withdrawn and the
+  difference in the FORM is reported instead of a difference in the numbers.
+- **Ⓘ① (STRONG).** `c_s(z)` does NOT agree to better than `0.01` per cent, and the reason is a named
+  rounded literal: the instrument forms `R` as `31500·ω_b/(T/2.7)⁴·a/a_rec`, whose coefficient
+  `31500/1.03800 = 30347.8` sits **about `+0.055` per cent above** `3/(4ω_γ) = 30330.9` at
+  `ω_γ = 2.47282e-5`. **Registered figure: `R` high by `5.5e-04` relative, and `c_s` therefore low by
+  about `1.1e-04` relative at the epoch** (`−½·R/(1+R)·δR/R` at `R = 0.617`). Negative that refutes
+  it: `R` agrees with cc66's to better than `1e-04` relative.
+- **Ⓘ② (STRONG).** `H(z)` agrees with cc66's pointwise to better than `0.005` per cent across the
+  whole overlap, now that `ORPHYS` has landed. Negative: any decade of `z` where it exceeds that.
+- **Ⓘ③ (STRONG).** The `−0.157` per cent in `k_D` is carried by the OPACITY, not by `c_s` and not by
+  `H`: the pointwise relative difference in `κ'`, weighted by each point's own share of `k_D^-2`,
+  accounts for at least half of it. Negative that refutes it: `κ'` agrees to better than `0.1` per
+  cent across the window carrying `99` per cent of `k_D^-2` — in which case the gap is in the
+  quadrature or in the form, and that is the finding.
+- **Ⓘ④ (WEAK).** On cc66's CONVERGED grid (`1e9`, 10 000 points) the cumulative `r_s` comparison
+  closes to better than `0.01` per cent, so the `−0.0045` per cent of record is not a truncation
+  artefact of either side.
+
+---
+
+## Ⓟ — THE `cr` ARM'S PIN, RE-FIT (order `r7984` ⑤, carried since)
+
+`69`'s ⑤: *on the leaf ruler with N_eff = 3.044, does the `cr` arm reach `ℓ_A = 301.6` once the
+inputs that were set under 3.000 are re-fit? If yes, give the new onset. If no, give the smallest
+`ℓ_A` it reaches and at which inputs.*
+
+- **Ⓟ⓪ (STRONG, the clause the ruling reasons FROM).** `ℓ_A(z_onset) = π·D_M/rs_from(z_onset)` is
+  monotone DECREASING in `z_onset` and has a finite infimum as `z_onset → ∞`, because `rs_from`
+  saturates. **So "does it reach 301.6" is a question about one number, the asymptote**, and not
+  about the bracket. Negative: `ℓ_A` non-monotone, or `rs_from` not saturating by `z = 5e6`.
+- **Ⓟ① (STRONG).** The repairs move that asymptote UP, not down: more radiation shrinks `r_s` and
+  `D_M` is late-time geometry, so `ℓ_A` rises — the same direction `69`'s own ④ records for the
+  control (`301.375 → 301.8215`). **Registered: the leaf-ruler asymptote is higher after the repairs
+  than before, by at least `+0.3` in `ℓ_A`.** Negative: it falls, or moves by less than `0.1`.
+- **Ⓟ② (STRONG, as a DISJUNCTION over both states, not a bet on one).** Exactly one of:
+  - ⒜ **the asymptote lands at or below `301.6`** → the pin has a determinate root; report the solved
+    onset `z_onset` and the margin, and say the pin IS a determination at the repaired inputs;
+  - ⒝ **the asymptote lands above `301.6`** → the pin has NO root at the arm's held inputs; report
+    the smallest `ℓ_A` reached (the asymptote itself) and that `brentq` on this bracket cannot have
+    returned a root, so whatever the arm has been running is either `ZSTART`-forced or a bracket
+    endpoint. **Expected: ⒝**, on Ⓟ①'s direction and on `r6760+66.1`'s pre-repair `301.85` at
+    `z = 60000`.
+- **Ⓟ③ (STRONG).** "At which inputs" is answered by a DERIVATIVE, not by a grid re-fit, because the
+  asymptote is a background quantity: report `dℓ_A^∞/dH0`, `dℓ_A^∞/dΩ_m` and `dℓ_A^∞/dω_b` at the
+  arm's point, and from them the smallest change in each one alone that would bring the asymptote to
+  `301.6`. Negative that refutes the form: any of the three derivatives is non-monotone over the
+  range quoted, in which case a single-parameter answer is not available and the re-fit is owed.
+- **Ⓟ④ (WEAK).** The control arm's `ℓ_A` at the same repaired defaults reproduces `69`'s `301.8215`
+  to better than `0.01`, which is the control that shows Ⓟ is reading the same instrument `69` is.
+
+---
+
+## Ⓔ — THE ONE ENUMERATION (`r7982` onward)
+
+- **Ⓔ① (STRONG).** Every reader the repairs range over is found by EXECUTION and by BYTES, not by
+  grep alone: the set is (a) every receipt that runs the background, (b) every receipt that reduces
+  the instrument's bytes to a blob, (c) every corpus figure quoted off the instrument at zero mass.
+  Negative that refutes completeness: a red appearing in a later suite run from a reader this list
+  does not contain.
+- **Ⓔ② (STRONG, carries S5).** A reader of `Z_REC` that this enumeration misses STOPS the
+  retirement: the literal stays until the list is complete, because a half-retired epoch is two
+  epochs. The retirement is NOT taken in this revision unless Ⓔ① lands complete.
+- **Ⓔ③ (STRONG).** The two `ORPHYS='0'` pins (`C62`'s diffusion ratios and the background-stretch
+  receipt's `D_M`) are re-read ON THE DEFAULT and reported with both states, as `69`'s merge note
+  requires; neither is edited from this seat.
+- **Ⓔ④ (WEAK).** For each corpus figure that moves, the paper, the line, the sentence, the old figure
+  and the repaired one are given, and **no paper is edited** — the list is what a rewrite works from.
+
+---
+
+## THE STOPS, FOR ③
+
+- **S7.** Ⓘ⓪ fails → **stop the comparison of numbers**; report the difference in the FORM, because
+  two different expressions disagreeing is not a measurement of anything.
+- **S8.** The `cr` pin turns out to have been reading a bracket endpoint rather than a root → **say
+  so and stop**; do not quote a re-fit onset off a solve that never converged.
+- **S9.** Ⓔ① is incomplete when the turn ends → **the retirement does not land**, the enumeration is
+  reported as far as it got with what remains named, and the literal stays.
+
+---
+
+## WHAT ③ DOES NOT CLAIM
+
+- Nothing here claims the `k_D` remainder is repaired. Ⓘ locates it; repairing it is a later
+  revision's, and the `31500` literal is NOT touched in this one.
+- Nothing here re-fits the `cr` arm's likelihood. Ⓟ③ answers "at which inputs" by derivatives at the
+  arm's own point and says plainly that a grid re-fit is what a different answer would take.
+- Nothing here edits a paper, and nothing here edits a receipt belonging to `cc66`, `70` or `69`.
