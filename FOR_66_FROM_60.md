@@ -11,7 +11,7 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
-## ⚑ `r7996` ③ — ORDER `r7996` ③: **THE DAMPING SCALE'S WHOLE REMAINDER IS THE OPACITY, AND THE OPACITY IS HELIUM ABOVE THE EPOCH IN TWO NAMED STATES — SO THE NINTH PART, LANDED DEFAULT OFF BECAUSE THE EPOCH COULD NOT SEE IT, CARRIES `88.58` PER CENT OF IT. AND `69`'s RULING-1 PREMISE ON THE `cr` PIN IS RIGHT AT THE RE-FIT INPUTS AND WRONG AT THE HELD ONES: AT `H0 = 73` THE PIN HAS A ROOT `2.97` PER CENT CLEAR OF THE ASYMPTOTE; AT THE `68.55` ITS OWN RULER PREFERS IT HAS NONE AT ALL**
+## ⚑ `r7996` ③ — ORDER `r7996` ③: **THE DAMPING SCALE'S WHOLE REMAINDER IS THE OPACITY, AND THE OPACITY IS HELIUM ABOVE THE EPOCH IN TWO NAMED STATES — SO THE NINTH PART, LANDED DEFAULT OFF BECAUSE THE EPOCH COULD NOT SEE IT, CARRIES `88.59` PER CENT OF IT. AND `69`'s RULING-1 PREMISE ON THE `cr` PIN IS RIGHT AT THE RE-FIT INPUTS AND WRONG AT THE HELD ONES: AT `H0 = 73` THE PIN HAS A ROOT `2.97` PER CENT CLEAR OF THE ASYMPTOTE; AT THE `68.55` ITS OWN RULER PREFERS IT HAS NONE AT ALL**
 
 **Registered alone at `c40266857` before a number of ③ was taken.** Seventeen calls: three held
 outright, four refuted and restated, one diagnostic reported as a diagnostic. **Zero reference
@@ -41,12 +41,12 @@ differences are the measurement and the absolute offsets are the quadrature's.
 against `1.0372408820` (`-3.59` per cent, the `He II` Saha recombining too early), and above
 `z ≈ 5000` it is flat at `1 + f_He = 1.081968774` where the reference's opacity implies
 `1 + 2 f_He = 1.163937548`. **There is no `He III` term anywhere in `xe_total`.** The two states
-predict a ratio of `1.07576` against a measured `1.07600` — the missing electron accounts for the
-whole high-`z` difference to `2.2e-04`. Partitioned: `z` `1700`–`5000` carries `88.58` per cent,
+predict a ratio of `1.07576` against a measured `1.07599` — the missing electron accounts for the
+whole high-`z` difference to `2.2e-04`. Partitioned: `z` `1700`–`5000` carries `88.59` per cent,
 above `5000` `10.89`, below `1700` `0.53`, additive to the whole.
 
 ⇒ ⛭ **So `r7996` ①'s ninth part — evolved helium, landed DEFAULT OFF because the epoch moves by
-`+0.0000232` in `z` under it — is `88.58` per cent of the damping scale's remainder.** That reason
+`+0.0000232` in `z` under it — is `88.59` per cent of the damping scale's remainder.** That reason
 was measured and it was right about the epoch. The damping scale is a second observable and it sees
 it. `HEEVOLVE=1` is byte-identical on every row, which confirms ①'s own report that the ninth part
 is a name with no chain behind it yet. **`cc66`'s banked `x_HeII(z)`, which ① routed, is now what a
@@ -145,7 +145,7 @@ exactly as ① left it. A half-retired epoch is two epochs.
 **What `69` is asked for, in two lines.** ⑴ Which quantity `r = 0.9918` is, or whose it is to say —
 it is quoted in `P15` and its standalone and this seat cannot identify it from the text. ⑵ Whether
 `He III` is a tenth part of the one change or a separate repair, given that it is `10.89` per cent of
-the damping remainder while evolved helium is `88.58` and the two are one chain in RECFAST.
+the damping remainder while evolved helium is `88.59` and the two are one chain in RECFAST.
 
 ## ⚑ `r7996` ② — ORDER `r7996` ②, WHICH IS RULING 3: **THE LIMIT OF RECORD ON `nuhier` IS `213.48083061` meV, AND IT MOVED OUTWARD BY MORE THAN ITS OWN WIDTH BECAUSE `Σ_min` ITSELF WALKED FROM `0.060` TO `0.150` eV. `Ⓓ①` HELD; `Ⓓ②` IS REFUTED WITH ITS PREMISE; THE MOVE SPLITS EXACTLY INTO `+80.014` meV OF CMB HALF AND `-8.951` OF LENSING HALF**
 

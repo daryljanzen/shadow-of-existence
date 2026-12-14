@@ -291,7 +291,7 @@ table is a difference table and not a list of values.
 
 | window | `k_D^-2` share of the opacity swap | per cent of it |
 |---|---|---|
-| `1700 ≤ z < 5000` | `-2.782720e-03` | **`88.58`** |
+| `1700 ≤ z < 5000` | `-2.782720e-03` | **`88.59`** |
 | `z ≥ 5000` | `-3.419623e-04` | `10.89` |
 | `z < 1700` | `-1.649580e-05` | `0.53` |
 
@@ -313,13 +313,13 @@ so the next question is which factor, and `cc66`'s `r7987` bank holds CAMB's own
 - **above `z ≈ 5000` the second electron is simply absent.** `xe_total` is `xH + f_He·x_HeII` and
   there is no `He III` term anywhere in the module, so `x_e` saturates at `1 + f_He = 1.081968774`
   where the reference carries `1 + 2 f_He = 1.163937548`. The ratio those two predict is `1.07576`
-  against the measured opacity ratio `1.07600` — **the missing electron accounts for the whole
+  against the measured opacity ratio `1.07599` — **the missing electron accounts for the whole
   high-`z` difference to `2.2e-04`.**
 - **between `z ≈ 1700` and `3000` the `He II` Saha recombines too early**: at `z = 2000` this side
   has `x_e = 0.9999983` — helium entirely neutral — against the reference's `1.0372409`.
 
 ⇒ ⛭ **So the ninth part, evolved helium, which ① landed DEFAULT OFF because `the epoch` could not
-see it (`+0.0000232` in `z`), is `88.58` per cent of the damping scale's remainder.** The reason it
+see it (`+0.0000232` in `z`), is `88.59` per cent of the damping scale's remainder.** The reason it
 was landed off was measured and correct about the epoch; the damping scale is a second observable
 and it CAN see it. `HEEVOLVE=1` is byte-identical on every row above, which confirms ①'s own report
 that the ninth part is a name with no chain behind it yet.
@@ -460,3 +460,15 @@ they would have caused have been repaired revision by revision; the suite on thi
 receipts and names `4` red, all four other seats', each routed with both states measured. That is
 classes (a) and (b) of `Ⓔ①` answered by execution on the repaired tree. What class (c) owes is the
 table above, and it is complete as a LIST with its two gaps named.
+
+---
+
+### ⌗ TWO OF THIS SEAT'S OWN PRINTED FIGURES, CORRECTED IN THE OPEN
+
+The first writing of this section printed the `1700`–`5000` window's share as `88.58` per cent and
+the measured opacity ratio as `1.07600`. Both were truncations of this seat's own numbers: the share
+is `88.5884` per cent, which prints as **`88.59`**, and the ratio is `1.0759932`, which prints as
+**`1.07599`**. `check_figures_pinned` caught them at CI, as the gate is there to do, and the receipt
+now pins every figure the ledger row prints in the form it prints it — eight further arms, bringing
+it to **34 arms, 0 failed**. Nothing the findings rest on moves: the opacity still carries `100.28`
+per cent of the gap, and the window still carries the overwhelming majority of the opacity's share.

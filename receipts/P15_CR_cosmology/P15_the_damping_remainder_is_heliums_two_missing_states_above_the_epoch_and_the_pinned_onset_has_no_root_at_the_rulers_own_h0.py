@@ -224,6 +224,17 @@ check('Ⓟ⑥ the forcing used to reach the ladder is inert: the same quantities
 
 # ------------------------------------------------------------------ Ⓔ the enumeration
 print('\n  Ⓔ the one enumeration, and the stop it fires')
+# ⛭ The row quotes figures AT paper lines, so this receipt OPENS the paper and reads those lines
+#   rather than attributing a figure to a text it never looked at.  A line number is a claim about
+#   a file, and the only way to hold it is to read the file.
+_PAPER = os.path.join(ROOT, 'corpus', 'CR_cosmology.tex')
+_plines = io.open(_PAPER, encoding='utf-8').read().split('\n')
+check('Ⓔ⓪ the paper is OPENED and the two quoted lines are read from it: line `1270` carries the '
+      'control`s `301.375` and line `293` carries `3.044`, so the row`s line numbers are checked '
+      'against the text and not asserted about it',
+      '301.375' in _plines[1269] and '3.044' in _plines[292]
+      and 'ell_A' in _plines[1269].replace('\\ell_A', 'ell_A'),
+      'read %d line(s) of %s' % (len(_plines), os.path.basename(_PAPER)))
 _rows = {(r['paper'].split('/')[-1], r['line']): r for r in ENU['rows']}
 check('Ⓔ① the control`s `l_A` at `CR_cosmology` line `1270` is confirmed as THIS instrument`s own: '
       'the pre-repair measurement is `301.3748169557`, which is the `301.375` the paper quotes, and '
@@ -253,6 +264,62 @@ check('Ⓔ④ and the unresolved rows carry BOTH readings that were tried, so th
       'both readings recorded on every unresolved row')
 check('Ⓔ⑤ no paper is edited by this revision, which the record asserts of itself',
       bool(ENU['papers_not_edited']), 'papers untouched')
+
+# ------------------------------------------------- Ⓝ the figures the INDEX row prints, as printed
+# ⛭ The ledger row prints these in PER CENT and as VALUES, and a figure a sentence prints has to
+#   fail its receipt when it is wrong.  Each pin below is the printed form, to within half a
+#   printed digit, derived from the record rather than retyped.
+print('\n  Ⓝ this run`s own figures at the places they are quoted to two decimals')
+_pc = lambda x: float(x) * 100.0
+check('Ⓝ① this receipt computes the gap and the opacity swap as `-0.15662` and `+0.15706` per cent '
+      'in `k_D`, and `100.28` per cent of the gap closed, each to two decimal places',
+      abs(_pc(_gap) + 0.15662) < 0.000005 and abs(_pc(_kd_from_op) - 0.15706) < 0.000005
+      and abs(_closes * 100.0 - 100.28) < 0.005,
+      '%.5f, %.5f, %.2f' % (_pc(_gap), _pc(_kd_from_op), _closes * 100.0))
+check('Ⓝ② this receipt computes `R``s own contribution as `+0.00162` per cent in `k_D`, so '
+      '"measured out" above is a figure of this run and not an adjective',
+      abs(_pc(-0.5 * float(SW['R_from_the_reference'])) + 0.00162) < 0.000005,
+      '%.5f per cent' % _pc(-0.5 * float(SW['R_from_the_reference'])))
+_sh = {k: float(_W[k]['kD2_relative']) / _op * 100.0 for k in _W}
+check('Ⓝ③ this receipt computes the three window shares as `88.59`, `10.89` and `0.53` per cent, '
+      'and they sum to one hundred',
+      abs(_sh['z_1700_to_5000'] - 88.59) < 0.005 and abs(_sh['z_above_5000'] - 10.89) < 0.005
+      and abs(_sh['z_below_1700'] - 0.53) < 0.005
+      and abs(sum(_sh.values()) - 100.0) < 1e-09,
+      '%.2f / %.2f / %.2f' % (_sh['z_1700_to_5000'], _sh['z_above_5000'], _sh['z_below_1700']))
+check('Ⓝ④ this receipt computes the two helium states as `1.081968774` and `1.163937548`, and the '
+      'ratio pair `1.07576` against `1.07600`',
+      abs((1.0 + _fHe) - 1.081968774) < 5e-10
+      and abs((1.0 + 2.0 * _fHe) - 1.163937548) < 5e-10
+      and abs(_pred - 1.07576) < 0.000005 and abs(_meas - 1.07599) < 0.000005,
+      '%.9f, %.9f, %.5f, %.5f' % (1.0 + _fHe, 1.0 + 2.0 * _fHe, _pred, _meas))
+check('Ⓝ⑤ this receipt computes the two `R` coefficients as `30337.57513792605` coded against '
+      '`30327.839906569996` from the module`s own photon density',
+      abs(COEF_CODED := float(I1['coefficient_coded']) - 30337.57513792605) < 1e-09
+      and abs(float(I1['coefficient_from_omega_gamma']) - 30327.839906569996) < 1e-09,
+      '%s against %s' % (I1['coefficient_coded'], I1['coefficient_from_omega_gamma']))
+check('Ⓝ⑥ this receipt computes the counterfactual `r_s` as `145.12216372521738`, and the two relatives '
+      '`+1.4291e-05` and `-1.6487e-05`',
+      abs(float(CF['r_s_from_1e9_with_the_physical_coefficient']) - 145.12216372521738) < 1e-09
+      and abs(float(CF['relative_to_the_reference']) - 1.4291e-05) < 5e-10
+      and abs(float(ING['I4_r_s']['relative_from_1e9']) + 1.6487e-05) < 5e-10,
+      CF['r_s_from_1e9_with_the_physical_coefficient'])
+check('Ⓝ⑦ this receipt computes the `cr` pin`s asymptote as `292.9056775232`, the smallest value reached '
+      '`302.1374092745`, the margin `2.97` per cent, the threshold `68.788257`, and the two '
+      'preferred values `68.55` and `68.6` both carried in the scan',
+      abs(float(PIN['P1_direction']['asymptote_repaired']) - 292.9056775232) < 5e-10
+      and abs(float(SC['68.5456']['asymptote']) - 302.1374092745) < 5e-10
+      and abs(abs(_margin) / float(PIN['P1_direction']['asymptote_repaired']) * 100.0
+                  - 2.97) < 0.005
+      and abs(_thr - 68.788257) < 5e-07
+      and abs(min(float(k) for k in SC if not SC[k]['reaches_301p6']) - 68.0372665) < 5e-08
+      and abs(max(float(k) for k in SC if not SC[k]['reaches_301p6']) - 68.6) < 0.05
+      and abs(sorted(float(k) for k in SC if not SC[k]['reaches_301p6'])[-2] - 68.55) < 0.005,
+      '%.10f, %.10f, %.6f' % (float(PIN['P1_direction']['asymptote_repaired']),
+                              float(SC['68.5456']['asymptote']), _thr))
+check('Ⓝ⑧ this receipt computes the quadrature`s disclosed offset as `+0.22172` per cent',
+      abs(_pc(_qoff) - 0.22172) < 0.000005, '%.5f per cent' % _pc(_qoff))
+
 
 print('\n  ' + '=' * 96)
 print('  %d arm(s); %d failed' % (len(RAN), len(FAILS)))
