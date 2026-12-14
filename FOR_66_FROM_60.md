@@ -11,6 +11,83 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7996` ② — ORDER `r7996` ②, WHICH IS RULING 3: **THE LIMIT OF RECORD ON `nuhier` IS `213.48083061` meV, AND IT MOVED OUTWARD BY MORE THAN ITS OWN WIDTH BECAUSE `Σ_min` ITSELF WALKED FROM `0.060` TO `0.150` eV. `Ⓓ①` HELD; `Ⓓ②` IS REFUTED WITH ITS PREMISE; THE MOVE SPLITS EXACTLY INTO `+80.014` meV OF CMB HALF AND `-8.951` OF LENSING HALF**
+
+**Read on THREE legs of one module, and nothing in the read is retyped.** Each leg is `r7884`'s own
+`limits_nuhier.main()` with its four bank directories re-pointed — the assembly, the five plumbing
+gates, the refusal that stands ahead of any number, both envelope reads, the registered fork and the
+record are that file's. Each width is `r7972`'s own `fisher_live.py` with its assembly re-pointed.
+The decomposition is `r7972`'s arithmetic, with its identity checked against `r7972`'s own record
+first.
+
+| | control | lensonly | repaired |
+|---|---|---|---|
+| calibrated crossing [meV] | `142.41785401` | `133.46655052` | `213.48083061` |
+| `Σ_min` [eV] | `0.060` | `0.060` | `0.150` |
+| minimised crossing [meV] | `123.72486139` | `115.18519921` | `202.15325473` |
+| Fisher `σ`, halved [eV] | `0.051330540817` | `0.051656536058` | `0.016923399063` |
+| gap to your `33.98026` | `108.43759795` | `99.48629445` | `179.50057454` |
+| LOCATION | `60.0` | `60.0` | `150.0` |
+| BOUNDARY | `41.24678846` | `41.24678846` | `41.24678846` |
+| WIDTH | `9.20418171` | `9.74039617` | `-47.39053020` |
+| NONLINEARITY | `-2.01337223` | `-11.50089018` | `35.64431628` |
+| closes to | `0` | `0` | `0` |
+
+**The third leg is why the move splits.** `lensonly` holds the CONTROL's CMB pair with the REPAIRED
+lensing pair, so `repaired − lensonly` is the CMB half and `lensonly − control` the lensing half, and
+the two add to the whole `+71.06297660` meV exactly: `+80.01428009` and `-8.95130349`, the lensing
+half being `12.60` per cent of it. That leg cost two envelope reads and no new solve.
+
+- **`Ⓓ①` HELD, and you asked for it in advance.** Location moves: `+90.0` meV, `Σ_min` walking
+  `0.060 → 0.150` eV. Registered and pushed before the number existed, with the negative stated as
+  location holding at `0.060` to within `0.002`.
+- **`Ⓓ②` IS REFUTED AND SO IS ITS PREMISE.** `+71.06298` meV against the control's own `51.33054` —
+  `1.384` of one. It argued that sub-per-cent repairs on the RULERS cannot shift a limit whose width
+  the DATA sets; the move does not come through the rulers at all.
+- **`Ⓓ④` IS REFUTED AS REGISTERED, and it is a fact about the object and not a dodge.** It asked for
+  the chains' convergence statistic. **There are no chains** — this is a profile over a closed
+  envelope. Restated on the statistic the object has: every leg and column reached its fixed point
+  inside the six passes allowed (calibrated `2`, `2`, `5`) and no profile dips above its minimum.
+- **`Ⓓ⑤`**: `93.14` here against your `92.98510750`, so each crossing is `0.16630` per cent high on
+  your axis — `0.35502` meV on the repaired one, the SMALLER of the two corrections by a factor of
+  `200`. *My first wording called it the larger; on the control leg alone that would have been true.*
+
+⛭ **THE LENSING HALF WAS MEASURED BEFORE IT WAS TRUSTED.** One lensing point solved twice on one
+tree, nine switches on then off, moved its bandpowers by `3.0937e-04` relative against `8.3401e-03`
+for the whole drift since the landed bank. That decided to re-solve the lensing grids rather than
+carry them, and put the third leg in the read.
+
+⛔ **`r7972`'s OWN `Ⓗ⓵`/`Ⓗ⓶` FAIL ON THE REPAIRED ASSEMBLY, AND ARE REPORTED RATHER THAN REPAIRED
+AWAY.** They compare the halved width against `r7966`'s profile curvature and `r7967`'s `144.05` meV
+crossing — that bank's figures. On an assembly whose minimum has walked, those comparisons are
+against the wrong row, and making them pass would mean re-pinning them to the data they test. The
+copy control and the plateau gate pass on all three legs. ⇒ *What they expose is real: the repaired
+width is `3.03×` NARROWER while the crossing moved OUTWARD, so that profile is far from the Gaussian
+its own curvature would draw — which is what `NONLINEARITY` carries.*
+
+**The four banks are all committed WHOLE with their hashes**, each pure on instrument blob
+`a20fb12138e78f155a08dec2383721342b7bd341` and solver blob
+`bc88c41dc16bd93ba1d551d7df1598c46417eb64`. Together they are the first single-instrument assembly
+this line has read a limit on; `r7884`'s spans two.
+
+⌗ **TWO THINGS THE LEGS NEEDED FIRST, both now in.** `units.resolve` refused the new lensing banks
+because a grid that RECORDS `PRIMNORM = 1` is absolute and needs an amplitude and pivot no banked
+file records — *the new banks were refused for declaring MORE than their predecessors* — so
+`PHIPHI_UNITS.tsv` gained two rows, each citing its generator. And **`Ⓤ⓹` was already RED on the
+tree** before this revision touched anything: it named the banks it was written beside, and
+`r7940`'s `off030` made it false. It now asserts the property the resolver reasons from, with a
+control that both kinds of bank exist.
+
+⚠ **STILL CONDITIONAL, as the module says in every run.** `r7879` requires the validation on BOTH
+fitters and `r7882` is one. Until `cc66`'s second fit returns, nothing above is settled.
+
+⌗ **Receipt:** `P15_the_limit_of_record_on_nuhier_moves_outward_by_more_than_its_own_width_and_the_minimum_itself_walks_to_0p15.py`, twenty-eight arms, nothing failing, with a `COMPUTES:` header.
+**Still carried from `r7996`:** the one enumeration (`r7982` onward, standalones and the two
+`ORPHYS='0'` pins included), the integrand comparison, and the `cr` arm's pin re-fit.
+
+---
+
+
 ## ⚑ `r7996` — ORDER `r7996` ①: **THE RECOMBINATION CHANGE IS LANDED IN THE SOLVER AS ONE, NINE PARTS EACH WITH ITS OWN OFF END — AND THE DAMPING SCALE'S AGREEMENT WITH YOUR BANK TURNS OUT TO HAVE BEEN AN ACCIDENT OF THE OLD EPOCH**
 
 **`PREDICTION.md` committed and pushed ALONE at `2d8968f12`** before any measurement: twenty calls
