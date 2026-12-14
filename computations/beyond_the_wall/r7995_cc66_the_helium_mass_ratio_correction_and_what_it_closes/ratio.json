@@ -1,0 +1,133 @@
+{
+ "T_r_offset": {
+  "as_published_in_54": 5.384044e-07,
+  "note": "69 said to treat the offset as OPEN rather than explained. This measures only that the MASS RATIO is not its cause: the ratio enters the Compton term solely through the same particle count as mu, so correcting it cannot move the offset materially. What the remaining offset IS stays open.",
+  "refitted_on_corrected": 5.388975852346379e-07,
+  "refitted_on_flat4": 5.384043564819191e-07,
+  "relative_change": 0.0009160935396987924,
+  "worst_on_corrected": 0.031977353212303994,
+  "worst_on_flat4": 0.031827867301292
+ },
+ "arms_failed": 0,
+ "arms_run": 7,
+ "camb_solves": 1,
+ "cited": {
+  "prior_of_this_seat": {
+   "T_r_offset": 5.384044e-07,
+   "f_He_flat4": 0.0813827,
+   "mu_ionised_miss": 0.1026,
+   "mu_neutral_miss": 0.0009921,
+   "photon_constant_relative": 4.3510624812e-06
+  },
+  "sixty_nine": {
+   "f_He": 0.08196825,
+   "ratio": 3.971425883512839,
+   "sixty_epoch_landed_in_z": -0.003878,
+   "sixty_heat_capacity_difference": 0.0004786
+  }
+ },
+ "from_history": {
+  "best_relative": 0.0,
+  "closer": "doubly",
+  "f_He_if_doubly_ionised": 0.08196824866972419,
+  "f_He_if_singly_ionised": 0.16393649733944837,
+  "x_e": 1.1639364973394484,
+  "z": 9000.0
+ },
+ "heat_capacity": {
+  "against_sixtys_difference": 1.1181928731987965,
+  "ionised_relative_change": 0.00028207143365888143,
+  "neutral_regime_z": [
+   1000.0,
+   900.0
+  ],
+  "neutral_relative_change": 0.000535167109112944,
+  "relative_change_per_z": [
+   0.00028207143365888143,
+   0.0003106814188551521,
+   0.0003562866929591735,
+   0.00041700367247088366,
+   0.0004485500331994352,
+   0.0004773751461315534,
+   0.00048257690703024103,
+   0.0005009770826263082,
+   0.0005180814839591541,
+   0.000535167109112944
+  ]
+ },
+ "mean_molecular_weight": {
+  "cs2b_factor": [
+   2.3268800024522056,
+   2.0572124611283993,
+   1.7554834911946395,
+   1.4653804993386028,
+   1.3479343340414056,
+   1.2552386194692005,
+   1.2397933076042973,
+   1.1879871242836617,
+   1.1435116683393776,
+   1.102389501033792
+  ],
+  "ionised_closed": false,
+  "miss_new_ionised": 0.10237121202219457,
+  "miss_new_neutral": 0.0011155414743012626,
+  "miss_old_ionised": 0.1026243360622523,
+  "miss_old_neutral": 0.0016498256509901443,
+  "mu_new": [
+   0.6383633966983575,
+   0.7030913087161177,
+   0.8062621125099341,
+   0.943604864086499,
+   1.0149566416727531,
+   1.080149547960072,
+   1.0919138167779194,
+   1.1335265532726904,
+   1.1722074715143624,
+   1.2108446078366162
+  ],
+  "mu_old": [
+   0.6385434607768598,
+   0.7033097461214946,
+   0.8065493729716585,
+   0.9439983507801847,
+   1.0154119005080715,
+   1.0806651845083737,
+   1.0924407491703638,
+   1.1340944240984288,
+   1.1728147705007126,
+   1.2114926120449772
+  ],
+  "mu_relative_change": [
+   0.00028199189180200257,
+   0.00031058492588997844,
+   0.00035615979796255193,
+   0.00041682985289159813,
+   0.0004483489262737672,
+   0.00047714736783732725,
+   0.00048234413888770256,
+   0.0005007262302606508,
+   0.0005178132145204906,
+   0.0005348808584701992
+  ],
+  "mu_worst_relative_change": 0.0005348808584701992,
+  "shortfall_factor": 191.3906814967808
+ },
+ "ratio": {
+  "Y_He": 0.2455852541506838,
+  "against_69": 1.6229159682801253e-08,
+  "f_He_absolute_change": 0.000585542571434311,
+  "f_He_corrected": 0.08196824866972419,
+  "f_He_flat4": 0.08138270609828988,
+  "f_He_relative_change": 0.007194926287252157,
+  "invariance_note": "f_He is DEFINED as Y/(r(1-Y)), so r*f_He = Y/(1-Y) whatever r is: the helium MASS term is invariant under this correction and only the particle count moves",
+  "invariant_four_times_f": 0.3255308243931595,
+  "invariant_r_times_f": 0.32553082439315945,
+  "mass_ratio_He_H": 3.971425883512839
+ },
+ "read_back": {
+  "TCMB": 2.7255,
+  "YHe": 0.2455852541506838,
+  "ombh2": 0.022206733902436996
+ },
+ "seconds": 0.02547454833984375
+}
