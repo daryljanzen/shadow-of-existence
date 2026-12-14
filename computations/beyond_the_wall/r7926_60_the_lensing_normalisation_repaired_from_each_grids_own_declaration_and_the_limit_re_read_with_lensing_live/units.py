@@ -256,10 +256,25 @@ def _gates():
     g('Ⓤ⓸ every banked grid resolves, and each to exactly ONE units state',
       all(len(s) == 1 for s, _, _ in seen.values()),
       '; '.join('%s:%s' % (b, sorted(s)[0].split("_")[-1].lower()) for b, (s, _, _) in seen.items()))
-    g('Ⓤ⓹ the nuhier bank resolves from ITS OWN FILES and the others from the adjudication',
-      seen.get('phiphi_grid_eta4000_bvel1_primnorm1_nuhier', (None, set(), 0))[1] == {'file'}
-      and all(f == {'adjudication'} for b, (_, f, _) in seen.items()
-              if b != 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier'))
+    #: ⛭⛭ RESTATED AT `r7996`+60, AND IT WAS ALREADY RED BEFORE THIS REVISION TOUCHED ANYTHING.
+    #:   *The clause this gate's argument reasons FROM is `declared_state`'s own rule: a bank whose
+    #:   files record `PRIMNORM` resolves from the FILE, and a bank whose files do not is resolved
+    #:   from the TABLE.  It was written as "the nuhier bank and the others", which was true of the
+    #:   banks that existed when it was written -- and `r7940`'s `off030` bank, which also records
+    #:   the switch, made it false the moment it landed.  ⛔ A gate that names the banks it was
+    #:   written beside goes stale as soon as one is added; one that names the PROPERTY does not.*
+    #:   ⌗ *The positive control matters as much as the clause: BOTH kinds must exist, or the gate
+    #:   would pass vacuously on a tree where nothing declares.*
+    _declares = {b for b in seen if seen[b][1] == {'file'}}
+    _adjudged = {b for b in seen if seen[b][1] == {'adjudication'}}
+    g('Ⓤ⓹ every bank whose files RECORD `PRIMNORM` resolves from the FILE, every bank whose files '
+      'do not is resolved from the TABLE, no bank is mixed, and BOTH kinds exist -- the property '
+      'the resolver reasons from, not the names of the banks it was written beside',
+      _declares | _adjudged == set(seen) and _declares and _adjudged
+      and all(len(f) == 1 for _, f, _ in seen.values()),
+      '%d declare: %s; %d adjudicated: %s'
+      % (len(_declares), ' '.join(sorted(b[-28:] for b in _declares)),
+         len(_adjudged), ' '.join(sorted(b[-28:] for b in _adjudged))))
 
     #: ⚠ the refusal is the part that must BITE, so it is faulted directly rather than asserted
     try:
