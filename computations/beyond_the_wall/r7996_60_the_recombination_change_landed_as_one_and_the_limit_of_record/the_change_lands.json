@@ -1,0 +1,635 @@
+{
+ "all_off_gap": 1.1011997219236491,
+ "arms_failed": [],
+ "arms_run": 14,
+ "cells": {
+  "all_off": {
+   "composition": {
+    "Y_P": "0.2455862750925679",
+    "f_He": "0.08138315455577833",
+    "he_h_mass_ratio": "4.0",
+    "levels_J": [
+     "2.179872341397736e-18",
+     "5.44968085349434e-19",
+     "1.634904256048302e-18"
+    ],
+    "m_H_in_force": "1.6737e-27",
+    "n_H0": "0.18801499125043106"
+   },
+   "criterion": {
+    "tau_at_3e4": "4822.004420999084",
+    "tau_crossings_of_one": 1,
+    "tau_monotone": true,
+    "tau_today": "0.0"
+   },
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.1399519415227373",
+    "k_D_at_this_side_own_epoch": "0.14059939437383456",
+    "k_D_gap_at_the_reference_epoch": -1.1977966508647242e-06,
+    "k_D_gap_at_this_side_own_epoch": 0.0046250479598271,
+    "r_D_at_the_reference_epoch": "7.145309947969068",
+    "r_D_at_this_side_own_epoch": "7.112406169696127",
+    "r_s_gap": -3.3044433285667196e-05
+   },
+   "gap_to_camb": 1.1011997219236491,
+   "history": {
+    "n": 6000,
+    "x_H_sum_of_squares": "3390.8628885577014",
+    "z_hi": "3000.0",
+    "z_lo": "80.0"
+   },
+   "in_module": {
+    "HEEVOLVE": false,
+    "HEMASS": false,
+    "RECALPHA": false,
+    "RECGAUSS": false,
+    "RECLEV": false,
+    "RECMH": false,
+    "RECNE": false,
+    "RECSTART": false,
+    "RECTM": false
+   },
+   "item": "r7996 \u2460 \u2014 the module`s own epoch, on the instrument`s own history",
+   "lands_within_0p05": false,
+   "literal_epoch": {
+    "A_REC": "0.0009166743056192134",
+    "RB_REC": "0.6175620664892403",
+    "Z_REC": "1089.9"
+   },
+   "orphys_in_module": true,
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "reference": {
+    "k_D": 0.13995210915690492,
+    "r_s": 145.1200839817595,
+    "z_star": 1089.923737170305
+   },
+   "rulers": {
+    "D_M": "13955.617568119342",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.12437338684776",
+    "R_S": "145.11528857082595",
+    "eta_rec": "281.6322989343327"
+   },
+   "switches": {
+    "HEEVOLVE": "0",
+    "HEMASS": "0",
+    "RECALPHA": "0",
+    "RECGAUSS": "0",
+    "RECLEV": "0",
+    "RECMH": "0",
+    "RECNE": "0",
+    "RECSTART": "0",
+    "RECTM": "0"
+   },
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1091.0248978553639
+  },
+  "at_the_computed_epoch": {
+   "composition": {
+    "Y_P": "0.2455862750925679",
+    "f_He": "0.08196877401681606",
+    "he_h_mass_ratio": "3.9714223145063707",
+    "levels_J": [
+     "2.1787094550004614e-18",
+     "5.446773637501153e-19",
+     "1.6340337649303022e-18"
+    ],
+    "m_H_in_force": "1.673575e-27",
+    "n_H0": "0.18802903416688613"
+   },
+   "criterion": {
+    "tau_at_3e4": "4824.390938721964",
+    "tau_crossings_of_one": 1,
+    "tau_monotone": true,
+    "tau_today": "0.0"
+   },
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.1397329121352863",
+    "k_D_at_this_side_own_epoch": "0.13973075819680209",
+    "k_D_gap_at_the_reference_epoch": -0.0015662287831109678,
+    "k_D_gap_at_this_side_own_epoch": -0.0015816193227546904,
+    "r_D_at_the_reference_epoch": "7.156510121479629",
+    "r_D_at_this_side_own_epoch": "7.156620438511914",
+    "r_s_gap": -4.514968185020951e-05
+   },
+   "gap_to_camb": -0.0036532427773181553,
+   "history": {
+    "n": 6000,
+    "x_H_sum_of_squares": "3387.99130147506",
+    "z_hi": "3000.0",
+    "z_lo": "80.0"
+   },
+   "in_module": {
+    "HEEVOLVE": false,
+    "HEMASS": true,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   },
+   "item": "r7996 \u2460 \u2014 the module`s own epoch, on the instrument`s own history",
+   "lands_within_0p05": true,
+   "literal_epoch": {
+    "A_REC": "0.0009166574623717952",
+    "RB_REC": "0.6175507192194214",
+    "Z_REC": "1089.920044890663"
+   },
+   "orphys_in_module": true,
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "reference": {
+    "k_D": 0.13995210915690492,
+    "r_s": 145.1200839817595,
+    "z_star": 1089.923737170305
+   },
+   "rulers": {
+    "D_M": "13955.621437608848",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.128114613991",
+    "R_S": "145.11353185613766",
+    "eta_rec": "281.6284294448273"
+   },
+   "switches": {
+    "HEEVOLVE": "0",
+    "HEMASS": "<unset>",
+    "RECALPHA": "<unset>",
+    "RECGAUSS": "<unset>",
+    "RECLEV": "<unset>",
+    "RECMH": "<unset>",
+    "RECNE": "<unset>",
+    "RECSTART": "<unset>",
+    "RECTM": "<unset>"
+   },
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1089.920044890663
+  },
+  "eight_on": {
+   "composition": {
+    "Y_P": "0.2455862750925679",
+    "f_He": "0.08196877401681606",
+    "he_h_mass_ratio": "3.9714223145063707",
+    "levels_J": [
+     "2.1787094550004614e-18",
+     "5.446773637501153e-19",
+     "1.6340337649303022e-18"
+    ],
+    "m_H_in_force": "1.673575e-27",
+    "n_H0": "0.18802903416688613"
+   },
+   "criterion": {
+    "tau_at_3e4": "4824.390938721964",
+    "tau_crossings_of_one": 1,
+    "tau_monotone": true,
+    "tau_today": "0.0"
+   },
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.1397329121352863",
+    "k_D_at_this_side_own_epoch": "0.13973075819680209",
+    "k_D_gap_at_the_reference_epoch": -0.0015662287831109678,
+    "k_D_gap_at_this_side_own_epoch": -0.0015816193227546904,
+    "r_D_at_the_reference_epoch": "7.156510121479629",
+    "r_D_at_this_side_own_epoch": "7.156620438511914",
+    "r_s_gap": -3.3044433285667196e-05
+   },
+   "gap_to_camb": -0.0036532427773181553,
+   "history": {
+    "n": 6000,
+    "x_H_sum_of_squares": "3387.99130147506",
+    "z_hi": "3000.0",
+    "z_lo": "80.0"
+   },
+   "in_module": {
+    "HEEVOLVE": false,
+    "HEMASS": true,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   },
+   "item": "r7996 \u2460 \u2014 the module`s own epoch, on the instrument`s own history",
+   "lands_within_0p05": true,
+   "literal_epoch": {
+    "A_REC": "0.0009166743056192134",
+    "RB_REC": "0.6175620664892403",
+    "Z_REC": "1089.9"
+   },
+   "orphys_in_module": true,
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "reference": {
+    "k_D": 0.13995210915690492,
+    "r_s": 145.1200839817595,
+    "z_star": 1089.923737170305
+   },
+   "rulers": {
+    "D_M": "13955.617568119342",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.12437338684776",
+    "R_S": "145.11528857082595",
+    "eta_rec": "281.6322989343327"
+   },
+   "switches": {
+    "HEEVOLVE": "0",
+    "HEMASS": "<unset>",
+    "RECALPHA": "<unset>",
+    "RECGAUSS": "<unset>",
+    "RECLEV": "<unset>",
+    "RECMH": "<unset>",
+    "RECNE": "<unset>",
+    "RECSTART": "<unset>",
+    "RECTM": "<unset>"
+   },
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1089.920044890663
+  },
+  "he_mass_off": {
+   "composition": {
+    "Y_P": "0.2455862750925679",
+    "f_He": "0.08138315455577833",
+    "he_h_mass_ratio": "4.0",
+    "levels_J": [
+     "2.1787094550004614e-18",
+     "5.446773637501153e-19",
+     "1.6340337649303022e-18"
+    ],
+    "m_H_in_force": "1.673575e-27",
+    "n_H0": "0.18802903416688613"
+   },
+   "criterion": {
+    "tau_at_3e4": "4822.249192709324",
+    "tau_crossings_of_one": 1,
+    "tau_monotone": true,
+    "tau_today": "0.0"
+   },
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.13973096298765245",
+    "k_D_at_this_side_own_epoch": "0.13972879563291904",
+    "k_D_gap_at_the_reference_epoch": -0.001580156030407065,
+    "k_D_gap_at_this_side_own_epoch": -0.001595642433194877,
+    "r_D_at_the_reference_epoch": "7.156609949710048",
+    "r_D_at_this_side_own_epoch": "7.156720956982239",
+    "r_s_gap": -3.3044433285667196e-05
+   },
+   "gap_to_camb": -0.0036763964797046356,
+   "history": {
+    "n": 6000,
+    "x_H_sum_of_squares": "3387.9913036392213",
+    "z_hi": "3000.0",
+    "z_lo": "80.0"
+   },
+   "in_module": {
+    "HEEVOLVE": false,
+    "HEMASS": false,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   },
+   "item": "r7996 \u2460 \u2014 the module`s own epoch, on the instrument`s own history",
+   "lands_within_0p05": true,
+   "literal_epoch": {
+    "A_REC": "0.0009166743056192134",
+    "RB_REC": "0.6175620664892403",
+    "Z_REC": "1089.9"
+   },
+   "orphys_in_module": true,
+   "point": {
+    "ARM": "lcdm",
+    "LH0": "68.0372665001669",
+    "LOM": "0.30267205000051683",
+    "MNU": "0.0",
+    "NS": "0.9572983225385446",
+    "WBH2": "0.022206733902436996"
+   },
+   "reference": {
+    "k_D": 0.13995210915690492,
+    "r_s": 145.1200839817595,
+    "z_star": 1089.923737170305
+   },
+   "rulers": {
+    "D_M": "13955.617568119342",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.12437338684776",
+    "R_S": "145.11528857082595",
+    "eta_rec": "281.6322989343327"
+   },
+   "switches": {
+    "HEEVOLVE": "0",
+    "HEMASS": "0",
+    "RECALPHA": "<unset>",
+    "RECGAUSS": "<unset>",
+    "RECLEV": "<unset>",
+    "RECMH": "<unset>",
+    "RECNE": "<unset>",
+    "RECSTART": "<unset>",
+    "RECTM": "<unset>"
+   },
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1089.9200217369605
+  },
+  "panel_all_off": {
+   "cr": {
+    "arm": "cr",
+    "background": {
+     "FNU": "0.40874397011579156",
+     "H0": "73.0",
+     "MNU": "0.0",
+     "N_EFF": "3.0440000000000005",
+     "OL": "0.6934",
+     "OM": "0.3066",
+     "OMBH2": "0.022206733902436996",
+     "ONU": "0.0",
+     "OR": "7.848713589696168e-05",
+     "RB_REC": "0.6175620664892403",
+     "_YP": "0.2455862750925679",
+     "_nH0": "0.18801499125043106"
+    },
+    "derived": {
+     "omega_gamma": "2.472975333259806e-05",
+     "omega_nu": "1.7096041386892808e-05",
+     "omega_r": "4.182579471949087e-05"
+    },
+    "grids": {
+     "_kD2inv": "4.05449684172105e+28",
+     "_xeg": "3393.4392414165522",
+     "ag": "965.5748075517745",
+     "eg": "401217635423.5006"
+    },
+    "omega_gamma_phys": "2.4729753332598068e-05",
+    "orphys_in_module": true,
+    "orphys_ratio": "1.001845444964717",
+    "rulers": {
+     "D_M": "13004.555185538089",
+     "ETA_LS": "450.5955862664666",
+     "L_A": "301.6000000000001",
+     "R_S": "135.46092517934184",
+     "eta_0": "13453.66164196691",
+     "eta_rec": "449.1064564288207"
+    }
+   },
+   "lcdm": {
+    "arm": "lcdm",
+    "background": {
+     "FNU": "0.4087439701157915",
+     "H0": "68.0372665001669",
+     "MNU": "0.0",
+     "N_EFF": "3.044",
+     "OL": "0.6973279499994831",
+     "OM": "0.30267205000051683",
+     "OMBH2": "0.022206733902436996",
+     "ONU": "0.0",
+     "OR": "9.035464582989749e-05",
+     "RB_REC": "0.6175620664892403",
+     "_YP": "0.2455862750925679",
+     "_nH0": "0.18801499125043106"
+    },
+    "derived": {
+     "omega_gamma": "2.4729753332598064e-05",
+     "omega_nu": "1.7096041386892808e-05",
+     "omega_r": "4.182579471949088e-05"
+    },
+    "grids": {
+     "_kD2inv": "5.436693707925095e+28",
+     "_xeg": "3390.8628885577014",
+     "ag": "965.5748075517745",
+     "eg": "436449856223.6379"
+    },
+    "omega_gamma_phys": "2.4729753332598068e-05",
+    "orphys_in_module": true,
+    "orphys_ratio": "1.001845444964717",
+    "rulers": {
+     "D_M": "13955.617568119342",
+     "ETA_LS": "281.7154903065208",
+     "L_A": "302.12437338684776",
+     "R_S": "145.11528857082595",
+     "eta_0": "14237.249867053675",
+     "eta_rec": "281.6322989343327"
+    }
+   }
+  },
+  "panel_pre": {
+   "cr": {
+    "arm": "cr",
+    "background": {
+     "FNU": "0.40874397011579156",
+     "H0": "73.0",
+     "MNU": "0.0",
+     "N_EFF": "3.0440000000000005",
+     "OL": "0.6934",
+     "OM": "0.3066",
+     "OMBH2": "0.022206733902436996",
+     "ONU": "0.0",
+     "OR": "7.848713589696168e-05",
+     "RB_REC": "0.6175620664892403",
+     "_YP": "0.2455862750925679",
+     "_nH0": "0.18801499125043106"
+    },
+    "derived": {
+     "omega_gamma": "2.472975333259806e-05",
+     "omega_nu": "1.7096041386892808e-05",
+     "omega_r": "4.182579471949087e-05"
+    },
+    "grids": {
+     "_kD2inv": "4.05449684172105e+28",
+     "_xeg": "3393.4392414165522",
+     "ag": "965.5748075517745",
+     "eg": "401217635423.5006"
+    },
+    "omega_gamma_phys": "2.4729753332598068e-05",
+    "orphys_in_module": true,
+    "orphys_ratio": "1.001845444964717",
+    "rulers": {
+     "D_M": "13004.555185538089",
+     "ETA_LS": "450.5955862664666",
+     "L_A": "301.6000000000001",
+     "R_S": "135.46092517934184",
+     "eta_0": "13453.66164196691",
+     "eta_rec": "449.1064564288207"
+    }
+   },
+   "lcdm": {
+    "arm": "lcdm",
+    "background": {
+     "FNU": "0.4087439701157915",
+     "H0": "68.0372665001669",
+     "MNU": "0.0",
+     "N_EFF": "3.044",
+     "OL": "0.6973279499994831",
+     "OM": "0.30267205000051683",
+     "OMBH2": "0.022206733902436996",
+     "ONU": "0.0",
+     "OR": "9.035464582989749e-05",
+     "RB_REC": "0.6175620664892403",
+     "_YP": "0.2455862750925679",
+     "_nH0": "0.18801499125043106"
+    },
+    "derived": {
+     "omega_gamma": "2.4729753332598064e-05",
+     "omega_nu": "1.7096041386892808e-05",
+     "omega_r": "4.182579471949088e-05"
+    },
+    "grids": {
+     "_kD2inv": "5.436693707925095e+28",
+     "_xeg": "3390.8628885577014",
+     "ag": "965.5748075517745",
+     "eg": "436449856223.6379"
+    },
+    "omega_gamma_phys": "2.4729753332598068e-05",
+    "orphys_in_module": true,
+    "orphys_ratio": "1.001845444964717",
+    "rulers": {
+     "D_M": "13955.617568119342",
+     "ETA_LS": "281.7154903065208",
+     "L_A": "302.12437338684776",
+     "R_S": "145.11528857082595",
+     "eta_0": "14237.249867053675",
+     "eta_rec": "281.6322989343327"
+    }
+   }
+  }
+ },
+ "composition": {
+  "off": {
+   "Y_P": "0.2455862750925679",
+   "f_He": "0.08138315455577833",
+   "he_h_mass_ratio": "4.0",
+   "levels_J": [
+    "2.179872341397736e-18",
+    "5.44968085349434e-19",
+    "1.634904256048302e-18"
+   ],
+   "m_H_in_force": "1.6737e-27",
+   "n_H0": "0.18801499125043106"
+  },
+  "on": {
+   "Y_P": "0.2455862750925679",
+   "f_He": "0.08196877401681606",
+   "he_h_mass_ratio": "3.9714223145063707",
+   "levels_J": [
+    "2.1787094550004614e-18",
+    "5.446773637501153e-19",
+    "1.6340337649303022e-18"
+   ],
+   "m_H_in_force": "1.673575e-27",
+   "n_H0": "0.18802903416688613"
+  }
+ },
+ "damping": {
+  "at_the_computed_epoch": {
+   "k_D_at_the_reference_epoch": "0.1397329121352863",
+   "k_D_at_this_side_own_epoch": "0.13973075819680209",
+   "k_D_gap_at_the_reference_epoch": -0.0015662287831109678,
+   "k_D_gap_at_this_side_own_epoch": -0.0015816193227546904,
+   "r_D_at_the_reference_epoch": "7.156510121479629",
+   "r_D_at_this_side_own_epoch": "7.156620438511914",
+   "r_s_gap": -4.514968185020951e-05
+  },
+  "off": {
+   "k_D_at_the_reference_epoch": "0.1399519415227373",
+   "k_D_at_this_side_own_epoch": "0.14059939437383456",
+   "k_D_gap_at_the_reference_epoch": -1.1977966508647242e-06,
+   "k_D_gap_at_this_side_own_epoch": 0.0046250479598271,
+   "r_D_at_the_reference_epoch": "7.145309947969068",
+   "r_D_at_this_side_own_epoch": "7.112406169696127",
+   "r_s_gap": -3.3044433285667196e-05
+  },
+  "on": {
+   "k_D_at_the_reference_epoch": "0.1397329121352863",
+   "k_D_at_this_side_own_epoch": "0.13973075819680209",
+   "k_D_gap_at_the_reference_epoch": -0.0015662287831109678,
+   "k_D_gap_at_this_side_own_epoch": -0.0015816193227546904,
+   "r_D_at_the_reference_epoch": "7.156510121479629",
+   "r_D_at_this_side_own_epoch": "7.156620438511914",
+   "r_s_gap": -3.3044433285667196e-05
+  }
+ },
+ "fields_per_arm": 29,
+ "item": "the recombination change landed in the module as one",
+ "module_gap": -0.0036532427773181553,
+ "node": 60,
+ "off_end_identical_both_arms": true,
+ "refuted": {
+  "\u24b6\u2461 with the eight on the instrument is not the pre-change one: they differ on `r_s`, on `k_D` and on the epoch": "\u24b6\u2461\u1d63 \u2014 `r_s` does NOT move, and that is \u24b8`s whole point: it is integrated to the LITERAL epoch, so the recombination change reaches the history, the epoch and `k_D` but cannot reach a ruler read at a number that was never computed",
+  "\u24b6\u2462\u1d47 and Lyman-\u03b1 is carried SEPARATELY rather than as three quarters of the ionisation level, so the two are not in the 3:4 ratio": "\u24b6\u2462\u1d47\u1d63 \u2014 the two measured levels ARE in the 3:4 ratio, to `1.024264e-06`: the reduced-mass correction cancels between them, so what the measured pair buys is the ABSOLUTE scale and not the ratio, and the receipt says so instead of claiming a separation the numbers do not have"
+ },
+ "revision": "r7996",
+ "rulers": {
+  "at_the_computed_epoch": {
+   "D_M": "13955.621437608848",
+   "ETA_LS": "281.7154903065208",
+   "L_A": "302.128114613991",
+   "R_S": "145.11353185613766",
+   "eta_rec": "281.6284294448273"
+  },
+  "off": {
+   "D_M": "13955.617568119342",
+   "ETA_LS": "281.7154903065208",
+   "L_A": "302.12437338684776",
+   "R_S": "145.11528857082595",
+   "eta_rec": "281.6322989343327"
+  },
+  "on": {
+   "D_M": "13955.617568119342",
+   "ETA_LS": "281.7154903065208",
+   "L_A": "302.12437338684776",
+   "R_S": "145.11528857082595",
+   "eta_rec": "281.6322989343327"
+  }
+ },
+ "switches": [
+  "RECLEV",
+  "RECALPHA",
+  "RECGAUSS",
+  "RECSTART",
+  "RECNE",
+  "RECTM",
+  "RECMH",
+  "HEMASS",
+  "HEEVOLVE"
+ ],
+ "worker_gap": -0.003878250534171457,
+ "z_camb_tau1": 1089.9236981334402,
+ "z_rec_lines": [
+  152,
+  162,
+  184,
+  420,
+  433,
+  434,
+  435,
+  2539
+ ],
+ "z_rec_readers": [
+  "A_REC",
+  "RB_REC",
+  "Z_REC"
+ ]
+}

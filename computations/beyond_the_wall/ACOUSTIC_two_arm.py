@@ -415,6 +415,22 @@ else:
         """unset: the landed split, the species in the radiation share and in the dust total"""
         return FNU * OR / a ** 4
 
+# ⛭⛭⛭ ** `ZREC`: THE EPOCH THE RULERS ARE READ AT, MADE SETTABLE -- r7996+60, AT 69's ORDER r7996 ①. **
+# *`r7996` landed the recombination change and the instrument's own `tau = 1` criterion now lands
+#  `-0.003653` in `z` from the reference's own crossing.  The order asks for the literal `Z_REC` to be
+#  RETIRED in favour of that computed epoch.  ⛔ **It is not retired here, and the reason is
+#  structural rather than a matter of taste: the module computes the crossing SEVEN HUNDRED LINES
+#  BELOW the quantities that read the epoch.**  `A_REC` and `RB_REC` are formed here, `eta_rec`,
+#  `D_M`, `R_S` and `L_A` above line 1100, and the ionisation history the crossing comes from is
+#  solved at line 1161.  Retiring the literal means moving the history solve ABOVE this line -- a
+#  second change to a shared instrument, which would merge its reddening class with this revision's
+#  and is exactly the ground `r7993` ruled for landing one change at a time.*
+# ⇒ *So this knob is the MEASUREMENT instrument, in the same shape every repair in this chain took
+#   before adoption: unset it is the literal, bit for bit, and `ZREC=<the computed crossing>` reads
+#   `r_s`, `r_D` and `l_A` AT that epoch so the retirement's cost is measured before it is paid.*
+#   ⌗ *It is NOT a free parameter: nothing fits it, and the revision reports it only at the value the
+#     instrument's own criterion produces.*
+Z_REC = float(os.environ.get('ZREC', Z_REC))
 A_REC = 1.0 / (1.0 + Z_REC)
 RB_REC = 31500 * OMBH2 / (2.7255 / 2.7) ** 4 / (1 + Z_REC)
 # ** RBFAC scales the baryon loading R consistently (sound speed AND baryon Euler inertia, via

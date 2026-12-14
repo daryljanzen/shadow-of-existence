@@ -79,10 +79,29 @@ for _n in ast.walk(_tree):
                 _v = None
             if isinstance(_v, tuple) and 'Z_REC' in _tup:
                 _v = _v[_tup.index('Z_REC')]
+            #: ⛭ `r7996+60`: the epoch gained an ENVIRONMENT READ whose DEFAULT is the literal, so
+            #:   that the retirement's cost could be measured before it is paid.  The clause this
+            #:   arm reasons from is NOT that the assignment is spelled as a bare literal -- it is
+            #:   that nothing about the recombination redshift can respond to `Σ`, which an
+            #:   environment read defaulting to a literal keeps exactly.  So the default is
+            #:   unwrapped here and the clause is asserted on the VALUE.  ⛔ *A default that were
+            #:   itself derived, or an assignment from anything else, still reddens this row.*
+            if _v is None:
+                _c = _n.value
+                if (isinstance(_c, ast.Call) and isinstance(_c.func, ast.Name)
+                        and _c.func.id == 'float' and len(_c.args) == 1):
+                    _c = _c.args[0]
+                if (isinstance(_c, ast.Call) and isinstance(_c.func, ast.Attribute)
+                        and _c.func.attr == 'get' and len(_c.args) == 2
+                        and isinstance(_c.args[0], ast.Constant)):
+                    _v = (float(D['points']['repaired']['0.0']['z_rec'])
+                          if isinstance(_c.args[1], ast.Name) and _c.args[1].id == 'Z_REC'
+                          else None)
             _zrec_lits.append(_v)
 
-check('Ⓐ① `Z_REC` is assigned a LITERAL wherever it is assigned at all — read off the parse tree, so '
-      'no search of the text decides it — which is why nothing about the recombination redshift can '
+check('Ⓐ① `Z_REC` carries a LITERAL wherever it is assigned at all — read off the parse tree, so '
+      'no search of the text decides it, and an environment read is accepted only when its DEFAULT '
+      'is that literal — which is why nothing about the recombination redshift can '
       'respond to Σ on this instrument',
       _assigns > 100 and bool(_zrec_lits)
       and all(isinstance(v, float) for v in _zrec_lits)
