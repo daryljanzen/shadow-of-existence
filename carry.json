@@ -169,21 +169,75 @@
    }
   },
   "tolerance": {
+   "receipts/L237_gates_check_declarations/G50_the_receipt_runner_gate_was_green_because_its_cache_had_no_expiry.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S1_the_corpus_sweep_finds_no_headline_resting_on_an_overclaimed_sigma_and_three_in_one_paper_below_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/C62_the_diffusion_signature_is_a_wash_and_the_isw_is_not_what_it_turned_on.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49194442961",
-    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6"
+    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C71_the_census_is_sixty_two_per_cent_ast_and_the_backlog_has_a_nearest_function_for_eighty_three_per_cent_but_the_fourteen_that_do_not_are_one_hole_and_a_cheaper_form_lowers_the_strict_count.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C72_nineteen_of_the_fifty_nine_reachable_rows_are_reached_by_grafting_the_named_function_out_of_a_script_and_the_one_hole_is_filed_as_a_stated_limit_whose_capability_is_short_work.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C79_batch_eight_takes_six_and_refutes_this_seats_own_pinned_call_by_its_own_clause_because_a_lie_group_claim_turns_out_to_be_reachable_by_a_finite_group_character_count.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/C81_order_two_is_done_in_one_cycle_the_zero_mode_capability_exists_and_the_measure_the_stated_limit_called_its_only_open_question_does_not_change_the_count.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_all_three_steps_of_chi_for_the_visibility_take_the_rate_the_rule_assigns_them_and_the_collapse_the_order_feared_was_found_and_split_at_r7095.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49194442961",
-    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6"
+    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6",
+    "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49194442961",
-    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6"
+    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6",
+    "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49194442961",
-    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6"
+    "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_frozen_lensing_direction_is_per_cent_wrong_per_bandpower_and_a_four_thousandth_of_a_chi2_in_the_score_so_the_held_parameter_channel_is_real.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_onset_bracket_family_is_latent_everywhere_and_was_live_in_one_place.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/49364854613",
+    "since": "11a2df7c2a7ba9fcb953c59de6b7bf5a7d5c5df5",
+    "unmeasured": true
    }
   }
  }
