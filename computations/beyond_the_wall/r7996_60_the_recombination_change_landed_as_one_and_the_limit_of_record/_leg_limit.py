@@ -43,6 +43,18 @@ BANKS = {
                  'carry_pp': 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r7996',
                  'new_pol': 'pol_grid_bvel1_nuhier_r7996',
                  'new_pp': 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r7996'},
+    #: ⛭⛭ `r7996`+60, AFTER `pp_probe.json` MEASURED THAT THE LENSING HALF IS NOT INERT.
+    #:   *The nine move the lensing bandpowers by `3.09e-04` relative at `lcdm_S006`, against
+    #:   `8.34e-03` for the whole drift since the landed lensing bank.  So a `control` leg carrying
+    #:   the OLD lensing bank and a `repaired` leg carrying the NEW one differ on the lensing side
+    #:   by BOTH the nine and every earlier repair, and the order asks to attribute the nine.*
+    #:   ⇒ This third leg holds the CONTROL's CMB banks with the REPAIRED lensing banks, so that
+    #:   `repaired` − `lensonly` is the CMB half's contribution and `lensonly` − `control` is the
+    #:   lensing half's drift.  Each leg is two envelope reads; the separation costs no new solve.
+    'lensonly': {'carry_pol': 'pol_grid_bvel1_nufd_only',
+                 'carry_pp': 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r7996',
+                 'new_pol': 'pol_grid_bvel1_nuhier',
+                 'new_pp': 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r7996'},
 }
 
 

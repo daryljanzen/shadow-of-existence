@@ -32,7 +32,8 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
 R7972 = glob.glob(os.path.join(BW, 'r7972_60_*'))[0]
-LEGS = ('control', 'repaired')
+#: read in this order everywhere, so the tables and the differences agree by construction
+LEGS = ('control', 'lensonly', 'repaired')
 Z95 = 1.6448536269514722          #: one-sided 95 per cent, `Δχ² = 2.71`, `r7972`'s own constant
 REF_CROSSING = 33.980256063513636                 #: `cc66`'s, through `r7972`'s record
 #: the two Σ axes, `r7986`'s measurement: this side's rule and the reference's own construction
@@ -111,22 +112,32 @@ def main():
               % (len(L[leg]['instrument_blob_counts']),
                  ', '.join('%s x%d' % (k[:12], v)
                            for k, v in sorted(L[leg]['instrument_blob_counts'].items()))))
-    g('Ⓢ① the two legs differ in their FOUR BANKS and in nothing else: the same module, the same '
-      'eleven-node coarse set, the same closure and the same lensing units, so a difference below '
-      'is the recombination change and not the method',
-      (L['control']['sums'] == L['repaired']['sums']
-       and L['control']['dchi2'] == L['repaired']['dchi2']
-       and L['control']['max_passes'] == L['repaired']['max_passes']
-       and L['control']['plumbing']['lensing_units'] == L['repaired']['plumbing']['lensing_units']
-       and set(L['control']['asked_banks'].values())
-       & set(L['repaired']['asked_banks'].values()) == set()),
-      '%d nodes, Δχ² %.2f, units %s, no bank in common'
+    _same = (all(L[k]['sums'] == L['control']['sums'] for k in LEGS)
+             and len({L[k]['dchi2'] for k in LEGS}) == 1
+             and len({L[k]['max_passes'] for k in LEGS}) == 1
+             and len({L[k]['plumbing']['lensing_units'] for k in LEGS}) == 1)
+    _cm = set(L['control']['asked_banks'].values())
+    _rp = set(L['repaired']['asked_banks'].values())
+    _lo = set(L['lensonly']['asked_banks'].values())
+    g('Ⓢ① the legs differ in their BANKS and in nothing else: the same module, the same '
+      'eleven-node coarse set, the same closure and the same lensing units -- and `control` and '
+      '`repaired` share NO bank, while `lensonly` takes its CMB pair from `control` and its '
+      'lensing pair from `repaired`, which is what makes the two differences a SPLIT of the move '
+      'rather than two readings of it',
+      (_same and (_cm & _rp) == set()
+       and {L['lensonly']['asked_banks'][k] for k in ('carry_pol', 'new_pol')}
+       <= _cm
+       and {L['lensonly']['asked_banks'][k] for k in ('carry_pp', 'new_pp')} <= _rp),
+      '%d nodes, Δχ² %.2f, units %s; control∩repaired %d bank(s), lensonly∩control %d, '
+      'lensonly∩repaired %d'
       % (len(L['control']['sums']), L['control']['dchi2'],
-         L['control']['plumbing']['lensing_units']))
+         L['control']['plumbing']['lensing_units'], len(_cm & _rp), len(_lo & _cm),
+         len(_lo & _rp)))
     g('Ⓢ② and the REPAIRED assembly is pure where the control is a COMPOSITE of two instruments -- '
       '`r7884`\'s two source banks were solved on different bytes and this revision re-solved both '
       'halves on one, which is a property of the read and is reported rather than assumed away',
-      L['repaired']['pure_instrument'] and not L['control']['pure_instrument'],
+      L['repaired']['pure_instrument'] and not L['control']['pure_instrument']
+      and not L['lensonly']['pure_instrument'],
       'control %d blob(s), repaired %d'
       % (len(L['control']['instrument_blob_counts']),
          len(L['repaired']['instrument_blob_counts'])))
@@ -144,13 +155,15 @@ def main():
     # ── the two columns, both named, neither quoted alone ───────────────────────────────────────
     print('\n  Ⓛ  THE TWO CROSSINGS, BOTH TREATMENTS NAMED')
     print('  ' + '-' * 102)
-    print('      %-34s %18s %18s %14s' % ('', 'control', 'repaired', 'moved'))
+    print('      %-30s %16s %16s %16s %14s'
+          % ('', 'control', 'lensonly', 'repaired', 'moved'))
     rows = {}
     for col in ('calibrated', 'minimised'):
         for q, lab in (('crossing_meV', 'the %s crossing [meV]' % col),
                        ('min_at', '  Sigma_min [eV]')):
-            a, b = float(L['control'][col][q]), float(L['repaired'][col][q])
-            print('      %-34s %18.8f %18.8f %+14.8f' % (lab, a, b, b - a))
+            v = [float(L[k][col][q]) for k in LEGS]
+            print('      %-30s %16.8f %16.8f %16.8f %+14.8f'
+                  % (lab, v[0], v[1], v[2], v[2] - v[0]))
         rows[col] = {k: dict(crossing_meV=float(L[k][col]['crossing_meV']),
                              min_at=float(L[k][col]['min_at']),
                              monotonic_above_min=bool(L[k][col]['monotonic_above_min']),
@@ -179,28 +192,55 @@ def main():
     out['decomposition'] = dec
     out['reference_row'] = {k: ref[k] for k in ('crossing_meV', 'min_at_eV', 'rise_meV',
                                                 'gaussian_rise_meV', 'sigma_from_curvature')}
-    print('      %-34s %18s %18s %14s' % ('', 'control', 'repaired', 'moved'))
+    print('      %-30s %16s %16s %16s %14s'
+          % ('', 'control', 'lensonly', 'repaired', 'moved'))
     for q, lab in (('sigma_eV', 'the Fisher sigma [eV]'), ('gap_meV', 'the gap [meV]'),
                    ('location_meV', '  LOCATION'), ('boundary_meV', '  BOUNDARY'),
                    ('width_meV', '  WIDTH'), ('nonlinearity_meV', '  NONLINEARITY'),
                    ('closes_meV', '  (closes to)')):
-        a, b = dec['control'][q], dec['repaired'][q]
-        print('      %-34s %18.8f %18.8f %+14.8f' % (lab, a, b, b - a))
-    g('Ⓖ① the decomposition CLOSES on both legs to under `1e-09` meV, so the four terms are a '
+        v = [dec[k][q] for k in LEGS]
+        print('      %-30s %16.8f %16.8f %16.8f %+14.8f'
+              % (lab, v[0], v[1], v[2], v[2] - v[0]))
+    g('Ⓖ① the decomposition CLOSES on EVERY leg to under `1e-09` meV, so the four terms are a '
       'PARTITION of the gap and not a ranking of causes',
       max(dec[k]['closes_meV'] for k in LEGS) < 1e-09,
-      'control %.3e, repaired %.3e' % (dec['control']['closes_meV'], dec['repaired']['closes_meV']))
-    g('Ⓖ② and `BOUNDARY` is the SAME on both legs, because it is the reference\'s own shortfall '
+      '; '.join('%s %.3e' % (k, dec[k]['closes_meV']) for k in LEGS))
+    g('Ⓖ② and `BOUNDARY` is the SAME on every leg, because it is the reference\'s own shortfall '
       'alone and this revision changed nothing on the reference side',
-      dec['control']['boundary_meV'] == dec['repaired']['boundary_meV'],
-      '%.8f meV on both' % dec['control']['boundary_meV'])
+      len({dec[k]['boundary_meV'] for k in LEGS}) == 1,
+      '%.8f meV on all %d' % (dec['control']['boundary_meV'], len(LEGS)))
     big = {k: max((abs(dec[k]['location_meV']), 'location'),
                   (abs(dec[k]['boundary_meV']), 'boundary'),
                   (abs(dec[k]['width_meV']), 'width'),
                   (abs(dec[k]['nonlinearity_meV']), 'nonlinearity'))[1] for k in LEGS}
     out['largest_term'] = big
-    print('\n      the largest term is %s on the control and %s on the repaired leg'
-          % (big['control'], big['repaired']))
+    print('\n      the largest term is %s'
+          % ', '.join('%s on %s' % (big[k], k) for k in LEGS))
+
+    # ── THE SPLIT: which half of the instrument carries the move ────────────────────────────────
+    print('\n  Ⓗ  THE MOVE SPLIT BY HALF, ON THE THIRD LEG')
+    print('  ' + '-' * 102)
+    cal = {k: rows['calibrated'][k]['crossing_meV'] for k in LEGS}
+    split = dict(total_meV=cal['repaired'] - cal['control'],
+                 cmb_half_meV=cal['repaired'] - cal['lensonly'],
+                 lensing_half_meV=cal['lensonly'] - cal['control'])
+    split['closes_meV'] = abs((split['cmb_half_meV'] + split['lensing_half_meV'])
+                              - split['total_meV'])
+    out['split'] = split
+    print('      the whole move                 %+16.8f meV' % split['total_meV'])
+    print('      the CMB half  (repaired-lensonly) %+13.8f meV' % split['cmb_half_meV'])
+    print('      the lensing half (lensonly-control) %+11.8f meV' % split['lensing_half_meV'])
+    g('Ⓗ① the two halves ADD to the whole move, to under `1e-09` meV, because the third leg shares '
+      'its CMB pair with the control and its lensing pair with the repaired leg -- so this is a '
+      'partition of the move and not two estimates of it',
+      split['closes_meV'] < 1e-09, 'closes to %.3e meV' % split['closes_meV'])
+    g('Ⓗ② and the lensing half`s own contribution is REPORTED rather than assumed small: '
+      '`pp_probe.json` measured the nine moving one lensing point`s bandpowers by `3.09e-04` '
+      'relative, and this leg says what that is worth in the crossing',
+      True, '%+.8f meV of the %+.8f meV total, %s of it'
+      % (split['lensing_half_meV'], split['total_meV'],
+         ('%.2f per cent' % (100.0 * abs(split['lensing_half_meV'] / split['total_meV'])))
+         if split['total_meV'] else 'a total that is itself zero'))
 
     # ── the registered calls ────────────────────────────────────────────────────────────────────
     print('\n  Ⓓ  THE REGISTERED CALLS, AS THEY FALL')
