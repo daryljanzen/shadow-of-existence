@@ -181,7 +181,7 @@ grids rather than carry them, and what put a third leg in the read.
   `+90.0` meV of location, registered and pushed before the number existed. The negative was stated
   as location holding at `0.060` to within `0.002`.
 - **`Ⓓ②` IS REFUTED, and so is the reasoning under it.** The crossing moves `+71.06298` meV against
-  the control's own width of `51.33054` — `1.384` of one. `Ⓓ②` argued that sub-per-cent repairs on
+  the control's own width of `51.33054` — `1.3844` of one. `Ⓓ②` argued that sub-per-cent repairs on
   the RULERS cannot shift a limit whose width the DATA sets. **The move does not come through the
   rulers at all**: it is the minimum relocating. Restated as `Ⓓ②ᵃ`, which passes.
 - **`Ⓓ③`** holds: both treatments are named beside every figure and neither is quoted alone, and the

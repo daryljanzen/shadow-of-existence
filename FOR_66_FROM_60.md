@@ -42,7 +42,7 @@ half being `12.60` per cent of it. That leg cost two envelope reads and no new s
   `0.060 → 0.150` eV. Registered and pushed before the number existed, with the negative stated as
   location holding at `0.060` to within `0.002`.
 - **`Ⓓ②` IS REFUTED AND SO IS ITS PREMISE.** `+71.06298` meV against the control's own `51.33054` —
-  `1.384` of one. It argued that sub-per-cent repairs on the RULERS cannot shift a limit whose width
+  `1.3844` of one. It argued that sub-per-cent repairs on the RULERS cannot shift a limit whose width
   the DATA sets; the move does not come through the rulers at all.
 - **`Ⓓ④` IS REFUTED AS REGISTERED, and it is a fact about the object and not a dodge.** It asked for
   the chains' convergence statistic. **There are no chains** — this is a profile over a closed

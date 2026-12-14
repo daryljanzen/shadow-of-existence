@@ -208,6 +208,14 @@ check('Ⓓ② REFUTED, and the record says so in its own `refuted` map: the cros
       'Ⓓ②' in ' '.join(REC['refuted'].keys())
       and abs(_sig_c - 0.051330540817) < 1e-09 and abs(_sig_r - 0.016923399063) < 1e-09,
       '%.12f -> %.12f eV, a factor %.2f' % (_sig_c, _sig_r, _sig_c / _sig_r))
+_sig_meV = 1000.0 * _sig_c
+_ratio = abs(_tot) / _sig_meV
+check('Ⓓ②ᵇ and the size of that refusal is pinned, not merely stated: the move is `1.3844` of the '
+      'control`s own halved Fisher width — `71.06297660` meV against `51.33054082` — so the bound '
+      '`Ⓓ②` registered is missed by nearly half as much again, and the figure every citing sentence '
+      'prints is the one this arm would fail on',
+      abs(_ratio - 1.3844) < 5e-05 and abs(_sig_meV - 51.33054082) < 5e-06,
+      '%.8f / %.8f = %.6f' % (abs(_tot), _sig_meV, _ratio))
 check('Ⓓ④ REFUTED as registered and restated on the statistic the object HAS: it asked for the '
       'chains` convergence and there are no chains — this limit is a profile over a closed '
       'envelope — so the closure`s own health is what is reported',
