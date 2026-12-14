@@ -34,8 +34,8 @@ is solved:
 | `RECTM` | the matter temperature evolved | `+0.046861` |
 | `RECMH` | RECFAST's hydrogen mass | `-0.002278` |
 | `HEMASS` | `m_He4/m_H` in `f_He`, against the flat `4` | `+0.000023` |
-| `RECNE` | helium's electrons in the recombination term | `+0.000000` |
-| `RECSTART` | the Saha start with helium's electrons | `-0.000000` |
+| `RECNE` | helium's electrons in the recombination term | `+1.28e-09` |
+| `RECSTART` | the Saha start with helium's electrons | `-1.77e-09` |
 | `HEEVOLVE` | helium evolved rather than Saha | **not landed — see below** |
 
 **With all nine OFF the instrument is the pre-change one bit for bit**, on both arms, over 29
@@ -44,10 +44,17 @@ worktree. ⛔ *The system's DIMENSION is part of that off end: `solve_ivp`'s err
 every component, so with the temperature off the solve is the one-dimensional system the file had,
 not a two-dimensional one with a constant second component.*
 
-The parts are **not additive**: they sum to `-1.112281` where the epoch moves `-1.104853`, a cross
-term of `+0.007428`. Two of them are exactly zero at the epoch, and that is a fact about where the
-epoch sits: helium is already neutral at `z = 1090`, so neither its electrons in the recombination
-term nor its electrons in the Saha start can reach the crossing.
+The parts are **not additive**: they sum to `-1.112280` where the epoch moves `-1.104853`, a cross
+term of `+0.007427` — so no figure in the table is a share of a total, and each is read with the
+other seven standing.
+
+⛔ *The two helium-electron parts are `+1.28e-09` and `-1.77e-09`, which is this solver's own
+round-off floor and **not** an exact zero. An earlier wording of this record, and of the driver's
+own arm, said "exactly zero"; it is corrected here and in the arm, because the claim being made is
+not a cancellation but an inertness, and the two are different claims. What they are is **inert at
+the epoch**, and that is a fact about where the epoch sits: helium is already neutral at `z = 1090`,
+so neither its electrons in the recombination term nor its electrons in the Saha start can reach the
+crossing.*
 
 ## WHAT THE MASS RATIO TURNED OUT TO BE — AND A CORRECTION OF THIS SEAT'S OWN READING
 

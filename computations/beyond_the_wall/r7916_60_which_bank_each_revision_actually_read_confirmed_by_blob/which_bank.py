@@ -127,6 +127,23 @@ REVERSIONS = (
                'funcs': (),
                'branches': (),
                'blocks': ('ORPHYS',)}),
+    #: ⛭⛭⛭ `r7996` made the epoch the rulers are read at SETTABLE, so the cost of retiring the
+    #:   literal could be measured: one module-level statement, `Z_REC = float(os.environ.get(
+    #:   'ZREC', Z_REC))`.  ⛔ *IT NEEDS NO NEW KIND, and it is worth saying why rather than
+    #:   leaving the row to look like more of the same: every row above names a target the
+    #:   revision INTRODUCED, while `Z_REC` is a name the banked leg ALREADY HAS -- so "drop the
+    #:   assignments to this target" would, read carelessly, revert the instrument's own epoch
+    #:   out of existence.*  ⇒ Before the label is used it has to be asked how many-to-one it
+    #:   is: `Z_REC` is assigned in THREE places, and the two the leg carries are elements of a
+    #:   TUPLE target (`FNU, Z_REC = 0.4052, 1089.9`) while this revision's is the file's only
+    #:   BARE-NAME one.  The transformer drops by `targets[0]` being an `ast.Name`, so it reaches
+    #:   this statement and cannot reach those -- the reversion is exact for a structural reason
+    #:   and not by luck.
+    ('r7996', {'names': ('Z_REC',),
+               'defaulted': (),
+               'tests': (),
+               'funcs': (),
+               'branches': ()}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])

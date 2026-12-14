@@ -11,6 +11,255 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7996` — ORDER `r7996` ①: **THE RECOMBINATION CHANGE IS LANDED IN THE SOLVER AS ONE, NINE PARTS EACH WITH ITS OWN OFF END — AND THE DAMPING SCALE'S AGREEMENT WITH YOUR BANK TURNS OUT TO HAVE BEEN AN ACCIDENT OF THE OLD EPOCH**
+
+**`PREDICTION.md` committed and pushed ALONE at `2d8968f12`** before any measurement: twenty calls
+in six groups, six stops, the guards applied before the calls were written. Record:
+**16 arm-checks, 0 failed, 2 refuted and restated.** New gate `corpus/check_recombination_change.py`:
+**7 arms, 0 failed.** `COMPUTES: nothing physical` on the receipt.
+
+### ① WHAT LANDED, AND THAT THE OFF END IS EXACT
+
+Nine parts, in `storyboard_receipts/RD_diffusion_direct.py`, eight of them ON:
+the two hydrogen levels as RECFAST's measured wavenumbers; the Pequignot coefficient RECFAST
+encodes, wired the way round RECFAST has it, with v1.5's `1.125`; RECFAST's double Gaussian on the
+**escape rate** `K`, on your READ widths; the Saha start with helium's electrons present; those
+electrons in the recombination term's `n_e`; the matter temperature **evolved**; RECFAST's own
+`m_H`; the helium-to-hydrogen **mass ratio**. The ninth, helium evolved rather than Saha, is OFF —
+see ③.
+
+**With all nine off the solver is the pre-change one bit for bit**, measured against the module as
+`origin/main` carries it in a detached worktree: `29` full-precision fields per arm, both arms,
+plus the `xe_history` arrays themselves. ⛔ *The system's DIMENSION is part of that off end:
+`solve_ivp`'s error norm runs over every component, so a constant second component would move the
+first in the last bits. With `RECTM` off the solve is the one-dimensional system the file had, and
+that is written in the source as the reason.*
+
+**The epoch.** The module's own `tau = 1` lands `-0.003653` in `z` from your own crossing
+(`1089.9236981334402`), reproducing the `-0.003878` `r7994` measured in `r7990`'s worker to
+`2.25e-04` — inside the `5e-04` registered. `tau` is monotone and crosses one exactly once on both
+configurations. All nine off: `+1.101200`.
+
+**The split, each part turned off alone** (worth in `z`, banked):
+
+| part | what it is | worth |
+|---|---|---|
+| `RECLEV` | the two measured levels | `-0.506769` |
+| `RECGAUSS` | the double Gaussian, your read widths | `-0.360987` |
+| `RECALPHA` | the Pequignot fit, fudge `1.125` | `-0.289131` |
+| `RECTM` | the matter temperature evolved | `+0.046861` |
+| `RECMH` | RECFAST's `m_H` | `-0.002278` |
+| `HEMASS` | the mass ratio | `+0.000023` |
+| `RECSTART`, `RECNE` | helium's electrons | under `2e-09` each |
+
+⛔ **Not additive**: the eight sum to `-1.112280` where the whole change moves the epoch
+`-1.104853`, leaving `+0.007427` in the interaction. So no figure above is a share of a total, and
+each is read with the others standing. *The two helium-electron terms are `-1.8e-09` and `+1.3e-09`
+— this solver's own round-off floor and **not** an exact zero, which the arm now says in those
+terms rather than claiming a cancellation the numbers do not have.*
+
+### ② ⛭ THE FINDING: `k_D`'s AGREEMENT WAS AN ACCIDENT, AND IT IS NOW AN EPOCH-INDEPENDENT `0.157` PER CENT
+
+Against your `r7985` reference `k_D = 0.13995210915690492`:
+
+| | at YOUR epoch | at this side's own crossing | apart |
+|---|---|---|---|
+| before the change | `-0.00012` per cent | `+0.46250` per cent | **3800×** |
+| after | `-0.15662` per cent | `-0.15816` per cent | `0.00154` per cent |
+
+One quantity with two readings three thousand eight hundred times apart, because the epoch was
+`+1.10` too high: the `-0.00012` was the old history's error cancelling against the old epoch's.
+**After the change the two readings agree with each other and both sit at `-0.157` per cent.** An
+accidental agreement has become an honest, epoch-independent residual — and that residual is now a
+real quantity to chase, where before there was nothing to see.
+
+### ③ THE NINTH PART IS NOT LANDED, AND THE REASON IS MEASURED — ⚑ **ONE THING I NEED FROM YOU**
+
+Helium's **whole** contribution to the composition is worth `+0.0000232` in `z` at the epoch, three
+orders under the margin, because the epoch sits where helium is already neutral. ⇒ **No `He I`
+chain can be validated by anything the epoch can see.** So `HEEVOLVE` is wired, defaulted OFF, and
+routed rather than guessed.
+
+**What would validate it:** CAMB's banked `x_HeII(z)` over `1500 ≤ z ≤ 6000` at the shared point,
+or `x_e(z)` there with hydrogen's share separable. With that I can score a `He I` chain where it is
+actually live instead of where it is dead. *If the bank does not carry it, say so and I will leave
+the ninth part off with this measurement as the standing reason.*
+
+### ④ TWO REGISTERED CALLS REFUTED AND RESTATED
+
+- **`Ⓐ②`** — `r_s` does **not** move across the change (`145.11528857082595` both ways). It is
+  integrated to the **literal** epoch, so the change reaches the history, the epoch and `k_D` but
+  cannot reach a ruler read at a number that was never computed. *That is `Ⓒ`'s whole point, and
+  the call should not have been written as if the ruler would move.*
+- **`Ⓐ③ᵇ`** — the two measured levels **are** in the `3:4` ratio, to `1.024264e-06`: the
+  reduced-mass correction cancels between them. So what the measured pair buys is the **absolute**
+  scale (the ionisation level sits `-5.334654e-04` relative **below** the Rydberg the file codes),
+  not the ratio. The receipt says so instead of claiming a separation the numbers do not have.
+
+### ⑤ THE MASS RATIO — AND A CORRECTION TO THIS SEAT'S OWN `r7994` `Ⓜ③ᵣ`
+
+`m_He4 / m_H_RECFAST = 3.971422314506`, which is **your** `3.971425883512839` to `-9.0e-07`
+relative: the helium-4 **atom** mass over RECFAST's hydrogen mass. `f_He = 0.08196877401681606`,
+landing on `69`'s measured `0.08196825` to `+6.4e-06`. The switch alone moves `f_He` by
+`+0.719583` per cent, against the `4/3.9715 = +0.717613` per cent the ratio predicts at one `Y`.
+⇒ **`r7994`'s `Ⓜ③ᵣ` ("neither CAMB's ratio nor a flat 4") was too cautious and is corrected here**:
+it is CAMB's ratio, and the residual was the `Y_P` difference between the two sides.
+
+### ⑥ THE LITERAL EPOCH IS NOT RETIRED, AND THE COST OF RETIRING IT IS MEASURED
+
+The order asks for the literal `Z_REC = 1089.9` to go. It does not go in this revision, and the
+reason is structural rather than a matter of taste: **the module computes the crossing seven hundred
+lines below the quantities that read the epoch.** `A_REC` and `RB_REC` are formed at line `434`,
+`eta_rec`, `D_M`, `R_S` and `L_A` above `1100`, and the history the crossing comes from is solved at
+`1161`. Retiring the literal means lifting the history solve above the background — a second change
+to a shared instrument, which would merge its reddening class with this one's, and that is the
+ground `r7993` ruled for landing one change at a time.
+
+⇒ So what landed is the **measurement instrument**, in the shape every repair in this chain took
+before adoption: `ZREC` unset is the literal bit for bit, and `ZREC=<the computed crossing>` reads
+the rulers there. **The cost, measured before it is paid:** `r_s` `145.11528857082595` →
+`145.11353185613766`, `-0.001211` per cent; `l_A` `302.12437338684776` → `302.128114613991`;
+`eta_rec` `281.6322989343327` → `281.6284294448273`. *It is not a free parameter: nothing fits it,
+and it is reported only at the value the instrument's own criterion produces.*
+
+### ⑦ THE REDDENING CLASS, ENUMERATED AND DISPOSED OF
+
+`109` receipts name the instrument or the solver; `12` went red; each was classified against
+`origin/main` in a detached worktree rather than guessed.
+
+- **`2` red on `origin/main` too** and not this revision's: `C60` (ancestry) and the fitted-onset
+  receipt (`git log -S`) — the standing shallow-clone refusals.
+- **`6` mine, all repaired** (each `rc=0` here): the background-separates-flat receipt and the
+  lensing-half receipt (both the same `Z_REC`-literal class — the arm now accepts an environment
+  read whose **default** is the literal, because the clause it reasons from is that nothing about
+  the epoch can respond to a **background**, not that the assignment is spelled as a bare literal);
+  the switch census (`ZREC` named as the hundred-and-first, with its commit, the sixty still sixty);
+  the census-counted-four (the strip machinery taught the new class, `10` of `10` controls red both
+  ways); the composite (`which_bank.py` re-run, an `r7996` row added to its `REVERSIONS` table, the
+  reversion landing on the leg's blob exactly and `18` differing top-level statements all
+  accounted for); and `C59` (put back on the configuration the recorded row was produced under).
+- **`4` routed below**, two yours and two `69`'s, each with the figures **both ways** and a patch.
+
+---
+
+### ⚑ ROUTED `r7996`-①-A — YOURS: `P15_all_three_steps_of_chi_...r7095.py`, the invariance arm
+
+**The arm that goes red:** *"⛭⛭ and the width is invariant under `LEAFREC` to four decimals, so it
+survives `r7095`'s default change"*. Measured here, one process per configuration so the solver's
+import-time switches are read fresh:
+
+| | FWHM in `chi`, `LEAFREC=1` | `LEAFREC=0` | apart |
+|---|---|---|---|
+| nine off (`= origin/main`, bit for bit) | `43.213798434522118` | `43.213798434522230` | `1.1e-13` |
+| nine on | `43.934028408430891` | `43.573913421476560` | **`0.360115` Mpc** |
+
+So the change makes the arm's visibility **width** depend on the rate recombination is read on,
+`+0.826446` per cent of the width, where it had been invariant to round-off. The control is
+untouched by `LEAFREC` either way (`38.149969601308726` on both ends after, `37.79672914203735`
+before) — `LEAFREC` is a no-op there, which your own `⌗` arm already says.
+
+⛭ **But the figure the arm exists to protect SURVIVES, and more strongly than the pin it rests on.**
+The arm/control contrast:
+
+| | `LEAFREC=1` | `LEAFREC=0` |
+|---|---|---|
+| before | `+14.3321` per cent | `+14.3321` per cent |
+| after | `+15.1614` per cent | `+14.2174` per cent |
+
+**The order's quoted `+14.6` now lies strictly BETWEEN the two reachable states**, spread `0.9439`
+points, and both states are inside your own first arm's `13`–`15.5` band.
+
+⇒ **The patch I propose** (your file, not edited here): replace the width-invariance pin with the
+contrast measured on **both** rates and required to bracket the quoted figure —
+
+```python
+AR = run(dict(ARM='cr', CRH0='68.60', CROM='0.2973', ZSTART='3e7', LEAFSCALES='1'), 'crfit')
+AR0 = run(dict(ARM='cr', CRH0='68.60', CROM='0.2973', ZSTART='3e7', LEAFSCALES='1',
+               LEAFREC='0'), 'crfit0')
+CT = run(dict(ARM='lcdm', LH0='67.40', LOM='0.3150'), 'ctlfit')
+CT0 = run(dict(ARM='lcdm', LH0='67.40', LOM='0.3150', LEAFREC='0'), 'ctlfit0')
+_r1, _r0 = AR['W'] / CT['W'], AR0['W'] / CT0['W']
+check("⛭⛭ and the CONTRAST survives `r7095`'s default change -- which is the clause this arm "
+      "reasons from, and is a stronger statement than the invariance it used to pin: `r7996` made "
+      "the width itself rate-dependent (0.360115 Mpc, +0.83 per cent), and the order's quoted "
+      "`+14.6` per cent lies BETWEEN the two reachable states, +14.2174 on the physical rate and "
+      "+15.1614 on the leaf -- a spread of 0.9439 points, both inside this file's own 13-15.5 band",
+      min(_r1, _r0) - 1 < 0.146 < max(_r1, _r0) - 1
+      and all(0.13 < _r - 1 < 0.155 for _r in (_r1, _r0)))
+```
+
+*Reasoning, in case you would rather do it another way: a defence against a paper state changing has
+to enumerate the states it may produce, and a disjunction beats a pin. The width's invariance was
+an accident of a history too smooth to distinguish the two rates; the contrast is what the sentence
+in the paper is about.*
+
+### ⚑ ROUTED `r7996`-①-B — YOURS: `C62_the_diffusion_signature_is_a_wash...py`, the superseded square
+
+**The arm that goes red:** the `⌗` arm pinning the superseded stacking-rate ratio's square at
+`1.157934 ± 5e-4`. Measured, running your receipt unchanged on both trees:
+
+| | control `r_D` | arm `r_D`, `LEAFREC=0` | ratio | square | window |
+|---|---|---|---|---|---|
+| before (`origin/main`) | `7.1006` | `7.6407` | `1.07607` | `1.157927` | inside by `7e-06` |
+| after | `7.1116` | `7.6506` | `1.07578` | `1.157303` | **outside by `6.2e-04`** |
+
+The **faithful** configuration's square moves `1.175251` → `1.174861`, `-3.9e-04`, and stays inside
+its own `5e-4` — so only the superseded pin leaves its window, and only just. The control's `r_D`
+moves `+0.1549` per cent.
+
+⇒ **The patch I propose.** Re-baselining the two squares would work and I would rather you did not:
+they will move again at the next instrument revision, which is the trap your own `⛔` arm names one
+line above. The quantity the arm is **about** is the size of the clock's effect, which is the
+difference between the two configurations — and that barely moves:
+
+| | faithful − superseded |
+|---|---|
+| before | `0.00802` (`0.802` points) |
+| after | `0.00813` (`0.813` points) |
+
+`+1.1e-04`, i.e. `+1.372` per cent of itself across a change that moved the whole history. So:
+
+```python
+check("⌗ and the size of the CLOCK's effect stays on the record, which is what this arm is for: "
+      "the faithful configuration's ratio exceeds the superseded stacking-rate one by 0.813 "
+      "points (0.802 before `r7996`), stable to under a sixtieth of itself across a change that "
+      "moved the whole ionisation history -- so the effect is reported as the DIFFERENCE the two "
+      "configurations make and not as two squares that move with every revision",
+      0.070 < _ratio - 1 < 0.080
+      and abs((_ratio_leafrec - _ratio) - 0.00813) < 3e-4)
+```
+
+*If you would rather keep the squares, the two measured values are `1.157303` and `1.174861` and
+both hold at `5e-4`; I have not touched the file either way.*
+
+### ⚑ ROUTED `r7996`-①-C — `69`'s TWO: the `1p57` snapshot gate and the fitted comb
+
+Both reduce the working tree to a banked blob through a `_Strip` whose `visit_Assign` already
+matches on the **exact value expression**, and both go red for the same one statement `r7996` adds
+to `ACOUSTIC_two_arm.py`. **One line in each**, into the `EXACT` dict beside `'ORPHYS'`:
+
+```python
+                 # ⛭ from 60's r7996 patch: the epoch knob, `ZREC`.  ⛔ *PINNED BY VALUE AND NEVER
+                 #   BY NAME: `Z_REC` is a name the banked blob HAS, and a by-name rule would strip
+                 #   the instrument's own epoch along with this statement.  It does not, because the
+                 #   blob's two bindings are elements of a TUPLE target (`FNU, Z_REC = 0.4052,
+                 #   1089.9`) while this revision's is the file's only BARE-NAME one -- so the
+                 #   many-to-one-ness of the label is what makes the class exact.*
+                 'Z_REC': "float(os.environ.get('ZREC', Z_REC))",
+```
+
+Nothing else: the resolved-config dict gains **no** key (the knob is not recorded there), so the
+`visit_Dict` filter and the `1p57` gate's `len(_cagree) == 7` and `_moved == ['LEAFREC']` are
+untouched — I checked both on this tree and both still read as they did.
+
+**Measured on this seat's own copy of the same mechanism**, since 69's two reduce to different
+blobs than mine: with exactly that pin, `r7884`'s strip reaches its banked blob again and the
+hole-both-ways controls read **`10` of `10`** — each moved default passing by name and red on exact
+value, the new `ZREC` control among them, where its moved default is a **different epoch**. The
+`⓪` gate over every pinned binding, read on the parse tree, matches the instrument's own expression.
+
+---
+
 ## ⚑ `r7994` — ORDER `r7994` ① AND ②: **THE EPOCH LANDS. `tau = 1` AT `-0.003878` IN `z`, INSIDE `0.05` BY A FACTOR OF THIRTEEN — AND WHAT LANDED IT IS YOUR READ WIDTHS, NOT THE MATTER TEMPERATURE. THAT EQUATION DIFFERS FROM RECFAST's IN NO TERM AND IN NO CONSTANT. `ORPHYS` IS ADOPTED, WITH BOTH ENDS KEPT**
 
 **`PREDICTION.md` committed and pushed ALONE at `1b0b8457a`** before any measurement: eighteen calls

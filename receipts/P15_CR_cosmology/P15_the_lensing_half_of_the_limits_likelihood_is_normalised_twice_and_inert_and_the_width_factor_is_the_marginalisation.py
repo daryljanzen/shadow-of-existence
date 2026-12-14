@@ -264,12 +264,37 @@ for node in ast.walk(ast.parse(_src)):
                             and isinstance(node.value, ast.Tuple)
                             and i < len(node.value.elts)):
                         _zassign.append(node.value.elts[i])
-_lits = [v.value for v in _zassign if isinstance(v, ast.Constant)]
-check('Ⓔ⓵ every assignment to the recombination redshift in the instrument\'s source is a LITERAL, '
-      'read off the parse tree over the whole file',
-      bool(_zassign) and len(_lits) == len(_zassign) and set(_lits) == {1089.9},
-      '%d assignment(s), all literal, over %d scanned; the set is %s'
-      % (len(_zassign), _seen, sorted(set(_lits))))
+#: ⚭ `r7996` PUT A MEASUREMENT KNOB ON THIS ASSIGNMENT, `Z_REC = float(os.environ.get('ZREC',
+#:   Z_REC))`, so that the cost of retiring the literal could be MEASURED.  The clause this arm
+#:   reasons from -- and that Ⓔ⓶ uses -- is NOT that the assignment is spelled as a bare literal:
+#:   it is that NOTHING ABOUT THE RECOMBINATION REDSHIFT CAN RESPOND TO THE BACKGROUND, so that the
+#:   angle's response to `H0` and `Ω_m` runs through the ruler and the distance alone.  An
+#:   environment read whose DEFAULT is the literal, or the name already bound to it, cannot respond
+#:   to a background: it responds to one variable held fixed across every response, which is what
+#:   Ⓔ⓷ goes on to MEASURE rather than assume.  So the reader unwraps that one form and the arm
+#:   states the clause it actually needs.
+def _zroot(v):
+    #: unwrap `float(...)`
+    if (isinstance(v, ast.Call) and isinstance(v.func, ast.Name)
+            and v.func.id == 'float' and len(v.args) == 1):
+        v = v.args[0]
+    #: unwrap `<anything>.get(<literal key>, <default>)` to its DEFAULT
+    if (isinstance(v, ast.Call) and isinstance(v.func, ast.Attribute)
+            and v.func.attr == 'get' and len(v.args) == 2
+            and isinstance(v.args[0], ast.Constant)):
+        v = v.args[1]
+    return v
+_roots = [_zroot(v) for v in _zassign]
+_lits = [v.value for v in _roots if isinstance(v, ast.Constant)]
+#: a default that is the name itself carries the literal already bound at that point forward
+_carry = [v for v in _roots if isinstance(v, ast.Name) and v.id == 'Z_REC']
+check('Ⓔ⓵ every assignment to the recombination redshift in the instrument\'s source is the '
+      'LITERAL, or an environment read that DEFAULTS to it, so none of them can respond to a '
+      'background -- read off the parse tree over the whole file',
+      bool(_zassign) and len(_lits) + len(_carry) == len(_zassign) and set(_lits) == {1089.9},
+      '%d assignment(s) over %d scanned: %d literal, %d an environment read defaulting to it; '
+      'the literal set is %s'
+      % (len(_zassign), _seen, len(_lits), len(_carry), sorted(set(_lits))))
 _D = A24['log_derivatives']
 for w in ('H0', 'OM'):
     _res = _D[w]['theta_star'] - (_D[w]['r_s'] - _D[w]['D_M'])

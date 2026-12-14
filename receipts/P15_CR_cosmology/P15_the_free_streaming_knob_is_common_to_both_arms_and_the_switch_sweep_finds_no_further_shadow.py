@@ -551,18 +551,24 @@ SWEPT_SIXTY_PLUS = {'ZPSAVE', 'SRCSAVE', 'SRCXS', 'SRCDEC', 'SRCINJ', 'SRCINJPH'
                     'NUHIER', 'NQ', 'LMAXNU', 'QMAXNU',
                     # ⛭ `ORPHYS` -- r7992+60, the photon density formed from the measured T_CMB instead of
                     #   split out of the rounded `4.15e-5` the file inherits; unset, every array bit-identical.
-                    'ORPHYS'}
+                    'ORPHYS',
+                    # ⛭ `ZREC` -- r7996+60, the MEASUREMENT KNOB on the recombination redshift the ruler and
+                    #   the angle are read at: unset it is the literal `1089.9` bit for bit, and it exists so that
+                    #   the cost of retiring that literal could be measured (`-0.001211` per cent on r_s) rather
+                    #   than argued.  It is NOT the retirement: the module computes its own crossing seven hundred
+                    #   lines below the quantities that read this name, so the retirement stays a fork.
+                    'ZREC'}
 _ROWENVS = {r['env'] for r in ROWS}
 # ⛭ ** THE EIGHTIETH IS `LEAFGEOM`, r7091+cc66.73 ** -- the conformal-time grid and the comoving
 #   distance on the leaf rate, which was the one clock assignment in this instrument that no switch
 #   reached.  *Named here with its commit because that is this gate's own convention: the count is
 #   allowed to move and each mover has to be accounted for by name.*
 check("the instrument reads sixty environment switches with at least one use site, and every switch "
-      "that is bound is also used somewhere -- sixty at this sweep, ONE HUNDRED now, the forty "
-      "added since named with their commits (the eightieth is `LEAFGEOM`, r7091+cc66.73; the "
+      "that is bound is also used somewhere -- sixty at this sweep, ONE HUNDRED AND ONE now, the "
+      "forty-one added since named with their commits (the eightieth is `LEAFGEOM`, r7091+cc66.73; the "
       "eighty-first is `LEAFREC`, r7095+cc66.75; the eighty-second is `POLSAVE`, r7631+70.2; the "
-      "eighty-third is `COMBRHO`, r7695+cc66; the eighty-fourth is `SRCFIELD`, r7729+70.0; the eighty-fifth is `DNEFF`, r7801+70; the eighty-sixth is `YHE`, r7801+70; the eighty-seventh is `MNU`, r7836+60; the eighty-eighth is `BVEL`, r7854+60; the eighty-ninth is `FOURPI`, r7858+60; the ninetieth is `NUFD`, r7864+60; the ninety-first is `PRIMNORM`, r7864+60, the one name whose sole use site is the config line recording that the instrument does not read it; the ninety-second is `NUPERT`, r7876+60; the ninety-third is `NUSHOFF`, r7876+60, the bounding arm of that repair's one declared gap and not a mode of its own; the ninety-fourth is `NUPARTS`, r7878+60; the ninety-fifth is `NUCA`, r7878+60; the ninety-sixth to ninety-ninth are `NUHIER`, `NQ`, `LMAXNU` and `QMAXNU`, r7882+60; the HUNDREDTH is `ORPHYS`, r7992+60, which forms the photon density from the measured temperature instead of splitting the rounded total the file inherits)",
-      len(ROWS) == 100 and SWEPT_SIXTY_PLUS <= _ROWENVS and len(_ROWENVS - SWEPT_SIXTY_PLUS) == 60
+      "eighty-third is `COMBRHO`, r7695+cc66; the eighty-fourth is `SRCFIELD`, r7729+70.0; the eighty-fifth is `DNEFF`, r7801+70; the eighty-sixth is `YHE`, r7801+70; the eighty-seventh is `MNU`, r7836+60; the eighty-eighth is `BVEL`, r7854+60; the eighty-ninth is `FOURPI`, r7858+60; the ninetieth is `NUFD`, r7864+60; the ninety-first is `PRIMNORM`, r7864+60, the one name whose sole use site is the config line recording that the instrument does not read it; the ninety-second is `NUPERT`, r7876+60; the ninety-third is `NUSHOFF`, r7876+60, the bounding arm of that repair's one declared gap and not a mode of its own; the ninety-fourth is `NUPARTS`, r7878+60; the ninety-fifth is `NUCA`, r7878+60; the ninety-sixth to ninety-ninth are `NUHIER`, `NQ`, `LMAXNU` and `QMAXNU`, r7882+60; the HUNDREDTH is `ORPHYS`, r7992+60, which forms the photon density from the measured temperature instead of splitting the rounded total the file inherits; and the HUNDRED-AND-FIRST is `ZREC`, r7996+60, the measurement knob on the recombination redshift, which unset is that literal bit for bit and exists only so the cost of retiring it could be measured)",
+      len(ROWS) == 101 and SWEPT_SIXTY_PLUS <= _ROWENVS and len(_ROWENVS - SWEPT_SIXTY_PLUS) == 60
       and not [e for e in DEFAULT if e not in USES],
       f"{len(ROWS)} switches used, {len(DEFAULT)} bound, "
       f"bound-but-never-used {[e for e in DEFAULT if e not in USES]}")

@@ -130,6 +130,17 @@ BLOCKS_R7992 = {'ORPHYS'}
 #:   ON, and `ORPHYS=0` is what reaches the pre-repair instrument.  Pinning the binding by VALUE is
 #:   what makes that move visible here instead of silent.
 EXACT_R7992 = {'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'"}
+#: ⛭⛭ r7996+60: the measurement knob on the epoch the rulers are read at.  ⛔ *THIS ONE IS A
+#:   DIFFERENT CLASS FROM EVERY CLASS ABOVE, and the difference is the whole reason it needs a
+#:   declaration: `Z_REC` is a name THE BANKED BLOB HAS.*  Sweeping it by name in the exact mode
+#:   would delete the blob's own `FNU, Z_REC = 1.0 / (1.0 + 1089.9), 1089.9` as well and the
+#:   reduction would fail for a reason that has nothing to do with this revision.  ⇒ So the knob
+#:   is pinned by VALUE, and the literal survives because the sweep only sees a BARE NAME target
+#:   while the literal's target is a TUPLE -- which is the same asymmetry `r7920`'s reader had to
+#:   be taught, from the other side.
+#:   ⛭ The default is the name itself, so the pinned value READS `Z_REC`: the knob carries the
+#:   literal forward rather than replacing it, and that is what makes `ZREC` unset bit-identical.
+EXACT_R7996 = {'Z_REC': "float(os.environ.get('ZREC', Z_REC))"}
 
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
@@ -157,6 +168,12 @@ CONTROLS = [
     #: machinery was written.
     ("ORPHYS's default", ("os.environ.get('ORPHYS', '1') == '1'",
                           "os.environ.get('ORPHYS', '0') == '1'")),
+    #: r7996's one: the epoch knob's default.  ⛭ *Moving it is the sharpest control in this list,
+    #: because the moved default is a DIFFERENT EPOCH -- every ruler in the file would be read
+    #: somewhere else -- and by-name stripping still cannot see it, since the name it strips is
+    #: there either way.  That is the hole at its widest.*
+    ("ZREC's default", ("float(os.environ.get('ZREC', Z_REC))",
+                        "float(os.environ.get('ZREC', 1090.4))")),
 ]
 FAILS = []
 
@@ -176,7 +193,7 @@ def make_strip_r7882(how):
     class _Strip82(base):
         NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988
                   | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
-                     | set(EXACT_R7992)
+                     | set(EXACT_R7992) | set(EXACT_R7996)
                      if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
@@ -184,6 +201,7 @@ def make_strip_r7882(how):
             EXACT82.update(EXACT_R7982)
             EXACT82.update(EXACT_R7984)
             EXACT82.update(EXACT_R7992)
+            EXACT82.update(EXACT_R7996)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -300,13 +318,16 @@ def main():
            'funcs': sorted(FUNCS_R7882), 'by_name': sorted(NAMES_R7882), 'aliases': ALIAS_R7882,
            'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982),
            'bindings_r7984': EXACT_R7984, 'funcs_r7984': sorted(FUNCS_R7984),
-           'by_name_r7988': sorted(NAMES_R7988)}
+           'by_name_r7988': sorted(NAMES_R7988),
+           'bindings_r7992': EXACT_R7992, 'bindings_r7996': EXACT_R7996}
 
     #: ⌗ *Over the bindings the machinery actually PINS, not over a literal four: `r7982` added two
     #:   and a count would have had to be edited every time the set grew.*
     _exact_all = dict(EXACT_R7882)
     _exact_all.update(EXACT_R7982)
     _exact_all.update(EXACT_R7984)
+    _exact_all.update(EXACT_R7992)
+    _exact_all.update(EXACT_R7996)
     #: ⛭⛭ r7986+60: read on the PARSE TREE, not on the text.  ⛔ *The text form reddened the moment
     #:   `r7984`'s `_YHE_BBN_C` arrived, because that tuple is written across two lines in the
     #:   instrument and the pin is one string -- a red about LINE WRAPPING and not about the value.

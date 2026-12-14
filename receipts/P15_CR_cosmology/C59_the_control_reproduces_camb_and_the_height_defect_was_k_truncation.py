@@ -119,6 +119,23 @@ os.environ['LMAXL'] = '900'          # the REPORTED multipole grid, held fixed t
 #   against the polarisation source -- so none of them turns on which configuration that is, and
 #   holding it fixed at the row's own is what makes the reproduction mean anything.*
 os.environ['DNEFF'] = '0'
+# ⛭⛭⛭ ** AND THE NINE RECOMBINATION PARTS OFF -- r7996, AT 69's ORDER r7996 ①. **
+# *The same sentence, one revision later and one instrument deeper.  `r7996` landed nine parts of
+#  the recombination solve as one change -- the two measured hydrogen levels, the Pequignot
+#  recombination coefficient, RECFAST's double Gaussian, the starting ionisation, the electron
+#  density, the matter temperature, RECFAST's own hydrogen mass, the helium-to-hydrogen mass ratio
+#  and helium's own evolution -- and they move the ionisation history, which moves the peak
+#  heights: with them on the same two paths give `2.7285 / 4.5298` where the row recorded
+#  `2.721 / 4.497`.*
+#   ⇒ ** The clause this receipt reasons FROM is that a recorded row is a fact about the run that
+#   produced it, so the reproduction is read on the configuration that run used -- and that
+#   configuration stays exactly reachable BECAUSE each part has an off end, which is the discipline
+#   `r7993` ruled and `corpus/check_recombination_change.py` asserts. **  *Re-baselining the two
+#   numbers instead would have turned a reproduction into a pin that moves with every revision --
+#   the trap the comment above already names once.*
+for _rec in ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH',
+             'HEMASS', 'HEEVOLVE'):
+    os.environ[_rec] = '0'
 
 _spec = importlib.util.spec_from_file_location("ACOUSTIC_two_arm", _INSTR)
 AT = importlib.util.module_from_spec(_spec)

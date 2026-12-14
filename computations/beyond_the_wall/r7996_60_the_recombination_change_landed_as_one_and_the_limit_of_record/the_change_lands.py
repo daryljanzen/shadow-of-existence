@@ -183,6 +183,50 @@ g('Ⓑ③ the ninth part, helium EVOLVED rather than Saha, is NOT landed, and th
   and on['in_module']['HEEVOLVE'] is False,
   'the whole helium composition is worth %+.7f in z' % (on['gap_to_camb'] - _no_he['gap_to_camb']))
 
+# ---------------------------------------------------------------- Ⓑ④ the split, part by part
+#: ⛭ *The split is BANKED here rather than quoted from a side run, because the receipt asserts
+#:   it: each of the eight parts that are ON is turned off ALONE, the others left as they stand,
+#:   and its worth is what the epoch moves back by.  ⛔ The ninth, `HEEVOLVE`, is off in the
+#:   landed configuration, so "off alone" IS that configuration and its worth is zero BY
+#:   CONSTRUCTION -- which is why Ⓑ③ measures helium's contribution the other way round, by
+#:   taking the mass ratio out too.*
+ON_PARTS = tuple(k for k in SWITCHES if k != 'HEEVOLVE')
+parts = {}
+for _k in ON_PARTS:
+    _cell = run(EPOCH, BW, **dict(EIGHT_ON, **{_k: '0'}))
+    parts[_k] = {'gap_with_it_off': _cell['gap_to_camb'],
+                 'worth_in_z': on['gap_to_camb'] - _cell['gap_to_camb'],
+                 'z_tau1': _cell['z_tau1']}
+    cells['off_alone_' + _k] = _cell
+_sum = sum(v['worth_in_z'] for v in parts.values())
+_whole = on['gap_to_camb'] - off['gap_to_camb']
+for _k in sorted(parts, key=lambda n: parts[n]['worth_in_z']):
+    print('      %-9s %+.6f in z' % (_k, parts[_k]['worth_in_z']))
+g('Ⓑ④ and the change DECOMPOSES, each part turned off alone: the two measured levels carry '
+  '`-0.506769`, the double Gaussian `-0.360987` and the Pequignot coefficient `-0.289131`, with '
+  'the matter temperature `+0.046861`, RECFAST`s own `m_H` `-0.002278` and the mass ratio '
+  '`+0.000023` behind them — and the two HELIUM-ELECTRON terms (the Saha start with helium`s '
+  'electrons present, and those electrons in the recombination term`s `n_e`) inert to under '
+  '`2e-09` in `z`, which is this solver`s own round-off floor and not an exact zero, because the '
+  'epoch sits where helium is already neutral',
+  abs(parts['RECLEV']['worth_in_z'] - (-0.506769)) < 5e-06
+  and abs(parts['RECGAUSS']['worth_in_z'] - (-0.360987)) < 5e-06
+  and abs(parts['RECALPHA']['worth_in_z'] - (-0.289131)) < 5e-06
+  and abs(parts['RECTM']['worth_in_z'] - 0.046861) < 5e-06
+  and abs(parts['RECMH']['worth_in_z'] - (-0.002278)) < 5e-06
+  and abs(parts['HEMASS']['worth_in_z'] - 0.000023) < 5e-06
+  and abs(parts['RECNE']['worth_in_z']) < 5e-09
+  and abs(parts['RECSTART']['worth_in_z']) < 5e-09,
+  '; '.join('%s %+.6f' % (k, parts[k]['worth_in_z'])
+            for k in sorted(parts, key=lambda n: parts[n]['worth_in_z'])))
+g('Ⓑ⑤ ⛔ BUT IT IS NOT ADDITIVE, and the cross term is reported rather than hidden: the eight '
+  'worths sum to `%+.6f` where the whole change moves the epoch `%+.6f`, leaving `%+.6f` in the '
+  'parts` interaction — so no part`s figure above is a share of a total, and each is read with '
+  'the others standing' % (_sum, _whole, _whole - _sum),
+  abs(_sum - (-1.112281)) < 1e-05 and abs(_whole - (-1.104853)) < 1e-05
+  and abs((_whole - _sum) - 0.007428) < 1e-05,
+  'sum %+.6f, whole %+.6f, cross term %+.6f' % (_sum, _whole, _whole - _sum))
+
 # ---------------------------------------------------------------- Ⓒ the literal epoch
 print('\n  Ⓒ the literal epoch, enumerated and measured')
 _src = io.open(INSTRUMENT, encoding='utf-8').read()
@@ -245,6 +289,8 @@ REC = {
     'rulers': {'on': on['rulers'], 'off': off['rulers'],
                'at_the_computed_epoch': _at_computed['rulers']},
     'z_rec_readers': _readers, 'z_rec_lines': _zrec_lines,
+    'parts': parts, 'parts_sum_in_z': _sum, 'whole_change_in_z': _whole,
+    'parts_cross_term_in_z': _whole - _sum,
     'cells': cells,
 }
 io.open(os.path.join(HERE, 'the_change_lands.json'), 'w', encoding='utf-8').write(
