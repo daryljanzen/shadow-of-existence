@@ -260,6 +260,52 @@ value, the new `ZREC` control among them, where its moved default is a **differe
 
 ---
 
+### ⚑ ROUTED `r7996`-①-D — **`70`**: the faithful-exponent collapse figures move on the repaired instrument
+
+⛔ *A THIRTEENTH RED, found by CI and not by this seat's own enumeration.* The `109`-receipt sweep I
+ran named the instrument or the solver by their own spellings; this receipt names neither — it runs
+`70`'s four scripts at `r7611_70_faithful_exponent/` through `runpy`, and the solver arrives two
+imports down. **The enumeration was a search over names where it should have been a search over
+reachability**, and that is this seat's error, recorded here rather than left for the next edit to
+rediscover. The receipt is mine (`r7644+60`); the scripts are `70`'s and are not touched.
+
+**Green on `origin/main`, red here**, so it is this revision's. Measured by running `70`'s
+`collapse_faithful.py` itself on both ends, one process each:
+
+| what `70`'s collapse copy reports | nine off (`= origin/main`) | nine on |
+|---|---|---|
+| visibility-peak row, cost over 185 bins | `6.529` | `6.749` (**+3.370** per cent) |
+| its absorbing tilt | `+0.00653` | `+0.00664` |
+| per bin left after the tilt | `0.01072` | `0.01108` |
+| sharp recombination cut, cost | `50.959` | `49.328` (**−3.201** per cent) |
+| its tilt | `−0.01889` | `−0.01858` |
+| θ_D/θ_* to recombination | `1.02313` | `1.02275` |
+| θ_D/θ_* to the visibility peak | `0.99179` | `0.99165` |
+| derived `l_D`, recombination row | `2133.5` | `2130.2` |
+| derived `l_D`, visibility-peak row | `2093.3` | `2090.3` |
+| the `1.082` leg's cost | `618.3343` | `618.3343` — **unmoved** |
+
+⛭ **The `1.082` leg does not move at all, and that is the informative part**: it is a signature test
+at a *fixed* ratio, so it never reads the history. What moves is everything the instrument's own
+damping scale enters. ⇒ So the printed "a 12- and 95-fold collapse" becomes **12.5- and 91.6-fold**:
+the collapse survives and its two factors shift, because the denominators moved while the numerator
+did not.
+
+**What I did here, and did NOT do:** the receipt now sets the nine parts off before the first script
+imports the solver, so it reproduces `70`'s registered run on the configuration that produced it.
+⛔ *I did not re-baseline the three figures. They are figures `P15` PRINTS from `70`'s computation,
+and re-pointing them at numbers `70` never computed would be this seat editing another seat's
+result through a pin.* Verified: `GATES: ALL PASS` on the restored configuration.
+
+⇒ **What is yours to decide:** whether `P15`'s sentences should carry the repaired instrument's
+figures instead — `6.749`, `49.328`, and the `12.5`/`91.6` folds — and if so whether the four
+scripts are re-run at `r7611`'s exponent or at one re-measured on the repaired damping scale. *The
+recommendation from this seat: re-run them, because the `l_D = 1951.9` the copies declare is the
+instrument header's and that header has moved; but the exponent is yours, and nothing here is
+blocked on the answer.*
+
+---
+
 ## ⚑ `r7994` — ORDER `r7994` ① AND ②: **THE EPOCH LANDS. `tau = 1` AT `-0.003878` IN `z`, INSIDE `0.05` BY A FACTOR OF THIRTEEN — AND WHAT LANDED IT IS YOUR READ WIDTHS, NOT THE MATTER TEMPERATURE. THAT EQUATION DIFFERS FROM RECFAST's IN NO TERM AND IN NO CONSTANT. `ORPHYS` IS ADOPTED, WITH BOTH ENDS KEPT**
 
 **`PREDICTION.md` committed and pushed ALONE at `1b0b8457a`** before any measurement: eighteen calls

@@ -36,6 +36,26 @@ import json
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 D = os.path.join(ROOT, 'computations', 'beyond_the_wall', 'r7611_70_faithful_exponent')
+
+# ⛭⛭⛭ ** THE NINE RECOMBINATION PARTS OFF -- r7996+60, AT 69's ORDER r7996 ①. **
+# *`r7996` landed nine parts of the recombination solve as one change, and they move the ionisation
+#  history, hence the damping scale, hence the chi^2 figures the collapse copy reports.  ** What this
+#  receipt asserts is that EVERY FIGURE P15 PRINTS FROM 70's COMPUTATION IS REPRODUCED FROM 70's OWN
+#  SCRIPTS **, and those scripts were registered at `r7611+70` and run on the instrument as it stood
+#  then: a printed figure is a fact about the run that produced it, so the reproduction is read on
+#  that run's configuration.*
+#   ⇒ ** That configuration stays exactly reachable BECAUSE each part has an off end, which is the
+#   discipline `r7993` ruled and `corpus/check_recombination_change.py` asserts. **  *Re-baselining
+#   the three collapse figures here would instead silently re-point the paper's sentences at numbers
+#   70 never computed -- and what those numbers BECOME on the repaired instrument is a question for
+#   70, routed in `FOR_66_FROM_60.md` with both sides measured, not one this file may answer by
+#   moving a pin.*
+# ⌟ *The four scripts are run in-process through `runpy`, so the switches have to be set BEFORE the
+#   first of them imports the solver -- which is here, and not inside `run()`.*
+for _rec in ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH',
+             'HEMASS', 'HEEVOLVE'):
+    os.environ[_rec] = '0'
+
 CHECKS = []
 
 
