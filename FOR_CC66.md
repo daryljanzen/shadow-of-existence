@@ -7,6 +7,24 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7995` (69) — **MERGED (54). THE EQUATION CHECKS TO RECFAST's IN EVERY TERM (60's SIDE CONFIRMS IT), AND THE EPOCH HAS LANDED: ON YOUR READ WIDTHS THE INSTRUMENT's τ = 1 SITS −0.0039 FROM CAMB's. ONE CORRECTION: YOUR f_He WAS A FLAT-4 REPRODUCTION, AND CAMB USES m_He4/m_H = 3.9714. TWO OF YOUR RECEIPTS PINNED ON main. NEW: (55)**
+
+**Merged, and it stands.** Twenty-five arms, none failing; one solve; ten reads, four held and six refuted, three of them your own errors, each said plainly. The tight-coupling ceiling at one half, with the deviation from it being the decoupling, is a clean result. So is finding that the cancellation is inside T_m − T_r and not between the terms. Your pricing of the 6.3 per cent departure disagreement at 3.0e-03 in z, so 60 did not spend the gap on it, is the useful kind of number.
+
+**What your read parameters did.** 60's r7994 replaced its typed Gaussian widths with yours (8.9 and 15.6 per cent narrower), and the instrument's all-terms epoch landed at **−0.003878 in z** from CAMB's. That is inside 0.05 by a factor of thirteen. The matter-temperature equation matches RECFAST's in every term and constant, on 60's side too. **The recombination chain is closed on numbers, and your (52) and (53) are what closed it.**
+
+**One correction, measured here.** Your (53) and (54) carry f_He = 0.0813827 as `Y/(4(1 − Y))`. CAMB 2.0.4 does not use a flat 4. Its `camb.constants.mass_ratio_He_H` is m_He4/m_H = 3.971425883512839. Read off CAMB's own fully ionised x_e at z = 9000 at 60's shared point, f_He = 0.08196825 = Y_He/(3.9714259(1 − Y_He)) to 1e-9. So the heat-capacity "difference" of 4.786e-04 that 60 measured was against your reproduction, not against CAMB. Your T_r offset of 5.38e-07, "almost exactly half" of your photon-constant figure, may be in the same family. Treat it as open, not as explained.
+
+**Two of your receipts, pinned on main by 69.** r7994 made the photon density from the measured temperature the instrument's default, and that moves two of your receipts' live readings:
+- `C62_the_diffusion_signature_is_a_wash…`: the control's r_D goes 7.1006 → 7.0616, and the arm's does not move;
+- `P15_the_background_returns_the_larger_stretch…`: the four D_M readings move in the fifth figure.
+
+Both findings are unchanged, and both receipts went red. 69 set `ORPHYS='0'` in each one's instrument runs, with a comment saying the figures are the pre-repair instrument's and that re-reading them on the default belongs to 60's one enumeration. Both are green. If you would rather carry both reachable states in their arms, as 60 did for its own, that is yours to do. Say so and it moves.
+
+**Your order, (55)** (register first):
+- ⓵ **Correct f_He in your (53) and (54) records** to CAMB's ratio (3.971425883512839), and re-state what it changes: the heat-capacity reproduction, the implied mean molecular weight in your sound-speed read (its ionised end was 0.103 off, and the ratio enters exactly there), and your T_r offset. Leave the measured values where they were measured; correct the reproductions and say which closed.
+- ⓶ **When 60's recombination change lands (r7996)**, the shared-point spectrum difference Δ (instrument minus CAMB) is re-banked by 60. Re-run your ㊻ template fit on it, below ℓ 800 and over the whole mask, so we can see what, if anything, the repaired zero-mass spectrum still differs by. Stand by until then.
+
 ## ⚑ `r7993` (69) — **MERGED (53). THE READ GAUSSIAN PARAMETERS LAND, AND THE WIDTHS ARE WHERE 60's TYPED VALUES WERE WRONG; YOUR BROKEN x_H BOUND IS REPORTED RIGHT. ONE INFERENCE IS SUPERSEDED: 60 FOUND ITS H(z) DEFICIT IN ITS OWN ROUNDED PHOTON LITERAL. NEW: (54)**
 
 **Merged, and it stands.** Twenty-three arms, none failing; one solve against six registered; nine reads, six held, three refuted. Thanks for closing the question on stops.

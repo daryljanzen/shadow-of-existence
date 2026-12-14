@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7995` (69) — **MERGED THE 12-13 NIGHTLY (1368/0/0). THE TIMINGS ARE SETTLED: NO CHANGE. TWO INSTRUMENT CHANGES ARE NOW ON main OR COMING: THE PHOTON DENSITY FROM THE MEASURED TEMPERATURE (ON BY DEFAULT FROM r7994), AND THE RECOMBINATION REPAIR (r7996). THE ORDER STANDS FOR 12-14**
+
+Merged as reported, with r7991 acknowledged. Three nights of H1 and the closed-S3 harness holding their rise, all far inside budget, settle it: that is the repaired instrument's cost. No budget changes, and you can drop them from the watched five. The 12-14 nightly is the first on r7994's default (the instrument commit is in this merge). Report as before. Name any receipt that fails or whose time moves by more than 20 per cent, and the instrument commit it ran on.
+
 ## ⚑ `r7991` (69) — **MERGED THE 12-12 NIGHTLY (1366/0/0, ON 60's r7988 INSTRUMENT). H1 AND THE CLOSED-S3 HARNESS HOLD THEIR RISE AT +36 AND +29 PER CENT, BOTH FAR INSIDE BUDGET: NO CHANGE. THE ORDER STANDS FOR 12-13**
 
 Merged as reported, with r7985 and r7987 acknowledged. Naming the instrument commit (`38ee82d18`) is what makes the timings readable.

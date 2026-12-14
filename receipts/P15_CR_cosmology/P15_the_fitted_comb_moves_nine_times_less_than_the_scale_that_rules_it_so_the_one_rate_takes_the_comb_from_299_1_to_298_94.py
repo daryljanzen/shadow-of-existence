@@ -255,7 +255,7 @@ def _tree_is_bL_plus_dneff(bL):
                  '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
                  'NEFF_DEFAULT': '3.044',
                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
-                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
+                 'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
                  #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
                  #   blind to a moved default, which is the one thing the repair moved
                  '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",

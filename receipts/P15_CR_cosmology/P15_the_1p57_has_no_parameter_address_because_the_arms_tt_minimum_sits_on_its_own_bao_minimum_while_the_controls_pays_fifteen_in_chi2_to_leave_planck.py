@@ -226,14 +226,14 @@ START = {'lcdm': dict(H0=67.4000, OM=0.3150, WB=0.0224, NS=0.9650),
          'cr': dict(H0=68.6000, OM=0.2973, WB=0.0224, NS=0.9650)}
 
 KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
-         'LEAFGEOM', 'LEAFREC', 'DNEFF')
+         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS')
 # ⛭⛭⛭ ** `DNEFF = 0` -- THE INSTRUMENT AS IT WAS WHEN THESE BANKS WERE WRITTEN, r7983 (69). **
 # *Both banks' stored `D_M`, `r_s` and `l_A` are facts about the runs that produced them, made before
 #  `r7982` adopted `N_eff = 3.044` at `69`'s order `r7981`.  So the reproduction below runs on the
 #  configuration they were produced under, which the repair keeps exactly reachable and
 #  `corpus/check_radiation_content.py` asserts is still the file's own coded value.  Every claim after
 #  the reproduction is about these banked minima, so none of it turns on the repaired default.*
-_PRE_REPAIR = {'DNEFF': '0'}
+_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0'}   # r7995 (69): and the photon repair, adopted at r7994, off
 _saved = {k: os.environ.get(k) for k in KNOBS}
 for tag in ('lcdm', 'cr'):
     for k in KNOBS:
@@ -363,7 +363,7 @@ def _tree_is_bL_plus_dneff(bL):
                  '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
                  'NEFF_DEFAULT': '3.044',
                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
-                 'ORPHYS': "os.environ.get('ORPHYS', '0') == '1'",
+                 'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
                  #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
                  #   blind to a moved default, which is the one thing the repair moved
                  '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",

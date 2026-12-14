@@ -276,13 +276,18 @@ CFG = (('cr-refit', dict(ARM='cr', CRH0='68.60', CROM='0.2973')),
                                   ZSTART='2332116')),
        # the CONTROL's own 185-bin refit minimum, the configuration `verify_lcdm` is banked at
        ('lcdm-refit185', dict(ARM='lcdm', LH0='67.410309', LOM='0.309826')))
-KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'LEAFGEOM', 'NK', 'ZSTART')
+KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'LEAFGEOM', 'NK', 'ZSTART', 'ORPHYS')
+# ⌗ r7995 (69): every run below sets `ORPHYS='0'`, the instrument as it was when these four-figure D_M
+#   readings were pinned, before r7994 adopted the photon density from the measured temperature (the
+#   repaired default moves them in the fifth figure: 13864.2846 -> 13864.1675).  Re-reading them on the
+#   repaired default belongs to 60's one enumeration of everything the repairs move.
 RUN = {}
 _saved = {k: os.environ.get(k) for k in KNOBS}
 for tag, env in CFG:
     for k in KNOBS:
         os.environ.pop(k, None)
     os.environ.update(env)
+    os.environ['ORPHYS'] = '0'
     os.environ['NK'] = '120'                       # the background is built before NK is used
     spec = importlib.util.spec_from_file_location(f"ACOUSTIC_two_arm_cc142_{tag}", INSTR)
     AT = importlib.util.module_from_spec(spec)
@@ -446,7 +451,7 @@ _z2 = {}
 for _zs in ('60000', '2332116'):
     for k in KNOBS:
         os.environ.pop(k, None)
-    os.environ.update(ARM='cr', CRH0='68.60', CROM='0.2973', LEAFGEOM='1', ZSTART=_zs, NK='120')
+    os.environ.update(ARM='cr', CRH0='68.60', CROM='0.2973', LEAFGEOM='1', ZSTART=_zs, NK='120', ORPHYS='0')
     _sp2 = importlib.util.spec_from_file_location(f"ACOUSTIC_two_arm_cc142_z{_zs}", INSTR)
     _m2 = importlib.util.module_from_spec(_sp2)
     with contextlib.redirect_stdout(io.StringIO()):
