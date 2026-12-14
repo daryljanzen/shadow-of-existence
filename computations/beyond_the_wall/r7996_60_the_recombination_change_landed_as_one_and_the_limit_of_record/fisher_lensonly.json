@@ -1,0 +1,70 @@
+{
+ "against": {
+  "crossing": 144.05,
+  "limit_from_the_node": 144.967440690985,
+  "profile_sigma_from_curvature": 0.049522900246416965,
+  "ratio_to_profile": 1.0430838218502718,
+  "ratio_to_unhalved": 2.8658872953437964,
+  "rel_to_crossing": 0.006368904484449768,
+  "unhalved_sigma": 0.018024622301815108
+ },
+ "at": 0.06,
+ "copy_control": "f_at same, hessian same, _inv same, widths same",
+ "failed": [],
+ "fourpi_halving": true,
+ "item": 2,
+ "ladder": [
+  {
+   "axis": "dSigma",
+   "conditional": 0.014015370951304765,
+   "marginalised": 0.05166055816584043,
+   "move": 7.786251276167867e-05,
+   "seconds": 0.08928275108337402,
+   "step": 0.00125
+  },
+  {
+   "axis": "ddev",
+   "conditional": 0.014015289423561816,
+   "marginalised": 0.051656520961367844,
+   "move": 2.9225293997419843e-07,
+   "seconds": 0.08728265762329102,
+   "step": 0.0003125
+  }
+ ],
+ "livelens": true,
+ "marginalisation_cost": 3.6857273864997713,
+ "node": 60,
+ "point": "r7956's fixed point of record",
+ "ran": [
+  "Ⓕ⓿ THE COPY CONTROL: `f_at`, `hessian`, `_inv` and `widths` are `r7924`s own functions, compared as syntax trees against `r7924`s own file, so a transcription slip in one coefficient of the one-sided `Σ` row cannot pass",
+  "Ⓛ⓵ the instrument`s width is quoted ON A PLATEAU and not on a drift: one rung up in `Σ`s step and one rung up in the parameter step each move the marginalised width by under `5` per cent, swept one axis at a time as `r7924` swept them",
+  "Ⓗ⓵ ⛭⛭ THE WIDTH AND THE CROSSING BELONG TO THE SAME MODEL ONLY WITH THE HALVING ON, and with it on the instrument`s Fisher width agrees with its own PROFILE`s curvature -- `0.05165654` against `0.04952290` from `r7966`s refined nodes, a ratio of `1.0431` -- where the unhalved width of record misses it by `0.3640`",
+  "Ⓗ⓶ and the Gaussian limit from the node then lands on the crossing to `0.6` per cent (`144.97` against `144.05` meV), where the unhalved width missed it by `37.8` -- so the `4.86x` looseness item ② reported on the instrument side was the CONVENTION and not the profile"
+ ],
+ "revision": "r7972",
+ "rho_sigma_ns": 0.7397142309788618,
+ "seconds": 30.630162954330444,
+ "seconds_for_the_block": 29.895549058914185,
+ "sigma_conditional": 0.014015289423561816,
+ "sigma_marginalised": 0.051656536058142376,
+ "sigma_with_each_held": {
+  "H0": 0.05121755903636835,
+  "NS": 0.034760774972582585,
+  "OM": 0.04221460416722571,
+  "WB": 0.04054160334284,
+  "tau": 0.048323196041601596
+ },
+ "smallest_eigenvalue": 34.304813372875635,
+ "step": {
+  "dSigma": 0.000625,
+  "ddev": 0.00015625,
+  "dtau": 0.001
+ },
+ "tau": 0.057791334153767845,
+ "x4": [
+  0.321355750000024,
+  -0.8545499999981034,
+  -0.13177131339059714,
+  -0.2318510352894479
+ ]
+}

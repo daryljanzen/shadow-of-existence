@@ -1,0 +1,73 @@
+{
+ "against": {
+  "crossing": 144.05,
+  "limit_from_the_node": 87.83651432971504,
+  "profile_sigma_from_curvature": 0.049522900246416965,
+  "ratio_to_profile": 0.3417287553667566,
+  "ratio_to_unhalved": 0.9389045040714058,
+  "rel_to_crossing": 0.39023592967917364,
+  "unhalved_sigma": 0.018024622301815108
+ },
+ "at": 0.06,
+ "copy_control": "f_at same, hessian same, _inv same, widths same",
+ "failed": [
+  "Ⓗ⓵ ⛭⛭ THE WIDTH AND THE CROSSING BELONG TO THE SAME MODEL ONLY WITH THE HALVING ON, and with it on the instrument`s Fisher width agrees with its own PROFILE`s curvature -- `0.01692340` against `0.04952290` from `r7966`s refined nodes, a ratio of `0.3417` -- where the unhalved width of record misses it by `0.3640`",
+  "Ⓗ⓶ and the Gaussian limit from the node then lands on the crossing to `39.0` per cent (`87.84` against `144.05` meV), where the unhalved width missed it by `37.8` -- so the `4.86x` looseness item ② reported on the instrument side was the CONVENTION and not the profile"
+ ],
+ "fourpi_halving": true,
+ "item": 2,
+ "ladder": [
+  {
+   "axis": "dSigma",
+   "conditional": 0.010882811382921563,
+   "marginalised": 0.016923549871209708,
+   "move": 8.911203300767512e-06,
+   "seconds": 0.07315850257873535,
+   "step": 0.00125
+  },
+  {
+   "axis": "ddev",
+   "conditional": 0.010882770751223157,
+   "marginalised": 0.01692339950705739,
+   "move": 2.6217976375494502e-08,
+   "seconds": 0.07189369201660156,
+   "step": 0.0003125
+  }
+ ],
+ "livelens": true,
+ "marginalisation_cost": 1.5550634530694334,
+ "node": 60,
+ "point": "r7956's fixed point of record",
+ "ran": [
+  "Ⓕ⓿ THE COPY CONTROL: `f_at`, `hessian`, `_inv` and `widths` are `r7924`s own functions, compared as syntax trees against `r7924`s own file, so a transcription slip in one coefficient of the one-sided `Σ` row cannot pass",
+  "Ⓛ⓵ the instrument`s width is quoted ON A PLATEAU and not on a drift: one rung up in `Σ`s step and one rung up in the parameter step each move the marginalised width by under `5` per cent, swept one axis at a time as `r7924` swept them",
+  "Ⓗ⓵ ⛭⛭ THE WIDTH AND THE CROSSING BELONG TO THE SAME MODEL ONLY WITH THE HALVING ON, and with it on the instrument`s Fisher width agrees with its own PROFILE`s curvature -- `0.01692340` against `0.04952290` from `r7966`s refined nodes, a ratio of `0.3417` -- where the unhalved width of record misses it by `0.3640`",
+  "Ⓗ⓶ and the Gaussian limit from the node then lands on the crossing to `39.0` per cent (`87.84` against `144.05` meV), where the unhalved width missed it by `37.8` -- so the `4.86x` looseness item ② reported on the instrument side was the CONVENTION and not the profile"
+ ],
+ "revision": "r7972",
+ "rho_sigma_ns": 0.3326397989072139,
+ "seconds": 31.205260276794434,
+ "seconds_for_the_block": 30.51393175125122,
+ "sigma_conditional": 0.010882770751223157,
+ "sigma_marginalised": 0.016923399063360114,
+ "sigma_with_each_held": {
+  "H0": 0.016917754419990355,
+  "NS": 0.01595967843796292,
+  "OM": 0.01654674565098187,
+  "WB": 0.01638930012491131,
+  "tau": 0.016792630438644787
+ },
+ "smallest_eigenvalue": 56.224103541419716,
+ "step": {
+  "dSigma": 0.000625,
+  "ddev": 0.00015625,
+  "dtau": 0.001
+ },
+ "tau": 0.057791334153767845,
+ "x4": [
+  0.321355750000024,
+  -0.8545499999981034,
+  -0.13177131339059714,
+  -0.2318510352894479
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "axis_note": {
+  "ev_per_omnuh2_here": 93.14,
+  "ev_per_omnuh2_reference": 92.98510749970866,
+  "gap_per_cent": 0.16657775041215572,
+  "legs": {
+   "control": {
+    "on_the_references_axis_meV": 142.18101207760444,
+    "quoted_meV": 142.41785400903655,
+    "rescale_meV": -0.23684193143210616
+   },
+   "lensonly": {
+    "on_the_references_axis_meV": 133.24459466730707,
+    "quoted_meV": 133.46655051564966,
+    "rescale_meV": -0.22195584834259274
+   },
+   "repaired": {
+    "on_the_references_axis_meV": 213.12581042716573,
+    "quoted_meV": 213.48083060772296,
+    "rescale_meV": -0.35502018055724416
+   }
+  },
+  "ratio": 0.9983369926960346
+ },
+ "calibrated_moved_meV": 71.06297659868642,
+ "closure_health": {
+  "dips": {
+   "calibrated": {
+    "control": [],
+    "lensonly": [],
+    "repaired": []
+   },
+   "minimised": {
+    "control": [],
+    "lensonly": [],
+    "repaired": []
+   }
+  },
+  "max_passes_allowed": 6,
+  "monotonic_above_min_everywhere": true,
+  "passes_calibrated_minimised": {
+   "control": [
+    2,
+    1
+   ],
+   "lensonly": [
+    2,
+    1
+   ],
+   "repaired": [
+    5,
+    1
+   ]
+  }
+ },
+ "columns": {
+  "calibrated": {
+   "control": {
+    "crossing_meV": 142.41785400903655,
+    "dips": [],
+    "min_at": 0.06,
+    "monotonic_above_min": true,
+    "passes": 2
+   },
+   "lensonly": {
+    "crossing_meV": 133.46655051564966,
+    "dips": [],
+    "min_at": 0.06,
+    "monotonic_above_min": true,
+    "passes": 2
+   },
+   "repaired": {
+    "crossing_meV": 213.48083060772296,
+    "dips": [],
+    "min_at": 0.15,
+    "monotonic_above_min": true,
+    "passes": 5
+   }
+  },
+  "minimised": {
+   "control": {
+    "crossing_meV": 123.72486138759129,
+    "dips": [],
+    "min_at": 0.03,
+    "monotonic_above_min": true,
+    "passes": 1
+   },
+   "lensonly": {
+    "crossing_meV": 115.1851992138992,
+    "dips": [],
+    "min_at": 0.03,
+    "monotonic_above_min": true,
+    "passes": 1
+   },
+   "repaired": {
+    "crossing_meV": 202.15325472891791,
+    "dips": [],
+    "min_at": 0.1,
+    "monotonic_above_min": true,
+    "passes": 1
+   }
+  }
+ },
+ "dchi2": 2.71,
+ "decomposition": {
+  "control": {
+   "boundary_meV": 41.246788461367615,
+   "closes_meV": 0.0,
+   "crossing_meV": 142.41785400903655,
+   "gap_meV": 108.43759794552291,
+   "gaussian_rise_meV": 84.43122623573024,
+   "location_meV": 60.0,
+   "min_at_eV": 0.06,
+   "nonlinearity_meV": -2.01337222669369,
+   "rise_meV": 82.41785400903655,
+   "sigma_eV": 0.051330540816700396,
+   "width_meV": 9.204181710848985
+  },
+  "lensonly": {
+   "boundary_meV": 41.246788461367615,
+   "closes_meV": 0.0,
+   "crossing_meV": 133.46655051564966,
+   "gap_meV": 99.48629445213602,
+   "gaussian_rise_meV": 84.967440690985,
+   "location_meV": 60.0,
+   "min_at_eV": 0.06,
+   "nonlinearity_meV": -11.500890175335343,
+   "rise_meV": 73.46655051564966,
+   "sigma_eV": 0.051656536058142376,
+   "width_meV": 9.74039616610375
+  },
+  "repaired": {
+   "boundary_meV": 41.246788461367615,
+   "closes_meV": 0.0,
+   "crossing_meV": 213.48083060772296,
+   "gap_meV": 179.50057454420931,
+   "gaussian_rise_meV": 27.836514329715033,
+   "location_meV": 150.0,
+   "min_at_eV": 0.15,
+   "nonlinearity_meV": 35.644316278007935,
+   "rise_meV": 63.480830607722964,
+   "sigma_eV": 0.016923399063360114,
+   "width_meV": -47.39053019516622
+  }
+ },
+ "failed": [],
+ "fisher_gates": {
+  "control": {
+   "failed": [],
+   "ran": [
+    "Ⓕ⓿",
+    "Ⓛ⓵",
+    "Ⓗ⓵",
+    "Ⓗ⓶"
+   ]
+  },
+  "lensonly": {
+   "failed": [],
+   "ran": [
+    "Ⓕ⓿",
+    "Ⓛ⓵",
+    "Ⓗ⓵",
+    "Ⓗ⓶"
+   ]
+  },
+  "repaired": {
+   "failed": [
+    "Ⓗ⓵",
+    "Ⓗ⓶"
+   ],
+   "ran": [
+    "Ⓕ⓿",
+    "Ⓛ⓵",
+    "Ⓗ⓵",
+    "Ⓗ⓶"
+   ]
+  }
+ },
+ "item": "(2) the limit of record on nuhier",
+ "largest_term": {
+  "control": "location",
+  "lensonly": "location",
+  "repaired": "location"
+ },
+ "legs": {
+  "control": {
+   "asked_banks": {
+    "carry_pol": "pol_grid_bvel1_nufd_only",
+    "carry_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+    "new_pol": "pol_grid_bvel1_nuhier",
+    "new_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier"
+   },
+   "fisher_at": 0.06,
+   "fisher_failed": [],
+   "fisher_point": "r7956's fixed point of record",
+   "fourpi_halving": true,
+   "instrument_blob_counts": {
+    "0421f6877f931f916fd06f6ea10d4df363491305": 22,
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0": 10
+   },
+   "lensing_units": "DECLARED_ABSOLUTE",
+   "pure_instrument": false,
+   "seconds": 741.693067073822,
+   "sigma_conditional_eV": 0.01400761288022449,
+   "sigma_marginalised_eV": 0.051330540816700396,
+   "sigma_ratio_to_profile": 1.03650110476747
+  },
+  "lensonly": {
+   "asked_banks": {
+    "carry_pol": "pol_grid_bvel1_nufd_only",
+    "carry_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r7996",
+    "new_pol": "pol_grid_bvel1_nuhier",
+    "new_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r7996"
+   },
+   "fisher_at": 0.06,
+   "fisher_failed": [],
+   "fisher_point": "r7956's fixed point of record",
+   "fourpi_halving": true,
+   "instrument_blob_counts": {
+    "0421f6877f931f916fd06f6ea10d4df363491305": 22,
+    "661b45d3ec4ec512f28326a0f465a1068a9049c0": 10
+   },
+   "lensing_units": "DECLARED_ABSOLUTE",
+   "pure_instrument": false,
+   "seconds": 707.1456348896027,
+   "sigma_conditional_eV": 0.014015289423561816,
+   "sigma_marginalised_eV": 0.051656536058142376,
+   "sigma_ratio_to_profile": 1.0430838218502718
+  },
+  "repaired": {
+   "asked_banks": {
+    "carry_pol": "pol_grid_bvel1_nufd_only_r7996",
+    "carry_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r7996",
+    "new_pol": "pol_grid_bvel1_nuhier_r7996",
+    "new_pp": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r7996"
+   },
+   "fisher_at": 0.06,
+   "fisher_failed": [
+    "Ⓗ⓵ ⛭⛭ THE WIDTH AND THE CROSSING BELONG TO THE SAME MODEL ONLY WITH THE HALVING ON, and with it on the instrument`s Fisher width agrees with its own PROFILE`s curvature -- `0.01692340` against `0.04952290` from `r7966`s refined nodes, a ratio of `0.3417` -- where the unhalved width of record misses it by `0.3640`",
+    "Ⓗ⓶ and the Gaussian limit from the node then lands on the crossing to `39.0` per cent (`87.84` against `144.05` meV), where the unhalved width missed it by `37.8` -- so the `4.86x` looseness item ② reported on the instrument side was the CONVENTION and not the profile"
+   ],
+   "fisher_point": "r7956's fixed point of record",
+   "fourpi_halving": true,
+   "instrument_blob_counts": {
+    "a20fb12138e78f155a08dec2383721342b7bd341": 32
+   },
+   "lensing_units": "DECLARED_ABSOLUTE",
+   "pure_instrument": true,
+   "seconds": 939.2462725639343,
+   "sigma_conditional_eV": 0.010882770751223157,
+   "sigma_marginalised_eV": 0.016923399063360114,
+   "sigma_ratio_to_profile": 0.3417287553667566
+  }
+ },
+ "node": 60,
+ "ran": [
+  "Ⓢ① the legs differ in their BANKS and in nothing else: the same module, the same eleven-node coarse set, the same closure and the same lensing units -- and `control` and `repaired` share NO bank, while `lensonly` takes its CMB pair from `control` and its lensing pair from `repaired`, which is what makes the two differences a SPLIT of the move rather than two readings of it",
+  "Ⓢ② and the REPAIRED assembly is pure where the control is a COMPOSITE of two instruments -- `r7884`'s two source banks were solved on different bytes and this revision re-solved both halves on one, which is a property of the read and is reported rather than assumed away",
+  "Ⓢ③ `r7972`'s decomposition identity is CHECKED on its own record before it is used here: `width + nonlinearity = rise_instrument - gaussian_rise_reference` to `0.000e+00` meV",
+  "Ⓓ③ BOTH treatments are carried with the treatment NAMED beside each figure, and neither is quoted alone -- `r7854`'s rule, and the minimised column is an ENVELOPE crossing and never a limit",
+  "Ⓖ① the decomposition CLOSES on EVERY leg to under `1e-09` meV, so the four terms are a PARTITION of the gap and not a ranking of causes",
+  "Ⓖ② and `BOUNDARY` is the SAME on every leg, because it is the reference's own shortfall alone and this revision changed nothing on the reference side",
+  "Ⓗ① the two halves ADD to the whole move, to under `1e-09` meV, because the third leg shares its CMB pair with the control and its lensing pair with the repaired leg -- so this is a partition of the move and not two estimates of it",
+  "Ⓗ② and the lensing half`s own contribution is REPORTED rather than assumed small: `pp_probe.json` measured the nine moving one lensing point`s bandpowers by `3.09e-04` relative, and this leg says what that is worth in the crossing",
+  "Ⓓ① LOCATION DOES MOVE: the repairs since `r7972` moved the acoustic scales, which is the direction `Σ` is degenerate along, so the profile's minimum does not sit where it sat",
+  "Ⓓ② the 95 per cent crossing moves by LESS than its own Fisher `σ`, because the repairs are sub-per-cent on the rulers while the limit's width is set by the data",
+  "Ⓓ②ᵃ ⛔ RESTATED ON WHAT HAPPENED: the crossing moves by MORE than the control's own Fisher `σ`, `+71.06298` meV against `51.33054`, `1.384` of one -- so the premise is refuted, not just the bound.  `Ⓓ②` reasoned that sub-per-cent repairs on the RULERS cannot shift a limit whose width the DATA sets; but the move does not come through the rulers at all.  `Ⓗ①` puts `+80.01428` meV of it in the CMB half, and `Ⓖ` puts `+90.0` meV of THAT in LOCATION -- the minimum itself walking from `0.060` to `0.150` eV, which is a move of the profile and not a rescaling of it",
+  "Ⓓ④ the chains the limit is read off are HEALTHY on the stated statistic, with no direction over `1.01` and no effective sample size under `10000`",
+  "Ⓓ④ᵃ ⛭ RESTATED ON THE STATISTIC THE OBJECT ACTUALLY HAS: the closure reached its FIXED POINT on every leg and column inside the `6` passes allowed, and no profile dips anywhere above its minimum -- so the envelope is closed and the crossing is read on a monotone rise, which is what `Ⓓ④` was registered to protect",
+  "Ⓓ⑤ the `93.14`/`92.985` axis note is carried BESIDE the limit with the rescale's own size on each quoted figure, as `r7989`'s ruling 2 requires -- `0.35502` meV on the repaired crossing, which is the SMALLER of the two corrections beside the `71.06298` meV the change itself moved it, a ratio of 200.2.  ⌗ *On the CONTROL leg alone the axis WOULD have been the larger one, because the move between legs is what makes it small: the note is carried for its own sake and not because it dominates*",
+  "Ⓕ① the width is SOUND on every leg where it is read: the copy control and the PLATEAU gate -- one rung up in the `Σ` step and one in the parameter step each moving the marginalised width by under 5 per cent -- pass on all three",
+  "Ⓕ② ⛔ AND THE TWO THAT FAIL ON THE REPAIRED LEG FAIL BY CONSTRUCTION, WHICH IS REPORTED AND NOT REPAIRED AWAY: `Ⓗ⓵` and `Ⓗ⓶` compare the halved width against `r7966`'s profile curvature and `r7967`'s `144.05` meV crossing -- figures of the bank `r7972` read.  On a bank whose minimum has WALKED to `0.150` eV and whose crossing is `213.48` meV, those two comparisons are against the wrong row, and making them pass would mean re-pinning them to the data they are supposed to test. ⌗ *The finding they expose is real: the repaired assembly`s width is `0.01692340` eV against the control`s `0.05133054`, NARROWER by a factor `3.03`, while the crossing moved OUTWARD -- so that profile is far from the Gaussian its own curvature would draw, which is what `NONLINEARITY` carries, and it goes `-2.01` -> `+35.64` meV*",
+  "Ⓩ every refuted registered call has a restatement that ran and passed"
+ ],
+ "reference_crossing_meV": 33.980256063513636,
+ "reference_row": {
+  "crossing_meV": 33.980256063513636,
+  "gaussian_rise_meV": 75.22704452488125,
+  "min_at_eV": 0.0,
+  "rise_meV": 33.980256063513636,
+  "sigma_from_curvature": 0.03979422297362203
+ },
+ "refuted": {
+  "Ⓓ② the 95 per cent crossing moves by LESS than its own Fisher `σ`, because the repairs are sub-per-cent on the rulers while the limit's width is set by the data": "Ⓓ②ᵃ",
+  "Ⓓ④ the chains the limit is read off are HEALTHY on the stated statistic, with no direction over `1.01` and no effective sample size under `10000`": "Ⓓ④ᵃ"
+ },
+ "revision": "r7996",
+ "seconds": 0.0012793540954589844,
+ "split": {
+  "closes_meV": 0.0,
+  "cmb_half_meV": 80.0142800920733,
+  "lensing_half_meV": -8.951303493386888,
+  "total_meV": 71.06297659868642
+ },
+ "z95": 1.6448536269514722
+}

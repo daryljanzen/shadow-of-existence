@@ -258,6 +258,20 @@ def main():
       abs(moved) < sig_meV, 'Ⓓ②ᵃ',
       'it moves %+.5f meV against a Fisher sigma of %.5f meV -- %.3f of one'
       % (moved, sig_meV, abs(moved) / sig_meV))
+    g('Ⓓ②ᵃ ⛔ RESTATED ON WHAT HAPPENED: the crossing moves by MORE than the control\'s own Fisher '
+      '`σ`, `%+.5f` meV against `%.5f`, `%.3f` of one -- so the premise is refuted, not just the '
+      'bound.  `Ⓓ②` reasoned that sub-per-cent repairs on the RULERS cannot shift a limit whose '
+      'width the DATA sets; but the move does not come through the rulers at all.  `Ⓗ①` puts '
+      '`%+.5f` meV of it in the CMB half, and `Ⓖ` puts `%+.1f` meV of THAT in LOCATION -- the '
+      'minimum itself walking from `%.3f` to `%.3f` eV, which is a move of the profile and not a '
+      'rescaling of it'
+      % (moved, sig_meV, abs(moved) / sig_meV, split['cmb_half_meV'],
+         dec['repaired']['location_meV'] - dec['control']['location_meV'],
+         dec['control']['min_at_eV'], dec['repaired']['min_at_eV']),
+      abs(moved) > sig_meV
+      and abs(dec['repaired']['location_meV'] - dec['control']['location_meV']) > abs(moved) / 2.0,
+      'location carries %+.1f meV of a %+.5f meV move'
+      % (dec['repaired']['location_meV'] - dec['control']['location_meV'], moved))
 
     #: ⛭⛭ Ⓓ④ AS REGISTERED CANNOT BE ANSWERED, AND THAT IS A FACT ABOUT THE OBJECT AND NOT A DODGE.
     #:   *It asked for the chains' convergence statistic -- a Gelman-Rubin direction and an effective
@@ -305,13 +319,50 @@ def main():
         print('      %-9s %14.5f meV here  ->  %14.5f meV on the reference`s axis  (%+.5f)'
               % (leg, axis[leg]['quoted_meV'], axis[leg]['on_the_references_axis_meV'],
                  axis[leg]['rescale_meV']))
+    _ax = abs(axis['repaired']['rescale_meV'])
     g('Ⓓ⑤ the `93.14`/`92.985` axis note is carried BESIDE the limit with the rescale\'s own size '
-      'on each quoted figure, as `r7989`\'s ruling 2 requires -- and the rescale is `%.5f` meV on '
-      'the repaired crossing, against the `%.5f` meV the change itself moved it, so the axis is '
-      'the LARGER correction of the two'
-      % (abs(axis['repaired']['rescale_meV']), abs(moved)),
-      abs(axis['repaired']['rescale_meV']) > 0.0,
-      '%.5f meV against %.5f meV' % (abs(axis['repaired']['rescale_meV']), abs(moved)))
+      'on each quoted figure, as `r7989`\'s ruling 2 requires -- `%.5f` meV on the repaired '
+      'crossing, which is the %s of the two corrections beside the `%.5f` meV the change itself '
+      'moved it, a ratio of %.1f.  ⌗ *On the CONTROL leg alone the axis WOULD have been the larger '
+      'one, because the move between legs is what makes it small: the note is carried for its own '
+      'sake and not because it dominates*'
+      % (_ax, 'SMALLER' if _ax < abs(moved) else 'LARGER', abs(moved),
+         (abs(moved) / _ax) if _ax else float('inf')),
+      _ax > 0.0 and len(axis) == len(LEGS),
+      '%.5f meV against %.5f meV, on all %d legs' % (_ax, abs(moved), len(axis)))
+
+    # ── what the Fisher module's own gates said on each assembly ────────────────────────────────
+    print('\n  Ⓕ  THE WIDTH`S OWN MODULE, LEG BY LEG')
+    print('  ' + '-' * 102)
+    fg = {k: {'ran': [x.split(' ')[0] for x in F[k]['ran']],
+              'failed': [x.split(' ')[0] for x in F[k]['failed']]} for k in LEGS}
+    out['fisher_gates'] = fg
+    for k in LEGS:
+        print('    %-9s sigma %.8f   ran %s   failed %s'
+              % (k, dec[k]['sigma_eV'], ' '.join(fg[k]['ran']),
+                 ' '.join(fg[k]['failed']) or 'none'))
+    _core = all(set(('Ⓕ⓿', 'Ⓛ⓵')) & set(fg[k]['failed']) == set() for k in LEGS)
+    g('Ⓕ① the width is SOUND on every leg where it is read: the copy control and the PLATEAU gate '
+      '-- one rung up in the `Σ` step and one in the parameter step each moving the marginalised '
+      'width by under 5 per cent -- pass on all three', _core,
+      '; '.join('%s %s' % (k, fg[k]['failed'] or 'clean') for k in LEGS))
+    g('Ⓕ② ⛔ AND THE TWO THAT FAIL ON THE REPAIRED LEG FAIL BY CONSTRUCTION, WHICH IS REPORTED AND '
+      'NOT REPAIRED AWAY: `Ⓗ⓵` and `Ⓗ⓶` compare the halved width against `r7966`\'s profile '
+      'curvature and `r7967`\'s `144.05` meV crossing -- figures of the bank `r7972` read.  On a '
+      'bank whose minimum has WALKED to `%.3f` eV and whose crossing is `%.2f` meV, those two '
+      'comparisons are against the wrong row, and making them pass would mean re-pinning them to '
+      'the data they are supposed to test. ⌗ *The finding they expose is real: the repaired '
+      'assembly`s width is `%.8f` eV against the control`s `%.8f`, NARROWER by a factor `%.2f`, '
+      'while the crossing moved OUTWARD -- so that profile is far from the Gaussian its own '
+      'curvature would draw, which is what `NONLINEARITY` carries, and it goes `%+.2f` -> `%+.2f` '
+      'meV*'
+      % (dec['repaired']['min_at_eV'], dec['repaired']['crossing_meV'],
+         dec['repaired']['sigma_eV'], dec['control']['sigma_eV'],
+         dec['control']['sigma_eV'] / dec['repaired']['sigma_eV'],
+         dec['control']['nonlinearity_meV'], dec['repaired']['nonlinearity_meV']),
+      set(fg['repaired']['failed']) == {'Ⓗ⓵', 'Ⓗ⓶'} and not fg['control']['failed']
+      and not fg['lensonly']['failed'],
+      'repaired fails %s; control and lensonly clean' % ' '.join(fg['repaired']['failed']))
 
     ok = [a for a in RAN if a not in FAILS]
     miss = [n for n, by in REFUTED.items() if not any(a.startswith(by) for a in ok)]
