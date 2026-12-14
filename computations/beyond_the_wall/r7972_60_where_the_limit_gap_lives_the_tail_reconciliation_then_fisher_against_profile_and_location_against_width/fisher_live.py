@@ -48,8 +48,12 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
 R7884 = glob.glob(os.path.join(BW, 'r7884_60_*'))[0]
-COMPOSITE = os.path.join(R7884, '_legs', 'pol_full')
-PPFULL = os.path.join(R7884, '_legs', 'pp_full')
+#: ⛭ *`r7996`+60: the two bank directories take an override, DEFAULTING to the pair this
+#: revision read, so that a later revision can take this same width on a REPAIRED assembly
+#: without a second copy of the block.  ⛔ A copy of a width can disagree with the width of
+#: record while both keep passing, which is the failure `Ⓕ⓿` above exists to catch.*
+COMPOSITE = os.environ.get('POLFULL') or os.path.join(R7884, '_legs', 'pol_full')
+PPFULL = os.environ.get('PPFULL') or os.path.join(R7884, '_legs', 'pp_full')
 R7846 = os.path.join(BW, 'r7846_60_the_scale_dependent_growth_and_the_banked_lensing_bandpowers')
 R7888 = glob.glob(os.path.join(BW, 'r7888_60_*'))[0]
 R7924 = glob.glob(os.path.join(BW, 'r7924_60_*'))[0]

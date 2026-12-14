@@ -67,6 +67,10 @@ CARRY_TAGS = ('S000', 'Sm06', 'Sm12',                        # the zero node and
 #:   claims", and the four negatives are then COUNTED, because the registered fork `Ⓝ⓷′` turns on
 #:   whether the minimum leans on them.*
 CARRY_SUMS = {'S000': 0.0, 'Sm06': -0.06, 'Sm12': -0.12}
+#: the sum each RE-SOLVED tag names, held in ONE place: the gate reads it, and so does every
+#: other reader that assembles this grid, so a second reader cannot drift from the set the
+#: generator was actually asked for.
+NEW_SUMS = {'S006': 0.06, 'S015': 0.15, 'S030': 0.30, 'S045': 0.45, 'S060': 0.60}
 #: r7870's separating rung, read from its own record -- the like-for-like baseline
 BASELINE_CALIB_MEV = 185.958
 BASELINE_MIN_AT = 0.06
@@ -156,6 +160,89 @@ def _pol_cfg(d, arm, tag):
         return json.loads(str(z['config']))
 
 
+def new_verdict(cfgs, want=None):
+    """`cfgs` maps `'<arm>_<tag>'` to that re-solved point's own recorded config, or to an Exception
+
+    ⛭ *Extracted from `main()` in `r7996`+60, for exactly the reason the note above `carry_verdict`
+    gives -- and the reason was live rather than hypothetical: `Ⓛ⓶` and `Ⓛ⓹` were the two gates
+    still INLINE, so neither could be faulted without paying for both envelope reads, and a second
+    reader of this same grid could only RETYPE them.  ⛔ A retyped gate can drift from the gate of
+    record while both keep passing, which is the failure this file was already written to avoid.*
+    """
+    want = NEW_SUMS if want is None else want
+    bad = []
+    for arm in ARMS:
+        for tag in NEW_TAGS:
+            key = '%s_%s' % (arm, tag)
+            c = cfgs.get(key)
+            if isinstance(c, Exception) or c is None:
+                bad.append('%s unreadable: %s' % (key, c))
+                continue
+            if c.get('NUHIER') is not True:
+                bad.append('%s does not record the switch ON' % key)
+            if abs(float(c.get('MNU', -1)) - want[tag]) > 5e-07:
+                bad.append('%s records MNU = %r, not %.2f' % (key, c.get('MNU'), want[tag]))
+            if (c.get('NQ'), c.get('LMAXNU')) != (12, 12):
+                bad.append('%s is at NQ/LMAXNU %r/%r, not the gated 12/12'
+                           % (key, c.get('NQ'), c.get('LMAXNU')))
+            if abs(float(c.get('QMAXNU', -1)) - 20.0) > 1e-12:
+                bad.append('%s is at QMAXNU %r, not 20' % (key, c.get('QMAXNU')))
+    return bad, not bad
+
+
+def lensing_verdict(docs, want=None):
+    """`docs` maps `'<arm>_<tag>'` to that lensing point's own recorded document, or to an Exception
+
+    ⌗ *The lensing side records its switches as STRINGS, because `phiphi_point.py` writes the
+    environment it was handed; the CMB side records them typed.  The two gates differ in that and
+    in nothing else, and neither is written in terms of the other.*
+    """
+    want = NEW_SUMS if want is None else want
+    bad = []
+    for arm in ARMS:
+        for tag in NEW_TAGS:
+            key = '%s_%s' % (arm, tag)
+            d = docs.get(key)
+            if isinstance(d, Exception) or d is None:
+                bad.append('%s unreadable: %s' % (key, d))
+                continue
+            sw = d.get('switches', {})
+            if sw.get('NUHIER') != '1':
+                bad.append('%s records NUHIER = %r, not on' % (key, sw.get('NUHIER')))
+            if (sw.get('NQ'), sw.get('LMAXNU')) != ('12', '12'):
+                bad.append('%s is at NQ/LMAXNU %r/%r, not the gated 12/12'
+                           % (key, sw.get('NQ'), sw.get('LMAXNU')))
+            if sw.get('QMAXNU') != '20':
+                bad.append('%s is at QMAXNU %r, not 20' % (key, sw.get('QMAXNU')))
+            if abs(float(d.get('mnu', -1)) - want[tag]) > 5e-07:
+                bad.append('%s records mnu = %r, not %.2f' % (key, d.get('mnu'), want[tag]))
+    return bad, not bad
+
+
+def _read_new_cfgs():
+    out = {}
+    for arm in ARMS:
+        for tag in NEW_TAGS:
+            try:
+                out['%s_%s' % (arm, tag)] = _pol_cfg(OUT_POL, arm, tag)
+            except Exception as exc:                                        # noqa: BLE001
+                out['%s_%s' % (arm, tag)] = exc
+    return out
+
+
+def _read_lensing_docs():
+    out = {}
+    for arm in ARMS:
+        for tag in NEW_TAGS:
+            key = '%s_%s' % (arm, tag)
+            try:
+                out[key] = json.loads(io.open(os.path.join(OUT_PP, '%s_%s.json' % (arm, tag)),
+                                              encoding='utf-8').read())
+            except Exception as exc:                                        # noqa: BLE001
+                out[key] = exc
+    return out
+
+
 def assemble():
     """the full 16-points-per-arm grid: carried where the switch is inert, new where it is not"""
     man = {'carried': [], 'new': [], 'from_carry_pol': os.path.basename(CARRY_POL),
@@ -187,7 +274,29 @@ def assemble():
     return man
 
 
-def main():
+def main(banks=None, work=None, out_json=None):
+    """`banks` re-points the FOUR bank directories; `work` the assembly; `out_json` the record
+
+    ⛭ *`r7996`+60.  The defaults are this revision\'s own read, byte for byte, and the parameters
+    exist so that a LATER revision can read the same limit on REPAIRED banks without retyping one
+    line of the read -- the assembly, the five plumbing gates, the refusal, both envelope reads, the
+    registered fork and the record are all this file\'s.  ⛔ The alternative was a second module
+    holding a copy, and a copy of a read is a read that can disagree with the one of record while
+    both keep passing. ⌗ A caller that passes nothing gets exactly what `r7884` landed.*
+    """
+    if banks:
+        global CARRY_POL, CARRY_PP, NEW_POL, NEW_PP, WORK, OUT_POL, OUT_PP
+        CARRY_POL = os.path.join(BANK, banks['carry_pol'])
+        CARRY_PP = os.path.join(BANK, banks['carry_pp'])
+        NEW_POL = os.path.join(BANK, banks['new_pol'])
+        NEW_PP = os.path.join(BANK, banks['new_pp'])
+        WORK = work or WORK
+        OUT_POL = os.path.join(WORK, 'pol_full')
+        OUT_PP = os.path.join(WORK, 'pp_full')
+        #: ⛔ *the same ordering note as at the head of the file: `model6` reads `PPGRID` at ITS
+        #: import, which happens below, so these must be in place BEFORE that line is reached.*
+        os.environ['POL_DIR'] = OUT_POL
+        os.environ['PPGRID'] = OUT_PP
     print(__doc__)
     print('=' * 104)
     rec = {'baseline': {'rung': 'r7870 separating (no offset on either arm)',
@@ -216,27 +325,9 @@ def main():
 
     # ══ Ⓛ⓶ THE NEW POINTS ARE THE HIERARCHY'S, AT THE GATED GRID ════════════════════════════════
     print('\n  Ⓛ⓶  THE RE-SOLVED POINTS, READ FROM THEIR OWN RECORDED CONFIG')
-    want = {'S006': 0.06, 'S015': 0.15, 'S030': 0.30, 'S045': 0.45, 'S060': 0.60}
-    bad2 = []
-    for arm in ARMS:
-        for tag in NEW_TAGS:
-            try:
-                c = _pol_cfg(OUT_POL, arm, tag)
-            except Exception as exc:                                        # noqa: BLE001
-                bad2.append('%s_%s unreadable: %s' % (arm, tag, exc))
-                continue
-            if c.get('NUHIER') is not True:
-                bad2.append('%s_%s does not record the switch ON' % (arm, tag))
-            if abs(float(c.get('MNU', -1)) - want[tag]) > 5e-07:
-                bad2.append('%s_%s records MNU = %r, not %.2f' % (arm, tag, c.get('MNU'),
-                                                                  want[tag]))
-            if (c.get('NQ'), c.get('LMAXNU')) != (12, 12):
-                bad2.append('%s_%s is at NQ/LMAXNU %r/%r, not the gated 12/12'
-                            % (arm, tag, c.get('NQ'), c.get('LMAXNU')))
-            if abs(float(c.get('QMAXNU', -1)) - 20.0) > 1e-12:
-                bad2.append('%s_%s is at QMAXNU %r, not 20' % (arm, tag, c.get('QMAXNU')))
+    bad2, ok2 = new_verdict(_read_new_cfgs())
     gate('Ⓛ⓶ every re-solved point records the switch ON, its own sum, and the grid r7882\'s gates '
-         'fixed -- so these spectra are known to be the validated closure\'s', not bad2,
+         'fixed -- so these spectra are known to be the validated closure\'s', ok2,
          '; '.join(bad2[:4]) if bad2 else '%d point(s)' % (len(NEW_TAGS) * len(ARMS)))
 
     # ══ Ⓛ⓷ THE MACHINERY IS THE ONE OF RECORD ═══════════════════════════════════════════════════
@@ -289,35 +380,17 @@ def main():
     #: IMPOSSIBLE.  ⛔ The lensing bandpowers go into the same limit, so an unverifiable half is an
     #: unverified limit.  The recorder is completed in the same revision and this reads it.*
     print('\n  Ⓛ⓹  THE LENSING POINTS, READ FROM THEIR OWN RECORDED SWITCHES')
-    bad5 = []
-    for arm in ARMS:
-        for tag in NEW_TAGS:
-            f = os.path.join(OUT_PP, '%s_%s.json' % (arm, tag))
-            try:
-                d = json.loads(io.open(f, encoding='utf-8').read())
-            except Exception as exc:                                        # noqa: BLE001
-                bad5.append('%s_%s unreadable: %s' % (arm, tag, exc))
-                continue
-            sw = d.get('switches', {})
-            if sw.get('NUHIER') != '1':
-                bad5.append('%s_%s records NUHIER = %r, not on' % (arm, tag, sw.get('NUHIER')))
-            if (sw.get('NQ'), sw.get('LMAXNU')) != ('12', '12'):
-                bad5.append('%s_%s is at NQ/LMAXNU %r/%r, not the gated 12/12'
-                            % (arm, tag, sw.get('NQ'), sw.get('LMAXNU')))
-            if sw.get('QMAXNU') != '20':
-                bad5.append('%s_%s is at QMAXNU %r, not 20' % (arm, tag, sw.get('QMAXNU')))
-            if abs(float(d.get('mnu', -1)) - want[tag]) > 5e-07:
-                bad5.append('%s_%s records mnu = %r, not %.2f' % (arm, tag, d.get('mnu'),
-                                                                  want[tag]))
+    bad5, ok5 = lensing_verdict(_read_lensing_docs())
     gate('Ⓛ⓹ every re-solved LENSING point records the switch on, the gated grid and its own sum '
          'in its OWN file -- the half of the limit that had no gate because the record did not '
-         'exist, not because it passed', not bad5,
+         'exist, not because it passed', ok5,
          '; '.join(bad5[:4]) if bad5 else '%d point(s)' % (len(NEW_TAGS) * len(ARMS)))
     rec['lensing_provenance'] = {'checked': len(NEW_TAGS) * len(ARMS), 'bad': bad5}
 
     if FAILS:
         rec['gates_failed'] = FAILS
-        json.dump(rec, io.open(os.path.join(_HERE, 'limits_nuhier.json'), 'w', encoding='utf-8'),
+        json.dump(rec, io.open(out_json or os.path.join(_HERE, 'limits_nuhier.json'), 'w',
+                           encoding='utf-8'),
                   indent=1, sort_keys=True, default=float)
         raise SystemExit('\n  ⛔ %d PLUMBING GATE(S) FAILED: %s\n     ** NO LIMIT NUMBER IS READ. '
                          'A limit read through unverified plumbing is not a limit, and this line '
@@ -406,9 +479,10 @@ def main():
     print('\n  ⛔ ** AND THE WHOLE READ IS CONDITIONAL: ** r7879 requires the validation on BOTH '
           'fitters and\n     r7882 is one of them.  Until cc66\'s second fit returns, nothing here '
           'is settled.')
-    json.dump(rec, io.open(os.path.join(_HERE, 'limits_nuhier.json'), 'w', encoding='utf-8'),
+    json.dump(rec, io.open(out_json or os.path.join(_HERE, 'limits_nuhier.json'), 'w',
+                           encoding='utf-8'),
               indent=1, sort_keys=True, default=float)
-    print('\n  wrote limits_nuhier.json')
+    print('\n  wrote %s' % os.path.basename(out_json or 'limits_nuhier.json'))
     return 0
 
 
