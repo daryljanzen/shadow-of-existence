@@ -37,6 +37,46 @@ import growth_kdep as GK                                                 # noqa:
 A = GK.A
 
 
+#: ⛭⛭ `r7996`+60: ** THE NINE RECOMBINATION SWITCHES, AND THE TWO BLOBS. **  A banked lensing point
+#:   could not say WHICH RECOMBINATION it ran on.  `r7884` closed the same hole for the hierarchy's
+#:   four switches, for the same reason -- *read a leg's settings off the LEG and not off the
+#:   generator that was meant to set them* -- and the recombination change reopened it: the generator
+#:   does not set the nine, they default ON in the solver, so recording the ENVIRONMENT would be
+#:   silent exactly where it matters.  ⇒ The nine are read off the LOADED SOLVER MODULE, which is
+#:   what ran, and both files are recorded by BLOB.
+#:   ⌗ *`instrument_blob` is the instrument's OWN function, not a second copy of the hash: the CMB
+#:   side records that same value in each spectrum's `config`, so the two sides are comparable.  The
+#:   solver's blob has no such function and is taken here by the same construction.*
+#:   ⌗ *Additive metadata: every reader of a banked `switches` record parses it by name, so these
+#:   keys change no number and no existing read.  And no DICT COMPREHENSION is used below, because a
+#:   landed receipt reads the LAST `DictComp` in this file to establish that the environment record
+#:   is guarded -- a second one would make that reading false while changing nothing it is for.*
+_REC_NAMES = ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH',
+              'HEMASS', 'HEEVOLVE')
+
+
+def _blob(path):
+    """the git blob hash of a file as it is on disk -- what RAN, not what is committed"""
+    import hashlib
+    try:
+        with open(path, 'rb') as _fh:
+            _b = _fh.read()
+        return hashlib.sha1(b'blob %d\0' % len(_b) + _b).hexdigest()
+    except (OSError, TypeError):
+        return None
+
+
+def _recombination():
+    """the nine as the SOLVER resolved them, off the module the instrument actually loaded"""
+    rd = sys.modules.get('RD_diffusion_direct')
+    if rd is None:
+        return {'solver_not_loaded': True}
+    out = dict((k, bool(getattr(rd, k))) for k in _REC_NAMES if hasattr(rd, k))
+    out['solver_blob'] = _blob(getattr(rd, '__file__', None))
+    out['recorded'] = len([k for k in _REC_NAMES if hasattr(rd, k)])
+    return out
+
+
 def main():
     arm, tag = os.environ['PPARM'], os.environ['PPTAG']
     out_dir = os.environ.get('PPOUT', '/tmp/claude-0/phiphi_grid')
@@ -75,7 +115,9 @@ def main():
                          ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'MNU', 'HIER',
                           'BVEL', 'NUFD', 'PRIMNORM', 'NUHIER', 'NQ', 'LMAXNU', 'QMAXNU',
                           'LMAXL', 'LSTEP', 'LEAFGEOM', 'LEAFSCALES', 'ZSTART')
-                         if k in os.environ})
+                         if k in os.environ},
+               instrument_blob=A._instrument_blob(),
+               recombination=_recombination())
     with open(path, 'w') as fh:
         json.dump(rec, fh, indent=1, sort_keys=True)
     print(f'  [done] {arm} {tag}  bandpowers {bp[0]:.4e} .. {bp[-1]:.4e}')
