@@ -11,6 +11,142 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7996` ③ — ORDER `r7996` ③: **THE DAMPING SCALE'S WHOLE REMAINDER IS THE OPACITY, AND THE OPACITY IS HELIUM ABOVE THE EPOCH IN TWO NAMED STATES — SO THE NINTH PART, LANDED DEFAULT OFF BECAUSE THE EPOCH COULD NOT SEE IT, CARRIES `88.58` PER CENT OF IT. AND `69`'s RULING-1 PREMISE ON THE `cr` PIN IS RIGHT AT THE RE-FIT INPUTS AND WRONG AT THE HELD ONES: AT `H0 = 73` THE PIN HAS A ROOT `2.97` PER CENT CLEAR OF THE ASYMPTOTE; AT THE `68.55` ITS OWN RULER PREFERS IT HAS NONE AT ALL**
+
+**Registered alone at `c40266857` before a number of ③ was taken.** Seventeen calls: three held
+outright, four refuted and restated, one diagnostic reported as a diagnostic. **Zero reference
+solves** — every reference figure is read out of `cc66`'s own banks. Receipt:
+`P15_the_damping_remainder_is_heliums_two_missing_states_above_the_epoch_and_the_pinned_onset_has_no_root_at_the_rulers_own_h0.py`,
+**26 arms, 0 failed**. Record: `integrand.json`, `cr_pin.json`, `enumeration.json`.
+
+### Ⓘ the integrand comparison — the `-0.157` per cent is the opacity, whole
+
+The two diffusion integrands are asserted to be the SAME EXPRESSION first, off the module's parse
+tree, with the polarisation coefficient at `16/15` exactly. Then one quadrature, three factors,
+one swap at a time:
+
+| swapped for the reference's | `k_D^-2` moves | `k_D` moves |
+|---|---|---|
+| the OPACITY | `-3.141178e-03` | **`+0.15706` per cent** |
+| `R` | `+3.245292e-05` | `+0.00162` per cent |
+| `H` | `+3.162108e-10` | `+1.6e-08` per cent |
+
+The gap of record is `-0.15662` per cent, so **the opacity swap is `100.28` per cent of it**, and
+`R` and `H` are measured out rather than assumed out. ⚠ Disclosed: this seat's trapezoid on
+`cc66`'s OWN inputs lands `+0.22172` per cent from `cc66`'s own `k_D^-2`, so only the internal
+differences are the measurement and the absolute offsets are the quadrature's.
+
+**Which factor, on `cc66`'s `r7987` history:** `x_e` agrees at the epoch (`+4.84e-07` at `z = 3000`,
+`-2.15e-06` at `1500`) and parts above it in two places — at `z = 2000` this side has `0.9999983154`
+against `1.0372408820` (`-3.59` per cent, the `He II` Saha recombining too early), and above
+`z ≈ 5000` it is flat at `1 + f_He = 1.081968774` where the reference's opacity implies
+`1 + 2 f_He = 1.163937548`. **There is no `He III` term anywhere in `xe_total`.** The two states
+predict a ratio of `1.07576` against a measured `1.07600` — the missing electron accounts for the
+whole high-`z` difference to `2.2e-04`. Partitioned: `z` `1700`–`5000` carries `88.58` per cent,
+above `5000` `10.89`, below `1700` `0.53`, additive to the whole.
+
+⇒ ⛭ **So `r7996` ①'s ninth part — evolved helium, landed DEFAULT OFF because the epoch moves by
+`+0.0000232` in `z` under it — is `88.58` per cent of the damping scale's remainder.** That reason
+was measured and it was right about the epoch. The damping scale is a second observable and it sees
+it. `HEEVOLVE=1` is byte-identical on every row, which confirms ①'s own report that the ninth part
+is a name with no chain behind it yet. **`cc66`'s banked `x_HeII(z)`, which ① routed, is now what a
+second observable needs rather than a nicety — and `He III` is a TENTH part this comparison names.**
+
+**And the `r_s` remainder has a name too.** `R` is formed with `31500/(T/2.7)^4 = 30337.57513792605`
+where `3/(4 ω_γ)` on the module's own photon density is `30327.839906569996`. With the physical
+coefficient, `r_s` goes to `145.12216372521738` — `+1.4291e-05` from the reference, where it had been
+`-1.6487e-05`. **The rounded literal is the whole remaining `r_s` remainder and correcting it
+slightly overshoots.** Not repaired here; `RB_REC` is restored in a `finally` and the restoration
+asserted.
+
+⌗ **My own figure, corrected in the open:** I registered that excess as `5.5e-04`; it is
+`3.21e-04`. I divided `31500` by `1.03800` instead of `1.038316` and used a textbook `ω_γ` instead of
+the module's own. The clause and the named cause held; the figure was wrong by `1.71×`.
+
+`H(z)` agrees pointwise to `9.825e-10` — ten orders better than the `0.005` per cent registered. The
+expansion rate is closed.
+
+### Ⓟ the `cr` arm's pin — and a correction to ruling 1's premise, with both states measured
+
+`ℓ_A(z_onset) = π D_M / rs_from(z_onset)` is monotone on the solve's own domain and saturates, so the
+question is one number: the asymptote.
+
+| `CRH0` | asymptote `ℓ_A^∞` | reaches `301.6` |
+|---|---|---|
+| `73.00` — the arm's held value | `292.9056775232` | **yes**, root at `z_onset = 65421.431055644876` |
+| `68.80` | `301.5741134665` | yes |
+| `68.60` — DESI BAO | `302.0165634901` | **no** |
+| `68.55` — the acoustic angle | `302.1276270134` | **no** |
+| `68.5456` — the control's point | `302.1374092745` | **no**, `brentq` fails on the whole bracket |
+
+**The threshold is solved, not interpolated: `H0 = 68.788257`.** Above it the pin has a root; at or
+below it, none — **and both of the leaf ruler's own preferred values lie below it.**
+
+⇒ **So ruling 1's premise names the right phenomenon and attaches it to the wrong input state.** At
+the arm's held `H0 = 73` the root sits `8.694` multipoles — `2.97` per cent — clear of the asymptote,
+which is not "within `0.076` per cent of an asymptote"; the `301.85` that figure came from was the
+`60000` bracket's endpoint, and the widened bracket reaches a real root at `65421.43`, above it.
+**Re-fit to what the leaf ruler itself prefers, the pin is not near an asymptote — it is
+unreachable**, and the smallest `ℓ_A` the arm reaches there is `302.1374092745`, `0.178` per cent
+above the target, at `z_onset → ∞`. On the stacking ruler at `H0 = 73` the root is
+`z_onset = 6760.98115058716`, the record's `6764` moved by the repairs.
+
+**"At which inputs" is answered by derivatives of the asymptote, not by a grid re-fit:**
+`dℓ_A^∞/dH0 = -1.9317581552`, `dℓ_A^∞/dΩ_m = -137.4257723991`, `dℓ_A^∞/dω_b h² = +1250.3482575238`,
+all monotone over the range quoted (one-sided pairs agree to `2.21`, `1.63` and `0.19` per cent).
+
+⌗ **Two of my own calls refuted here, both reported as mine.** I registered limb ⒝ — that the pin
+would be unreachable at the held inputs — and the answer is ⒜ there and ⒝ only at the re-fit ones. And
+I registered the asymptote's saturation at `1e-03` per decade where it is `5.06e-03`; restated on what
+decides the question, that is `1716` times smaller than the margin.
+
+**And one figure of `69`'s is superseded rather than wrong:** the control's `ℓ_A` at the repaired
+defaults is **`301.9595952700`**, `+0.1381` from the `301.8215` quoted at `r7984` ④ — because that
+was `r7982`'s repair alone and `r7986`, `r7994` and `r7996` have landed since.
+
+### Ⓔ the one enumeration — six rows measured, seven fit-derived, four unresolved, and S9 fires
+
+Every row is OLD and NEW off ONE tree: the old figure is re-measured with the repairs switched off
+rather than read out of a paper and trusted.
+
+| paper | line | what | quoted | pre-repair | repaired |
+|---|---|---|---|---|---|
+| `CR_cosmology` | `1270` | the control's `ℓ_A` | `301.375` | `301.3748169557` | **`301.9595952700`** |
+| `CR_cosmology` | `483`, `693` | `r_s`, this side against the reference | `144.0` / `144.4` | `144.5280762677` | `144.2430296915` |
+| `CR_cosmology` | `922` | `Y_P` as a literal | `0.2454` | `0.2454` | `0.2456699686` |
+| `cosmology_prd` | `197` | the same, standalone | `0.2454` | `0.2454` | `0.2456699686` |
+| `CR_cosmology` | `293` | `N_eff`, quoted as the reference's | `3.044` | `2.9996276551` | `3.044` |
+
+- Line `1270` is CONFIRMED as this instrument's own: `301.3748` is the quoted `301.375`.
+- Line `293` does not move as a literal; what moved is the instrument's agreement with it.
+- ⛭ **Line `483` needs a rewrite and not only a figure.** It reads *the reference ... agrees on `r_s`
+  to `0.28%` (`144.0` against `144.4`), which is a third of the signature's size*. At the shared point
+  that comparison is now `145.1135318561` against `145.1200898142` — `0.0045` per cent, **`62` times
+  closer** — so the hedge its inference rests on is no longer load-bearing in the direction written.
+
+**Seven figures are fit-derived and are NOT guessed at**, each named with what re-deriving it takes:
+the comb (`298.5`/`298.4`, eight lines), `χ² 186.85/186.51` and `186.135/186.007`, the tilt `0.961`,
+the BAO fit at `H0 68.5`, the standalone's copies, and the refit grid's `ℓ_A = 302.889` — whose own
+sentence says *the `302.889` the GRID measures*, and which a background run cannot reach from the
+arm's defaults (`172.84` stacking, `292.93` leaf), so its configuration must be read off
+`refit_grid185` first.
+
+**⛔ Four rows are UNRESOLVED, and that is a finding about the corpus.** The diffusion signature
+`r = 0.9918` is quoted at `CR_cosmology` `495`, `573`, `595` and `cosmology_prd` `201`, and its own
+sentence — *with both lengths carried to the visibility peak, `r = 0.9918`* — does not fix which
+quantity `r` is. **Both readings tried are recorded so the next seat does not repeat them:** a bare
+`r_D/r_s` is `0.0494130920` and `(θ_D/θ_*)_cr / (θ_D/θ_*)_control` is `1.1515816879`. Neither is
+within `15` per cent of `0.9918`.
+
+⇒ ⛭ **So the enumeration is INCOMPLETE, stop `S9` fires, and the retirement of the literal `Z_REC`
+does NOT land in this revision.** `ZREC` stays an environment setting defaulting to the literal,
+exactly as ① left it. A half-retired epoch is two epochs.
+
+**What `69` is asked for, in two lines.** ⑴ Which quantity `r = 0.9918` is, or whose it is to say —
+it is quoted in `P15` and its standalone and this seat cannot identify it from the text. ⑵ Whether
+`He III` is a tenth part of the one change or a separate repair, given that it is `10.89` per cent of
+the damping remainder while evolved helium is `88.58` and the two are one chain in RECFAST.
+
 ## ⚑ `r7996` ② — ORDER `r7996` ②, WHICH IS RULING 3: **THE LIMIT OF RECORD ON `nuhier` IS `213.48083061` meV, AND IT MOVED OUTWARD BY MORE THAN ITS OWN WIDTH BECAUSE `Σ_min` ITSELF WALKED FROM `0.060` TO `0.150` eV. `Ⓓ①` HELD; `Ⓓ②` IS REFUTED WITH ITS PREMISE; THE MOVE SPLITS EXACTLY INTO `+80.014` meV OF CMB HALF AND `-8.951` OF LENSING HALF**
 
 **Read on THREE legs of one module, and nothing in the read is retyped.** Each leg is `r7884`'s own
