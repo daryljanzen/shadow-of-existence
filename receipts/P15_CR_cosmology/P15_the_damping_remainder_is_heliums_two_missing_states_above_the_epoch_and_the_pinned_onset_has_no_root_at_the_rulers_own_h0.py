@@ -37,6 +37,7 @@ import glob
 import io
 import json
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -224,18 +225,33 @@ check('Ⓟ⑥ the forcing used to reach the ladder is inert: the same quantities
 
 # ------------------------------------------------------------------ Ⓔ the enumeration
 print('\n  Ⓔ the one enumeration, and the stop it fires')
+_rows = {(r['paper'].split('/')[-1], r['line']): r for r in ENU['rows']}
 # ⛭ The row quotes figures AT paper lines, so this receipt OPENS the paper and reads those lines
-#   rather than attributing a figure to a text it never looked at.  A line number is a claim about
-#   a file, and the only way to hold it is to read the file.
+#   rather than attributing a figure to a text it never looked at.  ⛔ But it PARSES the figures out
+#   and tests a DISJUNCTION over the paper's two legitimate states instead of pinning the present
+#   wording: this enumeration's whole point is that these figures should be rewritten, so a gate
+#   asserting today's literal is present would fail exactly when the rewrite SUCCEEDS.
 _PAPER = os.path.join(ROOT, 'corpus', 'CR_cosmology.tex')
 _plines = io.open(_PAPER, encoding='utf-8').read().split('\n')
-check('Ⓔ⓪ the paper is OPENED and the two quoted lines are read from it: line `1270` carries the '
-      'control`s `301.375` and line `293` carries `3.044`, so the row`s line numbers are checked '
-      'against the text and not asserted about it',
-      '301.375' in _plines[1269] and '3.044' in _plines[292]
-      and 'ell_A' in _plines[1269].replace('\\ell_A', 'ell_A'),
-      'read %d line(s) of %s' % (len(_plines), os.path.basename(_PAPER)))
-_rows = {(r['paper'].split('/')[-1], r['line']): r for r in ENU['rows']}
+
+
+def _figures(line):
+    return [float(t) for t in re.findall(r'(?<![\d.])\d+\.\d+(?![\d.])', line)]
+
+
+_lA_states = (float(_rows[('CR_cosmology.tex', 1270)]['measured_old']),
+              float(_rows[('CR_cosmology.tex', 1270)]['measured_new']))
+_nE_states = (float(_rows[('CR_cosmology.tex', 293)]['measured_old']),
+              float(_rows[('CR_cosmology.tex', 293)]['measured_new']))
+check('Ⓔ⓪ the paper is OPENED and the two quoted lines are read from it, with their figures PARSED '
+      'out rather than matched against a fixed wording: the first line carries a figure that is one '
+      'of this instrument`s two states for the control`s acoustic multipole, and the second a figure '
+      'that is one of its two states for the effective number — so the row`s line numbers are '
+      'checked against the text, and the arm survives the rewrite the row itself asks for',
+      any(any(abs(f - v) < 0.005 for v in _lA_states) for f in _figures(_plines[1269]))
+      and any(any(abs(f - v) < 0.0005 for v in _nE_states) for f in _figures(_plines[292])),
+      'read %d line(s); %d and %d figure(s) on the two lines'
+      % (len(_plines), len(_figures(_plines[1269])), len(_figures(_plines[292]))))
 check('Ⓔ① the control`s `l_A` at `CR_cosmology` line `1270` is confirmed as THIS instrument`s own: '
       'the pre-repair measurement is `301.3748169557`, which is the `301.375` the paper quotes, and '
       'the repaired figure is `301.9595952700`',
