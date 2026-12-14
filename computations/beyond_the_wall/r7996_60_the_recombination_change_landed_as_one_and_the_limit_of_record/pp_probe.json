@@ -1,0 +1,71 @@
+{
+ "f_nu": 0.004501506215448465,
+ "f_nu_identical": true,
+ "f_nu_landed_bank": 0.004501611840276786,
+ "instrument_blob": "a20fb12138e78f155a08dec2383721342b7bd341",
+ "item": "(2) does the LENSING half move with the nine?",
+ "nine_on_against_nine_off": {
+  "bandpowers": {
+   "identical": false,
+   "max_abs": 2.612474305904701e-11,
+   "max_rel": 0.00030937292276274813
+  },
+  "cl": {
+   "identical": false,
+   "max_abs": 7.375048291061298e-15,
+   "max_rel": 0.00026593638494387336
+  },
+  "ls": {
+   "identical": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  }
+ },
+ "nine_on_against_the_landed_bank": {
+  "bandpowers": {
+   "identical": false,
+   "max_abs": 6.014751890490411e-10,
+   "max_rel": 0.008340069067571424
+  },
+  "cl": {
+   "identical": false,
+   "max_abs": 2.4846419106904516e-13,
+   "max_rel": 0.008636218924099992
+  },
+  "ls": {
+   "identical": true,
+   "max_abs": 0.0,
+   "max_rel": 0.0
+  }
+ },
+ "node": 60,
+ "point": "lcdm_S006, the grid point the repaired lensing bank would hold",
+ "revision": "r7996",
+ "same_instrument_blob": true,
+ "same_solver_blob": true,
+ "solver_blob": "bc88c41dc16bd93ba1d551d7df1598c46417eb64",
+ "switches_off": {
+  "HEEVOLVE": false,
+  "HEMASS": false,
+  "RECALPHA": false,
+  "RECGAUSS": false,
+  "RECLEV": false,
+  "RECMH": false,
+  "RECNE": false,
+  "RECSTART": false,
+  "RECTM": false
+ },
+ "switches_on": {
+  "HEEVOLVE": false,
+  "HEMASS": true,
+  "RECALPHA": true,
+  "RECGAUSS": true,
+  "RECLEV": true,
+  "RECMH": true,
+  "RECNE": true,
+  "RECSTART": true,
+  "RECTM": true
+ },
+ "verdict": "THE LENSING HALF DOES MOVE WITH THE NINE, and by a measured amount: 3.09e-04 relative at worst in the bandpowers against 8.34e-03 for the whole drift since the landed bank -- so the nine are about a twenty-seventh of what has moved on this side, and the rest is the earlier repairs.  ⇒ The lensing grids ARE re-solved rather than carried, and the leg that separates the two halves is read as well.",
+ "what": "one lensing point solved TWICE on ONE tree -- nine recombination switches on, then nine off -- so the difference is the recombination change and not any other repair"
+}
