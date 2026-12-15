@@ -278,6 +278,24 @@ check('Ⓔ④ and the unresolved rows carry BOTH readings that were tried, so th
           and abs(float(u['reading_tried_2']['new']) - 1.151581687911382) < 1e-12 for u in _un)
       and {u['paper'].split('/')[-1] for u in _un} == {'CR_cosmology.tex', 'cosmology_prd.tex'},
       'both readings recorded on every unresolved row')
+_rg = _rows[('CR_cosmology.tex', 1299)]
+check('Ⓔ④ᵇ ⛭ the refit grid`s base is REACHED, on the configuration `70``s own census names for it '
+      'and not on a guess from the arm`s defaults: this instrument reproduces `302.8890769675` '
+      'before the repairs, which is the figure the paper quotes to `7.7e-05`, and `303.4925481314` '
+      'after — a move of `+0.6035` carried entirely by `r_s`, with the distance identical both ways. '
+      '⌗ *The first pass listed this figure as fit-derived because the arm`s defaults cannot reach '
+      'it; the census supplies the inputs, so it is a background figure after all*',
+      abs(float(_rg['measured_old']) - 302.8890769675279) < 1e-09
+      and abs(float(_rg['measured_new']) - 303.49254813143125) < 1e-09
+      and abs(float(_rg['measured_old']) - 302.889) < 1e-04,
+      '%s then %s' % (_rg['measured_old'], _rg['measured_new']))
+check('Ⓔ④ᶜ and the move is the RULER and not the distance: the comoving distance is identical to '
+      'the last bit on both legs of that configuration, so `l_A` moves because `r_s` falls',
+      ENU['legs']['cr_refit_base_repaired']['D_M']
+      == ENU['legs']['cr_refit_base_pre_repair']['D_M']
+      and float(ENU['legs']['cr_refit_base_repaired']['r_s'])
+      < float(ENU['legs']['cr_refit_base_pre_repair']['r_s']),
+      'D_M %s both ways' % ENU['legs']['cr_refit_base_repaired']['D_M'])
 check('Ⓔ⑤ no paper is edited by this revision, which the record asserts of itself',
       bool(ENU['papers_not_edited']), 'papers untouched')
 

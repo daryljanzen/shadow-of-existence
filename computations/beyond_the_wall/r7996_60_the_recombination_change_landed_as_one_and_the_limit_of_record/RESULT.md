@@ -435,12 +435,20 @@ instrument, rather than read out of a paper and trusted. **No paper is edited.**
   cent, `62` times closer** — so the hedge the sentence builds its inference on is no longer
   load-bearing in the direction it was written.
 
-**Seven figures are FIT-DERIVED and are not guessed at here**, each named with what re-deriving it
+**Six figures are FIT-DERIVED and are not guessed at here**, each named with what re-deriving it
 takes: the fitted comb (`298.5`/`298.4`, eight lines), `χ² 186.85/186.51` and `186.135/186.007`, the
-tilt `0.961`, the BAO fit at `H0 68.5`, the standalone's copies of those, and the refit grid's CR
-base `ℓ_A = 302.889` — whose sentence says *the `302.889` the GRID measures*, and which a background
-run cannot reach from the arm's defaults (`172.84` on the stacking ruler, `292.93` on the leaf), so
-its configuration must be read off `refit_grid185` first.
+tilt `0.961`, the BAO fit at `H0 68.5`, and the standalone's copies of those.
+
+⛭ **AND THE SEVENTH CAME BACK — the refit grid's base is a BACKGROUND figure after all.** The first
+pass listed `ℓ_A = 302.889` as fit-derived because the arm's defaults cannot reach it (`172.84` on
+the stacking ruler, `292.93` on the leaf). **`70`'s own configuration census names the command
+verbatim**, and it is the only place on this tree that does:
+`ARM=cr CRH0=68.60 CROM=0.2973 ZSTART=3e7 LEAFSCALES=1`. On that configuration this instrument
+reproduces **`302.8890769675`** before the repairs — the paper's figure to `7.7e-05` — and
+**`303.4925481314`** after, a move of **`+0.6035`**. The comoving distance is identical to the last
+bit on both legs (`14011.4567`), so the move is the RULER: `r_s` falls `145.3280835` →
+`145.0391114`. ⇒ **One of the enumeration's two gaps is closed, and it was closed by reading another
+seat's census rather than by guessing at inputs.**
 
 **⛔ Four rows are UNRESOLVED, and that is a finding about the corpus.** The diffusion signature
 `r = 0.9918` is quoted at `CR_cosmology` `495`, `573` and `595` and at `cosmology_prd` `201`, and
@@ -450,8 +458,8 @@ repeat them: a bare `r_D/r_s` on the control is `0.0492247194 → 0.0494130920`,
 `(θ_D/θ_*)_cr / (θ_D/θ_*)_control` is `1.1559976628 → 1.1515816879`. Neither is within `15` per cent
 of `0.9918`.
 
-⇒ ⛭ **So the enumeration is INCOMPLETE, and by `Ⓔ②` and stop `S9` the retirement of the literal
-`Z_REC` does NOT land in this revision.** `ZREC` stays an environment setting defaulting to the
+⇒ ⛭ **So the enumeration is STILL INCOMPLETE — on ONE gap now, not two — and by `Ⓔ②` and stop `S9`
+the retirement of the literal `Z_REC` does NOT land in this revision.** `ZREC` stays an environment setting defaulting to the
 literal, exactly as ① left it. A half-retired epoch is two epochs, and the list is not yet complete
 enough to retire one.
 

@@ -57,6 +57,14 @@ LEGS = {
     #:   where `r = 0.9918` is quoted, so the ratio is arm-over-control and not a bare `r_D/r_s`.
     'cr_repaired': {'ARM': 'cr'},
     'cr_pre_repair': dict({'ARM': 'cr'}, **PRE),
+    #: ⛭ the REFIT GRID's base, at the configuration `70`'s own census names for it -- not guessed
+    #:   from the arm's defaults, which is why the first pass could not reach `302.889` and listed
+    #:   the figure as fit-derived.  `r7093_70_configuration_census/census_table.md` records the
+    #:   command verbatim, and it is the only place on this tree that does.
+    'cr_refit_base_repaired': {'ARM': 'cr', 'CRH0': '68.60', 'CROM': '0.2973',
+                               'ZSTART': '3e7', 'LEAFSCALES': '1'},
+    'cr_refit_base_pre_repair': dict({'ARM': 'cr', 'CRH0': '68.60', 'CROM': '0.2973',
+                                      'ZSTART': '3e7', 'LEAFSCALES': '1'}, **PRE),
 }
 MEAS = {k: run(v) for k, v in LEGS.items()}
 
@@ -77,6 +85,9 @@ ROWS = [
      'quantity': 'Y_P as a literal (standalone)', 'quoted': '0.2454', 'leg': 'control', 'key': 'Y_P'},
     {'paper': 'corpus/CR_cosmology.tex', 'line': 293, 'quantity': 'N_eff quoted as the reference`s',
      'quoted': '3.044', 'leg': 'control', 'key': 'N_EFF'},
+    {'paper': 'corpus/CR_cosmology.tex', 'line': 1299,
+     'quantity': 'the refit grid`s CR base l_A, at the configuration 70`s census names',
+     'quoted': '302.889', 'leg': 'cr_refit_base', 'key': 'l_A'},
 ]
 #: ⛭ the signature `r = 0.9918` at `sec:coherence` line 495: NOT a bare `r_D/r_s`, which is
 #:   `0.049` on this instrument, but the ARM-over-CONTROL ratio of `theta_D/theta_*`.  The label
@@ -115,12 +126,6 @@ for _r in ROWS:
 #:   Nothing is printed in their NEW column, because a background number there would be a
 #:   different quantity wearing the same name.
 FIT_DERIVED = [
-    {'paper': 'corpus/CR_cosmology.tex', 'lines': [1299],
-     'quantity': 'the refit grid`s CR base l_A, 302.889',
-     'takes': 'the refit grid`s own fitted point -- the sentence says "the 302.889 the GRID '
-              'measures", and a background run at ZSTART alone gives 172.84 on the stacking '
-              'ruler and 292.93 on the leaf, so the figure is not reachable from the arm`s '
-              'defaults and its configuration must be read off refit_grid185 first'},
     {'paper': 'corpus/CR_cosmology.tex', 'lines': [39, 235, 849, 850, 921, 997, 1110, 1745],
      'quantity': 'the fitted comb, 298.5 against 298.4',
      'takes': 'a spectrum run and the comb fit on it, per arm'},

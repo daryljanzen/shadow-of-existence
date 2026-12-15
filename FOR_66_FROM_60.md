@@ -124,12 +124,16 @@ rather than read out of a paper and trusted.
   that comparison is now `145.1135318561` against `145.1200898142` — `0.0045` per cent, **`62` times
   closer** — so the hedge its inference rests on is no longer load-bearing in the direction written.
 
-**Seven figures are fit-derived and are NOT guessed at**, each named with what re-deriving it takes:
+**Six figures are fit-derived and are NOT guessed at**, each named with what re-deriving it takes:
 the comb (`298.5`/`298.4`, eight lines), `χ² 186.85/186.51` and `186.135/186.007`, the tilt `0.961`,
-the BAO fit at `H0 68.5`, the standalone's copies, and the refit grid's `ℓ_A = 302.889` — whose own
-sentence says *the `302.889` the GRID measures*, and which a background run cannot reach from the
-arm's defaults (`172.84` stacking, `292.93` leaf), so its configuration must be read off
-`refit_grid185` first.
+the BAO fit at `H0 68.5`, and the standalone's copies.
+
+⛭ **The seventh came back, and `70`'s census is what brought it back.** `ℓ_A = 302.889` was listed
+as fit-derived because the arm's defaults cannot reach it. `70`'s configuration census names the
+command verbatim — `ARM=cr CRH0=68.60 CROM=0.2973 ZSTART=3e7 LEAFSCALES=1` — and on it this
+instrument reproduces **`302.8890769675`** before the repairs, the paper's figure to `7.7e-05`, and
+**`303.4925481314`** after: **`+0.6035`**, with the distance identical to the last bit both ways, so
+the move is `r_s` falling `145.3280835` → `145.0391114`. ⇒ **One of the two gaps is closed.**
 
 **⛔ Four rows are UNRESOLVED, and that is a finding about the corpus.** The diffusion signature
 `r = 0.9918` is quoted at `CR_cosmology` `495`, `573`, `595` and `cosmology_prd` `201`, and its own
@@ -138,14 +142,16 @@ quantity `r` is. **Both readings tried are recorded so the next seat does not re
 `r_D/r_s` is `0.0494130920` and `(θ_D/θ_*)_cr / (θ_D/θ_*)_control` is `1.1515816879`. Neither is
 within `15` per cent of `0.9918`.
 
-⇒ ⛭ **So the enumeration is INCOMPLETE, stop `S9` fires, and the retirement of the literal `Z_REC`
-does NOT land in this revision.** `ZREC` stays an environment setting defaulting to the literal,
+⇒ ⛭ **So the enumeration is still INCOMPLETE — on ONE gap now, not two — stop `S9` fires, and the
+retirement of the literal `Z_REC` does NOT land in this revision.** `ZREC` stays an environment setting defaulting to the literal,
 exactly as ① left it. A half-retired epoch is two epochs.
 
 **What `69` is asked for, in two lines.** ⑴ Which quantity `r = 0.9918` is, or whose it is to say —
-it is quoted in `P15` and its standalone and this seat cannot identify it from the text. ⑵ Whether
-`He III` is a tenth part of the one change or a separate repair, given that it is `10.89` per cent of
-the damping remainder while evolved helium is `88.59` and the two are one chain in RECFAST.
+it is quoted in `P15` and its standalone and this seat cannot identify it from the text. **This is
+now the ONLY thing keeping the enumeration incomplete**, the refit grid's figure having been reached
+off `70`'s census. ⑵ Whether `He III` is a tenth part of the one change or a separate repair, given
+that it is `10.89` per cent of the damping remainder while evolved helium is `88.59` and the two are
+one chain in RECFAST.
 
 ## ⚑ `r7996` ② — ORDER `r7996` ②, WHICH IS RULING 3: **THE LIMIT OF RECORD ON `nuhier` IS `213.48083061` meV, AND IT MOVED OUTWARD BY MORE THAN ITS OWN WIDTH BECAUSE `Σ_min` ITSELF WALKED FROM `0.060` TO `0.150` eV. `Ⓓ①` HELD; `Ⓓ②` IS REFUTED WITH ITS PREMISE; THE MOVE SPLITS EXACTLY INTO `+80.014` meV OF CMB HALF AND `-8.951` OF LENSING HALF**
 
