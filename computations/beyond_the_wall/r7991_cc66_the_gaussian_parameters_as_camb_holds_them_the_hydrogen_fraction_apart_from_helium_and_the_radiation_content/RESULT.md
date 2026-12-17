@@ -119,7 +119,12 @@ unchanged.**
 ## Corrections of this seat's, asserted rather than elided
 
 1. **`f_He` refuted at the sixth digit.**  Registered `0.0813905`; measured `0.0813827`.  The
-   formula `Y/(4(1-Y))` was right; the arithmetic this seat did at registration time was wrong.
+   arithmetic this seat did at registration time was wrong.  **CORRECTED AGAIN at `r7995`, and this
+   time the FORMULA was wrong too:** `Y/(4(1-Y))` uses a flat four, and CAMB 2.0.4 uses
+   `mass_ratio_He_H = 3.971425883512839`, so the code's own number is **`0.0819682487`** --
+   confirmed from its fully ionised history at z = 9000, where `(x_e - 1)/2` gives the same value
+   exactly.  `0.0813827` remains what this pass measured from the flat-four formula; it is not the
+   code's helium fraction.
    The registered figure is kept as refuted rather than quietly replaced.
 2. **`x_H <= 1` refuted outright**, as above.  The reproduction is reported valid below z =
    `1748` and invalid across the parting, rather than the table being published as though

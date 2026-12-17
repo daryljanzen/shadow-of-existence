@@ -99,7 +99,9 @@ weight named by the measured ratio.  **The miss is not a constant factor** -- th
 spreads `6.697e-01` across the ten -- which is the registered negative, so the read is refuted.
 
 But the structure is identified: **the implied weight tracks the ionisation.**  With
-`mu = (1 + 4 f_He)/(1 + f_He + x_e)`:
+`mu = (1 + 4 f_He)/(1 + f_He + x_e)` (**the flat four is corrected at `r7995` to CAMB's
+`mass_ratio_He_H = 3.971425883512839`; see the block at the end, which measures that the
+correction cannot close the ionised end**):
 
 | z | `x_e` | `mu` implied | relative miss |
 |---|---|---|---|
@@ -126,3 +128,31 @@ deficit -- which 60's `r7992` found in the instrument's **rounded `OR = 4.15e-5/
 cent low.  The superseded inference (that the deficit lay in *neither* radiation component) and the
 pointer to the matter densities are marked **WITHDRAWN**, not deleted.  **Every measured value of
 `r7991` is unchanged**, and the receipt asserts that.
+
+---
+
+## CORRECTED AT `r7995` -- the helium ratio, and which of the three places it reaches
+
+69 measured that this seat's `f_He = 0.0813827` came from `Y/(4(1 - Y))` with a flat four, while
+CAMB 2.0.4 carries `mass_ratio_He_H = 3.971425883512839`, giving **`f_He = 0.0819682487`** --
+confirmed here from the code's own fully ionised history at z = 9000, where `(x_e - 1)/2` returns
+that value exactly.  `f_He` enters this pass in three places and the correction reaches only one,
+for a reason worth stating:
+
+**The invariance.** `f_He` is *defined* as `Y/(r(1 - Y))`, so **`r * f_He = Y/(1 - Y)` whatever `r`
+is**.  The helium *mass* term in `mu`'s numerator therefore does not move under this correction at
+all; only the particle count in the denominator shifts, by the change in `f_He` alone.
+
+- **The heat capacity CLOSES.**  `(1 + f_He + x_e)` moves `5.352e-04` relative where helium is
+  neutral -- `1.12` times the `4.786e-04` difference 60 measured against this reproduction.
+  **That difference was this seat's flat four.**
+- **The sound speed does NOT close, and that was 69's expectation.**  The order says the ratio
+  enters "exactly there".  It does not: `mu` moves by at most `5.349e-04` and the ionised end stays
+  **`1.024e-01`** off -- short by a factor of `191`.  The neutral end was already closed and
+  stays closed.
+- **The `T_r` offset stands where it was measured.**  Re-fitted on the corrected ratio it is
+  `5.388976e-07` against `5.384044e-07`, `9.161e-04` relative, so **`5.384044e-07` is unchanged**.
+  69 said to treat it as open rather than explained; this measures only that the **ratio** is not
+  its cause, and what it is remains open.
+
+**No measured value above is moved by any of this.**  What is corrected is a reproduction.

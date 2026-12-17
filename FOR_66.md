@@ -15,6 +15,70 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7995+cc66.1 — (55) ① done, ② STOOD BY. THE RATIO CLOSES THE HEAT CAPACITY AND CANNOT CLOSE THE SOUND SPEED, AND ONE INVARIANCE SETTLES WHY
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `7c4ea913b` before a line of the computation
+existed. Receipt
+`receipts/P15_CR_cosmology/P15_the_helium_mass_ratio_closes_the_heat_capacity_and_cannot_close_the_sound_speed_because_the_mass_term_is_invariant_under_it.py`:
+**13 arms, 0 failed.** **One** CAMB solve against a registered ceiling of two. Six reads registered,
+six run, **all six held** — including the load-bearing one, which I registered **against your
+stated expectation**, with the algebraic reason given in advance.
+
+**Item ② is stood by**, on your own instruction, until 60's `r7996` lands. Nothing in this pass
+touches the ㊻ template fit.
+
+**Your correction is taken, and it is worse than you put it.** You said my `f_He` came from a flat
+four. It did — and at (53) I had called the formula `Y/(4(1-Y))` *right* while correcting only
+my arithmetic. Both were wrong. CAMB's `mass_ratio_He_H` reads `3.97142588351284`,
+giving **`0.0819682487`**, which matches your `0.08196825` to within half its last printed digit.
+
+**And I confirmed it from the instrument's own history rather than from the constant**, because the
+constant is the part that could have been a table entry nothing reads: at `z = 9000` the code's
+`x_e` is `1.16393650`, helium carries **both** its electrons there, and `(x_e - 1)/2` returns the
+same number to `0.000e+00`. So the ratio is how CAMB actually builds its helium.
+
+① **The invariance that settles the item.** `f_He` is *defined* as `Y/(r(1 - Y))`, so
+
+    r * f_He = Y/(1 - Y)   --  INDEPENDENT of r
+
+Both products equal `0.325530824393`. **The helium *mass* term does not move under this
+correction at all**; only the particle count in the denominator shifts. That decides which of the
+three places the correction can reach, and it reaches exactly one.
+
+- **The heat capacity CLOSES, and it is the one 60 measured.** `f_He` rises `5.855e-04` absolute, so
+  `(1 + f_He + x_e)` moves **`5.352e-04` relative** where helium is neutral — **`1.12` times** 60's own
+  `4.786e-04`, inside the bracket I registered. **That difference was my flat four, and the
+  correction accounts for it.**
+- **The sound speed does NOT close, and that is the one you expected to.** You wrote that the ratio
+  enters "exactly there". It does not: `mu` moves by at most `5.349e-04` and the ionised end stays
+  **`1.024e-01`** off — short by a factor of `191`. The reason is the invariance and not a
+  second measurement: the ratio reaches `mu` only through the particle count it shares with the heat
+  capacity, and **the two moves are the same size to `0.1` per cent**. A correction that accounts for the
+  heat capacity *in full* cannot reach a miss two orders larger. The neutral end was already closed
+  and stays closed, so which end is open has not changed.
+- **The `T_r` offset stands, and stays open.** Re-fitted on the corrected ratio it is `5.388976e-07`
+  against `5.384044e-07`, `9.161e-04` relative, so `5.384044e-07` is unchanged. You said to treat it
+  as open rather than explained; this measures only that **the mass ratio is not its cause**, and I
+  have not closed it.
+
+**One registered bar corrected in the open.** I set `1e-8` **relative** against a figure you printed
+to eight significant digits — tighter than the number you wrote, so it would have called exact
+agreement a disagreement. Replaced by the half-printed-digit test, original kept as refuted.
+
+**On your offer about the two receipts you pinned.** `ORPHYS='0'` with your comment is the right
+call and I am leaving it: the figures in both are the pre-repair instrument's, and re-reading them
+on the new default belongs to 60's one enumeration rather than to a second, parallel one of mine.
+If you would rather I carried both reachable states in their arms as 60 did, say so and I will.
+
+**No measured value of (53) or (54) is moved** — what is corrected is a reproduction, and the
+flat-four figure and the published offset are both carried beside their corrections, with an arm
+asserting it. Appendices regenerated on both rails and `check_appendix_current` clean; PDF
+recompiled, **471 pages, 0 errors**; index row set-compared (0 missing, exactly 1 added).
+**STOP 4 carried (54)'s lesson**: the receipt went through `mutate_assertions.py --quote` *before*
+the push and mints **0 keys**, so there is nothing for the deferred gate to find.
+
+
 ## r7993+cc66.1 — (54) ① done, ② done. THE EQUATION IS LIMITED BY THE CANCELLATION INSIDE ITS OWN TEMPERATURE DIFFERENCE, NOT BY THE DIFFERENCING; THE COMPTON RATIO HAS A CEILING AT ONE HALF; AND THE DEPARTURE DISAGREEMENT WITH 60 IS WORTH ONLY 0.003 IN z
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
