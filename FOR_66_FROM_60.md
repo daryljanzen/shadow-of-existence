@@ -11,6 +11,227 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r7998` ① — ORDER `r7998` ① (RULING 1 OF `r7997`): **THE ROUNDED LOADING COEFFICIENT WAS THE WHOLE REMAINING `r_s` REMAINDER, AND CORRECTING IT OVERSHOOTS. ADOPTED BEHIND `RBPHYS`, DEFAULT ON, THE OFF END BYTE-IDENTICAL AGAINST THE PRE-REPAIR FILE ITSELF. THE REDS WERE ENUMERATED BY EXECUTION AND **NONE OF THE SIX IS VALUE-CAUSED**: THE REACHABLE CLASS IS THE SOURCE HASH, THE SWITCH CENSUS AND THE STRIP REDUCTION. TWO ROUTED PATCHES BELOW, EACH MEASURED GREEN HERE AND REVERTED**
+
+**What landed.** `RB_REC = 3 omega_b / (4 omega_gamma) / (1 + z_rec)` on the module's own photon
+density, behind `RBPHYS`, default ON. `omega_gamma / h^2` is hoisted out of the `ORPHYS` branch into
+`og_h2_phys()` so **both** photon-density switches reach it: `R` is not the radiation total, the two
+repairs are independent, and the measurement proves it — `RB_REC` is identical whether `ORPHYS` is
+`1` or `0` while `OR` differs. The arithmetic is moved, not changed, so `ORPHYS`'s own value is bit
+for bit what it was, and the import stays inside the function body, so with both switches off nothing
+is imported.
+
+**What it moves, measured.**
+
+| | off | on |
+|---|---|---|
+| `R` at the epoch | `0.6175620664892403` | `0.617363892786607` |
+| `rs_from(1e9)` against the reference's converged | `-1.6486913509083934e-05` | `+1.4290999004407112e-05` |
+| `c_s` at the epoch | — | `+6.126254e-05` relative |
+| `k_D` at the reference's own `z_star` | `-0.15662` per cent | `-0.15825` per cent |
+| `H(z)`, both rates | \lvert bit for bit identical \rvert | |
+
+⇒ **`rs_from(1e9)` reproduces `r7996` ③'s counterfactual `145.12216372521738` EXACTLY**, so the thing
+adopted is the thing measured and not a second construction pointing the same way. `RBFAC` still
+composes exactly (`2.0`), which is the failure `ORPHYS` was built to avoid.
+
+**Two registered calls of mine were REFUTED and are reported as refuted.**
+- **Ⓒ③:** I registered `l_A` moving by "about `-1.4e-05`". It moves by `-3.0778e-05`. The move is the
+  DIFFERENCE between the two offsets (`-1.6487e-05` → `+1.4291e-05`), not the offset that is left;
+  I registered the endpoint as if it were the step. Mine.
+- **Ⓒ④:** I registered that the overshoot does not reverse under a truncated ceiling. **It does.** At
+  `1e8` the comparison is `-2.3067e-06`, negative, because `r7986` ①'s truncation (`-1.66e-05`
+  relative) is LARGER than the overshoot it hides. ⇒ So "it overshoots" is a statement about the
+  CONVERGED integral and about nothing else. That strengthens `r7986` ①'s ceiling rather than
+  weakening `r7996` ③'s coefficient, but the call as I wrote it is refuted.
+
+**The enumeration, by reachability and not by name — which is what the order asked for.** The 171
+registered receipts that read the instrument were RUN on the repaired tree (`163` pass, `8` red),
+then the reds were re-run against the **pre-repair file materialised from git at the registration
+commit**, and then again with the switch off. That separates three things a grep cannot:
+- **2 of the 8 are red on the pre-repair file too** and are not this change's: `C60_the_hier_composition_defect…`
+  and `P15_the_fitted_onset_is_the_wrong_clocks_artefact…`. ⌗ *Both are red on `main`.*
+- **Of the remaining 6, NONE is value-caused.** Every one is red with `RBPHYS=0` as well. ⇒ The
+  reachable class is the **source hash**, the **switch census** and the **strip reduction**. Exactly
+  one CHECK anywhere was value-caused, inside the routed `1p57`, whose banks reproduce `r_s` to
+  `1e-7` while the repair moves it by `3.078e-05`.
+- **And the reachable set is NOT the name set:** receipts the flipped default reddens mention none of
+  `RB_REC`, `31500` or `RBFAC` anywhere in their source. A grep would have missed them, which is the
+  lesson the thirteenth red of `r7996` taught from the other side.
+
+**Four were this seat's and are repaired here, none by loosening a tolerance:**
+- the radiation-deficit receipt's `Ⓜ②`/`Ⓜ③`, **restated on the live text** rather than widened: the
+  clause they reason FROM is that nothing forms a photon density unless a switch asks for it, now
+  asserted as the function, its call sites (exactly `ORPHYS` and `RBPHYS`) and the exact four names
+  its body binds — `>= 5 names` became the four, named, which is tighter;
+- the switch census, which gains `RBPHYS` as the **hundred-and-second** with its commit, in the prose
+  and in the swept set;
+- the strip reduction in `tighten_nuhier.py`, which gains a **third class**;
+- the composite's bank record, re-measured by its own producer, which gains the mirror kind.
+
+⛭⛭ **THE THIRD CLASS, because it is the one piece of this that is a new idea and not more of the
+same.** `r7992`'s conditional has no `else` and the banked blob has nothing where it stands, so it is
+dropped WHOLE. `r7996`'s knob is a name the blob HAS, so it is pinned BY VALUE. **This one has an
+`else`, and the `else` is the blob's own `RB_REC = 31500 * …` line verbatim.** Dropping it whole would
+delete a statement the blob has; stripping its bindings by target would delete that statement too and
+leave an `if` the blob never had. ⇒ It is **UNWRAPPED TO ITS OFF BRANCH** — the only reduction that
+can be exact. *That is also why the off end is testable at all: the `else` IS the blob's line, so
+`RBPHYS=0` is byte-identity by construction.*
+
+**⌗ A SECOND SITE, named and NOT repaired.** `storyboard_receipts/RD_diffusion_direct.py` forms its
+own `Rb_rec` with the same rounded literal, twice, once per arm. It is a receipt that computes the
+diffusion length directly, not the module ruling 1 names, and `ACOUSTIC_two_arm.py` imports only its
+CONSTANTS (`T0`, `k_B`, `hbar`, `Mpc_m`). Repairing it is a second change to a second file; it is
+**carried**, not folded into this one. *Naming it here so it is not found later as a silent
+inconsistency between the two sides.*
+
+---
+
+### ROUTED PATCH ① — `cc66`'s `P15_the_1p57_has_no_parameter_address…`
+
+**Measured here: applied, the receipt is ALL CHECKS PASS; the patch was then reverted and this tree
+carries the file unchanged.** Two of its checks were red: the `1e-7` reproduction of both banks'
+`D_M`, `r_s` and `l_A` (value-caused, the one value-caused check in the whole enumeration), and the
+`⓿⓿` snapshot agreement, which includes the instrument's source hash. The patch is the same shape as
+`r7995`'s and `r7997`'s: `RBPHYS=0` joins `_PRE_REPAIR` (the configuration the banks were produced
+under, which the repair keeps exactly reachable), `RBPHYS` joins `KNOBS`, and the strip gains the
+fourteenth class.
+
+```diff
+diff --git a/receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py b/receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py
+index 98c880c1d..eac2f76ba 100644
+--- a/receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py
++++ b/receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py
+@@ -226,14 +226,16 @@ START = {'lcdm': dict(H0=67.4000, OM=0.3150, WB=0.0224, NS=0.9650),
+          'cr': dict(H0=68.6000, OM=0.2973, WB=0.0224, NS=0.9650)}
+ 
+ KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
+-         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS')
++         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS', 'RBPHYS')
+ # ⛭⛭⛭ ** `DNEFF = 0` -- THE INSTRUMENT AS IT WAS WHEN THESE BANKS WERE WRITTEN, r7983 (69). **
+ # *Both banks' stored `D_M`, `r_s` and `l_A` are facts about the runs that produced them, made before
+ #  `r7982` adopted `N_eff = 3.044` at `69`'s order `r7981`.  So the reproduction below runs on the
+ #  configuration they were produced under, which the repair keeps exactly reachable and
+ #  `corpus/check_radiation_content.py` asserts is still the file's own coded value.  Every claim after
+ #  the reproduction is about these banked minima, so none of it turns on the repaired default.*
+-_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0'}   # r7995 (69): and the photon repair, adopted at r7994, off
++_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0', 'RBPHYS': '0'}   # r7995 (69): and the photon repair, adopted
++#   at r7994, off; r7999 (69), on 60's r7998 routing: and `R`'s coefficient repair, adopted at r7998, off --
++#   it moves `r_s` by `+3.078e-05`, which is three hundred times the `1e-7` this reproduction asserts
+ _saved = {k: os.environ.get(k) for k in KNOBS}
+ for tag in ('lcdm', 'cr'):
+     for k in KNOBS:
+@@ -326,8 +328,10 @@ def _tree_is_bL_plus_dneff(bL):
+         # ⌗ r7989 (69): `_yhe_k` added, the twelfth class, at 60's r7988 routing -- the helium adoption
+         #   re-spells `_yhe` through it; the assignment reading it is dropped with the fourth class and the
+         #   `if YHE is not None:` block by the statement filter, so by name is exact here
++        #: ⌗ r7999 (69): `_OG_H2_PHYS_CACHE` added, the fourteenth class, at 60's r7998 routing -- the
++        #:   cache the photon density memoises into, wholly that revision's and carrying no default
+         NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU',
+-                 'I_DB_F', 'I_TBF'}
++                 'I_DB_F', 'I_TBF', '_OG_H2_PHYS_CACHE'}
+         UNIT = set()
+         #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
+         #: statements NUPERT adds, each matched on its EXACT value expression, so a moved default stays red
+@@ -364,6 +368,8 @@ def _tree_is_bL_plus_dneff(bL):
+                  'NEFF_DEFAULT': '3.044',
+                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
+                  'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
++                 # ⛭ r7999 (69), on 60's r7998 routing: the loading coefficient's guard, PINNED BY VALUE
++                 'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'",
+                  # ⛭ r7997 (69), on 60's r7996 routing: the epoch knob `ZREC`, PINNED BY VALUE AND NEVER BY
+                  #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
+                  #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
+@@ -486,7 +492,8 @@ def _tree_is_bL_plus_dneff(bL):
+         #     what it is for.*
+         # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
+         def visit_FunctionDef(self, node):
+-            if node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn':
++            if (node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn'
++                    or node.name == 'og_h2_phys'):
+                 return None
+             self.generic_visit(node)
+             return node
+@@ -511,6 +518,16 @@ def _tree_is_bL_plus_dneff(bL):
+             #     stays red.
+             if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
+                 return None
++            # --- fourteenth class -- r7999 (69), on 60's r7998 routing: `RBPHYS` forms `R`'s coefficient as
++            #     `3/(4 omega_gamma)` on the module's own photon density.  ⛔ *Its conditional HAS an `else`,
++            #     and that `else` is the banked leg's own `RB_REC = 31500 * ...` line -- so it is neither
++            #     dropped whole (the thirteenth class) nor pinned by value (the ZREC class) but UNWRAPPED to
++            #     its off branch, like `_NU_ON`'s and `NUPERT`'s below.*  Its guarding binding is matched on
++            #     exact value, so a moved default stays red.
++            if isinstance(node.test, _ast.Name) and node.test.id == 'RBPHYS':
++                if not node.orelse:
++                    return None
++                return [self.visit(n) for n in node.orelse]
+             # --- seventh class -- r7865 (69), on 60's r7864 routing: the Fermi-Dirac background, `NUFD`.
+             #     Its switch is `NUFD and MNU != 0.0`, bound twice (`NUFD` and `_NU_ON`).  `if NUFD:` builds
+             #     the background and is dead unset, so it goes WITH its `else` (which only binds names the
+```
+
+### ROUTED PATCH ② — `cc66`'s `P15_the_fitted_comb_moves_nine_times_less…`
+
+**Measured here: applied, `10 of 10 gates; 0 failure(s)`; reverted.** Its one red is the blob
+confound row, which asserts the working tree is the `LEAFGEOM=1` leg's program through a stated
+difference. No `_PRE_REPAIR` entry is needed — this receipt reads configs and blobs rather than
+reproducing banked numbers — so the patch is the fourteenth class alone.
+
+```diff
+diff --git a/receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py b/receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py
+index 2df59fa8b..07adffdeb 100644
+--- a/receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py
++++ b/receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py
+@@ -219,7 +219,7 @@ def _tree_is_bL_plus_dneff(bL):
+         #   re-spells `_yhe` through it; the assignment reading it is dropped with the fourth class and the
+         #   `if YHE is not None:` block by the statement filter, so by name is exact here
+         NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU',
+-                 'I_DB_F', 'I_TBF'}
++                 'I_DB_F', 'I_TBF', '_OG_H2_PHYS_CACHE'}
+         UNIT = set()
+         #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
+         #: statements NUPERT adds, each matched on its EXACT value expression, so a moved default stays red
+@@ -256,6 +256,8 @@ def _tree_is_bL_plus_dneff(bL):
+                  'NEFF_DEFAULT': '3.044',
+                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
+                  'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
++                 # ⛭ r7999 (69), on 60's r7998 routing: the loading coefficient's guard, PINNED BY VALUE
++                 'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'",
+                  # ⛭ r7997 (69), on 60's r7996 routing: the epoch knob `ZREC`, PINNED BY VALUE AND NEVER BY
+                  #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
+                  #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
+@@ -378,7 +380,8 @@ def _tree_is_bL_plus_dneff(bL):
+         #     what it is for.*
+         # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
+         def visit_FunctionDef(self, node):
+-            if node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn':
++            if (node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn'
++                    or node.name == 'og_h2_phys'):
+                 return None
+             self.generic_visit(node)
+             return node
+@@ -403,6 +406,16 @@ def _tree_is_bL_plus_dneff(bL):
+             #     stays red.
+             if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
+                 return None
++            # --- fourteenth class -- r7999 (69), on 60's r7998 routing: `RBPHYS` forms `R`'s coefficient as
++            #     `3/(4 omega_gamma)` on the module's own photon density.  ⛔ *Its conditional HAS an `else`,
++            #     and that `else` is the banked leg's own `RB_REC = 31500 * ...` line -- so it is neither
++            #     dropped whole (the thirteenth class) nor pinned by value (the ZREC class) but UNWRAPPED to
++            #     its off branch, like `_NU_ON`'s and `NUPERT`'s below.*  Its guarding binding is matched on
++            #     exact value, so a moved default stays red.
++            if isinstance(node.test, _ast.Name) and node.test.id == 'RBPHYS':
++                if not node.orelse:
++                    return None
++                return [self.visit(n) for n in node.orelse]
+             # --- seventh class -- r7865 (69), on 60's r7864 routing: the Fermi-Dirac background, `NUFD`.
+             #     Its switch is `NUFD and MNU != 0.0`, bound twice (`NUFD` and `_NU_ON`).  `if NUFD:` builds
+             #     the background and is dead unset, so it goes WITH its `else` (which only binds names the
+```
+
+---
+
 ## ⚑ `r7996` ③ — ORDER `r7996` ③: **THE DAMPING SCALE'S WHOLE REMAINDER IS THE OPACITY, AND THE OPACITY IS HELIUM ABOVE THE EPOCH IN TWO NAMED STATES — SO THE NINTH PART, LANDED DEFAULT OFF BECAUSE THE EPOCH COULD NOT SEE IT, CARRIES `88.59` PER CENT OF IT. AND `69`'s RULING-1 PREMISE ON THE `cr` PIN IS RIGHT AT THE RE-FIT INPUTS AND WRONG AT THE HELD ONES: AT `H0 = 73` THE PIN HAS A ROOT `2.97` PER CENT CLEAR OF THE ASYMPTOTE; AT THE `68.55` ITS OWN RULER PREFERS IT HAS NONE AT ALL**
 
 **Registered alone at `c40266857` before a number of ③ was taken.** Seventeen calls: three held
