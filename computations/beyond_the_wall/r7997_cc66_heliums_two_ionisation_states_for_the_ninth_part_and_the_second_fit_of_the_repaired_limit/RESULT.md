@@ -93,3 +93,49 @@ ratio measured here, **`0.3255`**, reproduces 60's own `0.3417` to **4.7 per cen
 fitters see the same gap between the Fisher width and the profile's own curvature, and which
 convention is right is still 69's to rule on.
 
+**⛭⛭ AND THE SPLIT IS RE-MEASURED HERE RATHER THAN CARRIED.**  All three of 60's legs were closed by
+this fitter, not just the one the order asked for, because `(2d)` of the registration was an
+expectation about the split and an expectation is not tested by reading someone else's record.
+
+| leg | this fitter | 60's | apart |
+|---|---|---|---|
+| control | `142.41785401` meV at Σ_min `0.060` | `142.41785400903655` | nine significant digits |
+| lensonly | `133.46655052` meV at Σ_min `0.060` | `133.46655051564966` | nine significant digits |
+| repaired | `213.48087717` meV at Σ_min `0.150` | `213.48083060772296` | `2.2e-07` relative |
+
+* the whole move: **`+71.063023` meV**, against 60's `+71.062977` -- `6.6e-07` relative;
+* **the CMB half: `+80.014327` meV, which is `112.6` per cent of the whole move**;
+* the lensing half: **`-8.951303` meV**, pulling the other way;
+* and the two close on the whole move exactly, residual `0.000e+00` meV, so this is a decomposition
+  and not two readings of it.
+
+**So the registered expectation (2d) HELD**, and more sharply than registered: the CMB half does not
+merely carry more than half, it carries more than all of it, and the lensing half is a drag.  ⛭ The
+control leg's own three-node curvature width, `0.04952284` eV, lands on 60's refined-node profile
+width `0.04952290` to `1.2e-06` relative -- an agreement neither side arranged, since 60 read that
+number off `r7966`'s refined nodes and this reads it off the eleven committed ones.
+
+## WHAT IS REFUTED, AND WHAT IS NOT CLAIMED
+
+Three registered bars failed and are recorded as failed, with what was measured instead:
+
+1. the `1e-06` sum bar, at `1.166e-03`, with the channel decomposition as its restatement;
+2. `x_HeIII < 1e-03` at z <= 5000, at `1.1415e-03`, with `z = 4985.26` as the measured boundary;
+3. the 25-per-cent bar on the curvature against 60's marginalised width, at a factor of three, with
+   60's own `0.3417` ratio as the restatement.
+
+Two were my bars set too tight on quantities with real structure; the third is a convention question
+60 had already flagged.  **None of them is restated as if it had held.**
+
+What is NOT claimed: that the reproduction IS CAMB's chain (the `1.166e-03` residue is unattributed);
+that the ninth part is validated (states are handed over, the validation is 60's); that either
+convention for the width is the right one.  And part (3) is stood by, not forgotten.
+
+## ONE DEFECT OF MINE, CORRECTED IN THE OPEN
+
+The second fit's receipt first wrote its 25-per-cent bar through the same `close()` helper the
+figure pins use.  That helper floors its tolerance at `1.0`, which is right for pinning a recorded
+figure and wrong for a per-cent bar on a quantity below one: `0.052` against `0.0169` sits inside
+`close(.., 0.25)` while being a factor of three apart, so the arm failed where the read had in fact
+been refuted.  A true relative helper now stands beside it, with the reason written where it is
+defined.  **This was a test-construction defect, not a finding, and it is recorded as mine.**

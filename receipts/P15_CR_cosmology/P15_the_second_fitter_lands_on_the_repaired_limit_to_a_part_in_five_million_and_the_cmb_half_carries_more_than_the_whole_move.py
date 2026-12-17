@@ -53,7 +53,16 @@ def arm(name, ok, got=None):
 
 
 def close(a, b, tol):
+    """absolute-floored, for pinning a recorded figure against the value named here"""
     return abs(float(a) - float(b)) <= tol * max(1.0, abs(float(b)))
+
+
+def rel(a, b):
+    """⛭ a TRUE relative difference.  `close` floors its tolerance at 1.0, which is right for
+    pinning a figure and WRONG for a per-cent bar on a quantity below one: 0.052 against 0.0169 is
+    inside `close(.., 0.25)` and a factor of three apart.  The registered bar on the curvature is a
+    per-cent bar, so it is measured here and not through `close`."""
+    return abs(float(a) / float(b) - 1.0)
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -142,20 +151,20 @@ arm('D1 the curvature at the minimum is positive and finite on both readings of 
     'three-node %.4f, five-node %.4f per eV^2'
     % (CV['three_node']['curvature_per_eV2'], CV['five_node']['curvature_per_eV2']))
 arm('D2 and the two readings agree to 2.2 per cent, so the number is not one difference`s rounding',
-    abs(CV['five_node']['sigma_eV'] / CV['three_node']['sigma_eV'] - 1.0) < 0.03,
+    rel(CV['five_node']['sigma_eV'], CV['three_node']['sigma_eV']) < 0.03,
     '%.6f against %.6f eV' % (CV['five_node']['sigma_eV'], CV['three_node']['sigma_eV']))
 _ratio = REP['sixty']['sigma_marginalised_eV'] / CV['five_node']['sigma_eV']
 arm('D3 the registered 25-per-cent bar against 60`s marginalised width is REFUTED and recorded as '
     'refuted: the profile`s width is 0.0520 eV against 0.016923, a factor of three',
-    not close(CV['five_node']['sigma_eV'], REP['sixty']['sigma_marginalised_eV'], 0.25),
+    rel(CV['five_node']['sigma_eV'], REP['sixty']['sigma_marginalised_eV']) > 0.25,
     '%.6f against %.9f eV' % (CV['five_node']['sigma_eV'],
                               REP['sixty']['sigma_marginalised_eV']))
 arm('D4 and the refutation is the convention 60 itself flagged, not a disagreement between the '
     'fitters: the ratio measured here reproduces 60`s own 0.3417 to 4.7 per cent',
-    abs(_ratio / SIXTY['legs']['repaired']['sigma_ratio_to_profile'] - 1.0) < 0.05,
+    rel(_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile']) < 0.05,
     'mine %.4f, 60`s %.4f, %.1f per cent apart'
     % (_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile'],
-       100.0 * abs(_ratio / SIXTY['legs']['repaired']['sigma_ratio_to_profile'] - 1.0)))
+       100.0 * rel(_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile'])))
 
 # -- the split, re-measured on this fitter rather than carried -----------------------------------
 c = LEGS['control']['read']['crossing_meV']
@@ -168,7 +177,7 @@ arm('E1 the three legs` crossings are read off three profiles this fitter closed
     all(L['read']['crossing_meV'] for L in LEGS.values()),
     'control %.6f, lensonly %.6f, repaired %.6f meV' % (c, lo, rp))
 arm('E2 the whole move is +71.06 meV, which reproduces 60`s own calibrated move to 0.1 per cent',
-    abs(whole / SIXTY['calibrated_moved_meV'] - 1.0) < 1e-03,
+    rel(whole, SIXTY['calibrated_moved_meV']) < 1e-03,
     '%+.6f against 60`s %+.6f meV' % (whole, SIXTY['calibrated_moved_meV']))
 arm('E3 and the split is the registered expectation HELD: the CMB half carries +80.01 meV, more '
     'than the whole move, while the lensing half pulls back by -8.95',
