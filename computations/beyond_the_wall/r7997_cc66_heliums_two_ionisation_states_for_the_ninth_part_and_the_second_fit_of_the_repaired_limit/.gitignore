@@ -1,0 +1,5 @@
+# the assembled leg directories are scratch: the banks they copy from are already committed,
+# and 60`s own r7996 leg assembly is not under version control either
+_work/
+# run logs; the records beside them are the deliverable
+*.log
