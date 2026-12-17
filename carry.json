@@ -186,5 +186,13 @@
     "since": "5f5ee99c63144d93a133247ed8abe0527024d8b6"
    }
   }
+ },
+ "claude/shadow-of-existence-setup-wgcmvt": {
+  "reads": {
+   "receipts/P15_CR_cosmology/C59_the_control_reproduces_camb_and_the_height_defect_was_k_truncation.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50180208841",
+    "since": "8483c2df670d5f4f747c034c8b8730c3c094d69a"
+   }
+  }
  }
 }
