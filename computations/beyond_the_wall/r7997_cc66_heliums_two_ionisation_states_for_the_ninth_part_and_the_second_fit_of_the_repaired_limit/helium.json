@@ -1,0 +1,122 @@
+{
+ "arms_failed": [],
+ "arms_run": [
+  "Ⓐ⓵ the sum x_H + f_He (x_HeII + 2 x_HeIII) reproduces CAMB`s own x_e to 1e-06 relative at every grid point",
+  "Ⓐ⓶ He III is below a thousandth of helium everywhere at z <= 5000",
+  "Ⓐ⓷ the He III -> He II transition (x_HeIII = 0.5 of helium) sits in 5500 <= z <= 7000",
+  "Ⓐ⓸ the He II -> He I transition (x_HeII = 0.5 of helium) sits in 1800 <= z <= 2600 on the EVOLVED chain",
+  "Ⓐ⓹ the evolved chain LAGS Saha everywhere (>= -1e-09) and the largest difference is at least 0.02 in absolute fraction",
+  "Ⓐ⓺ the helium fudge is load-bearing: replacing the read 0.8472367977 by 1.0 moves the He II midpoint by more than 1 and less than 200 in z",
+  "Ⓒ⓵ CAMB`s own x_e sits at exactly 1 + f_He where helium is singly ionised and hydrogen is not yet recombining, which is the read `(55)` closed the mass ratio on",
+  "Ⓒ⓶ and it reaches 1 + 2 f_He at the top of the range, so the He III stage is complete there",
+  "Ⓒ⓷ the matter temperature carried here departs from the radiation temperature by the amount `(54)` measured, so the chain`s thermodynamics is the same object that pass read"
+ ],
+ "bank": {
+  "keys": [
+   "z",
+   "x_H",
+   "x_HeII",
+   "x_HeIII",
+   "x_e",
+   "x_e_camb",
+   "T_m",
+   "x_HeII_singlet",
+   "x_HeII_saha",
+   "f_He",
+   "channel_set"
+  ],
+  "n": 6501,
+  "path": "beyond_the_wall/r7997_cc66_heliums_two_ionisation_states_for_the_ninth_part_and_the_second_fit_of_the_repaired_limit/helium_for_sixty.npz"
+ },
+ "channel_sets": {
+  "continuum": {
+   "worst_at_z": 1997.0,
+   "worst_rel": 0.006956842849117795
+  },
+  "full": {
+   "worst_at_z": 1953.0,
+   "worst_rel": 0.001165759100342001
+  },
+  "singlet": {
+   "worst_at_z": 1798.0,
+   "worst_rel": 0.016660251138950866
+  }
+ },
+ "cross_checks": {
+  "Tm_departure_at_2000": 6.445435490887164e-07,
+  "one_plus_fHe": 1.081968248669864,
+  "one_plus_two_fHe": 1.1639364973397281,
+  "xe_at_4000": 1.081968248669864,
+  "xe_at_8000": 1.1639354023950257
+ },
+ "fudge": {
+  "midpoint_at_one": 1959.9103236624155,
+  "midpoint_at_read": 2019.590094909957,
+  "moved_in_z": 59.67977124754157
+ },
+ "he3_thousandth": {
+  "f3_at_5000": 0.0011415426662842486,
+  "z_at_1e_3": 4985.259706761564
+ },
+ "inputs": {
+  "RECFAST_fudge": 1.125,
+  "RECFAST_fudge_He": 0.8472367977,
+  "background_names": [
+   "x_e",
+   "opacity",
+   "visibility",
+   "cs2b",
+   "T_b",
+   "dopacity",
+   "ddopacity",
+   "dvisibility",
+   "ddvisibility"
+  ],
+  "camb_version": "2.0.4",
+  "f_He": 0.08196824866986409,
+  "mass_ratio_He_H": 3.971425883512839,
+  "z_hi": 8000.0,
+  "z_lo": 1500.0,
+  "z_switch": 3500.0
+ },
+ "item": "(56) (1) helium's two ionisation states",
+ "ninth_part_window": {
+  "epoch_below_by_z": 656.0,
+  "share_above_3000": 0.0,
+  "z_hi": 2775.0,
+  "z_lo": 1746.0
+ },
+ "node": "cc66",
+ "point": {
+  "H0": 68.0372665001669,
+  "N_eff": 3.044,
+  "Om": 0.30267205000051683,
+  "T_CMB": 2.7255,
+  "Y_He": 0.245585254151,
+  "ns": 0.9572983225385446,
+  "ombh2": 0.022206733902436996,
+  "tau": 0.05595512317446466
+ },
+ "refuted": {
+  "Ⓐ⓵ the sum x_H + f_He (x_HeII + 2 x_HeIII) reproduces CAMB`s own x_e to 1e-06 relative at every grid point": "the measured worst miss, 1.166e-03 relative at z = 1953, and the DECOMPOSITION: the prescribed singlet-only chain misses by 1.666e-02, the H continuum opacity on the 2^1P line takes it to 6.957e-03 and the 2^3P triplet to 1.166e-03 -- so 93.0 per cent of the singlet-only miss is the two channels CAMB`s own RECFAST carries beside the prescribed one, and what is left is smooth and S-shaped through the transition rather than scattered",
+  "Ⓐ⓶ He III is below a thousandth of helium everywhere at z <= 5000": "the measured boundary: x_HeIII falls through 1e-03 at z = 4985.26, so at z = 5000 it is still 1.141543e-03 -- the bar was set one step inside the very z 60 named, and misses by 14.2 per cent of itself; below z = 4985 the read holds as registered"
+ },
+ "revision": "r7997",
+ "saha": {
+  "earlier_by_z": 470.3923181838411,
+  "lag_max": 0.7424588242712442,
+  "lag_max_at_z": 2302.0,
+  "lag_min": -1.768533097745717e-10,
+  "midpoint_z": 2489.982413093798
+ },
+ "seconds": 3.907860040664673,
+ "sum_check": {
+  "bar": 1e-06,
+  "worst_at_z": 1953.0,
+  "worst_rel": 0.001165759100342001
+ },
+ "transitions": {
+  "he2_to_he1_z": 2019.590094909957,
+  "he3_to_he2_z": 5898.972072782814
+ }
+}
