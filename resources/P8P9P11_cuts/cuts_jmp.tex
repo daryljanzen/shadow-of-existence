@@ -1,0 +1,302 @@
+\documentclass[aip,jmp,reprint,amsmath,amssymb]{revtex4-2}
+\usepackage{amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\so}{\mathfrak{so}}
+\newcommand{\dS}{\mathrm{dS}}
+
+\begin{document}
+
+\title{Symmetric solutions of general relativity as cuts of de~Sitter space}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\begin{abstract}
+We ask which solutions of Einstein's equations can be designated by hypersurfaces of a single five-dimensional de~Sitter space $\dS_{5}$ of radius $\alpha$, a hypersurface designating a solution when its stabiliser in $\so(5,1)$ is the solution's Killing algebra and the substrate's Killing fields have, on it, the solution's Killing norms. We call such a hypersurface a cut of the solution. A cut designates and does not embed: by the Fialkow--Magid classification of Einstein hypersurfaces, no solution with the substrate's cosmological constant and a nonzero Weyl tensor is the induced metric of any hypersurface of $\dS_{5}$, and the Schwarzschild--de~Sitter metric is the induced metric of no hypersurface of any five-dimensional de~Sitter space. Designation is nevertheless enough to organise the symmetric sector. A solution with a cut has a Killing algebra that stabilises a hypersurface of $\dS_{5}$, which bounds the reachable solutions above by a symmetry condition. Within each reachable class the reduced field equations supply what the Killing data leave out, and the members with $\Lambda=3/\alpha^{2}$ form the class's vacuum kernel. In the spherical class this kernel is the solution space of the first-order linear equation $(rf)'=1-r^{2}/\alpha^{2}$, a Fredholm problem of index one whose generator is the mass. We realise the strata by explicit cuts and find where exact designation holds and where it fails. It holds at de~Sitter, Nariai, Schwarzschild--de~Sitter, Kerr--de~Sitter (whose cut is fixed by Carter's Killing tensor), the axisymmetric Bianchi~I member, Zipoy--Voorhees and Tomimatsu--Sato. It fails at the generic Bianchi~I member and at van~Stockum's solutions, whose Killing data cannot be carried without further symmetry. The reachable Petrov types are O, D, II and I. The boundary of the construction is where the structure function $f=g(\nabla\rho,\nabla\rho)$ of the orbit-area radius vanishes identically, which is where type~N sits, in the plane wave and in Hoffman's noncanonical class. At the last stratum before it, the two-Killing Gowdy--de~Sitter wave, gravitational chirality appears as the turning of the polarization plane.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Exact solutions of general relativity are catalogued by their symmetry~\cite{Stephani2003}, and the catalogue is long. This paper reads the part of it with enough symmetry to be organised by one object: a five-dimensional de~Sitter space $\dS_{5}$ of radius $\alpha$, which we call the substrate, and its hypersurfaces. The idea that four-dimensional geometries might be hypersurfaces of a fixed higher-dimensional space of constant curvature is old, and its first answer was negative. Kasner showed that no non-flat vacuum solution is a hypersurface of flat five-space~\cite{Kasner1921}, and Fialkow and Magid classified the shape operators of Einstein hypersurfaces of space forms, Riemannian and indefinite~\cite{Fialkow1938,Magid1982}. Their classification has a consequence we state as Proposition~\ref{prop:noembed}: no solution with the substrate's cosmological constant and a nonzero Weyl tensor is the induced metric of a hypersurface of $\dS_{5}$. Embedding is therefore not the relation to study.
+
+The relation we study is weaker and turns out to be enough. A hypersurface of $\dS_{5}$ is acted on by the substrate's Killing fields, and a subalgebra of $\so(5,1)$ stabilises it. We say that a hypersurface is a \emph{cut} of a solution when its stabiliser is the solution's Killing algebra and the substrate's Killing fields have on it the solution's Killing norms (Definition~\ref{def:cut}). A cut carries a solution's Killing data, not its metric; within a symmetry class the reduced field equations fix the rest. The questions are then which solutions have cuts, which have cuts with exactly their isotropy, and what the class's field equations do once a cut is given.
+
+The answers, in the order of the paper, are these.
+
+\begin{enumerate}
+\item \emph{A cut designates and does not embed.} The Schwarzschild--de~Sitter cut is $X_{5}^{2}=2M\alpha^{2}/r$, whose stabiliser is $\so(1,1)\oplus\so(3)$ and on which the boost has squared norm $-\alpha^{2}f$. It carries the member's lapse and areal radius and not its radial metric, and by Gauss's equation no hypersurface of any five-dimensional de~Sitter space carries that metric (Secs.~\ref{sec:cuts} and~\ref{sec:spherical}).
+\item \emph{The spherical stratum.} In the spherical class with $g_{tt}g_{rr}=-1$, the vacuum condition is the first-order linear equation $(rf)'=1-r^{2}/\alpha^{2}$. Its solution space is Kottler's family, and as a map $C^{1}\to C^{0}$ on a closed radial interval its linear part is Fredholm of index one, generated by the mass. Departures from the kernel are the Misner--Sharp mass's gradient, and the radial pressure is carried by the parting of lapse and profile. The radial geodesics read the same member as a Kantowski--Sachs interior and as the flat $\Lambda$CDM scale factor, at two energies (Sec.~\ref{sec:spherical}).
+\item \emph{Rotation.} The Kerr--de~Sitter cut has exactly the member's isotropy, and Carter's Killing tensor fixes it; no cut carries the frame dragging the mass adds. The vacuum condition in Carter's separable class is linear and separates into two quartics whose leading coefficient is the substrate's, the Kerr--NUT--(A)dS family. Its Killing tensor, generated in general relativity by the principal tensor, sits on the substrate: the mass rides a congruence of the symmetric cut's null rulings in Kerr--Schild form, and at zero mass the tensor is quadratic in the substrate's Killing vectors (Sec.~\ref{sec:rotation}).
+\end{enumerate}
+
+% ---------------------------------------------------------------------------------------------------------
+% OUTLINE OF THE SECTIONS STILL TO BE WRITTEN (drafting in progress; the introduction's list is extended as
+% each lands):
+%  V   The homogeneous and two-Killing strata: the Kantowski--Sachs kernel (SdS interior and Nariai); Bianchi I
+%      (type I; the three kinds of 3-dim abelian subalgebra of so(5,1) with spacelike orbits; the generic member
+%      has no cut with its isotropy, the axisymmetric member does); Zipoy--Voorhees and Tomimatsu--Sato (the
+%      free angle, fixed by Carter's complex radius read from the Ernst potential); van Stockum (type II; the
+%      rank argument, stabiliser >= 3).
+%  VI  The Petrov reach and the boundary: O, D, II, I; the radiative types absent from the reachable kernels;
+%      the plane wave (Heisenberg algebra; the Rosen-form torus with orbit area depending on u alone, f = 0);
+%      Hoffman's noncanonical type N (constant orbit area, f = 0); the boundary as a regular VSI geometry.
+%  VII Dynamics at the two-Killing edge: polarized Gowdy--de Sitter, exactly two Killing vectors, type I; the
+%      unpolarized cut as a wave map into H^2 with Lambda only in the area equation; the twist as Noether
+%      charge; the chirality criterion (turning polarization plane, Piran--Safier--Stark Faraday rotation):
+%      achiral at the polarized edge, chiral on the turning wave, generic at the boundary.
+%  VIII Discussion.
+% ---------------------------------------------------------------------------------------------------------
+
+\section{Cuts}\label{sec:cuts}
+
+\subsection{The substrate}
+
+Let $\mathbb{R}^{1,5}$ carry the metric $\eta=\mathrm{diag}(-1,1,1,1,1,1)$ in coordinates $X_{0},\dots,X_{5}$, and let
+\begin{equation}
+\dS_{5}=\{X:\eta(X,X)=\alpha^{2}\}
+\end{equation}
+with its induced metric, a space of constant curvature $1/\alpha^{2}$. Its Killing algebra is $\so(5,1)$, acting linearly on the ambient coordinates, and $\dS_{5}=\mathrm{SO}(5,1)/\mathrm{SO}(4,1)$ is a symmetric space~\cite{Helgason1978}. A plane section $\{X:X_{5}=c\}$, $|c|<\alpha$, is a four-dimensional de~Sitter space of radius $\sqrt{\alpha^{2}-c^{2}}$; the section $X_{5}=0$, which is totally geodesic, is the four-dimensional de~Sitter space of radius $\alpha$ and cosmological constant $\Lambda=3/\alpha^{2}$, and we call it the \emph{symmetric cut}. Its stabiliser is $\so(4,1)$.
+
+For a hypersurface $\Sigma\subset\dS_{5}$ write $\mathfrak{s}(\Sigma)\subset\so(5,1)$ for its stabiliser, the substrate Killing fields tangent to $\Sigma$. For $\xi,\zeta\in\mathfrak{s}(\Sigma)$ the function $\eta(\xi,\zeta)$ restricted to $\Sigma$ is the Gram matrix of the stabiliser on $\Sigma$.
+
+\subsection{Definition}
+
+\begin{definition}[Cut]\label{def:cut}
+Let $(M,g)$ be a four-dimensional Lorentzian manifold with Killing algebra $\mathfrak{k}$. A \emph{cut} of $(M,g)$ is a hypersurface $\Sigma\subset\dS_{5}$ together with an injective Lie-algebra homomorphism $\phi:\mathfrak{k}\to\mathfrak{s}(\Sigma)$ and a local diffeomorphism $\psi$ from an open set of $M$ onto an open set of $\Sigma$ intertwining the two actions, such that for every pair $\xi,\zeta$ in a basis of $\mathfrak{k}$
+\begin{equation}\label{eq:gram}
+g(\xi,\zeta)=c_{\xi}c_{\zeta}\;\eta(\phi\xi,\phi\zeta)\circ\psi
+\end{equation}
+for constants $c_{\xi}\neq0$, the normalisation of each generator. The cut has \emph{exactly the isotropy} of $(M,g)$ when $\phi$ is onto $\mathfrak{s}(\Sigma)$.
+\end{definition}
+
+The constants $c_{\xi}$ allow for the normalisation of a generator: the unit of a static time, for instance, is not fixed by the Killing algebra. A cut carries the Killing data of $(M,g)$, the Gram matrix of its Killing fields up to those normalisations, and nothing else is asked of it. In particular the induced metric of $\Sigma$ is not required to be $g$, and Proposition~\ref{prop:noembed} shows that it generically cannot be.
+
+\subsection{Designation, not embedding}
+
+\begin{proposition}[No cut carries a curved member's metric]\label{prop:noembed}
+Let $\Sigma$ be a nondegenerate hypersurface of a five-dimensional space of constant curvature $c'$ with induced metric $h$ Einstein, $R_{ab}=3c\,h_{ab}$. If $c=c'$, then $h$ has vanishing Weyl tensor. Consequently no solution of $R_{ab}=\Lambda g_{ab}$ with $\Lambda=3/\alpha^{2}$ and a nonzero Weyl tensor is the induced metric of a hypersurface of $\dS_{5}$. Moreover the Schwarzschild--de~Sitter metric with $M\neq0$ is the induced metric of no hypersurface of any five-dimensional de~Sitter space, on any open set.
+\end{proposition}
+
+\begin{proof}
+By Gauss's equation the shape operator $K$ of $\Sigma$, read as a self-adjoint map on tangent vectors, satisfies $R_{abcd}=c'(h_{ac}h_{bd}-h_{ad}h_{bc})+\epsilon(K_{ac}K_{bd}-K_{ad}K_{bc})$, $\epsilon$ the sign of the normal. Contracting, the Einstein condition becomes $\epsilon[K^{2}-(\operatorname{tr}K)K]=3(c'-c)\,\mathrm{id}$. For $c=c'$, $K^{2}=(\operatorname{tr}K)K$. If $K$ is diagonalisable its eigenvalues are $0$ or $\operatorname{tr}K$, and the trace condition leaves $K=0$ or $K$ of rank one; if it is not, the classification of Magid~\cite{Magid1982} gives $K^{2}=0$, and a self-adjoint nilpotent $K$ in four Lorentzian dimensions has rank at most one. In every case $K_{ac}K_{bd}-K_{ad}K_{bc}=0$, so $h$ has constant curvature $c'$ and vanishing Weyl tensor. For the last statement, Gauss's equation at areal radius $r$ in the static orthonormal frame of Schwarzschild--de~Sitter is solvable for $K$ exactly when the ambient curvature is $1/\alpha^{2}+M/2r^{3}$, which varies with $r$ when $M\neq0$.
+\end{proof}
+
+This is the de~Sitter counterpart of Kasner's theorem~\cite{Kasner1921}, and its first part is a corollary of the Fialkow--Magid classification~\cite{Fialkow1938,Magid1982}. It is why Definition~\ref{def:cut} asks for Killing data and not for a metric. What a cut carries, and how the rest of the metric is fixed, is shown on each stratum below; the pattern is that the cut carries the lapse and the orbit geometry, and the reduced field equations of the class supply the rest.
+
+\subsection{The symmetry bound}
+
+\begin{proposition}[Bound]\label{prop:bound}
+If $(M,g)$ has a cut, its Killing algebra is isomorphic to a subalgebra of $\so(5,1)$ that stabilises a hypersurface of $\dS_{5}$; if the cut has exactly the isotropy of $(M,g)$, the Killing algebra is isomorphic to the full stabiliser of a hypersurface.
+\end{proposition}
+
+\begin{proof}
+Immediate from Definition~\ref{def:cut}: $\phi$ is injective with image in $\mathfrak{s}(\Sigma)$, and onto it in the second case.
+\end{proof}
+
+The bound is a necessary condition, and the interest lies in how far it is attained. A solution with no Killing field has no cut, and neither does a solution whose Killing algebra does not embed in $\so(5,1)$. The plane gravitational wave is a case of the second kind: its five-dimensional Heisenberg algebra does not embed in $\so(5,1)$ as an algebra of unipotent isometries, since the unipotent radicals of the rank-one algebra $\so(5,1)$ are abelian. It fails a second way as well, through its torus subalgebra, and Sec.~\ref{sec:wall} returns to it.
+
+\subsection{The structure function}
+
+Every solution with a cut in what follows has two-dimensional orbits of a Killing subalgebra, spheres, tori or planes, and so an orbit-area radius $\rho$, with $4\pi\rho^{2}$ or the corresponding density the area of the orbit through a point. The \emph{structure function} is
+\begin{equation}\label{eq:structure}
+f=g(\nabla\rho,\nabla\rho).
+\end{equation}
+Where $f>0$ the orbit-area radius is a spatial coordinate and the region is read as static; where $f<0$ it is a time and the region is read as dynamical; the zeros of $f$ are horizons. On the spherical members below $f$ is the familiar function $1-2m(r)/r-r^{2}/\alpha^{2}$, and the sign of $f$ fixes which way the cut is read, a datum we call the \emph{vantage}. Where $f$ vanishes identically there is no vantage, and Sec.~\ref{sec:wall} shows this is the boundary of the construction.
+
+\section{The spherical stratum}\label{sec:spherical}
+
+\subsection{The cut}
+
+Split the ambient space as $\mathbb{R}^{1,1}\oplus\mathbb{R}^{3}\oplus\mathbb{R}$, with coordinates $(X_{0},X_{1})$, $(X_{2},X_{3},X_{4})$ and $X_{5}$, and let $r=|X_{2,3,4}|$. Let $B_{01}$ be the boost in the $(X_{0},X_{1})$ plane.
+
+\begin{proposition}[The Schwarzschild--de~Sitter cut]\label{prop:sdscut}
+Among $\mathrm{SO}(1,1)\times\mathrm{SO}(3)$-invariant hypersurfaces of $\dS_{5}$ that reduce to the symmetric cut at $M=0$, there is up to $X_{5}\mapsto-X_{5}$ exactly one on which the boost has squared norm proportional to $f=1-2M/r-r^{2}/\alpha^{2}$ at areal radius $r$, namely
+\begin{equation}\label{eq:sdscut}
+X_{5}^{2}=\frac{2M\alpha^{2}}{r},
+\end{equation}
+on which $\eta(B_{01},B_{01})=-\alpha^{2}f$. Its stabiliser is $\so(1,1)\oplus\so(3)$ for $M\neq0$ and $\so(4,1)$ at $M=0$, and no Killing field of $\dS_{5}$ is normal to it. Its induced metric is
+\begin{equation}\label{eq:sdsinduced}
+-\alpha^{2}f\,\dd t^{2}+\Bigl[1+\frac{\alpha^{2}M}{2r^{3}}+\frac{\alpha^{2}f'^{2}}{4f}\Bigr]\dd r^{2}+r^{2}\,\dd\Omega^{2},
+\end{equation}
+which carries the member's lapse, up to the unit of time, and its areal radius, and not its radial metric.
+\end{proposition}
+
+The cut is therefore a cut of Schwarzschild--de~Sitter with exactly its isotropy, the constants of Definition~\ref{def:cut} being $c_{t}=1/\alpha$ for the boost and $1$ for the rotations. The boost's Killing horizons on the cut are the member's horizons, and the offset of the cut from the symmetric one is the mass term, $X_{5}^{2}/\alpha^{2}=2M/r$. The Nariai member $\dS_{2}\times S^{2}$, at which the two horizons merge ($27M^{2}=\alpha^{2}$), is designated in the same way by the product cut $|X_{3,4,5}|^{2}=\alpha^{2}/3$, whose stabiliser is $\so(2,1)\oplus\so(3)$ and whose two-sphere has the radius $\alpha/\sqrt3$ of the merged horizon.
+
+\subsection{The reduced field equations and the vacuum kernel}
+
+The cut carries the lapse and the areal radius. The class's field equations fix the rest, and in the spherical class they take an unusually simple form. Write the general static spherically symmetric metric with lapse $A$ and radial profile $f$,
+\begin{equation}\label{eq:twofn}
+\dd s^{2}=-A(r)\,\dd t^{2}+\frac{\dd r^{2}}{f(r)}+r^{2}\,\dd\Omega^{2},
+\end{equation}
+and the field equations as $G^{\mu}{}_{\nu}+\Lambda\delta^{\mu}{}_{\nu}=8\pi T^{\mu}{}_{\nu}$ with $\Lambda=3/\alpha^{2}$. Then
+\begin{equation}\label{eq:Ttt}
+8\pi T^{t}{}_{t}=\frac{rf'+f-1}{r^{2}}+\Lambda,\qquad
+8\pi\bigl(T^{r}{}_{r}-T^{t}{}_{t}\bigr)=\frac{f}{r}\,\frac{\dd}{\dd r}\ln\frac{A}{f},
+\end{equation}
+and the angular component follows from the contracted Bianchi identity. The energy density $\rho=-T^{t}{}_{t}$ depends on the profile alone, and the radial equation of state is carried by the parting of lapse and profile. With $A=f$, which is the condition that the radial null--null component of the stress--energy vanish~\cite{Jacobson2007}, the second equation gives $p_{r}=-\rho$ for every $f$.
+
+\begin{theorem}[Vacuum kernel]\label{thm:kernel}
+With $A=f$, $T_{\mu\nu}=0$ holds if and only if
+\begin{equation}\label{eq:vacode}
+(rf)'=1-\frac{r^{2}}{\alpha^{2}},
+\end{equation}
+whose solutions are exactly $f=1-2M/r-r^{2}/\alpha^{2}$, the constant of integration being $-2M$. On a closed interval $[r_{1},r_{2}]\subset(0,\infty)$, with no boundary condition, the linear part $f\mapsto(rf)'$ is a bounded map $C^{1}\to C^{0}$ with kernel spanned by $1/r$ and with every $g\in C^{0}$ in its range, $f=(1/r)\int g$; it is Fredholm of index one, and the generator of its kernel is the mass.
+\end{theorem}
+
+\begin{proof}
+By~\eqref{eq:Ttt} with $A=f$, $T^{t}{}_{t}=T^{r}{}_{r}=0$ is~\eqref{eq:vacode}, and the angular component then vanishes by the Bianchi identity. The equation is first-order and linear in $rf$, which integrates to $rf=r-r^{3}/\alpha^{2}-2M$. The operator statements are immediate.
+\end{proof}
+
+The family is Kottler's~\cite{Kottler1918}, and that it exhausts the spherically symmetric vacua with a cosmological constant is the Jebsen--Birkhoff theorem with $\Lambda$~\cite{Jebsen1921,Birkhoff1923}. What the theorem adds is the form of the statement. In the class, and with the lapse locked to the profile, the vacuum condition is one first-order linear equation, the mass is its constant of integration, and the index, which is constant along continuous paths of Fredholm operators, survives every such deformation of the operator. The cosmological constant enters as the substrate's: the leading coefficient of every member, $-1/\alpha^{2}$, is fixed by the radius of $\dS_{5}$.
+
+Away from the kernel, write $f=1-2m(r)/r-r^{2}/\alpha^{2}$. Then~\eqref{eq:Ttt} gives
+\begin{equation}\label{eq:bend}
+\rho=\frac{m'(r)}{4\pi r^{2}},
+\end{equation}
+the first Tolman--Oppenheimer--Volkoff equation~\cite{Tolman1939,OppenheimerVolkoff1939}, with $m$ the Misner--Sharp mass~\cite{MisnerSharp1964}. In the language of cuts the density is the departure of the profile from the kernel: a profile that holds $m$ constant is a vacuum member, and one that lets it vary carries matter in the amount it varies. The Reissner--Nordstr\"om--de~Sitter member, $2m=2M-q^{2}/r$, returns $\rho=q^{2}/8\pi r^{4}$, its Maxwell stress--energy, so charge enters on the matter side and the vacuum kernel is unchanged. With a constitutive relation the system closes into ordinary differential equations on the cut: $m'=4\pi r^{2}\rho$ together with
+\begin{equation}
+\frac{\dd\ln A}{\dd r}=\frac{2\bigl(m+4\pi r^{3}p_{r}-r^{3}/\alpha^{2}\bigr)}{r^{2}f},
+\end{equation}
+the Tolman--Oppenheimer--Volkoff system in these variables. The equation of state is not supplied by the construction, as it is not supplied by general relativity.
+
+\subsection{One member read at two energies}
+
+The radial timelike geodesics of the vacuum member carry the conserved $E=f\dot t$ and obey
+\begin{equation}\label{eq:radial}
+\Bigl(\frac{\dd r}{\dd\tau}\Bigr)^{2}=E^{2}-f=(E^{2}-1)+\frac{2M}{r}+\frac{r^{2}}{\alpha^{2}}.
+\end{equation}
+Read as a Friedmann equation with dust term $2M/r$ and $\Lambda=3/\alpha^{2}$, the spatial curvature of the congruence is $-k=E^{2}-1$, twice the Lema\^itre--Tolman--Bondi energy function~\cite{Bondi1947}, constant across the congruence. The marginal congruence $E=1$ gives
+\begin{equation}\label{eq:sinh}
+r(\tau)=(2M\alpha^{2})^{1/3}\sinh^{2/3}\!\Bigl(\frac{3\tau}{2\alpha}\Bigr),
+\end{equation}
+the scale factor of flat $\Lambda$CDM; that this geodesic traces it is the content of the Einstein--Straus junction with $\Lambda$, the boundary of a Kottler vacuole in a flat $\Lambda$-dust universe moving on exactly this geodesic~\cite{EinsteinStraus1945,BalbinotBergaminiComastri1988}. Its constant-time slices are those of the Painlev\'e--Gullstrand chart~\cite{Painleve1921,Gullstrand1922}, which are flat. Along it the Kretschmann scalar is free of the mass,
+\begin{equation}\label{eq:kretschmann}
+R_{abcd}R^{abcd}=\frac{48M^{2}}{r^{6}}+\frac{24}{\alpha^{4}}=\frac{12}{\alpha^{4}}\operatorname{csch}^{4}\!\Bigl(\frac{3\tau}{2\alpha}\Bigr)+\frac{24}{\alpha^{4}},
+\end{equation}
+because the amplitude of~\eqref{eq:sinh} goes as $M^{1/3}$. The same member read where $f<0$, with $r$ as the time, is the Kantowski--Sachs form
+\begin{equation}\label{eq:ks}
+\dd s^{2}=-\dd\tau^{2}+X(\tau)^{2}\dd\chi^{2}+Y(\tau)^{2}\dd\Omega^{2},\qquad Y=r,\quad X=\sqrt{-f},\quad\Bigl(\frac{\dd r}{\dd\tau}\Bigr)^{2}=-f,
+\end{equation}
+the interior of the Schwarzschild--de~Sitter black hole and of its cosmological region~\cite{Kantowski1966}. Its radial law is~\eqref{eq:radial} at $E=0$. The interior and the flat cosmology are therefore one member read through two congruences, differing by the rest-energy term $E^{2}$ in~\eqref{eq:radial}: the slices of the first are $\mathbb{R}\times S^{2}$ and anisotropic, those of the second flat, and the anisotropy belongs to the congruence chosen and not to the geometry.
+
+\section{Rotation and the separable type-D kernel}\label{sec:rotation}
+
+\subsection{The Kerr--de~Sitter cut}
+
+Write Kerr--de~Sitter in Carter's form~\cite{Carter1968}, with rotation parameter $a$, $\ell=\alpha$ the de~Sitter radius and $\Xi=1+a^{2}/\ell^{2}$. Its Killing algebra is $\so(1,1)\oplus\so(2)$, spanned by $\partial_{t}$ and $\partial_{\phi}$. Let $N^{2}=-g_{tt}+g_{t\phi}^{2}/g_{\phi\phi}$ be the squared lapse of the foliation orthogonal to the axial circles.
+
+\begin{proposition}[The Kerr--de~Sitter cut]\label{prop:kdscut}
+The hypersurface of $\dS_{5}$ given by
+\begin{equation}\label{eq:kdscut}
+-X_{0}^{2}+X_{1}^{2}=\ell^{2}\Xi^{2}N^{2},\qquad X_{2}^{2}+X_{3}^{2}=g_{\phi\phi},\qquad X_{4}=r\cos\theta,
+\end{equation}
+with $X_{5}$ fixed by $\eta(X,X)=\alpha^{2}$, is a cut of Kerr--de~Sitter with exactly its isotropy. $X_{5}^{2}$ is proportional to $M$, vanishes at $M=0$, reduces to the Schwarzschild--de~Sitter cut~\eqref{eq:sdscut} at $a=0$, and is positive on the whole static region; the stabiliser is $\so(1,1)\oplus\so(2)$, and no Killing field of $\dS_{5}$ is normal to the cut.
+\end{proposition}
+
+The construction leaves one choice that the spherical case did not, the value of $X_{4}$, which the rotations of the two-sphere fix when $a=0$. Continuity in $M$ does not make the choice: $X_{4}=(1-2M)\,r\cos\theta$ agrees at $M=0$ and gives a different cut with the same isotropy. Carter's Killing tensor makes it. Its eigenvalues relative to the metric are $r^{2}$ and $-a^{2}\cos^{2}\theta$, each twice, on every member of the family including $M=0$, so $r$ and $a\cos\theta$ are invariant functions on every member, and the requirement that $X_{4}$ be the same function of them at every mass as at $M=0$ fixes~\eqref{eq:kdscut}. The hidden symmetry that supplies the fourth integral of the geodesic flow, which the two Killing vectors and the norm do not, is also what fixes the cut.
+
+\begin{proposition}[No cut carries the frame dragging]\label{prop:nodrag}
+No hypersurface of $\dS_{5}$ whose stabiliser realises $\partial_{t}$ and $\partial_{\phi}$ carries the frame-dragging rate $\omega=-g_{t\phi}/g_{\phi\phi}$ of Kerr--de~Sitter with $M\neq0$.
+\end{proposition}
+
+\begin{proof}
+Continuity to the symmetric cut places the isotropy in $\so(4,1)$, where, up to conjugacy, it is spanned by $T=B_{01}+AJ_{23}$ and $J_{23}$, and the ratio $\eta(T,J_{23})/\eta(J_{23},J_{23})=A$ is constant on the cut. The member's $\omega$ is the constant $a/(a^{2}+\ell^{2})$ at $M=0$, de~Sitter space in a rotating frame, and depends on position when $M\neq0$. Without continuity, the closed generator is conjugate to $pJ_{23}+qJ_{45}$ with integers $p,q$; a simple rotation gives the same constant ratio, and a double rotation makes the three entries of the stabiliser's Gram matrix affine functions of two quantities on the substrate, so they obey a linear relation with constant coefficients, which Kerr--de~Sitter's entries obey at $M=0$ and not for $M\neq0$.
+\end{proof}
+
+So the cut carries the lapse, the axial radius and the frame dragging of the massless member, and the field equations supply the frame dragging the mass adds, as they supply the Schwarzschild--de~Sitter radial metric. The angular momentum, as Gibbons, Perry and Pope give it~\cite{GibbonsPerryPope2005}, is
+\begin{equation}
+J=\frac{Ma}{\Xi^{2}},
+\end{equation}
+and it needs both parameters. At $a=0$ the member is Schwarzschild--de~Sitter. At $M=0$ its Riemann tensor is $\alpha^{-2}(g_{\mu\rho}g_{\nu\sigma}-g_{\mu\sigma}g_{\nu\rho})$: the twist alone is de~Sitter space in rotating, oblate coordinates, not a new geometry, and in the language of cuts it is the symmetric cut read in a rotating frame. The mass is the offset of the cut from the symmetric one, $X_{5}^{2}\propto M$, and only the offset taken in a rotating frame carries angular momentum.
+
+\subsection{The separable vacuum kernel}
+
+The class of Kerr--de~Sitter contains more vacua. In Carter's separable form~\cite{Carter1968}
+\begin{equation}\label{eq:carter}
+\dd s^{2}=\frac{\Sigma}{\Delta_{r}}\dd r^{2}+\frac{\Sigma}{\Delta_{p}}\dd p^{2}+\frac{1}{\Sigma}\Bigl[\Delta_{r}(\dd\tau-p^{2}\dd\sigma)^{2}-\Delta_{p}(\dd\tau+r^{2}\dd\sigma)^{2}\Bigr],\qquad\Sigma=r^{2}+p^{2},
+\end{equation}
+with $\Delta_{r}=\Delta_{r}(r)$ and $\Delta_{p}=\Delta_{p}(p)$, the vacuum condition is again linear and separates.
+
+\begin{theorem}[Separable type-D kernel]\label{thm:pd}
+The metric~\eqref{eq:carter} satisfies $R_{\mu\nu}=\Lambda g_{\mu\nu}$ if and only if
+\begin{equation}\label{eq:quartics}
+\Delta_{r}=-\frac{r^{4}}{\alpha^{2}}+c_{2}r^{2}+c_{1}r+c_{0},\qquad\Delta_{p}=-\frac{p^{4}}{\alpha^{2}}-c_{2}p^{2}+d_{1}p+c_{0},
+\end{equation}
+with $\Lambda=3/\alpha^{2}$. The four constants are the mass, $c_{1}=-2M$; the rotation, $c_{0}=a^{2}$; the NUT charge, $d_{1}$; and a normalisation, $c_{2}$. The kernel is the Kerr--NUT--(A)dS family.
+\end{theorem}
+
+\begin{proof}
+The $rr$ and $pp$ components of the field equations, cleared of their $\Sigma/\Delta$ factors, are
+\begin{align*}
+-\Lambda\Sigma^{2}-\tfrac12\Sigma\Delta_{r}''+r\Delta_{r}'-\Delta_{r}+\Delta_{p}-p\Delta_{p}'&=0,\\
+-\Lambda\Sigma^{2}-\tfrac12\Sigma\Delta_{p}''+p\Delta_{p}'-\Delta_{p}+\Delta_{r}-r\Delta_{r}'&=0.
+\end{align*}
+Their sum is $\Delta_{r}''(r)+\Delta_{p}''(p)=-4\Lambda(r^{2}+p^{2})$, so $\Delta_{r}''+4\Lambda r^{2}$ and $-(\Delta_{p}''+4\Lambda p^{2})$ are equal functions of different variables, hence the same constant $2c_{2}$. Integrating twice gives quartics with constant terms $c_{0}$ and $d_{0}$, and the remaining components vanish if and only if $d_{0}=c_{0}$.
+\end{proof}
+
+The quartics are Carter's and Pleba\'nski's~\cite{Carter1968,Plebanski1975}, and their general form in all dimensions is that of Chen, L\"u and Pope~\cite{ChenLuPope2006}. As in the spherical case the vacuum condition in the class is a linear ordinary differential problem whose constants of integration are the solution's parameters, and the substrate fixes the leading coefficient $-1/\alpha^{2}$ of both structure functions. Acceleration, the remaining Pleba\'nski--Demia\'nski parameter~\cite{PlebanskiDemianski1976}, does not appear: the de~Sitter C-metric's axis function carries no $\Lambda$, and a bare accelerating mass leaves a conical defect on one pole that the cosmological constant does not remove~\cite{PodolskyGriffiths2001}, a strut that can be traded for a Misner string or supported by an external field~\cite{Ernst1976} but not removed in vacuum. A strut is a line of stress--energy on the axis, so acceleration enters the construction on the matter side. So does charge: in Kerr--Newman--de~Sitter $\Delta_{r}=(r^{2}+a^{2})(1-r^{2}/\alpha^{2})-2Mr+Q^{2}$, so the metric depends on the charge only through $Q^{2}$, and its sign lives in the Maxwell potential.
+
+\subsection{Where the Carter constant sits}
+
+The family of Theorem~\ref{thm:pd} carries a Killing tensor and with it Carter's constant of motion~\cite{Carter1968,WalkerPenrose1970}. In general relativity the origin of that hidden symmetry is known: it is generated by the principal tensor, a closed nondegenerate conformal Killing--Yano 2-form, whose existence singles out Kerr--NUT--(A)dS among the vacua with a cosmological constant~\cite{FrolovKubiznak2007,HouriOotaYasui2007,KrtousFrolovKubiznak2008,FrolovKrtousKubiznak2017}. The construction does not explain the Killing tensor again. It locates it on the substrate.
+
+Written in double Kerr--Schild form~\cite{GibbonsLuPagePope2005,ChongGibbonsLuPope2005,ChenLu2008}, the family is
+\begin{equation}\label{eq:ks-form}
+g=g_{0}+\frac{2Mr}{\Sigma}\,k\otimes k+\frac{2Np}{\Sigma}\,l\otimes l,
+\end{equation}
+where $g_{0}$ is the maximally symmetric member, the symmetric cut, and $k$ and $l$ are null, affinely geodesic and shear-free congruences of $g_{0}$ itself, neither carrying the mass or the NUT charge. A null geodesic of de~Sitter space is a straight null line of its embedding, so $k$ is a congruence of the symmetric cut's null rulings. The mass rides $k$, which is real and twisting, with twist $p/\Sigma$ and expansion of magnitude $r/\Sigma$, the de~Sitter counterpart of Kerr's congruence; the NUT charge rides $l$, which in Lorentzian signature is reached only by continuing the polar coordinate and is real in signature $(2,2)$. As Kerr--Schild congruences do, $k$ remains null, geodesic and shear-free in $g$, so the family is algebraically special by the Goldberg--Sachs theorem~\cite{GoldbergSachs1962} because it inherits a shear-free congruence from the substrate; and a type-D vacuum admits a Killing tensor~\cite{WalkerPenrose1970}. At the massless member the tensor meets the substrate directly. $K=p^{2}g^{(r)}-r^{2}g^{(p)}$ satisfies the Killing equation for every $M$ and $N$; at $M=N=0$ it is a Killing tensor of a space of constant curvature, and every such tensor is a sum of symmetrised products of Killing vectors~\cite{Thompson1986}. On the symmetric cut, then, Carter's constant is a quadratic combination of the conserved quantities of the substrate's own isometries, and the mass, riding a congruence of the substrate's null rulings, deforms it into the irreducible Killing tensor of the rotating black hole.
+
+\begin{thebibliography}{99}
+\bibitem{Stephani2003} H.~Stephani, D.~Kramer, M.~MacCallum, C.~Hoenselaers and E.~Herlt, \emph{Exact Solutions of Einstein's Field Equations}, 2nd ed. (Cambridge University Press, Cambridge, 2003).
+\bibitem{Kasner1921} E.~Kasner, The impossibility of Einstein fields immersed in flat space of five dimensions, Amer.\ J.\ Math.\ \textbf{43}, 126 (1921).
+\bibitem{Fialkow1938} A.~Fialkow, Hypersurfaces of a space of constant curvature, Ann.\ of Math.\ \textbf{39}, 762 (1938).
+\bibitem{Magid1982} M.~A.~Magid, Shape operators of Einstein hypersurfaces in indefinite space forms, Proc.\ Amer.\ Math.\ Soc.\ \textbf{84}, 237 (1982).
+\bibitem{Helgason1978} S.~Helgason, \emph{Differential Geometry, Lie Groups, and Symmetric Spaces} (Academic Press, New York, 1978).
+\bibitem{Jacobson2007} T.~Jacobson, When is $g_{tt}g_{rr}=-1$?, Class.\ Quantum Grav.\ \textbf{24}, 5717 (2007).
+\bibitem{Kottler1918} F.~Kottler, \"Uber die physikalischen Grundlagen der Einsteinschen Gravitationstheorie, Ann.\ Phys.\ (Leipzig) \textbf{361}, 401 (1918).
+\bibitem{Jebsen1921} J.~T.~Jebsen, \"Uber die allgemeinen kugelsymmetrischen L\"osungen der Einsteinschen Gravitationsgleichungen im Vakuum, Ark.\ Mat.\ Astron.\ Fys.\ \textbf{15}, no.~18 (1921); translated in Gen.\ Relativ.\ Gravit.\ \textbf{37}, 2253 (2005).
+\bibitem{Birkhoff1923} G.~D.~Birkhoff, \emph{Relativity and Modern Physics} (Harvard University Press, Cambridge, MA, 1923).
+\bibitem{Tolman1939} R.~C.~Tolman, Static solutions of Einstein's field equations for spheres of fluid, Phys.\ Rev.\ \textbf{55}, 364 (1939).
+\bibitem{OppenheimerVolkoff1939} J.~R.~Oppenheimer and G.~M.~Volkoff, On massive neutron cores, Phys.\ Rev.\ \textbf{55}, 374 (1939).
+\bibitem{MisnerSharp1964} C.~W.~Misner and D.~H.~Sharp, Relativistic equations for adiabatic, spherically symmetric gravitational collapse, Phys.\ Rev.\ \textbf{136}, B571 (1964).
+\bibitem{Bondi1947} H.~Bondi, Spherically symmetrical models in general relativity, Mon.\ Not.\ R.\ Astron.\ Soc.\ \textbf{107}, 410 (1947).
+\bibitem{EinsteinStraus1945} A.~Einstein and E.~G.~Straus, The influence of the expansion of space on the gravitation fields surrounding the individual stars, Rev.\ Mod.\ Phys.\ \textbf{17}, 120 (1945).
+\bibitem{BalbinotBergaminiComastri1988} R.~Balbinot, R.~Bergamini and A.~Comastri, Solution of the Einstein--Strauss problem with a $\Lambda$ term, Phys.\ Rev.\ D \textbf{38}, 2415 (1988).
+\bibitem{Painleve1921} P.~Painlev\'e, La m\'ecanique classique et la th\'eorie de la relativit\'e, C.\ R.\ Acad.\ Sci.\ (Paris) \textbf{173}, 677 (1921).
+\bibitem{Gullstrand1922} A.~Gullstrand, Allgemeine L\"osung des statischen Eink\"orperproblems in der Einsteinschen Gravitationstheorie, Ark.\ Mat.\ Astron.\ Fys.\ \textbf{16}, 1 (1922).
+\bibitem{Kantowski1966} R.~Kantowski and R.~K.~Sachs, Some spatially homogeneous anisotropic relativistic cosmological models, J.\ Math.\ Phys.\ \textbf{7}, 443 (1966).
+\bibitem{Carter1968} B.~Carter, Hamilton--Jacobi and Schr\"odinger separable solutions of Einstein's equations, Commun.\ Math.\ Phys.\ \textbf{10}, 280 (1968).
+\bibitem{GibbonsPerryPope2005} G.~W.~Gibbons, M.~J.~Perry and C.~N.~Pope, The first law of thermodynamics for Kerr--anti-de~Sitter black holes, Class.\ Quantum Grav.\ \textbf{22}, 1503 (2005).
+\bibitem{Plebanski1975} J.~F.~Pleba\'nski, A class of solutions of Einstein--Maxwell equations, Ann.\ Phys.\ (N.Y.) \textbf{90}, 196 (1975).
+\bibitem{ChenLuPope2006} W.~Chen, H.~L\"u and C.~N.~Pope, General Kerr--NUT--AdS metrics in all dimensions, Class.\ Quantum Grav.\ \textbf{23}, 5323 (2006).
+\bibitem{PlebanskiDemianski1976} J.~F.~Pleba\'nski and M.~Demia\'nski, Rotating, charged, and uniformly accelerating mass in general relativity, Ann.\ Phys.\ (N.Y.) \textbf{98}, 98 (1976).
+\bibitem{PodolskyGriffiths2001} J.~Podolsk\'y and J.~B.~Griffiths, Uniformly accelerating black holes in a de~Sitter universe, Phys.\ Rev.\ D \textbf{63}, 024006 (2001).
+\bibitem{Ernst1976} F.~J.~Ernst, Removal of the nodal singularity of the C-metric, J.\ Math.\ Phys.\ \textbf{17}, 515 (1976).
+\bibitem{WalkerPenrose1970} M.~Walker and R.~Penrose, On quadratic first integrals of the geodesic equations for type $\{22\}$ spacetimes, Commun.\ Math.\ Phys.\ \textbf{18}, 265 (1970).
+\bibitem{FrolovKubiznak2007} V.~P.~Frolov and D.~Kubiz\v{n}\'ak, ``Hidden'' symmetries of higher-dimensional rotating black holes, Phys.\ Rev.\ Lett.\ \textbf{98}, 011101 (2007).
+\bibitem{HouriOotaYasui2007} T.~Houri, T.~Oota and Y.~Yasui, Closed conformal Killing--Yano tensor and Kerr--NUT--de~Sitter spacetime uniqueness, Phys.\ Lett.\ B \textbf{656}, 214 (2007).
+\bibitem{KrtousFrolovKubiznak2008} P.~Krtou\v{s}, V.~P.~Frolov and D.~Kubiz\v{n}\'ak, Hidden symmetries of higher-dimensional black holes and uniqueness of the Kerr--NUT--(A)dS spacetime, Phys.\ Rev.\ D \textbf{78}, 064022 (2008).
+\bibitem{FrolovKrtousKubiznak2017} V.~P.~Frolov, P.~Krtou\v{s} and D.~Kubiz\v{n}\'ak, Black holes, hidden symmetries, and complete integrability, Living Rev.\ Relativ.\ \textbf{20}, 6 (2017).
+\bibitem{GibbonsLuPagePope2005} G.~W.~Gibbons, H.~L\"u, D.~N.~Page and C.~N.~Pope, The general Kerr--de~Sitter metrics in all dimensions, J.\ Geom.\ Phys.\ \textbf{53}, 49 (2005).
+\bibitem{ChongGibbonsLuPope2005} Z.-W.~Chong, G.~W.~Gibbons, H.~L\"u and C.~N.~Pope, Separability and Killing tensors in Kerr--Taub--NUT--de~Sitter metrics in higher dimensions, Phys.\ Lett.\ B \textbf{609}, 124 (2005).
+\bibitem{ChenLu2008} W.~Chen and H.~L\"u, Kerr--Schild structure and harmonic 2-forms on (A)dS--Kerr--NUT metrics, Phys.\ Lett.\ B \textbf{658}, 158 (2008).
+\bibitem{GoldbergSachs1962} J.~N.~Goldberg and R.~K.~Sachs, A theorem on Petrov types, Acta Phys.\ Polon.\ \textbf{22}, 13 (1962); reprinted in Gen.\ Relativ.\ Gravit.\ \textbf{41}, 433 (2009).
+\bibitem{Thompson1986} G.~Thompson, Killing tensors in spaces of constant curvature, J.\ Math.\ Phys.\ \textbf{27}, 2693 (1986).
+\end{thebibliography}
+
+\end{document}
