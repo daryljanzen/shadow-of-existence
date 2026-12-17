@@ -289,19 +289,38 @@ if DNEFF:
 #   the pre-repair instrument EXACTLY, which is the clause the adoption reasons from and the clause
 #   `corpus/check_radiation_content.py` asserts: the old rows stay reproducible from the command that
 #   made them, and only the DEFAULT moves.*
+# ⛭⛭ ** `omega_gamma / h^2` IS FORMED IN ONE PLACE AND REACHED BY BOTH SWITCHES THAT NEED IT --
+#    r7998+60, at 69's ruling 1 of r7997. **
+# *`r7994` formed it INSIDE the `ORPHYS` branch, which was right while `ORPHYS` was the only caller.
+#  `r7998` repairs `R`'s coefficient from the SAME density, and `R` is not the radiation total: the
+#  two repairs are independent, so the density cannot be reachable only through one of them.*
+#   ⇒ ** The arithmetic is moved, not changed: the same five expressions in the same order, so
+#   `ORPHYS`'s own value is bit for bit what it was. **  *The import and the `sys.path` insert stay
+#   INSIDE the body, so with both switches off nothing is imported and nothing is inserted -- the
+#   clause `r7994` reasoned from is preserved, now for two switches instead of one.*
+# ⌗ *Cached because two callers would otherwise insert the path twice; the cache is a list and not a
+#   module-level float so that the first call can fill it without a `global`.*
+_OG_H2_PHYS_CACHE = [None]
+
+
+def og_h2_phys():
+    """`omega_gamma / h^2` at the measured `T_CMB`: `a_rad T0^4 / c^2` over `3 H_100^2 / (8 pi G)`,
+    from the ionisation module's own `T0`, `k_B`, `hbar` and `Mpc_m` plus Newton's constant."""
+    if _OG_H2_PHYS_CACHE[0] is None:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
+            os.path.abspath(__file__)))), 'storyboard_receipts'))
+        from RD_diffusion_direct import T0 as _T_CMB_K, k_B as _kB, hbar as _hbar, Mpc_m as _MPC_M
+        _G_N = 6.67430e-11                    # m^3 kg^-1 s^-2, CODATA 2018 -- the one new literal
+        _C_SI = C * 1.0e3
+        _a_rad = np.pi ** 2 * _kB ** 4 / (15.0 * _hbar ** 3 * _C_SI ** 3)
+        _rho_c100 = 3.0 * (1.0e5 / _MPC_M) ** 2 / (8.0 * np.pi * _G_N)
+        _OG_H2_PHYS_CACHE[0] = _a_rad * _T_CMB_K ** 4 / _C_SI ** 2 / _rho_c100
+    return _OG_H2_PHYS_CACHE[0]
+
+
 ORPHYS = os.environ.get('ORPHYS', '1') == '1'
 if ORPHYS:
-    #: ⌗ *the same `sys.path` insert the opacity block below makes, repeated INSIDE this branch
-    #:   so that at the default nothing is imported and nothing is inserted -- the module's import
-    #:   order on the off path is the one that was there.*
-    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
-        os.path.abspath(__file__)))), 'storyboard_receipts'))
-    from RD_diffusion_direct import T0 as _T_CMB_K, k_B as _kB, hbar as _hbar, Mpc_m as _MPC_M
-    _G_N = 6.67430e-11                        # m^3 kg^-1 s^-2, CODATA 2018 -- the one new literal
-    _C_SI = C * 1.0e3
-    _a_rad = np.pi ** 2 * _kB ** 4 / (15.0 * _hbar ** 3 * _C_SI ** 3)
-    _rho_c100 = 3.0 * (1.0e5 / _MPC_M) ** 2 / (8.0 * np.pi * _G_N)
-    OG_H2_PHYS = _a_rad * _T_CMB_K ** 4 / _C_SI ** 2 / _rho_c100
+    OG_H2_PHYS = og_h2_phys()
     #: the photon density the rounded literal codes, at the file's own pre-`DNEFF` split
     _og_h2_coded = (1.0 - 0.4052) * 4.15e-5
     ORPHYS_RATIO = OG_H2_PHYS / _og_h2_coded
@@ -432,7 +451,27 @@ else:
 #     instrument's own criterion produces.*
 Z_REC = float(os.environ.get('ZREC', Z_REC))
 A_REC = 1.0 / (1.0 + Z_REC)
-RB_REC = 31500 * OMBH2 / (2.7255 / 2.7) ** 4 / (1 + Z_REC)
+# ⛭⛭⛭ ** RBPHYS: `R`'s COEFFICIENT FORMED FROM THE MODULE'S OWN PHOTON DENSITY INSTEAD OF A
+#    ROUNDED LITERAL -- r7998+60, AT 69's ORDER r7998 ① AND ITS RULING 1 OF r7997. **
+# *`R = 3 rho_b / (4 rho_gamma)` is `3 omega_b / (4 omega_gamma) * a` exactly.  The file coded the
+#  coefficient as `31500 / (T/2.7)^4`, a textbook rounding of that same quantity.*
+#   ⇒ ** `r7996` ③ MEASURED THE GAP: the literal gives `30337.57513792605` where
+#   `3/(4 omega_gamma) = 30327.839906569996` at the module's own `omega_gamma`, so `R` ran HIGH by
+#   `+3.209976e-04` relative and `c_s` LOW by `6.125754e-05` at the epoch. **  *The counterfactual
+#   `r7996` took in a `finally`, repairing nothing, put `rs_from(1e9)` at `145.12216372521738`
+#   against the reference's converged `145.12008981415832` -- `+1.4291e-05`, from `-1.6487e-05`.
+#   ⇒ the rounded coefficient was the whole remaining `r_s` remainder, and correcting it slightly
+#   overshoots.  That overshoot is the physics and is reported as it is.*
+# ⌗ *ADOPTED HERE, in the same shape `ORPHYS` and `YHE` took: the default is ON, `RBPHYS=0` reaches
+#   the pre-repair instrument EXACTLY, and `RBFAC` still composes because the repair replaces the
+#   COEFFICIENT and the scan knob multiplies the result, as it did.*
+# ⌗ *It is NOT a free parameter and nothing fits it: `omega_gamma` is computed from the measured
+#   temperature, and `omega_b` is the parameter the instrument already carried.*
+RBPHYS = os.environ.get('RBPHYS', '1') == '1'
+if RBPHYS:
+    RB_REC = 3.0 * OMBH2 / (4.0 * og_h2_phys()) / (1 + Z_REC)
+else:
+    RB_REC = 31500 * OMBH2 / (2.7255 / 2.7) ** 4 / (1 + Z_REC)
 # ** RBFAC scales the baryon loading R consistently (sound speed AND baryon Euler inertia, via
 # Rb_of and rs_from).  Default 1.0 = byte-identical.  RBFAC=0 removes loading (c_s=1/sqrt3, no
 # compression/rarefaction asymmetry) -- the diagnostic for whether the second-gap contraction
