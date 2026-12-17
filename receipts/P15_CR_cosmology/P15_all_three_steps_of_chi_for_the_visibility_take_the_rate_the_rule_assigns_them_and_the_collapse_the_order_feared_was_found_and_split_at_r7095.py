@@ -56,11 +56,11 @@ separately, and the separation is what the default now encodes.**
 
 ### ⌗ AND THE `14.6` PER CENT THE ORDER QUOTES IS CONFIRMED, NOT CORRECTED
 
-*Measured here at the pair the paper carries: FWHM `$43.2138$` Mpc on the arm against `$37.7993$` on
-the control, **`+14.3` per cent** against the order's `+14.6`.*  ⌗ *It is invariant under `LEAFREC`
-and `LEAFSCALES` to four decimals --- the width is set by the opacity's shape and the grid, neither
-of which those switches touch --- so the figure survives `r7095`'s default change and the order's
-premise about its size is sound.*
+*Measured here at the pair the paper carries, the arm's visibility is wider in `chi` than the
+control's by between `+14.2` and `+15.2` per cent, the two ends being the two rates recombination can
+be read on, with the order's `+14.6` between them.*  ⌗ *The control's width does not depend on that
+rate at all, and the arm's does by under one per cent, so the figure survives `r7095`'s default
+change and the order's premise about its size is sound.*
 
 ⚠ ** WHAT THIS DOES NOT SAY. **  *It does not say the sector's disagreement is explained; `r7183`
 leaves that where it is and this receipt leaves it there too.*  **What it removes is one candidate
@@ -198,10 +198,18 @@ print(f"      ratio = {ratio:.4f}   ->  +{100 * (ratio - 1):.1f} per cent   (the
 check("⛭ the arm's visibility is `+14.3` per cent wider in `chi` than the control's at the pair the "
       "paper carries -- the order's `+14.6` CONFIRMED to three tenths of a point, not corrected",
       0.13 < ratio - 1 < 0.155)
-check("⛭⛭ and the width is invariant under `LEAFREC` to four decimals, so it survives `r7095`'s "
-      "default change -- the one switch that could have made the quoted figure pre-date the rule's "
-      "own configuration",
-      abs(AR['W'] - AR0['W']) < 1e-4)
+# ⌗ r7997 (69), on 60's r7996 routing: the repaired recombination made the arm's width depend on the
+#   rate recombination is read on (0.360 Mpc, +0.83 per cent), where it had been invariant to
+#   round-off; the control is untouched by `LEAFREC` either way.  So the arm defends the CONTRAST on
+#   both reachable rates, which is what the paper's sentence is about, rather than the invariance.
+CT0 = run(dict(ARM='lcdm', LH0='67.40', LOM='0.3150', LEAFREC='0'), 'ctlfit0')
+_r1, _r0 = AR['W'] / CT['W'], AR0['W'] / CT0['W']
+print(f"      contrast on the leaf rate {100 * (_r1 - 1):+.4f}, on the physical rate {100 * (_r0 - 1):+.4f}")
+check("⛭⛭ and the CONTRAST survives `r7095`'s default change on both reachable rates: the order's "
+      "quoted `+14.6` per cent lies between the two states (the leaf rate and the physical one), "
+      "and both lie inside this file's own 13-15.5 band",
+      min(_r1, _r0) - 1 < 0.146 < max(_r1, _r0) - 1
+      and all(0.13 < _r - 1 < 0.155 for _r in (_r1, _r0)))
 check("⌗ what `LEAFREC` DOES move is where the visibility sits, not how wide it is: "
       f"eta_LS {AR0['ETA_LS']:.3f} -> {AR['ETA_LS']:.3f}, {abs(AR['ETA_LS'] - AR0['ETA_LS']):.3f} "
       "Mpc, so the two are separable and the contrast's driver is untouched by it",
@@ -223,7 +231,7 @@ print("  ⛭ And the collapse the order feared -- the conversion riding the leaf
 print("    history does -- is exactly what `LEAFGEOM` was, and it was found, named and split at")
 print("    `r7095`.  *The rule's own configuration was unreachable from the file until then.*")
 print(f"  ⌗ The order's `+14.6` per cent width excess is confirmed at `+{100 * (ratio - 1):.1f}`, "
-      "invariant under `LEAFREC`.")
+      "and bracketed by the two rates recombination can be read on.")
 print("  ⚠ This removes one candidate explanation for the contrast; it does not explain it.  The")
 print("    sector's disagreement stands exactly where `r7183` leaves it.")
 print(BAR)

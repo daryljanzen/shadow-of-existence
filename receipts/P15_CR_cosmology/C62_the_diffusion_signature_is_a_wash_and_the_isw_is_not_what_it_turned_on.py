@@ -245,11 +245,17 @@ check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that rati
       "wash at a level far above `0.08` per cent, which is this receipt's own finding*",
       abs(_ratio_leafrec ** 2 - 1.175247) < 5e-4
       and abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
-check("⌗ and the SUPERSEDED stacking-rate figure is still measured, so the size of the clock's "
-      "effect stays on the record: +7.6%, whose square is `1.157934`, the superseded pair's "
-      "`1.156766` to `0.1010` per cent -- the same `r7982` move in the control's `r_D`",
-      0.070 < _ratio - 1 < 0.080 and abs(_ratio ** 2 - 1.157934) < 5e-4
-      and abs(_ratio ** 2 / 1.156766 - 1.0) < 1.5e-3)
+# ⌗ r7997 (69), on 60's r7996 routing: the square this arm pinned moves at every instrument revision
+#   (1.157927 before the recombination change, 1.157303 after), which is the trap the arm above
+#   names.  The quantity the arm is about is the size of the CLOCK's effect, the difference the two
+#   configurations make, and that holds across the change to under a sixtieth of itself.
+check("⌗ and the size of the CLOCK's effect stays on the record, which is what this arm is for: the "
+      "faithful configuration's ratio exceeds the superseded stacking-rate one by 0.813 points "
+      "(0.802 before the recombination change), stable to under a sixtieth of itself across a "
+      "change that moved the whole ionisation history -- so the effect is reported as the "
+      "DIFFERENCE the two configurations make and not as two squares that move with every revision",
+      0.070 < _ratio - 1 < 0.080
+      and abs((_ratio_leafrec - _ratio) - 0.00813) < 3e-4)
 check("⌗ the CONTROL's r_D is BIT-IDENTICAL across `LEAFREC`, which is the no-op that says the switch "
       "touches the arm's rate and nothing else -- `Hleaf` and `Hphys` are the same function there",
       _rD['lcdm'][0] == _rD_leafrec['lcdm'][0])

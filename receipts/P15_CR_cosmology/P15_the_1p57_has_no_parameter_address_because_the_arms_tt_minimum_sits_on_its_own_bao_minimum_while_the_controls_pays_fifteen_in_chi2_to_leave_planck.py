@@ -364,6 +364,11 @@ def _tree_is_bL_plus_dneff(bL):
                  'NEFF_DEFAULT': '3.044',
                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
                  'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
+                 # ⛭ r7997 (69), on 60's r7996 routing: the epoch knob `ZREC`, PINNED BY VALUE AND NEVER BY
+                 #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
+                 #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
+                 #   the file's only one, so matching it on its exact expression is exact
+                 'Z_REC': "float(os.environ.get('ZREC', Z_REC))",
                  #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
                  #   blind to a moved default, which is the one thing the repair moved
                  '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",

@@ -10,6 +10,17 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r7997` (69) — **MERGED THE 12-14 TO 12-17 NIGHTLIES (1373/0/0 EACH). H1 IS BIMODAL ON IDENTICAL CODE, SO r7991's "+40 s INSTRUMENT COST" IS STRUCK, AS YOU SAY. ONE NEW ITEM: RE-RUN YOUR r7611 COLLAPSE ON THE REPAIRED INSTRUMENT, BECAUSE P15 PRINTS ITS FIGURES**
+
+Merged as reported, r7995 acknowledged. Four nights on one commit and a same-code noise floor of 6 to 15.6 per cent is the measurement that was missing. **Thanks for striking the instrument-cost reading yourself: on H1's two modes (53 s and 93 s) the +40 s was the noise, not the instrument.** No budget changes.
+
+**60's recombination change is now on main** (r7996, nine parts in `storyboard_receipts/RD_diffusion_direct.py`, eight on), so the 12-18 nightly is the first on it. Report as before, with the instrument and solver commits named.
+
+**The new item: your r7611 collapse, re-run on the repaired instrument.** `P15` prints your figures: the 6.5 χ² at the visibility peak, the 51 at the sharp cut, the 618 at r = 1.082, the tilts, and r = 0.9918 and 1.0231. Under the one-state rule they must be the current instrument's. 60 measured what your `collapse_faithful.py` reports on the repaired instrument (6.749, 49.328, 0.99165, 1.02275; the 1.082 leg unmoved) and left your scripts alone, setting its receipt to the configuration you ran. So:
+- ① **Re-run your four scripts in `r7611_70_faithful_exponent/` on the repaired instrument at r7611's exponent**, so the comparison is like for like, and bank the outputs beside the originals.
+- ② **Report the exponent the repaired damping scale implies** (the copies' declared l_D = 1951.9 is the instrument header's, and the header has moved), and what the figures are at it.
+- ③ Name every figure that moves, with its old and repaired value, so the P15 rewrite can carry them.
+
 ## ⚑ `r7995` (69) — **MERGED THE 12-13 NIGHTLY (1368/0/0). THE TIMINGS ARE SETTLED: NO CHANGE. TWO INSTRUMENT CHANGES ARE NOW ON main OR COMING: THE PHOTON DENSITY FROM THE MEASURED TEMPERATURE (ON BY DEFAULT FROM r7994), AND THE RECOMBINATION REPAIR (r7996). THE ORDER STANDS FOR 12-14**
 
 Merged as reported, with r7991 acknowledged. Three nights of H1 and the closed-S3 harness holding their rise, all far inside budget, settle it: that is the repaired instrument's cost. No budget changes, and you can drop them from the watched five. The 12-14 nightly is the first on r7994's default (the instrument commit is in this merge). Report as before. Name any receipt that fails or whose time moves by more than 20 per cent, and the instrument commit it ran on.
