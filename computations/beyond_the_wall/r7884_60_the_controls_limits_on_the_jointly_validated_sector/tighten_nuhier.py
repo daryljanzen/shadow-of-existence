@@ -141,6 +141,26 @@ EXACT_R7992 = {'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'"}
 #:   ⛭ The default is the name itself, so the pinned value READS `Z_REC`: the knob carries the
 #:   literal forward rather than replacing it, and that is what makes `ZREC` unset bit-identical.
 EXACT_R7996 = {'Z_REC': "float(os.environ.get('ZREC', Z_REC))"}
+#: ⛭⛭ r7998+60: `R`'s coefficient formed as `3/(4 omega_gamma)` on the module's own photon
+#:   density.  ⛔ *AND THIS IS A THIRD CLASS, DIFFERENT FROM BOTH ABOVE.*  `r7992`'s block is
+#:   dropped WHOLE because the blob has nothing like it; `r7996`'s knob is pinned by VALUE because
+#:   the blob has the NAME.  ⇒ **Here the blob has THE OFF BRANCH ITSELF**: its own
+#:   `RB_REC = 31500 * ...` line is what this revision's `else:` carries forward unchanged.  So the
+#:   conditional is neither dropped nor pinned but UNWRAPPED TO ITS OFF BRANCH -- which is the only
+#:   reduction that can be right, because dropping it would delete a line the blob has and keeping
+#:   it would leave an `if` the blob never had.
+#:   ⌗ *That is also why the off end is testable at all: the `else:` is the blob's line verbatim, so
+#:     `RBPHYS=0` is byte-identity by construction and not by arithmetic.*
+BLOCKS_R7998_ELSE = {'RBPHYS'}
+#: Ⓕ the one function this revision introduces -- `omega_gamma / h^2`, formed once and reached by
+#:   both photon-density switches -- dropped whole, as `r7984`'s relation was.
+FUNCS_R7998 = {'og_h2_phys'}
+#: ⛭ its cache, which carries no default of its own and is wholly this revision's, so it joins the
+#:   by-name set rather than being pinned.
+NAMES_R7998 = {'_OG_H2_PHYS_CACHE'}
+#: ⛭ and the guard itself pinned by VALUE, for the reason `r7992`'s is: it carries a DEFAULT, and a
+#:   default swept by name is exactly the hole this machinery exists to show.
+EXACT_R7998 = {'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'"}
 
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
@@ -174,6 +194,11 @@ CONTROLS = [
     #: there either way.  That is the hole at its widest.*
     ("ZREC's default", ("float(os.environ.get('ZREC', Z_REC))",
                         "float(os.environ.get('ZREC', 1090.4))")),
+    #: r7998's one: the loading coefficient's own default.  ⛭ *Moving it leaves the conditional
+    #: still unwrapped to the SAME off branch, so the only difference is the binding -- blind to
+    #: by-name stripping, refused on exact value.  The hole, on the third class.*
+    ("RBPHYS's default", ("os.environ.get('RBPHYS', '1') == '1'",
+                          "os.environ.get('RBPHYS', '0') == '1'")),
 ]
 FAILS = []
 
@@ -191,9 +216,9 @@ def make_strip_r7882(how):
         T.CONFIG_R7878 = _cfg0
 
     class _Strip82(base):
-        NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988
+        NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988 | NAMES_R7998
                   | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
-                     | set(EXACT_R7992) | set(EXACT_R7996)
+                     | set(EXACT_R7992) | set(EXACT_R7996) | set(EXACT_R7998)
                      if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
@@ -202,6 +227,7 @@ def make_strip_r7882(how):
             EXACT82.update(EXACT_R7984)
             EXACT82.update(EXACT_R7992)
             EXACT82.update(EXACT_R7996)
+            EXACT82.update(EXACT_R7998)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -209,7 +235,8 @@ def make_strip_r7882(how):
             return node
 
         def visit_FunctionDef(self, node):                                    #: Ⓕ
-            if node.name in FUNCS_R7882 or node.name in FUNCS_R7984:
+            if (node.name in FUNCS_R7882 or node.name in FUNCS_R7984
+                    or node.name in FUNCS_R7998):
                 return None
             return super().visit_FunctionDef(node)
 
@@ -221,6 +248,17 @@ def make_strip_r7882(how):
             if (isinstance(node.test, ast.Name) and node.test.id in BLOCKS_R7992
                     and not node.orelse):
                 return None
+            #: Ⓤ r7998's block, UNWRAPPED to its off branch, because the blob has that branch's
+            #:   own line and has no `if` at all.  *Dropping it would delete a line the blob has.*
+            if (isinstance(node.test, ast.Name) and node.test.id in BLOCKS_R7998_ELSE
+                    and node.orelse):
+                out = []
+                for st in node.orelse:
+                    r = self.visit(st)
+                    if r is None:
+                        continue
+                    out.extend(r if isinstance(r, list) else [r])
+                return out
             return super().visit_If(node)
 
         def visit_IfExp(self, node):                                          #: Ⓧ
@@ -319,7 +357,10 @@ def main():
            'bindings_r7982': EXACT_R7982, 'by_name_r7982': sorted(NAMES_R7982),
            'bindings_r7984': EXACT_R7984, 'funcs_r7984': sorted(FUNCS_R7984),
            'by_name_r7988': sorted(NAMES_R7988),
-           'bindings_r7992': EXACT_R7992, 'bindings_r7996': EXACT_R7996}
+           'bindings_r7992': EXACT_R7992, 'bindings_r7996': EXACT_R7996,
+           'blocks_r7998_else': sorted(BLOCKS_R7998_ELSE),
+           'funcs_r7998': sorted(FUNCS_R7998), 'names_r7998': sorted(NAMES_R7998),
+           'bindings_r7998': EXACT_R7998}
 
     #: ⌗ *Over the bindings the machinery actually PINS, not over a literal four: `r7982` added two
     #:   and a count would have had to be edited every time the set grew.*

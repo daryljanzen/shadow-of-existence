@@ -107,6 +107,28 @@ _or_lit = [n for n in ast.walk(TREE) if isinstance(n, ast.Assign)
            and '4.15e-05' in ast.unparse(n.value)]
 _arad = [n.lineno for n in ast.walk(TREE) if isinstance(n, ast.Assign)
          and '_a_rad' in ast.unparse(n.value)]
+#: ⛭ *RESTATED at `r7998+60`.  `r7994` wrote this block when `ORPHYS` was the only caller of the
+#:   physical photon density, so "inside the `if ORPHYS:` block" and "not formed unless a switch asks
+#:   for it" were the same sentence.  `r7998` repairs `R`'s coefficient from the SAME density, and the
+#:   two repairs are independent, so the expression now sits in `og_h2_phys()` -- a function body,
+#:   which runs only when called.  ⇒ **The clause the argument reasons FROM is unchanged -- nothing
+#:   forms a photon density unless a switch asks for it -- and it is asserted on the live text:** the
+#:   expression is inside that function, the function's callers are exactly the switch branches, and
+#:   the names the computation needs are bound in the FUNCTION's scope and are not module-level at
+#:   all.  *The teeth are not loosened: `>= 5 names inside the body` becomes the exact four, named.*
+_fn = [n for n in TREE.body if isinstance(n, ast.FunctionDef) and n.name == 'og_h2_phys']
+_fn_lo = _fn[0].lineno if _fn else 0
+_fn_hi = (_fn[0].end_lineno or _fn_lo) if _fn else 0
+#: every call to it, and the switch each call sits under -- read off the tree, not grepped
+_calls = []
+for _n in TREE.body:
+    if isinstance(_n, ast.If) and isinstance(_n.test, ast.Name):
+        for _c in ast.walk(_n):
+            if (isinstance(_c, ast.Call) and isinstance(_c.func, ast.Name)
+                    and _c.func.id == 'og_h2_phys'):
+                _calls.append(_n.test.id)
+_all_calls = [n for n in ast.walk(TREE) if isinstance(n, ast.Call)
+              and isinstance(n.func, ast.Name) and n.func.id == 'og_h2_phys']
 _lo = _blk[0].lineno if _blk else 0
 _hi = (_blk[0].end_lineno or _lo) if _blk else 0
 _inside = sorted({t.id for n in ast.walk(_blk[0]) if isinstance(n, ast.Assign)
@@ -114,13 +136,18 @@ _inside = sorted({t.id for n in ast.walk(_blk[0]) if isinstance(n, ast.Assign)
 check('Ⓜ① `OR` is formed from the rounded literal `4.15e-5` on BOTH arms, which is the defect`s '
       'whole site',
       len(_or_lit) == 2, '%d such assignments' % len(_or_lit))
-check('Ⓜ② the only expression forming a photon density from a temperature sits INSIDE the '
-      '`if ORPHYS:` block, so the pre-repair file formed none at all',
-      len(_blk) == 1 and bool(_arad) and all(_lo <= ln <= _hi for ln in _arad),
-      'a_rad at line(s) %s; the block spans %d-%d' % (_arad, _lo, _hi))
-check('Ⓜ③ the switch binds exactly ONE module-level name outside its guarded body -- itself -- so '
-      'byte-identity off is a property of the text and not a hope',
-      len(_bind) == 1 and 'ORPHYS' not in _inside and len(_inside) >= 5,
+check('Ⓜ② the only expression forming a photon density from a temperature sits inside '
+      '`og_h2_phys()`, whose body runs only when it is CALLED, and every call to it sits under a '
+      'switch -- so nothing forms one unless a switch asks for it',
+      (len(_fn) == 1 and bool(_arad) and all(_fn_lo <= ln <= _fn_hi for ln in _arad)
+       and len(_all_calls) == len(_calls) and sorted(set(_calls)) == ['ORPHYS', 'RBPHYS']),
+      'a_rad at line(s) %s; the function spans %d-%d; %d call(s), all under %s'
+      % (_arad, _fn_lo, _fn_hi, len(_all_calls), sorted(set(_calls))))
+check('Ⓜ③ the switch binds exactly ONE module-level name outside its guarded body -- itself -- and '
+      'the body binds exactly the four the ratio needs, so byte-identity off is a property of the '
+      'text and not a hope',
+      (len(_bind) == 1 and 'ORPHYS' not in _inside
+       and _inside == ['OG_H2_PHYS', 'OR', 'ORPHYS_RATIO', '_og_h2_coded']),
       '%d names bound inside the body: %s' % (len(_inside), ', '.join(_inside)))
 #: ⌗ *the two expressions that make the repair a ratio are read off the PARSE TREE and not matched
 #:   as text, because a source sentence quoted in a receipt mints a quote-pin key and the adjudicated

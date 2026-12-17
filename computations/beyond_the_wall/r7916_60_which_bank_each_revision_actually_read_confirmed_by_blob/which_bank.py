@@ -144,6 +144,23 @@ REVERSIONS = (
                'tests': (),
                'funcs': (),
                'branches': ()}),
+    #: ⛭⛭⛭ `r7998` formed `R`'s coefficient as `3/(4 omega_gamma)` on the module's own photon
+    #:   density instead of the rounded `31500/(T/2.7)^4`.  ⛔ *AND IT NEEDS A SEVENTH KIND, for a
+    #:   reason that is the MIRROR of `r7992`'s.*  `r7992`'s conditional has no `else`, and the
+    #:   banked leg has nothing where it stands, so dropping it whole is right.  **This one HAS an
+    #:   `else`, and what the `else` carries is the banked leg's own `RB_REC = 31500 * ...` line,
+    #:   verbatim.**  ⇒ Dropping it whole would DELETE a statement the leg has; stripping its
+    #:   bindings by target would delete that statement too and leave the `if`.  So the table gains
+    #:   `unwraps`, which names a module-level `if` by its test's bare name and replaces the
+    #:   statement with its OFF BRANCH -- the one reversion that can be exact here.
+    #:   ⌗ *`RBPHYS` itself and the cache the function memoises into are ordinary new names, and
+    #:     `og_h2_phys` is an ordinary new function; only the conditional needs the new kind.*
+    ('r7998', {'names': ('RBPHYS', '_OG_H2_PHYS_CACHE'),
+               'defaulted': (),
+               'tests': (),
+               'funcs': ('og_h2_phys',),
+               'branches': (),
+               'unwraps': ('RBPHYS',)}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
@@ -153,6 +170,8 @@ _FUNCS = tuple(n for _, g in REVERSIONS for n in g['funcs'])
 _BRANCHES = dict(b for _, g in REVERSIONS for b in g['branches'])
 _REWRITES = {k: v for _, g in REVERSIONS for k, v in g.get('rewrites', {}).items()}
 _BLOCKS = tuple(n for _, g in REVERSIONS for n in g.get('blocks', ()))
+#: ⛭ r7998's kind: a module-level `if` whose OFF BRANCH is the banked leg's own statement
+_UNWRAPS = tuple(n for _, g in REVERSIONS for n in g.get('unwraps', ()))
 
 #: ⌗ kept bound for the records and receipts that name r7982's row by these spellings
 R7982_NAMES = REVERSIONS[0][1]['names']
@@ -206,6 +225,18 @@ def revert_r7982(src):
             if (isinstance(node.test, ast.Name) and node.test.id in _BLOCKS
                     and not node.orelse):
                 return None
+            #: ⛭ and an inserted conditional whose OFF BRANCH the leg itself carries is replaced
+            #:   by that branch -- descending into it, because the branch is the leg's statement
+            #:   and must be reverted like any other.
+            if (isinstance(node.test, ast.Name) and node.test.id in _UNWRAPS
+                    and node.orelse):
+                out = []
+                for st in node.orelse:
+                    r = self.visit(st)
+                    if r is None:
+                        continue
+                    out.extend(r if isinstance(r, list) else [r])
+                return out
             self.generic_visit(node)
             if isinstance(node.test, ast.Name) and node.test.id in _TESTS:
                 node.test = ast.parse(_TESTS[node.test.id], mode='eval').body
