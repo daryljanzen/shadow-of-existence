@@ -1,58 +1,58 @@
 #!/usr/bin/env python3
-"""L-832 — THE UNPOLARIZED CUT'S PROPAGATING CHIRAL MEMBER, BUILT.  THE INHOMOGENEOUS, TWO-MODE,
-TURNING-POLARIZATION GOWDY WAVE THAT L-163 NAMED AS ITS OWN OPEN CAUCHY PROBLEM AND DID NOT SOLVE.
+"""L-832 — THE UNPOLARIZED CUT'S PROPAGATING MEMBER, BUILT: THE INHOMOGENEOUS, TWO-MODE GOWDY WAVE,
+AND ITS HANDEDNESS AS THE AREA ITS POLARIZATION LOOP ENCLOSES.
 
-L-163 built the unpolarized Gowdy--de Sitter cut and exhibited a chiral member -- but only the
-HOMOGENEOUS ($z$-independent) reduction, and it said so in its own last line: *"the inhomogeneous
-$z$-dependent Gowdy solutions are the wave map's general Cauchy problem and are not solved here."*
-That is exactly the frontier item `PO-14`: *"extend P11's polarised Gowdy--de Sitter leaf to the
-unpolarised case -- **two propagating modes, coupled nonlinearly**."*  It is built here.
+COMPUTES: an explicit inhomogeneous solution of the two-polarization Gowdy equations (Lambda = 0, areal
+gauge R = t), and the invariant that gives it a handedness.
 
-** THE POLARIZED MEMBER (P11 `sec:gowdy`) IS ACHIRAL: its single polarization is pinned by the
-residual $T^2$, a FIXED axis, and P11's own criterion (a fixed axis lets parity identify the two
-helicities) gives it no genuine chirality.  The UNPOLARIZED member built here has a polarization
-plane that TURNS with the wave phase -- and that turning, with its definite sign, IS the chirality. **
+L-163 built the unpolarized Gowdy--de Sitter cut and its homogeneous reduction, which is polarized:
+a Bianchi I member's principal axes are fixed, so a constant change of torus basis makes it diagonal.
+Handedness needs z-dependence.  The inhomogeneous member is built here.
 
 ** FOUR RESULTS. **
 
-  ① ** THE $(P,Q)$ WAVE MAP IS UNCONSTRAINED; $\\gamma$ IS FIXED BY QUADRATURE, CONSISTENTLY. **  In
+  ① ** THE $(P,Q)$ WAVE MAP IS UNCONSTRAINED; $\gamma$ IS FIXED BY QUADRATURE, CONSISTENTLY. **  In
      areal gauge $R=t$ the vacuum torus-block equations ARE the harmonic-map system for $(P,Q)$ into
-     $\\mathbb H^2$ (rederived here, residuals identically zero).  The two remaining Einstein
-     equations give $\\gamma_z,\\gamma_t$ as first-order quadratures, and their integrability
-     $\\partial_t\\gamma_z=\\partial_z\\gamma_t$ holds IDENTICALLY on shell.  ** So EVERY $(P,Q)$ Cauchy
-     datum integrates to a genuine vacuum member -- there is no hidden constraint on the wave. **
+     $\mathbb H^2$ (rederived here, residuals identically zero).  The two remaining Einstein
+     equations give $\gamma_z,\gamma_t$ as first-order quadratures, and their integrability
+     $\partial_t\gamma_z=\partial_z\gamma_t$ holds IDENTICALLY on shell, so every $(P,Q)$ Cauchy
+     datum integrates to a vacuum member.
 
-  ② ** AN EXPLICIT INHOMOGENEOUS PROPAGATING MEMBER, TO MACHINE PRECISION. **  A single-helicity
-     circularly-polarized travelling wave is evolved (spectral in $z$, RK4 in $t$).  It is genuinely
-     $z$-dependent ($Q_z\\neq0$: two propagating modes, not the homogeneous reduction); the RK4
-     self-convergence ratio is $\\approx16$ (4th order) and the field-equation residual sits at the
-     roundoff floor.  ** A real solution, and a propagating one. **
+  ② ** AN EXPLICIT INHOMOGENEOUS PROPAGATING MEMBER, TO MACHINE PRECISION. **  A circularly-polarized
+     travelling wave is evolved (spectral in $z$, RK4 in $t$).  It is genuinely $z$-dependent; the
+     RK4 self-convergence ratio is $\approx16$ and the field-equation residual sits at roundoff.
 
-  ③ ** THE POLARIZATION PLANE TURNS, WITH A DEFINITE $\\mathbb Z_2$ SIGN. **  With the orthonormal
-     $\\mathbb H^2$-frame strains $a_+=P_u,\\ a_\\times=e^{P}Q_u$ -- P11's $(h_+,h_\\times)$ in the wall
-     limit -- the chirality is the winding
-        $\\chi=\\oint\\dfrac{a_+\\,da_\\times-a_\\times\\,da_+}{a_+^2+a_\\times^2}
-             =\\oint d\\,\\arg(h_++i\\,h_\\times)$,
-     P11's criterion exactly.  ** $\\chi\\neq0$ with a definite sign on the turning member; $\\chi=0$
-     IDENTICALLY on the polarized cut $Q\\equiv0$ (a fixed axis, achiral); and the parity flips it. **
+  ③ ** THE HANDEDNESS IS THE SIGNED AREA OF THE POLARIZATION LOOP. **  The spatial circle maps to a
+     closed loop in $\mathbb H^2$, and
+        $H=\oint e^{P}\,dQ$,
+     the signed area it encloses, is invariant under every constant unimodular change of torus basis,
+     zero whenever the image lies on a geodesic (every polarized member, in any basis), of one sign
+     for one helicity whichever way the wave travels, and it changes only through the pulled-back area
+     form, $dH/dt=\oint e^{P}(P_tQ_z-P_zQ_t)\,dz$.  On the circular member $H=\pi a^2>0$ throughout.
+     The winding of the frame strains $(P_t,e^{P}Q_t)$ at a point is not invariant: it is nonzero on a
+     polarized member seen in a tilted basis.
 
-  ④ ** THE PARITY $Q\\mapsto-Q$ FLIPS THE HANDEDNESS. **  $\\chi\\mapsto-\\chi$: the same reflection
-     $x\\mapsto-x$ that L-163 showed is the target's disconnected component, here read off a PROPAGATING
-     wave as the sign flip of its winding.  Helicity $\\pm2$.
+  ④ ** THE PARITY $Q\mapsto-Q$ REVERSES IT. **  $H\mapsto-H$ exactly, at every time: the reflection
+     $x\mapsto-x$, the target's disconnected component, read off a propagating wave.
 
-  PART 1  ** THE CONSTRAINT SECTOR: the wave map, and $\\gamma$ by consistent quadrature. **
+  PART 1  ** THE CONSTRAINT SECTOR: the wave map, and $\gamma$ by consistent quadrature. **
   PART 2  ** THE EXPLICIT PROPAGATING MEMBER: convergence and residual. **
-  PART 3  ** THE TURNING POLARIZATION: the winding, and the achiral $Q\\equiv0$ control. **
+  PART 3  ** THE HANDEDNESS: the enclosed area, its invariance, and the controls. **
   PART 4  ** THE PARITY, on the propagating wave. **
 
+CHECKS THAT COULD HAVE FAILED.  The wave-map residuals and the quadrature's integrability are exact
+symbolic zeros; the convergence ratio must fall in (12, 20); H must agree with pi a^2 at t0, keep one
+sign, survive the basis change to 1e-9, reverse exactly under Q -> -Q and under h -> -h, keep its sign
+for the left-mover, and its rate must match the integrated Jacobian; the polarized member in a tilted
+basis must have varying Q' and H' = 0; and the old point winding must be nonzero there.
+
 STATUS: ✔✔ (torus block solved and matched to the (P,Q) wave map, residuals asserted zero; the
-  constraint integrability d_t gamma_z - d_z gamma_t asserted identically zero on shell; RK4
-  self-convergence asserted 4th order; PDE residual asserted at roundoff; the winding asserted
-  nonzero/definite-signed on the turning member and asserted zero on Q=0; and the parity asserted
-  to flip its sign)
+  constraint integrability asserted identically zero on shell; RK4 self-convergence asserted 4th
+  order; PDE residual asserted at roundoff; the enclosed area asserted definite-signed, basis-invariant,
+  parity-odd, direction-independent and zero on the tilted polarized control)
 RUN: python3 P11_propagating_chiral_member.py   RUNTIME: ~1 min (sympy ~6s, then numpy evolution)
 ORIGIN: built r3099 (c54); extends receipts/P11_dynamics_paper/P11_unpolarized_gowdy_cut.py (L-163,
-  r2376), which built the homogeneous reduction and flagged the inhomogeneous problem as unsolved.
+  r2376), which built the homogeneous reduction.
 """
 import numpy as np
 import sympy as sp
@@ -245,72 +245,133 @@ print("  ** A GENUINE, PROPAGATING SOLUTION OF THE VACUUM FIELD EQUATIONS. **")
 # =====================================================================
 print()
 print("=" * 78)
-print("PART 3 — THE TURNING POLARIZATION: THE WINDING, AND THE ACHIRAL Q=0 CONTROL")
+print("PART 3 — THE HANDEDNESS: THE AREA THE POLARIZATION LOOP ENCLOSES")
 print("=" * 78)
-print("  The two polarizations are the orthonormal-frame H^2 strain-rates")
-print("     a_+ = P_u ,  a_x = e^{P} Q_u        (P11's h_+, h_x in the wall limit),")
-print("  and the chirality is the winding of h_+ + i h_x = a_+ + i a_x, i.e. P11's criterion")
-print("     chi = oint (a_+ da_x - a_x da_+)/(a_+^2 + a_x^2) = oint d arg(h_+ + i h_x).")
+print("  At each time the spatial circle maps to a closed loop in the hyperbolic plane.  Its signed")
+print("  enclosed area,  H = oint e^P dQ = oint e^P Q_z dz  (d(e^P dQ) = e^P dP ^ dQ, the area form),")
+print("  is the handedness: a constant unimodular change of torus basis is an orientation-preserving")
+print("  isometry of the target and changes e^P dQ by an exact form, so H does not move; Q -> -Q")
+print("  reverses it; and a loop on a geodesic, retracing itself, encloses nothing.")
 print()
 
 
+def Harea(yy, k, N):
+    return float(np.sum(np.exp(yy[:N])*dz_(yy[N:2*N], k))*2*np.pi/N)
+
+
+def evolve_from(y0, k, dt=0.005):
+    tt = t0
+    Y = [y0.copy()]
+    Tg = [tt]
+    for _ in range(int(round((t1-t0)/dt))):
+        y0 = step(tt, y0, k, dt)
+        tt += dt
+        Y.append(y0.copy())
+        Tg.append(tt)
+    return np.array(Tg), np.array(Y)
+
+
+def rebase(yy, A, N, eps=1e-7):
+    """the same member in the torus basis A (unit determinant): read P', Q' off A^T M A"""
+    def pq(P_, Q_):
+        M = np.array([[np.exp(P_), np.exp(P_)*Q_], [np.exp(P_)*Q_, np.exp(P_)*Q_**2 + np.exp(-P_)]])
+        Mp = np.einsum('ai,abn,bj->ijn', A, M, A)
+        return np.log(Mp[0, 0]), Mp[0, 1]/Mp[0, 0]
+    P_, Q_, Pt_, Qt_ = yy[:N], yy[N:2*N], yy[2*N:3*N], yy[3*N:]
+    P2, Q2 = pq(P_, Q_)
+    P3, Q3 = pq(P_ + eps*Pt_, Q_ + eps*Qt_)
+    return np.concatenate([P2, Q2, (P3-P2)/eps, (Q3-Q2)/eps])
+
+
+A = np.array([[1.3, 0.4], [0.7, (1 + 0.4*0.7)/1.3]])
+assert abs(np.linalg.det(A) - 1) < 1e-12
+y0, zz, k = init(Nz, amp, kk, +1)
+Tg, Yp = evolve_from(y0, k)
+Hp = np.array([Harea(yy, k, Nz) for yy in Yp])
+print(f"  circular right-mover, helicity label +1:  H(t0) = {Hp[0]:+.6f}  (pi a^2 = {np.pi*amp**2:.6f}),"
+      f"  H(t1) = {Hp[-1]:+.6f}")
+assert abs(Hp[0] - np.pi*amp**2) < 1e-5
+assert np.all(Hp > 0)
+print("  ** H > 0 throughout: a definite sign. **  (It decays as the area R = t grows.)")
+Hrot = [Harea(rebase(yy, A, Nz), k, Nz) for yy in Yp[::100]]
+dev = max(abs(h1 - h2) for h1, h2 in zip(Hrot, Hp[::100]))
+assert dev < 1e-9, dev
+print(f"  in the torus basis A = [[1.3, 0.4], [0.7, 0.985]] (det 1):  max |H' - H| = {dev:.1e}")
+Hpar = [Harea(np.concatenate([yy[:Nz], -yy[Nz:2*Nz], yy[2*Nz:3*Nz], -yy[3*Nz:]]), k, Nz)
+        for yy in Yp[::100]]
+assert max(abs(h1 + h2) for h1, h2 in zip(Hpar, Hp[::100])) < 1e-15
+print("  under the parity Q -> -Q:  H -> -H exactly")
+# the same helicity travelling the other way has the same sign
+yl = np.concatenate([amp*np.cos(kk*zz), amp*np.sin(kk*zz), -amp*kk*np.sin(kk*zz), amp*kk*np.cos(kk*zz)])
+_, Yl = evolve_from(yl, k)
+Hl = np.array([Harea(yy, k, Nz) for yy in Yl])
+assert np.all(Hl > 0) and abs(Hl[-1] - Hp[-1]) < 1e-9
+print(f"  the left-mover of the same helicity:  H(t1) = {Hl[-1]:+.6f}  -- the same sign, so H")
+print("  measures helicity, not direction of travel")
+# dH/dt is the integrated pulled-back area form
+Tf, Yf = evolve_from(init(Nz, amp, kk, +1)[0], k, dt=0.0025)
+Hf = np.array([Harea(yy, k, Nz) for yy in Yf])
+Fint = np.array([np.sum(np.exp(yy[:Nz])*(yy[2*Nz:3*Nz]*dz_(yy[Nz:2*Nz], k)
+                                         - dz_(yy[:Nz], k)*yy[3*Nz:]))*2*np.pi/Nz for yy in Yf])
+err = np.max(np.abs(np.gradient(Hf, Tf) - Fint)[2:-2])
+assert err < 1e-7 and np.max(np.abs(Fint)) > 1e-4
+print(f"  dH/dt = oint e^P (P_t Q_z - P_z Q_t) dz to {err:.0e}: H changes only where the map's")
+print(f"  Jacobian is nonzero -- the area form pulled back by the wave map")
+print()
+print("  CONTROLS:")
+yc, _, _ = init(Nz, amp, kk, 0)
+_, Yc = evolve_from(yc, k)
+assert np.max(np.abs(Yc[:, Nz:2*Nz])) == 0.0
+Ytilt = np.array([rebase(yy, A, Nz) for yy in Yc])
+Htilt = max(abs(Harea(yy, k, Nz)) for yy in Ytilt)
+Qtilt = np.ptp(Ytilt[:, Nz:2*Nz])
+assert Htilt < 1e-15 and Qtilt > 1e-2
+print(f"  the polarized member (Q = 0) seen in the tilted basis: Q' varies by {Qtilt:.3f} and")
+print(f"  its twist is nonzero, but H' = {Htilt:.0e}: its loop lies on a geodesic          [fires]")
+
+
 def winding(Tg, Y, N, z0=0):
-    Pv = Y[:, :N]
-    Pt = Y[:, 2*N:3*N]
-    Qt = Y[:, 3*N:]
-    ap = Pt[:, z0]
-    ax = np.exp(Pv[:, z0])*Qt[:, z0]
+    Pv = Y[:, :N]; Pt = Y[:, 2*N:3*N]; Qt = Y[:, 3*N:]
+    ap = Pt[:, z0]; ax = np.exp(Pv[:, z0])*Qt[:, z0]
     dap, dax = np.gradient(ap, Tg), np.gradient(ax, Tg)
     return np.trapezoid((ap*dax - ax*dap)/(ap**2 + ax**2 + 1e-300), Tg)
 
 
-chi_plus = winding(*evolve(Nz, t0, t1, 0.005, amp, kk, +1)[:2], Nz)
-chi_zero = winding(*evolve(Nz, t0, t1, 0.005, amp, kk, 0)[:2], Nz)   # hel=0: Q==0, polarized
-print(f"  turning member (circular):   chi = {chi_plus:+.4f}   ** definite sign: helicity +2 **")
-print(f"  polarized control (Q == 0):  chi = {chi_zero:+.4f}   ** identically zero: a FIXED axis **")
-assert abs(chi_plus) > 1.0
-assert abs(chi_zero) < 1e-9
-# the achiral case really is Q==0 throughout, not merely chi=0
-_, Yz, _, _ = evolve(Nz, t0, t1, 0.005, amp, kk, 0)
-assert np.max(np.abs(Yz[:, Nz:2*Nz])) == 0.0
-print("  (and Q stays identically 0 on the control -- the polarized cut is an invariant sector)")
+wtilt = winding(Tg, Ytilt, Nz)
+assert abs(wtilt) > 1e-2
+print(f"  the frame-strain winding oint d arg(P_t + i e^P Q_t) at one point is {wtilt:+.3f} on")
+print(f"  that same polarized member: it depends on the basis, so it is not the handedness  [fires]")
 print()
-print("  the winding is not a 0/nonzero switch -- it varies with the ellipticity r = Q-amplitude:")
+print("  H varies with the ellipticity r (the Q-amplitude relative to the P-amplitude):")
+Hs = []
 for r in (0.0, 0.25, 0.5, 1.0):
-    y0, zz, k = init(Nz, amp, kk, 1)
-    # rescale the Q-part to ellipticity r
+    y0, _, _ = init(Nz, amp, kk, 1)
     y0[Nz:2*Nz] *= r
     y0[3*Nz:] *= r
-    tt = t0
-    Y = [y0.copy()]
-    Tg2 = [tt]
-    for _ in range(int(round((t1-t0)/0.005))):
-        y0 = step(tt, y0, k, 0.005)
-        tt += 0.005
-        Y.append(y0.copy())
-        Tg2.append(tt)
-    print(f"     r={r:.2f}:  chi = {winding(np.array(Tg2), np.array(Y), Nz):+.4f}")
+    Hs.append(Harea(y0, k, Nz))
+    print(f"     r = {r:.2f}:  H(t0) = {Hs[-1]:+.6f}   (pi a^2 r = {np.pi*amp**2*r:.6f})")
+assert abs(Hs[0]) < 1e-15 and all(abs(h - np.pi*amp**2*r) < 1e-5 for h, r in zip(Hs, (0, .25, .5, 1)))
 
 # =====================================================================
 print()
 print("=" * 78)
 print("PART 4 — THE PARITY, ON THE PROPAGATING WAVE")
 print("=" * 78)
-print("  The transverse reflection x -> -x is Q -> -Q (L-163: the target's disconnected component).")
-print("  Here it is the initial datum's helicity flip h -> -h, and it reverses the winding:")
-chi_L = winding(*evolve(Nz, t0, t1, 0.005, amp, kk, -1)[:2], Nz)
-print(f"     right-handed (h=+1):  chi = {chi_plus:+.4f}")
-print(f"     left-handed  (h=-1):  chi = {chi_L:+.4f}")
-print(f"     sum = {chi_plus + chi_L:.2e}   ** chi -> -chi: the two helicities are parity images **")
-assert abs(chi_plus + chi_L) < 1e-6
+print("  The transverse reflection x -> -x is Q -> -Q, the target's disconnected component.  On the")
+print("  datum it is the helicity flip h -> -h, and it reverses H at every time:")
+ym, _, _ = init(Nz, amp, kk, -1)
+_, Ym = evolve_from(ym, k)
+Hm = np.array([Harea(yy, k, Nz) for yy in Ym])
+assert np.max(np.abs(Hm + Hp)) < 1e-15
+print(f"     helicity +1:  H(t1) = {Hp[-1]:+.6f}")
+print(f"     helicity -1:  H(t1) = {Hm[-1]:+.6f}     max_t |H_+ + H_-| = {np.max(np.abs(Hm+Hp)):.0e}")
 print()
 for s in [
- "⇒⇒ ** SO ON A PROPAGATING WAVE THE HANDEDNESS IS THE SIGN OF THE POLARIZATION WINDING, and the",
- "   orientation parity Q -> -Q is exactly its sign flip. **  *L-163 read this off the target's",
- "   disconnected isometry component and off the twist c = R e^2P Q_t of the HOMOGENEOUS reduction;",
- "   here it is read off the turning polarization of the INHOMOGENEOUS, propagating member -- the",
- "   Cauchy problem L-163 left open. The two helicities are genuinely distinct members, and no",
- "   connected motion carries one to the other.*",
+ "⇒⇒ ** ON A PROPAGATING MEMBER THE HANDEDNESS IS THE SIGN OF THE AREA ITS POLARIZATION LOOP",
+ "   ENCLOSES, and the orientation parity Q -> -Q reverses it. **  The loop is the image of the",
+ "   spatial circle in the hyperbolic plane; H is invariant under every relabelling of the Killing",
+ "   vectors, zero on every member whose image lies on a geodesic, of one sign for one helicity",
+ "   whichever way the wave travels, and it changes only where the map's Jacobian is nonzero.",
 ]:
     print("  " + s)
 
@@ -320,27 +381,19 @@ print("=" * 78)
 print("WHAT L-832 DELIVERS")
 print("=" * 78)
 for s in [
- "✔ ** THE INHOMOGENEOUS, PROPAGATING, TWO-MODE CHIRAL MEMBER IS BUILT ** -- the Cauchy problem",
- "   L-163 named as unsolved. The (P,Q) wave map is unconstrained (gamma by consistent quadrature),",
- "   so the explicit propagating datum is a genuine vacuum Gowdy member, verified to the roundoff",
- "   floor with 4th-order convergence.",
- "✔ ** ITS POLARIZATION PLANE TURNS, WITH A DEFINITE Z_2 SIGN ** -- the winding chi = oint d arg(h_+ +",
- "   i h_x), P11's criterion, nonzero and definite-signed on the turning member, IDENTICALLY zero on",
- "   the polarized cut Q=0 (a fixed axis), and reversed by the parity Q -> -Q. Helicity +-2.",
+ "✔ ** THE INHOMOGENEOUS, PROPAGATING, TWO-MODE MEMBER IS BUILT. ** The (P,Q) wave map is",
+ "   unconstrained (gamma by consistent quadrature), so the explicit propagating datum is a genuine",
+ "   vacuum Gowdy member, verified to the roundoff floor with 4th-order convergence.",
+ "✔ ** ITS HANDEDNESS IS THE SIGNED AREA H OF ITS POLARIZATION LOOP ** -- invariant under changes",
+ "   of torus basis, reversed by Q -> -Q, zero on the polarized members in any basis, of the",
+ "   helicity's sign for either direction of travel, and changed only by the pulled-back area form.",
  "",
- "⌗⌗ ** WHAT THAT CLOSES.  P11 asserted the unpolarized turning wave as its first genuinely chiral",
- "   member and P9 called it the last reachable object before the wall; L-163 built the homogeneous",
- "   reduction. The propagating member -- the one that actually carries the turning polarization P11's",
- "   criterion is about -- was still an open Cauchy problem. It is now a solved, converged, explicit",
- "   solution, and the chirality is exhibited ON it. **",
-    "",
-    "⚠ ** WHAT THIS IS NOT: THE FIFTH CLASS. **  *The multiplet shortfall is a MATTER-sector\n     count, and nothing here computes one -- no spinor, no wall kernel, no triality, no grading.\n     What is removed is the CAUSE P14 identified: the grading could not act on one chirality\n     eigenspace and not the other because the built geometry was the achiral member. That member\n     is no longer the only one built. Whether the grading descends onto the chiral member and\n     separates the right-handed pair is the next computation, and it is P14's, not this one's.*",
- "",
- "⚠ ** WHAT IS NOT CLAIMED. **  *No new identification of this Z_2 with gamma^5 on the cut spinor --",
- "   that is P11's, used and not re-derived. The member is a Lambda = 0 member: the wave-map equations",
+ "⚠ ** WHAT IS NOT CLAIMED. **  *No identification of this Z_2 with gamma^5 on the cut spinor here:",
+ "   what the fermion sees of H is C51's. The member is a Lambda = 0 member: the wave-map equations",
  "   carry no explicit Lambda term, but their density R is not harmonic at Lambda > 0, so the (P,Q)",
  "   evolution there differs and is not integrated here. The solution is numerical (converged to",
- "   roundoff), not closed-form.*",
+ "   roundoff), not closed-form. H = 0 does not by itself make a member achiral; H != 0 makes it",
+ "   chiral.*",
 ]:
     print("  " + s)
 print()

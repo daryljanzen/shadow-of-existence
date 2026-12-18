@@ -98,7 +98,7 @@ one at a time against the papers. The answer separates into two kinds and one of
 
 | # | the build | measured state |
 |---|---|---|
-| ~~1~~ | ~~the descent onto a PROPAGATING spinor sector~~ | ⛭⛭ **BUILT r3802 by 60.** *It PROPAGATES: the characteristic cone is the light cone independently of the twist and of the transverse momenta, so nothing binds. And the payoff the item did not ask for — `P11`'s conserved twist IS a component of the spin connection the fermion is transported by, entering the Dirac operator on $\gamma^5$ alone, so the graviton's handedness and the fermion's are ONE DATUM on that background.* |
+| ~~1~~ | ~~the descent onto a PROPAGATING spinor sector~~ | ⛭⛭ **BUILT by 60.** *It PROPAGATES: the characteristic cone is the light cone independently of the twist and of the transverse momenta, so nothing binds. The twist of `P11`'s two-polarization member is a component of the spin connection, entering the Dirac operator on $\gamma^5$ alone as a connection for the transverse spin: a frame effect on the homogeneous members, and on the propagating members a flux equal to a quarter of the graviton's handedness invariant, splitting the two chiralities' zero-mode spectra.* |
 | **2** | **the interacting tower as a DEFINED theory** (`P07`) — ⛭ ***now `PO-23`, opened r3809*** | ⟐ **ONE of three parts is open, and the register's phrasing hid that.** *`P07` names three: the SPECTRUM of $\hat\Gamma$, whether it is BOUNDED BELOW, and the ULTRAVIOLET definition of the mode sums. ⛭ **Two of the three are settled** — bounded below because the full inverse-square coefficient is positive on non-degenerate metrics, and the spectrum computable branch by branch. **Only the UV definition of the mode sums is open**, and `P07` refuses the easy exit for it: "this is the same wall any interacting quantum field theory meets", and **"the shared character of the wall does not settle it"* |
 
 ### ⌗ WHAT IS *NOT* OWED HERE, AND IS ROUTINELY CONFUSED WITH IT — *sharpened r3807*
@@ -124,8 +124,9 @@ boundary the operator already had — not a freedom of the quantisation placing 
 
 ***The Dirac sector on `P11`'s unpolarised Gowdy--de Sitter member exists, and the question the item
 asks has an answer: IT PROPAGATES.***
-`\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}`, one clause in `P11`
-`sec:unpolarized`, `C50` in `CARTAN_HOLONOMY_LEDGER`.
+`\rcpt{C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection}` and
+`\rcpt{C51_the_gravitons_helicity_is_a_flux_that_splits_the_chiral_spectra_and_its_change_sinks_one_chirality}`,
+in `P11` `sec:unpolarized`; `C50` in `CARTAN_HOLONOMY_LEDGER`.
 
 - **It propagates.** *The principal part of the separated operator carries neither the twist nor the
   transverse momenta, so the characteristic matrix $\gamma^0\gamma^1$ has eigenvalues **exactly**
@@ -136,13 +137,16 @@ asks has an answer: IT PROPAGATES.***
   that flattens the reduced operator is the leaf's own volume element ($\Omega^2=1/\sqrt h$), so the
   conserved spacetime Dirac norm and the leaf's proper measure are the same integral. `P14`'s
   disagreement is at horizons this member does not have.*
-- ⛭⛭ **And the payoff nobody asked for: the twist IS a spin-connection component**,
-  $\omega_{t\,23}=-\tfrac12 c\,e^{-2\psi}$, reaching the Dirac operator on $\gamma^5$ alone. *The two
-  chiralities take **opposite** momentum shifts $\mp b$, $b=c\,e^{-2\psi}/4$, so the orientation
-  parity is a symmetry only as the joint $c\mapsto-c$ with $\gamma^5\mapsto-\gamma^5$.* ⇒ ***The
-  graviton's handedness and the fermion's are ONE DATUM on this background*** — which `P11`
-  `sec:chirality` argued from two sectors returning the same parity, and which is here a single
-  field's dispersion relation.
+- **The twist is a spin-connection component**, $\omega_{t\,23}=-\tfrac12 c\,e^{-2\psi}$, reaching the
+  Dirac operator on $\gamma^5$ alone, as a $U(1)$ connection for the transverse spin $J=i\gamma^2\gamma^3$.
+  *A frame rotation shifts it by a gradient, so its invariants are its curvature, a quarter of the
+  hyperbolic area form pulled back by the wave map, and its holonomy round the circle.* On the
+  homogeneous members both vanish: there the splitting $E=jb-sk$ is the spin--rotation coupling of a
+  frame turning against fixed principal axes, and the chiralities' relative phase is the turning angle.
+  On the propagating members the holonomy is $\mathcal H/4$, a quarter of the signed area the
+  polarization loop encloses — the graviton's handedness invariant — and it splits the two
+  chiralities' zero-mode spectra into mirror images, its change moving levels of one chirality across
+  zero.
 
 ⚠ ***WHAT IS STILL OWED, AND IT IS NOT NOTHING.*** *Family **6** above — the propagating fermion
 sector **with the compact-face gauge sector and the mass hierarchy** — is broader than the item this
