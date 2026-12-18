@@ -1424,15 +1424,6 @@
   }
  },
  "main": {
-  "suite": {
-   "receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py": {
-    "gates": [
-     "\u24b6\u2461"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390549544",
-    "since": "e148fa5fcbfca803319b9dcc3031e6cef15efe9b"
-   }
-  },
   "tolerance": {
    "receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50380287569",
