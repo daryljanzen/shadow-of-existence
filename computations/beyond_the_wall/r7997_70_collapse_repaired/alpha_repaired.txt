@@ -1,0 +1,12 @@
+pair                 L_D      alpha      c          rms        l_eff = L_D/sqrt(alpha)
+banked r7099       1951.9    1.6995   -0.06920   2.54e-02     1497.2
+repaired           1951.9    1.6977   -0.07012   2.56e-02     1498.1
+repaired           1945.0    1.6857   -0.07012   2.56e-02     1498.1
+
+sub-window stability (L_D = 1951.9):
+   500-1500   banked 2.1862   repaired 2.1998   ratio 1.0062
+  1000-2000   banked 1.5654   repaired 1.5559   ratio 0.9940
+   500-2000   banked 1.6995   repaired 1.6977   ratio 0.9989
+
+l_eff: banked 1497.2  repaired 1498.1  (+0.06%);  against the r7611 exponent (1.70, 1951.9) -> 1497.0 (+0.07%)
+chi2 scales as l_eff^-4: factor 0.9973 on the r7611 exponent
