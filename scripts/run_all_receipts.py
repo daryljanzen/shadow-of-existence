@@ -129,7 +129,9 @@ SLOW = (
 #   The global cap stays where it is; this buys the one receipt that needs it the room to finish,
 #   and the number is the measurement plus headroom rather than a round figure chosen to feel safe.
 LONG = {
-    'E1_an_exemption_is_a_claim_and_all_three_were_false.py': 900,  # r7895 (69): measured 238s alone, one thread; over 600 in the four-job scoped suite of 393 receipts (run 46104336875)
+    'S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py': 2700,  # r7999 (69): it runs L556/R1 (measured 504 s alone, one thread, growing with the corpus through check_appendix_current) and two more receipts; its inner guard fired at 400 s inside the four-job scoped suite (run 50335012882)
+    'R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py': 1500,  # r7999 (69): measured 504 s alone, one thread; the cost is check_appendix_current's round-trip, which grows with the corpus
+    'E1_an_exemption_is_a_claim_and_all_three_were_false.py': 1800,  # r7999 (69): 900 -> 1800, it exceeded 900 in the four-job scoped suite on run 50335012882;  # r7895 (69): measured 238s alone, one thread; over 600 in the four-job scoped suite of 393 receipts (run 46104336875)
     # ⛭ ADDED r7661 (cc66), on the scoped suite's own report at `d5ecbddcd`: `86 pass, 0 fail, 1 over
     # timeout`, the one being `F1_a_table_that_covers_half_a_family...`, KILLED MID-PART-3 after every
     # gate it reached had printed OK.  ** MEASURED ON THIS CONTAINER, nothing else of this seat's in
