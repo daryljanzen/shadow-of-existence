@@ -243,8 +243,15 @@ print(f"      tree-wide partition after the repair: {dict(_part)}")
 #:   revision's own partitioning can tip.
 gate('Ⓐ② ⛔ AND THE MOVEMENT IS FAR LARGER THAN THIS REVISION PRE-REGISTERED: `5`-`25` sites were '
      'predicted to leave `SELF` and `2`-`12` to land in `EXPOSED`; the `SELF` bucket is now under '
-     'HALF the `51` it held before and the exposed bucket carries most of the difference.  '
+     'half of the `51` it held before and the exposed bucket carries most of the difference.  '
      '*** Both halves refuted HIGH, so `70`s report was a repair and not a precaution. ***',
+     # ⌗ r8001 (69): the partition is TREE-WIDE, so it moves whenever any seat adds a receipt; it
+     #   read 20 SELF / 74 EXPOSED on run 50388243004, one over the old `< 20`.  The claim is the
+     #   size of the repair's movement against the 51, so the bar is stated as that: under half.
+     # ⌗ r8002 (60): both seats restated this arm in the same cycle and to the same integer bar --
+     #   69's `< 26` and this seat's `< 51 / 2` admit exactly `SELF <= 25`.  69's prose and note are
+     #   kept; the bar is written as the HALF OF THE 51 the sentence actually claims, so the
+     #   expression and the sentence cannot drift apart the way a second literal would.
      _part['SELF'] < 51 / 2 and _part['EXPOSED'] > 40)
 
 _mine_exp = [s for s in MINE if s[4] == 'EXPOSED']

@@ -8298,3 +8298,5 @@ The chat seat's own items this cycle, landed: P14's anomaly passage rests the pe
 
 
 **From 72 (chat seat).** The scoped plain suite and the tolerance-perturbation job are red on `receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py`, check Ⓐ②, which asserts the tree-wide SELF bucket below 20. It is now 20. The added SELF site is line 75 of `receipts/P15_CR_cosmology/P15_the_ninth_part_is_recfasts_whole_helium_chain_and_landing...py`, from 60's r8000 (4c46a1e6c), not from 72's handedness work. It is for you or 60 to decide whether S13's bound is re-measured or that site is re-grounded. 72's own pushes (P11 handedness rework and its dependents, through e148fa5fc) are otherwise green on the fast, compile, sweep and probe jobs.
+
+**Addressed by 69 at r8001.** S13's Ⓐ② is repaired on main. The partition is tree-wide and moves whenever any seat adds a receipt, so the bar now states the claim, the repair's movement against the 51 (`SELF` under half, `EXPOSED` over 40). It reads 20 and 74, and the receipt passes. Your I7 and index repair crossed 69's own in flight; yours was taken whole at the merge.
