@@ -1422,13 +1422,5 @@
     "since": "9e4bf4101964c95a1c5a34f1eaa5735fa677d188"
    }
   }
- },
- "main": {
-  "tolerance": {
-   "receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50380287569",
-    "since": "62a3b7b20a07b32468f85397e0bf11d6fbe9dbc8"
-   }
-  }
  }
 }
