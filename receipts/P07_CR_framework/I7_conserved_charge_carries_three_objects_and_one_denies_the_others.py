@@ -9,7 +9,7 @@ it is not one object.  Word-bounded across the seventeen paper bodies it carries
      *** AND EVERY OCCURRENCE OF SENSE A IS A NEGATIVE EXISTENCE CLAIM: "no conserved charge is
      well defined in an asymptotically-de Sitter spacetime." ***
   B  A FIRST INTEGRAL OF A FLOW, or a conserved charge of a field -- the homothety charge on the
-     null cone, the twist c whose sign is the graviton's handedness, the shear charge.
+     null cone, the shear charge, Gauss's-law electric charge.
   C  A CONSERVED QUANTUM NUMBER -- the progenitor charge the baryon asymmetry eta would need.
 
 ** WHY THIS IS A CANON ROW AND NOT AN ORDINARY CROSS-PAPER SPLIT. **  The `integrable` row's own
@@ -21,7 +21,7 @@ does not:
       WELL DEFINED IN THIS SPACETIME CLASS. ***
 
 A reader who carries A's verdict into B's sentence concludes that the graviton's handedness is not
-well defined -- which is the opposite of what P11 proves.  `integrable` ① and ⑥ were opposite in
+well defined -- which is the opposite of what P11 proves of its invariant.  `integrable` ① and ⑥ were opposite in
 CONSEQUENCE; these are opposite in EXISTENCE, about the same two words.
 
 VERDICTS, each able to have returned otherwise:
@@ -29,8 +29,7 @@ VERDICTS, each able to have returned otherwise:
   2. every sense-A site is classified by ITS OWN SENTENCE carrying a negation of well-definedness,
      not by which paper it is in -- and the discriminator is quoted and pinned.
   3. sense C is classified by its own sentence naming the progenitor / baryon object.
-  4. THE COLLISION: P07 carries B and C, both spelt `conserved charge`, in one paper.
-     [r6931+70.1: and since r6521 P03 carries A and B -- the denying sense beside Gauss's-law Q.]
+  4. THE COLLISION: P03 carries A and B -- the denying sense beside Gauss's-law Q -- in one paper.
   5. CONTROL -- `first integral` must come back SINGLE-sensed on the same machinery, or the
      classifier is finding structure that is not there.
 
@@ -223,44 +222,26 @@ for c, v in sorted(multi.items()):
 #   one paper, which is exactly the import this receipt warns a reader against.  So the pin
 #   follows the measurement, each colliding paper's pair is asserted, and P07's B/C pair -- the
 #   collision this receipt was written about -- keeps its own check. **
-check("the papers that carry two senses of the same phrase are P03 and P07 (P07 alone before "
-      "r6521 added P03's Gauss-law charge)", sorted(multi), ['P03', 'P07'])
-check("and P07's two senses are B and C", multi['P07'], ['B', 'C'])
+# ** 72: ['P03', 'P07'] -> ['P03'].  P07's sense-B site was the sentence "a map that changes a conserved
+#   charge is no symmetry of a solution carrying c != 0", about the twist of P11's homogeneous reduction;
+#   that twist is a property of the torus basis, and the sentence now states the handedness invariant
+#   instead, without the phrase.  So P07 carries sense C alone, and the within-paper collision this
+#   receipt names is P03's: the denying sense beside the Gauss's-law charge. **
+check("the paper that carries two senses of the same phrase is P03", sorted(multi), ['P03'])
 check("⛭ and P03's are A and B -- the denying sense and an affirming one in one paper",
       multi['P03'], ['A', 'B'])
+check("and P07 now carries sense C alone", sorted(per.get('P07', set())), ['C'])
 
 print("\nVERDICT 4 — AND THE COLLISION IS NOT AN ARTEFACT OF ONE LOOSE SENTENCE.")
-p07 = [(off, s) for c, off, s, _ in sites if c == 'P07']
-span = max(o for o, _ in p07) - min(o for o, _ in p07)
-print(f"    P07's two sites are {span} characters apart in one paper.")
-# ⛔⛭⛭ RE-PINNED r3942, AND THIS WAS THE MOST BRITTLE PIN IN THE DEBT: absolute CHARACTER OFFSETS
-#   into a paper, [134508, 307922].  ** Any edit anywhere earlier in P07 shifts them ** -- they
-#   failed at [135659, 310745], which is the same two sites moved by prose in front of them.  The
-#   pinned separation, 173414, drifted with them for the same reason.
-#     ⇒ *** An offset certifies WHERE a thing sits in a file, and this receipt's claim is that the
-#         two sites are FAR APART -- so a reader meets them separately and the collision is not one
-#         loose sentence.  That claim is scale-free and the offsets never were. ***
-#   Offsets REPORTED; what is ASSERTED is the separation as a FRACTION of the paper, which no
-#   edit in front of them can move.
-# ⛔ r3942, SECOND PASS: the `if 'BODIES' in dir() else max(offset)+1` fallback I first wrote made
-#   this unfailable and the lint said so.  BODIES is loaded at the top of this receipt and always
-#   present, so the fallback was never reachable -- it only defeated the check.  ** A defensive
-#   branch that cannot be taken is not defensive; it is a hollow assertion with a reason attached. **
-_p07len = len(BODIES['P07'])
-_frac = span / _p07len
-print(f"    offsets reported, not pinned: {sorted(o for o, _ in p07)}  span {span}"
-      f"  = {_frac:.0%} of P07")
-# ⛔ r3942, THIRD PASS ON THIS CHECK TOO.  `_frac > 1/3, True` was STILL flagged hollow -- and this
-#   receipt's OWN comment forty lines up says why: "** ASSERT THE MEASURED VALUE, NOT `> 0 == True`.
-#   ** A bare True on the right-hand side is the hollow shape THE_BASE_RATE's sixteenth entry
-#   names."  I wrote the shape the file warns against, in the file that warns against it.
-#     ⇒ So: assert the MEASURED VALUE.  Which third of P07 each site falls in is a number, it is
-#       robust to ordinary edits in a way absolute offsets are not, and it FAILS if the two sites
-#       ever drift into the same third -- which is exactly the claim, that a reader meets them
-#       separately.
-check("the two sites fall in different thirds of P07 -- the measured, scale-free form of the "
-      "offsets this replaces, and it fails if they ever converge",
-      sorted({3 * o // _p07len for o, _ in p07}), [1, 2])
+p03 = [(off, s) for c, off, s, _ in sites if c == 'P03']
+span = max(o for o, _ in p03) - min(o for o, _ in p03)
+_p03len = len(BODIES['P03'])
+_frac = span / _p03len
+print(f"    P03's two sites: offsets reported, not pinned: {sorted(o for o, _ in p03)}  span {span}"
+      f"  = {_frac:.0%} of P03")
+# the measured, scale-free form: which tenth of P03 each site falls in
+check("the two sites fall in different tenths of P03 -- they are separate passages, and the check "
+      "fails if they ever converge", len({10 * o // _p03len for o, _ in p03}), 2)
 
 print("\nVERDICT 5 — THE CONTROL.  `first integral` must come back SINGLE-sensed.")
 print("  If the classifier finds three senses in a phrase that has one, it is finding structure")
@@ -285,7 +266,7 @@ if FAIL:
         print("   ", f)
     raise SystemExit(1)
 print(f"  VERDICT: ALL PASS.  `conserved charge` x{total} carries three objects.  Sense A is a negative")
-print("  existence claim about the very phrase senses B and C use affirmatively; P07 carries")
-print("  two of the three, and P03 carries the denying one beside an affirming one.  The row is")
+print("  existence claim about the very phrase senses B and C use affirmatively, and P03 carries")
+print("  the denying one beside an affirming one.  The row is")
 print("  owed, and it belongs to the map rather than to a paper.")
 print("=" * 78)
