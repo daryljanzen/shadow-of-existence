@@ -98,3 +98,34 @@ end, and its docstring now records that the rulers each row prints are read at t
 computed epoch — a change in what the rows MEAN, stated rather than left to be inferred.
 **8 arms, 0 failed.**
 
+
+### ⛭⛭ THE FIRST THING THE RETIREMENT CHANGED THAT WAS NOT IN THE ORDER: HELIUM NOW REACHES `r_s`
+
+`check_radiation_content`'s `⓼` went red on the current head, and it is this revision's own doing
+rather than anyone else's. That arm asserts **"the repair reaches the DAMPING scale and NOT the
+sound horizon — `r_s` is identical to the last bit across all four settings, which is the claim that
+made it adoptable alone"**, and it was true because `r_s` was integrated up to a literal epoch that
+nothing could move. ⇒ *With the epoch computed, helium moves the ionisation history, the history
+moves the crossing, and `r_s` is integrated to the crossing: four helium settings now give four
+sound horizons.*
+
+**Measured, both ways, in the gate itself:**
+
+| | `YHE=literal` | `YHE=bbn` | |
+|---|---|---|---|
+| `r_s` at the pinned literal epoch | `144.2474912137` | `144.2474912137` | identical to the last bit |
+| `r_s` at the computed crossing | `144.2466206986` | `144.2456737546` | `-6.5648e-04` per cent |
+
+⇒ **`r7984`'s separation is a claim about the sound SPEED, and it survives**: helium enters the
+ionisation history and the opacity and not `c_s`, which is why the two agree exactly at any fixed
+epoch. *What it is NOT is a claim about `r_s` as the instrument now reports it.* The gate makes both
+claims rather than loosening the first: `⓼` reads the four settings with `ZREC` pinned to the
+literal — the condition the adoption's own argument was made under, now stated instead of
+inherited — and a new `⓼ᵇ` measures the reach the retirement opened, with the pinned pair as its
+control. **13 arms, 0 failed.**
+
+⌗ *This is the shape every member of the retirement's reddening class is expected to take: not a
+figure that moved, but a SEPARATION that held only because one endpoint was fixed. `Ⓐ⑥`'s
+enumeration is what finds the rest; two `P15` receipts of mine were ALREADY red on the head that
+carried `PREDICTION.md` alone, before any instrument change, so that pre-existing red must not be
+inherited by this item.*
