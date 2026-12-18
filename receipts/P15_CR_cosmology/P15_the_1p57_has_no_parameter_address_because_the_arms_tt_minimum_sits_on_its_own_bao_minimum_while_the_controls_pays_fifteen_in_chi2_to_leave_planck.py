@@ -226,14 +226,16 @@ START = {'lcdm': dict(H0=67.4000, OM=0.3150, WB=0.0224, NS=0.9650),
          'cr': dict(H0=68.6000, OM=0.2973, WB=0.0224, NS=0.9650)}
 
 KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALES', 'NK',
-         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS')
+         'LEAFGEOM', 'LEAFREC', 'DNEFF', 'ORPHYS', 'RBPHYS')
 # ⛭⛭⛭ ** `DNEFF = 0` -- THE INSTRUMENT AS IT WAS WHEN THESE BANKS WERE WRITTEN, r7983 (69). **
 # *Both banks' stored `D_M`, `r_s` and `l_A` are facts about the runs that produced them, made before
 #  `r7982` adopted `N_eff = 3.044` at `69`'s order `r7981`.  So the reproduction below runs on the
 #  configuration they were produced under, which the repair keeps exactly reachable and
 #  `corpus/check_radiation_content.py` asserts is still the file's own coded value.  Every claim after
 #  the reproduction is about these banked minima, so none of it turns on the repaired default.*
-_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0'}   # r7995 (69): and the photon repair, adopted at r7994, off
+_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0', 'RBPHYS': '0'}   # r7995 (69): and the photon repair, adopted
+#   at r7994, off; r7999 (69), on 60's r7998 routing: and `R`'s coefficient repair, adopted at r7998, off --
+#   it moves `r_s` by `+3.078e-05`, which is three hundred times the `1e-7` this reproduction asserts
 _saved = {k: os.environ.get(k) for k in KNOBS}
 for tag in ('lcdm', 'cr'):
     for k in KNOBS:
@@ -326,8 +328,10 @@ def _tree_is_bL_plus_dneff(bL):
         # ⌗ r7989 (69): `_yhe_k` added, the twelfth class, at 60's r7988 routing -- the helium adoption
         #   re-spells `_yhe` through it; the assignment reading it is dropped with the fourth class and the
         #   `if YHE is not None:` block by the statement filter, so by name is exact here
+        #: ⌗ r7999 (69): `_OG_H2_PHYS_CACHE` added, the fourteenth class, at 60's r7998 routing -- the
+        #:   cache the photon density memoises into, wholly that revision's and carrying no default
         NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU',
-                 'I_DB_F', 'I_TBF'}
+                 'I_DB_F', 'I_TBF', '_OG_H2_PHYS_CACHE'}
         UNIT = set()
         #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
         #: statements NUPERT adds, each matched on its EXACT value expression, so a moved default stays red
@@ -364,6 +368,8 @@ def _tree_is_bL_plus_dneff(bL):
                  'NEFF_DEFAULT': '3.044',
                  # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
                  'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
+                 # ⛭ r7999 (69), on 60's r7998 routing: the loading coefficient's guard, PINNED BY VALUE
+                 'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'",
                  # ⛭ r7997 (69), on 60's r7996 routing: the epoch knob `ZREC`, PINNED BY VALUE AND NEVER BY
                  #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
                  #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
@@ -486,7 +492,8 @@ def _tree_is_bL_plus_dneff(bL):
         #     what it is for.*
         # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
         def visit_FunctionDef(self, node):
-            if node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn':
+            if (node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn'
+                    or node.name == 'og_h2_phys'):
                 return None
             self.generic_visit(node)
             return node
@@ -511,6 +518,16 @@ def _tree_is_bL_plus_dneff(bL):
             #     stays red.
             if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
                 return None
+            # --- fourteenth class -- r7999 (69), on 60's r7998 routing: `RBPHYS` forms `R`'s coefficient as
+            #     `3/(4 omega_gamma)` on the module's own photon density.  ⛔ *Its conditional HAS an `else`,
+            #     and that `else` is the banked leg's own `RB_REC = 31500 * ...` line -- so it is neither
+            #     dropped whole (the thirteenth class) nor pinned by value (the ZREC class) but UNWRAPPED to
+            #     its off branch, like `_NU_ON`'s and `NUPERT`'s below.*  Its guarding binding is matched on
+            #     exact value, so a moved default stays red.
+            if isinstance(node.test, _ast.Name) and node.test.id == 'RBPHYS':
+                if not node.orelse:
+                    return None
+                return [self.visit(n) for n in node.orelse]
             # --- seventh class -- r7865 (69), on 60's r7864 routing: the Fermi-Dirac background, `NUFD`.
             #     Its switch is `NUFD and MNU != 0.0`, bound twice (`NUFD` and `_NU_ON`).  `if NUFD:` builds
             #     the background and is dead unset, so it goes WITH its `else` (which only binds names the

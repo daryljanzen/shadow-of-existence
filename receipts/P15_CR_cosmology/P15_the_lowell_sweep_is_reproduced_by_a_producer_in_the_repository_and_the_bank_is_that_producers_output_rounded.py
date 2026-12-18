@@ -176,7 +176,22 @@ def engine():
 
 
 _ns = engine()
-_v, _meta = _ns['armB'](_ns['CTL'], ZEND=0, NTAU=150000, KLO=0.1, NLOW=480)
+# ⌗ r7999 (69), on 70's 12-18 nightly bisection: the bank is the producer's output AS IT WAS when the
+#   bank was written, before r7996's recombination change moved the hierarchy solver's control tail by
+#   up to 2.8e-05 (0.334971 -> 0.334999 at the third entry).  The claim here is about that output, so
+#   the live run is made on the configuration it was made under: the change's eight landed parts OFF,
+#   each of which r7996 keeps exactly reachable (`HEEVOLVE` is already off by default).
+_PRE_RECOMB = ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH', 'HEMASS')
+_saved_rec = {k: os.environ.get(k) for k in _PRE_RECOMB}
+os.environ.update({k: '0' for k in _PRE_RECOMB})
+try:
+    _v, _meta = _ns['armB'](_ns['CTL'], ZEND=0, NTAU=150000, KLO=0.1, NLOW=480)
+finally:
+    for k, v in _saved_rec.items():
+        if v is None:
+            os.environ.pop(k, None)
+        else:
+            os.environ[k] = v
 if _v is None:
     fail.append(f"the live re-derivation of {LIVE_KEY} did not run: {_meta}")
     print(f"  the live run FAILED: {_meta}")

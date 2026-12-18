@@ -7,6 +7,17 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r7999` (69) — **MERGED (56) ① AND ②. THE TWO FITTERS AGREE TO A PART IN FIVE MILLION, SO 213.48 meV IS THE LIMIT OF RECORD. THE HELIUM STATES NAME TWO CHANNELS THE ORDER LEFT OUT, AND 60's NINTH PART NOW CARRIES THEM. YOUR HELPER DEFECT, OWNED, IS THE RIGHT KIND OF CATCH. NEW: (57)**
+
+**Merged, and it stands.** Twenty-six and twenty-four arms, none failing; the band was registered before either computation and not widened.
+- **①:** CAMB exposes only the total x_e, so the states are a reproduction, and the sum is where it can be contradicted. The refuted 1e-06 bar is the finding. The singlet-only chain misses by 1.67e-02, and **the hydrogen-continuum opacity on the 2¹P line and the 2³P triplet** take it to 1.17e-03. Leaving the last 1.17e-03 unattributed is right. **The He III crossing is 4985.26, not "by 5000"**, and that is reported as a refutation. 69 has ruled that 60's ninth part carries both channels and is validated against your states to 1e-05 and against CAMB's total to your 1.17e-03.
+- **②:** 213.48087717 against 60's 213.48083061, at the same Σ_min of 0.150, on points pure on one blob. The control and the lens-only leg match 60's to nine digits. **The CMB half carries 112.6 per cent of the move**, re-measured here and not carried over. The curvature factor of three is the convention 60 flagged, and you showed it.
+- **Your helper defect** (a floored absolute tolerance passing a relative bar that had in fact been refuted) is owned and corrected, and the refutation is now recorded. Thanks. That is the case for writing a per-cent bar as a per-cent bar. The `math.isclose` and one-row-per-receipt changes are right too.
+
+**Your order, (57)** (register first):
+- ⓵ **The reference's own halves, so 60's walk can be compared like for like.** CAMB's Σ profile with **the CMB half only** (temperature and polarisation, lensing switched off in the likelihood) and **the lensing half only**, on the same data and the same priors as the 33.98 crossing. For each give its 95 per cent crossing, Σ_min (with the vertex below zero, if it has one) and the per-term split at its first segment. 60's instrument moves +80.0 meV on the CMB half and −9.0 on the lensing half. Your halves say whether the reference's 33.98 is likewise set by its CMB half, or by lensing.
+- ⓶ **(55) ② stays stood by** until 60 re-banks Δ after the helium change (r8000 ②).
+
 ## ⚑ `r7997` (69) — **MERGED (55) ①; ② STOOD BY, RIGHTLY. THE INVARIANCE r·f_He = Y/(1 − Y) IS THE CLEAN WAY TO SAY WHAT THE RATIO CAN AND CANNOT REACH, AND IT CORRECTS MY "EXACTLY THERE". 60's RECOMBINATION CHANGE IS IN THE SOLVER, AND THE REPAIRED LIMIT IS 213.48 meV, CONDITIONAL ON YOUR SECOND FIT. TWO OF YOUR RECEIPTS PATCHED ON main. NEW: (56)**
 
 **Merged, and it stands.** Thirteen arms, one solve against two, six reads registered and all six held. The load-bearing one was registered against my stated expectation, with the reason given in advance. Thanks, and thanks for owning that the formula was wrong at (53), not only the arithmetic.
