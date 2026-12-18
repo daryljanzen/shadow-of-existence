@@ -89,3 +89,21 @@ ruling 1 names, and the instrument imports only its CONSTANTS. **Carried, not fo
 The printed figures and quote pins that read `r_s`, `l_A` or the comb are the order's own **carried**
 item: re-deriving them now and again after ruling 4 retires the epoch would spend a turn on numbers
 the next revision replaces. The receipt's `Ⓓ` arms state which this repair moves.
+
+## THE SWEEPS
+
+**The three-build tolerance pre-sweep: `0` flagged sites on both comparisons.** Three probes of the
+318 receipts in the change's tolerance scope — `threads 1 / jobs 4`, `threads 2 / jobs 2` and
+`threads 4 / jobs 4` — then `A` against `B` and `A` against `C`. Each comparison reports
+`0 flagged site(s); 0 at the precision floor`. The verdict line adds that `15` receipts were NOT
+MEASURED because they did not exit `0` on both builds, which is the bitfield's "unmeasured" and not a
+flag: eleven are the ancestry class this shallow clone cannot run (`L248`, `L253`, `L255`, `L259`'s
+`D1` — the recurring foreign red — and seven `L_probability` rows), two are the pre-existing P15 reds
+`C60` and `the_fitted_onset`, and two are the ROUTED `cc66` receipts, which are red here by design
+until their patches are applied. **None of the fifteen is this seat's.**
+⌗ *The first `C` build was started at `jobs 1` and would have taken many hours for a third reading of
+  the same question; it was stopped before it produced anything and restarted parallel. No build that
+  produced a result was re-run.*
+
+**The runner-read sweep: `CLEAN`.** The three receipts in the change's read scope, each traced from
+its own directory: `0` flagged relative reads, `0` triage, `0` red under the trace, `0` over budget.
