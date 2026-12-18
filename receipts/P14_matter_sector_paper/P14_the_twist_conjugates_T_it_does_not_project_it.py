@@ -9,14 +9,15 @@ the unpolarised cut is the computation this leaves well-posed."*
 
 `L-246` (W1) settled the NEGATIVE half: the 2+1+1 orbit partition -- SU(2)_L's doublet + two
 inequivalent singlets -- is EXCLUDED whenever sigma (the gamma^5-exchange) is a realised symmetry
-commuting with T, which is the polarised (c=0) case; and on the unpolarised member the conserved
-twist c = R e^{2P} Q_t is odd under sigma, so sigma is broken and 2+1+1 becomes DEFINABLE.  This is
-the computation the row then leaves: does the c!=0 geometry SELECT it?
+commuting with T, which is the polarised case; and on a propagating unpolarised member the
+handedness invariant H = oint e^P dQ (P11, the area the polarization loop encloses) is odd under
+sigma, so where H != 0 sigma is broken and 2+1+1 becomes DEFINABLE.  This is the computation the row
+then leaves: does the chiral geometry SELECT it?
 
 ** ⛭⛭⛭ THE RESULT: IT DOES NOT, AND THE REASON IS A CONJUGATION INVARIANT. **
 
   *** T ACTS ON THE WALL MODE BY PULLBACK -- AN INVERTIBLE MAP -- SO ON A FIXED MODE CONTENT IT CAN
-      ONLY CONJUGATE ITS c=0 ACTION.  "T TRIVIAL ON A CHIRALITY BLOCK" IS A CONJUGATION INVARIANT,
+      ONLY CONJUGATE ITS POLARISED ACTION.  "T TRIVIAL ON A CHIRALITY BLOCK" IS A CONJUGATION INVARIANT,
       SO THE 2+2 P14 REPORTS IS PRESERVED: NO TURNING ANGLE, BOOST OR SHEAR MOVES IT TO 2+1+1. ***
 
   ① The twist acts on the transverse spinor by an invertible frame change (the unpolarised cut is
@@ -27,7 +28,7 @@ the computation the row then leaves: does the c!=0 geometry SELECT it?
      off-diagonal omega that does not enter the radial equation.  The selection lives in the STATIC
      region between the horizons (f>0), where the leaf-measure amplitude goes as |r|^{-/+lambda} --
      one chirality decays (bound), its conjugate grows (rejected) -- and the same one chirality
-     binds per wall as at c=0.  (See the PO-22 note below: 57's L-246/W2 corrected the NEAR-THROAT
+     binds per wall as on the polarised cut.  (See the PO-22 note below: 57's L-246/W2 corrected the NEAR-THROAT
      f<0 form from S3's r^{+/-lambda} to a bounded phase; that region selects nothing, so the
      correction re-grounds this mechanism without moving the count.)
   ③ And the transverse angular eigenvalue lambda = j+1/2 cannot split by chirality either, because
@@ -41,17 +42,17 @@ the computation the row then leaves: does the c!=0 geometry SELECT it?
 
 ** ⚠ WHAT IS AND IS NOT CLAIMED.  This does NOT deliver the fifth multiplet; it shows the GEOMETRY
 alone cannot, and names what a successor needs: a CHIRAL PROJECTION (an isospin-breaking that is
-chiral), which neither the horn swap T nor the twist c is.  It CONFIRMS P14's standing mismatch
+chiral), which neither the horn swap T nor the twist is.  It CONFIRMS P14's standing mismatch
 "fails on the right-handed side" and upgrades it from a found gap to a theorem about the geometry. **
 
 ** THE BACK-REACTION, COMPUTED (PART 5).  The one way the conjugation premise could fail is if the
 twist changed the mode content chirality-asymmetrically -- i.e. if the second polarisation entered the
-binding measure with a dependence on the SIGN of c.  It does not.  The conformal factor gamma sets the
+binding measure with a dependence on the SIGN of the handedness.  It does not.  The conformal factor gamma sets the
 Dirac leaf measure (g_tt = -e^{2(gamma-psi)}) and is fixed by quadrature from (P,Q); computed from the
 constraints, gamma_z and gamma_t depend on the twist ONLY through omega_t^2, omega_z^2, omega_t
-omega_z -- EVEN under sigma: Q=omega -> -omega.  So the measure is IDENTICAL on the +c and -c members:
+omega_z -- EVEN under sigma: Q=omega -> -omega.  So the measure is IDENTICAL on a member and its mirror:
 the back-reaction is real (gamma does depend on the twist) but PARITY-EVEN, so it cannot distinguish
-the two chiralities, which the sign of c exchanges.  The binding is chirality-symmetric, the
+the two chiralities, which the sign of the handedness H exchanges.  The binding is chirality-symmetric, the
 conjugation premise holds exactly, and the negative is CLOSED -- not conditional. **
 
 ** ⛭ PO-22 RE-GROUNDS PART 4's MECHANISM (57's L-246/W2, cold-checked and independently reproduced).
@@ -77,7 +78,7 @@ part company' carries the SAME mislocation and should be corrected with PO-22's 
   PART 4  the binding is radial (selection in f>0, the corrected operator per PO-22), the twist
           transverse -- the mode content is c-independent.
   PART 5  the back-reaction on the measure is PARITY-EVEN: gamma is even in the twist, so the binding
-          cannot depend on the sign of c (the chirality).  The one escape, closed by computation.
+          cannot depend on the sign of the handedness.  The one escape, closed by computation.
 
 STATUS: ✔✔ (conjugation-invariance of triviality-on-a-block asserted for rotations and for random
   GL(2); the chirality-resolved 2+2 asserted for every turning angle; the swap's eigenvalues asserted
@@ -88,7 +89,7 @@ RUN: python3 P14_the_twist_conjugates_T_it_does_not_project_it.py   RUNTIME: ~1s
 ORIGIN: built r3103, back-reaction closed r3104 (c54); PART 4's mechanism re-grounded onto the
   corrected operator after cold-checking 57's `PO-22` (L-246/W2) -- the near-throat r^{+/-lambda} was
   a mispairing artifact; the count survives via the f>0 selection (B2), the conclusion unchanged.
-  The positive half of `PO-21`, on `L-246`'s negative half and P11 sec:unpolarized's twist c.
+  The positive half of `PO-21`, on `L-246`'s negative half and P11 sec:unpolarized's handedness invariant.
 """
 import numpy as np
 import sympy as sp
@@ -173,10 +174,10 @@ for s in [
  "the horizons (f>0), where the leaf-measure amplitude is |r|^{-/+lambda}: one chirality decays",
  "(bound), its conjugate grows (rejected) -- the Jackiw-Rebbi selection, computed with the correct",
  "superpotential in receipt B2.  It is TWIST-INDEPENDENT (no omega) and SIGMA-SYMMETRIC (the two",
- "chiralities are exact conjugates), so the same one chirality binds per wall as at c=0.  And",
+ "chiralities are exact conjugates), so the same one chirality binds per wall as on the polarised cut.  And",
  "lambda = j+1/2 cannot split by chirality: the transverse space is the round S^2 and nothing else",
  "(P14 P03_transverse_space_is_round), on which the turning acts by a similarity of a fixed operator.",
- "So the c!=0 mode is the c=0 mode times an invertible transverse factor -- the conjugation of PARTS 1-3.",
+ "So the twisted mode is the polarised mode times an invertible transverse factor -- the conjugation of PARTS 1-3.",
  "[The near-throat f<0 form is a bounded phase (PO-22), not r^{+/-lambda}; that region selects nothing,",
  " so PART 4's earlier 's=-lambda never clears -3/4 at r=0' threshold was a mispairing artifact, now",
  " re-grounded onto the f>0 selection below.]",
@@ -203,7 +204,7 @@ _lp, _lm = _lnamp(+1), _lnamp(-1)
 check("④ on the CORRECTED operator the selection is in the f>0 static region: one chirality decays "
       f"(ln|psi|={min(_lp,_lm):+.3f}, BOUND) and its conjugate grows (ln|psi|={max(_lp,_lm):+.3f}, "
       "REJECTED) -- Jackiw-Rebbi, matching receipt B2's exp(-0.95); exactly conjugate (sigma-symmetric) "
-      "and with NO twist omega in the radial equation, so it cannot depend on the sign of c",
+      "and with NO twist omega in the radial equation, so it cannot depend on the sign of the handedness",
       _lp*_lm < 0 and abs(_lp + _lm) < 1e-9 and abs(abs(_lp) - 0.9534) < 5e-3)
 
 # =====================================================================
@@ -212,10 +213,10 @@ print("=" * 78)
 print("PART 5 -- THE BACK-REACTION ON THE MEASURE IS PARITY-EVEN (the one escape, closed)")
 print("=" * 78)
 print("  PART 4's decoupling is exact only if the twist does not enter the binding measure with a")
-print("  dependence on the SIGN of c (the chirality). It does not. The conformal factor gamma sets the")
+print("  dependence on the SIGN of the handedness. It does not. The conformal factor gamma sets the")
 print("  Dirac leaf measure (g_tt = -e^{2(gamma-psi)}); it is fixed by quadrature from (P,Q) via the")
 print("  constraints (the unpolarised cut's own Einstein equations, L-832). Compute gamma_z, gamma_t")
-print("  and their parity under sigma: Q=omega -> -omega (the chirality exchange, c -> -c).")
+print("  and their parity under sigma: Q=omega -> -omega (the chirality exchange, H -> -H).")
 tt, zz = sp.symbols('t z', real=True)
 psi = sp.Function('psi')(tt, zz)
 gam = sp.Function('gamma')(tt, zz)
@@ -262,8 +263,8 @@ even = sp.simplify(flip_Q(gz) - gz) == 0 and sp.simplify(flip_Q(gt) - gt) == 0
 print(f"  gamma_z, gamma_t depend on the twist only through omega_t^2, omega_z^2, omega_t omega_z")
 print(f"  => EVEN under sigma (Q -> -Q): {even}")
 check("⑤ the conformal factor gamma -- hence the Dirac leaf measure -- is EVEN in the twist, so the "
-      "binding is IDENTICAL on the +c and -c members: the back-reaction is real but parity-even and "
-      "cannot depend on the sign of c (the chirality). The one escape from PART 4 is closed.", even)
+      "binding is IDENTICAL on a member and its mirror: the back-reaction is real but parity-even and "
+      "cannot depend on the sign of the handedness. The one escape from PART 4 is closed.", even)
 
 print()
 print("=" * 78)
@@ -282,7 +283,7 @@ for s in [
  "   gap to a theorem about the geometry, and it closes the positive half P14 left well-posed.",
  "✔ ** AND THE RESULT IS CLOSED, NOT CONDITIONAL. ** The one escape -- a back-reaction of the twist on",
  "   the binding measure -- is computed (PART 5): gamma is EVEN in the twist, so the measure cannot",
- "   depend on the sign of c. There is no reversal premise left standing.",
+ "   depend on the sign of the handedness. There is no reversal premise left standing.",
 ]:
     print("  " + s)
 print()

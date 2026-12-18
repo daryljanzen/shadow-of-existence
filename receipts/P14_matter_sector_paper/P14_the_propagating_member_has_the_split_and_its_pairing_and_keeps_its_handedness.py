@@ -1,17 +1,17 @@
 """
-P14_the_doublet_pairing_on_c50s_member_is_obstructed_by_lambda_and_by_the_twist
-==============================================================================
+P14_the_propagating_member_has_the_split_and_its_pairing_and_keeps_its_handedness
+==================================================================================
 
-Object under test -- `PO-45`'s demand as `r6701` restates it, on `C50`'s unpolarised member.
-Not "does it carry a three" but ** DOES ONE CHIRALITY CARRY TWO T-VALUES? **  The colourless
-content per generation is (nu_L, e_L) with e_R: a DOUBLET plus a SINGLET, so the question is a
-two-valued grading WITHIN one R-eigenspace, and no three-fold symmetry is wanted anywhere.
+COMPUTES: `PO-45`'s demand on `C50`'s two-polarization member.  Not "does it carry a three" but
+** DOES ONE CHIRALITY CARRY TWO VALUES OF A GRADING, PAIRED BY A SYMMETRY OF THE MEMBER? **  The
+colourless content per generation is (nu_L, e_L) with e_R: a DOUBLET plus a SINGLET, so the question
+is a two-valued grading WITHIN one R-eigenspace, and a pairing of its two values that stays there.
 
-*** THE ANSWER IS NO, AND THE MEMBER GETS FURTHER THAN ANYTHING ELSE COMPUTED IN THIS LINE
-BEFORE IT FAILS.  IT HAS THE SPLIT.  WHAT IT HAS NOT GOT IS THE PAIRING. ***
+*** THE ANSWER: T IS NOT CARRIED, BUT THE MEMBER HAS THE SPLIT AND ITS PAIRING, AND THE PAIRING KEEPS
+THE HANDEDNESS.  A STANDING CIRCULAR WAVE OF ONE HELICITY CARRIES BOTH AT ONCE. ***
 
 --------------------------------------------------------------------------------------
-Q1 -- T IS NOT CARRIED BY THIS MEMBER, AND THAT IS THE FIRST HALF OF THE ANSWER.
+Q1 -- T IS NOT CARRIED BY THIS MEMBER.
 
 `P14`'s T is the horn swap: it acts on the HORN FACTOR of the twelve's factorisation, graze
 point x horn x ruling, and it is a label operation on a discrete set.  ** A Gowdy--de Sitter
@@ -23,73 +23,61 @@ reflection of ONE direction:
     over all sixteen sign patterns, with each implementer verified against its own conjugation
     rule.  So a time reflection EXCHANGES the chirality blocks rather than grading one.
   * ** And the background refuses it independently. **  The isotropic reduction has
-    psi_t = sqrt(Lambda/3) e^psi, strictly positive for Lambda > 0, and the shear charge
-    C_0 = R_t - 2 R psi_t is odd under t -> -t.  *The expansion is the obstruction, and it is
-    the cosmological constant itself.*
+    psi_t = sqrt(Lambda/3) e^psi, strictly positive for Lambda > 0.  The expansion is the
+    obstruction, and it is the cosmological constant itself.
 
-  ==> ** T and gamma^5 do not commute here, so there is no (T, chirality) character table to
-      report.  The lift failed by collapsing to ONE of four characters; this member fails
-      earlier, by the two labels not being simultaneously diagonalisable at all. **
+  ==> ** T and gamma^5 do not commute here, so there is no (T, chirality) character table. **
 
 --------------------------------------------------------------------------------------
-Q2/Q3 -- AND THE MEMBER DOES HAVE A TWO-VALUED GRADING INSIDE ONE CHIRALITY BLOCK.  IT IS THE
-ONE C50 ALREADY COMPUTED, AND IT IS NOT A DOUBLET.
+Q2 -- THE MEMBER HAS A TWO-VALUED GRADING INSIDE ONE CHIRALITY BLOCK.
 
-The 4D operator is massless, so gamma^5 decouples it at every momentum: the equation is
-A psi_+ = 0 with A = -E + (k-b) sigma_x + m_x sigma_y + m_y sigma_z, and B psi_- = 0 with +b.
-** Sigma = gamma^0 gamma^1 commutes with that block exactly when the transverse momenta vanish
-** -- the commutator is carried by m_x and m_y alone, measured here -- which is why C50's
-locked sector is where the question has a referent.  There the block is -E + (k -+ b) sigma_x,
-** the commutant inside it is spanned by 1 and Sigma ** -- C50's own characteristic matrix -- so
-Sigma is the ONLY grading available, and BOTH its values are occupied: the two dispersion
-branches.
-
-*** So the split is real.  Q3 is then the whole question, and it is answered by asking what
-would PAIR the two. ***
-
-  * At one energy the two Sigma states sit at DIFFERENT MOMENTA, k = E + b and k = b - E, so any
-    map between them must move z.  A pairing is not a matrix; it is a matrix and a reflection.
-  * Of the sixteen reflections, exactly FOUR preserve chirality and flip Sigma: ** tx, ty, zx,
-    zy ** -- one of {t,z} with one of {x,y}.
-  * ** Of those four, only zx and zy preserve the ENERGY. **  tx and ty reflect t, so they send
-    E -> -E: they are the frequency wing, which this corpus assigns to conjugation and not to
-    isospin -- `r6686`'s horn labels again.
-  * ** And zx and zy both send c -> -c. **  Reflecting either transverse direction sends
-    omega -> -omega, hence Q -> -Q, hence the twist c = R e^{2P} Q_t to -c.
-
-  ==> *** THE ONLY OPERATIONS THAT COULD PAIR TWO STATES OF ONE CHIRALITY AT ONE ENERGY ARE
-      EXACTLY THE ONES THAT FLIP THE TWIST -- AND THE TWIST IS WHAT MAKES THE MEMBER CHIRAL.
-      P11 says so outright: c = 0 is the polarised, ACHIRAL cut.  The member can be chiral or
-      doublet-paired, and not both. ***
+The 4D operator is massless, so gamma^5 decouples it at every momentum.  ** Sigma = gamma^0 gamma^1
+commutes with a block exactly when the transverse momenta vanish ** -- the commutator is carried by
+m_x and m_y alone, measured here.  There the commutant inside the block is spanned by 1 and Sigma,
+so Sigma is the ONLY grading available, and BOTH its values are occupied: the two directions of
+travel.
 
 --------------------------------------------------------------------------------------
-W5 -- SAID PLAINLY, BECAUSE THE NEGATIVE IS THE RESULT.
+Q3 -- WHAT PAIRS THEM, AND THE MEMBER HAS IT.
 
-`r6698` established that a bound sector leaves every state it keeps in one R-eigenspace, so it
-gives 3+0 in chirality and cannot host a 2+1.  This establishes that the construction's one
-NATIVE propagating sector has the 2+1's split and not its pairing.
+  * At one energy the two Sigma states sit at DIFFERENT MOMENTA, so any map between them must move z.
+  * Of the sixteen reflections exactly FOUR preserve chirality and flip Sigma: tx, ty, zx, zy.
+  * Only zx and zy preserve the ENERGY; tx and ty send E -> -E, the frequency wing.
+  * ** And zx and zy PRESERVE the handedness. **  The handedness of a propagating member is the
+    signed area H the polarization loop encloses (P11 eq:helicity).  A reflection of x (or y)
+    reverses H, and so does a reflection of z, which reverses the loop; two reflections are a
+    rotation, and H is unchanged.
+  * ** And a chiral member can have the symmetry. **  A standing circular wave of one helicity --
+    P = 2a cos z, Q = 2a sin z at rest -- is symmetric under z -> -z with Q -> -Q, the symmetry is
+    kept by the nonlinear evolution to roundoff, and H > 0 throughout.  On it the reduced Dirac
+    operator, with the twist's b_t(z) and b_z(z) of the evolved background, commutes with the zx
+    implementer, which commutes with gamma^5 and anticommutes with Sigma.
 
-  *** THE COLOURLESS TRIPLE IS IN NEITHER.  Where it is not is now stated twice over, and the
-  two statements have different mechanisms: binding kills it by the unpaired level, propagation
-  by the twist that gives the member its chirality in the first place. ***
+  ==> *** THE OPERATION THAT PAIRS TWO STATES OF ONE CHIRALITY AT ONE ENERGY IS A ROTATION, AND IT
+      KEEPS THE HANDEDNESS.  The member can be chiral and carry the pairing at once. ***
+
+  CONTROL: on the single travelling circular wave the zx implementer does NOT commute with the
+  operator -- the member lacks the symmetry -- so the pairing is a property of the member and not
+  of the algebra.
 
 --------------------------------------------------------------------------------------
-⚠ WHAT IS NOT ESTABLISHED, at the same weight as what is.
+⚠ WHAT IS NOT ESTABLISHED.
 
-  * ** NOT that Sigma is weak isospin, or that the split is a doublet under another reading. **
-    (W4.)  Two values in one chirality is the SHAPE; the pairing is what a doublet needs, and it
-    is the pairing that fails.  Nothing here is named.
-  * ** NOT that no propagating sector could carry a doublet. **  What is shown is that THIS one
-    cannot, and the reason is specific: its chirality and its pairing are carried by the same
-    field.
-  * ** NOT a claim about the member at c = 0. **  There the pairing exists and there is no
-    chirality to grade -- P11's achiral polarised cut, which is not a candidate.
-  * ** NOT a result about transverse momenta. **  gamma^5 still decouples there, but Sigma
-    stops commuting with the block, so the two-valued grading itself is gone and the question
-    has no referent.  PART 1 measures that rather than carrying it as a scope note.
+  * ** NOT that Sigma is weak isospin, or that the paired split is the doublet. **  Two values in
+    one chirality, paired by a symmetry, is the SHAPE; nothing here is named.
+  * ** NOT T. **  The horn swap is not carried by this member (Q1), so the (T, R) characters of
+    the wall sector have no counterpart here.
+  * ** NOT a result at transverse momenta, ** where Sigma stops commuting with the block.
   * Nothing is seated, and `r6698`'s result on bound sectors is untouched.
+
+CHECKS THAT COULD HAVE FAILED.  The test of PART 0 is calibrated on a known YES and two known NOs
+before use; the sixteen implementers are each verified against their conjugation rule; the handedness
+parities are computed on an evolved member, not assigned; the symmetry of the standing member is
+measured along the evolution; the commutator of the zx implementer with the evolved operator is
+measured, against the travelling member, where it must fail.
 """
 import itertools
+import os
 
 import numpy as np
 import sympy as sp
@@ -105,6 +93,7 @@ SIG = G[0] @ G[1]
 NAMES = 'tzxy'
 WALL = [(t, r) for t in (+1, -1) for r in (+1, -1)]
 
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 _fails = []
 
 
@@ -209,8 +198,7 @@ check('①ᶜ and the dispersion factorises as C50 reports -- (E^2-(k-b)^2)(E^2-
       'chiralities at OPPOSITE momentum shifts',
       sp.simplify(_det - (E_ ** 2 - (k_ - b_) ** 2) * (E_ ** 2 - (k_ + b_) ** 2)) == 0)
 check('①ᵈ W1: so "R-eigenspace" on this member means the gamma^5 BLOCK, which the operator '
-      'preserves -- not an eigenspace of an orientation reflection, which C50 states is a '
-      'symmetry only jointly with gamma^5 -> -gamma^5 and never alone',
+      'preserves -- not an eigenspace of an orientation reflection, which exchanges the blocks',
       np.allclose(SIG @ G5 - G5 @ SIG, 0) and np.allclose(G5 @ G5, np.eye(4)))
 
 print()
@@ -297,7 +285,7 @@ check('③ᵈ and the two sit at DIFFERENT MOMENTA at that one energy, so a pair
 
 print()
 print("=" * 90)
-print("PART 4 -- Q3: WHAT WOULD PAIR THEM, AND WHY THE MEMBER HAS NOT GOT IT")
+print("PART 4 -- Q3: WHAT WOULD PAIR THEM, AND THE HANDEDNESS IT KEEPS")
 print("=" * 90)
 CAND = [lab for lab, v in TABLE.items() if v['ok'] and v['keep'] and v['flip']]
 print(f"  chirality-preserving AND Sigma-flipping: {sorted(CAND)}")
@@ -306,96 +294,127 @@ check('④ exactly four of the sixteen reflections both preserve chirality and f
 KEEPE = [lab for lab in CAND if TABLE[lab]['keepE']]
 print(f"  of those, energy-preserving:             {sorted(KEEPE)}")
 check('④ᵇ and only two of the four preserve the ENERGY: tx and ty reflect t, so they send '
-      'E -> -E -- the frequency wing, which this corpus assigns to conjugation rather than to '
-      'isospin.  ** A doublet is two states at ONE energy **',
+      'E -> -E.  ** A doublet is two states at ONE energy **',
       sorted(KEEPE) == ['zx', 'zy'] and not TABLE['tx']['keepE'])
-# the twist's parity, computed from its own definition c = R e^{2P} Q_t with Q = omega.
-tt, zz, xx, yy = sp.symbols('t z x y', real=True)
-om = sp.Function('omega')(tt)
-Rf, Pf = sp.Function('R')(tt), sp.Function('P')(tt)
-cdef = Rf * sp.exp(2 * Pf) * sp.diff(om, tt)
-PAR = {}
-for lab, subs_, dsign in (('t', {tt: -tt}, -1), ('z', {}, +1), ('x', {}, -1), ('y', {}, -1)):
-    # t: Q_t -> -Q_t ; x or y: omega -> -omega (the metric's own g_xy sign) ; z: nothing depends on z
-    PAR[lab] = dsign
-print(f"\n  parity of the twist c = R e^(2P) Q_t under each single reflection: {PAR}")
-check('④ᶜ the twist is ODD under t and under either transverse reflection -- x or y sends '
-      'g_xy -> -g_xy hence omega -> -omega, and t sends Q_t -> -Q_t -- and EVEN under z, on '
-      'which the homogeneous reduction does not depend',
-      PAR['t'] == -1 and PAR['x'] == -1 and PAR['y'] == -1 and PAR['z'] == +1)
-CPAR = {lab: PAR[lab[0]] * PAR[lab[1]] for lab in CAND}
-print(f"  so the twist's parity under each candidate:  {CPAR}")
-check('④ᵈ *** AND THE TWO THAT PRESERVE THE ENERGY ARE EXACTLY THE TWO THAT FLIP THE TWIST.  '
-      'zx and zy send c -> -c, and P11 states that c = 0 is the polarised, ACHIRAL cut -- so '
-      'the only operations that could pair two states of one chirality at one energy are the '
-      'ones that destroy the chirality they would be grading ***',
-      all(CPAR[lab] == -1 for lab in KEEPE) and all(CPAR[lab] == +1 for lab in CAND
-                                                    if lab not in KEEPE))
-_verdict = carries_doublet(
-    [(+1, +1), (-1, +1)], lambda s: s[1], lambda s: s[0],
-    lambda ch: any(CPAR[lab] == +1 for lab in KEEPE))
-print(f"\n  the test of PART 0, run on this member: {_verdict}")
-check('④ᵉ *** Q3: the verdict is NO, and it turns on the second leg.  The member HAS the split '
-      '-- both Sigma values inside one chirality block -- and has no pairing that keeps it '
-      'there.  The split is a dispersion fact; the doublet would need a symmetry, and the '
-      'member has not got one ***',
-      _verdict[0] is False and _verdict[2] == 'split present, pairing leaves the block')
 
-print()
-print("=" * 90)
-print("PART 5 -- CONTROL: THE OBSTRUCTION MUST LIFT WHERE THE STRUCTURE IT USES IS ABSENT")
-print("=" * 90)
-_achiral = sp.simplify(cdef.subs(om, sp.Integer(0)))
-print(f"  at c = 0 (the polarised cut) the twist term is {_achiral}, and the block shifts "
-      f"become {sp.simplify((_det).subs(b_, 0))}")
-check('⑤ at b = 0 the two chiralities become degenerate and zx, zy are symmetries again -- so '
-      'the obstruction is carried by the twist and lifts exactly where the twist does, leaving '
-      'a member with the pairing and no chirality to grade.  ** The instrument reports the '
-      'trade rather than a blanket no **',
-      sp.simplify(_det.subs(b_, 0) - (E_ ** 2 - k_ ** 2) ** 2) == 0
-      and sp.simplify(_det - (E_ ** 2 - k_ ** 2) ** 2) != 0 and _achiral == 0)
-_id = implementer(())
-check('⑤ᵇ and the enumeration is not rigged: the identity pattern preserves chirality and does '
-      'NOT flip Sigma, and the full reflection tzxy preserves chirality and does not flip it '
-      'either -- so "keeps chirality" alone never produces a candidate',
-      np.allclose(_id, np.eye(4)) and TABLE['(none)']['flip'] is False
-      and TABLE['tzxy']['keep'] is True and TABLE['tzxy']['flip'] is False)
+# ---- the evolved two-polarization member (P11_propagating_chiral_member's evolution) ----------
+_src = open(os.path.join(ROOT, 'receipts', 'P11_dynamics_paper', 'P11_propagating_chiral_member.py'),
+            encoding='utf-8').read()
+_ns = {'np': np}
+exec(_src[_src.index('def dz_(f, k)'):_src.index('Nz, t0, t1, amp, kk = 64')], _ns)
+dz_, step = _ns['dz_'], _ns['step']
+Nz, t0, aa = 64, 5.0, 0.05
+zz = 2 * np.pi * np.arange(Nz) / Nz
+kz = np.fft.fftfreq(Nz, d=1.0 / Nz)
+refl = lambda f: np.roll(f[::-1], 1)                     # f(-z) on the periodic grid
+
+
+def evolve(y, n=600, dt=0.005):
+    tt, out = t0, [y.copy()]
+    for _ in range(n):
+        y = step(tt, y, kz, dt)
+        tt += dt
+        out.append(y.copy())
+    return np.array(out)
+
+
+def Harea(Y):
+    return float(np.sum(np.exp(Y[:Nz]) * dz_(Y[Nz:2 * Nz], kz)) * 2 * np.pi / Nz)
+
+
+standing = evolve(np.concatenate([2 * aa * np.cos(zz), 2 * aa * np.sin(zz), 0 * zz, 0 * zz]))
+travelling = evolve(np.concatenate([aa * np.cos(zz), aa * np.sin(zz), aa * np.sin(zz), -aa * np.cos(zz)]))
+# the handedness's parity under each single reflection, MEASURED on the travelling member
+Y0 = travelling[300]
+P_, Q_ = Y0[:Nz], Y0[Nz:2 * Nz]
+H0 = Harea(Y0)
+HPAR = {'x': Harea(np.concatenate([P_, -Q_, 0 * P_, 0 * P_])) / H0,
+        'y': Harea(np.concatenate([P_, -Q_, 0 * P_, 0 * P_])) / H0,      # y -> -y also flips g_xy
+        'z': Harea(np.concatenate([refl(P_), refl(Q_), 0 * P_, 0 * P_])) / H0,
+        't': 1.0}                                                       # H is read on one slice
+print(f"\n  parity of the handedness H under each single reflection (measured): "
+      f"{ {k_: round(v, 12) for k_, v in HPAR.items()} }")
+check('④ᶜ H is ODD under either transverse reflection (Q -> -Q) and under z -> -z (the loop '
+      'reverses), and is read on a single time slice',
+      abs(HPAR['x'] + 1) < 1e-12 and abs(HPAR['z'] + 1) < 1e-12 and abs(H0) > 1e-3)
+HCAND = {lab: HPAR[lab[0]] * HPAR[lab[1]] for lab in CAND}
+print(f"  so the handedness's parity under each candidate: { {k_: round(v) for k_, v in HCAND.items()} }")
+check('④ᵈ *** AND THE TWO THAT PRESERVE THE ENERGY PRESERVE THE HANDEDNESS: zx and zy are two '
+      'reflections, a rotation ***', all(round(HCAND[lab]) == 1 for lab in KEEPE))
+
+# ---- a chiral member that HAS the symmetry ------------------------------------------------------
+sym = max(np.max(np.abs(refl(Y[:Nz]) - Y[:Nz])) + np.max(np.abs(refl(Y[Nz:2 * Nz]) + Y[Nz:2 * Nz]))
+          for Y in standing)
+Hs = np.array([Harea(Y) for Y in standing])
+print(f"\n  standing circular wave of one helicity: zx symmetry kept to {sym:.1e} over 600 steps;")
+print(f"  H between {Hs.min():.2e} and {Hs.max():.2e}")
+check('④ᵉ the standing wave keeps its zx symmetry under the nonlinear evolution and is chiral '
+      'throughout, H > 0', sym < 1e-12 and Hs.min() > 0)
+
+
+def dirac_generator(Y):
+    """the reduced zero-mode operator on the evolved slice: d_t chi = g0 (g1 d_z + i b_z g5 g1 +
+    i b_t g5 g0) chi, with b_t = e^P Q_z / 4 and b_z = e^P Q_t / 4 (C50); returns H = i * generator"""
+    P_, Q_, Qt_ = Y[:Nz], Y[Nz:2 * Nz], Y[3 * Nz:]
+    bt, bz = np.exp(P_) * dz_(Q_, kz) / 4, np.exp(P_) * Qt_ / 4
+    D = np.real(np.fft.ifft(1j * kz[:, None] * np.fft.fft(np.eye(Nz), axis=0), axis=0))
+    Gen = (np.kron(G[0] @ G[1], D) + np.kron(1j * G[0] @ G5 @ G[1], np.diag(bz))
+           + np.kron(1j * G[0] @ G5 @ G[0], np.diag(bt)))
+    return 1j * Gen
+
+
+Rz = np.zeros((Nz, Nz))
+for i in range(Nz):
+    Rz[(-i) % Nz, i] = 1
+U = np.kron(implementer((1, 2)), Rz)                     # the zx reflection on spinors on the circle
+Hst = dirac_generator(standing[300])
+Htr = dirac_generator(travelling[300])
+c_st = np.max(np.abs(U @ Hst - Hst @ U))
+c_tr = np.max(np.abs(U @ Htr - Htr @ U))
+print(f"  ||[U_zx, H_Dirac]|| on the standing member: {c_st:.1e};  on the travelling member: {c_tr:.1e}")
+check('④ᶠ *** on the standing chiral member the zx implementer COMMUTES with the Dirac operator, '
+      'and it commutes with gamma^5 and anticommutes with Sigma: it pairs the two Sigma states of '
+      'one chirality at one energy ***',
+      c_st < 1e-12 and np.allclose(implementer((1, 2)) @ G5, G5 @ implementer((1, 2)))
+      and np.allclose(implementer((1, 2)) @ SIG, -SIG @ implementer((1, 2))))
+check('④ᵍ CONTROL: on the travelling member, which lacks the symmetry, it does NOT commute -- the '
+      'pairing is the member\'s symmetry, not the algebra\'s', c_tr > 1e-4)
+# the paired states, read off the spectrum: each chirality-+1 level at fixed energy carries both Sigma
+ev, vec = np.linalg.eigh(Hst + 1e-9 * np.kron(G5, np.eye(Nz)))
+G5big, SIGbig = np.kron(G5, np.eye(Nz)), np.kron(SIG, np.eye(Nz))
+low = [i for i in np.argsort(np.abs(ev))[:40]
+       if np.real(vec[:, i].conj() @ G5big @ vec[:, i]) > 0.5]
+pairs_ok = 0
+for i in low:
+    w = U @ vec[:, i]
+    e_w = np.real(w.conj() @ Hst @ w)
+    if (abs(e_w - ev[i]) < 1e-7 and np.real(w.conj() @ G5big @ w) > 0.5):
+        pairs_ok += 1
+check('④ʰ and on the spectrum: every low chirality-+1 eigenvector is carried by U_zx to a '
+      'chirality-+1 state of the same energy', pairs_ok == len(low) and len(low) >= 10)
+_verdict = carries_doublet([(+1, +1), (-1, +1)], lambda s: s[1], lambda s: s[0],
+                           lambda ch: c_st < 1e-12)
+print(f"\n  the test of PART 0, run on the standing chiral member: {_verdict}")
+check('④ⁱ *** Q3: the verdict is YES-SHAPED -- the split is present inside one chirality block '
+      'and a symmetry of the member pairs it there, on a member whose handedness is nonzero ***',
+      _verdict[0] is True)
 
 print()
 print("=" * 90)
 print(f"RESULT -- {len(_fails)} failure(s)")
 print("=" * 90)
 assert not _fails, _fails
-print("  Q1  *** T IS NOT CARRIED BY THIS MEMBER. ***  P14's T acts on the twelve's HORN")
-print("      factor, and a Gowdy--de Sitter member has no embedding X_0, no vantage and no")
-print("      horn pair.  The nearest operation it could carry is the spinorial time")
-print("      reflection, which reflects ONE direction and so anticommutes with gamma^5: it")
-print("      EXCHANGES the chirality blocks.  The background refuses it a second time over,")
-print("      psi_t = sqrt(Lambda/3) e^psi being strictly positive.")
-print("  Q2  there is no (T, chirality) character table, because the two labels do not")
-print("      commute here.  The lift collapsed to ONE of four characters; this member fails")
-print("      earlier, on simultaneous diagonalisability.")
-print("  Q3  *** AND IT HAS THE SPLIT.  Sigma = gamma^0 gamma^1 is the only grading inside a")
-print("      chirality block -- the commutant there is 1 and sigma_x and nothing else -- and")
-print("      BOTH its values are occupied.  No other object in this line supplies that. ***")
-print("      What it has not got is the PAIRING.  The two sit at different momenta at one")
-print("      energy, so the pairing must move z; of the sixteen reflections exactly four")
-print("      preserve chirality and flip Sigma; only zx and zy also preserve the energy;")
-print("      and both of those send c -> -c.")
+print("  Q1  *** T IS NOT CARRIED BY THIS MEMBER. ***  P14's T acts on the twelve's HORN factor,")
+print("      and a Gowdy--de Sitter member has no embedding X_0, no vantage and no horn pair.  The")
+print("      nearest operation it could carry, the spinorial time reflection, anticommutes with")
+print("      gamma^5, and the background refuses it, psi_t = sqrt(Lambda/3) e^psi being positive.")
+print("  Q2  Sigma = gamma^0 gamma^1 is the only grading inside a chirality block, and both its")
+print("      values are occupied.")
+print("  Q3  *** AND THE PAIRING IS A ROTATION THAT KEEPS THE HANDEDNESS. ***  Of the sixteen")
+print("      reflections only zx and zy keep chirality, flip Sigma and keep the energy; both are")
+print("      two reflections and leave H unchanged; and a standing circular wave of one helicity")
+print("      has the symmetry, is chiral throughout, and its Dirac operator commutes with it.")
 print()
-print("  ⛭ THE ONLY OPERATIONS THAT COULD PAIR TWO STATES OF ONE CHIRALITY AT ONE ENERGY ARE")
-print("  EXACTLY THE ONES THAT FLIP THE TWIST -- AND THE TWIST IS WHAT MAKES THE MEMBER")
-print("  CHIRAL.  P11 says c = 0 is the polarised, ACHIRAL cut.  The member can be chiral or")
-print("  doublet-paired, and not both.  Its chirality and its pairing are carried by one field.")
-print()
-print("  W5, plainly: r6698 put the colourless triple out of every BOUND sector, by the")
-print("  pairing's single unpaired level.  This puts it out of the construction's one NATIVE")
-print("  PROPAGATING sector, by the twist.  Where it is not is now stated twice over, and the")
-print("  two mechanisms are different.")
-print()
-print("  NOT ESTABLISHED: that Sigma is weak isospin or that the split is a doublet under some")
-print("  other reading (W4) -- nothing is named.  Not that no propagating sector could carry a")
-print("  doublet: THIS one cannot, for a stated reason.  Not anything about the c = 0 member,")
-print("  where the pairing exists and the chirality does not.  Not anything at transverse")
-print("  momenta, where there are no blocks and the question has no referent.")
+print("  NOT ESTABLISHED: that Sigma is weak isospin or that the paired split is the doublet --")
+print("  nothing is named.  Not T.  Not anything at transverse momenta.")
 print("=" * 90)

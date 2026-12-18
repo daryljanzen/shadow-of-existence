@@ -1,79 +1,78 @@
 #!/usr/bin/env python3
 r"""
-C50 — THE DIRAC SECTOR ON THE UNPOLARISED GOWDY--DE SITTER MEMBER, BUILT.  IT PROPAGATES, AND ITS
-CHIRALITY IS THE SIGN OF THE GRAVITON'S TWIST.
+C50 — THE DIRAC SECTOR ON THE TWO-POLARIZATION GOWDY--DE SITTER MEMBER, BUILT.  IT PROPAGATES, AND THE
+TWIST IS ITS SPIN CONNECTION.
 
-** WHAT WAS OWED, AND HOW NARROW IT WAS. **  `P07` carries an open item worded "the descent onto a
-PROPAGATING spinor sector".  Measured at source (`WHAT_IS_UNFINISHED` B2, r3801) two of its three
-pieces already existed:
+COMPUTES: a massless Dirac test field on P11's unpolarized member (eq:unpolarized): the frame and spin
+connection, the separation on the two Killing directions, the reduced operator, its characteristics,
+its conserved norm, and what the twist does to the two transverse spins.
 
-  · `P14` builds the fermion as BOUND modes of the existent leaf -- one chiral zero-mode per throat
-    wall, chirality $R=\gamma^5$, exact.  It is explicitly NOT a propagating theory and says so.
-  · `P11` `sec:unpolarized` builds the PROPAGATING GRAVITATIONAL member: two polarisations as a wave
-    map into $\mathbb H^2$, conserved twist $c=R\,e^{2P}Q_t$, orientation parity acting as $c\to-c$.
-  · `P14`'s own sentence names what is missing: ** "what is not built is the Dirac sector on it." **
+** WHAT WAS OWED. **  `P14` builds the fermion as BOUND modes of the existent leaf -- one chiral
+zero-mode per throat wall, chirality $R=\gamma^5$ -- and says it is not a propagating theory.  `P11`
+`sec:unpolarized` builds the propagating gravitational member, two polarizations as a wave map into
+$\mathbb H^2$.  What was not built is the Dirac sector on that member.  It is built here.
 
-So the owed work is one thing: put a Dirac field on the member `P11` already built, and report what
-it does.  That is what this does.
+** SIX RESULTS. **
 
-** SIX RESULTS.  THE THIRD AND THE SIXTH ARE THE ONES WORTH HAVING. **
-
-  (1) ** THE FRAME, AND THE TWIST IS A SPIN-CONNECTION COMPONENT. **  On the unpolarised metric the
-      orthonormal coframe $e^0=e^{A}dt$, $e^1=e^{A}dz$, $e^2=e^{\psi}(dx+\omega\,dy)$,
-      $e^3=R\,e^{-\psi}dy$ ($A=\gamma-\psi$) has spin connection whose $(23)$ block is EXACTLY the
-      twist:
+  (1) ** THE TWIST IS A SPIN-CONNECTION COMPONENT. **  On the orthonormal coframe $e^0=e^{A}dt$,
+      $e^1=e^{A}dz$, $e^2=e^{\psi}(dx+\omega\,dy)$, $e^3=R\,e^{-\psi}dy$ ($A=\gamma-\psi$) the $(23)$
+      block of the spin connection is
              ** omega_{t,23} = -(1/2) c e^{-2 psi} ,   omega_{z,23} = -(1/2) c_z e^{-2 psi} **
-      with $c=R\,e^{2P}Q_t$ `P11`'s own conserved charge.  *The graviton's handedness was already a
-      piece of the fermion's connection; nobody had written the connection down.*
+      with $c=R\,e^{2P}Q_t$, $c_z=R\,e^{2P}Q_z$ the twist current of the wave map.
 
   (2) ** THE SEPARATION IS CLEAN AND THE FRICTION IS REMOVABLE EXACTLY. **  Separating on the two
-      Killing directions and rescaling by $\Omega=e^{-A/2}R^{-1/2}$ removes EVERY background-
-      derivative term -- $\gamma$, $\psi$ and $R$ derivatives all cancel, verified symbolically.
+      Killing directions and rescaling by $\Omega=e^{-A/2}R^{-1/2}$ removes every background-derivative
+      term -- $\gamma$, $\psi$ and $R$ derivatives all cancel, verified symbolically.
 
-  (3) ** THE WHOLE REDUCED OPERATOR IS FOUR TERMS, AND THE TWIST ENTERS ONLY AS AN AXIAL VECTOR. **
+  (3) ** THE REDUCED OPERATOR IS FOUR TERMS, AND THE TWIST ENTERS ONLY AS AN AXIAL VECTOR. **
              ** gamma^0 d_t + gamma^1 d_z + i m_x gamma^2 + i m_y gamma^3
                                           + i b_z gamma^5 gamma^1 + i b_t gamma^5 gamma^0 = 0 **
       with $m_x=e^{A-\psi}k_x$, $m_y=e^{A+\psi}(k_y-k_x\omega)/R$ the transverse momenta seen as
-      masses, and $(b_t,b_z)=(c_z,c_t)e^{-2\psi}/4$ the twist -- the Hodge dual of the twist 1-form,
-      carried on $\gamma^5\gamma^a$.  Asserted as an EXACT matrix identity, zero residual.
+      masses and $(b_t,b_z)=(c_z,c)e^{-2\psi}/4$ the dual of the twist current.  Exact matrix identity.
 
-  (4) ** IT PROPAGATES.  **  This is the question the item asks.  The principal symbol is
-      $e^{-A}(\gamma^0\partial_t+\gamma^1\partial_z)$ -- independent of the twist AND of the
-      transverse momenta -- so the characteristic matrix is $\Sigma=\gamma^0\gamma^1$, hermitian
-      with eigenvalues exactly $\pm1$: ** the characteristics ARE the spacetime light cone, on the
-      inhomogeneous member as much as the homogeneous one, so nothing can be trapped. **  Measured:
-      a wave packet's centroid moves at speed $1.000000$.  *Against `P14`'s wall modes, which bind
-      because a superpotential changes sign; here there is no wall in $z$ and nothing binds.*
+  (4) ** IT PROPAGATES. **  The principal symbol is $e^{-A}(\gamma^0\partial_t+\gamma^1\partial_z)$,
+      independent of the twist and of the transverse momenta, so the characteristic matrix is
+      $\Sigma=\gamma^0\gamma^1$, hermitian with eigenvalues $\pm1$: ** the characteristics are the
+      spacetime light cone, on every member, so nothing can be trapped. **  Measured: a wave packet's
+      centroid moves at speed $1.000000$; a transverse momentum, a mass on the reduction, slows it.
 
-  (5) ** THE TWO NORMS AGREE HERE, AND THE REASON IS THAT $\Omega^2=1/\sqrt h$ EXACTLY. **  `P14`
-      established that the norm is load-bearing: its wall mode is normalisable in the leaf's proper
-      measure and NOT in the tortoise measure.  On this member the flattening factor of the reduced
-      operator IS the leaf's own volume element, so the conserved spacetime Dirac norm and the
-      leaf's proper-measure norm are ** the same integral **, $\int\chi^\dagger\chi\,dz$.  Verified
-      symbolically and conserved to $3\times10^{-11}$ under evolution.
+  (5) ** THE TWO NORMS AGREE HERE, BECAUSE $\Omega^2=1/\sqrt h$ EXACTLY. **  `P14` established that the
+      norm is load-bearing: its wall mode is normalisable in the leaf's proper measure and not in the
+      tortoise measure.  On this member the flattening factor of the reduced operator is the leaf's own
+      volume element, so the conserved spacetime Dirac norm and the leaf's proper-measure norm are the
+      same integral, $\int\chi^\dagger\chi\,dz$.  Verified symbolically and conserved to
+      $3\times10^{-11}$ under evolution.
 
-  (6) ** THE FERMION'S CHIRALITY IS LOCKED TO THE SIGN OF THE GRAVITON'S TWIST. **  At $k_x=k_y=0$
-      the operator block-decouples on $\gamma^5$ and the two chiralities carry OPPOSITE momentum
-      shifts:
-             ** E_R = +/-(k - b) ,   E_L = +/-(k + b) ,   b = c e^{-2 psi}/4 **
-      so the parity ($c\to-c$ together with $\gamma^5\to-\gamma^5$) is a symmetry and NEITHER HALF
-      ALONE IS.  Measured on a genuine vacuum-$\Lambda$ background: the two chiralities accumulate a
-      relative phase $2\int b\,dt$, to six figures, ZERO at $c=0$, and sign-reversing with $c$.
-      ⇒ *** The graviton's handedness and the fermion's are one datum on this background. ***
+  (6) ** THE TWIST ACTS ON THE TRANSVERSE SPIN, AND ON THE HOMOGENEOUS MEMBER IT IS THE TURNING OF THE
+      FRAME. **  With $J=i\gamma^2\gamma^3$ (twice the spin along $z$), $\gamma^5=\Sigma J$ and the
+      axial term is $iJ(b_z\gamma^0+b_t\gamma^1)$.  At $k_x=k_y=0$ a mode of direction $\Sigma=s$ and
+      spin $J=j$ has $E=jb-sk$: the spin--rotation coupling of a frame turning at rate $2b$.  On the
+      homogeneous member the frame adapted to $\partial_x$ does turn, at exactly that rate, against
+      principal axes that one constant change of torus basis fixes for all time (Bianchi I), and the
+      two chiralities' relative phase $2\int b\,dt$ is exactly the angle it turns through.  In the
+      principal frame $b=0$.  The gauge-invariant content of the twist -- its field strength, zero on
+      every homogeneous member, and its holonomy round the spatial circle, which on the propagating
+      members is the graviton's helicity invariant -- is C51's.
 
-** SCOPE, STATED RATHER THAN LEFT TO BE FOUND. **
-  · Massless Dirac TEST field on the vacuum member: no back-reaction, no quantisation, no mass term.
-  · The algebra (1)-(3), (5) is general $(t,z)$; the numerics (4), (6) are on the HOMOGENEOUS
-    reduction, which is where `P11`'s $c$ is a conserved charge.
-  · ** The chirality/twist locking is exact in the transverse zero mode and BROKEN by transverse
-    momenta ** -- measured, not assumed: at $k_x=0.9$ the relative phase departs from $2\int b\,dt$
-    by 13%.  That is the expected physics ($m_x$, $m_y$ are mass terms and a mass breaks chirality),
-    and the torus always carries the $k_x=k_y=0$ mode, so the locked sector always exists.
-  · NOT CLAIMED: any Standard-Model identification, any generation count, the compact-face gauge
-    sector, or the interacting tower.  Those are separate items and stay open.
+** SCOPE. **
+  · Massless Dirac TEST field: no back-reaction, no quantisation, no mass term.
+  · The algebra (1)-(3), (5) is general $(t,z)$; the numerics (4), (6) are on the homogeneous
+    reduction with $\Lambda>0$.
+  · With transverse momenta the masses turn with the frame and mix the two spins; measured, not assumed.
+  · NOT CLAIMED: any Standard-Model identification, generation count, compact-face gauge sector, or
+    interacting tower.
+
+CHECKS THAT COULD HAVE FAILED.  The coframe is checked against P11's metric before anything is read off
+it; antisymmetry of the connection in all 64 components; the twist identity with 1/3 in place of 1/2
+asserted false; the R^{-1/2} half of Omega asserted load-bearing; the axial coefficient 1/4 against 1/3;
+all five components of G + Lambda g asserted zero on the background, and a doubled gamma_t asserted to
+break one; the light speed against a transverse momentum that must slow the packet; norm conservation
+against a non-antihermitian term that must break it; the spin-labelled energies against the opposite
+labelling; the principal basis against the coordinate basis, which is not diagonal; the frame's turning
+rate against 2b over the whole run; and c = 0 and c -> -c for the phase.
 
 STATUS: ✔✔
-RUN: python3 C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign.py
+RUN: python3 C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection.py
 ORIGIN: built r3802 (node 60), closing `WHAT_IS_UNFINISHED` B2 item 1 and this ledger's `P11` reach
 row, which read "Levi-Civita connection implicit only".
 """
@@ -155,13 +154,13 @@ print("  omega_{mu ab} = -omega_{mu ba} in all 64 components                [exa
 
 # ---- THE RESULT: the twist IS the (23) block ----------------------------------------
 P_wm = 2*psi - sp.log(Rf)                 # P11 eq:wavemapvars
-c_t  = Rf*sp.exp(2*P_wm)*sp.diff(omg, t)  # P11 eq:twist, the conserved charge
+c_t  = Rf*sp.exp(2*P_wm)*sp.diff(omg, t)  # P11 eq:twist, the twist current
 c_z  = Rf*sp.exp(2*P_wm)*sp.diff(omg, z)
 
 # (A3) THE IDENTIFICATION, asserted as exact symbolic zeros.
 assert sp.simplify(SPIN[0][2][3] + c_t*sp.exp(-2*psi)/2) == 0
 assert sp.simplify(SPIN[1][2][3] + c_z*sp.exp(-2*psi)/2) == 0
-print("  ** omega_{t,23} = -(1/2) c   e^{-2psi}   [P11's conserved twist]   [exact]")
+print("  ** omega_{t,23} = -(1/2) c   e^{-2psi}   [the twist current]       [exact]")
 print("  ** omega_{z,23} = -(1/2) c_z e^{-2psi}                            [exact]")
 
 # CONTROL (A3c): the coefficient is 1/2 and the test can tell.  1/3 must FAIL.
@@ -338,7 +337,7 @@ assert sp.simplify(sp.expand(v)) != 0
 print("  CONTROL: doubling gamma_t breaks the [00] component                [fires]")
 
 # =====================================================================================
-# PART 4/5/6 — NUMERICS: PROPAGATION, THE NORM, AND THE CHIRALITY LOCK
+# PART 4/5/6 — NUMERICS: PROPAGATION, THE NORM, AND THE FRAME
 # =====================================================================================
 LAM = 0.3
 nI2 = np.eye(2); nZ2 = np.zeros((2, 2))
@@ -470,65 +469,103 @@ msp, _, _ = measure(0.6, spoil=0.05)
 assert msp['drift'] > 1e-3, msp['drift']
 print(f"  CONTROL: a non-antihermitian term drifts by {msp['drift']:.2e}        [fires]")
 
-print(); print(BAR); print("PART 6 — DOES THE CHIRALITY COUPLE TO THE SIGN OF c?"); print(BAR)
+print(); print(BAR); print("PART 6 — WHAT THE TWIST DOES TO THE TWO SPINS, AND WHY ON THIS MEMBER IT IS A FRAME EFFECT"); print(BAR)
 
-# (A17) at k_x = k_y = 0 the operator block-decouples on gamma^5, and the shifts are opposite.
+# (A17) at k_x = k_y = 0 the operator block-decouples, and the two blocks are shifted oppositely.
 E_, k_, B_ = sp.symbols('E k b', real=True)
 OSym = -E_*GA[0] + k_*GA[1] + B_*G5*GA[1]
 det = sp.factor(sp.simplify(OSym.det()))
 assert sp.simplify(det - (E_**2 - (k_ - B_)**2)*(E_**2 - (k_ + B_)**2)) == 0
-print("  det of the symbol at k_x=k_y=0 factorises as")
-print("     (E^2 - (k-b)^2)(E^2 - (k+b)^2)                                  [exact]")
-# and the two factors ARE the two chiralities: read the 2x2 blocks off directly.
 top = sp.simplify(OSym[0:2, 2:4]); bot = sp.simplify(OSym[2:4, 0:2])
 assert sp.simplify(top - (-E_*I2 + (k_ - B_)*sx)) == sp.zeros(2)
 assert sp.simplify(bot - (+E_*I2 + (k_ + B_)*sx)) == sp.zeros(2)
-print("  and the blocks are labelled by gamma^5 = diag(-1,-1,+1,+1):")
-print("     ** E_R = +/-(k - b)     E_L = +/-(k + b)     b = c e^{-2psi}/4 **")
-print("     -- opposite shifts.  c -> -c swaps them; gamma^5 swaps them;")
-print("        the JOINT operation is the symmetry and neither half alone is.")
+print("  at k_x = k_y = 0 the symbol's determinant is (E^2-(k-b)^2)(E^2-(k+b)^2)   [exact]")
+# ... and the shift is an ENERGY shift by the transverse spin J = i g2 g3, not a momentum shift
+JJ = sp.I*GA[2]*GA[3]
+SG = GA[0]*GA[1]
+assert sp.simplify(G5 - SG*JJ) == sp.zeros(4)
+assert sp.simplify(G5*GA[1] - JJ*GA[0]) == sp.zeros(4)
+print("  with J = i g2 g3 (twice the spin along z) and Sigma = g0 g1:  g5 = Sigma J and")
+print("  i b g5 g1 = i b J g0, so on the joint eigenvector Sigma = s, J = j the symbol vanishes at")
+print("     ** E = j b - s k ** : an energy shift by the transverse spin -- the spin--rotation")
+print("     coupling of a frame turning at rate 2b                                     [exact]")
+assert sp.simplify(SG*JJ - JJ*SG) == sp.zeros(4)
+_found = 0
+for _s in (1, -1):
+    for _j in (1, -1):
+        _ns = (SG - _s*sp.eye(4)).col_join(JJ - _j*sp.eye(4)).nullspace()
+        assert len(_ns) == 1
+        assert sp.simplify(OSym.subs(E_, _j*B_ - _s*k_)*_ns[0]) == sp.zeros(4, 1)
+        assert sp.simplify(OSym.subs(E_, -_j*B_ - _s*k_)*_ns[0]) != sp.zeros(4, 1)
+        _found += 1
+assert _found == 4
 
-# CONTROL (A17c): at b = 0 the two chiralities are degenerate -- and that must be a DIFFERENT
-# statement from the above, or the test is vacuous.
-assert sp.simplify((det - (E_**2 - k_**2)**2).subs(B_, 0)) == 0
-assert sp.simplify(det - (E_**2 - k_**2)**2) != 0
-print("  CONTROL: at b = 0 the factors coincide, at b != 0 they do not      [fires]")
+# (A18) THE FRAME TURNS.  omega_{t,23} = -2b is the rate at which e^2 (along d_x) turns against the
+#       principal axes of the homogeneous member, which are FIXED: a constant change of torus basis
+#       diagonalises the metric for all time (Bianchi I).  Measured on the vacuum-Lambda background.
+import scipy.linalg as _sl
+def _torus(o, tt):
+    R_, Rd_, P_, Pd_, Q_, gm_ = o.sol(tt); e2 = R_*np.exp(P_)
+    return np.array([[e2, e2*Q_], [e2*Q_, e2*Q_**2 + R_**2/e2]])
+_w, _V = _sl.eigh(_torus(o6, 1.7), _torus(o6, 0.1))
+_off = max(abs((_V.T @ _torus(o6, tt) @ _V)[0, 1]) /
+           np.sqrt(abs((_V.T @ _torus(o6, tt) @ _V)[0, 0]*(_V.T @ _torus(o6, tt) @ _V)[1, 1]))
+           for tt in np.linspace(0, T6, 41))
+assert _off < 1e-10, _off
+print(f"  one constant basis change diagonalises the torus metric at all 41 sampled times:")
+print(f"     max |g_12|/sqrt(g_11 g_22) = {_off:.1e}  -- the principal axes are fixed      [measured]")
+# CONTROL: the coordinate basis does not -- c = 0.6 is a property of THIS basis
+assert abs(_torus(o6, 1.0)[0, 1]) > 1e-2
+print("  CONTROL: the coordinate basis is not diagonal (g_xy != 0 at c = 0.6)        [fires]")
+_v1 = _V[:, 0]
+def _angle(tt):
+    g_ = _torus(o6, tt); vol = np.sqrt(np.linalg.det(g_))
+    return np.arctan2(vol*(-_v1[1]), _v1 @ g_ @ np.array([1.0, 0.0]))
+_ts = np.linspace(0, T6, 4001)
+_ph = np.unwrap([_angle(tt) for tt in _ts])
+_bb = np.array([coeffs(o6, tt, 0.6)[2] for tt in _ts])
+_ratio = (np.gradient(_ph, _ts)/(2*_bb))[50:-50]
+assert np.max(np.abs(_ratio - 1)) < 1e-6, np.max(np.abs(_ratio - 1))
+print(f"  the d_x-adapted frame turns against the principal axes at rate 2b:")
+print(f"     (d phi/dt)/(2b) = 1 to {np.max(np.abs(_ratio-1)):.0e} over the run                 [measured]")
 
-# (A19) MEASURED on the vacuum background: the relative phase is 2 int b dt.
-assert abs(m6['rel'] - m6['pred']) < 1e-4, (m6['rel'], m6['pred'])
-assert abs(mm6['rel'] - mm6['pred']) < 1e-4
-print()
-print(f"  measured relative phase, c=+0.6 : {m6['rel']:+.6f}   "
-      f"against 2*int b dt = {m6['pred']:+.6f}")
-# CONTROL (A20): it must be BIG, or agreeing with a prediction of zero proves nothing.
+# (A19) and the chiralities' relative phase IS that turning angle.
+assert abs(m6['rel'] - m6['pred']) < 1e-4 and abs(mm6['rel'] - mm6['pred']) < 1e-4
+assert abs((_ph[-1] - _ph[0]) - m6['pred']) < 1e-6
+print(f"  measured relative phase of the two chiralities, c = +0.6: {m6['rel']:+.8f}")
+print(f"  angle the frame turns against the principal axes:         {_ph[-1]-_ph[0]:+.8f}")
 assert abs(m6['rel']) > 0.3
-# CONTROL (A21): at c = 0 it must vanish, and it must reverse with the sign of c.
-assert abs(m0['rel']) < 1e-9, m0['rel']
-assert abs(m6['rel'] + mm6['rel']) < 1e-6
-print(f"  CONTROL: c = 0 gives {m0['rel']:+.2e} and c -> -c reverses the sign  [fires]")
+assert abs(m0['rel']) < 1e-9 and abs(m6['rel'] + mm6['rel']) < 1e-6
+print("  CONTROL: c = 0 gives no phase and c -> -c reverses it                 [fires]")
+print("  ==> on the homogeneous member the splitting and the phase are the frame's own turning:")
+print("      in the principal frame b = 0 and the two chiralities are not distinguished.")
 
-# (A22) THE HONEST BOUNDARY, MEASURED: transverse momentum breaks the lock, because m_x is a mass
-#       and a mass breaks chirality.  The k_x = 0 result is about the transverse ZERO MODE.
-assert abs(mkx['rel'] - mkx['pred']) > 1e-2, (mkx['rel'], mkx['pred'])
-print(f"  BOUNDARY: at k_x = 0.9 the phase is {mkx['rel']:+.6f} against "
-      f"{mkx['pred']:+.6f} --")
-print("     the lock is EXACT in the transverse zero mode and broken by the")
-print("     transverse momenta, which are exactly the terms that break")
-print("     chirality.  The torus always carries k_x = k_y = 0.             [measured]")
+# (A20) the gauge-invariant content.  A frame rotation by theta(t,z) shifts (b_z, b_t) by
+#       -(theta_t, theta_z)/2 (C51), so the invariant is F = d_t b_t - d_z b_z, which vanishes here
+#       identically: b_t is built from c_z, and the homogeneous member has none.
+assert sp.simplify(b_t.subs(sp.Derivative(omg, z), 0)) == 0
+print("  on any z-independent member b_t = 0 and b_z = b_z(t): F = d_t b_t - d_z b_z = 0     [exact]")
+print("  The invariant, its holonomy H/4 on propagating members, and the chirality splitting")
+print("  it produces there are C51's.")
+
+# (A21) transverse momenta: the masses m_x g2 + m_y g3 mix the J sectors, so the frame reading
+#       is not the whole operator there -- measured.
+assert abs(mkx['rel'] - mkx['pred']) > 1e-2
+print(f"  BOUNDARY: at k_x = 0.9 the phase is {mkx['rel']:+.6f} against 2 int b dt = {mkx['pred']:+.6f}:")
+print("     the transverse masses turn with the frame and mix the two spins.          [measured]")
 
 print(); print(BAR)
-print("""VERDICT.  ** The Dirac sector on P11's unpolarised Gowdy--de Sitter member is built, and the
-open item's question has an answer: IT PROPAGATES. **  The characteristic cone is the light cone --
-independent of the twist and of the transverse momenta -- so nothing binds, against P14's wall modes
-which bind on a superpotential's sign change.  The leaf norm and the conserved spacetime Dirac norm
-are the SAME integral here, because the factor that flattens the reduced operator is the leaf's own
-volume element; P14's disagreement is at horizons this member does not have.
+print("""VERDICT.  ** The Dirac sector on the unpolarised Gowdy--de Sitter member is built, and it
+propagates. **  The characteristic cone is the light cone, independent of the twist and of the
+transverse momenta, so nothing binds, against P14's wall modes, which bind on a superpotential's sign
+change.  The leaf norm and the conserved spacetime Dirac norm are the same integral here, because the
+factor that flattens the reduced operator is the leaf's own volume element.
 
-** And the payoff the item did not ask for.  ** P11's conserved twist is not merely analogous to the
-fermion's chirality -- it IS a component of the spin connection the fermion moves in,
-omega_{t,23} = -(1/2) c e^{-2psi}, and it enters the Dirac operator ONLY on gamma^5.  The two
-chiralities carry opposite momentum shifts +/-b with b = c e^{-2psi}/4, so the orientation parity is
-a symmetry only as the JOINT operation c -> -c with gamma^5 -> -gamma^5.
-  ==> The graviton's handedness and the fermion's are ONE DATUM on this background -- which P11
-      argued from two sectors agreeing, and which is here one field's own dispersion relation.""")
+The twist is the (23) component of the spin connection, omega_{t,23} = -(1/2) c e^{-2psi}, and it
+enters the reduced operator only through the axial term, which acts on the transverse spin J as the
+spin--rotation coupling E = J b - s k.  On the homogeneous member it is the turning of the d_x-adapted
+frame against the fixed principal axes, and the two chiralities' relative phase is that turning angle:
+in the principal frame it is zero.  The gauge-invariant content of the twist is its field strength and
+its holonomy round the spatial circle, which vanish on every homogeneous member and on the propagating
+members are the graviton's helicity invariant (C51).""")
 print(BAR)

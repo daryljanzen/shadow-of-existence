@@ -211,4 +211,19 @@ for tt_ in [0.1, 0.3]:
     y = S.sol(tt_); dth = (theta(tt_ + 1e-5) - theta(tt_ - 1e-5))/2e-5
     check(abs(abs(dth) - abs(0.5*cc(y)*np.exp(-2*y[0]))) < 1e-6 and abs(dth) > 1e-3, f"frame twist = rotation rate of the adapted frame at t = {tt_}")
 
+print("[K] the handedness invariant: the enclosed area of the polarization loop")
+zg = np.linspace(0, 2*np.pi, 4001)
+def loop_area(P_, Q_):
+    return np.trapezoid(np.exp(P_)*np.gradient(Q_, zg), zg)
+def rebase(P_, Q_, A):
+    Mt = np.array([[np.exp(P_), np.exp(P_)*Q_], [np.exp(P_)*Q_, np.exp(P_)*Q_**2 + np.exp(-P_)]])
+    Mp = np.einsum('ai,abn,bj->ijn', A, Mt, A); return np.log(Mp[0, 0]), Mp[0, 1]/Mp[0, 0]
+Pl = 0.3*np.cos(zg) + 0.1*np.sin(2*zg); Ql = 0.4*np.sin(zg) - 0.05*np.cos(3*zg)
+A = np.array([[1.3, 0.4], [0.7, (1 + 0.28)/1.3]])
+H0 = loop_area(Pl, Ql)
+check(abs(loop_area(*rebase(Pl, Ql, A)) - H0) < 1e-6 and abs(H0) > 1e-2, f"H = {H0:.5f} unchanged by a unimodular change of torus basis")
+check(abs(loop_area(Pl, -Ql) + H0) < 1e-12, "H reversed by Q -> -Q")
+Pg, Qg = rebase(0.3*np.cos(zg), 0*zg, A)          # a polarized loop, seen in a tilted basis
+check(np.ptp(Qg) > 1e-2 and abs(loop_area(Pg, Qg)) < 1e-6, "H = 0 on a polarized loop in a tilted basis, though Q varies there")
+
 print(f"\nALL {ok} CHECKS PASS")
