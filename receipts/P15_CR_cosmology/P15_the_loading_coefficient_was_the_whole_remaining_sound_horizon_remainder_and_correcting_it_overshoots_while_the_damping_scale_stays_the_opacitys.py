@@ -219,16 +219,38 @@ check('Ⓔ④ the two that are `cc66`\'s are ROUTED and not edited, and the repl
       all(x in _reply for x in _stems) and _revid in _reply,
       '%d of 2 named in the reply, under %s' % (sum(1 for x in _stems if x in _reply), _revid))
 
-# ------------------------------------------------------------------- Ⓕ the second site, not repaired
-print('\nⒻ  A SECOND SITE CARRIES THE SAME LITERAL, AND IT IS NAMED RATHER THAN QUIETLY REPAIRED')
+# --------------------------------------------------------------- Ⓕ the second site, since repaired
+print('\nⒻ  A SECOND SITE CARRIED THE SAME LITERAL, AND `r8000` REPAIRED IT ON 69`s RULING 2')
 
-_rd = io.open(os.path.join(ROOT, 'storyboard_receipts', 'RD_diffusion_direct.py'),
-              encoding='utf-8').read()
-check('Ⓕ① `storyboard_receipts/RD_diffusion_direct.py` forms its OWN `Rb_rec` with the same rounded '
-      '`31500/(T/2.7)^4`, twice -- once per arm. ⇒ *It is a receipt that computes the diffusion '
-      'length directly, not the module ruling 1 names, and `ACOUSTIC_two_arm.py` imports only its '
-      'CONSTANTS. Repairing it is a second change to a second file and is carried, not folded in*',
-      _rd.count('31500*ombh2') == 2, '%d site(s)' % _rd.count('31500*ombh2'))
+#: ⛭ RESTATED at `r8000`.  This arm was written while the second site was CARRIED: it asserted the
+#:   rounded literal stood twice in the solver, which was the honest state at `r7998` and is a
+#:   sentence about a tree `69`'s ruling 2 of `r7999` then changed.  What the arm is FOR -- that the
+#:   second site is accounted for rather than quietly left -- is asserted here on the tree as it now
+#:   is: ONE function forms `R`'s coefficient, every `Rb_rec` the solver binds is formed by it, and
+#:   the literal survives only as that function's own off end.  ⇒ *Read off the parse tree, so a
+#:   reformatting of the solver cannot redden it and a second site reappearing cannot pass it.*
+import ast as _ast_rd                                                        # noqa: E402
+_rd_tree = _ast_rd.parse(io.open(os.path.join(ROOT, 'storyboard_receipts',
+                                              'RD_diffusion_direct.py'), encoding='utf-8').read())
+_rd_fn = [n for n in _ast_rd.walk(_rd_tree)
+          if isinstance(n, _ast_rd.FunctionDef) and n.name == 'rb_rec_of']
+_rd_binds = [n for n in _ast_rd.walk(_rd_tree) if isinstance(n, _ast_rd.Assign)
+             and any(getattr(t, 'id', '').startswith('Rb_rec') for t in n.targets)]
+_rd_by_fn = [n for n in _rd_binds if isinstance(n.value, _ast_rd.Call)
+             and getattr(n.value.func, 'id', None) == 'rb_rec_of']
+_rd_lit = [n for n in _ast_rd.walk(_rd_tree)
+           if isinstance(n, _ast_rd.Constant) and n.value == 31500]
+_rd_lit_in = [n for n in _ast_rd.walk(_rd_fn[0])
+              if isinstance(n, _ast_rd.Constant) and n.value == 31500] if _rd_fn else []
+check('Ⓕ① `storyboard_receipts/RD_diffusion_direct.py` formed its OWN `Rb_rec` from the same '
+      'rounded `31500/(T/2.7)^4`, twice -- once per arm -- and `r8000` repaired both on 69`s '
+      'ruling 2 of `r7999`, in the same change as the ninth recombination part. ⇒ *Every `Rb_rec` '
+      'the solver binds is now formed by ONE function, so the two sites cannot drift apart, and '
+      'the literal appears once in the file: inside that function, as its own off end*',
+      len(_rd_fn) == 1 and len(_rd_binds) >= 2 and len(_rd_binds) == len(_rd_by_fn)
+      and len(_rd_lit) == 1 and len(_rd_lit_in) == 1,
+      '%d definition(s), %d of %d bindings formed by it, %d occurrence(s) of the literal, %d inside'
+      % (len(_rd_fn), len(_rd_by_fn), len(_rd_binds), len(_rd_lit), len(_rd_lit_in)))
 
 print('\n' + '=' * 100)
 print('  %d checks, %d failed' % (18, len(FAILS)))

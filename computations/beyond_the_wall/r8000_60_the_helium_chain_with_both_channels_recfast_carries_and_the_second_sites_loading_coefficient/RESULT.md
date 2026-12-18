@@ -148,6 +148,39 @@ recommendation in `FOR_66_FROM_60.md`.
 * **Ⓓ③ HELD.** `k_D` moves `+0.157866` per cent at the reference's epoch and `+0.157861` at this
   side's own, against the 1.0 per cent registered; signed, and the sign is towards the reference.
 
+## Ⓔ — THE REDS, ENUMERATED THROUGH THE HIERARCHY SOLVER AS WELL
+
+69's instruction of `r7999`, from the red `70`'s nightly caught and `69` repaired on `main`.
+
+* **Ⓔ① HELD.** The population is the **import graph's reachable set**, closed over 4 rounds from the
+  two modules this change touches: **544 modules reached, of which 162 are receipts and were RUN**.
+  ⛔ *The first closure was wider and wrong: it followed a module name whose spelling several files
+  share (`cost.py`, `control.py`, one per revision directory) and so pulled in the ledger sweeps,
+  which read neither the solver nor the instrument. A stem carried by more than one file cannot be
+  followed without saying which file was meant, so **159 ambiguous stems are recorded as not
+  followed** — a disclosed narrowing, not a silent one. Receipt edges stay in the graph, because the
+  red `70`'s nightly caught reaches the solver through a producer that names an owner receipt.*
+* **Ⓔ③ HELD, and it is the point of the instruction.** `HIER_photon_hierarchy.py`, `HIER_CR.py`,
+  `RADSCAN.py` and `ROBUST_p1p2_scan.py` are in the graph by construction, and so is
+  `P15_the_lowell_sweep_…` — **the receipt `70`'s nightly caught is in the population**, where
+  `r7998`'s instrument-only enumeration could not have put it. ⌗ *The revision's own receipt is
+  named as EXCLUDED from the run: it reads the record this enumeration writes, so running it inside
+  the population would be circular. It is run on its own afterwards.*
+* **Ⓔ② HELD. Four reds out of 162, and only ONE is value-caused.**
+
+  | red | with both parts off | class |
+  |---|---|---|
+  | `C60_the_hier_composition_defect…` | red | **not value-caused** — the shallow clone's ancestry row, red at `r7998` too |
+  | `P15_the_fitted_onset_is_the_wrong_clocks_artefact…` | red | **not value-caused** — the same class, red at `r7998` too |
+  | `P15_the_loading_coefficient…` (`r7998`'s own) | red | **not value-caused** — its Ⓕ① asserted the second site was still carried, which ruling 2 changed |
+  | `C62_the_diffusion_signature_is_a_wash…` | **green** | ⛭ **VALUE-CAUSED**, the only one |
+
+  **The two pre-change reds are the same two `r7998` recorded**, so the change adds none of that
+  class. `r7998`'s own receipt is **repaired here**: its Ⓕ① now asserts what the arm is FOR on the
+  tree as it now is — one function forms `R`'s coefficient, every `Rb_rec` the solver binds is formed
+  by it, and the literal survives only as that function's own off end — read off the parse tree.
+  `C62` is `cc66`'s and is **routed, not edited**, with a patch measured green here and reverted.
+
 ## Ⓕ — THE CENSUS AND THE GATES
 
 * **Ⓕ① done.** `corpus/check_recombination_change.py`'s arm ⓻ is restated to the landed default: it

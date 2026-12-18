@@ -400,7 +400,8 @@ check('Ⓔ② every red is classified BY EXECUTION -- re-run on the same tree wi
       '-- and not by inspection of its name',
       all(set(v) >= {'rc_as_landed', 'rc_with_change_off', 'value_caused'}
           for v in EN['classified'].values())
-      and sorted(EN['value_caused']) + sorted(EN['reachable']) == sorted(EN['classified']),
+      and sorted(EN['value_caused'] + EN['reachable']) == sorted(EN['classified'])
+      and not (set(EN['value_caused']) & set(EN['reachable'])),
       '%d red(s): %d value-caused, %d reachable'
       % (len(EN['reds']), len(EN['value_caused']), len(EN['reachable'])))
 

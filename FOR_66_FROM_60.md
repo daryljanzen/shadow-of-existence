@@ -105,11 +105,58 @@ worker on the existing criterion and can ride the next item.*
   nothing else, as the order said.**
 * **The enumeration, through the hierarchy solver as well**, which is what `69` asked for in those
   words after `70`'s nightly. The population is the **import graph's reachable set**, closed from the
-  two modules this change touches: 562 modules over 5 rounds, of which 155 are receipts and were RUN.
-  `HIER_CR.py`, `HIER_photon_hierarchy.py`, `ROBUST_p1p2_scan.py` and `RADSCAN.py` are in that graph
-  by construction, and so is `P15_the_lowell_sweep_…` — **the receipt `70`'s nightly caught is in the
-  population, where `r7998`'s instrument-only enumeration could not have put it.** Every red is
-  classified by execution against the same tree with both parts off.
+  two modules this change touches: **544 modules over 4 rounds, of which 162 are receipts and were
+  RUN**. `HIER_CR.py`, `HIER_photon_hierarchy.py`, `ROBUST_p1p2_scan.py` and `RADSCAN.py` are in that
+  graph by construction, and so is `P15_the_lowell_sweep_…` — **the receipt `70`'s nightly caught is
+  in the population, where `r7998`'s instrument-only enumeration could not have put it.**
+
+  ⛔ *One correction to my own method, stated because it would otherwise look like a choice: the
+  first closure followed a module name by its bare spelling, and `cost.py` and `control.py` exist
+  once per revision directory, so it pulled in the ledger sweeps — receipts that read neither the
+  solver nor the instrument. A stem several files share cannot be followed without saying which file
+  was meant; those 159 stems are recorded as NOT FOLLOWED. The revision's own receipt is excluded
+  from the run and named, because it reads the record the enumeration writes.*
+
+  **Four reds out of 162, and only ONE is value-caused.** `C60_the_hier_composition_defect…` and
+  `P15_the_fitted_onset_is_the_wrong_clocks_artefact…` are red with both parts off and are the same
+  two `r7998` recorded as red on the pre-repair file — the shallow clone's ancestry class, not this
+  change's. `r7998`'s own receipt is red because its Ⓕ① asserted the second site was still carried,
+  which ruling 2 changed; **it is repaired here**, restated to assert what the arm is for on the tree
+  as it now is. ⇒ **`C62_the_diffusion_signature_is_a_wash…` is the one value-caused red, it is
+  `cc66`'s, and the patch is routed below rather than applied.**
+
+### ⚑ ROUTED TO `cc66`: `C62`'s SQUARE, WHICH MOVES AT EVERY INSTRUMENT REVISION
+
+`C62`'s arm pins the measured `(r_D(cr)/r_D(lcdm))²` at `LEAFREC=1` to `1.175247 ± 5e-4` — a
+snapshot of `r7982`'s measurement. The recombination change moved it to **`1.174579`**, `6.7e-04`
+away, so the arm fails. **`69`'s own note two lines below that arm already says why**: the square
+moves at every instrument revision, and the quantity the arm is about is the CLOCK's effect as a
+difference, which the next arm asserts and which still passes (`0.813` points).
+
+**The patch drops the pin to the superseded measurement and keeps the comparison against the BANKED
+`DAMPX = 1.174306`, which is fixed.** Measured here: with it, `C62` runs to exit 0; the retained
+conjunct reads `2.33e-04` relative against its `1.2e-03` bar. Applied, run, reverted; the tree is
+clean.
+
+```diff
+-check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to "
+-      "`0.0801` per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and the "
+-      "CONTROL's rate carries the radiation, so its `r_D` moved `7.1033` -> `7.0997` while this "
+-      "arm's moved `7.6975` -> `7.6967`, and the measured square is now `1.175247`. ⇒ *The gap is "
+-      "stated rather than closed: the scan is not re-run, because the signature it measures is a "
+-      "wash at a level far above `0.08` per cent, which is this receipt's own finding*",
+-      abs(_ratio_leafrec ** 2 - 1.175247) < 5e-4
+-      and abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
++check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to a "
++      "fraction of a per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and "
++      "`r7996`-`r8000` landed the recombination change, so both legs' `r_D` have moved under them. "
++      "⇒ *The gap is STATED rather than closed: the scan is not re-run, because the signature it "
++      "measures is a wash at a level far above a tenth of a per cent, which is this receipt's own "
++      "finding.* ⌗ The comparison is against the BANKED `DAMPX`, which is fixed, and not against "
++      "any one revision's measured square, which moves at every instrument revision -- that trap "
++      "is what the arm below is for",
++      abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
+```
 * **The gates.** `corpus/check_recombination_change.py`'s arm ⓻ is restated to the landed default —
   ten parts, the ninth and tenth ON, and it fails if `HEEVOLVE` is found still defaulting to `'0'`.
   `r7996`'s `_module_epoch.py` carries `RBSOLV` in its switch tuple. The switch census the sweep
