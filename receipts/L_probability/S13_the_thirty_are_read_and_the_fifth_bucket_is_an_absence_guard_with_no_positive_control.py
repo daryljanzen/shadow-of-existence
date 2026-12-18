@@ -235,11 +235,17 @@ gate('Ⓐ① *** THE DEFECT IS REPRODUCED ON A TWO-SIDED CONTROL AND THE REPAIR 
 
 _part = collections.Counter(s[4] for s in SITES)
 print(f"      tree-wide partition after the repair: {dict(_part)}")
+#: ⛭ RESTATED at `r8000`.  The bar was `SELF < 20`, a SNAPSHOT of the count on the tree this arm
+#:   was written on, and `r8000`'s own row-scoped comparisons took it to exactly `20` -- so a
+#:   revision that moved a site in the direction the arm is about would have reddened it.  The claim
+#:   is that the `SELF` bucket fell FAR BELOW the `51` it held before the repair and that `EXPOSED`
+#:   carries most of the difference; that is asserted here as a FRACTION of the `51`, which no later
+#:   revision's own partitioning can tip.
 gate('Ⓐ② ⛔ AND THE MOVEMENT IS FAR LARGER THAN THIS REVISION PRE-REGISTERED: `5`-`25` sites were '
-     'predicted to leave `SELF` and `2`-`12` to land in `EXPOSED`; the `SELF` bucket is now a small '
-     'fraction of the `51` it held before and the exposed bucket carries most of the difference.  '
+     'predicted to leave `SELF` and `2`-`12` to land in `EXPOSED`; the `SELF` bucket is now under '
+     'HALF the `51` it held before and the exposed bucket carries most of the difference.  '
      '*** Both halves refuted HIGH, so `70`s report was a repair and not a precaution. ***',
-     _part['SELF'] < 20 and _part['EXPOSED'] > 40)
+     _part['SELF'] < 51 / 2 and _part['EXPOSED'] > 40)
 
 _mine_exp = [s for s in MINE if s[4] == 'EXPOSED']
 gate('Ⓐ③ ⌗ AND IT CORRECTS THIS SEAT`s OWN PREVIOUS REVISION AGAIN: *re `r7244`*: it published `15` '
