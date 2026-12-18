@@ -113,9 +113,15 @@ def main():
     t0 = time.time()
     print(__doc__)
     reach, names, rounds, ambiguous = closure()
+    #: ⛔ the revision's OWN receipt is in the closure and is NOT run here: it reads the record this
+    #:   file writes, so running it inside the population would be circular -- it would be red for
+    #:   the want of a file that does not exist until this run ends.  It is named as excluded and
+    #:   run on its own afterwards, which is where its result belongs.
+    own = [f for f in reach if 'ninth_part_is_recfasts_whole_helium_chain' in os.path.basename(f)]
     receipts = sorted(f for f in reach
                       if (os.sep + 'receipts' + os.sep) in f
-                      and not os.path.basename(f).startswith('_'))
+                      and not os.path.basename(f).startswith('_')
+                      and f not in own)
     print('  closure: %d module(s) over %d round(s); %d module name(s) in the graph'
           % (len(reach), rounds, len(names)), flush=True)
     print('  of those, %d are receipts and will be RUN' % len(receipts), flush=True)
@@ -126,6 +132,7 @@ def main():
                closure_size=len(reach), rounds=rounds, module_names=names,
                ambiguous_stems_not_followed=ambiguous,
                hierarchy_modules_in_graph=hier,
+               own_receipt_excluded=[os.path.relpath(f, ROOT) for f in own],
                reached={os.path.relpath(f, ROOT): why for f, why in sorted(reach.items())})
     res, reds = {}, []
     for i, f in enumerate(receipts, 1):
