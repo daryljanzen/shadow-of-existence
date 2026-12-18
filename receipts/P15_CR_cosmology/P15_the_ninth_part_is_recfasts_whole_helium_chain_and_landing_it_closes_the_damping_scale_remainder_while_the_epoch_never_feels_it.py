@@ -87,25 +87,55 @@ check('Ⓜ③ the chain`s own pieces are FUNCTIONS of this module, not a copy of
       {'alpha_He_s', 'alpha_He_t', '_saha_joint', '_he3_of', '_dxHe'} <= _fns,
       'present: %s' % ', '.join(sorted({'alpha_He_s', 'alpha_He_t', '_saha_joint', '_he3_of',
                                         '_dxHe'} & _fns)))
+#: ⛭ the channel set is read off the PARSE TREE -- the keyword's default and the thresholds the
+#:   body compares `flag` against -- and not out of the file's text, so a reformatting of the
+#:   solver cannot redden this arm and a change of threshold cannot pass it.
+_defaults = {}
+for _fn in [n for n in ast.walk(TREE) if isinstance(n, ast.FunctionDef)]:
+    _args = _fn.args.args + _fn.args.kwonlyargs
+    _defs = ([None]*(len(_fn.args.args) - len(_fn.args.defaults)) + list(_fn.args.defaults)
+             + list(_fn.args.kw_defaults))
+    for _a, _d in zip(_args, _defs):
+        if isinstance(_d, ast.Constant):
+            _defaults[(_fn.name, _a.arg)] = _d.value
+_dxhe = [n for n in ast.walk(TREE) if isinstance(n, ast.FunctionDef) and n.name == '_dxHe']
+_thresholds = sorted({c.comparators[0].value
+                      for n in (_dxhe or [])
+                      for c in ast.walk(n)
+                      if isinstance(c, ast.Compare) and isinstance(c.left, ast.Name)
+                      and c.left.id == 'flag' and isinstance(c.ops[0], ast.GtE)
+                      and isinstance(c.comparators[0], ast.Constant)})
 check('Ⓜ④ RECFAST`s `Heswitch` is threaded as `he_flag`, so the CHANNEL SET is a measurable of this '
       'module and not of a copy of it -- the two extra channels are reached at `flag >= 2` and '
-      '`flag >= 3`, with the triplet`s own continuum at `flag >= 5`',
-      'he_flag=6' in SRC and 'heflag=6' in SRC
-      and 'if flag >= 2 and (1.0-xH) > 1e-12:' in SRC
-      and 'if flag >= 3 and neutral > 0.0' in SRC
-      and 'if flag >= 5 and (1.0-xH) > 1e-12:' in SRC,
-      'the three channel gates are in the solver')
+      '`flag >= 3`, with the triplet`s own continuum at `flag >= 5`, and the landed default is the '
+      'full chain `6`, which is CAMB`s own',
+      _defaults.get(('xe_history', 'he_flag')) == 6
+      and _defaults.get(('_dxHe', 'heflag')) == 6
+      and _thresholds == [2, 3, 5],
+      'defaults %r / %r, thresholds %r' % (_defaults.get(('xe_history', 'he_flag')),
+                                           _defaults.get(('_dxHe', 'heflag')), _thresholds))
 
 _rb = [n for n in ast.walk(TREE) if isinstance(n, ast.FunctionDef) and n.name == 'rb_rec_of']
-_rb_calls = sum(1 for n in ast.walk(TREE) if isinstance(n, ast.Call)
-                and getattr(n.func, 'id', None) == 'rb_rec_of')
-_literal_sites = SRC.count('31500')
-check('Ⓜ⑤ ruling 2`s repair is ONE function used at BOTH sites, and the rounded literal survives '
-      'nowhere else in the file -- its only occurrence is that function`s own off end',
-      len(_rb) == 1 and _rb_calls == 2 and _literal_sites == 1
-      and "31500 * ombh2 / (T0 / 2.7) ** 4 / (1 + z_rec)" in SRC,
-      '%d definition(s), %d call site(s), %d occurrence(s) of the literal'
-      % (len(_rb), _rb_calls, _literal_sites))
+_rb_calls = [n for n in ast.walk(TREE) if isinstance(n, ast.Call)
+             and getattr(n.func, 'id', None) == 'rb_rec_of']
+#: ⛭ the comparison is scoped to the file's OWN rows: every name the solver binds whose target is
+#:   an `Rb_rec…` must be formed by `rb_rec_of`, so the count is not an equality on a set another
+#:   seat can move but an identity between two readings of this file's assignments.
+_rb_targets = [n for n in ast.walk(TREE) if isinstance(n, ast.Assign)
+               and any(getattr(t, 'id', '').startswith('Rb_rec') for t in n.targets)]
+_rb_by_call = [n for n in _rb_targets if isinstance(n.value, ast.Call)
+               and getattr(n.value.func, 'id', None) == 'rb_rec_of']
+#: and the rounded literal is read as a NUMBER off the tree, not as a quoted expression
+_lit = [n for n in ast.walk(TREE) if isinstance(n, ast.Constant) and n.value == 31500]
+_lit_in_rb = [n for n in ast.walk(_rb[0]) if isinstance(n, ast.Constant)
+              and n.value == 31500] if _rb else []
+check('Ⓜ⑤ ruling 2`s repair is ONE function, and EVERY `Rb_rec` the solver binds is formed by it, '
+      'so the two sites cannot drift apart; the rounded literal appears once in the whole file and '
+      'that occurrence is inside the function, as its own off end',
+      len(_rb) == 1 and len(_rb_targets) == len(_rb_by_call) and len(_rb_targets) >= 2
+      and len(_lit) == 1 and len(_lit_in_rb) == 1,
+      '%d definition(s), %d of %d bindings formed by it, %d occurrence(s) of the literal, %d of '
+      'them inside' % (len(_rb), len(_rb_by_call), len(_rb_targets), len(_lit), len(_lit_in_rb)))
 
 # ─────────────────────────────────────────── Ⓝ the coefficient, recomputed here from the constants
 print('\nⓃ  THE COEFFICIENT, RECOMPUTED HERE AND COMPARED WITH THE INSTRUMENT\'S')
@@ -171,10 +201,17 @@ check('Ⓐ② `x_HeIII` agrees to the same bar -- so the stage `r7996` ① found
       float(CH['states']['x_HeIII']['worst_abs']) < 1e-05,
       'worst %s at z = %s' % (CH['states']['x_HeIII']['worst_abs'],
                               CH['states']['x_HeIII']['at_z']))
-if float(CH['states']['x_H']['worst_abs']) < 1e-05:
-    check('Ⓐ③ `x_H` agrees to the same bar', True, CH['states']['x_H']['worst_abs'])
-else:
-    refuted('Ⓐ③ `x_H` agrees with the bank`s to `1e-05`',
+_xh, _xh_alpha = (float(CH['states']['x_H']['worst_abs']),
+                  float(CH['gaussian_on_alpha']['x_H_worst_abs']))
+#: ⛭ ONE arm, a DISJUNCTION, and it can fail: `x_H` must reproduce the bank on ONE of the two
+#:   placements of the double Gaussian.  If neither did, the chain itself would be wrong and this
+#:   would go red -- which is the thing the refutation below has to be measured against.
+check('Ⓐ③ `x_H` reproduces cc66`s bank to `1e-05` on ONE of the two placements of the double '
+      'Gaussian -- so whatever the miss as landed, it is the PLACEMENT and not the chain',
+      _xh < 1e-05 or _xh_alpha < 1e-05,
+      'as landed %.6e, on alpha %.6e' % (_xh, _xh_alpha))
+if _xh >= 1e-05:
+    refuted('Ⓐ③ `x_H` agrees with the bank`s to `1e-05` AS LANDED',
             'the double Gaussian`s PLACEMENT, measured: the same chain with the same four read '
             'numbers on `alpha` instead of the escape rate lands `x_H` at `%s` of the bank, inside '
             'the bar, while the total against CAMB is unchanged -- so the whole of the miss is '
