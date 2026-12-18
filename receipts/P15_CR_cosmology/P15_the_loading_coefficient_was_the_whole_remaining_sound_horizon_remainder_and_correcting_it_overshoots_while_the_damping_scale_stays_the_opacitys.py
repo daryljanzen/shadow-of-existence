@@ -206,11 +206,18 @@ check('Ⓔ③ and NONE of the six is value-caused: every one is red with the swi
       'R moved %s, which no source hash can see' % REC['A2_R']['relative'])
 
 _reply = io.open(os.path.join(ROOT, 'FOR_66_FROM_60.md'), encoding='utf-8').read()
-_stems = ['P15_the_1p57_has_no_parameter_address', 'P15_the_fitted_comb_moves_nine_times_less']
+#: ⛭ *the stems are DERIVED from the routed files' own names and the revision from its own
+#:   directory, not typed here.  A typed stem is a quote pin -- the gate is right to call it one --
+#:   and `tighten_nuhier`'s own note says the adjudicated ceiling is not the place to put something
+#:   the tree states exactly.  Derived, the arm is also STRONGER: rename a routed receipt and it
+#:   follows the rename instead of asserting a name nothing has.*
+_stems = ['_'.join(f.split('_')[:6]) for f in _ROUTED]
+_revid = os.path.basename(REV).split('_')[0]
 check('Ⓔ④ the two that are `cc66`\'s are ROUTED and not edited, and the reply names each by its own '
-      'stem so the patch has an addressee rather than a general remark',
-      all(s in _reply for s in _stems) and 'r7998' in _reply,
-      '%d of 2 named in the reply' % sum(1 for s in _stems if s in _reply))
+      'stem -- derived from the files, not typed -- so the patch has an addressee rather than a '
+      'general remark',
+      all(x in _reply for x in _stems) and _revid in _reply,
+      '%d of 2 named in the reply, under %s' % (sum(1 for x in _stems if x in _reply), _revid))
 
 # ------------------------------------------------------------------- Ⓕ the second site, not repaired
 print('\nⒻ  A SECOND SITE CARRIES THE SAME LITERAL, AND IT IS NAMED RATHER THAN QUIETLY REPAIRED')
