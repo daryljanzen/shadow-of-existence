@@ -68,3 +68,26 @@ moves the limit of record (`213.48` meV) or the reference's own `33.980256`, and
 crossing is reported as the end of a flat stretch, not as a measurement of a constraint.
 
 **Receipt:** `receipts/P15_CR_cosmology/P15_the_references_crossing_is_set_by_its_cmb_half_and_lensing_alone_is_eleven_times_looser_and_nearly_flat.py` — **24 arms, 0 failed.**
+
+## A THIRD CORRECTION, FOUND BY CI AND NOT BY MY READING
+
+The receipt was **the assertion census's 1-of-1373**: `ASSERTION CENSUS: 1 of 1373 registered
+receipt(s) carry NO check at all (baseline 0)`, and the fast tier failed on it.
+
+It was not a receipt that could not fail — it collected failures and exited non-zero on them. It was
+a failure path **the corpus's own rule could not SEE**. `corpus/acting_check.py` accepts an explicit
+`assert`, a bare `SystemExit(1)`, or a collection matching `fail\w*\.append(` together with a
+non-zero exit. This receipt collected into `_bad` and ended `raise SystemExit(1 if _bad else 0)`,
+which matches neither the COLLECT name nor the bare-`SystemExit(1)` form — so the census counted it
+as carrying no check, and the local batch could not catch it because `check_receipts` is one of the
+twelve gates `turn_gates.sh` defers to CI.
+
+The list is now `_failed` and the exit is a bare `raise SystemExit(1)` on the failure branch, with
+the reason written where the list is defined. The census, reproduced locally with the gate's own
+`index_stems` construction rather than with resolved globs, reads **`0 of 1373` against a baseline of
+`0`**, and `check_receipts` runs green end to end (`No hollow assertions`, rc 0). The arms, their
+count and every figure are unchanged.
+
+⌗ *Three passes, three corrections of this shape: a pin a gate cannot read, a row that registers one
+receipt of two, and now a failure path a rule cannot see. The figures were right each time; what was
+wrong each time was the receipt's legibility to the corpus's own instruments.*

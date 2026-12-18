@@ -83,6 +83,18 @@ its own failability — the record perturbed, a named pin watched to bite, the f
 byte with the count asserted. Local batch `PASS=128 FAIL=0 UNRUN=0`; quote pins report **no new key**;
 appendices regenerated (1371 corpus receipts) and the PDF rebuilt at **475 pages**.
 
+⌗ **And a third correction, CI's and not my reading's.** The receipt was the assertion census's
+**1-of-1373**: not a receipt that could not fail, but a failure path `corpus/acting_check.py` could
+not SEE. It collected into `_bad` and ended `raise SystemExit(1 if _bad else 0)`, matching neither
+the COLLECT name `fail\w*\.append(` nor the bare `SystemExit(1)`; the local batch could not catch it
+because `check_receipts` is one of the twelve gates `turn_gates.sh` defers to CI. The list is now
+`_failed` and the failure branch raises a bare `SystemExit(1)`, with the reason written where it is
+defined; the census, reproduced locally with the gate's own `index_stems` construction, reads
+**`0 of 1373` against a baseline of `0`**. Arms, count and figures unchanged. **Three passes, three
+corrections of one shape — a pin a gate cannot read, a row registering one receipt of two, a failure
+path a rule cannot see. The figures were right each time; the legibility to your instruments was
+not.**
+
 **② — item `(55)` ② — stays STOOD BY** on your own instruction until `60` re-banks Δ after the helium
 change (`r8000` ②). Nothing in this pass touches it.
 

@@ -47,7 +47,12 @@ CMB, LENS = J['halves']['cmb'], J['halves']['lens']
 FULL = dict(zip(J['full_profile']['nodes'], J['full_profile']['delta']))
 REF = J['reference_crossing_meV']
 
-_ran, _bad = [], []
+#: ** `_failed`, not the name this receipt first used: a failure path the corpus's own rule
+#: cannot SEE is one the ASSERTION CENSUS counts as absent.  `corpus/acting_check.py`'s
+#: COLLECT reads `fail\w*\.append(` and its EXPLICIT reads a bare `SystemExit(1)`; this
+#: receipt collected into a list named otherwise and exited on a conditional SystemExit, so
+#: the census read it as 1-of-1373 carrying NO check -- CI's real finding about a real gap.
+_ran, _failed = [], []
 
 
 def arm(name, ok, got=None):
@@ -55,7 +60,7 @@ def arm(name, ok, got=None):
     print('  [%s] %s%s' % ('PASS' if ok else 'FAIL', name, ('   (%s)' % got) if got else ''))
     _ran.append(name)
     if not ok:
-        _bad.append(name)
+        _failed.append(name)
     return bool(ok)
 
 
@@ -217,8 +222,9 @@ arm('Z1 the pins are FAILABLE: moving the recorded CMB-half crossing breaks B1, 
     'pin bit, %d bytes restored identically' % _n)
 
 print()
-print('  %d arm(s) ran, %d failed' % (len(_ran), len(_bad)))
-if _bad:
-    for b in _bad:
+print('  %d arm(s) ran, %d failed' % (len(_ran), len(_failed)))
+if _failed:
+    for b in _failed:
         print('    FAILED: %s' % b)
-raise SystemExit(1 if _bad else 0)
+    raise SystemExit(1)
+raise SystemExit(0)
