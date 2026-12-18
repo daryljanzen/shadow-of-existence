@@ -59,8 +59,14 @@ sys.path.insert(0, R7870)
 sys.path.insert(0, R7940)
 import envelope_closed as EC                                                   # noqa: E402,F401
 
-os.environ['POL_DIR'] = os.path.join(R7884, '_legs', 'pol_full')
-os.environ['PPGRID'] = os.path.join(R7884, '_legs', 'pp_full')
+#: ⛭⛭ `r8002`+60 — ** AN ALREADY-SET `POL_DIR` OR `PPGRID` IS HONOURED, so Δ can be re-formed on a
+#:    LEG without a copy of this file existing anywhere. **  *Unset, each is `r7884`'s own composite,
+#:    which is what every landed read of this file means; `r8002` ① points them at its own leg and
+#:    reports `pol_dir` in the record, as this file already did.*
+#:   ⛔ *A second copy of this file with two paths changed is exactly the drift `r7866`'s generator
+#:    header warns about, so the knob goes here instead.*
+os.environ.setdefault('POL_DIR', os.path.join(R7884, '_legs', 'pol_full'))
+os.environ.setdefault('PPGRID', os.path.join(R7884, '_legs', 'pp_full'))
 sys.path.insert(0, R7846)
 import model3 as M3                                                            # noqa: E402
 import distances as DI                                                         # noqa: E402,F401
