@@ -4958,5 +4958,16 @@
     "since": "9e4bf4101964c95a1c5a34f1eaa5735fa677d188"
    }
   }
+ },
+ "main": {
+  "suite": {
+   "receipts/P07_CR_framework/I7_conserved_charge_carries_three_objects_and_one_denies_the_others.py": {
+    "gates": [
+     "the papers that carry two senses of the"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50369292542",
+    "since": "c0504f862348314640caddf969a9567ae57517ea"
+   }
+  }
  }
 }
