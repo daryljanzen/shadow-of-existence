@@ -658,6 +658,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_on_the_arm_of_record_the_peak_heights_and_chi2_both_put_the_licensed_build_nearer_the_control_than_the_forbidden_one_at_the_grid_bases.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_po87s_list_grew_to_33_and_not_one_arrival_is_evidence_and_repointing_the_control_to_plancks_omega_c_moves_the_0_918_to_0_957.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
@@ -676,6 +681,11 @@
    "receipts/P15_CR_cosmology/P15_the_acoustic_contrast_is_not_in_the_source_and_the_projection_makes_it_without_the_distance.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50394146068",
     "since": "32ee6cafd66c552b254d46c2ee077c82c812b10b",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_adjudicated_endpoints_verdict_is_arm_independent_and_the_penalty_the_paper_prints_is_not.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_amplitude_double_count_is_immaterial_because_marginalising_removes_it_and_the_dropped_term_is_too_small_to_explain_the_hessian_gap.py": {
@@ -728,6 +738,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_cold_read_finds_two_bounds_true_of_their_receipts_and_false_of_the_figures_printed_as_their_evidence.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_combs_resolution_is_four_multipoles_and_the_skys_own_value_lies_outside_the_family.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50394146068",
     "since": "32ee6cafd66c552b254d46c2ee077c82c812b10b",
@@ -773,9 +788,19 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_free_streaming_knob_is_common_to_both_arms_and_the_switch_sweep_finds_no_further_shadow.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_frozen_build_measured_on_the_one_rate_is_3_3_not_the_carried_3_4_and_theta_star_at_the_combs_own_point_is_plus_4_8_sigma.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_frozen_lensing_direction_is_per_cent_wrong_per_bandpower_and_a_four_thousandth_of_a_chi2_in_the_score_so_the_held_parameter_channel_is_real.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_full_range_lensed_comparison_is_the_unfavourable_one_and_the_control_is_nearly_camb.py": {
@@ -791,6 +816,11 @@
    "receipts/P15_CR_cosmology/P15_the_hierarchys_validation_legs_confirm_on_a_second_fitter_so_verdict_A_is_joint_and_two_of_the_twelve_pair_comparisons_cannot_discriminate.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_in_force_refit_reproduces_on_a_second_arm_so_po24s_rewritten_clause_is_discharged.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_joint_data_fitted_and_the_adjudicated_endpoint_refits_level_with_lcdm_while_the_geometric_part_ratio_does_not.py": {
@@ -833,6 +863,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_low_multipole_depth_gap_closes_and_two_defects_were_cancelling.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_low_multipole_depths_on_the_one_rate_at_every_l_from_2_to_8_and_the_cross_validation_becomes_3_0_and_the_reversal_is_the_ladders.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
@@ -851,6 +886,11 @@
    "receipts/P15_CR_cosmology/P15_the_matter_temperature_equation_is_limited_by_the_cancellation_in_its_own_temperature_difference_and_the_compton_ratio_has_a_ceiling_at_one_half.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50394146068",
     "since": "32ee6cafd66c552b254d46c2ee077c82c812b10b",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_ninth_part_is_recfasts_whole_helium_chain_and_landing_it_closes_the_damping_scale_remainder_while_the_epoch_never_feels_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_onset_bracket_family_is_latent_everywhere_and_was_live_in_one_place.py": {
@@ -933,6 +973,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_route_from_the_handover_amplitude_to_the_spectral_parameters_is_already_in_print_as_the_hbar_sentence_so_the_tilt_passes_exactly_and_horn_two_cannot_carry_it_at_all.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_second_read_confirms_the_anchored_self_ruler_and_the_pure_offset_but_the_rounding_changes_which_parameter_the_two_agree_least_about.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
@@ -948,6 +993,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_six_cosines_agree_to_four_nines_on_the_tilt_and_least_on_the_matter_density_and_two_defects_in_the_earlier_bank_are_why.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_source_route_is_faithful_because_the_imposed_ratio_applies_the_damping_exponent_once_and_the_instruments_own_exponent_is_one_point_seven.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
@@ -956,6 +1006,11 @@
    "receipts/P15_CR_cosmology/P15_the_spread_was_not_like_for_like_and_fourpi_moves_none_of_the_six_but_it_breaks_a_closure_the_sweep_did_not_look_for.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_stellar_half_of_po93s_gate_is_measured_at_the_turnaround_radius_and_the_gas_half_is_not.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50400121020",
+    "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_term_mix_has_the_shape_the_offset_needs_and_over_delivers_its_size.py": {
