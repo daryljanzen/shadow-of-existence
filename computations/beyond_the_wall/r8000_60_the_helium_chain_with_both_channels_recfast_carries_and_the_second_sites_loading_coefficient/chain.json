@@ -1,0 +1,381 @@
+{
+ "bank": "computations/beyond_the_wall/r7997_cc66_heliums_two_ionisation_states_for_the_ninth_part_and_the_second_fit_of_the_repaired_limit/helium_for_sixty.npz",
+ "chain": {
+  "channel_sets": {
+   "continuum": {
+    "at_z": "1997.0",
+    "cc66_own": "0.006956842849117795",
+    "worst_rel": "0.00695675343576907"
+   },
+   "full": {
+    "at_z": "1953.0",
+    "cc66_own": "0.001165759100342001",
+    "worst_rel": "0.0011656480310908712"
+   },
+   "singlet": {
+    "at_z": "1798.0",
+    "cc66_own": "0.016660251138950866",
+    "worst_rel": "0.01666027871961573"
+   },
+   "two_channels_share_per_cent": "93.00343019040585"
+  },
+  "f_He": {
+   "bank": "0.08196824866986409",
+   "relative": "8.986721091730487e-07",
+   "solver": "0.081968322332443"
+  },
+  "fudge": {
+   "cc66_moves_in_z": "59.67977124754157",
+   "midpoint_at_one": "1959.9104091582315",
+   "midpoint_at_read": "2019.59071904228",
+   "moves_in_z": "-59.680309884048484",
+   "read": "0.8472367977"
+  },
+  "gaussian_on_alpha": {
+   "at_z": "1500.0",
+   "total_worst_rel": "0.0011656480333233077",
+   "x_H_worst_abs": "9.743343141188632e-07"
+  },
+  "grid_is_the_banks": true,
+  "probe": "chain",
+  "seconds": 10.9,
+  "states": {
+   "x_H": {
+    "at_z": "1500.0",
+    "worst_abs": "0.0005638864723569448"
+   },
+   "x_HeII": {
+    "at_z": "1867.0",
+    "worst_abs": "1.86559873700462e-07"
+   },
+   "x_HeIII": {
+    "at_z": "8000.0",
+    "worst_abs": "7.365809587267513e-08"
+   }
+  },
+  "switches": {
+   "HEEVOLVE": true,
+   "HEMASS": true,
+   "RBSOLV": true,
+   "RECALPHA": true,
+   "RECGAUSS": true,
+   "RECLEV": true,
+   "RECMH": true,
+   "RECNE": true,
+   "RECSTART": true,
+   "RECTM": true
+  },
+  "total": {
+   "at_z": "1953.0",
+   "cc66_own": "0.001165759100342001",
+   "worst_rel_vs_camb": "0.0011656480310908712",
+   "worst_rel_vs_cc66": "0.0005900002205730948"
+  },
+  "transitions": {
+   "cc66_he2": "2019.590094909957",
+   "cc66_he3": "5898.972072782814",
+   "he2_to_he1": "2019.59071904228",
+   "he3_to_he2": "5898.972088727219"
+  }
+ },
+ "coeff_off": {
+  "bit_identical": true,
+  "coeff_coded": "30337.57513792605",
+  "coeff_exact": "30327.839906569996",
+  "og_h2_phys_instrument": "2.4729753332598068e-05",
+  "og_h2_phys_solver": "2.4729753332598068e-05",
+  "probe": "coeff",
+  "relative_fall": "0.00032089681893809896",
+  "seconds": 0.4,
+  "sites": [
+   {
+    "in_force": "0.6221024437028194",
+    "literal": "0.6221024437028194",
+    "off_is_literal": true,
+    "ombh2": 0.02237,
+    "on_is_repaired": null,
+    "relative_fall": "0.00032089681893798794",
+    "repaired": "0.6219028130075817",
+    "z_rec": 1089.9
+   },
+   {
+    "in_force": "0.6156335009690758",
+    "literal": "0.6156335009690758",
+    "off_is_literal": true,
+    "ombh2": 0.02218,
+    "on_is_repaired": null,
+    "relative_fall": "0.000320896818938321",
+    "repaired": "0.6154359461369829",
+    "z_rec": 1092.0
+   }
+  ],
+  "switches": {
+   "HEEVOLVE": true,
+   "HEMASS": true,
+   "RBSOLV": false,
+   "RECALPHA": true,
+   "RECGAUSS": true,
+   "RECLEV": true,
+   "RECMH": true,
+   "RECNE": true,
+   "RECSTART": true,
+   "RECTM": true
+  }
+ },
+ "coeff_on": {
+  "bit_identical": true,
+  "coeff_coded": "30337.57513792605",
+  "coeff_exact": "30327.839906569996",
+  "og_h2_phys_instrument": "2.4729753332598068e-05",
+  "og_h2_phys_solver": "2.4729753332598068e-05",
+  "probe": "coeff",
+  "relative_fall": "0.00032089681893809896",
+  "seconds": 0.4,
+  "sites": [
+   {
+    "in_force": "0.6219028130075817",
+    "literal": "0.6221024437028194",
+    "off_is_literal": null,
+    "ombh2": 0.02237,
+    "on_is_repaired": true,
+    "relative_fall": "0.00032089681893798794",
+    "repaired": "0.6219028130075817",
+    "z_rec": 1089.9
+   },
+   {
+    "in_force": "0.6154359461369829",
+    "literal": "0.6156335009690758",
+    "off_is_literal": null,
+    "ombh2": 0.02218,
+    "on_is_repaired": true,
+    "relative_fall": "0.000320896818938321",
+    "repaired": "0.6154359461369829",
+    "z_rec": 1092.0
+   }
+  ],
+  "switches": {
+   "HEEVOLVE": true,
+   "HEMASS": true,
+   "RBSOLV": true,
+   "RECALPHA": true,
+   "RECGAUSS": true,
+   "RECLEV": true,
+   "RECMH": true,
+   "RECNE": true,
+   "RECSTART": true,
+   "RECTM": true
+  }
+ },
+ "dimension": {
+  "HEEVOLVE=0 RECTM=0": [
+   1
+  ],
+  "HEEVOLVE=0 RECTM=1": [
+   2
+  ],
+  "HEEVOLVE=1 RECTM=0": [
+   2
+  ],
+  "HEEVOLVE=1 RECTM=1": [
+   3
+  ],
+  "off_end_identical": {
+   "RECTM=0": {
+    "f_He_identical": true,
+    "nH0_identical": true,
+    "n_points": 4000,
+    "xH_identical": true,
+    "xe_total_identical": true,
+    "z_identical": true
+   },
+   "RECTM=1": {
+    "f_He_identical": true,
+    "nH0_identical": true,
+    "n_points": 4000,
+    "xH_identical": true,
+    "xe_total_identical": true,
+    "z_identical": true
+   }
+  }
+ },
+ "epoch": {
+  "nine_off": {
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.13973063999275684",
+    "k_D_at_this_side_own_epoch": "0.13972848609791294",
+    "k_D_gap_at_the_reference_epoch": -0.0015824639262834728,
+    "k_D_gap_at_this_side_own_epoch": -0.0015978541541040725,
+    "r_D_at_the_reference_epoch": "7.156626492599165",
+    "r_D_at_this_side_own_epoch": "7.156736810984003",
+    "r_s_gap": -2.2665195450466413e-06
+   },
+   "gap_to_camb": -0.0036532427773181553,
+   "rulers": {
+    "D_M": "13955.617568119342",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.1150746078688",
+    "R_S": "145.1197550642528",
+    "eta_rec": "281.6322989343327"
+   },
+   "seconds": 1.1,
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1089.920044890663
+  },
+  "nine_on": {
+   "damping": {
+    "k_D_at_the_reference_epoch": "0.13995122654230271",
+    "k_D_at_this_side_own_epoch": "0.1399490624299895",
+    "k_D_gap_at_the_reference_epoch": -6.306547343459812e-06,
+    "k_D_gap_at_this_side_own_epoch": -2.1769782061697995e-05,
+    "r_D_at_the_reference_epoch": "7.145346451806426",
+    "r_D_at_this_side_own_epoch": "7.145456944381153",
+    "r_s_gap": -2.2665195450466413e-06
+   },
+   "gap_to_camb": -0.0036532440453811432,
+   "rulers": {
+    "D_M": "13955.617568119342",
+    "ETA_LS": "281.7154903065208",
+    "L_A": "302.1150746078688",
+    "R_S": "145.1197550642528",
+    "eta_rec": "281.6322989343327"
+   },
+   "seconds": 2.4,
+   "z_camb_tau1": 1089.9236981334402,
+   "z_tau1": 1089.9200448893948
+  }
+ },
+ "item": "① rulings 1 and 2 as one change",
+ "legs": {
+  "nine_off_literal": {
+   "legs": {
+    "control": {
+     "Rb_rec": "0.6221024437028194",
+     "kD2inv": "43.30403941677006",
+     "r_D": "6.580580477189688",
+     "x_H_at_z_rec": "0.1317831223930312",
+     "x_e_at_z_rec": "0.1317831223930312"
+    },
+    "leaf": {
+     "Rb_rec": "0.6156335009690758",
+     "kD2inv": "42.588344997041",
+     "r_D": "6.525974639625947",
+     "x_H_at_z_rec": "0.13567834768660697",
+     "x_e_at_z_rec": "0.13567834768660697"
+    }
+   },
+   "probe": "legs",
+   "seconds": 0.8,
+   "switches": {
+    "HEEVOLVE": false,
+    "HEMASS": true,
+    "RBSOLV": false,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   }
+  },
+  "nine_off_repaired": {
+   "legs": {
+    "control": {
+     "Rb_rec": "0.6219028130075817",
+     "kD2inv": "43.304895997785735",
+     "r_D": "6.5806455608690655",
+     "x_H_at_z_rec": "0.1317831223930312",
+     "x_e_at_z_rec": "0.1317831223930312"
+    },
+    "leaf": {
+     "Rb_rec": "0.6154359461369829",
+     "kD2inv": "42.58920645442346",
+     "r_D": "6.52604064149339",
+     "x_H_at_z_rec": "0.13567834768660697",
+     "x_e_at_z_rec": "0.13567834768660697"
+    }
+   },
+   "probe": "legs",
+   "seconds": 0.8,
+   "switches": {
+    "HEEVOLVE": false,
+    "HEMASS": true,
+    "RBSOLV": true,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   }
+  },
+  "nine_on_repaired": {
+   "legs": {
+    "control": {
+     "Rb_rec": "0.6219028130075817",
+     "kD2inv": "43.17064917238582",
+     "r_D": "6.570437517577184",
+     "x_H_at_z_rec": "0.1317831225867834",
+     "x_e_at_z_rec": "0.1317831225867834"
+    },
+    "leaf": {
+     "Rb_rec": "0.6154359461369829",
+     "kD2inv": "42.45223069248223",
+     "r_D": "6.515537636487278",
+     "x_H_at_z_rec": "0.13567834778089735",
+     "x_e_at_z_rec": "0.13567834778089735"
+    }
+   },
+   "probe": "legs",
+   "seconds": 2.7,
+   "switches": {
+    "HEEVOLVE": true,
+    "HEMASS": true,
+    "RBSOLV": true,
+    "RECALPHA": true,
+    "RECGAUSS": true,
+    "RECLEV": true,
+    "RECMH": true,
+    "RECNE": true,
+    "RECSTART": true,
+    "RECTM": true
+   }
+  }
+ },
+ "node": "60",
+ "off_end": {
+  "dimension": {
+   "as_configured": [
+    2
+   ]
+  },
+  "off_end": {
+   "f_He_identical": true,
+   "nH0_identical": true,
+   "n_points": 4000,
+   "xH_identical": true,
+   "xe_total_identical": true,
+   "z_identical": true
+  },
+  "probe": "offend",
+  "seconds": 0.9,
+  "switches": {
+   "HEEVOLVE": false,
+   "HEMASS": true,
+   "RBSOLV": false,
+   "RECALPHA": true,
+   "RECGAUSS": true,
+   "RECLEV": true,
+   "RECMH": true,
+   "RECNE": true,
+   "RECSTART": true,
+   "RECTM": true
+  }
+ },
+ "order": "r7999 (69)",
+ "pre_revision": "80fefa3ac",
+ "pre_solver_removed": true,
+ "revision": "r8000",
+ "seconds": 27.4
+}
