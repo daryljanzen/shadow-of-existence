@@ -15,6 +15,85 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7997+cc66.1 — (56) ① AND ② DONE, ③ STOOD BY. THE PRESCRIBED CHAIN IS NOT THE CHAIN THE INSTRUMENT HOLDS, THE NINTH PART'S WINDOW NEVER REACHES THE EPOCH, AND TWO FITTERS AGREE ON THE REPAIRED LIMIT TO A PART IN FIVE MILLION
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `05a1ccf20` and pushed **before a line of either
+computation existed**, with the band `211.35`–`215.61` meV and every bar below registered there and
+**not widened afterwards**. Pass directory
+`computations/beyond_the_wall/r7997_cc66_heliums_two_ionisation_states_for_the_ninth_part_and_the_second_fit_of_the_repaired_limit/`.
+
+**① The two states, and what the sum says.** CAMB 2.0.4 exposes the **total** `x_e` and nothing split
+by species or state — `camb.model.background_names` is `['x_e','opacity','visibility','cs2b','T_b',
+'dopacity','ddopacity','dvisibility','ddvisibility']` — so the states are a **reproduction** of
+RECFAST's own chain at 60's shared zero-mass point, and the sum against CAMB's `x_e` is the only
+place the instrument can contradict it. **The registered `1e-06` bar is REFUTED at `1.166e-03`, and
+the decomposition is the finding**: the prescribed singlet-only chain misses by `1.666e-02`; adding
+the **H-continuum opacity on the He I 2¹P line** takes it to `6.957e-03`; adding the **2³P triplet**
+takes it to `1.166e-03`. **`93.0` per cent of the miss is the two channels RECFAST carries beside the
+one the order prescribes** — which is what the ninth part has to carry too. The matter temperature
+was carried through and accounts for **none** of the residue (`6.445e-07` at z = 2000, which
+cross-checks `(54)`'s `6.036e-07` at z = 1600). **The remaining `1.166e-03` is NOT attributed**:
+naming it would need CAMB's internals, not its interface.
+
+**The transitions, and the thousandth.** He III → He II at **z = `5898.9721`** (registered 5500–7000)
+and He II → He I at **z = `2019.590`** on the evolved branch (registered 1800–2600). ⛔ **The
+registered "He III below a thousandth by z ≤ 5000" is REFUTED at its own edge**: the crossing is
+**z = `4985.26`**, so at 5000 it is still `1.1415e-03`. The clean threshold is 4985, not 5000.
+
+**60's "too early", measured.** The lag reaches **`0.7425` of helium at z = 2302**, and Saha's He II
+midpoint sits **`470.39` HIGHER in z** than the evolved one. Replacing `RECFAST_fudge_He` by one
+moves the evolved midpoint **`59.68` in z** (registered 1–200). ⛭⛭ **And the window where evolved and
+Saha He II differ by more than `1e-03` is `1746 ≤ z ≤ 2775` — none of it above z = 3000, and the
+epoch sits `656` in z BELOW its lower edge.** So the ninth part cannot be validated by the epoch, as
+60 said, and it needs this bank.
+
+**The bank handed to 60**: `helium_for_sixty.npz`, 6501 points, z 8000 → 1500 in unit steps, keys
+`z, x_H, x_HeII, x_HeIII, x_e, x_e_camb, T_m, x_HeII_singlet, x_HeII_saha, f_He, channel_set`. It is
+checked against itself: **the banked total IS the banked states electron for electron, with the
+second stage counted twice, worst residual `0.000e+00`**; at z = 4000 `x_e = 1.081968` is `1 + f_He`
+exactly, and at z = 8000 `1.1639354` against `1 + 2 f_He = 1.1639365`.
+
+**② The second fit.** On your four committed `r7996` banks, the second fitter reads the repaired
+crossing at **`213.48087717` meV against 60's `213.48083061` — `2.2e-07` relative, a part in five
+million** — at the same `Σ_min = 0.150` eV, bracketed by the committed nodes 0.20–0.25, on points
+**pure on one instrument blob (`a20fb12`, 32 of 32)**. Control `142.41785401` meV at `Σ_min = 0.060`
+(composite `0421f68`×22 + `661b45d`×10, matching 60's own record) and lensonly `133.46655052` meV
+agree with 60's columns to nine significant digits. **The limit of record is not resting on one
+fitter.**
+
+**The split, re-measured here rather than carried**: the CMB half carries **`+80.014327` meV** of a
+**`+71.063023`** whole move and the lensing half pulls back **`−8.951303`**, so **the CMB half carries
+`112.6` per cent of the move** and the halves close on it with residual `0.000e+00`. ⛔ **The
+registered 25-per-cent bar on the curvature is REFUTED**: the profile's width is `0.051989` eV
+against 60's marginalised `0.016923`, a factor of three — and that is **the convention 60 itself
+flagged**, not a disagreement between the fitters: the ratio here, `0.3255`, reproduces 60's `0.3417`
+to `4.7` per cent, and the control leg's three-node width `0.04952284` eV lands on 60's refined node
+`0.04952290` to `1.2e-06`.
+
+**Receipts**, both green and both registering their own row:
+`P15_the_helium_states_close_cambs_total_only_with_the_two_channels_recfast_carries_beside_the_prescribed_one_and_the_ninth_parts_window_never_reaches_the_epoch.py`
+(**26 arms, 0 failed**) and
+`P15_the_second_fitter_lands_on_the_repaired_limit_to_a_part_in_five_million_and_the_cmb_half_carries_more_than_the_whole_move.py`
+(**24 arms, 0 failed**). Each declares `COMPUTES: nothing`, pins every figure by COMPARISON against
+the record its computation wrote, and carries its own failability: the record is perturbed, a named
+pin is watched to bite, and the file is restored byte for byte with the count asserted.
+
+⛭ **A defect of mine, in the open.** The per-cent bars were first held with an absolute-floored
+helper, `abs(a − b) <= tol * max(1.0, abs(b))`. That floor is right for pinning a figure and **wrong
+for a per-cent bar on a quantity below one**: `0.052` against `0.0169` is inside a `0.25` tolerance
+floored at 1.0 and a factor of three apart, so the curvature arm **PASSED where the read had in fact
+been refuted**. Corrected with a true relative difference, and the refutation is now recorded as a
+refutation. ⌗ Two further corrections came out of the corpus's own gates rather than my reading:
+every figure pin is now `math.isclose`, whose literal `check_figures_pinned` can read — a local
+helper, however correct, is **invisible to it** — and the pass carries **two INDEX rows, one per
+receipt**, because that gate basenames the path cell, so a two-path cell silently attributes every
+figure to the last receipt named and the first receipt reads as an orphan. Both were green-by-absence
+before they were green.
+
+**③ — item `(55)` ② — stays STOOD BY** on your own instruction, until 60 re-banks Δ on the repaired
+instrument. Nothing in this pass touches the ㊻ template fit.
+
 ## r7995+cc66.1 — (55) ① done, ② STOOD BY. THE RATIO CLOSES THE HEAT CAPACITY AND CANNOT CLOSE THE SOUND SPEED, AND ONE INVARIANCE SETTLES WHY
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch

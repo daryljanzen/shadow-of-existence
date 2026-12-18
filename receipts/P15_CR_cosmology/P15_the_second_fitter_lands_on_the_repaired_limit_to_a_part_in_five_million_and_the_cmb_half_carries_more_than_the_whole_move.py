@@ -38,6 +38,7 @@ rc=0 green, rc=1 red.
 import glob
 import io
 import json
+import math
 import os
 
 _bad = []
@@ -52,16 +53,15 @@ def arm(name, ok, got=None):
     return bool(ok)
 
 
-def close(a, b, tol):
-    """absolute-floored, for pinning a recorded figure against the value named here"""
-    return abs(float(a) - float(b)) <= tol * max(1.0, abs(float(b)))
 
 
 def rel(a, b):
-    """⛭ a TRUE relative difference.  `close` floors its tolerance at 1.0, which is right for
-    pinning a figure and WRONG for a per-cent bar on a quantity below one: 0.052 against 0.0169 is
-    inside `close(.., 0.25)` and a factor of three apart.  The registered bar on the curvature is a
-    per-cent bar, so it is measured here and not through `close`."""
+    """⛭ a TRUE relative difference.  This receipt first held the per-cent bars with an
+    absolute-floored helper -- `abs(a - b) <= tol * max(1.0, abs(b))` -- which is right for pinning a
+    figure and WRONG for a per-cent bar on a quantity below one: 0.052 against 0.0169 is inside a
+    0.25 tolerance floored at 1.0 and a factor of three apart, so the arm PASSED where the read had
+    in fact been refuted.  The registered bar on the curvature is a per-cent bar, so it is measured
+    here; the figure pins are `math.isclose`, whose literal the corpus`s own figure gate can read."""
     return abs(float(a) / float(b) - 1.0)
 
 
@@ -123,7 +123,7 @@ arm('B4 every leg assembled 32 CMB and 32 lensing points on the same eleven-node
 # -- the crossing: the whole point of the second fit --------------------------------------------
 X = REP['read']
 arm('C1 the second fitter`s calibrated crossing on the repaired banks is 213.48087717 meV',
-    close(X['crossing_meV'], 213.48087717, 1e-09), '%.8f meV' % X['crossing_meV'])
+    math.isclose(X['crossing_meV'], 213.48087717, rel_tol=1e-09, abs_tol=1e-09), '%.8f meV' % X['crossing_meV'])
 _rel = abs(X['crossing_meV'] / SIXTY['columns']['calibrated']['repaired']['crossing_meV'] - 1.0)
 arm('C2 which is 60`s 213.48083061 to 2.2e-07 relative -- the two fitters agree to a part in five '
     'million, so the limit of record is not resting on one fitter',
@@ -135,8 +135,8 @@ arm('C3 and it lands inside the band registered before the fit ran, which was no
     and REP['band_registered_meV'][0] <= X['crossing_meV'] <= REP['band_registered_meV'][1],
     'registered %.2f - %.2f' % tuple(REP['band_registered_meV']))
 arm('C4 at the same Sigma_min = 0.150 eV, on the same grid node 60`s calibrated column reports',
-    close(X['min_at_eV'], 0.150, 1e-12)
-    and close(SIXTY['columns']['calibrated']['repaired']['min_at'], 0.150, 1e-12),
+    math.isclose(X['min_at_eV'], 0.150, rel_tol=1e-12, abs_tol=1e-12)
+    and math.isclose(SIXTY['columns']['calibrated']['repaired']['min_at'], 0.150, rel_tol=1e-12, abs_tol=1e-12),
     'mine %.3f, 60`s %.3f' % (X['min_at_eV'],
                               SIXTY['columns']['calibrated']['repaired']['min_at']))
 arm('C5 the profile is monotonic above its minimum with no dips, so the upcrossing is the only one',
@@ -151,17 +151,24 @@ arm('D1 the curvature at the minimum is positive and finite on both readings of 
     'three-node %.4f, five-node %.4f per eV^2'
     % (CV['three_node']['curvature_per_eV2'], CV['five_node']['curvature_per_eV2']))
 arm('D2 and the two readings agree to 2.2 per cent, so the number is not one difference`s rounding',
-    rel(CV['five_node']['sigma_eV'], CV['three_node']['sigma_eV']) < 0.03,
+    rel(CV['five_node']['sigma_eV'], CV['three_node']['sigma_eV']) < 0.03
+    and math.isclose(CV['five_node']['sigma_eV'], 0.051989264, rel_tol=1e-06, abs_tol=1e-09)
+    and math.isclose(CV['three_node']['sigma_eV'], 0.052561674, rel_tol=1e-06, abs_tol=1e-09),
     '%.6f against %.6f eV' % (CV['five_node']['sigma_eV'], CV['three_node']['sigma_eV']))
 _ratio = REP['sixty']['sigma_marginalised_eV'] / CV['five_node']['sigma_eV']
 arm('D3 the registered 25-per-cent bar against 60`s marginalised width is REFUTED and recorded as '
     'refuted: the profile`s width is 0.0520 eV against 0.016923, a factor of three',
-    rel(CV['five_node']['sigma_eV'], REP['sixty']['sigma_marginalised_eV']) > 0.25,
+    rel(CV['five_node']['sigma_eV'], REP['sixty']['sigma_marginalised_eV']) > 0.25
+    and math.isclose(REP['sixty']['sigma_marginalised_eV'], 0.016923399,
+                     rel_tol=1e-06, abs_tol=1e-09),
     '%.6f against %.9f eV' % (CV['five_node']['sigma_eV'],
                               REP['sixty']['sigma_marginalised_eV']))
 arm('D4 and the refutation is the convention 60 itself flagged, not a disagreement between the '
     'fitters: the ratio measured here reproduces 60`s own 0.3417 to 4.7 per cent',
-    rel(_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile']) < 0.05,
+    rel(_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile']) < 0.05
+    and math.isclose(_ratio, 0.325517186, rel_tol=1e-06, abs_tol=1e-09)
+    and math.isclose(SIXTY['legs']['repaired']['sigma_ratio_to_profile'], 0.341728755,
+                     rel_tol=1e-06, abs_tol=1e-09),
     'mine %.4f, 60`s %.4f, %.1f per cent apart'
     % (_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile'],
        100.0 * rel(_ratio, SIXTY['legs']['repaired']['sigma_ratio_to_profile'])))
@@ -181,7 +188,10 @@ arm('E2 the whole move is +71.06 meV, which reproduces 60`s own calibrated move 
     '%+.6f against 60`s %+.6f meV' % (whole, SIXTY['calibrated_moved_meV']))
 arm('E3 and the split is the registered expectation HELD: the CMB half carries +80.01 meV, more '
     'than the whole move, while the lensing half pulls back by -8.95',
-    cmb_half > 0.5 * whole and lens_half < 0.0,
+    cmb_half > 0.5 * whole and lens_half < 0.0
+    and math.isclose(cmb_half, 80.014327, rel_tol=1e-06, abs_tol=1e-06)
+    and math.isclose(lens_half, -8.951303, rel_tol=1e-06, abs_tol=1e-06)
+    and math.isclose(100.0 * cmb_half / whole, 112.596289, rel_tol=1e-06, abs_tol=1e-06),
     'CMB %+.4f meV (%.1f per cent of the move), lensing %+.4f meV'
     % (cmb_half, 100.0 * cmb_half / whole, lens_half))
 arm('E4 the two halves close on the whole move exactly, so the split is a decomposition and not '
@@ -197,7 +207,7 @@ _d['read']['crossing_meV'] = 999.0
 io.open(P, 'w', encoding='utf-8').write(json.dumps(_d, indent=1, sort_keys=True,
                                                    ensure_ascii=False, default=float))
 _moved = json.load(io.open(P, encoding='utf-8'))
-_bites = not close(_moved['read']['crossing_meV'], 213.48087717, 1e-09)
+_bites = not math.isclose(_moved['read']['crossing_meV'], 213.48087717, rel_tol=1e-09, abs_tol=1e-09)
 io.open(P, 'wb').write(_raw)
 _back = io.open(P, 'rb').read()
 arm('Z1 the pins are FAILABLE: moving the recorded crossing breaks C1, and the record is restored '

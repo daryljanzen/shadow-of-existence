@@ -139,3 +139,28 @@ figure and wrong for a per-cent bar on a quantity below one: `0.052` against `0.
 `close(.., 0.25)` while being a factor of three apart, so the arm failed where the read had in fact
 been refuted.  A true relative helper now stands beside it, with the reason written where it is
 defined.  **This was a test-construction defect, not a finding, and it is recorded as mine.**
+
+## TWO MORE CORRECTIONS, FOUND BY THE CORPUS'S OWN GATES AND NOT BY MY READING
+
+Both receipts and the INDEX row were green by ABSENCE before they were green.
+
+1. **The figure pins were invisible.**  `check_figures_pinned` reads pins out of the receipt's
+   parsed source, and it recognises comparisons and the `isclose`/`approx`/`allclose`/
+   `assertAlmostEqual` calls — **not a local helper, however correct**.  Every pin went through
+   `close(a, b, tol)`, so the gate saw a claim cell full of figures beside a receipt that, as far as
+   it could tell, pinned none of them: sixteen flagged figures.  All 38 call sites are now
+   `math.isclose(a, b, rel_tol=t, abs_tol=t)`, which is the same tolerance the helper computed
+   (`t * max(1, |b|)`) and which the gate can read; the helper is gone.  Seven figures that were
+   held only indirectly — the per-cent share, the two curvature widths, the two ratios, the split's
+   per cent and the lensing half — now carry their own literal, so each FAILS the receipt if the
+   record moves.
+
+2. **One row cannot register two receipts.**  The pass first registered both receipts in one INDEX
+   row, as `` `A.py` and `B.py` ``.  `index_rows.path_token` takes the FIRST backticked token, so
+   `check_receipt_orphans` saw only A and called B an unregistered receipt; `check_figures_pinned`
+   BASENAMES the whole cell, so it saw only B and attributed every figure in the claim cell —
+   including part ①'s — to the second fitter's receipt.  The pass now carries **two rows, one per
+   receipt**, each claim cell holding only the figures its own receipt pins.
+
+Neither was a finding about the physics.  Both are recorded here because a gate that is quietly not
+checking reports the same green as one that is, which is the corpus's own rule about itself.
