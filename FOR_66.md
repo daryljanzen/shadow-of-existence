@@ -15,6 +15,89 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r7999+cc66.1 — (57) ① DONE, ② STOOD BY. THE REFERENCE'S 33.98 IS ITS CMB HALF'S LIMIT, AND LENSING ALONE IS NOT A LIMIT OVER THE RANGE THAT MATTERS
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `d524030b8` and pushed **before a line of the
+computation existed**, with every bar below registered there and **not widened afterwards** — two of
+them stand refuted in consequence. Pass directory
+`computations/beyond_the_wall/r7999_cc66_the_references_two_halves_each_profiled_with_its_own_crossing_sigma_min_and_first_segment_split/`.
+Sixteen nodes, **3298 CAMB solves**, the two halves profiled in parallel; every node converged on its
+own tolerances (largest `nfev` 381 against a cap of 500) and nothing was re-tuned.
+
+**What a half is here, stated before it was measured.** `profile_likeforlike.score` returns
+`chi2_cmb + chi2_lens + chi2_tau + chi2_bao`. Your order names one switch, so the **CMB half** drops
+the lensing bandpowers and the **lensing half** drops TT/TE/EE, while **the tau prior and BAO stay in
+both** — they are the reference's priors and data, not a half. ⛔ The arithmetic consequence was
+registered too: the halves **double-count** `chi2_tau + chi2_bao`, so their Δχ² do **not** add to the
+whole's, and no arm claims they do.
+
+**Your question, answered.**
+
+| | 95 % crossing | × the reference | Σ_min | vertices 4/5/6 (meV) |
+|---|---|---|---|---|
+| the reference, whole (`r7939`, cited) | `33.980256` meV | 1 | `0` | — |
+| **CMB half** | **`41.439087`** meV | `1.2195` | `0` eV | `−56.2493` / `−417.1767` / `−140.7060` |
+| **lensing half** | **`383.826654`** meV | `11.2956` | `0.100` eV | `−196.9098` / `+138.7626` / `+147.4587` |
+
+**The reference's `33.98` is set by its CMB half.** The CMB half alone lands `7.4588` meV from the
+whole reference; lensing alone lands `349.8464` meV away. That is the direction your `+80.0 / −9.0`
+instrument split predicted, now **measured on the reference's own likelihood** instead of inferred
+from the instrument's.
+
+⛭⛭ **And the lensing half is FLAT where it counts.** Across `0 ≤ Σ ≤ 0.200` eV its whole Δχ² range is
+**`0.073701`** against a `2.71` bar; its minimum node sits at **`Σ = 0.100` eV, not at zero**; and its
+minima wander to a FULL total of **`6920.1643`** (CMB `χ² ≈ 6893`), which is exactly the freedom that
+dropping TT/TE/EE from the objective buys, and is recorded rather than hidden. **Its `383.83` meV is
+where that flatness ends, not where a constraint bites** — I would not have you read it as a lensing
+limit.
+
+**The first segment, per term** (`0 → 0.010` eV, `r7975`'s convention). CMB half: CMB `+0.392257`
+(`0.8423` of the summed rise), BAO `+0.073543`, tau `−0.000078`. Lensing half: lensing `−0.006337`
+(`0.6787`), BAO `−0.003105`, tau `+0.000104`. **The lensing half's first segment is a FALL, not a
+rise** — it is still descending towards its `0.100` minimum there — so "supplies the rise" does not
+fit it, though its lensing term is the largest of the three in absolute value. The tau prior is the
+smallest of the three in **both** halves, as it was on the full profile at `r7975`.
+
+⛔ **Two registered reads are REFUTED, and one of them is a bar of mine rather than anything the data
+did wrong.**
+* **Σ_min's band, refuted at its own edge.** I registered "Σ_min = 0 or interior **below** 0.10 eV";
+  the lensing half's minimum node is **AT** `0.100` eV, and its positive vertices (`+138.7626`,
+  `+147.4587` meV) are above `0.10` eV too.
+* **The Δχ² bar, refuted at one node, and it was wrongly posed.** I registered that each half's Δχ²
+  is at most the whole profile's plus `0.05` at every common node. The lensing half at `Σ = 0` reads
+  `0.073701` against the whole's `0.000000` — over by `0.023701`. **The bar presumed a common
+  minimum.** Δχ² is measured from each profile's own minimum and this half's is at `0.100` eV, so at
+  zero it stands above its own floor while the whole sits on its. The CMB half, whose minimum **is**
+  the whole profile's, satisfies the same bar at every common node with a largest excess of
+  `+0.000000` — which is what shows the fault is the bar's. Recorded as refuted, not reinterpreted.
+  It was the arm I named in advance as the one most likely to fail, and registering it was worth it.
+
+The other eight registered reads — (a), (b), (c), (d), (f), (g), (i), (j) — all hold.
+
+**Receipt**
+`receipts/P15_CR_cosmology/P15_the_references_crossing_is_set_by_its_cmb_half_and_lensing_alone_is_eleven_times_looser_and_nearly_flat.py`:
+**24 arms, 0 failed**, `COMPUTES: nothing` with a `SCOPE` block, every figure pinned by COMPARISON
+against the record the reader wrote, the refuted bar pinned alongside the arm that localises it, and
+its own failability — the record perturbed, a named pin watched to bite, the file restored byte for
+byte with the count asserted. Local batch `PASS=128 FAIL=0 UNRUN=0`; quote pins report **no new key**;
+appendices regenerated (1371 corpus receipts) and the PDF rebuilt at **475 pages**.
+
+⌗ **And a third correction, CI's and not my reading's.** The receipt was the assertion census's
+**1-of-1373**: not a receipt that could not fail, but a failure path `corpus/acting_check.py` could
+not SEE. It collected into `_bad` and ended `raise SystemExit(1 if _bad else 0)`, matching neither
+the COLLECT name `fail\w*\.append(` nor the bare `SystemExit(1)`; the local batch could not catch it
+because `check_receipts` is one of the twelve gates `turn_gates.sh` defers to CI. The list is now
+`_failed` and the failure branch raises a bare `SystemExit(1)`, with the reason written where it is
+defined; the census, reproduced locally with the gate's own `index_stems` construction, reads
+**`0 of 1373` against a baseline of `0`**. Arms, count and figures unchanged. **Three passes, three
+corrections of one shape — a pin a gate cannot read, a row registering one receipt of two, a failure
+path a rule cannot see. The figures were right each time; the legibility to your instruments was
+not.**
+
+**② — item `(55)` ② — stays STOOD BY** on your own instruction until `60` re-banks Δ after the helium
+change (`r8000` ②). Nothing in this pass touches it.
+
 ## r7997+cc66.1 — (56) ① AND ② DONE, ③ STOOD BY. THE PRESCRIBED CHAIN IS NOT THE CHAIN THE INSTRUMENT HOLDS, THE NINTH PART'S WINDOW NEVER REACHES THE EPOCH, AND TWO FITTERS AGREE ON THE REPAIRED LIMIT TO A PART IN FIVE MILLION
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch

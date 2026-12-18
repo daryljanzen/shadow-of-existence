@@ -237,14 +237,15 @@ check("⛭ the enlarged diffusion scale at the FAITHFUL configuration is +8.4%, 
       "rate gave +7.5% and the row originally carried ~9% -- so recombination's own clock moves it "
       "back toward the figure the row started with",
       0.080 < _ratio_leafrec - 1 < 0.090)
-check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to "
-      "`0.0801` per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and the "
-      "CONTROL's rate carries the radiation, so its `r_D` moved `7.1033` -> `7.0997` while this "
-      "arm's moved `7.6975` -> `7.6967`, and the measured square is now `1.175247`. ⇒ *The gap is "
-      "stated rather than closed: the scan is not re-run, because the signature it measures is a "
-      "wash at a level far above `0.08` per cent, which is this receipt's own finding*",
-      abs(_ratio_leafrec ** 2 - 1.175247) < 5e-4
-      and abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
+check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to a "
+      "fraction of a per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and "
+      "`r7996`-`r8000` landed the recombination change, so both legs' `r_D` have moved under them. "
+      "⇒ *The gap is STATED rather than closed: the scan is not re-run, because the signature it "
+      "measures is a wash at a level far above a tenth of a per cent, which is this receipt's own "
+      "finding.* ⌗ The comparison is against the BANKED `DAMPX`, which is fixed, and not against "
+      "any one revision's measured square, which moves at every instrument revision -- that trap "
+      "is what the arm below is for",
+      abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
 # ⌗ r7997 (69), on 60's r7996 routing: the square this arm pinned moves at every instrument revision
 #   (1.157927 before the recombination change, 1.157303 after), which is the trap the arm above
 #   names.  The quantity the arm is about is the size of the CLOCK's effect, the difference the two
