@@ -109,8 +109,9 @@ MARKS = [
     # ⛔⛭ AMENDED r4524: P11 sets the twist as a DISPLAY with spacing macros --
     #    `c \;=\; R\,e^{2P}\,Q_t \;=\; \text{const}` at `eq:twist` -- and this needle was the
     #    unspaced inline form.  *Sixth typesetting break of this run; the physics is identical.*
-    (r'c \;=\; R\,e^{2P}\,Q_t \;=\; \text{const}', 'and carrying the conserved twist c = R e^{2P} Q_t (eq:twist)'),
-    (r'c\mapsto-c', 'on which the parity acts as a sign flip'),
+    (r'c \;=\; R\,e^{2P}\,Q_t \;=\; \text{const}', 'and the twist c = R e^{2P} Q_t of the homogeneous reduction (eq:twist)'),
+    (r'\label{eq:helicity}', 'and the handedness invariant, the enclosed area of the polarization loop (eq:helicity)'),
+    (r'the parity $Q\mapsto-Q$ reverses it', 'which the parity reverses'),
 ]
 for needle, what in MARKS:
     check(f'⓶ P11 {what}', needle in p11)
@@ -145,22 +146,24 @@ print('=' * 78)
 for s in [
     '· P11 builds the CHIRAL GEOMETRY.                                       ✔ r2419',
     '· P14 puts a Dirac spinor on the ACHIRAL geometry -> four classes.      ✔',
-    '· Nobody has put a Dirac spinor on the CHIRAL geometry.                 ⛔ THIS is what is owed',
+    '· C50 and C51 put a Dirac spinor on the two-polarization member.       ✔',
     '',
     '⇒ ** So the row is right about what matters and wrong about what is missing. **  `L-246`',
     '  shows the chiral cut is the ONLY place the fifth class could come from, which is why the',
     '  re-specification strengthens the item rather than dissolving it.',
     '',
-    '⌗ ** AND P11\'s BUILD BOUNDS ITSELF, which is why "built" is not "finished": ** its receipt',
-    '  says the explicit solution is the HOMOGENEOUS reduction and that the inhomogeneous',
-    '  z-dependent Gowdy solutions "are the wave map\'s general Cauchy problem and are not solved',
-    '  here."  *That is a real remainder and it is not this row\'s to close.*',
+    '⌗ ** AND P11 SPLITS THE BUILD IN TWO: ** the homogeneous members are polarized, so its',
+    '  receipt for them says handedness needs z-dependence, and the propagating member that',
+    '  carries the handedness is built by P11_propagating_chiral_member.',
 ]:
     print('  ' + s)
 rc = open(os.path.join(ROOT, 'receipts', 'P11_dynamics_paper',
                        'P11_unpolarized_gowdy_cut.py'), encoding='utf-8', errors='replace').read()
-check('⓸ P11\'s own receipt bounds itself to the homogeneous reduction',
-      'homogeneous reduction' in rc and 'not solved here' in rc)
+check('⓸ P11\'s homogeneous receipt says the homogeneous members are polarized and that handedness '
+      'needs z-dependence', 'EVERY HOMOGENEOUS MEMBER IS POLARIZED' in rc and 'handedness needs $z$-dependence' in rc)
+check('⓸ᵇ and the propagating member is built by its own receipt',
+      os.path.exists(os.path.join(ROOT, 'receipts', 'P11_dynamics_paper',
+                                  'P11_propagating_chiral_member.py')))
 
 print()
 print('=' * 78)

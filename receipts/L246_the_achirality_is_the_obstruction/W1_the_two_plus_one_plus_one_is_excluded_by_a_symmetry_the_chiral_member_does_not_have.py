@@ -34,9 +34,10 @@ eigenspace and a swap on the other is exactly a DIFFERENCE of orbit structure, s
 
 ** ⌷ AND THAT IS WHY THE CHIRAL MEMBER IS THE REMEDY, WHICH IS THE HALF THE PAPER ASSERTS. **  P11
 `sec:unpolarized` builds the unpolarised cut and proves the exchanging map lies in the DISCONNECTED
-component of the target's isometry group, carrying a conserved twist $c=R\,e^{2P}Q_t$ with
-$c\mapsto-c$.  ** A map that changes the value of a conserved charge is not a symmetry of a solution
-carrying $c\neq0$. **  ⇒ *** The no-go's hypothesis fails there, and only there. ***
+component of the target's isometry group, and reverses the handedness invariant
+$\mathcal H=\oint e^{P}dQ$, the signed area the polarization loop encloses.  ** A map that changes the
+value of an invariant is not a symmetry of a member carrying $\mathcal H\neq0$. **  ⇒ *** The no-go's
+hypothesis fails there. ***
 
 ** ⚠⚠ THE BOUND, AND IT IS THE WHOLE OF WHAT IS NOT CLAIMED.  LIFTING AN OBSTRUCTION IS NOT
 DELIVERING A MULTIPLET. **  *This shows the shortfall is forced on the achiral member and permitted
@@ -365,18 +366,15 @@ check('⓼ P11 carries a built unpolarised section', r'\label{sec:unpolarized}' 
 check('⓼ᵇ in which the exchanging map is shown to REVERSE ORIENTATION, so it lies outside the '
       'identity component', 'determinant $-1$' in p11 and r'so it lies in the component of $\mathrm{Isom}(\mathbb{H}^2)$ that the identity component does not reach'
       in p11)
-# ⛔⛭ AMENDED r4524: the twist is a DISPLAY in P11 -- `c \;=\; R\,e^{2P}\,Q_t \;=\; \text{const}`
-#    at `eq:twist` -- and this asked for the unspaced inline form.  The sign-flip half was always
-#    fine.  ⇒ Matched across LaTeX spacing macros, and the label is required too, so the check
-#    still fails if the equation itself goes away.
-check('⓼ᶜ and to carry a CONSERVED charge on which it acts as a sign flip -- P11 eq:twist, '
-      '"$c \\;=\\; R\\,e^{2P}\\,Q_t \\;=\\; \\text{const}$", with the parity acting as $c\\mapsto-c$',
-      re.search(r'e\^\{2P\}\\?,?Q_t', p11) is not None
-      and r'\label{eq:twist}' in p11 and r'c\mapsto-c' in p11)
-print('  ⇒ ⛭ ** That is stronger than "Phel is not a symmetry": Phel CHANGES THE VALUE OF A')
-print('     CONSERVED CHARGE.  A map that does that is not a symmetry of any solution with')
-print('     c != 0, and the two handednesses are different solutions rather than one solution')
-print('     seen twice. **')
+# The handedness invariant is a DISPLAY in P11 at `eq:helicity`; the label is required, so the
+# check fails if the equation goes away, and the parity's reversal of it is required in words.
+check('⓼ᶜ and to carry an INVARIANT the parity reverses -- P11 eq:helicity, the signed area '
+      '"\\oint e^{P}\\,dQ" the polarization loop encloses, reversed by $Q\\mapsto-Q$',
+      r'\label{eq:helicity}' in p11 and r'\oint e^{P}\,dQ' in p11
+      and r'the parity $Q\mapsto-Q$ reverses it' in p11)
+print('  ⇒ ⛭ ** That is stronger than "Phel is not a symmetry": Phel CHANGES THE VALUE OF AN')
+print('     INVARIANT.  A map that does that is not a symmetry of any member with H != 0, and')
+print('     the two handednesses are different solutions rather than one solution seen twice. **')
 
 # =====================================================================
 print()
@@ -392,8 +390,8 @@ print('      structure defined on the construction treats them alike, T included
 print()
 print('    ACHIRAL:  Phel is a symmetry exchanging the eigenspaces, so for every invariant f,')
 print('              f(Phel x) = f(x).  ** Every invariant is BLIND to the distinction. **')
-print('    CHIRAL :  P11 exhibits  c = R e^{2P} Q_t,  CONSERVED, with  Phel : c -> -c.')
-print('              ** So c is an invariant that is NOT blind -- it separates them. **')
+print('    CHIRAL :  P11 exhibits  H = oint e^P dQ,  INVARIANT, with  Phel : H -> -H.')
+print('              ** So H is an invariant that is NOT blind -- it separates them. **')
 print()
 # ** the achiral half, ENUMERATED rather than asserted.  ⛔ THIS CHECK WAS WRITTEN FIRST AS
 # ** `simplify(f(x) - f(x)) == 0`, WHICH CANNOT FAIL.  A hollow assertion converts a known gap
@@ -418,18 +416,16 @@ print(f'    and the CONTROL: {len(sep_all)} of {len(ALLF)} functions DO separate
       f'Phel-invariance is imposed')
 check('⓯ᵃ and the control -- separating functions exist in the unconstrained set, so the '
       'emptiness above is Phel doing work and not an empty universe', len(sep_all) > 0)
-# the chiral half: c is conserved AND Phel-odd, so it separates -- and being conserved is what
-# makes it a legitimate label rather than a transient one.
-cc = sp.Symbol('c', real=True)
+# the chiral half: H is invariant under every relabelling of the torus AND Phel-odd, so it separates.
+cc = sp.Symbol('H', real=True)
 sep = sp.simplify(cc - (-cc))
-print(f'    c(Phel . solution) - c(solution) = -c - c = {sep}, nonzero for c != 0')
-check('⓯ᵇ ⛭ c is Phel-ODD, so it takes different values on the two handednesses and therefore '
+print(f'    H(Phel . member) - H(member) = -H - H = {sep}, nonzero for H != 0')
+check('⓯ᵇ ⛭ H is Phel-ODD, so it takes different values on the two handednesses and therefore '
       'separates them', sep != 0 and sp.simplify(sep.subs(cc, 0)) == 0)
-check('⓯ᶜ ⛔ and it separates NOTHING at c = 0 -- which is exactly the polarised, achiral cut, so '
-      'the two statements are one statement at two values of one charge',
-      sp.simplify(sep.subs(cc, 0)) == 0)
-print('  ⇒ *** THAT IS THE WHOLE MECHANISM IN ONE LINE: the separating invariant is a CONSERVED')
-print('      CHARGE whose vanishing IS the achirality.  c = 0 is P11\'s polarised cut. ***')
+check('⓯ᶜ ⛔ and it separates NOTHING at H = 0 -- which every polarised member has, in any torus '
+      'basis', sp.simplify(sep.subs(cc, 0)) == 0)
+print('  ⇒ *** THAT IS THE WHOLE MECHANISM IN ONE LINE: the separating invariant is the enclosed')
+print('      area of the polarization loop, zero on every polarised member. ***')
 print()
 print('  ** AND THE CONSTRUCTIVE HALF: with a separating invariant in hand, the excluded action')
 print('     becomes consistently definable.  Exhibited rather than asserted. **')
