@@ -182,6 +182,16 @@ for name, (A_r, B_r) in pairs.items():
         if np.all(np.linalg.eigvalsh(G2) > 1e-6): rk.append(rank_at(A_r, B_r, x))
     check(rk and max(rk) <= 2, f"{name}: rank {max(rk)}")
 
+def affine_residual(A_r, B_r, n=400):
+    rows = []
+    while len(rows) < n:
+        x = rng.normal(size=6)
+        if x@eta@x <= 0.1: continue
+        x = proj(x); rows.append([nrm(A_r, x), (A_r@x)@eta@(B_r@x), nrm(B_r, x), 1.0])
+    M_ = np.array(rows); sv = np.linalg.svd(M_/np.abs(M_).max(axis=0), compute_uv=False); return sv[-1]/sv[0]
+res_ss = affine_residual(*pairs["boost+rotations"]); res_mx = affine_residual(*pairs["mixed"])
+check(res_ss < 1e-10 and res_mx > 1e-4, f"semisimple Gram entries obey an affine relation (residual {res_ss:.1e}); the mixed class does not ({res_mx:.1e})")
+
 print("[J] the homogeneous unpolarized member")
 tS = sp.symbols('t'); Lm = sp.Symbol('Lambda', positive=True)
 fs = [sp.Function(nm)(tS) for nm in ('psi', 'gamma', 'R', 'w')]; ps, gm, RR, ww = fs

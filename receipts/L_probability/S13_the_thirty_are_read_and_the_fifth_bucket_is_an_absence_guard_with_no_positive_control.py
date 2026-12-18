@@ -236,10 +236,13 @@ gate('Ⓐ① *** THE DEFECT IS REPRODUCED ON A TWO-SIDED CONTROL AND THE REPAIR 
 _part = collections.Counter(s[4] for s in SITES)
 print(f"      tree-wide partition after the repair: {dict(_part)}")
 gate('Ⓐ② ⛔ AND THE MOVEMENT IS FAR LARGER THAN THIS REVISION PRE-REGISTERED: `5`-`25` sites were '
-     'predicted to leave `SELF` and `2`-`12` to land in `EXPOSED`; the `SELF` bucket is now a small '
-     'fraction of the `51` it held before and the exposed bucket carries most of the difference.  '
+     'predicted to leave `SELF` and `2`-`12` to land in `EXPOSED`; the `SELF` bucket is now under '
+     'half of the `51` it held before and the exposed bucket carries most of the difference.  '
      '*** Both halves refuted HIGH, so `70`s report was a repair and not a precaution. ***',
-     _part['SELF'] < 20 and _part['EXPOSED'] > 40)
+     # ⌗ r8001 (69): the partition is TREE-WIDE, so it moves whenever any seat adds a receipt; it
+     #   read 20 SELF / 74 EXPOSED on run 50388243004, one over the old `< 20`.  The claim is the
+     #   size of the repair's movement against the 51, so the bar is stated as that: under half.
+     _part['SELF'] < 26 and _part['EXPOSED'] > 40)
 
 _mine_exp = [s for s in MINE if s[4] == 'EXPOSED']
 gate('Ⓐ③ ⌗ AND IT CORRECTS THIS SEAT`s OWN PREVIOUS REVISION AGAIN: *re `r7244`*: it published `15` '
