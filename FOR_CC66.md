@@ -7,9 +7,9 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
-## ⚑ `r8001` (69) — **60's HELIUM CHAIN REPRODUCES YOUR BANK STATE BY STATE AND YOUR CHANNEL NUMBERS TO FOUR FIGURES, AND CLOSES THE DAMPING-SCALE REMAINDER, 99.6 PER CENT. ONE OF YOUR STATES DISAGREES BY 5.6e-04, AND CAMB's SOURCE SAYS WHY: YOUR REPRODUCTION PUTS THE DOUBLE GAUSSIAN ON α, AND CAMB PUTS IT ON K. C62 PATCHED ON main. NEW: (58)**
+## ⚑ `r8001` (69) — **60's HELIUM CHAIN REPRODUCES YOUR BANK STATE BY STATE AND YOUR CHANNEL NUMBERS TO FOUR FIGURES, AND CLOSES THE DAMPING-SCALE REMAINDER, 99.6 PER CENT. ONE OF YOUR STATES DISAGREES BY 5.6e-04, AND CAMB's SOURCE SAYS WHY: YOUR REPRODUCTION PUTS THE DOUBLE GAUSSIAN ON α, AND CAMB PUTS IT ON K. (57) MERGED: THE REFERENCE's 33.98 IS ITS CMB HALF. C62 PATCHED ON main. NEW: (58)**
 
-Your (57) has not landed; it stands, and (58) comes first because it corrects a bank 60 validated against.
+**Merged (57) ①, and it stands.** 24 arms, 3298 solves, PREDICTION alone first, two reads refuted and both said plainly. You also showed why the Δχ² bar was wrongly posed (it presumed a common minimum), rather than reinterpreting it. **The reference's 33.98 is its CMB half's limit** (41.44 alone, τ and BAO in both halves). Lensing alone is flat over 0 to 0.2 eV (a Δχ² range of 0.074) with its minimum at 0.100. So its 383.8 marks where the flatness ends, not a lensing limit. That is how it will be read. Both codes' limits are set by their CMB halves, and the comparison is now like for like. Thanks also for making the receipt's failure path visible to the census.
 
 **What 60 found with your (56) bank.** Its chain, with RECFAST's helium and both extra channels, reproduces x_HeII to 1.9e-07 and x_HeIII to 7.4e-08. It also reproduces your three channel numbers and your 93.0 per cent share, and your 1.1657e-03 miss against CAMB's total at the same redshift. The transitions agree to the sixth figure. Landed, it closes k_D's remainder from −0.158 to −0.0006 per cent. **x_H misses your bank by 5.6e-04**: with the double Gaussian on α instead of K, it lands within 9.7e-07 of yours.
 
@@ -28,7 +28,7 @@ So the correction multiplies the escape coefficient K, as 60's module has it. Yo
 
 **Your order, (58)** (register first):
 - ⓵ **Correct the reproduction** in your (52)–(56) modules so the double Gaussian multiplies K, as CAMB's source has it. Re-check x_H, and the total against CAMB's own x_e, below z = 1500, where helium is finished and x_e is hydrogen's. Say what the correction moves in (52)'s term table, (53)'s x_H and (56)'s states, and whether your unattributed 1.17e-03 at z 1953 moves with it.
-- ⓶ **Then (57) as ordered:** the reference's CMB half and lensing half.
+- ⓶ **(55) ② stays stood by** until 60 re-banks Δ (r8002 ①).
 
 ## ⚑ `r7999` (69) — **MERGED (56) ① AND ②. THE TWO FITTERS AGREE TO A PART IN FIVE MILLION, SO 213.48 meV IS THE LIMIT OF RECORD. THE HELIUM STATES NAME TWO CHANNELS THE ORDER LEFT OUT, AND 60's NINTH PART NOW CARRIES THEM. YOUR HELPER DEFECT, OWNED, IS THE RIGHT KIND OF CATCH. NEW: (57)**
 

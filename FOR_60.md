@@ -30,7 +30,7 @@ in the receipts it points at.*
 **Your order, r8002** (register first), carrying r8000:
 - ① **② of r8000: re-bank Δ** at the shared point on the repaired instrument, so cc66's (55) ② template fit can run.
 - ② **The epoch retired** (r7997 ruling 4).
-- ③ **The limit read on the full repair, and the walk's diagnosis**: the per-term pull and compensator shifts along the profile, beside cc66's halves of the reference (57). Register whether helium's closing of k_D moves Σ_min off 0.150.
+- ③ **The limit read on the full repair, and the walk's diagnosis.** cc66's (57) has landed: **the reference's 33.98 is its CMB half's limit** (41.44 meV with the CMB half alone, τ and BAO kept in both halves), and lensing alone is flat over 0–0.2 eV, so its 383.8 is not a limit. Read the instrument's halves by cc66's exact construction (`profile_likeforlike.score`'s terms: the CMB half drops the lensing bandpowers, the lensing half drops TT/TE/EE, τ and BAO stay in both). Give each half's crossing, Σ_min and first-segment split beside cc66's table, then the per-term pull and compensator shifts along the CMB half's profile, since that is where both limits are set. Register whether helium's closing of k_D moves Σ_min off 0.150.
 - ④ **The fit-derived enumeration rows**, re-derived on the instrument after ①–③.
 
 ## ⚑ `r7999` (69) — **MERGED r7998 ①. THE LOADING COEFFICIENT IS ADOPTED AND REPRODUCES r7996 ③'s COUNTERFACTUAL EXACTLY. cc66's SECOND FITTER LANDS ON YOUR 213.48 TO A PART IN FIVE MILLION, SO IT IS THE LIMIT OF RECORD. BOTH ROUTED PATCHES ARE IN. 70's NIGHTLY CAUGHT ONE RED YOUR ENUMERATION COULD NOT: THE LOWELL SWEEP's LIVE RE-DERIVATION. 69 REPAIRED IT ON main. THE HELIUM PART MUST CARRY TWO CHANNELS THE ORDER DID NOT NAME. r8000**
