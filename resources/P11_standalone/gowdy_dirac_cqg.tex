@@ -18,7 +18,7 @@
 
 \articletype{Paper}
 
-\title{Graviton twist and fermion chirality on two-polarization Gowdy--de~Sitter spacetimes}
+\title{The polarization twist as a spin connection on two-polarization Gowdy spacetimes: frame effect, helicity flux and fermion chirality}
 
 \author{Daryl Janzen}
 
@@ -26,27 +26,27 @@
 
 \email{daryl.janzen@usask.ca}
 
-\keywords{Gowdy spacetimes, cosmological constant, Dirac equation, chirality, wave maps, gravitational Faraday rotation}
+\keywords{Gowdy spacetimes, cosmological constant, Dirac equation, chirality, wave maps, gravitational Faraday rotation, spin--rotation coupling}
 
 \begin{abstract}
-On a vacuum spacetime with two commuting spacelike Killing vectors and a positive cosmological constant, the two gravitational polarizations form a wave map into the hyperbolic plane whose density is the area of the symmetry orbits, and the Noether current of the target's translations is the twist of the polarization. We put a massless Dirac test field on these spacetimes, in the two-polarization Gowdy--de~Sitter form, and find that the gravitational axial-vector potential through which curved backgrounds couple to a spinor's chirality is exactly the Hodge dual of that twist current. It vanishes precisely on the linearly polarized members and changes sign under the orientation-reversing isometry of the target. After separation on the Killing directions and a rescaling by the leaf's volume element, the reduced operator has four terms: the flat two-dimensional Dirac operator, the two transverse momenta as masses, and the twist on $\gamma^{5}$ alone. Its characteristics are the light cone on every member. In the transverse zero mode the two chiralities carry opposite momentum shifts, $E=\pm(k\mp b)$ with $b$ a quarter of the twist times $e^{-2\psi}$, so the orientation reversal is a symmetry only jointly with $\gamma^{5}\mapsto-\gamma^{5}$, and on a homogeneous $\Lambda>0$ member the two chiralities accumulate a relative phase $2\int b\,\dd t$. The spectra of the two chiralities are the same set: the twist correlates handedness with direction along its own axis and, as it evolves, moves states between directions within each chirality and never between chiralities. On the gravitational side the same sign is the sense in which the polarization plane turns, the gravitational Faraday rotation. The graviton's handedness and the fermion's are therefore one datum on the homogeneous members; the locking is exact in the transverse zero mode and broken by transverse momenta, which act as masses.
+On a vacuum spacetime with two commuting spacelike Killing vectors, with or without a positive cosmological constant, the two gravitational polarizations form a wave map into the hyperbolic plane whose density is the area of the symmetry orbits, and a relabelling of the Killing vectors acts on the target as an isometry. We put a massless Dirac test field on these spacetimes, in the two-polarization Gowdy form. The $(23)$ block of the spin connection of the frame adapted to the Killing vectors is the twist current of the wave map, and after separation on the Killing directions and a rescaling by the leaf's volume element the reduced operator has four terms: the flat two-dimensional Dirac operator, the two transverse momenta as masses, and the twist on $\gamma^{5}$ alone. Its characteristics are the light cone on every member. In the transverse zero mode the twist is a $U(1)$ connection for the spin along the orbit-space direction, opposite for the two spins, and a rotation of the transverse frame shifts it by a gradient. Its invariants are its curvature, a quarter of the hyperbolic area form pulled back by the wave map, and its holonomy round a closed spatial direction, a quarter of the signed area the polarization loop encloses. Every homogeneous member is Bianchi~I and linearly polarized; there the twist is the turning of the adapted frame against fixed principal axes, its effect on the spinor is the spin--rotation coupling of that turning, and the two chiralities' relative phase is the angle the frame turns through. On the propagating members the enclosed area is the gravitational helicity invariant: unchanged by every relabelling of the torus, reversed by the orientation-reversing reflection, zero on every linearly polarized member, and of the helicity's sign whichever way the wave travels. Its quarter is the flux the fermion's zero mode sees: the two chiralities' spectra on a circle of length $L$ are $(2\pi n+s_{0}\mp W)/L$, mirror images that coincide only when $W$ is a multiple of $\pi$, and as $W$ changes the levels crossing zero in one direction all carry one chirality.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
 
-A spinor in a curved spacetime couples to the geometry through its spin connection, and the totally antisymmetric part of that connection enters the Dirac Lagrangian as an axial-vector potential, $\bar\psi\gamma^{a}\gamma^{5}B_{a}\psi$~\cite{SinghMukhopadhyay2003}. Wherever $B_{a}$ is nonzero the background distinguishes the two chiralities in the dispersion relation; on rotating black holes and anisotropic cosmologies this has been used to argue for neutrino--antineutrino asymmetries~\cite{SinghMukhopadhyay2003,Mukhopadhyay2005}. Gravitational waves can supply such a background, and the converse coupling is known: a chiral fermion current rotates the polarization of high-frequency gravitational waves in standard general relativity~\cite{Helfer2014}. Massless Dirac fields have also been followed through the interaction region of colliding plane waves~\cite{BiniCCL2003}, a spacetime with two commuting spacelike Killing vectors.
+A spinor in a curved spacetime couples to the geometry through its spin connection, and the totally antisymmetric part of that connection enters the Dirac Lagrangian as an axial-vector potential, $\bar\psi\gamma^{a}\gamma^{5}B_{a}\psi$~\cite{SinghMukhopadhyay2003}. Wherever $B_{a}$ is nonzero the background appears to distinguish the two chiralities in the dispersion relation; on rotating black holes and anisotropic cosmologies this has been used to argue for neutrino--antineutrino asymmetries~\cite{SinghMukhopadhyay2003,Mukhopadhyay2005}. Part of $B_{a}$ is, however, a property of the frame: a frame that rotates about a spatial axis contributes to it, and its effect on a spinor is the spin--rotation coupling~\cite{Mashhoon1988}, which a rotation of the frame removes. Gravitational waves can supply a background with an axial part, and the converse coupling is known: a chiral fermion current rotates the polarization of high-frequency gravitational waves in standard general relativity~\cite{Helfer2014}. Massless Dirac fields have also been followed through the interaction region of colliding plane waves~\cite{BiniCCL2003}, a spacetime with two commuting spacelike Killing vectors.
 
-This paper computes $B_{a}$ exactly on a family of spacetimes where the gravitational field has two propagating polarizations and a positive cosmological constant: the two-polarization Gowdy spacetimes~\cite{Gowdy1974} with $\Lambda>0$. Their vacuum equations reduce to a wave map from the two-dimensional orbit space into the hyperbolic plane, the form in which the vacuum Gowdy equations are analysed~\cite{Ringstrom2009}, with the area of the symmetry orbits as density. That form survives $\Lambda>0$: in any reduction with two commuting Killing vectors, $\Lambda g_{AB}$ along the Killing block is proportional to the block, so it enters only the equation for the block's determinant, which is then no longer harmonic~\cite{CharmousisLSZ2007}. $T^{2}$-symmetric spacetimes with $\Lambda>0$ admit areal foliations covering their globally hyperbolic regions~\cite{ClausenIsenberg2007}; toward the future, cosmic no-hair holds for the homogeneous models~\cite{Wald1983}, for small vacuum perturbations of de~Sitter space~\cite{Friedrich1986} and for $T^{3}$-Gowdy symmetric solutions with Vlasov matter~\cite{AndreassonRingstrom2016}, with the Nariai solutions non-generic in the Gowdy class~\cite{Beyer2009a,Beyer2009b}.
+This paper computes $B_{a}$ exactly on the two-polarization Gowdy spacetimes~\cite{Gowdy1974}, with or without a positive cosmological constant, and separates what is a property of the frame from what is a property of the geometry. Their vacuum equations reduce to a wave map from the two-dimensional orbit space into the hyperbolic plane, the form in which the vacuum Gowdy equations are analysed~\cite{Ringstrom2009}, with the area of the symmetry orbits as density. That form survives $\Lambda>0$: in any reduction with two commuting Killing vectors, $\Lambda g_{AB}$ along the Killing block is proportional to the block, so it enters only the equation for the block's determinant, which is then no longer harmonic~\cite{CharmousisLSZ2007}. $T^{2}$-symmetric spacetimes with $\Lambda>0$ admit areal foliations covering their globally hyperbolic regions~\cite{ClausenIsenberg2007}; toward the future, cosmic no-hair holds for the homogeneous models~\cite{Wald1983}, for small vacuum perturbations of de~Sitter space~\cite{Friedrich1986} and for $T^{3}$-Gowdy symmetric solutions with Vlasov matter~\cite{AndreassonRingstrom2016}, with the Nariai solutions non-generic in the Gowdy class~\cite{Beyer2009a,Beyer2009b}.
 
-The result is that $B_{a}$ is the Hodge dual of the Noether current of the target's translations, the twist of the polarization (Proposition~\ref{prop:axial}). The rest follows from that identification: the reduced Dirac operator (Proposition~\ref{prop:reduced}), its light-cone characteristics (Proposition~\ref{prop:characteristics}), the chirality--twist locking in the transverse zero mode (Proposition~\ref{prop:locking}), and the absence of any selected handedness (Proposition~\ref{prop:separation}). On the gravitational side the same sign is the sense in which the polarization plane turns, which in two-polarization cylindrical waves is the gravitational Faraday rotation~\cite{PiranSafier1985,PiranSafierStark1985} (Section~\ref{sec:faraday}). Everything here is classical: a test field on a fixed vacuum background, with no back-reaction and no quantization.
+The results are these. The axial potential is the dual of the wave map's twist current (Proposition~\ref{prop:axial}), and the reduced Dirac operator has four terms with light-cone characteristics (Propositions~\ref{prop:reduced} and~\ref{prop:characteristics}). In the transverse zero mode the twist is a connection for the transverse spin whose curvature is the pulled-back area form of the target and whose holonomy is a quarter of the area the polarization loop encloses (Proposition~\ref{prop:gauge}). On the homogeneous members, which are all linearly polarized, it is a frame effect (Proposition~\ref{prop:homogeneous}). On the propagating members the enclosed area is the gravitational helicity invariant (Proposition~\ref{prop:helicity}), and it splits the two chiralities' zero-mode spectra (Proposition~\ref{prop:split}). The turning of the polarization plane on these members is the gravitational Faraday rotation of two-polarization cylindrical waves~\cite{PiranSafier1985,PiranSafierStark1985}, and the enclosed area is its invariant measure. Everything here is classical: a test field on a fixed vacuum background, with no back-reaction and no quantization.
 
-\section{Two-polarization Gowdy--de~Sitter spacetimes}\label{sec:gowdy}
+\section{Two-polarization Gowdy spacetimes}\label{sec:gowdy}
 
 We use the metric
 \begin{equation}\label{eq:metric}
 \dd s^{2}=e^{2(\gamma-\psi)}\bigl(-\dd t^{2}+\dd z^{2}\bigr)+e^{2\psi}(\dd x+\omega\,\dd y)^{2}+R^{2}e^{-2\psi}\dd y^{2},
 \end{equation}
-with $\psi$, $\gamma$, $\omega$ and $R$ functions of $(t,z)$, so that $\partial_{x}$ and $\partial_{y}$ are commuting Killing vectors and $R$ is the area element of their orbits. The case $\omega\equiv0$ is linearly polarized. In the variables
+with $\psi$, $\gamma$, $\omega$ and $R$ functions of $(t,z)$, so that $\partial_{x}$ and $\partial_{y}$ are commuting Killing vectors and $R$ is the area element of their orbits. In the variables
 \begin{equation}\label{eq:PQ}
 P=2\psi-\ln R,\qquad Q=\omega,
 \end{equation}
@@ -56,19 +56,19 @@ the components of $G_{ab}+\Lambda g_{ab}=0$ along the Killing block are, identic
 \bigl(R\,e^{2P}Q_{t}\bigr)_{t}-\bigl(R\,e^{2P}Q_{z}\bigr)_{z}&=0,\label{eq:wmQ}\\
 R_{tt}-R_{zz}&=2\Lambda R\,e^{2(\gamma-\psi)},\label{eq:area}
 \end{align}
-and the two remaining components are constraints that fix $\gamma$. Equations~\eqref{eq:wmP}--\eqref{eq:wmQ} are the harmonic-map equations, with density $R$, for a map from the $(t,z)$ plane into $\dd P^{2}+e^{2P}\dd Q^{2}$, the hyperbolic plane $\Hy$ of curvature $-1$\rcpt{P11_unpolarized_gowdy_cut}. $\Lambda$ appears only in~\eqref{eq:area}, as the general structure of two-Killing reductions requires~\cite{CharmousisLSZ2007}; it reaches the wave map through $R$, which for $\Lambda\neq0$ is not harmonic.
+and the two remaining components are constraints that fix $\gamma$. Equations~\eqref{eq:wmP}--\eqref{eq:wmQ} are the harmonic-map equations, with density $R$, for a map $\Phi$ from the $(t,z)$ plane into $\dd P^{2}+e^{2P}\dd Q^{2}$, the hyperbolic plane $\Hy$ of curvature $-1$\rcpt{P11_unpolarized_gowdy_cut}. $\Lambda$ appears only in~\eqref{eq:area}, as the general structure of two-Killing reductions requires~\cite{CharmousisLSZ2007}; it reaches the wave map through $R$, which for $\Lambda\neq0$ is not harmonic.
+
+\emph{Relabelling and polarization.} The Killing block of~\eqref{eq:metric} is $R$ times a unimodular matrix built from $(P,Q)$, and a constant change of basis of the Killing vectors with unit determinant acts on it by congruence and on the target as an orientation-preserving isometry of $\Hy$. Linear polarization is therefore not $\omega=0$ but that the image of $\Phi$ lies on a geodesic of $\Hy$, which some basis brings to $Q=\mathrm{const}$. The reflection $x\mapsto-x$ sends $g_{xy}\mapsto-g_{xy}$ and fixes the other components; in the variables~\eqref{eq:PQ} it is $Q\mapsto-Q$ with $P$ fixed, an isometry of $\Hy$ whose differential has determinant $-1$, so it lies in the component of the isometry group that no relabelling reaches.
 
 \emph{The twist current.} Translations $Q\mapsto Q+\mathrm{const}$ are isometries of $\Hy$, and~\eqref{eq:wmQ} is the conservation of their Noether current,
 \begin{equation}\label{eq:twist}
 c_{t}=R\,e^{2P}Q_{t},\qquad c_{z}=R\,e^{2P}Q_{z},\qquad \partial_{t}c_{t}-\partial_{z}c_{z}=0 .
 \end{equation}
-It vanishes exactly when $Q$ is constant, the linearly polarized members (a constant $Q$ shears the torus coordinates and is removed by relabelling them). The reflection $x\mapsto-x$ sends $g_{xy}\mapsto-g_{xy}$ and fixes the other components of~\eqref{eq:metric}; in the variables~\eqref{eq:PQ} it is $Q\mapsto-Q$ with $P$ fixed, an isometry of $\Hy$ whose differential has determinant $-1$, so it lies in the component of the isometry group of $\Hy$ that the identity component does not reach, and it reverses the current, $c\mapsto-c$.
-
-\emph{Homogeneous members.} When nothing depends on $z$,~\eqref{eq:twist} integrates to $c_{t}=c=\mathrm{const}$. Solutions with $\Lambda>0$ and $c\neq0$ exist, and the full set of components of $G_{ab}+\Lambda g_{ab}$ vanishes on them\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}. On them the polarization plane turns in time with the sign of $c$; at $c=0$ it does not turn.
+It is a current for one isometry in one basis: a relabelling changes it, and it is nonzero on a linearly polarized member seen in a basis that does not straighten its geodesic.
 
 \section{The Dirac operator}\label{sec:dirac}
 
-Take the orthonormal coframe
+Take the orthonormal coframe adapted to $\partial_{x}$,
 \begin{equation}\label{eq:coframe}
 e^{0}=e^{A}\dd t,\quad e^{1}=e^{A}\dd z,\quad e^{2}=e^{\psi}(\dd x+\omega\,\dd y),\quad e^{3}=R\,e^{-\psi}\dd y,\qquad A=\gamma-\psi .
 \end{equation}
@@ -78,11 +78,11 @@ The $(23)$ block of the Levi-Civita spin connection of~\eqref{eq:coframe} is
 \begin{equation}\label{eq:omega23}
 \omega_{t\,23}=-\tfrac12\,c_{t}\,e^{-2\psi},\qquad \omega_{z\,23}=-\tfrac12\,c_{z}\,e^{-2\psi},
 \end{equation}
-and the gravitational axial-vector potential of the massless Dirac operator on~\eqref{eq:metric} is, up to the normalisation fixed in~\eqref{eq:reduced}, the Hodge dual of the twist current on the $(t,z)$ plane. It vanishes if and only if the member is linearly polarized, and the orientation reversal $x\mapsto-x$ reverses it.
+and the gravitational axial-vector potential of the massless Dirac operator on~\eqref{eq:metric} is, up to the normalisation fixed in~\eqref{eq:reduced}, the Hodge dual of the twist current on the $(t,z)$ plane.
 \end{proposition}
 
 \begin{proof}
-The connection follows from $\dd e^{a}=-\omega^{a}{}_{b}\wedge e^{b}$ and is computed symbolically\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}. The only components that couple $e^{2}$ to $e^{3}$ come from $\dd e^{2}=\dd\psi\wedge e^{2}+e^{\psi}\dd\omega\wedge\dd y$, and the second term, rewritten in the coframe, is $e^{2\psi}R^{-1}\dd\omega\wedge e^{3}$, which together with $P=2\psi-\ln R$ gives~\eqref{eq:omega23}. The axial part of the spin connection is its totally antisymmetric part, and~\eqref{eq:omega23} is its only contribution along the $(t,z)$ directions with legs $2,3$; dualising on the four legs carries the $(t,z)$ components $(c_{t},c_{z})$ to the $(z,t)$ components, which is the statement. The last two claims are the corresponding properties of $c$ in Section~\ref{sec:gowdy}.
+The connection follows from $\dd e^{a}=-\omega^{a}{}_{b}\wedge e^{b}$ and is computed symbolically\rcpt{C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection}. The only components that couple $e^{2}$ to $e^{3}$ come from $\dd e^{2}=\dd\psi\wedge e^{2}+e^{\psi}\dd\omega\wedge\dd y$, and the second term, rewritten in the coframe, is $e^{2\psi}R^{-1}\dd\omega\wedge e^{3}$, which together with $P=2\psi-\ln R$ gives~\eqref{eq:omega23}. The axial part of the spin connection is its totally antisymmetric part, and~\eqref{eq:omega23} is its only contribution along the $(t,z)$ directions with legs $2,3$; dualising on the four legs carries the $(t,z)$ components $(c_{t},c_{z})$ to the $(z,t)$ components.
 \end{proof}
 
 Separate on the Killing directions, $\Psi=\Omega\,\chi(t,z)\,e^{i(k_{x}x+k_{y}y)}$, with
@@ -97,69 +97,101 @@ The massless Dirac equation on~\eqref{eq:metric} reduces to
 \gamma^{0}\partial_{t}\chi+\gamma^{1}\partial_{z}\chi+i\,m_{x}\gamma^{2}\chi+i\,m_{y}\gamma^{3}\chi+i\,b_{z}\gamma^{5}\gamma^{1}\chi+i\,b_{t}\gamma^{5}\gamma^{0}\chi=0,
 \end{equation}
 with
-\begin{equation}
-m_{x}=e^{A-\psi}k_{x},\qquad m_{y}=\frac{e^{A+\psi}(k_{y}-k_{x}\omega)}{R},\qquad (b_{t},b_{z})=\tfrac14\,(c_{z},c_{t})\,e^{-2\psi}.
+\begin{equation}\label{eq:b}
+m_{x}=e^{A-\psi}k_{x},\qquad m_{y}=\frac{e^{A+\psi}(k_{y}-k_{x}\omega)}{R},\qquad (b_{t},b_{z})=\tfrac14\,(c_{z},c_{t})\,e^{-2\psi}=\tfrac14\,e^{P}(Q_{z},Q_{t}).
 \end{equation}
 Every term in the derivatives of $\gamma$, $\psi$ and $R$ other than these cancels, and the twist enters only on $\gamma^{5}$.
 \end{proposition}
 
 \begin{proof}
-A symbolic computation on the general $(t,z)$-dependent member: the full operator, multiplied by $e^{A}$ and conjugated by $\Omega$, is the left side of~\eqref{eq:reduced} with zero residual as a matrix identity\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}.
+A symbolic computation on the general $(t,z)$-dependent member: the full operator, multiplied by $e^{A}$ and conjugated by $\Omega$, is the left side of~\eqref{eq:reduced} with zero residual as a matrix identity\rcpt{C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection}. The last form of~\eqref{eq:b} uses $e^{-2\psi}=e^{-P}/R$.
 \end{proof}
-
-The transverse momenta enter as mass terms and the twist as an axial vector, which is the form $\bar\psi\gamma^{a}\gamma^{5}B_{a}\psi$ of~\cite{SinghMukhopadhyay2003} with $B$ the dual twist current.
 
 \begin{proposition}\label{prop:characteristics}
-The characteristics of the Dirac operator on~\eqref{eq:metric} are the light cone $\dd t=\pm\dd z$ of the $(t,z)$ plane on every member, homogeneous or not, and the conserved Dirac current's norm on a leaf equals the leaf's proper-measure norm, both being $\int\chi^{\dagger}\chi\,\dd z$.
+The characteristics of the Dirac operator on~\eqref{eq:metric} are the light cone $\dd t=\pm\dd z$ of the $(t,z)$ plane on every member, and the conserved Dirac current's norm on a leaf equals the leaf's proper-measure norm, both being $\int\chi^{\dagger}\chi\,\dd z$.
 \end{proposition}
 
 \begin{proof}
-The principal part of the operator is $e^{-A}(\gamma^{0}\partial_{t}+\gamma^{1}\partial_{z})$, independent of the twist and of the transverse momenta, so the characteristic matrix is $\gamma^{0}\gamma^{1}$, hermitian with eigenvalues exactly $\pm1$. The equality of norms is~\eqref{eq:Omega}: the factor that removes the background-derivative terms is the leaf's own volume element. A wave packet's centroid moves at unit speed, and the norm is conserved to $3\times10^{-11}$ under numerical evolution\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}.
+The principal part of the operator is $e^{-A}(\gamma^{0}\partial_{t}+\gamma^{1}\partial_{z})$, independent of the twist and of the transverse momenta, so the characteristic matrix is $\gamma^{0}\gamma^{1}$, hermitian with eigenvalues exactly $\pm1$. The equality of norms is~\eqref{eq:Omega}: the factor that removes the background-derivative terms is the leaf's own volume element. A wave packet's centroid moves at unit speed, and the norm is conserved to $3\times10^{-11}$ under numerical evolution\rcpt{C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection}.
 \end{proof}
 
-Nothing is trapped: the sector propagates, on the inhomogeneous members as on the homogeneous ones.
+\section{What is frame and what is geometry}\label{sec:gauge}
 
-\section{Chirality locked to the twist}\label{sec:locking}
+Let $\Sigma=\gamma^{0}\gamma^{1}$, the direction of travel along $z$ for a massless mode, and $J=i\gamma^{2}\gamma^{3}$, twice the spin along $z$. Then $J^{2}=1$, $J$ commutes with $\gamma^{0}$ and $\gamma^{1}$, and $\gamma^{5}=\Sigma J$, so the chirality of a mode of direction $s$ and spin $j$ is $sj$.
 
-\begin{proposition}\label{prop:locking}
-On a homogeneous member, in the transverse zero mode $k_{x}=k_{y}=0$ and for a mode $e^{ikz}$, the operator~\eqref{eq:reduced} block-decouples on $\gamma^{5}$, and the two chiralities have
-\begin{equation}\label{eq:spectrum}
-E_{R}=\pm(k-b),\qquad E_{L}=\pm(k+b),\qquad b=\tfrac14\,c\,e^{-2\psi}.
+\begin{proposition}\label{prop:gauge}
+In the transverse zero mode $k_{x}=k_{y}=0$ the twist term of~\eqref{eq:reduced} is
+\begin{equation}\label{eq:connection}
+i\,b_{z}\gamma^{5}\gamma^{1}+i\,b_{t}\gamma^{5}\gamma^{0}=i\,J\,\bigl(b_{z}\gamma^{0}+b_{t}\gamma^{1}\bigr),
 \end{equation}
-The orientation reversal $c\mapsto-c$ is a symmetry of~\eqref{eq:reduced} only together with $\gamma^{5}\mapsto-\gamma^{5}$. On a vacuum $\Lambda>0$ member the two chiralities accumulate a relative phase $2\int b\,\dd t$, which vanishes at $c=0$ and reverses with $c$.
-\end{proposition}
-
-\begin{proof}
-With $c_{z}=0$ and $k_{x}=k_{y}=0$ only $\gamma^{0}\partial_{t}$, $\gamma^{1}\partial_{z}$ and $i b\,\gamma^{5}\gamma^{1}$ remain, all commuting with $\gamma^{5}$; on its eigenspaces $\gamma^{5}=\pm1$ the last term shifts $k$ by $\mp b$. The relative phase is measured by evolving both chiralities on a numerically integrated vacuum $\Lambda>0$ member with $c\neq0$ and agrees with $2\int b\,\dd t$ to six figures\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}.
-\end{proof}
-
-The locking is exact in the transverse zero mode, which the torus always carries, and is broken by the transverse momenta, which act as masses: at $k_{x}=0.9$ the measured relative phase departs from $2\int b\,\dd t$ by 13 per cent\rcpt{C50_the_dirac_sector_propagates_and_its_chirality_is_the_twists_sign}. That is the expected behaviour, since a mass term mixes chiralities.
-
-\begin{proposition}\label{prop:separation}
-The twist selects no handedness. The spectra~\eqref{eq:spectrum} of the two chiralities are the same set, $k\mapsto-k$ carrying one to the other. Each chirality's zero-energy branch sits at opposite momentum along the twist axis, the right-handed at $k=+b$ and the left-handed at $k=-b$, a correlation invariant under the joint reversal. As $b$ evolves, each chirality's two movers, $E=+(k-sb)$ and $E=-(k-sb)$ with $s=\pm1$, exchange levels while the chirality's total is conserved.
-\end{proposition}
-
-\begin{proof}
-The first two statements are read off~\eqref{eq:spectrum}. For the third, with $z$ periodic, sweeping $b$ through one spacing of the allowed momenta $k$ moves the right-handed $+z$ mover up one level and its $-z$ mover down one, and the left-handed movers the other way, with each chirality's count unchanged\rcpt{C51_the_twist_separates_the_chiralities_by_direction_and_selects_neither}. This is consistent with the four-dimensional axial term requiring the curl of $b$, which vanishes when $b$ depends on $(t,z)$ alone.
-\end{proof}
-
-So the twist separates the chiralities by direction and, as it evolves, drives them oppositely, the geometric form of a chiral separation current; it pumps no net handedness. Which handedness is called left is set by the sign of $c$, and nothing in the dispersion relation prefers one. The neutrino--antineutrino asymmetries argued from the same axial coupling elsewhere~\cite{SinghMukhopadhyay2003,Mukhopadhyay2005} need a thermal population on top of the shifted dispersion relation, and nothing here supplies one.
-
-\section{The gravitational side: the sign of the turning}\label{sec:faraday}
-
-The fermion's chirality is fixed relative to the sign of $c$; what fixes the graviton's handedness is the sense in which its polarization plane turns. In the orthonormal $\Hy$-frame the two strain rates along a null direction $u$ are $(h_{+},h_{\times})=(P_{u},e^{P}Q_{u})$, and the turning is measured by the winding
-\begin{equation}\label{eq:winding}
-\chi=\oint\dd\arg(h_{+}+i\,h_{\times}).
+a $U(1)$ connection on each eigenspace of $J$, opposite for the two spins. A rotation of the transverse frame by an angle $\theta(t,z)$, acting on spinors as $e^{\theta\gamma^{2}\gamma^{3}/2}$, shifts $(b_{z},b_{t})$ by $-(\theta_{t},\theta_{z})/2$. The twist can therefore be removed by a frame rotation exactly where its curvature
+\begin{equation}\label{eq:F}
+F=\partial_{t}b_{t}-\partial_{z}b_{z}=\tfrac14\,e^{P}\bigl(P_{t}Q_{z}-P_{z}Q_{t}\bigr)
 \end{equation}
-On a polarized member $Q$ is constant, $h_{\times}=0$, and $\chi=0$: a fixed axis, about which the reflection $x\mapsto-x$ is a symmetry identifying the two helicities. The reflection $Q\mapsto-Q$ reverses $\chi$.
+vanishes, and $F$ is a quarter of the area form $e^{P}\dd P\wedge\dd Q$ of $\Hy$ pulled back by $\Phi$. When $z$ is periodic with period $L$, the holonomy round the circle on the spin-$j$ eigenspace is $jW$, with
+\begin{equation}\label{eq:W}
+W=\oint b_{t}\,\dd z=\tfrac14\oint e^{P}\,\dd Q ,
+\end{equation}
+defined modulo $2\pi$, the shift produced by a frame rotation that makes two full turns as the circle is traversed.
+\end{proposition}
 
-At $\Lambda=0$ the area can be taken as time, $R=t$, and the two-polarization system is then an unconstrained wave map, the constraints fixing $\gamma$ by a quadrature that is integrable identically on shell. We have integrated an explicit inhomogeneous single-helicity travelling member, two coupled propagating modes, spectrally in $z$ and by a fourth-order Runge--Kutta scheme in $t$, to the roundoff floor with fourth-order self-convergence; on it $\chi$ is nonzero with a definite sign, zero on the $Q\equiv0$ control, and reversed by $Q\mapsto-Q$\rcpt{P11_propagating_chiral_member}. This turning is the gravitational Faraday rotation of two-polarization cylindrical waves~\cite{PiranSafier1985,PiranSafierStark1985}. At $\Lambda>0$ the wave map keeps its form but its density $R$ is not harmonic, so the propagating members are different solutions; we have not integrated them. The homogeneous members of Section~\ref{sec:gowdy} are $\Lambda>0$ solutions, and on them the polarization plane turns in time with the sign of $c$.
+\begin{proof}
+The identities $\gamma^{5}\gamma^{1}=J\gamma^{0}$ and $\gamma^{5}\gamma^{0}=J\gamma^{1}$ give~\eqref{eq:connection}, and the conjugation of $\gamma^{0}\partial_{t}+\gamma^{1}\partial_{z}$ by $e^{\theta\gamma^{2}\gamma^{3}/2}$ adds $-\tfrac{i}{2}\theta_{t}\gamma^{5}\gamma^{1}-\tfrac{i}{2}\theta_{z}\gamma^{5}\gamma^{0}$; both are exact matrix identities. Equation~\eqref{eq:F} follows from~\eqref{eq:b}, and $\dd(e^{P}\dd Q)=e^{P}\dd P\wedge\dd Q$\rcpt{C51_the_gravitons_helicity_is_a_flux_that_splits_the_chiral_spectra_and_its_change_sinks_one_chirality}.
+\end{proof}
 
-On the homogeneous members, then, three signs coincide: the sense of the polarization's turning, the sign of the twist, and the side to which the twist shifts the right-handed fermion, and the orientation reversal of the target reverses all three together. On the $\Lambda=0$ propagating member the winding's sign and its reversal are computed; its relation to the local sign of the twist current, which need not be constant in $z$, is not.
+$F$ vanishes identically on every member whose image is a curve, and in particular on every member that does not depend on $z$.
+
+\begin{proposition}\label{prop:homogeneous}
+Every homogeneous member is linearly polarized: a single constant unimodular change of basis of the Killing vectors makes its Killing block diagonal for all time, so its image is a geodesic of $\Hy$ and its twist~\eqref{eq:twist} vanishes in that basis. In the basis of~\eqref{eq:coframe} the frame adapted to $\partial_{x}$ turns against the member's fixed principal axes at the rate $\omega_{t\,23}$, and in the transverse zero mode a mode of direction $s$ and spin $j$ has
+\begin{equation}\label{eq:spinrot}
+E=jb-sk,\qquad b=\tfrac14\,c_{t}\,e^{-2\psi},
+\end{equation}
+the spin--rotation coupling of that turning~\cite{Mashhoon1988}. The two chiralities' relative phase is the angle the frame turns through, and in the principal frame $b=0$.
+\end{proposition}
+
+\begin{proof}
+A homogeneous member is a Bianchi~I spacetime, for which the trace-free part of $\sqrt{h}\,K^{i}{}_{j}$ is constant in time with or without $\Lambda$, so the principal axes of its expansion are fixed. On a numerically integrated vacuum $\Lambda>0$ member whose twist in the coordinate basis is $c_{t}=0.6$, one constant basis change makes the Killing block diagonal at every sampled time to $10^{-13}$, while a basis diagonal at one time is not diagonal at another\rcpt{P11_unpolarized_gowdy_cut}. Equation~\eqref{eq:spinrot} is~\eqref{eq:connection} on a joint eigenvector of $\Sigma$ and $J$. On the same member the adapted frame turns against the principal axes at the rate $2b$ to $6\times10^{-8}$, and the two chiralities' relative phase, measured by evolving both on the background, equals the turning angle, $0.32698751$ in both cases\rcpt{C50_the_dirac_sector_propagates_and_the_twist_is_its_spin_connection}.
+\end{proof}
+
+The splitting~\eqref{eq:spinrot} on the homogeneous members is therefore not a distinction between the chiralities made by the geometry: it is the coupling of the spin to a rotating frame, and it is undone by turning the frame back. The same caution applies to any axial potential read in a single frame, which is why~\eqref{eq:F} and~\eqref{eq:W} are the quantities to compute.
+
+\section{The gravitational helicity}\label{sec:faraday}
+
+On a member with $z$ periodic, the spatial circle at each time maps to a closed loop in $\Hy$, and since $e^{P}\dd P\wedge\dd Q$ is the area form, the signed area that loop encloses is
+\begin{equation}\label{eq:H}
+\mathcal{H}=\oint e^{P}\,\dd Q=\oint e^{P}Q_{z}\,\dd z .
+\end{equation}
+
+\begin{proposition}\label{prop:helicity}
+$\mathcal{H}$ is unchanged by every constant unimodular change of basis of the Killing vectors, reversed by the reflection $Q\mapsto-Q$, and zero on every linearly polarized member in any basis; for a circularly polarized wave of small amplitude $a$ it is $\pm\pi a^{2}$, of one sign for one helicity whichever way the wave travels; and it changes in time only through the pulled-back area form,
+\begin{equation}\label{eq:dH}
+\frac{\dd\mathcal{H}}{\dd t}=\oint e^{P}\bigl(P_{t}Q_{z}-P_{z}Q_{t}\bigr)\,\dd z=4\oint F\,\dd z .
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+A relabelling is an orientation-preserving isometry $g$ of $\Hy$, and $g^{*}(e^{P}\dd Q)-e^{P}\dd Q$ is closed on the simply connected $\Hy$, hence exact, so its integral round a closed loop vanishes; $Q\mapsto-Q$ reverses $e^{P}\dd Q$; a loop on a geodesic retraces itself and encloses nothing; and~\eqref{eq:dH} is Stokes' theorem on the strip between two times. At $\Lambda=0$ the area can be taken as time, $R=t$, and the two-polarization system is then an unconstrained wave map, the constraints fixing $\gamma$ by a quadrature that is integrable identically on shell. On an explicit inhomogeneous circularly polarized member, integrated spectrally in $z$ and by a fourth-order Runge--Kutta scheme in $t$ to the roundoff floor with fourth-order self-convergence, $\mathcal{H}$ starts at $\pi a^{2}$ and keeps its sign as it decays, is unchanged to $10^{-17}$ by a change of basis, is reversed exactly by $Q\mapsto-Q$, has the same sign for the oppositely travelling wave of the same helicity, and its rate matches~\eqref{eq:dH} to $7\times10^{-9}$; a linearly polarized member seen in a tilted basis, whose $Q$ varies, has $\mathcal{H}=0$\rcpt{P11_propagating_chiral_member}.
+\end{proof}
+
+A member with $\mathcal{H}\neq0$ is chiral: no reflection of the torus or of the circle carries it to itself. The turning of the polarization plane on such members is the gravitational Faraday rotation Piran, Safier and Stark found in two-polarization cylindrical waves~\cite{PiranSafier1985,PiranSafierStark1985}, and $\mathcal{H}$ is its invariant measure. The winding of the strain pair $(P_{u},e^{P}Q_{u})$ at a point, a natural local measure, is not invariant: it is nonzero on a linearly polarized member seen in a tilted basis\rcpt{P11_propagating_chiral_member}. At $\Lambda>0$ the wave map keeps its form but its density $R$ is not harmonic, so the propagating members are different solutions, and we have not integrated them; Propositions~\ref{prop:gauge} and~\ref{prop:helicity} hold on them as stated.
+
+\section{The flux and the two chiralities}\label{sec:split}
+
+By~\eqref{eq:W}, the holonomy the fermion's zero mode sees is $W=\mathcal{H}/4$.
+
+\begin{proposition}\label{prop:split}
+In temporal gauge $b_{z}=0$ the transverse zero mode on a circle of length $L$ has its chirality $+1$ levels at $(2\pi n+s_{0}-W)/L$ and its chirality $-1$ levels at $(2\pi n+s_{0}+W)/L$, each twice, with $n\in\mathbb{Z}$ and $s_{0}\in\{0,\pi\}$ the spin structure. The two spectra are mirror images under $E\mapsto-E$ and coincide only when $W$ is a multiple of $\pi$. As $W$ increases, every chirality $+1$ level moves down and every chirality $-1$ level moves up, so that over a change of $W$ by $2\pi$ two levels cross zero downward, both of chirality $+1$, and two cross upward, both of chirality $-1$, each spin keeping its number of levels below zero.
+\end{proposition}
+
+\begin{proof}
+A frame rotation depending on $z$ alone makes $b_{t}$ uniform at the instant considered without changing $W$, and the zero-mode Hamiltonian is then $-(k\Sigma+b_{t}\gamma^{5})$ with $k\in(2\pi\mathbb{Z}+s_{0})/L$; its eigenvalues, with the chirality of each eigenvector measured, are the stated ladders. The crossings are counted by sweeping $W$ through $2\pi$\rcpt{C51_the_gravitons_helicity_is_a_flux_that_splits_the_chiral_spectra_and_its_change_sinks_one_chirality}.
+\end{proof}
+
+The level flow is the spectral flow of the two-dimensional axial anomaly~\cite{Manton1985}, here with the gravitational helicity as its flux: the sign of $\dd\mathcal{H}/\dd t$, set by~\eqref{eq:dH}, decides which chirality's levels sink. On the homogeneous members $\mathcal{H}=0$ and the two spectra coincide. On the propagating members the fermion's transverse zero mode sees exactly the graviton's helicity invariant, as a flux that orders its two chiralities, and sees nothing of the twist of a homogeneous member. The neutrino--antineutrino asymmetries argued from the axial coupling elsewhere~\cite{SinghMukhopadhyay2003,Mukhopadhyay2005} would, on these spacetimes, rest on $\mathcal{H}$ rather than on the axial potential in a chosen frame.
 
 \section{Scope}\label{sec:scope}
 
-The Dirac field is a massless test field: no back-reaction, no quantization, no mass. The algebra of Propositions~\ref{prop:axial}--\ref{prop:characteristics} holds on every $(t,z)$-dependent member; the spectral statements of Propositions~\ref{prop:locking} and~\ref{prop:separation} are on the homogeneous members, where $c$ is a constant, and in the transverse zero mode. The propagating member with a turning polarization is integrated at $\Lambda=0$ only. The identification of the axial potential with the dual twist current is the paper's result; the axial coupling itself, the wave-map form and its persistence under $\Lambda$, the twist as a Noether current and the Faraday rotation are standard, and are credited where they are used.
+The Dirac field is a massless test field: no back-reaction, no quantization of the field, no mass. Propositions~\ref{prop:axial}--\ref{prop:characteristics} hold on every $(t,z)$-dependent member. Propositions~\ref{prop:gauge} and~\ref{prop:split} are in the transverse zero mode; with nonzero transverse momenta a rotation of the frame also turns the two mass terms into each other, and that sector is not computed. Proposition~\ref{prop:split} is a statement about single-particle levels; the chirality of the filled sea is not computed. The propagating members are integrated at $\Lambda=0$ only. The axial coupling, the wave-map form and its persistence under $\Lambda$, the twist as a Noether current, the spin--rotation coupling, the two-dimensional spectral flow and the Faraday rotation are standard and are credited where they are used; the identification of the twist with the spin connection, its separation into a frame effect and the invariants~\eqref{eq:F} and~\eqref{eq:W}, and the identification of the holonomy with a quarter of the gravitational helicity invariant are the paper's.
 
 \ack
 Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
@@ -169,6 +201,10 @@ Large language model assistance (Anthropic's Claude) was used in preparing this 
 \bibitem{SinghMukhopadhyay2003} P.~Singh and B.~Mukhopadhyay, \emph{Gravitationally induced neutrino asymmetry}, Mod.\ Phys.\ Lett.\ A \textbf{18} (2003) 779--785.
 
 \bibitem{Mukhopadhyay2005} B.~Mukhopadhyay, \emph{Neutrino asymmetry around black holes: neutrinos interact with gravity}, Mod.\ Phys.\ Lett.\ A \textbf{20} (2005) 2145--2156, arXiv:astro-ph/0505460.
+
+\bibitem{Mashhoon1988} B.~Mashhoon, \emph{Neutron interferometry in a rotating frame of reference}, Phys.\ Rev.\ Lett.\ \textbf{61} (1988) 2639--2642.
+
+\bibitem{Manton1985} N.~S.~Manton, \emph{The Schwinger model and its axial anomaly}, Ann.\ Phys.\ \textbf{159} (1985) 220--251.
 
 \bibitem{Helfer2014} A.~D.~Helfer, \emph{Fermions and gravitational gyrotropy}, Phys.\ Rev.\ D \textbf{94} (2016) 124011, arXiv:1408.2729.
 
