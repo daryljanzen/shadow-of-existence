@@ -37,8 +37,11 @@ tau_unity = NS['tau_unity']
 RD, A = NS['RD'], NS['A']
 Z_CAMB = float(NS['Z_CAMB_TAU1'])
 
+#: ⛭ `RBSOLV` joined the list at `r8000`, when `69`'s ruling 2 of `r7999` landed `R`'s loading
+#:   coefficient in this module beside the ninth part; the tuple is what the gate and the receipts
+#:   read the configuration from, so it has to carry every part the solver has.
 SWITCHES = ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH',
-            'HEMASS', 'HEEVOLVE')
+            'HEMASS', 'HEEVOLVE', 'RBSOLV')
 
 _fHe = RD.f_He(float(A._YP))
 _z1 = tau_unity(np.asarray(A._zg, float), np.asarray(A._xeg, float), float(A._nH0), _fHe)

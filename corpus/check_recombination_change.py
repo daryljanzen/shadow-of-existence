@@ -43,10 +43,12 @@ SB = os.path.join(ROOT, 'storyboard_receipts')
 WORKER = glob.glob(os.path.join(BW, 'r7996_60_*', '_module_epoch.py'))
 
 SWITCHES = ('RECLEV', 'RECALPHA', 'RECGAUSS', 'RECSTART', 'RECNE', 'RECTM', 'RECMH',
-            'HEMASS', 'HEEVOLVE')
+            'HEMASS', 'HEEVOLVE', 'RBSOLV')
 ALL_OFF = {k: '0' for k in SWITCHES}
-#: ⛭ the eight the `-0.003878` was measured on; `HEEVOLVE` is the ninth and is off by default
-EIGHT_ON = {'HEEVOLVE': '0'}
+#: ⛭ the eight the `-0.003878` was measured on.  `HEEVOLVE` is the ninth and `RBSOLV` the tenth;
+#:   both landed ON at `r8000` on `69`'s rulings 1 and 2 of `r7999`, so the eight-on configuration
+#:   this gate reads is still the eight, with the two later parts held off.
+EIGHT_ON = {'HEEVOLVE': '0', 'RBSOLV': '0'}
 FAILS = []
 
 
@@ -149,20 +151,27 @@ def main():
         and _b1_off == float(off['composition']['levels_J'][0]),
         'B1 on/off - 1 = %+.6e, and E_Lya/(3/4 B1) - 1 = %+.6e on'
         % (_b1_on / _b1_off - 1.0, _lya_ratio))
-    arm('⓻ every one of the nine parts is a switch the environment reaches, and the ninth '
-        '(`HEEVOLVE`) is OFF by default because no banked reference on this tree can validate a '
-        '`He I` chain -- which is routed, not assumed',
+    arm('⓻ every one of the TEN parts is a switch the environment reaches, and the two landed at '
+        '`r8000` -- the ninth (`HEEVOLVE`, RECFAST`s helium chain with both of the channels it '
+        'carries beside the prescribed singlet one) and the tenth (`RBSOLV`, `R`\'s loading '
+        'coefficient from the module`s own photon density) -- are ON by default, each reaching the '
+        'pre-change statement when it is off. ⌗ *The ninth was off at `r7996` because no banked '
+        'reference on this tree could validate a `He I` chain; `cc66`\'s `(56)` ① banked one, and '
+        '`r8000` validated the chain against it state by state.*',
         all(("_recsw('%s'" % k) in _src for k in SWITCHES)
-        and "_recsw('HEEVOLVE', '0')" in _src
-        and on['in_module']['HEEVOLVE'] is False,
-        '%d switches found in the solver, HEEVOLVE off by default' % len(SWITCHES))
+        and "_recsw('HEEVOLVE')" in _src and "_recsw('RBSOLV')" in _src
+        and "_recsw('HEEVOLVE', '0')" not in _src
+        and on['in_module']['HEEVOLVE'] is False
+        and on['in_module'].get('RBSOLV') is False,
+        '%d switches found in the solver, the ninth and tenth on by default and both held off here'
+        % len(SWITCHES))
 
     print('\n  %d arm(s) checked, %d failed' % (7, len(FAILS)))
     if FAILS:
         print('  ⛔ THE INSTRUMENT`S IONISATION HISTORY IS NOT WHAT `r7991` RULING 1 AND `r7995` '
               'RULED, OR THE PRE-CHANGE ONE IS NO LONGER REACHABLE.')
         return 1
-    print('  the instrument`s own tau = 1 lands %+.6f in z from the reference`s, and all nine '
+    print('  the instrument`s own tau = 1 lands %+.6f in z from the reference`s, and all ten '
           'parts reach their off end.' % on['gap_to_camb'])
     return 0
 

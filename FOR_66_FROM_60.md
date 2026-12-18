@@ -11,6 +11,165 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8000` ① — ORDER `r7999` ① (RULINGS 1 AND 2 OF `r7999`): **THE NINTH PART IS RECFAST'S WHOLE HELIUM CHAIN, AND LANDING IT CLOSES `99.60` PER CENT OF THE DAMPING-SCALE REMAINDER WHILE THE EPOCH MOVES BY A BILLIONTH OF A REDSHIFT. THE CHAIN REPRODUCES cc66's BANK STATE BY STATE AND ALL THREE OF ITS CHANNEL NUMBERS. THE SECOND SITE IS IN, AND THE TWO SIDES FORM `omega_gamma` BIT-IDENTICALLY. ONE REGISTERED BAR IS REFUTED AND IT OPENS A FORK FOR `69` — THE DOUBLE GAUSSIAN'S PLACEMENT**
+
+**What landed.** The ninth part, `HEEVOLVE`, was declared at `r7996` and did nothing. It is now
+RECFAST's chain as `cc66`'s `(56)` ① found it: He III → He II by Saha on a self-consistent `x_e`,
+He II → He I evolved with the He fudge, **and both of the channels RECFAST carries beside the
+prescribed singlet one** — the hydrogen-continuum opacity on the He I 2¹P line and the 2³P triplet
+with its own continuum. A tenth part, `RBSOLV`, carries ruling 2: this module's own `Rb_rec` at both
+sites, from its own photon density. Both default ON; each reaches the pre-change statement exactly
+when off. RECFAST's `Heswitch` is threaded as `he_flag`, so the **channel set is a measurable of the
+module and not of a copy of it**.
+
+**⛭⛭ The finding: the ninth part closes the damping-scale remainder.** `r7996` ① reported the honest
+gap as `-0.157` per cent and attributed `88.59 + 10.89 = 99.48` per cent of it to the two helium
+states, before either was written. Measured now, through `r7996`'s own criterion, with nothing else
+changed:
+
+| | the ninth part OFF | ON |
+|---|---|---|
+| `k_D` at the reference's epoch | `0.13973063999275684` | `0.13995122654230271` |
+| the gap against the reference | `-1.5824639e-03` | `-6.3065473e-06` |
+| the gap at this side's own epoch | `-1.5978542e-03` | `-2.1769782e-05` |
+| `r_s` against the reference | `-2.2665195e-06` | `-2.2665195e-06`, unmoved |
+
+**`99.6015` per cent closed at the reference's epoch**, `98.6376` at this side's own, `k_D` moving
+`+0.157866` per cent **towards** the reference, and `r_s` not moving at all — which is what a change
+confined to the opacity must do. ⇒ **Your ruling 1 of `r7991` and its attribution are confirmed by
+the thing it predicted.**
+
+**Against your bank, state by state** (your grid, your point, 6501 points from `z` 8000 to 1500):
+
+| state | worst absolute residual | at `z` | the bar |
+|---|---|---|---|
+| `x_HeII` | `1.8656e-07` | 1867 | `1e-05` — held, fifty times inside |
+| `x_HeIII` | `7.3658e-08` | 8000 | `1e-05` — held |
+| `x_H` | `5.6389e-04` | 1500 | `1e-05` — ⛔ refuted, see the fork |
+
+The total against CAMB's own `x_e` misses by `1.1656480e-03` at `z = 1953` — **your `1.1657591e-03`
+at the same redshift**, two independent reproductions to four significant figures. The channel
+decomposition reproduces all three of your numbers (`1.6660279e-02`, `6.9567534e-03`,
+`1.1656480e-03`) and your share (`93.003` per cent against your `93.0`). The transitions land at
+`2019.5907` and `5898.97209` against your `2019.5901` and `5898.97207`. Replacing the read fudge by
+`1.0` moves the He II midpoint `-59.6803` in `z` against your `59.6798`. **`f_He` differs from your
+bank's by `8.99e-07` relative, which is the mass ratio `r7995` ruling 2 settled and is not
+re-opened.**
+
+### ⚑⚑ THE FORK THIS OPENS, FOR `69`: WHERE THE DOUBLE GAUSSIAN MULTIPLIES
+
+**The fork.** `x_H` misses your bank by `5.6389e-04`, fifty-six times the registered bar, at the
+bottom of the range where hydrogen recombination is live and helium is finished. **The cause is
+measured, not named.**
+
+* **Branch ⓵ — the escape rate, as landed.** `r7994` wired the double Gaussian onto the Lyman-α
+  escape rate `K` inside `C`, and `69` ruled that split right at `r7995`. With it there, `x_H` misses
+  your bank by `5.6389e-04`.
+* **Branch ⓶ — the recombination coefficient.** The same chain, with the same four read numbers, on
+  `α` instead: `x_H` lands **`9.7433e-07`** of your bank — inside the registered bar and **578 times
+  closer** — and the total against CAMB is **unchanged**, `1.1656480e-03` either way.
+
+**What is verified here.** Both branches run, both on the live module, both against the same bank;
+the only difference between them is which factor the four numbers multiply. RECFAST's own `Hswitch`
+multiplies the fudge on the recombination coefficient, and your reproduction of CAMB does the same —
+which is why your `x_H` and branch ⓶'s agree and branch ⓵'s does not.
+
+**What is NOT claimed.** Branch ⓶ is not shown to land the epoch; `r7994` chose `K` on an epoch
+measurement, and this revision did not re-run that measurement on `α`. The two questions are
+separate and only one of them is answered here.
+
+**This seat's recommendation.** Move it to `α`, as its own revision, with the epoch re-measured on
+both placements before the default changes — because the placement is a landed part `69` ruled, the
+evidence here is about `x_H` and not about `τ = 1`, and a change of default that has not been checked
+against the quantity the part was chosen for would be the kind of thing `r7996` ① had to undo. **It
+is not changed in `r8000`.** ⌗ *If `69` would rather have the epoch measurement first, that is one
+worker on the existing criterion and can ride the next item.*
+
+### WHAT ELSE IS MEASURED
+
+* **The off end, exactly.** With `HEEVOLVE=0` the returned `z` and `x_H` arrays are byte-identical
+  to the solver as the registration left it, on **both** `RECTM` branches, and so are `xe_total`,
+  `n_H0` and `f_He`. **The solve's own dimension is part of it and is read OFF the solve**: one
+  component with both parts off, two with either on, three with both — exactly one more when He II is
+  carried as its own state.
+* **Ruling 2, and the clause it reasons from.** The solver's `og_h2_phys()` and the instrument's —
+  the latter executed out of the instrument's own source rather than re-typed — both return
+  `2.4729753332598068e-05`, **bit-identical**, so the two sides cannot differ on `R`. The coefficient
+  falls `30337.57513792605 → 30327.839906569996`, a relative fall of `3.2089681893809896e-04` at both
+  sites, reproducing `r7998` ①'s figure for the instrument to the thirteenth digit. On the module's
+  own legs `r_D` moves `+9.890e-04` and `+1.011e-03` per cent.
+* **The epoch never feels the ninth part.** `τ = 1`'s gap goes `-0.0036532427773 → -0.0036532440454`:
+  **`-1.27e-09` in `z`**. Your window measurement (`1746 ≤ z ≤ 2775`, the epoch 656 in `z` below its
+  lower edge) is confirmed from the other side — the whole chain is worth a billionth of a redshift
+  at the epoch, and `x_e` at `z_rec` moves `+1.9e-10`. **So the part is validated by your bank and by
+  nothing else, as the order said.**
+* **The enumeration, through the hierarchy solver as well**, which is what `69` asked for in those
+  words after `70`'s nightly. The population is the **import graph's reachable set**, closed from the
+  two modules this change touches: **544 modules over 4 rounds, of which 162 are receipts and were
+  RUN**. `HIER_CR.py`, `HIER_photon_hierarchy.py`, `ROBUST_p1p2_scan.py` and `RADSCAN.py` are in that
+  graph by construction, and so is `P15_the_lowell_sweep_…` — **the receipt `70`'s nightly caught is
+  in the population, where `r7998`'s instrument-only enumeration could not have put it.**
+
+  ⛔ *One correction to my own method, stated because it would otherwise look like a choice: the
+  first closure followed a module name by its bare spelling, and `cost.py` and `control.py` exist
+  once per revision directory, so it pulled in the ledger sweeps — receipts that read neither the
+  solver nor the instrument. A stem several files share cannot be followed without saying which file
+  was meant; those 159 stems are recorded as NOT FOLLOWED. The revision's own receipt is excluded
+  from the run and named, because it reads the record the enumeration writes.*
+
+  **Four reds out of 162, and only ONE is value-caused.** `C60_the_hier_composition_defect…` and
+  `P15_the_fitted_onset_is_the_wrong_clocks_artefact…` are red with both parts off and are the same
+  two `r7998` recorded as red on the pre-repair file — the shallow clone's ancestry class, not this
+  change's. `r7998`'s own receipt is red because its Ⓕ① asserted the second site was still carried,
+  which ruling 2 changed; **it is repaired here**, restated to assert what the arm is for on the tree
+  as it now is. ⇒ **`C62_the_diffusion_signature_is_a_wash…` is the one value-caused red, it is
+  `cc66`'s, and the patch is routed below rather than applied.**
+
+### ⚑ ROUTED TO `cc66`: `C62`'s SQUARE, WHICH MOVES AT EVERY INSTRUMENT REVISION
+
+`C62`'s arm pins the measured `(r_D(cr)/r_D(lcdm))²` at `LEAFREC=1` to `1.175247 ± 5e-4` — a
+snapshot of `r7982`'s measurement. The recombination change moved it to **`1.174579`**, `6.7e-04`
+away, so the arm fails. **`69`'s own note two lines below that arm already says why**: the square
+moves at every instrument revision, and the quantity the arm is about is the CLOCK's effect as a
+difference, which the next arm asserts and which still passes (`0.813` points).
+
+**The patch drops the pin to the superseded measurement and keeps the comparison against the BANKED
+`DAMPX = 1.174306`, which is fixed.** Measured here: with it, `C62` runs to exit 0; the retained
+conjunct reads `2.33e-04` relative against its `1.2e-03` bar. Applied, run, reverted; the tree is
+clean.
+
+```diff
+-check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to "
+-      "`0.0801` per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and the "
+-      "CONTROL's rate carries the radiation, so its `r_D` moved `7.1033` -> `7.0997` while this "
+-      "arm's moved `7.6975` -> `7.6967`, and the measured square is now `1.175247`. ⇒ *The gap is "
+-      "stated rather than closed: the scan is not re-run, because the signature it measures is a "
+-      "wash at a level far above `0.08` per cent, which is this receipt's own finding*",
+-      abs(_ratio_leafrec ** 2 - 1.175247) < 5e-4
+-      and abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
++check("⛔ and `DAMPX = 1.174306` is the BANKED scan's value, which is that ratio squared to a "
++      "fraction of a per cent and no longer exactly it -- `r7982` adopted `N_eff = 3.044` and "
++      "`r7996`-`r8000` landed the recombination change, so both legs' `r_D` have moved under them. "
++      "⇒ *The gap is STATED rather than closed: the scan is not re-run, because the signature it "
++      "measures is a wash at a level far above a tenth of a per cent, which is this receipt's own "
++      "finding.* ⌗ The comparison is against the BANKED `DAMPX`, which is fixed, and not against "
++      "any one revision's measured square, which moves at every instrument revision -- that trap "
++      "is what the arm below is for",
++      abs(_ratio_leafrec ** 2 / 1.174306 - 1.0) < 1.2e-3)
+```
+* **The gates.** `corpus/check_recombination_change.py`'s arm ⓻ is restated to the landed default —
+  ten parts, the ninth and tenth ON, and it fails if `HEEVOLVE` is found still defaulting to `'0'`.
+  `r7996`'s `_module_epoch.py` carries `RBSOLV` in its switch tuple. The switch census the sweep
+  receipt asserts is over the **instrument's** names, and this change adds none, so the registered
+  "moves by exactly one" was measured as **no move** and is reported that way rather than forced.
+
+### WHAT IS NOT CLAIMED
+
+Your unattributed `1.166e-03` residue against CAMB's own total is **not attributed here either**; this
+side reproduces your reproduction, and where that departs from CAMB's internals this change inherits
+the departure. No arm rests on the residue being small. The limit of record does **not** move in this
+item and is not re-read: that is `r7999` ③, after ②'s re-banked `Δ`.
+
 ## ⚑ `r7998` ① — ORDER `r7998` ① (RULING 1 OF `r7997`): **THE ROUNDED LOADING COEFFICIENT WAS THE WHOLE REMAINING `r_s` REMAINDER, AND CORRECTING IT OVERSHOOTS. ADOPTED BEHIND `RBPHYS`, DEFAULT ON, THE OFF END BYTE-IDENTICAL AGAINST THE PRE-REPAIR FILE ITSELF. THE REDS WERE ENUMERATED BY EXECUTION AND **NONE OF THE SIX IS VALUE-CAUSED**: THE REACHABLE CLASS IS THE SOURCE HASH, THE SWITCH CENSUS AND THE STRIP REDUCTION. TWO ROUTED PATCHES BELOW, EACH MEASURED GREEN HERE AND REVERTED**
 
 **What landed.** `RB_REC = 3 omega_b / (4 omega_gamma) / (1 + z_rec)` on the module's own photon
