@@ -136,6 +136,17 @@
    }
   }
  },
+ "claude/shadow-of-existence-setup-5tjf0b": {
+  "suite": {
+   "receipts/P07_CR_framework/I7_conserved_charge_carries_three_objects_and_one_denies_the_others.py": {
+    "gates": [
+     "the papers that carry two senses of the"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50379189187",
+    "since": "ef06e1b0b94dc719e0b1d7a55bcb45a88a2930d0"
+   }
+  }
+ },
  "claude/shadow-of-existence-setup-6awafl": {
   "suite": {
    "receipts/L221_the_bridge/B28_a_cardinality_gap.py": {
