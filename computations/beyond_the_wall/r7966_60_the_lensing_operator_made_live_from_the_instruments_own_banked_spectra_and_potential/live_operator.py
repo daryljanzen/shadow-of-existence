@@ -45,10 +45,15 @@ from camb.correlations import lensed_cls
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
-PPDIR = os.path.join(HERE, 'pp_L2500')
-OUT_NPZ = os.path.join(HERE, 'live_ratio_grid.npz')
-OUT_J = os.path.join(HERE, 'live_operator.json')
-PROBE_J = os.path.join(HERE, 'live_probe.json')
+#: ⛭⛭ `r8002`+60 — THE PATHS ARE SETTABLE, so a LEG can be put where the landed composite
+#:   is.  *Every default below is the path this file already used, so an unset environment
+#:   reaches the landed behaviour exactly; `r8002`'s `Ⓑ⓪` gates that by rebuilding the
+#:   landed grid with the knobs unset and comparing it to the committed one.*
+OUTD = os.environ.get('LIVEOUTDIR') or HERE
+PPDIR = os.environ.get('PPL2500') or os.path.join(HERE, 'pp_L2500')
+OUT_NPZ = os.path.join(OUTD, 'live_ratio_grid.npz')
+OUT_J = os.path.join(OUTD, 'live_operator.json')
+PROBE_J = os.path.join(OUTD, 'live_probe.json')
 LMAX = 4000
 SCORED_LO, SCORED_HI = 100, 1996
 DIV = 93.14
@@ -161,8 +166,10 @@ def ratios(un_dense, clpp_dense):
 
 def read_point(tag):
     """the instrument's two banks at this tag, or None if the potential is not extended yet"""
-    sp = glob.glob(os.path.join(BW, 'r7884_60_*', '_legs', 'pol_full', 'lcdm_%s.npz' % tag))
-    if not sp:
+    _ps = os.environ.get('POLSRC')
+    sp = ([os.path.join(_ps, 'lcdm_%s.npz' % tag)] if _ps
+          else glob.glob(os.path.join(BW, 'r7884_60_*', '_legs', 'pol_full', 'lcdm_%s.npz' % tag)))
+    if not sp or not os.path.exists(sp[0]):
         return None
     z = np.load(sp[0], allow_pickle=True)
     ls_b = np.asarray(z['ls'], float)
@@ -170,7 +177,11 @@ def read_point(tag):
             3: np.asarray(z['Dl_TE'], float)}
     pf = os.path.join(PPDIR, 'lcdm_%s.json' % tag)
     if not os.path.exists(pf):
-        r64 = glob.glob(os.path.join(BW, 'r7964_60_*', 'extended_L2500.json'))
+        #: ⛭ `r8002`: with `PPL2500` pointed at a leg's own extensions this fallback is NOT
+        #:   wanted -- `r7964`'s file is the LANDED instrument's `S000` potential, and silently
+        #:   standing it in for a re-solved one is precisely the mixed object `Ⓢ⓵` forbids.
+        r64 = ([] if os.environ.get('PPL2500')
+               else glob.glob(os.path.join(BW, 'r7964_60_*', 'extended_L2500.json')))
         if tag == 'S000' and r64:
             pf = r64[0]
         else:
