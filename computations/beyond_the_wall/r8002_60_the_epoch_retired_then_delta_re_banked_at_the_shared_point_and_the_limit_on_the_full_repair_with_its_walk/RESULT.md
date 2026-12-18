@@ -129,3 +129,44 @@ figure that moved, but a SEPARATION that held only because one endpoint was fixe
 enumeration is what finds the rest; two `P15` receipts of mine were ALREADY red on the head that
 carried `PREDICTION.md` alone, before any instrument change, so that pre-existing red must not be
 inherited by this item.*
+
+### Ⓐ③ THE SECOND HALF: WHAT THE RETIREMENT MOVES IN THE SPECTRA, AND WHY THE REORDER WAS RIGHT
+
+The registration promised that `Ⓐ③`'s second half would measure the thing that would have made the
+sequence departure unnecessary: *if retiring the epoch moved the spectra by less than the bank's own
+self-consistency floor, item ① could have gone first and this revision would say so.* It does not.
+
+**One solve each at the bank's own `lcdm` centre** (`67.40 / 0.3150 / 0.0224 / 0.965`, `MNU = 0`),
+identical in every other switch, one with `ZREC` pinned to the literal and one at the retired
+default:
+
+| | pinned literal | retired | |
+|---|---|---|---|
+| `r_s` | `144.2474912136901` | `144.2456737545694` | `-1.259958912e-03` per cent |
+| `l_A` | `301.9502557701387` | `301.95414759601977` | `+1.288896368e-03` per cent |
+| `D_M` | `13864.167531842508` | `13864.171541528483` | `+2.892121700e-05` per cent |
+
+| spectrum | worst relative move | at | rms relative |
+|---|---|---|---|
+| `TT` | `2.225548e-05` | `ℓ 1692` | `8.124802e-06` |
+| `TE` | `1.999352e-03` | `ℓ 1588` | `1.902836e-04` |
+| `EE` | `2.839390e-05` | `ℓ 572` | `9.342539e-06` |
+
+⇒ **Nine to eleven orders of magnitude above any precision floor.** A Δ banked before item ② would
+have been superseded by it inside this same revision, and cc66's `(55)` ② template fit would have
+had to run twice. **The sequence departure stands, and now on a measurement rather than on an
+argument.**
+
+⛔ **AND THE TWO RUNS CARRY BYTE-IDENTICAL `config` RECORDS.** `_SWITCH_SNAPSHOT` has no `ZREC` key
+and no recombination key, so two spectra that differ at `2e-03` relative in `TE` are provenanced
+identically — the premise's finding, demonstrated directly rather than inferred from the absence of
+a key. *By `r7864`'s own ruling, quoted in the instrument itself, "a bank that does not record a
+switch cannot stand in for either side of it."*
+
+⌗ **The remedy taken here, and the one deferred, with the reason.** `Ⓑ①` already requires a MANIFEST
+beside the leg carrying the instrument blob, the solver blob and now the epoch — which is the shape
+`r7996` used for the solver blob for exactly this reason. **Adding `ZREC` and the ten recombination
+switches to `_SWITCH_SNAPSHOT` is the right repair and it is NOT made inside this revision**: the
+leg's points were already being solved when this was measured, and adding a key mid-bank would give
+one bank two config shapes. ⇒ *It is named here as the first act of the next revision rather than
+done badly now, and the manifest carries the fact in the meantime.*
