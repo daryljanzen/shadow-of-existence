@@ -111,7 +111,10 @@ def git(*a):
                           errors='replace').stdout
 
 
-def run(rel, timeout=400):
+# ⌗ r7999 (69): 400 -> 1500.  The seeded receipt this runs (`L556`/`R1`) round-trips
+#   `check_appendix_current`, whose cost grows with the corpus: measured 504 s alone here, and it ran
+#   past 400 inside the four-job scoped suite on run 50335012882, so the inner guard fired first.
+def run(rel, timeout=1500):
     p = os.path.join(ROOT, rel)
     r = subprocess.run([sys.executable, p], cwd=os.path.dirname(p), capture_output=True, text=True,
                        errors='replace', timeout=timeout)
