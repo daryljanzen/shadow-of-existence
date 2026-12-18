@@ -1322,12 +1322,12 @@
  },
  "main": {
   "suite": {
-   "receipts/P07_CR_framework/I7_conserved_charge_carries_three_objects_and_one_denies_the_others.py": {
+   "receipts/L_probability/S13_the_thirty_are_read_and_the_fifth_bucket_is_an_absence_guard_with_no_positive_control.py": {
     "gates": [
-     "the papers that carry two senses of the"
+     "\u24b6\u2461"
     ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50373834827",
-    "since": "35d16485c0a7302f9201cafcc86ac99da753d514"
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390549544",
+    "since": "e148fa5fcbfca803319b9dcc3031e6cef15efe9b"
    }
   },
   "tolerance": {
