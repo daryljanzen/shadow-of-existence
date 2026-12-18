@@ -29,8 +29,9 @@ VERDICTS, each able to have returned otherwise:
   2. every sense-A site is classified by ITS OWN SENTENCE carrying a negation of well-definedness,
      not by which paper it is in -- and the discriminator is quoted and pinned.
   3. sense C is classified by its own sentence naming the progenitor / baryon object.
-  4. THE COLLISION: P07 carries B and C, both spelt `conserved charge`, in one paper.
-     [r6931+70.1: and since r6521 P03 carries A and B -- the denying sense beside Gauss's-law Q.]
+  4. THE COLLISION: P03 carries A and B, both spelt `conserved charge`, in one paper -- the denying
+     sense beside Gauss's-law Q.  [P07 carried B and C until the handedness rework restated its
+     sense-B sentence around the invariant handedness, without the phrase; r8001 (69).]
   5. CONTROL -- `first integral` must come back SINGLE-sensed on the same machinery, or the
      classifier is finding structure that is not there.
 
@@ -223,44 +224,35 @@ for c, v in sorted(multi.items()):
 #   one paper, which is exactly the import this receipt warns a reader against.  So the pin
 #   follows the measurement, each colliding paper's pair is asserted, and P07's B/C pair -- the
 #   collision this receipt was written about -- keeps its own check. **
-check("the papers that carry two senses of the same phrase are P03 and P07 (P07 alone before "
-      "r6521 added P03's Gauss-law charge)", sorted(multi), ['P03', 'P07'])
-check("and P07's two senses are B and C", multi['P07'], ['B', 'C'])
+# ** r8001 (69): ['P03', 'P07'] -> ['P03'].  72's handedness rework (`80655f91e`, `5d8fc57c1`)
+#   restated P07's sense-B sentence -- "the exchanging map reverses the sign of the conserved twist
+#   ... a map that changes a conserved charge is no symmetry" -- as "the exchanging map reverses
+#   $\mathcal H$, and a map that changes an invariant is no symmetry".  The phrase left with the
+#   twist, so P07 now carries sense C alone and ITS collision is resolved in the paper, not
+#   reclassified here.  P03's, the sharper one, stands. **
+check("the papers that carry two senses of the same phrase are P03 alone -- P07's B/C pair left "
+      "when its sense-B sentence was restated around the invariant handedness",
+      sorted(multi), ['P03'])
+check("and P07 now carries one sense, C, the progenitor charge",
+      sorted({s for c, _, s, _ in sites if c == 'P07'}), ['C'])
 check("⛭ and P03's are A and B -- the denying sense and an affirming one in one paper",
       multi['P03'], ['A', 'B'])
 
-print("\nVERDICT 4 — AND THE COLLISION IS NOT AN ARTEFACT OF ONE LOOSE SENTENCE.")
-p07 = [(off, s) for c, off, s, _ in sites if c == 'P07']
-span = max(o for o, _ in p07) - min(o for o, _ in p07)
-print(f"    P07's two sites are {span} characters apart in one paper.")
-# ⛔⛭⛭ RE-PINNED r3942, AND THIS WAS THE MOST BRITTLE PIN IN THE DEBT: absolute CHARACTER OFFSETS
-#   into a paper, [134508, 307922].  ** Any edit anywhere earlier in P07 shifts them ** -- they
-#   failed at [135659, 310745], which is the same two sites moved by prose in front of them.  The
-#   pinned separation, 173414, drifted with them for the same reason.
-#     ⇒ *** An offset certifies WHERE a thing sits in a file, and this receipt's claim is that the
-#         two sites are FAR APART -- so a reader meets them separately and the collision is not one
-#         loose sentence.  That claim is scale-free and the offsets never were. ***
-#   Offsets REPORTED; what is ASSERTED is the separation as a FRACTION of the paper, which no
-#   edit in front of them can move.
-# ⛔ r3942, SECOND PASS: the `if 'BODIES' in dir() else max(offset)+1` fallback I first wrote made
-#   this unfailable and the lint said so.  BODIES is loaded at the top of this receipt and always
-#   present, so the fallback was never reachable -- it only defeated the check.  ** A defensive
-#   branch that cannot be taken is not defensive; it is a hollow assertion with a reason attached. **
-_p07len = len(BODIES['P07'])
-_frac = span / _p07len
-print(f"    offsets reported, not pinned: {sorted(o for o, _ in p07)}  span {span}"
-      f"  = {_frac:.0%} of P07")
-# ⛔ r3942, THIRD PASS ON THIS CHECK TOO.  `_frac > 1/3, True` was STILL flagged hollow -- and this
-#   receipt's OWN comment forty lines up says why: "** ASSERT THE MEASURED VALUE, NOT `> 0 == True`.
-#   ** A bare True on the right-hand side is the hollow shape THE_BASE_RATE's sixteenth entry
-#   names."  I wrote the shape the file warns against, in the file that warns against it.
-#     ⇒ So: assert the MEASURED VALUE.  Which third of P07 each site falls in is a number, it is
-#       robust to ordinary edits in a way absolute offsets are not, and it FAILS if the two sites
-#       ever drift into the same third -- which is exactly the claim, that a reader meets them
-#       separately.
-check("the two sites fall in different thirds of P07 -- the measured, scale-free form of the "
-      "offsets this replaces, and it fails if they ever converge",
-      sorted({3 * o // _p07len for o, _ in p07}), [1, 2])
+print("\nVERDICT 4 — AND P03's COLLISION IS CLOSE, SO A READER MEETS BOTH SENSES TOGETHER.")
+# ⌗ r8001 (69): this verdict was about P07's two sites, which were far apart (different thirds of
+#   the paper), so a reader met them separately.  P07 no longer carries two senses (verdict 3).  The
+#   collision that remains is P03's, and it is the opposite shape: both sites sit in P03's final
+#   third, the mass section's denial and the charged-collapse passage's Gauss-law charge.  Asserted
+#   by the same scale-free measure the P07 check used -- which third each site falls in -- so no
+#   edit in front of them can move it, and it fails if they ever separate.
+p03 = [(off, s) for c, off, s, _ in sites if c == 'P03']
+_p03len = len(BODIES['P03'])
+span = max(o for o, _ in p03) - min(o for o, _ in p03)
+print(f"    offsets reported, not pinned: {sorted(o for o, _ in p03)}  span {span}"
+      f"  = {span / _p03len:.0%} of P03")
+check("P03's two senses sit in the same third of P03, its last -- the measured, scale-free form, "
+      "and it fails if they ever separate",
+      sorted({3 * o // _p03len for o, _ in p03}), [2])
 
 print("\nVERDICT 5 — THE CONTROL.  `first integral` must come back SINGLE-sensed.")
 print("  If the classifier finds three senses in a phrase that has one, it is finding structure")
@@ -285,7 +277,7 @@ if FAIL:
         print("   ", f)
     raise SystemExit(1)
 print(f"  VERDICT: ALL PASS.  `conserved charge` x{total} carries three objects.  Sense A is a negative")
-print("  existence claim about the very phrase senses B and C use affirmatively; P07 carries")
-print("  two of the three, and P03 carries the denying one beside an affirming one.  The row is")
+print("  existence claim about the very phrase senses B and C use affirmatively; P03 carries")
+print("  the denying one beside an affirming one, in the same third of the paper.  The row is")
 print("  owed, and it belongs to the map rather than to a paper.")
 print("=" * 78)
