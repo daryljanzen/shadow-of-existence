@@ -18,6 +18,16 @@ holds, and reporting only the prescribed one would leave the gap unattributed.  
 with its own worst miss.
 
     NODE=cc66 python3 helium.py
+
+⛔ **THE DOUBLE GAUSSIAN IS ON THE WRONG FACTOR IN THIS MODULE, AND `r8001` (58) ① CORRECTS IT.**
+The Hswitch Gaussians are applied here to the recombination coefficient `alpha`, with
+`K = CK/H` carrying none.  CAMB 2.0.4 puts them on the ESCAPE COEFFICIENT `K`, and the
+instrument settles it: below z = 1500 this placement misses CAMB's own `x_e` by `1.4617e-02`
+at z = 1263, against `1.1856e-05` with the factor on `K` -- better by `1232.92` times.  The
+figures recorded by THIS pass are left as they were measured, because a record that is
+rewritten in place is not a record; the corrected chain is
+`computations/beyond_the_wall/r8001_cc66_*/kgauss.py`, which carries both placements and
+reproduces this module's right-hand side exactly in the `alpha` mode.
 """
 import io
 import json
