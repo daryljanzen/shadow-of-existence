@@ -3446,5 +3446,13 @@
     "unmeasured": true
    }
   }
+ },
+ "claude/shadow-of-existence-setup-6awafl": {
+  "reads": {
+   "receipts/P15_CR_cosmology/P15_the_ninth_part_is_recfasts_whole_helium_chain_and_landing_it_closes_the_damping_scale_remainder_while_the_epoch_never_feels_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50343213590",
+    "since": "d9b77aa5d22fb8f0a971df05128d665df38a4ded"
+   }
+  }
  }
 }
