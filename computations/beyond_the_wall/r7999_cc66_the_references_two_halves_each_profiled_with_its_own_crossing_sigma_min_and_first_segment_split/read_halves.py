@@ -38,17 +38,6 @@ FIRST = '0.010'
 TERMS_CMB = (('CMB', 'chi2_cmb'), ('BAO', 'chi2_bao'), ('tau', 'chi2_tau'))
 TERMS_LENS = (('lensing', 'chi2_lens'), ('BAO', 'chi2_bao'), ('tau', 'chi2_tau'))
 
-_ran, _bad = [], []
-
-
-def arm(name, ok, got=None):
-    print('  [%s] %s%s' % ('PASS' if ok else 'FAIL', name, ('   (%s)' % got) if got else ''))
-    _ran.append(name)
-    if not ok:
-        _bad.append(name)
-    return bool(ok)
-
-
 def crossing(sums, totals):
     """r7939's own reading, copied: the first 2.71 upcrossing above the minimum node, in meV"""
     s, t = np.asarray(sums, float), np.asarray(totals, float)
