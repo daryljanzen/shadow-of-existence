@@ -45,7 +45,7 @@ def closure():
     """
     files = sorted(_py_files())
     imp = re.compile(r'(?:^|\n)\s*(?:import|from)\s+([A-Za-z_][A-Za-z0-9_]*)')
-    pth = re.compile(r'[\'"]([A-Za-z_][A-Za-z0-9_]*)\.py[\'"]')
+    pth = re.compile(r'([A-Za-z_][A-Za-z0-9_]*)\.py')
     idx, stem_of = {}, {}
     for f in files:
         try:
@@ -54,6 +54,18 @@ def closure():
             continue
         idx[f] = (set(imp.findall(s)), set(pth.findall(s)))
         stem_of[f] = os.path.splitext(os.path.basename(f))[0]
+    #: ⛭ a receipt is in the frontier too, not only a library module: the red `70`'s nightly caught
+    #:   reaches the solver through a PRODUCER that names an OWNER receipt, so cutting receipt
+    #:   edges would drop exactly the receipt `69`'s instruction of `r7999` names.
+    #: ⛭ and only through a stem that is UNIQUE in the scanned tree.  A module name is how a Python
+    #:   import reaches a file, so a stem carried by several files (`cost.py`, `control.py`, ... in
+    #:   one revision directory each) cannot be followed without saying WHICH file was meant, and
+    #:   following it by name alone pulls in every reader of every file that shares the spelling.
+    #:   Those stems are recorded as ambiguous and NOT followed, which is a disclosed narrowing.
+    stem_count = {}
+    for f in idx:
+        stem_count[stem_of[f]] = stem_count.get(stem_of[f], 0) + 1
+    ambiguous = sorted(k for k, v in stem_count.items() if v > 1)
     names, reach, rounds = set(SEED), {}, 0
     while True:
         rounds += 1
@@ -68,12 +80,13 @@ def closure():
                 hit = sorted(paths & names)
                 if hit:
                     reach[f] = 'reads %s.py by path' % hit[0]
-            if f in reach and stem_of[f] not in names:
+            if (f in reach and stem_of[f] not in names
+                    and stem_count[stem_of[f]] == 1):
                 names.add(stem_of[f])
                 grew = True
         if not grew or rounds > 12:
             break
-    return reach, sorted(names), rounds
+    return reach, sorted(names), rounds, ambiguous
 
 
 def _env(**extra):
@@ -99,7 +112,7 @@ def run_one(path, **extra):
 def main():
     t0 = time.time()
     print(__doc__)
-    reach, names, rounds = closure()
+    reach, names, rounds, ambiguous = closure()
     receipts = sorted(f for f in reach
                       if (os.sep + 'receipts' + os.sep) in f
                       and not os.path.basename(f).startswith('_'))
@@ -111,6 +124,7 @@ def main():
                   if os.path.basename(f).startswith(('HIER_', 'RD_', 'ROBUST_', 'RADSCAN')))
     rec = dict(revision='r8000', node='60', item='Ⓔ the reds, by search and by execution',
                closure_size=len(reach), rounds=rounds, module_names=names,
+               ambiguous_stems_not_followed=ambiguous,
                hierarchy_modules_in_graph=hier,
                reached={os.path.relpath(f, ROOT): why for f, why in sorted(reach.items())})
     res, reds = {}, []
