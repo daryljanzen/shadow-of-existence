@@ -1,0 +1,25 @@
+__SWITCHES__ ARM=lcdm DSAVE=/tmp/claude-0/-home-user-shadow-of-existence/4913e7eb-3c04-585c-bc52-ac1b69fc5eb8/scratchpad/r7997/rep_lcdm_LEAFREC1 DSCAN=1.000,1.174306 KFAC=2.0 LEAFGEOM=0 LEAFREC=1 LEAFSCALES=0 LMAXL=2200 LSTEP=4 NODRIVE=0 STACKPERT=0 VISLEAF=0 ZSTART=30000000
+  diffusion: r_D at the visibility peak = 7.13 Mpc  ->  l_D = 1945
+
+==============================================================================
+  ACOUSTIC TWO-ARM INSTRUMENT — ARM=lcdm   DRIVING=ON
+==============================================================================
+  rate: radiation-INCLUDED   H0=67.4  Om=0.315
+  z_start = 3e+07   eta_start = 0.015   eta_rec = 280.1   eta_end = 1892
+  D_M = 13864 Mpc   r_s = 144.24 Mpc   l_A = pi D/r_s = 302.0   modes = 2802
+  Sum m_nu = 0.00000 eV   Omega_nu = 0.0000000   omega_nu = 0.0000000   omega_m(total) = 0.143097   omega_cb = 0.143097
+  visibility: peak at eta = 280.32 (z = 1088.9), FWHM = 38.15 Mpc   R = 3 rho_b/4 rho_g there = 0.62349   1+R = 1.62349
+  z_eq(leaf) = 3420.3   Omega_r = 9.207133e-05   rho_r/rho_m at the onset = 8768.70
+
+  projection reach: k_max = 4400/D_M against a reported l_max = 2200 -> ratio 2.00
+  projection sampling: dk = 1.130e-04, Bessel period 2pi/D = 4.532e-04, points per period = 4.0
+  line-of-sight: visibility peak eta = 280.32, FWHM = 38.1 Mpc, 560 samples over eta = 51-1892
+  --------------------------------------------------------------------------
+  DAMPING-SCALE SCAN — one multiplier on 1/k_D^2, everything else held fixed
+  --------------------------------------------------------------------------
+       DAMPX    l_1     P1/P2    vs sky     P1/P3    vs sky
+       1.000    220    2.4031    6.52%    2.7967   22.66%
+       1.174    220    2.4904   10.39%    3.0863   35.36%
+         sky  221.1    2.2560    +-3.4%    2.2800    +-3.2%
+    *the sky's own peak-height ratios carry 3.2-3.4% from the plik_lite covariance,
+     read on the peak bandpower bins -- so this column resolves nothing finer.*
