@@ -434,49 +434,6 @@ else:
         """unset: the landed split, the species in the radiation share and in the dust total"""
         return FNU * OR / a ** 4
 
-# ⛭⛭⛭ ** `ZREC`: THE EPOCH THE RULERS ARE READ AT, MADE SETTABLE -- r7996+60, AT 69's ORDER r7996 ①. **
-# *`r7996` landed the recombination change and the instrument's own `tau = 1` criterion now lands
-#  `-0.003653` in `z` from the reference's own crossing.  The order asks for the literal `Z_REC` to be
-#  RETIRED in favour of that computed epoch.  ⛔ **It is not retired here, and the reason is
-#  structural rather than a matter of taste: the module computes the crossing SEVEN HUNDRED LINES
-#  BELOW the quantities that read the epoch.**  `A_REC` and `RB_REC` are formed here, `eta_rec`,
-#  `D_M`, `R_S` and `L_A` above line 1100, and the ionisation history the crossing comes from is
-#  solved at line 1161.  Retiring the literal means moving the history solve ABOVE this line -- a
-#  second change to a shared instrument, which would merge its reddening class with this revision's
-#  and is exactly the ground `r7993` ruled for landing one change at a time.*
-# ⇒ *So this knob is the MEASUREMENT instrument, in the same shape every repair in this chain took
-#   before adoption: unset it is the literal, bit for bit, and `ZREC=<the computed crossing>` reads
-#   `r_s`, `r_D` and `l_A` AT that epoch so the retirement's cost is measured before it is paid.*
-#   ⌗ *It is NOT a free parameter: nothing fits it, and the revision reports it only at the value the
-#     instrument's own criterion produces.*
-Z_REC = float(os.environ.get('ZREC', Z_REC))
-A_REC = 1.0 / (1.0 + Z_REC)
-# ⛭⛭⛭ ** RBPHYS: `R`'s COEFFICIENT FORMED FROM THE MODULE'S OWN PHOTON DENSITY INSTEAD OF A
-#    ROUNDED LITERAL -- r7998+60, AT 69's ORDER r7998 ① AND ITS RULING 1 OF r7997. **
-# *`R = 3 rho_b / (4 rho_gamma)` is `3 omega_b / (4 omega_gamma) * a` exactly.  The file coded the
-#  coefficient as `31500 / (T/2.7)^4`, a textbook rounding of that same quantity.*
-#   ⇒ ** `r7996` ③ MEASURED THE GAP: the literal gives `30337.57513792605` where
-#   `3/(4 omega_gamma) = 30327.839906569996` at the module's own `omega_gamma`, so `R` ran HIGH by
-#   `+3.209976e-04` relative and `c_s` LOW by `6.125754e-05` at the epoch. **  *The counterfactual
-#   `r7996` took in a `finally`, repairing nothing, put `rs_from(1e9)` at `145.12216372521738`
-#   against the reference's converged `145.12008981415832` -- `+1.4291e-05`, from `-1.6487e-05`.
-#   ⇒ the rounded coefficient was the whole remaining `r_s` remainder, and correcting it slightly
-#   overshoots.  That overshoot is the physics and is reported as it is.*
-# ⌗ *ADOPTED HERE, in the same shape `ORPHYS` and `YHE` took: the default is ON, `RBPHYS=0` reaches
-#   the pre-repair instrument EXACTLY, and `RBFAC` still composes because the repair replaces the
-#   COEFFICIENT and the scan knob multiplies the result, as it did.*
-# ⌗ *It is NOT a free parameter and nothing fits it: `omega_gamma` is computed from the measured
-#   temperature, and `omega_b` is the parameter the instrument already carried.*
-RBPHYS = os.environ.get('RBPHYS', '1') == '1'
-if RBPHYS:
-    RB_REC = 3.0 * OMBH2 / (4.0 * og_h2_phys()) / (1 + Z_REC)
-else:
-    RB_REC = 31500 * OMBH2 / (2.7255 / 2.7) ** 4 / (1 + Z_REC)
-# ** RBFAC scales the baryon loading R consistently (sound speed AND baryon Euler inertia, via
-# Rb_of and rs_from).  Default 1.0 = byte-identical.  RBFAC=0 removes loading (c_s=1/sqrt3, no
-# compression/rarefaction asymmetry) -- the diagnostic for whether the second-gap contraction
-# (the odd-even alternation) is loading-driven.  A diagnostic lever, not a physics change. **
-RB_REC = float(os.environ.get('RBFAC', '1.0')) * RB_REC
 # ** OMBH2 IS NOW SETTABLE TOO, r6760+cc66.14 -- `WBH2` -- and it is NOT the same knob as RBFAC. **
 # *`RBFAC` scales the baryon LOADING only.  omega_b also sets the free-electron density and
 # therefore the ionisation history, the visibility and the diffusion length: it enters `xe_history`
@@ -653,6 +610,213 @@ Jac_of = CubicSpline(eg, Hgeom(ag) / Hleaf(ag))                    # d eta_leaf 
 #   argument x0 = eta_0 - eta is in STACKING conformal time, and on the arm those differ. **
 #   ⌗ *`x0` is the same object on both arms: chi(eta) = eta_0 - eta, so d chi / d eta == 1 on each.
 #     The two-clock structure is between r_s and eta, NOT between chi and eta.*
+# ⛭⛭ ** `eta_0` IS FORMED HERE, NOT SEVEN HUNDRED LINES BELOW -- r8002+60, WITH THE EPOCH. **
+# *It was `eg[-1]` at the old line 797, read by nothing above it; the optical depth`s own grid
+#  needs it, and the optical depth now runs before the epoch.  The line is MOVED, not copied.*
+eta_0 = eg[-1]
+
+# ---- Thomson opacity, identical for both arms (a function of the scale factor alone) ------------
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__)))), 'storyboard_receipts'))
+from RD_diffusion_direct import xe_history, n_H0_of, sigT, Mpc_m, xe_total       # noqa: E402
+
+_YP = 0.2454
+# ⛭ ** YHE: THE PRIMORDIAL HELIUM FRACTION, MADE SETTABLE -- r7801+70 (70), for PO-24's Y_He response bank. **
+# *Helium enters this instrument only here: through the ionisation history and n_H, so through the
+# opacity and the diffusion damping, which is the channel `r7801` names.  Unset = byte-identical.*
+# ⛭⛭⛭ ** AND `YHE=bbn` COMPUTES IT FROM NUCLEOSYNTHESIS INSTEAD OF READING A LITERAL -- r7984+60,
+#    AT 69's ORDER r7983 ②. **
+# *`0.2454` is a fixed approximation of a quantity the reference COMPUTES: CAMB takes `Y_He` from its
+#  BBN table as a function of `omega_b h^2` and the departure of `N_eff` from the Standard Model's
+#  value.  At the shared point the literal sits `-0.07543374` per cent below the reference's
+#  `0.2455852542`.*  ⇒ `Y_He_bbn` below is a quadratic in `(omega_b h^2, Delta N_eff)` FITTED TO
+#  CAMB's OWN TABLE, so the instrument needs no new runtime dependency; `r7984` ② measures the fit
+#  against the table over `omega_b h^2` in `[0.019, 0.025]` and `Delta N_eff` in `[-0.6, 0.6]` at a
+#  worst-case `4.4988e-05` relative, and gates it at the shared point.
+#  ⛔ ** THE TWO DELTAS ARE OVER DIFFERENT BASELINES AND THAT IS A TRAP. **  *This file's `DNEFF` is a
+#  delta on the `N_eff` its own `FNU` codes (`2.9996276551`).  CAMB's `delta_neff` is a delta on the
+#  STANDARD value.  So the argument below is `N_EFF - NEFF_DEFAULT`, formed from this file's own two
+#  numbers, and NOT `DNEFF`.*
+#  ⌗ *Default unset = byte-identical: nothing computes unless `YHE=bbn` is asked for, so every
+#  configuration banked under the literal stays reproducible from the command that made it.*
+_YHE_BBN_W0 = 0.0222
+_YHE_BBN_C = (0.2455833431, 0.0096678134563, 0.0133761207207,
+              -0.0058149707632, -0.000955079975244, 2.27067967233e-06)
+
+
+def Y_He_bbn(ombh2, dneff):
+    """CAMB's BBN helium mass fraction, as a quadratic in (omega_b h^2, Delta N_eff) fitted to it"""
+    u = (ombh2 - _YHE_BBN_W0) / _YHE_BBN_W0
+    c = _YHE_BBN_C
+    return (c[0] + c[1] * u + c[2] * dneff
+            + c[3] * u * u + c[4] * dneff * dneff + c[5] * u * dneff)
+
+
+# ⛭⛭⛭ ** THE DEFAULT IS `bbn`, AT 69's RULING 1 (`r7987`), AND IT IS ADOPTED ALONE. **
+# *`r7984` ② added the relation behind this switch and measured it: `Y_P` goes from the literal
+# `0.2454` to `0.2455862751`, `k_D` moves `-0.00827752` per cent -- `19.66` per cent of its
+# remainder against the reference -- and `r_s` is unchanged TO THE LAST BIT, because helium enters
+# the ionisation history and the opacity and not the sound speed.*  ** `r7986` ② then measured the
+# OTHER half of `r7985`'s one-change ruling and refuted it: the epoch computed by the reference's own
+# criterion lands `+1.0868191` in `z` ABOVE the same criterion on the reference's history, and read
+# there `r_s` overshoots while `k_D` widens by a factor of `10.5241`. **  ⇒ So the two repairs do not
+# travel together, `r7987` ruling 1 took this one on its own, and the epoch waits on the ionisation
+# history (`r7988` ①).
+#   ⌗ *`YHE=literal` (or `coded`) reaches the pre-repair instrument EXACTLY, which is what
+#     `check_radiation_content` asserts -- the clause the adoption reasons from is that the old row
+#     stays reproducible, not that the new default is present.  An explicit float still works.*
+_yhe = os.environ.get('YHE', 'bbn')
+_yhe_k = _yhe.strip().lower()
+YHE = (None if _yhe_k in ('', 'literal', 'coded')
+       else (Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT) if _yhe_k == 'bbn' else float(_yhe)))
+if YHE is not None:
+    _YP = YHE
+# ⛭⛭⛭ ** LEAFREC: RECOMBINATION'S OWN RATE, SPLIT OUT OF `LEAFGEOM` AT r7095's ORDER. **
+# *`LEAFGEOM` was ONE switch over TWO objects -- the rate the conformal-time grid is built on AND the
+# rate the ionisation history is solved on, both reading `Hgeom`.  ** `P07`'s rate rule assigns them
+# OPPOSITELY: `D_M` is a comoving separation read across leaves and takes the STACKING rate, while
+# recombination is a process running IN the content and takes the LEAF's. **  ⇒ *So no setting of one
+# switch satisfied both, and the rule's own configuration was unreachable from this file.*
+#   ⌗ *`r7095` records that as this sector's instrument-mismatch series in a new form -- **a knob whose
+#   granularity is coarser than the distinction it is asked to express** -- and it is not a defect in
+#   the knob's author: the two objects genuinely moved together until someone separated them.*
+# ⛔⛔ ** AND THIS ONE CHANGES A DEFAULT, WHICH IS A FIRST FOR A CLOCK SWITCH IN THIS FILE. **
+# *`LEAFPERT`, `LEAFSCALES`, `PHASEONLY`, `VISLEAF` and `LEAFGEOM` are all default-off and
+# byte-identical unset.  `LEAFREC` defaults to **1**, the leaf, because `r7095` orders it on `60`'s
+# ruling that recombination's microphysics is the content's process.*  ⇒ ** So the instrument's default
+# output MOVES with this revision, and every banked spectrum taken before it was taken at `LEAFREC=0`.
+# `LEAFREC=0` is kept and is exactly the old behaviour, so nothing banked becomes unreproducible --
+# but it is no longer the default, and that is stated here rather than discovered. **
+LEAFREC = os.environ.get('LEAFREC', '1') == '1'
+Hrec = Hleaf if LEAFREC else Hgeom      # the rate RECOMBINATION is solved on -- the content's, by default
+_zg, _xeg = xe_history(lambda z: Hrec(1 / (1 + z)) * 1e3 / Mpc_m, OMBH2, _YP,
+                       z_hi=3000.0, z_lo=80.0, n=6000)
+_nH0 = n_H0_of(OMBH2, _YP)
+
+
+def _xe(a):
+    z = 1.0 / a - 1.0
+    xH = (float(np.interp(z, _zg[::-1], _xeg[::-1])) if (_zg[-1] <= z <= _zg[0])
+          else (1.0 if z > _zg[0] else float(_xeg[-1])))
+    return xe_total(z, xH, _nH0, _YP, helium=True)
+
+
+_aa = np.logspace(np.log10(1 / (1 + 3e4)), 0.0, 4000)
+_ea = np.array([float(np.interp(x, ag, eg)) for x in _aa])
+taup_of = CubicSpline(_ea, np.array([_xe(x) * _nH0 / x ** 3 * sigT * x * Mpc_m for x in _aa]))
+VISC = 16.0 / 45.0
+TPGATE = 0.6
+
+# ---- the optical depth and the VISIBILITY, for the line-of-sight transfer (c54.173) --------------
+# ** Until c54.173 this instrument evaluated the source at a SINGLE eta_rec -- a delta-function last
+# scattering.  Real last scattering has a finite width, and treating it as instantaneous is the
+# dominant error in the PEAK HEIGHTS: it was 13-26% at c54.168 against positions good to 1.5%.
+# tau(eta) = INT_eta^eta0 tau' d(eta'),  g = tau' exp(-tau),  and the source is integrated against g. **
+_egrid = np.linspace(float(_ea[0]), eta_0, 40000)
+_tp = np.maximum(taup_of(_egrid), 0.0)
+# ⛭⛭ ** VISLEAF: WHICH CLOCK THE VISIBILITY IS A DENSITY IN -- r6925+cc66.43. **
+# *`r6925` names the gap in the rate rule: comoving separations read across leaves take the stacking
+# rate and scales the plasma accumulates take the leaf's, and `g = tau' e^-tau` is NEITHER --- the
+# optical depth is accumulated by the plasma, which is the leaf's side, but it is differentiated per
+# unit eta, and eta is built from the stacking rate.*
+#   ⛔ ** AND THE INSTRUMENT ALREADY ANSWERS IT TWICE, DIFFERENTLY. **  `1/k_D^2` twenty lines below
+#   IS Jac-weighted under `LEAFSCALES`, so the diffusion length -- a scale the plasma accumulates --
+#   takes the leaf clock.  `tau` on this line is NOT, so the optical depth takes the stacking clock.
+#   *Two objects on the same side of the rule, given opposite clocks, and nothing states the choice.*
+#   ⇒ `VISLEAF=1` applies to `tau` exactly the weighting `_kD2inv` already applies to itself, which
+#     is what makes this the OTHER ADMISSIBLE ASSIGNMENT rather than a new invention.
+# ⚠ ** AND IT IS NOT A NO-OP ON THE CONTROL EITHER, in the sense that matters: there Jac == 1 by the
+#   rate identity, so it is bit-identical THERE and only there. **  Default unset = byte-identical on
+#   both arms, which is gated.
+# ⛭⛭⛭ ** AND AT r6929+cc66.44 IT IS A FRACTION RATHER THAN A FLAG, because the comb was promoted
+#   to arbiter and an arbiter needs its RESOLUTION stated before it decides anything. **
+#   *`VISLEAF=f` weights `d(tau)`'s measure by `1 + f (Jac - 1)`, so f=0 is the stacking clock, f=1
+#   is the leaf's, and the assignment is scanned CONTINUOUSLY instead of read at two settings.*
+#   ⚠ ** THE ENDPOINT IS ITS OWN BRANCH ON PURPOSE. **  `1 + 1*(Jac - 1)` is not `Jac` in floating
+#     point, and `r6925`'s banked `VISLEAF=1` spectra are the comparison the scan's endpoint is read
+#     against -- so f == 1 takes the r6925 expression UNCHANGED and the bit-identity is gated.
+_VISLF = float(os.environ.get('VISLEAF', '0'))
+_VISL = _VISLF != 0.0
+_dTau = np.diff(_egrid)
+if _VISLF == 1.0:
+    _dTau = _dTau * 0.5 * (np.asarray(Jac_of(_egrid[1:]), float)
+                           + np.asarray(Jac_of(_egrid[:-1]), float))
+elif _VISL:
+    _Jm = 0.5 * (np.asarray(Jac_of(_egrid[1:]), float) + np.asarray(Jac_of(_egrid[:-1]), float))
+    _dTau = _dTau * (1.0 + _VISLF * (_Jm - 1.0))
+_tau = np.concatenate([[0.0], np.cumsum(0.5 * (_tp[1:] + _tp[:-1]) * _dTau)])
+_tau = _tau[-1] - _tau                                      # tau(eta), zero today
+tau_of = CubicSpline(_egrid, _tau)
+vis_of = CubicSpline(_egrid, _tp * np.exp(-_tau))           # g = tau' e^-tau
+_gi = int(np.argmax(_tp * np.exp(-_tau)))
+ETA_LS = float(_egrid[_gi])                                 # the visibility peak -- true last scattering
+_gv = _tp * np.exp(-_tau)
+_half = _gv > 0.5 * _gv[_gi]
+ETA_LS_W = float(_egrid[_half][-1] - _egrid[_half][0])      # its FWHM in conformal time
+
+# ⛭⛭⛭ ** `ZREC`: THE EPOCH THE RULERS ARE READ AT -- AND THE LITERAL IS RETIRED HERE.
+#    r8002+60, AT 69's ORDER r8001 ②, CARRYING r7996 ①'s OWN ORDER. **
+# *`r7996` made the epoch settable and said plainly why it could not retire the literal there: the
+#  module computed the crossing SEVEN HUNDRED LINES BELOW the quantities that read the epoch, and
+#  moving the history solve up is a second change to a shared instrument.  ⇒ **That move is this
+#  revision's whole item ②, and it is made above: the Thomson opacity, the ionisation history and
+#  the optical depth now run between `Jac_of` and `_csi`, which is the first site that EVALUATES
+#  `A_REC` and `RB_REC`.**  The moved block is byte-for-byte what it was; `Ⓐ④` measures that by
+#  pinning `ZREC` to the literal and comparing every reported field across the relocation.*
+#   ⛔ ** THE CRITERION IS THE INSTRUMENT'S OWN OPTICAL DEPTH AND NOT A SECOND IMPLEMENTATION. **
+#   *`r7996`'s worker measured the epoch through `r7990`'s `tau_unity`, which builds helium's
+#   contribution from an INLINE Saha.  Since `r8000` the module's own `taup_of` reads `xe_total`
+#   with the EVOLVED helium chain, so "the instrument's own `tau = 1` crossing" now names two
+#   different objects.  ⇒ The epoch below is read off `tau_of` -- the very optical depth the source
+#   is integrated against -- and the gap to `r7990`'s construction is MEASURED rather than assumed
+#   away.*
+#   ⌗ *`ZREC=literal` (or `coded`) reaches the pre-retirement instrument EXACTLY, which is the shape
+#     `ORPHYS`, `YHE` and `RBPHYS` each took; an explicit float still reads the rulers there.  There
+#     is no third state: the knob resolves to the literal, to the computed crossing, or to a float.*
+#   ⌗ *It is NOT a free parameter and nothing fits it: no datum is consulted to produce it.*
+Z_REC_LITERAL = Z_REC
+
+
+def tau_unity_z():
+    """the epoch where tau from today reaches one, on THIS instrument's own optical depth"""
+    _e1 = brentq(lambda e: float(tau_of(e)) - 1.0, float(_egrid[0]), float(_egrid[-1]),
+                 xtol=1e-12, rtol=1e-14)
+    return float(1.0 / float(np.interp(_e1, eg, ag)) - 1.0)
+
+
+Z_REC_COMPUTED = tau_unity_z()
+_zrec_env = os.environ.get('ZREC', '')
+_zrec_k = _zrec_env.strip().lower()
+Z_REC = (Z_REC_LITERAL if _zrec_k in ('literal', 'coded')
+         else (Z_REC_COMPUTED if _zrec_k == '' else float(_zrec_env)))
+A_REC = 1.0 / (1.0 + Z_REC)
+# ⛭⛭⛭ ** RBPHYS: `R`'s COEFFICIENT FORMED FROM THE MODULE'S OWN PHOTON DENSITY INSTEAD OF A
+#    ROUNDED LITERAL -- r7998+60, AT 69's ORDER r7998 ① AND ITS RULING 1 OF r7997. **
+# *`R = 3 rho_b / (4 rho_gamma)` is `3 omega_b / (4 omega_gamma) * a` exactly.  The file coded the
+#  coefficient as `31500 / (T/2.7)^4`, a textbook rounding of that same quantity.*
+#   ⇒ ** `r7996` ③ MEASURED THE GAP: the literal gives `30337.57513792605` where
+#   `3/(4 omega_gamma) = 30327.839906569996` at the module's own `omega_gamma`, so `R` ran HIGH by
+#   `+3.209976e-04` relative and `c_s` LOW by `6.125754e-05` at the epoch. **  *The counterfactual
+#   `r7996` took in a `finally`, repairing nothing, put `rs_from(1e9)` at `145.12216372521738`
+#   against the reference's converged `145.12008981415832` -- `+1.4291e-05`, from `-1.6487e-05`.
+#   ⇒ the rounded coefficient was the whole remaining `r_s` remainder, and correcting it slightly
+#   overshoots.  That overshoot is the physics and is reported as it is.*
+# ⌗ *ADOPTED HERE, in the same shape `ORPHYS` and `YHE` took: the default is ON, `RBPHYS=0` reaches
+#   the pre-repair instrument EXACTLY, and `RBFAC` still composes because the repair replaces the
+#   COEFFICIENT and the scan knob multiplies the result, as it did.*
+# ⌗ *It is NOT a free parameter and nothing fits it: `omega_gamma` is computed from the measured
+#   temperature, and `omega_b` is the parameter the instrument already carried.*
+RBPHYS = os.environ.get('RBPHYS', '1') == '1'
+if RBPHYS:
+    RB_REC = 3.0 * OMBH2 / (4.0 * og_h2_phys()) / (1 + Z_REC)
+else:
+    RB_REC = 31500 * OMBH2 / (2.7255 / 2.7) ** 4 / (1 + Z_REC)
+# ** RBFAC scales the baryon loading R consistently (sound speed AND baryon Euler inertia, via
+# Rb_of and rs_from).  Default 1.0 = byte-identical.  RBFAC=0 removes loading (c_s=1/sqrt3, no
+# compression/rarefaction asymmetry) -- the diagnostic for whether the second-gap contraction
+# (the odd-even alternation) is loading-driven.  A diagnostic lever, not a physics change. **
+RB_REC = float(os.environ.get('RBFAC', '1.0')) * RB_REC
+
 _csi = lambda H: C / (ag ** 2 * H(ag) * np.sqrt(3 * (1 + RB_REC * ag / A_REC)))
 rs_stack_of = CubicSpline(eg, np.concatenate([[0.0], cumulative_trapezoid(_csi(Hgeom), ag)]))
 rs_leaf_of = CubicSpline(eg, np.concatenate([[0.0], cumulative_trapezoid(_csi(Hleaf), ag)]))
@@ -794,7 +958,6 @@ Om_of = CubicSpline(eg, ((OM - ONU) / ag ** 3) / _rt)
 Rb_of = CubicSpline(eg, RB_REC * (ag / A_REC))
 a_of_eta = CubicSpline(eg, ag)
 eta_rec = float(np.interp(A_REC, ag, eg))
-eta_0 = eg[-1]
 D_M = eta_0 - eta_rec
 
 # ** NUPERT: THE MASSIVE SPECIES' PERTURBATIONS, CARRIED AT ITS OWN FERMI-DIRAC WEIGHT AT EACH
@@ -1139,144 +1302,6 @@ L_A = np.pi * D_M / R_S          # ** A DIAGNOSTIC, NOT AN INPUT -- r6893+cc66.3
 #   saved as metadata.  A 24 per cent move in `r_s` leaves D_l bit-identical.  *Which is why the
 #   printed `l_1/l_A` matching the sky is a two-sided agreement and not a tautology.*
 
-# ---- Thomson opacity, identical for both arms (a function of the scale factor alone) ------------
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
-    os.path.abspath(__file__)))), 'storyboard_receipts'))
-from RD_diffusion_direct import xe_history, n_H0_of, sigT, Mpc_m, xe_total       # noqa: E402
-
-_YP = 0.2454
-# ⛭ ** YHE: THE PRIMORDIAL HELIUM FRACTION, MADE SETTABLE -- r7801+70 (70), for PO-24's Y_He response bank. **
-# *Helium enters this instrument only here: through the ionisation history and n_H, so through the
-# opacity and the diffusion damping, which is the channel `r7801` names.  Unset = byte-identical.*
-# ⛭⛭⛭ ** AND `YHE=bbn` COMPUTES IT FROM NUCLEOSYNTHESIS INSTEAD OF READING A LITERAL -- r7984+60,
-#    AT 69's ORDER r7983 ②. **
-# *`0.2454` is a fixed approximation of a quantity the reference COMPUTES: CAMB takes `Y_He` from its
-#  BBN table as a function of `omega_b h^2` and the departure of `N_eff` from the Standard Model's
-#  value.  At the shared point the literal sits `-0.07543374` per cent below the reference's
-#  `0.2455852542`.*  ⇒ `Y_He_bbn` below is a quadratic in `(omega_b h^2, Delta N_eff)` FITTED TO
-#  CAMB's OWN TABLE, so the instrument needs no new runtime dependency; `r7984` ② measures the fit
-#  against the table over `omega_b h^2` in `[0.019, 0.025]` and `Delta N_eff` in `[-0.6, 0.6]` at a
-#  worst-case `4.4988e-05` relative, and gates it at the shared point.
-#  ⛔ ** THE TWO DELTAS ARE OVER DIFFERENT BASELINES AND THAT IS A TRAP. **  *This file's `DNEFF` is a
-#  delta on the `N_eff` its own `FNU` codes (`2.9996276551`).  CAMB's `delta_neff` is a delta on the
-#  STANDARD value.  So the argument below is `N_EFF - NEFF_DEFAULT`, formed from this file's own two
-#  numbers, and NOT `DNEFF`.*
-#  ⌗ *Default unset = byte-identical: nothing computes unless `YHE=bbn` is asked for, so every
-#  configuration banked under the literal stays reproducible from the command that made it.*
-_YHE_BBN_W0 = 0.0222
-_YHE_BBN_C = (0.2455833431, 0.0096678134563, 0.0133761207207,
-              -0.0058149707632, -0.000955079975244, 2.27067967233e-06)
-
-
-def Y_He_bbn(ombh2, dneff):
-    """CAMB's BBN helium mass fraction, as a quadratic in (omega_b h^2, Delta N_eff) fitted to it"""
-    u = (ombh2 - _YHE_BBN_W0) / _YHE_BBN_W0
-    c = _YHE_BBN_C
-    return (c[0] + c[1] * u + c[2] * dneff
-            + c[3] * u * u + c[4] * dneff * dneff + c[5] * u * dneff)
-
-
-# ⛭⛭⛭ ** THE DEFAULT IS `bbn`, AT 69's RULING 1 (`r7987`), AND IT IS ADOPTED ALONE. **
-# *`r7984` ② added the relation behind this switch and measured it: `Y_P` goes from the literal
-# `0.2454` to `0.2455862751`, `k_D` moves `-0.00827752` per cent -- `19.66` per cent of its
-# remainder against the reference -- and `r_s` is unchanged TO THE LAST BIT, because helium enters
-# the ionisation history and the opacity and not the sound speed.*  ** `r7986` ② then measured the
-# OTHER half of `r7985`'s one-change ruling and refuted it: the epoch computed by the reference's own
-# criterion lands `+1.0868191` in `z` ABOVE the same criterion on the reference's history, and read
-# there `r_s` overshoots while `k_D` widens by a factor of `10.5241`. **  ⇒ So the two repairs do not
-# travel together, `r7987` ruling 1 took this one on its own, and the epoch waits on the ionisation
-# history (`r7988` ①).
-#   ⌗ *`YHE=literal` (or `coded`) reaches the pre-repair instrument EXACTLY, which is what
-#     `check_radiation_content` asserts -- the clause the adoption reasons from is that the old row
-#     stays reproducible, not that the new default is present.  An explicit float still works.*
-_yhe = os.environ.get('YHE', 'bbn')
-_yhe_k = _yhe.strip().lower()
-YHE = (None if _yhe_k in ('', 'literal', 'coded')
-       else (Y_He_bbn(OMBH2, N_EFF - NEFF_DEFAULT) if _yhe_k == 'bbn' else float(_yhe)))
-if YHE is not None:
-    _YP = YHE
-# ⛭⛭⛭ ** LEAFREC: RECOMBINATION'S OWN RATE, SPLIT OUT OF `LEAFGEOM` AT r7095's ORDER. **
-# *`LEAFGEOM` was ONE switch over TWO objects -- the rate the conformal-time grid is built on AND the
-# rate the ionisation history is solved on, both reading `Hgeom`.  ** `P07`'s rate rule assigns them
-# OPPOSITELY: `D_M` is a comoving separation read across leaves and takes the STACKING rate, while
-# recombination is a process running IN the content and takes the LEAF's. **  ⇒ *So no setting of one
-# switch satisfied both, and the rule's own configuration was unreachable from this file.*
-#   ⌗ *`r7095` records that as this sector's instrument-mismatch series in a new form -- **a knob whose
-#   granularity is coarser than the distinction it is asked to express** -- and it is not a defect in
-#   the knob's author: the two objects genuinely moved together until someone separated them.*
-# ⛔⛔ ** AND THIS ONE CHANGES A DEFAULT, WHICH IS A FIRST FOR A CLOCK SWITCH IN THIS FILE. **
-# *`LEAFPERT`, `LEAFSCALES`, `PHASEONLY`, `VISLEAF` and `LEAFGEOM` are all default-off and
-# byte-identical unset.  `LEAFREC` defaults to **1**, the leaf, because `r7095` orders it on `60`'s
-# ruling that recombination's microphysics is the content's process.*  ⇒ ** So the instrument's default
-# output MOVES with this revision, and every banked spectrum taken before it was taken at `LEAFREC=0`.
-# `LEAFREC=0` is kept and is exactly the old behaviour, so nothing banked becomes unreproducible --
-# but it is no longer the default, and that is stated here rather than discovered. **
-LEAFREC = os.environ.get('LEAFREC', '1') == '1'
-Hrec = Hleaf if LEAFREC else Hgeom      # the rate RECOMBINATION is solved on -- the content's, by default
-_zg, _xeg = xe_history(lambda z: Hrec(1 / (1 + z)) * 1e3 / Mpc_m, OMBH2, _YP,
-                       z_hi=3000.0, z_lo=80.0, n=6000)
-_nH0 = n_H0_of(OMBH2, _YP)
-
-
-def _xe(a):
-    z = 1.0 / a - 1.0
-    xH = (float(np.interp(z, _zg[::-1], _xeg[::-1])) if (_zg[-1] <= z <= _zg[0])
-          else (1.0 if z > _zg[0] else float(_xeg[-1])))
-    return xe_total(z, xH, _nH0, _YP, helium=True)
-
-
-_aa = np.logspace(np.log10(1 / (1 + 3e4)), 0.0, 4000)
-_ea = np.array([float(np.interp(x, ag, eg)) for x in _aa])
-taup_of = CubicSpline(_ea, np.array([_xe(x) * _nH0 / x ** 3 * sigT * x * Mpc_m for x in _aa]))
-VISC = 16.0 / 45.0
-TPGATE = 0.6
-
-# ---- the optical depth and the VISIBILITY, for the line-of-sight transfer (c54.173) --------------
-# ** Until c54.173 this instrument evaluated the source at a SINGLE eta_rec -- a delta-function last
-# scattering.  Real last scattering has a finite width, and treating it as instantaneous is the
-# dominant error in the PEAK HEIGHTS: it was 13-26% at c54.168 against positions good to 1.5%.
-# tau(eta) = INT_eta^eta0 tau' d(eta'),  g = tau' exp(-tau),  and the source is integrated against g. **
-_egrid = np.linspace(float(_ea[0]), eta_0, 40000)
-_tp = np.maximum(taup_of(_egrid), 0.0)
-# ⛭⛭ ** VISLEAF: WHICH CLOCK THE VISIBILITY IS A DENSITY IN -- r6925+cc66.43. **
-# *`r6925` names the gap in the rate rule: comoving separations read across leaves take the stacking
-# rate and scales the plasma accumulates take the leaf's, and `g = tau' e^-tau` is NEITHER --- the
-# optical depth is accumulated by the plasma, which is the leaf's side, but it is differentiated per
-# unit eta, and eta is built from the stacking rate.*
-#   ⛔ ** AND THE INSTRUMENT ALREADY ANSWERS IT TWICE, DIFFERENTLY. **  `1/k_D^2` twenty lines below
-#   IS Jac-weighted under `LEAFSCALES`, so the diffusion length -- a scale the plasma accumulates --
-#   takes the leaf clock.  `tau` on this line is NOT, so the optical depth takes the stacking clock.
-#   *Two objects on the same side of the rule, given opposite clocks, and nothing states the choice.*
-#   ⇒ `VISLEAF=1` applies to `tau` exactly the weighting `_kD2inv` already applies to itself, which
-#     is what makes this the OTHER ADMISSIBLE ASSIGNMENT rather than a new invention.
-# ⚠ ** AND IT IS NOT A NO-OP ON THE CONTROL EITHER, in the sense that matters: there Jac == 1 by the
-#   rate identity, so it is bit-identical THERE and only there. **  Default unset = byte-identical on
-#   both arms, which is gated.
-# ⛭⛭⛭ ** AND AT r6929+cc66.44 IT IS A FRACTION RATHER THAN A FLAG, because the comb was promoted
-#   to arbiter and an arbiter needs its RESOLUTION stated before it decides anything. **
-#   *`VISLEAF=f` weights `d(tau)`'s measure by `1 + f (Jac - 1)`, so f=0 is the stacking clock, f=1
-#   is the leaf's, and the assignment is scanned CONTINUOUSLY instead of read at two settings.*
-#   ⚠ ** THE ENDPOINT IS ITS OWN BRANCH ON PURPOSE. **  `1 + 1*(Jac - 1)` is not `Jac` in floating
-#     point, and `r6925`'s banked `VISLEAF=1` spectra are the comparison the scan's endpoint is read
-#     against -- so f == 1 takes the r6925 expression UNCHANGED and the bit-identity is gated.
-_VISLF = float(os.environ.get('VISLEAF', '0'))
-_VISL = _VISLF != 0.0
-_dTau = np.diff(_egrid)
-if _VISLF == 1.0:
-    _dTau = _dTau * 0.5 * (np.asarray(Jac_of(_egrid[1:]), float)
-                           + np.asarray(Jac_of(_egrid[:-1]), float))
-elif _VISL:
-    _Jm = 0.5 * (np.asarray(Jac_of(_egrid[1:]), float) + np.asarray(Jac_of(_egrid[:-1]), float))
-    _dTau = _dTau * (1.0 + _VISLF * (_Jm - 1.0))
-_tau = np.concatenate([[0.0], np.cumsum(0.5 * (_tp[1:] + _tp[:-1]) * _dTau)])
-_tau = _tau[-1] - _tau                                      # tau(eta), zero today
-tau_of = CubicSpline(_egrid, _tau)
-vis_of = CubicSpline(_egrid, _tp * np.exp(-_tau))           # g = tau' e^-tau
-_gi = int(np.argmax(_tp * np.exp(-_tau)))
-ETA_LS = float(_egrid[_gi])                                 # the visibility peak -- true last scattering
-_gv = _tp * np.exp(-_tau)
-_half = _gv > 0.5 * _gv[_gi]
-ETA_LS_W = float(_egrid[_half][-1] - _egrid[_half][0])      # its FWHM in conformal time
 
 # ---- THE DIFFUSION SCALE, DERIVED FROM THIS ARM'S OWN OPACITY AND RATE (c54.175) ----------------
 # ** The tight-coupling closure in the hierarchy switches off at tau' = 0.6/Mpc.  The visibility
