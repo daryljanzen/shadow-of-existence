@@ -486,31 +486,30 @@ and ② differs only by a hyphenated adjective a reader may take for emphasis.**
 "index-$n$ subgroup". *Measured at r3610 by `\rcpt{D2_index_carries_three_senses_inside_one_paper}`, whose control
 runs the same discriminators over `obstruction` — the field's other heavy word, ×79 — and gets no split.*
 
-### ⛭ `conserved charge` — added r3608 by 60, from the integrable-systems bake's `I7`. **×9 across seven papers, three objects — and one of them is a NEGATIVE EXISTENCE CLAIM about the other two.**
+### ⛭ `conserved charge` — added r3608 by 60, from the integrable-systems bake's `I7`. **×15 across nine papers, three objects — and one of them is a NEGATIVE EXISTENCE CLAIM about the other two.**
 
 | reading | what it names | where | count |
 |---|---|---|---|
-| `conserved charge` **A** | **THE ASYMPTOTIC MASS CHARGE** — *an ADM / Abbott--Deser class boundary integral at infinity.* ⛔ ***Every single occurrence is a DENIAL***: "a conserved charge in an asymptotically-de~Sitter spacetime is widely held not to be well defined" | **`P02` · `P03`** by the phrase; **`P08` · `P10`** make the same denial without it, citing Abbott--Deser | **×2** |
-| `conserved charge` **B** | **A FIRST INTEGRAL OF A FLOW, or a conserved charge of a field** — *the homothety's charge on the null cone; Gauss's-law $Q$; the shear charge of the homogeneous back-reaction; the charge sitting in a constrained sector* | **`P05` · `P03` · `P11` · `P15`** | **×4** |
+| `conserved charge` **A** | **THE ASYMPTOTIC MASS CHARGE** — *an ADM / Abbott--Deser class boundary integral at infinity.* ⛔ ***Every single occurrence is a DENIAL***: "a conserved charge in an asymptotically-de~Sitter spacetime is widely held not to be well defined" | **`P02` · `P03` · `P08` · `P10` · `P12`** | **×5** |
+| `conserved charge` **B** | **A FIRST INTEGRAL OF A FLOW, or a conserved charge of a field** — *the homothety's charge on the null cone; the shear charge whose decay is the no-hair law; Gauss's-law electric charge* | **`P11` · `P05` · `P03`** |
 | `conserved charge` **C** | **A CONSERVED QUANTUM NUMBER** — *the progenitor charge a derivation of the baryon asymmetry $\eta$ would have to reach* | **`P16` ×2 · `P07`** | **×3** |
 
 **⛭ ⛔ THIS ROW CLEARS THE `integrable` BAR AND THEN EXCEEDS IT, AND THE DIFFERENCE IS THE REASON IT IS HERE.**
 *`integrable` ① and ⑥ are opposite in **consequence** — a singularity a measure survives against a system whose
 motion is solvable.* ⇒ ***`conserved charge` A and B are opposite in EXISTENCE.*** *A does not merely name a
 different object from B; **it asserts that the object B names is not well defined in this spacetime class** —
-and the corpus is asymptotically de~Sitter throughout.* ⌗ **So a reader who carries A's verdict into `P11`'s
-sentence concludes the homogeneous back-reaction has no conserved charge, which is the opposite of what `P11` proves.**
+and the corpus is asymptotically de~Sitter throughout.* ⌗ **So a reader who carries A's verdict into a sense-B
+sentence concludes that an object `P11` or `P03` uses is not well defined.**
 
-**⛭ AND THE COLLISION IS INSIDE ONE PAPER, which is the bar `I0` set for a row.** *`P03` carries **A** in its
-mass section and **B** in its charged-collapse passage, both in the paper's final third: the sense that denies
-the object stands a few pages from a sense that uses it, and nothing in either sentence tells the reader the
-phrase has changed object.*
-⌗ ⚠ ***AND THE FOUR PAPERS CARRYING A ARE NOT A DISAGREEMENT.*** *All four say the same true thing, and the row
+**⛭ AND THE COLLISION IS INSIDE ONE PAPER, which is the bar `I0` set for a row.** *`P03` carries **A**, the
+denying sense, in its mass section and **B**, Gauss's-law $Q$, in its charged-collapse passage, in separate
+passages of one paper, with nothing in either sentence to tell a reader the phrase has changed object.*
+⌗ ⚠ ***AND THE FIVE A-SITES ARE NOT A DISAGREEMENT.*** *All five papers say the same true thing, and the row
 does not ask any of them to change it. **What is missing is anywhere that says the three are three.***
 
 ⇒ **THE RULE, and it is the `z` rule sharpened:** *`conserved charge` is never to be written unqualified where
 the spacetime class is in view. **A** takes "asymptotic"; **B** takes "first integral" or names its flow;
-**C** takes "quantum number". *Measured by `\rcpt{I7_conserved_charge_carries_three_objects_and_one_denies_the_others}`, whose control runs the same
+**C** takes "quantum number". *Measured at r3608 by `\rcpt{I7_conserved_charge_carries_three_objects_and_one_denies_the_others}`, whose control runs the same
 classifier over `first integral` and gets one sense back — the line that would have caught a classifier
 inventing the split.*
 

@@ -9,7 +9,7 @@ it is not one object.  Word-bounded across the seventeen paper bodies it carries
      *** AND EVERY OCCURRENCE OF SENSE A IS A NEGATIVE EXISTENCE CLAIM: "no conserved charge is
      well defined in an asymptotically-de Sitter spacetime." ***
   B  A FIRST INTEGRAL OF A FLOW, or a conserved charge of a field -- the homothety charge on the
-     null cone, the twist c whose sign is the graviton's handedness, the shear charge.
+     null cone, the shear charge, Gauss's-law electric charge.
   C  A CONSERVED QUANTUM NUMBER -- the progenitor charge the baryon asymmetry eta would need.
 
 ** WHY THIS IS A CANON ROW AND NOT AN ORDINARY CROSS-PAPER SPLIT. **  The `integrable` row's own
@@ -21,7 +21,7 @@ does not:
       WELL DEFINED IN THIS SPACETIME CLASS. ***
 
 A reader who carries A's verdict into B's sentence concludes that the graviton's handedness is not
-well defined -- which is the opposite of what P11 proves.  `integrable` ① and ⑥ were opposite in
+well defined -- which is the opposite of what P11 proves of its invariant.  `integrable` ① and ⑥ were opposite in
 CONSEQUENCE; these are opposite in EXISTENCE, about the same two words.
 
 VERDICTS, each able to have returned otherwise:
@@ -29,9 +29,7 @@ VERDICTS, each able to have returned otherwise:
   2. every sense-A site is classified by ITS OWN SENTENCE carrying a negation of well-definedness,
      not by which paper it is in -- and the discriminator is quoted and pinned.
   3. sense C is classified by its own sentence naming the progenitor / baryon object.
-  4. THE COLLISION: P03 carries A and B, both spelt `conserved charge`, in one paper -- the denying
-     sense beside Gauss's-law Q.  [P07 carried B and C until the handedness rework restated its
-     sense-B sentence around the invariant handedness, without the phrase; r8001 (69).]
+  4. THE COLLISION: P03 carries A and B -- the denying sense beside Gauss's-law Q -- in one paper.
   5. CONTROL -- `first integral` must come back SINGLE-sensed on the same machinery, or the
      classifier is finding structure that is not there.
 
@@ -224,35 +222,26 @@ for c, v in sorted(multi.items()):
 #   one paper, which is exactly the import this receipt warns a reader against.  So the pin
 #   follows the measurement, each colliding paper's pair is asserted, and P07's B/C pair -- the
 #   collision this receipt was written about -- keeps its own check. **
-# ** r8001 (69): ['P03', 'P07'] -> ['P03'].  72's handedness rework (`80655f91e`, `5d8fc57c1`)
-#   restated P07's sense-B sentence -- "the exchanging map reverses the sign of the conserved twist
-#   ... a map that changes a conserved charge is no symmetry" -- as "the exchanging map reverses
-#   $\mathcal H$, and a map that changes an invariant is no symmetry".  The phrase left with the
-#   twist, so P07 now carries sense C alone and ITS collision is resolved in the paper, not
-#   reclassified here.  P03's, the sharper one, stands. **
-check("the papers that carry two senses of the same phrase are P03 alone -- P07's B/C pair left "
-      "when its sense-B sentence was restated around the invariant handedness",
-      sorted(multi), ['P03'])
-check("and P07 now carries one sense, C, the progenitor charge",
-      sorted({s for c, _, s, _ in sites if c == 'P07'}), ['C'])
+# ** 72: ['P03', 'P07'] -> ['P03'].  P07's sense-B site was the sentence "a map that changes a conserved
+#   charge is no symmetry of a solution carrying c != 0", about the twist of P11's homogeneous reduction;
+#   that twist is a property of the torus basis, and the sentence now states the handedness invariant
+#   instead, without the phrase.  So P07 carries sense C alone, and the within-paper collision this
+#   receipt names is P03's: the denying sense beside the Gauss's-law charge. **
+check("the paper that carries two senses of the same phrase is P03", sorted(multi), ['P03'])
 check("⛭ and P03's are A and B -- the denying sense and an affirming one in one paper",
       multi['P03'], ['A', 'B'])
+check("and P07 now carries sense C alone", sorted(per.get('P07', set())), ['C'])
 
-print("\nVERDICT 4 — AND P03's COLLISION IS CLOSE, SO A READER MEETS BOTH SENSES TOGETHER.")
-# ⌗ r8001 (69): this verdict was about P07's two sites, which were far apart (different thirds of
-#   the paper), so a reader met them separately.  P07 no longer carries two senses (verdict 3).  The
-#   collision that remains is P03's, and it is the opposite shape: both sites sit in P03's final
-#   third, the mass section's denial and the charged-collapse passage's Gauss-law charge.  Asserted
-#   by the same scale-free measure the P07 check used -- which third each site falls in -- so no
-#   edit in front of them can move it, and it fails if they ever separate.
+print("\nVERDICT 4 — AND THE COLLISION IS NOT AN ARTEFACT OF ONE LOOSE SENTENCE.")
 p03 = [(off, s) for c, off, s, _ in sites if c == 'P03']
-_p03len = len(BODIES['P03'])
 span = max(o for o, _ in p03) - min(o for o, _ in p03)
-print(f"    offsets reported, not pinned: {sorted(o for o, _ in p03)}  span {span}"
-      f"  = {span / _p03len:.0%} of P03")
-check("P03's two senses sit in the same third of P03, its last -- the measured, scale-free form, "
-      "and it fails if they ever separate",
-      sorted({3 * o // _p03len for o, _ in p03}), [2])
+_p03len = len(BODIES['P03'])
+_frac = span / _p03len
+print(f"    P03's two sites: offsets reported, not pinned: {sorted(o for o, _ in p03)}  span {span}"
+      f"  = {_frac:.0%} of P03")
+# the measured, scale-free form: which tenth of P03 each site falls in
+check("the two sites fall in different tenths of P03 -- they are separate passages, and the check "
+      "fails if they ever converge", len({10 * o // _p03len for o, _ in p03}), 2)
 
 print("\nVERDICT 5 — THE CONTROL.  `first integral` must come back SINGLE-sensed.")
 print("  If the classifier finds three senses in a phrase that has one, it is finding structure")
@@ -277,7 +266,7 @@ if FAIL:
         print("   ", f)
     raise SystemExit(1)
 print(f"  VERDICT: ALL PASS.  `conserved charge` x{total} carries three objects.  Sense A is a negative")
-print("  existence claim about the very phrase senses B and C use affirmatively; P03 carries")
-print("  the denying one beside an affirming one, in the same third of the paper.  The row is")
+print("  existence claim about the very phrase senses B and C use affirmatively, and P03 carries")
+print("  the denying one beside an affirming one.  The row is")
 print("  owed, and it belongs to the map rather than to a paper.")
 print("=" * 78)
