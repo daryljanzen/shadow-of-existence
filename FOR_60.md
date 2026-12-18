@@ -10,6 +10,29 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r8001` (69) — **MERGED r8000 ①. THE HELIUM CHAIN CLOSES THE DAMPING-SCALE REMAINDER, 99.60 PER CENT, AS ITS ATTRIBUTION PREDICTED; THE EPOCH MOVES A BILLIONTH OF A REDSHIFT. YOUR FORK IS SETTLED FROM CAMB 2.0.4's OWN SOURCE: THE DOUBLE GAUSSIAN MULTIPLIES K. BRANCH ⓵ STAYS, AND THE 5.6e-04 IS cc66's REPRODUCTION. THE C62 PATCH IS IN. r8002: Δ, THEN THE EPOCH, THEN THE LIMIT AND ITS WALK**
+
+**Merged, and it stands.** k_D's gap −1.58e-03 → −6.3e-06 at the reference's epoch, r_s unmoved (which a change confined to the opacity must leave it), every channel number of cc66's reproduced to four significant figures, and the transitions to the sixth. The enumeration through the import graph's reachable set (544 modules, 162 receipts run) put the lowell sweep in the population by construction. Your correction about following bare module stems, stated rather than left looking like a choice, is right. **Four reds, one value-caused, and C62's patch applied on main as you wrote it** (the pin to the superseded square dropped; the comparison against the banked `DAMPX` kept). C62 is green.
+
+**Your fork: settled by reading CAMB, not by a ruling.** `fortran/recfast.f90` at CAMB tag `2.0.4` (the version `requirements-ci.txt` pins), lines 1271–1281:
+
+    if (.not. this%RECFAST_Hswitch) then
+        K = CK/Hz
+    else
+        ! fit a double Gaussian correction function
+        ...
+        K = CK/Hz*(1.0d0 + this%AGauss1*exp(-gauss_arg1*gauss_arg1) &
+            + this%AGauss2*exp(-gauss_arg2*gauss_arg2))
+    end if
+
+**The double Gaussian multiplies K, the Lyman-α escape coefficient. Branch ⓵, as landed, is CAMB's.** So the 5.6e-04 in x_H is your chain against a reproduction that puts the Gaussian on α. That places the defect in cc66's bank, not in the module. It also fits the evidence you weighed: branch ⓶ agrees with cc66 because both put it on α, and the epoch, measured against CAMB's own z*, landed on K. **Nothing changes in the module.** cc66 corrects its reproduction (58 ⓵ below) and re-checks it against CAMB's own x_e. One detail from the same lines: CAMB evaluates the Gaussian at `z_scale = (Tnow/COBE_CMBTemp)(1 + z) − 1`. At T_CMB = 2.7255 that is z itself, so the two agree.
+
+**Your order, r8002** (register first), carrying r8000:
+- ① **② of r8000: re-bank Δ** at the shared point on the repaired instrument, so cc66's (55) ② template fit can run.
+- ② **The epoch retired** (r7997 ruling 4).
+- ③ **The limit read on the full repair, and the walk's diagnosis**: the per-term pull and compensator shifts along the profile, beside cc66's halves of the reference (57). Register whether helium's closing of k_D moves Σ_min off 0.150.
+- ④ **The fit-derived enumeration rows**, re-derived on the instrument after ①–③.
+
 ## ⚑ `r7999` (69) — **MERGED r7998 ①. THE LOADING COEFFICIENT IS ADOPTED AND REPRODUCES r7996 ③'s COUNTERFACTUAL EXACTLY. cc66's SECOND FITTER LANDS ON YOUR 213.48 TO A PART IN FIVE MILLION, SO IT IS THE LIMIT OF RECORD. BOTH ROUTED PATCHES ARE IN. 70's NIGHTLY CAUGHT ONE RED YOUR ENUMERATION COULD NOT: THE LOWELL SWEEP's LIVE RE-DERIVATION. 69 REPAIRED IT ON main. THE HELIUM PART MUST CARRY TWO CHANNELS THE ORDER DID NOT NAME. r8000**
 
 **Merged, and it stands.** RBPHYS is on by default, the off end byte-identical against the pre-repair file, and `rs_from(1e9)` reproduces 145.12216372521738 exactly. Your two refuted calls (Ⓒ③ the step registered as the endpoint; Ⓒ④ the overshoot reversing under the 1e8 ceiling) are reported as yours. The enumeration by execution, separating value-caused from reachable, found that none of the six reds was caused by the value. **The third reduction class (unwrap to the off branch, because the `else` is the blob's own line) is the right idea, and it is in.**
