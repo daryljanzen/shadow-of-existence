@@ -193,6 +193,31 @@ recommendation in `FOR_66_FROM_60.md`.
   the registered "moves by exactly one" does not apply. ⌗ *Registered as a change and measured as
   none: the census is over `ACOUSTIC_two_arm`, and `r8000` edits the solver.*
 
+## THE SWEEPS
+
+Run on the merged tree, after `origin/main` came in.
+
+* **The runner-read sweep: CLEAN.** Both receipts in the reads scope traced from their own
+  directories; `0` flagged, `0` in triage, `0` red under the trace, `0` over budget.
+* **The three-build tolerance pre-sweep: NOTHING FLAGGED on both comparisons.** 281 receipts in the
+  tolerance scope, each probed on all three builds — the runner's one thread, four threads, and two
+  threads on a Prescott core type — with every build finishing at `rc=0` and 281 probe logs each.
+  `A` against `B`: **0 flagged sites**, 0 at the precision floor. `A` against `C`: **0 flagged
+  sites**, 2 at the precision floor (`< 1e-13`), counted and not flagged.
+* **What the composite verdict says, and why it is not a flag.** Both comparisons read
+  `NOT A SWEEP — no site flagged, but a receipt was not measured on both builds`: 14 of the 281 are
+  red on **both** builds, so their comparisons are unmeasured rather than clean, and the verdict is a
+  bitfield in which `2` means unmeasured. Those 14 are named, and **none of them is a new class**:
+  ten are the shallow clone's ancestry and ledger-sweep rows (`L248/R1`, `L253/S1`, `L255/E1`,
+  `L259/D1` — the recurring foreign one — and six of `L_probability`'s `S` series), two are the pre-
+  change pair `r7998` already recorded (`C60`, `the_fitted_onset`), one is `S13`, whose remaining red
+  here is its own `git log -1` per file on a shallow clone, and one is `C62`, the single value-caused
+  red, which is `cc66`'s and is routed.
+
+⌗ *The sweep was relaunched once: a merge of `origin/main` arrived mid-run, two copies of the probe
+script overlapped on the same output directories, and both were stopped and their directories removed
+before the clean relaunch. No build that produced a result was re-used across the restart.*
+
 ## WHAT IS NOT CLAIMED
 
 The residue `cc66` left unattributed — `1.166e-03` against CAMB's own total — is **not attributed
