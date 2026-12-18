@@ -2795,6 +2795,10 @@
     "since": "05a1ccf2076d4ea734156ae0b1b5d62a50d96e2c",
     "unmeasured": true
    },
+   "receipts/L559_the_registry_from_files_inward/O1_the_registry_was_turned_outward_and_the_arrow_still_pointed_one_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50186797024",
+    "since": "fd5d4121ddf317452b8b180e079aa0cb21c27a8a"
+   },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50180344008",
     "since": "05a1ccf2076d4ea734156ae0b1b5d62a50d96e2c",
