@@ -12,3 +12,6 @@
   lcdm WBp rc=0
   lcdm OMm rc=0
   cr Sm12 rc=0
+  lcdm WBm rc=0
+  lcdm NSm rc=0
+  lcdm NSp rc=0
