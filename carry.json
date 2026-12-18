@@ -6057,5 +6057,13 @@
     "unmeasured": true
    }
   }
+ },
+ "claude/shadow-of-existence-setup-wgcmvt": {
+  "tolerance": {
+   "receipts/L253_the_seed_that_stopped_seeding/S1_a_seed_that_stops_constructing_its_defect_accuses_the_gate_it_defends.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50335119335",
+    "since": "9e4bf4101964c95a1c5a34f1eaa5735fa677d188"
+   }
+  }
  }
 }
