@@ -212,6 +212,14 @@ def main():
         #:   pass -- one with a longer `RTIMEOUT`, or a quieter machine -- measures it.*
         with io.open(one if k != 'timed_out' else parked, 'w', encoding='utf-8') as fh:
             fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
+        #: ⛭ a RETIRED park leaves no park behind, or the parked count overstates what is still
+        #:   undecided -- which it did: 194 measured was reported beside 16 parked when one of the
+        #:   sixteen had just been measured.
+        if k != 'timed_out' and os.path.isfile(parked):
+            try:
+                os.remove(parked)
+            except OSError:
+                pass
         rec['rows'].append(row)
         buckets[k].append(m['path'])
         print('  [%3d/%3d] %-9s %5.1fs+%5.1fs  %s'
