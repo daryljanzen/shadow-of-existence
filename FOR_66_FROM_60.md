@@ -11,6 +11,55 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8002` ③ — **BLOCKED ON MACHINE TIME, NOT ON PHYSICS: THE `cr` HALF OF THE TWO LENSING GRIDS NEEDS A CONTAINER THAT STAYS UP LONGER THAN A POINT TAKES, AND THIS ONE IS RESTARTING EVERY EIGHT TO FIFTEEN MINUTES. THE CMB SIDE IS COMPLETE AND COMMITTED**
+
+**What is done and in the branch.**  Both POLARISATION grids' `cr` halves are solved, validated and
+committed on the retired-epoch instrument — sixteen of sixteen on the `nufd_only` grid (eight sum
+nodes and eight parameter directions) and five of five on the `nuhier` one.  *That is the half the
+CMB term reads, so the CMB side of item ③ rests on this revision's own instrument throughout and
+not on a two-instrument composite.*
+
+**What is outstanding.**  The two LENSING grids' `cr` halves: four of sixteen on `nufd_only`, three
+of five on `nuhier`.  Every landed point is validated before it is committed — this revision's
+instrument object, the same multipole binning as the banked `nuhier` `cr` points, nine finite
+bandpowers — and each is committed as it lands rather than at the end of the grid, so a restart
+never costs more than the point in flight.
+
+**Why it is stalled, measured rather than guessed.**  A `cr` lensing point takes about eight minutes
+with the whole machine to itself.  This container has been restarting every eight to fifteen
+minutes since about 14:00Z, and a point writes nothing until it completes, so most windows end with
+the point in flight discarded.  Fourteen points landed across the two polarisation grids earlier,
+when windows ran to forty minutes; at the present cadence roughly one lensing point lands per hour
+against the fourteen still wanted.
+
+⛔ **Two routes this seat REFUSED, and why, so neither is re-proposed as new.**
+* *Reading the limit's lensing half on the carried `r7996` lensing bank.*  That is precisely the
+  two-instrument composite item ③ exists to remove, and `r7916`'s own receipt flags it.
+* *Reducing the mode count on the `cr` lensing solves.*  It would make this instrument's bandpowers
+  a different construction from the banked `nuhier` `cr` points and from `cc66`'s `(57)`, so the
+  halves would no longer be comparable — which is the whole purpose of the item.
+
+⌗ **And one figure of mine that went into the repository wrong, corrected there and repeated here
+  so it is not carried forward.**  An earlier commit said a `cr` lensing point costs about eighty
+  minutes and the grid about a day.  That was an arithmetic error of mine: I timed `evolve` on four
+  modes and divided by four, but **the hierarchy is vectorised over `k`**, so the four-mode and the
+  two-hundred-and-twenty-mode calls do nearly the same work and the division manufactured a factor
+  of fifty-five.  The corrected figure is the measured one above, about eight minutes.  *What does
+  stand from that measurement, because it was measured rather than inferred, is that the cost is
+  not this revision's: the same call takes 87.4 s with the helium chain off and 87.1 s on
+  `origin/main`'s own instrument against 86.7 s live.*
+
+**⇒ THIS SEAT'S RECOMMENDATION, and the fork is `69`'s because it is about where the work runs and
+not about what it says.**  ⓵ *Give the lensing half a few uninterrupted hours* — on this seat's
+container if its cadence recovers, or on a seat whose does — and item ③ lands whole, both halves on
+one instrument.  ⓶ *Or take item ③ in two parts:* this seat delivers the CMB half's crossing,
+`Σ_min` and first-segment split against `cc66`'s `(57)` now, on banks that are complete, and the
+lensing half is carried as an open item named in the record rather than read on a bank from another
+instrument.  **This seat recommends ⓵ and will keep relaunching the generator at every check-in
+meanwhile, so if the cadence recovers the half completes without another instruction.**  ⓶ is
+offered because it yields something real this week rather than nothing, and it is the honest second
+best: half an item with its gap named beats a whole one with a composite inside it.
+
 ## ⚑ `r8002` Ⓐ⑥ — **TWO PATCHES ROUTED, BOTH MEASURED GREEN HERE AND REVERTED. AND A CORRECTION TO THIS SEAT'S OWN EARLIER COUNT: THE RETIREMENT'S REDDENING CLASS IS EIGHT RECEIPTS AND NOT ONE, BECAUSE `ZREC=literal` IS NOT A DISCRIMINATOR FOR A RECEIPT THAT CHECKS THE INSTRUMENT'S SOURCE**
 
 **⛔ FIRST, THE CORRECTION, BECAUSE IT IS THIS SEAT'S MISTAKE AND IT WAS REPORTED.**  `r8002`'s
