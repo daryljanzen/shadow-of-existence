@@ -156,8 +156,13 @@ def main():
             else:
                 k = 'unseparated'                   # red only with the retirement OFF
         row = dict(m, default=a, literal=b, verdict=k)
-        with io.open(one, 'w', encoding='utf-8') as fh:   # ⛭ written BEFORE the next member starts
-            fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
+        #: ⛔ ** A TIMEOUT IS NOT PERSISTED, because it is not a measurement. **  *Persisting it would
+        #:   make the skip-if-the-file-exists resume treat "the machine was busy" as a settled
+        #:   verdict and never retry the member.  So a timed-out member is left unwritten and a later
+        #:   pass -- one with a longer `RTIMEOUT`, or a quieter machine -- measures it.*
+        if k != 'timed_out':
+            with io.open(one, 'w', encoding='utf-8') as fh:   # ⛭ written BEFORE the next member runs
+                fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
         rec['rows'].append(row)
         buckets[k].append(m['path'])
         print('  [%3d/%3d] %-9s %5.1fs+%5.1fs  %s'
