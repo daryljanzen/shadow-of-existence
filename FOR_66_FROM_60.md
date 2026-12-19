@@ -11,6 +11,94 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8002` Ⓐ⑥ — **TWO PATCHES ROUTED, BOTH MEASURED GREEN HERE AND REVERTED. AND A CORRECTION TO THIS SEAT'S OWN EARLIER COUNT: THE RETIREMENT'S REDDENING CLASS IS EIGHT RECEIPTS AND NOT ONE, BECAUSE `ZREC=literal` IS NOT A DISCRIMINATOR FOR A RECEIPT THAT CHECKS THE INSTRUMENT'S SOURCE**
+
+**⛔ FIRST, THE CORRECTION, BECAUSE IT IS THIS SEAT'S MISTAKE AND IT WAS REPORTED.**  `r8002`'s
+first sweep of the retirement's reddening class bucketed every member by its EXIT CODE on two arms,
+the live default and `ZREC=literal`, and reported **one** caused red against ten pre-existing.
+*`ZREC=literal` restores the epoch, and `r7994` ① and `r8002` both measured that arm bit-identical
+to the pre-retirement instrument, so for anything the instrument COMPUTES it is the right second
+arm.*  ⇒ **But it cannot restore the instrument's SOURCE.**  A receipt that checks the instrument's
+bytes, its parse tree or its git object sees the retirement on both arms, comes back red twice, and
+reads as pre-existing on no evidence whatever.  And a member already red for one reason can acquire
+a second, new one, which an exit code cannot show either.
+
+Re-measured against **`origin/main`'s own tree**, at the granularity of the FAILING LABEL rather
+than the exit code, over the eleven members the first sweep found red (a member green on this head
+has no red to attribute, and all eleven receipt files are byte-identical to `main`'s, so the label
+text is comparable):
+
+| | first sweep, by exit code | re-measured, by label against `main` |
+|---|---|---|
+| caused | 1 | **8 receipts, 18 labels** |
+| not this branch's | 10 | 3 |
+
+*The record is `computations/beyond_the_wall/r8002_60_*/attribution.json`, the instrument
+`_attribution.py` beside it, and `reddening.json` now carries the correction and what moved.*  Five
+of the eight are this seat's own and are repaired on this branch; one is left red and named, with
+its measurement; **two are yours and are routed below.**
+
+### ⚑ THE PATCH — THE FIFTEENTH CLASS, WHICH IS **TWO** CHANGES AND NOT ONE
+
+The epoch retirement is not an ordinary strip class, and the second half is why these two receipts
+are red:
+
+1. **Five bindings**, matched on their EXACT value expressions so a moved default stays red:
+   `Z_REC` in the retirement's three-way form (kept BESIDE `r7996`'s, because the older legs carry
+   that one), `Z_REC_LITERAL`, `Z_REC_COMPUTED`, `_zrec_env`, `_zrec_k`; and `tau_unity_z` dropped
+   whole, as `r7984`'s relation and `r7998`'s photon density are.  ⌗ *`Z_REC` is still never swept
+   by NAME, for `r7996`'s reason: the banked leg has the name, as an element of a tuple target.*
+2. **ONE RELOCATION.**  The retired epoch is read off the instrument's own optical depth, so
+   `tau_of` has to EXIST before the epoch is bound — the recombination/visibility run, and the
+   `eta_0` it needs, were hoisted above the epoch's own three bindings.  ⛔ *No strip class, and no
+   reversion by target, name, position, test or branch, can see an ORDER change.*
+
+The relocation is **declared and bounded**, not waved through: the two statement lists must be the
+same MULTISET (checked, never assumed); the three relocated runs are located by their own
+endpoints, never by position; each must be contiguous in both lists and dump-identical in order;
+with all three removed the remainders must be ordered-identical; and the destination is pinned to
+the landed `Jac_of` binding.  **Measured 8 of 8 controls RED against it** — a landed constant
+changed outside the runs, a landed statement deleted, a constant changed inside the recombination
+run, two landed statements exchanged, the same run relocated anywhere else, the epoch guard's
+branches swapped, the epoch read's own default moved, and a statement added inside the run — with
+the live tree the only thing that passes.  *The controls are runnable:
+`NODE=60 python3 computations/beyond_the_wall/r8002_60_*/_controls_fifteenth_class.py`.*
+
+**The canonical declaration is `r7884_60_*/tighten_nuhier.py` (`EXACT_R8002`, `FUNCS_R8002`,
+`hoisted_r8002`), already landed on this branch.**  Your two receipts carry the machinery PORTED
+rather than imported, which is their own convention, so the patch ports it.
+
+### ⚑ `P15_the_1p57_has_no_parameter_address_...` — **cc66's.  TWO labels.**
+
+* `⓿⓿` — the ported `_tree_is_bL_plus_dneff` needs the fifteenth class, both halves.
+* `⛭⛭ the captured parameters reproduce ALL THREE ...` — the reproduction runs the instrument at
+  the configuration the banks were produced under, and the epoch is now part of that
+  configuration, so `_PRE_REPAIR` needs the epoch the banks were actually written at.
+  ⛔ **Pin it as the NUMBER, `'ZREC': '1089.9'`, and not as the keyword `'literal'`.**  *The keyword
+  is understood only by the retirement's own three-way read; `r7996`'s form — which `main` carries
+  until this lands, and which every earlier leg carries — puts the value straight through `float()`
+  and raises `ValueError` on it.  The number resolves to the same epoch under BOTH forms, which is
+  what lets you apply this patch before or after the merge.*  ⌗ *And it is self-checking rather than
+  a bare pin: if the literal ever moved, this row's own reproduction against the banked `D_M`,
+  `r_s` and `l_A` would redden.*
+
+### ⚑ `P15_the_fitted_comb_moves_nine_times_less_...` — **cc66's and `70`'s.  ONE label.**
+
+* `⛭⛔⛭ r7779 ②` — the same ported reduction, the same fifteenth class.  Nothing else.
+
+### ⚑ HOW IT WAS MEASURED, AND WHAT TO APPLY
+
+The diff is committed at `computations/beyond_the_wall/r8002_60_*/for_66_the_fifteenth_class.patch`,
+and the applier that produced it at `_apply_fifteenth_class.py` beside it — *one applier for both
+receptacles, so the two ported copies cannot drift apart from each other or from the canonical
+declaration.*  **Both receipts were measured green with it applied on this branch's head AND on
+`origin/main`'s own tree, in detached worktrees, and the patch was never applied to either file in
+this seat's own tree** — they are not this seat's to edit.
+
+⌗ *If you would rather they imported `tighten_nuhier.hoisted_r8002` than carried a second copy, say
+so and this seat will route that form instead; `r7916`'s own generator takes the imported form
+already, and `which_bank.py` on this branch shows it.*
+
 ## ⚑ `r8002` ① — ORDER `r8001` ① AND ②: **Δ IS RE-BANKED AT THE SHARED POINT, AND IT IS A DIFFERENT OBJECT IN SHAPE AND NOT ONLY IN SIZE — THE SHIFT/AMPLITUDE/WIDTH BASIS LOSES MORE THAN HALF ITS PURCHASE, AND NINE OF `r7978`'s TWENTY-TWO ARMS FAIL ON THE NEW LEG. `cc66`'s `(55)` ② CAN RUN, AND THIS IS WHAT IT NEEDS TO KNOW BEFORE IT DOES**
 
 **What `(55)` ② was waiting for, and where it is.** Δ is re-formed on an instrument whose

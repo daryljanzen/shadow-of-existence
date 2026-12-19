@@ -1,7 +1,14 @@
 {
  "buckets": {
   "caused": [
-   "receipts/P15_CR_cosmology/P15_the_background_returns_the_larger_stretch_so_2774_is_the_constructions_and_the_stale_trio_is_a_configuration_not_a_slip_but_the_figures_name_two_of_them.py"
+   "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py",
+   "receipts/P15_CR_cosmology/P15_the_background_returns_the_larger_stretch_so_2774_is_the_constructions_and_the_stale_trio_is_a_configuration_not_a_slip_but_the_figures_name_two_of_them.py",
+   "receipts/P15_CR_cosmology/P15_the_background_separates_flat_in_the_sum_and_the_dust_approximation_is_not_in_force_on_the_bank_the_limit_reads.py",
+   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py",
+   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py",
+   "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py",
+   "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py",
+   "receipts/P15_CR_cosmology/P15_the_recombination_change_lands_as_one_with_every_off_end_exact_and_the_damping_scales_agreement_was_an_accident_of_the_old_epoch.py"
   ],
   "green": [
    "receipts/L147_two_arm/B1_the_control_separates_prediction_from_shared_constant.py",
@@ -200,14 +207,7 @@
   "pre_existing": [
    "receipts/L_probability/S40_twenty_seven_of_forty_early_rows_withdraw_against_the_second_redraft_and_what_takes_them_is_where_the_check_was_cut.py",
    "receipts/P15_CR_cosmology/C60_the_hier_composition_defect_names_two_flags_its_own_tree_never_had.py",
-   "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py",
-   "receipts/P15_CR_cosmology/P15_the_background_separates_flat_in_the_sum_and_the_dust_approximation_is_not_in_force_on_the_bank_the_limit_reads.py",
-   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py",
-   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py",
-   "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py",
-   "receipts/P15_CR_cosmology/P15_the_fitted_onset_is_the_wrong_clocks_artefact_because_the_stacking_ruler_keeps_a_square_root_memory_of_the_start_and_the_leaf_ruler_keeps_none.py",
-   "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py",
-   "receipts/P15_CR_cosmology/P15_the_recombination_change_lands_as_one_with_every_off_end_exact_and_the_damping_scales_agreement_was_an_accident_of_the_old_epoch.py"
+   "receipts/P15_CR_cosmology/P15_the_fitted_onset_is_the_wrong_clocks_artefact_because_the_stacking_ruler_keeps_a_square_root_memory_of_the_start_and_the_leaf_ruler_keeps_none.py"
   ],
   "timed_out": [
    "receipts/P15_CR_cosmology/P15_the_one_fitted_number_moves_the_scale_and_not_the_peak.py",
@@ -3298,5 +3298,25 @@
    "why": "names the instrument (path, blob or string)"
   }
  ],
- "timeout_s": 150
+ "timeout_s": 150,
+ "corrected_by": {
+  "record": "attribution.json",
+  "why": "this file's own second arm is `ZREC=literal`, which restores the epoch but not the instrument's SOURCE, so a receipt that checks bytes, a parse tree or a git object is red on BOTH arms and was bucketed `pre_existing` on no evidence; and a member already red for one reason can acquire a second, which an exit code cannot show.  The buckets below are corrected from the LABEL-level read against `origin/main`'s own tree",
+  "moved_from_pre_existing_to_caused": [
+   "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py",
+   "receipts/P15_CR_cosmology/P15_the_background_separates_flat_in_the_sum_and_the_dust_approximation_is_not_in_force_on_the_bank_the_limit_reads.py",
+   "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py",
+   "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py",
+   "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py",
+   "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py",
+   "receipts/P15_CR_cosmology/P15_the_recombination_change_lands_as_one_with_every_off_end_exact_and_the_damping_scales_agreement_was_an_accident_of_the_old_epoch.py"
+  ],
+  "counts_after": {
+   "caused": 8,
+   "green": 192,
+   "pre_existing": 3,
+   "timed_out": 2,
+   "unseparated": 0
+  }
+ }
 }

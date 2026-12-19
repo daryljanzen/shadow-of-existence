@@ -414,3 +414,77 @@ each slow member was parked to its own file — skipped by later short passes, r
 `RETRY_PARKED=1` at a long cap. *A park is a fact about the machine; it is in no bucket, and the
 record reports itself INCOMPLETE while any park stands.* The deep pass is the remaining work on
 Ⓐ⑥ and the class above is the reading as it stands, with its gaps counted.
+
+---
+
+#### ⛔⛔ Ⓐ⑥ **THE READING ABOVE IS WRONG, AND THE DEFECT IS IN THE DISCRIMINATOR AND NOT IN THE SWEEP: `ZREC=literal` CANNOT RESTORE THE INSTRUMENT'S SOURCE, SO A RECEIPT THAT CHECKS ITS BYTES IS RED ON BOTH ARMS. RE-MEASURED AGAINST `main`'s OWN TREE AT LABEL GRANULARITY, THE CLASS IS EIGHT RECEIPTS AND EIGHTEEN LABELS, NOT ONE**
+
+**This is this seat's own mistake, and it was reported before it was caught.**  The table above is
+left standing rather than edited, because what it says about the sweep is true: 192 members are
+green on both arms and 2 timed out, and the `unseparated` bucket is empty.  ⛔ *What is false is the
+line it draws between `caused` and `pre_existing`, and the reason is worth stating exactly.*
+
+`ZREC=literal` restores the **epoch**.  `r7994` ① and this revision both measured that arm
+bit-identical to the pre-retirement instrument, so for everything the instrument COMPUTES it is the
+right second arm — and the whole `⛭⛭`/figure-pin half of this reading rests on it soundly.  ⇒ **But
+the retirement also changed the instrument's SOURCE**, and no runtime knob restores that.  A receipt
+that checks the instrument's bytes, its parse tree or its git object name sees the retirement on
+BOTH arms, comes back red twice, and lands in `pre_existing` **on no evidence whatever**.  And a
+member already red for one reason can acquire a SECOND, new one — which an exit code cannot show
+either, however many arms it is read on.
+
+⇒ The arm that answers the question actually being asked — *is this red this branch's?* — is
+**`origin/main`'s own tree**, and the comparison is between the two runs' FAILING LABEL SETS:
+
+| | by exit code, on two knob arms | by label, against `main`'s tree |
+|---|---|---|
+| caused | 1 | **8 receipts, 18 labels** |
+| not this branch's | 10 | 3 |
+| green / timed out | 182 + 16 parked | *(unchanged: the deep pass closed 12 parks, 192 green, 2 timed out)* |
+
+*Scope: the eleven members the first sweep found red.  A member green on this head carries no red to
+attribute, and all eleven receipt files are byte-identical to `main`'s, so the label text compares.
+The record is `attribution.json`, the instrument `_attribution.py`, and `reddening.json` now carries
+the correction and names what moved.*
+
+**THE EIGHT, AND WHAT EACH ONE'S RED ACTUALLY IS.**  They fall into three families, and only the
+first was visible to the reading above:
+
+| family | receipts | what the retirement did to them |
+|---|---|---|
+| ⒜ the figure pins | 1 | `D_M` and the stretch move — the member already named, **left red** |
+| ⒝ the epoch-is-a-literal CLAIMS | 3 | each asserts, off the parse tree, that nothing about the epoch can respond to a background. **True of every state before this revision and FALSE of its live default** |
+| ⒞ the blob and parse-tree IDENTITIES | 4 | the reduction to the banked leg, the reversion that certifies the tree, and the blob-keyed tables — all of which the retirement's own bytes redden |
+
+⛭ **⒝ is the one that matters, because it is not a re-baseline.**  Three receipts carried a
+registered FINDING about the instrument that this revision makes false.  A pin re-pointed would have
+hidden that; dropping the arms would have left the claims they support with nothing under them.
+⇒ *So each arm now ENUMERATES the states the instrument may be in — the form `r7996` landed, whose
+default is the name already holding the literal, and the form `r8002` landed, whose unset branch is
+the crossing and whose `literal` branch carries the literal — says which consequence each carries,
+and states the claim over the state the banked quantities beside it were MEASURED at.  Where the
+carrying name is an alias, the alias's own binding to the literal is checked here rather than taken
+on its spelling.*
+
+⛭⛭ **AND ⒞ IS TWO CHANGES, NOT ONE.**  The retired epoch is read off the instrument's own optical
+depth, so `tau_of` has to EXIST before the epoch is bound: the recombination/visibility run, and the
+`eta_0` it needs, were **hoisted** above the epoch's own three bindings.  ⛔ *No strip class, and no
+reversion by target, name, position, test or branch, can see an ORDER change.*  ⇒ So the fifteenth
+part is five bindings on their exact value expressions, one function dropped whole, **and one named
+relocation** — bounded by requiring the two statement lists to be the same multiset (checked, not
+assumed), each of the three relocated runs contiguous and dump-identical in both, the remainders
+ordered-identical with the runs removed, and the destination pinned to the landed `Jac_of` binding.
+**Measured 8 of 8 controls RED, with the live tree the only thing that passes**
+(`_controls_fifteenth_class.py`).
+
+**WHERE THE EIGHT STAND NOW.**  Five are this seat's own and are repaired on this branch, green here
+and on `main`'s tree; one is left red and named, with its measurement; two are in receipts this seat
+does not own and are routed in `FOR_66_FROM_60.md` with the diff, the applier and the controls, each
+measured green with the patch applied on both trees in detached worktrees and **never applied to
+either file in this seat's own tree**.
+
+⌗ **The lesson is the guard's, read from the wrong side.**  *A defence against a paper state changing
+must enumerate the states it may produce* — and this reading obeyed that for the epoch while
+forgetting that the OBJECT whose states were being enumerated is not only what the instrument
+computes but the instrument itself.  A knob can hold one and not the other, and before the knob was
+treated as the discriminator it should have been asked what it ranges over.
