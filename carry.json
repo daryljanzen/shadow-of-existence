@@ -844,6 +844,11 @@
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50413195028",
+    "since": "0ee721db6ce7f63a435ebf8fe8adaaf58cc8deff",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_limit_is_joint_on_two_readers_to_one_grid_step_and_the_whole_remaining_gap_is_a_baseline_convention_worth_three_times_the_hierarchy_move.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
@@ -997,6 +1002,11 @@
    "receipts/P15_CR_cosmology/P15_the_second_read_confirms_the_anchored_self_ruler_and_the_pure_offset_but_the_rounding_changes_which_parameter_the_two_agree_least_about.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_sections_opening_figures_on_the_one_rate_and_the_published_comb_is_298_5_not_298_94.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50413195028",
+    "since": "0ee721db6ce7f63a435ebf8fe8adaaf58cc8deff",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_selection_does_not_truncate_so_the_thirteen_sigma_stands_at_twelve_point_nine_and_the_peak_that_goes_missing_is_the_third_not_the_fourth.py": {
