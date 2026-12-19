@@ -1044,6 +1044,11 @@
     "since": "3f641905b5fa6e8ebe144266a3e35a7f9a31ecc1",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_sum_information_is_in_the_unlensed_response_and_the_operator_carries_almost_none_of_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50421799465",
+    "since": "8d01de05b044e61fc8acddb7be73d92b9e442e4c",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_term_mix_has_the_shape_the_offset_needs_and_over_delivers_its_size.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50390615083",
     "since": "949c3efd865b494879998e79c787b3b412cf26f7",
