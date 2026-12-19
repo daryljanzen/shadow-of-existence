@@ -93,9 +93,11 @@
    "receipts/P15_CR_cosmology/P15_the_crossing_spectrum_reproduces_on_a_second_instrument_and_the_172_is_the_radiation_free_ruler.py",
    "receipts/P15_CR_cosmology/P15_the_damping_remainder_is_heliums_two_missing_states_above_the_epoch_and_the_pinned_onset_has_no_root_at_the_rulers_own_h0.py",
    "receipts/P15_CR_cosmology/P15_the_damping_scales_omega_m_response_is_a_reading_and_not_the_redshift_and_no_term_makes_the_expansion_rate_the_expensive_compensator.py",
+   "receipts/P15_CR_cosmology/P15_the_damping_signature_error_budget_and_the_convention_dominates_it.py",
    "receipts/P15_CR_cosmology/P15_the_damping_to_comb_ratio_picks_the_crossing_and_the_leaf_clock_out_of_four.py",
    "receipts/P15_CR_cosmology/P15_the_derived_diffusion_damping.py",
    "receipts/P15_CR_cosmology/P15_the_desi_dissolution_survives_the_leaf_ruler_but_only_by_moving_the_onset.py",
+   "receipts/P15_CR_cosmology/P15_the_driving_is_bought_by_decay_during_oscillation.py",
    "receipts/P15_CR_cosmology/P15_the_driving_shift_by_subtraction.py",
    "receipts/P15_CR_cosmology/P15_the_envelope_turnover_is_stated_on_a_third_equality_and_the_leaf_background_moves_it.py",
    "receipts/P15_CR_cosmology/P15_the_epoch_lands_on_the_reference_read_gaussian_widths_and_the_matter_temperature_equation_differs_from_recfasts_in_no_term_at_all.py",
@@ -120,6 +122,7 @@
    "receipts/P15_CR_cosmology/P15_the_ladders_discreteness_does_not_set_the_spectrum_and_the_check_was_run_in_pieces.py",
    "receipts/P15_CR_cosmology/P15_the_lensing_amplitude_is_affordable_and_still_leaves_the_displacement_standing_and_the_optical_depth_is_the_free_amplitude_exactly.py",
    "receipts/P15_CR_cosmology/P15_the_lensing_potential_re_derives_bit_identically_and_the_three_keys_that_do_not_are_a_cross_check_the_producer_never_computed.py",
+   "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py",
    "receipts/P15_CR_cosmology/P15_the_likelihood_pair_is_another_instruments_and_the_crossing_run_needed_a_missing_knob.py",
    "receipts/P15_CR_cosmology/P15_the_likelihood_sees_the_step_and_separates_the_two_channels_so_the_demonstration_does_not_cover_it.py",
    "receipts/P15_CR_cosmology/P15_the_line_of_sight_transfer.py",
@@ -141,6 +144,7 @@
    "receipts/P15_CR_cosmology/P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_rate_and_the_visibility_ruling_is_withdrawn.py",
    "receipts/P15_CR_cosmology/P15_the_papers_1_06_and_the_joint_fits_1_4967_are_one_curve_in_l_D_and_the_one_rate_sizes_are_1_0815_and_1_5238.py",
    "receipts/P15_CR_cosmology/P15_the_peak_statistic_cannot_be_pointed_at_the_observed_spectrum_because_a_local_maximum_finder_reads_twenty_one_maxima_where_the_model_has_five.py",
+   "receipts/P15_CR_cosmology/P15_the_period_difference_null_is_not_significant_because_the_control_has_no_measurable_period_and_the_offset_is_exactly_a_phase_drift_at_fixed_ell_A.py",
    "receipts/P15_CR_cosmology/P15_the_phase_is_already_carried_into_the_projections_variable_and_the_two_statements_of_the_sound_horizon_agree_identically.py",
    "receipts/P15_CR_cosmology/P15_the_photon_hierarchy_in_the_transfer.py",
    "receipts/P15_CR_cosmology/P15_the_po87_list_is_14_repoints_and_9_departures_and_the_control_at_plancks_own_point_turns_the_0_918_into_0_964.py",
@@ -158,6 +162,7 @@
    "receipts/P15_CR_cosmology/P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total_matter_density.py",
    "receipts/P15_CR_cosmology/P15_the_refit_harness_cannot_bound_the_neutrino_mass_because_its_lensing_operator_is_held_fixed_and_the_control_misses_the_published_limit_on_the_gaps_sign.py",
    "receipts/P15_CR_cosmology/P15_the_residual_does_not_sit_at_ell_A_it_sits_four_per_cent_off_and_the_visibility_width_candidate_predicts_an_ell_dependence_the_ratio_does_not_have.py",
+   "receipts/P15_CR_cosmology/P15_the_second_arm_actually_run.py",
    "receipts/P15_CR_cosmology/P15_the_self_computed_rulers_responses_agree_with_the_references_to_two_per_cent_and_the_borrowed_drag_epoch_carries_the_whole_level_error.py",
    "receipts/P15_CR_cosmology/P15_the_signature_collapses_at_the_adjudicated_ratio_and_the_endpoint_sets_its_sign.py",
    "receipts/P15_CR_cosmology/P15_the_sky_phase_fit_and_its_uncertainty.py",
@@ -166,11 +171,13 @@
    "receipts/P15_CR_cosmology/P15_the_spacing_drift_is_made_in_the_projection_so_the_construction_determines_it_and_the_handover_contributes_nothing.py",
    "receipts/P15_CR_cosmology/P15_the_species_own_boltzmann_hierarchy_validates_jointly_in_both_blocks_at_both_sums_and_it_is_jointness_not_size_because_the_weight_change_alone_was_closer_in_tt_and_out_of_band_in_ee.py",
    "receipts/P15_CR_cosmology/P15_the_spread_was_not_like_for_like_and_fourpi_moves_none_of_the_six_but_it_breaks_a_closure_the_sweep_did_not_look_for.py",
+   "receipts/P15_CR_cosmology/P15_the_step_is_the_excesss_own_and_it_sits_at_the_second_acoustic_peak_and_none_of_the_four_produces_it.py",
    "receipts/P15_CR_cosmology/P15_the_step_survives_a_differential_estimator_and_no_single_bilinear_term_carries_the_shared_step_though_the_doppler_leads_it.py",
    "receipts/P15_CR_cosmology/P15_the_surviving_step_is_amplitude_and_not_phase_and_the_candidate_shares_do_not_survive_the_change_of_denominator.py",
    "receipts/P15_CR_cosmology/P15_the_term_mix_does_not_carry_the_modulation_and_it_survives_in_the_part_no_channel_explains.py",
    "receipts/P15_CR_cosmology/P15_the_term_mix_is_the_first_channel_to_produce_cost_where_the_arm_is_rejected_and_the_excess_there_is_combed_at_the_acoustic_period.py",
    "receipts/P15_CR_cosmology/P15_the_third_peak_deficit_is_radiation_driving_and_both_routes_to_the_equality_agree.py",
+   "receipts/P15_CR_cosmology/P15_the_three_grid_comparison_is_like_for_like_and_not_a_ceiling_artefact_because_the_projection_reach_is_fixed_on_every_arm.py",
    "receipts/P15_CR_cosmology/P15_the_tilts_anti_correlation_is_the_pivot_and_the_limits_model_reads_its_parameter_vector_in_two_units.py",
    "receipts/P15_CR_cosmology/P15_the_two_instruments_hold_the_same_basis_the_step_settles_and_the_h0_sign_difference_was_the_function_and_the_locus_while_the_matter_densitys_is_not_the_geometry.py",
    "receipts/P15_CR_cosmology/P15_the_two_measures_of_the_separation_are_pinned_on_the_arm_of_record_and_the_identity_and_its_bound_hold_on_every_row.py",
@@ -180,8 +187,11 @@
    "receipts/P15_CR_cosmology/P15_the_visibilitys_clock_is_the_one_the_kernel_reads_and_the_comb_votes_against_the_alternative.py",
    "receipts/P15_CR_cosmology/P15_the_weight_change_alone_already_crosses_one_and_takes_EE_out_of_band_and_the_exact_sound_speed_is_only_a_better_member_of_the_family.py",
    "receipts/P15_CR_cosmology/P15_the_window_free_reading_cannot_resolve_the_first_cycle_the_flatness_was_a_trend_and_nine_tenths_of_the_step_is_common_to_both_arms.py",
+   "receipts/P15_CR_cosmology/P15_the_wrap_fix_is_applied_and_agrees_key_for_key_and_the_exposed_convention_is_the_window_not_the_endpoint.py",
+   "receipts/P15_CR_cosmology/P15_there_is_no_phase_residual_and_the_fourth_peak_is_not_the_damping_envelope.py",
    "receipts/P15_CR_cosmology/P15_two_arm_control_and_guard.py",
    "receipts/P15_CR_cosmology/P15_verify_coherence_comb.py",
+   "receipts/P15_CR_cosmology/P15_verify_lowell_boltzmann.py",
    "receipts/P15_CR_cosmology/P15_which_coupling_carries_the_k_dependence.py",
    "receipts/P15_CR_cosmology/P15_with_the_projection_distance_on_the_leaf_rate_the_refitted_spectrum_is_level_with_the_control_and_the_bao_fit_does_not_move.py",
    "receipts/P15_CR_cosmology/ROBUST_p1p2_scan.py",
@@ -200,21 +210,16 @@
    "receipts/P15_CR_cosmology/P15_the_recombination_change_lands_as_one_with_every_off_end_exact_and_the_damping_scales_agreement_was_an_accident_of_the_old_epoch.py"
   ],
   "timed_out": [
-   "receipts/P15_CR_cosmology/P15_the_second_arm_actually_run.py",
-   "receipts/P15_CR_cosmology/P15_the_step_is_the_excesss_own_and_it_sits_at_the_second_acoustic_peak_and_none_of_the_four_produces_it.py",
-   "receipts/P15_CR_cosmology/P15_the_symmetric_comparison_was_never_runnable_and_the_quarter_was_two_fifths.py",
-   "receipts/P15_CR_cosmology/P15_the_three_grid_comparison_is_like_for_like_and_not_a_ceiling_artefact_because_the_projection_reach_is_fixed_on_every_arm.py",
-   "receipts/P15_CR_cosmology/P15_the_wrap_fix_is_applied_and_agrees_key_for_key_and_the_exposed_convention_is_the_window_not_the_endpoint.py",
-   "receipts/P15_CR_cosmology/P15_there_is_no_phase_residual_and_the_fourth_peak_is_not_the_damping_envelope.py",
-   "receipts/P15_CR_cosmology/P15_verify_lowell_boltzmann.py"
+   "receipts/P15_CR_cosmology/P15_the_one_fitted_number_moves_the_scale_and_not_the_peak.py",
+   "receipts/P15_CR_cosmology/P15_the_symmetric_comparison_was_never_runnable_and_the_quarter_was_two_fifths.py"
   ],
   "unseparated": []
  },
  "complete": false,
  "item": "Ⓐ⑥ the reddening class",
  "members": 209,
- "parked": 9,
- "resumed": 149,
+ "parked": 4,
+ "resumed": 196,
  "revision": "r8002",
  "rows": [
   {
@@ -1660,6 +1665,21 @@
   {
    "default": {
     "rc": 0,
+    "secs": 82.3,
+    "tail": "to the control on BOTH endpoints; the other three are tens of points away on both, so a 3-point\n  endpoint sensitivity cannot reorder them.  *So r6760+cc66.2's selection of the configuration\n  stands, and its quoted 1.022 must be read as the recombination-endpoint value of a quantity whose\n  endpoint spread is 3.1 points -- which is the correction this receipt makes to it.*\n\n===================================================================================================\n  ✓ ALL CHECKS PASSED\n===================================================================================================\n"
+   },
+   "literal": {
+    "rc": 0,
+    "secs": 86.9,
+    "tail": "to the control on BOTH endpoints; the other three are tens of points away on both, so a 3-point\n  endpoint sensitivity cannot reorder them.  *So r6760+cc66.2's selection of the configuration\n  stands, and its quoted 1.022 must be read as the recombination-endpoint value of a quantity whose\n  endpoint spread is 3.1 points -- which is the correction this receipt makes to it.*\n\n===================================================================================================\n  ✓ ALL CHECKS PASSED\n===================================================================================================\n"
+   },
+   "path": "receipts/P15_CR_cosmology/P15_the_damping_signature_error_budget_and_the_convention_dominates_it.py",
+   "verdict": "green",
+   "why": "names the instrument (path, blob or string) / reads xe_history, RD_diffusion_direct"
+  },
+  {
+   "default": {
+    "rc": 0,
     "secs": 18.1,
     "tail": "ke the\n  spectrum agree with the sky -- the crossing arm is still rejected at 35.5 per bin against the\n  control's 2.10 (r6760+cc66.1), and the 700-1000 band is where that lives.  This measures ONE\n  ratio and it is the ratio the damping tail's position is set by.  A configuration that got this\n  wrong could not be right; getting it right is necessary and is not sufficient.\n\n===================================================================================================\n  ✓ ALL CHECKS PASSED\n===================================================================================================\n"
    },
@@ -1701,6 +1721,21 @@
    "path": "receipts/P15_CR_cosmology/P15_the_desi_dissolution_survives_the_leaf_ruler_but_only_by_moving_the_onset.py",
    "verdict": "green",
    "why": "names the instrument (path, blob or string) / reads D_M"
+  },
+  {
+   "default": {
+    "rc": 0,
+    "secs": 132.6,
+    "tail": "e gap (no neutrinos here) does not touch the prediction\n\n  [robustness] the onset position is the ONLY channel a radiation-budget change acts through\n        y_on  rho_r/rho_m    Q(k=40)   Q(k=160)\n        0.35         2.86     1.0552     1.0108\n        0.50         2.00     1.0374     1.0076\n        0.75         1.33     1.0247     1.0053\n      ** a factor of two in the radiation budget barely moves it: the shape survives **\n\n==============================================================================\n  ALL PASS\n==============================================================================\n"
+   },
+   "literal": {
+    "rc": 0,
+    "secs": 134.8,
+    "tail": "e gap (no neutrinos here) does not touch the prediction\n\n  [robustness] the onset position is the ONLY channel a radiation-budget change acts through\n        y_on  rho_r/rho_m    Q(k=40)   Q(k=160)\n        0.35         2.86     1.0552     1.0108\n        0.50         2.00     1.0374     1.0076\n        0.75         1.33     1.0247     1.0053\n      ** a factor of two in the radiation budget barely moves it: the shape survives **\n\n==============================================================================\n  ALL PASS\n==============================================================================\n"
+   },
+   "path": "receipts/P15_CR_cosmology/P15_the_driving_is_bought_by_decay_during_oscillation.py",
+   "verdict": "green",
+   "why": "names the instrument (path, blob or string) / reads eta_rec"
   },
   {
    "default": {
@@ -2110,6 +2145,21 @@
   {
    "default": {
     "rc": 0,
+    "secs": 44.4,
+    "tail": "the earlier null was read at\n                                    80 per cent of its own run's ceiling and reverses above it.\n    ⇒ the fork resolves the SECOND way: the data are asking for the one object the rule pins.\n      That is a conflict to adjudicate, not an implementation defect to repair.\n\n z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n"
+   },
+   "literal": {
+    "rc": 0,
+    "secs": 42.9,
+    "tail": "the earlier null was read at\n                                    80 per cent of its own run's ceiling and reverses above it.\n    ⇒ the fork resolves the SECOND way: the data are asking for the one object the rule pins.\n      That is a conflict to adjudicate, not an implementation defect to repair.\n\n z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n/home/user/shadow-of-existence/computations/beyond_the_wall/r7091_70_fit_rigidity/rigidity.py:227: RuntimeWarning: divide by zero encountered in scalar divide\n  z = (v - a.mean()) / a.std()\n"
+   },
+   "path": "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py",
+   "verdict": "green",
+   "why": "reads D_M"
+  },
+  {
+   "default": {
+    "rc": 0,
     "secs": 0.3,
     "tail": "rreach the number's description — it reported that\n      description accurately and the number was of a different object.\n\n  ⚠ NOT CLAIMED: that the body's 298.0 is wrong, or that the instrument's convention is the right\n  one — only that they differ and which is intended is the paper's question.  Nothing reopens the\n  handover resolution, which stands.  ** No verdict on the construction is drawn from any chi^2 here:\n  `PO-7` is protected exactly at this point, a negative is a measurement discrepancy, and this file\n  reports numbers without converting them into one. **\n\n  22 checks, all pass.\n"
    },
@@ -2349,6 +2399,21 @@
   },
   {
    "default": {
+    "rc": null,
+    "secs": 150.0,
+    "tail": "TIMEOUT"
+   },
+   "literal": {
+    "rc": null,
+    "secs": 150.1,
+    "tail": "TIMEOUT"
+   },
+   "path": "receipts/P15_CR_cosmology/P15_the_one_fitted_number_moves_the_scale_and_not_the_peak.py",
+   "verdict": "timed_out",
+   "why": "names the instrument (path, blob or string) / reads R_S, D_M"
+  },
+  {
+   "default": {
     "rc": 0,
     "secs": 9.0,
     "tail": "e\n  slice's induced metric among its inputs.  And then the same rays carry a BLUESHIFT where the\n  construction has 1090.9, so they are not the construction's photons: independent, and not a\n  support.  The reason is structural -- D_M's two factors are read on two different objects, the\n  length on the flat slice and the redshift on the layer, and the reassignment that joins them is\n  not a diffeomorphism -- so a second support would have to be a statement about the reassignment\n  itself.  One fork goes to the channel undecided: which metric of the layering the photon\n  congruence is null in.\n"
@@ -2421,6 +2486,21 @@
    "path": "receipts/P15_CR_cosmology/P15_the_peak_statistic_cannot_be_pointed_at_the_observed_spectrum_because_a_local_maximum_finder_reads_twenty_one_maxima_where_the_model_has_five.py",
    "verdict": "green",
    "why": "reads L_A"
+  },
+  {
+   "default": {
+    "rc": 0,
+    "secs": 50.5,
+    "tail": "d carry a running phase at correct spacing is the peak\n    phase itself -- the loading and the driving.  Named, not measured.\n  ⚠ The assumption the banked data cannot carry, named rather than supplied: the models have\n    no parameter covariance banked beside them, so this null propagates Planck's noise and\n    nothing else.  That is the right error for what was ordered and is not an error bar on\n    refitting; the refitted row is the measured stand-in, not a substitute.\n========================================================================================================\n  ALL CHECKS PASS\n"
+   },
+   "literal": {
+    "rc": 0,
+    "secs": 49.0,
+    "tail": "d carry a running phase at correct spacing is the peak\n    phase itself -- the loading and the driving.  Named, not measured.\n  ⚠ The assumption the banked data cannot carry, named rather than supplied: the models have\n    no parameter covariance banked beside them, so this null propagates Planck's noise and\n    nothing else.  That is the right error for what was ordered and is not an error bar on\n    refitting; the refitted row is the measured stand-in, not a substitute.\n========================================================================================================\n  ALL CHECKS PASS\n"
+   },
+   "path": "receipts/P15_CR_cosmology/P15_the_period_difference_null_is_not_significant_because_the_control_has_no_measurable_period_and_the_offset_is_exactly_a_phase_drift_at_fixed_ell_A.py",
+   "verdict": "green",
+   "why": "reads L_A, D_M"
   },
   {
    "default": {
@@ -2694,17 +2774,17 @@
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 81.0,
+    "tail": "= 2 and nearly a factor 2 at l = 3-4)\n     and the quartet 0.42/0.35/0.29/0.52 is returned by neither arm. **\n  *The two arms differ in their late-time ISW handling and in D_M (13864 here against the\n  projection's 13927); this receipt does not reconcile them, and says so rather than\n  quoting a spread it has not established.*\n\n==============================================================================\nALL CHECKS PASS — the shape cross-validates on a real second run; the depth quartet does\nnot, and is withdrawn.\n==============================================================================\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 49.1,
+    "tail": "= 2 and nearly a factor 2 at l = 3-4)\n     and the quartet 0.42/0.35/0.29/0.52 is returned by neither arm. **\n  *The two arms differ in their late-time ISW handling and in D_M (13864 here against the\n  projection's 13927); this receipt does not reconcile them, and says so rather than\n  quoting a spread it has not established.*\n\n==============================================================================\nALL CHECKS PASS — the shape cross-validates on a real second run; the depth quartet does\nnot, and is withdrawn.\n==============================================================================\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_the_second_arm_actually_run.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "reads eta_rec, D_M, tau_of"
   },
   {
@@ -2829,17 +2909,17 @@
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 37.4,
+    "tail": "nstant's step ratio is exactly one, and the excess's is under two thirds on every reading   (a constant scores 1.000 where the excess scores at most 0.654)\n  [PASS] ⇒ AND THIS IS NOT THE IDENTIFIABILITY FLOOR CLOSING OVER THE LIST: every one of the four was evaluable on the step by at least one route.  ** IT IS THE LIST EXHAUSTED AGAINST THE RIGHT FEATURE, FOR THE FIRST TIME **   (projection width and Doppler evaluated at band 1; the two flat candidates scored by construction)\n\n====================================================================================================\nGATES: ALL PASS\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 33.5,
+    "tail": "nstant's step ratio is exactly one, and the excess's is under two thirds on every reading   (a constant scores 1.000 where the excess scores at most 0.654)\n  [PASS] ⇒ AND THIS IS NOT THE IDENTIFIABILITY FLOOR CLOSING OVER THE LIST: every one of the four was evaluable on the step by at least one route.  ** IT IS THE LIST EXHAUSTED AGAINST THE RIGHT FEATURE, FOR THE FIRST TIME **   (projection width and Doppler evaluated at band 1; the two flat candidates scored by construction)\n\n====================================================================================================\nGATES: ALL PASS\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_the_step_is_the_excesss_own_and_it_sits_at_the_second_acoustic_peak_and_none_of_the_four_produces_it.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "names the instrument (path, blob or string)"
   },
   {
@@ -2875,12 +2955,12 @@
   {
    "default": {
     "rc": null,
-    "secs": 25.0,
+    "secs": 150.1,
     "tail": "TIMEOUT"
    },
    "literal": {
     "rc": null,
-    "secs": 25.0,
+    "secs": 150.1,
     "tail": "TIMEOUT"
    },
    "path": "receipts/P15_CR_cosmology/P15_the_symmetric_comparison_was_never_runnable_and_the_quarter_was_two_fifths.py",
@@ -2934,17 +3014,17 @@
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 107.4,
+    "tail": "e it lives      ->  54.9 per cent of the gap at ell <= 1200; onset between 850 and 1000; 32.1\n                            per cent below 850, absorbed there by the parameters.\n    convergence         ->  NOT converged; +5.0 in the last 96 multipoles.\n    the forbidden arm   ->  within 0.3 of the control at every truncation, which is fourfold tighter\n                            than the \"about one unit\" the paper claims.\n  => the paper's word is localised IN ONSET.  'Confined to high multipole' would be wrong, and the\n     comparison survives the one mechanism that could have manufactured it.\n\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 71.7,
+    "tail": "e it lives      ->  54.9 per cent of the gap at ell <= 1200; onset between 850 and 1000; 32.1\n                            per cent below 850, absorbed there by the parameters.\n    convergence         ->  NOT converged; +5.0 in the last 96 multipoles.\n    the forbidden arm   ->  within 0.3 of the control at every truncation, which is fourfold tighter\n                            than the \"about one unit\" the paper claims.\n  => the paper's word is localised IN ONSET.  'Confined to high multipole' would be wrong, and the\n     comparison survives the one mechanism that could have manufactured it.\n\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_the_three_grid_comparison_is_like_for_like_and_not_a_ceiling_artefact_because_the_projection_reach_is_fixed_on_every_arm.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "reads D_M"
   },
   {
@@ -3084,32 +3164,32 @@
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 85.7,
+    "tail": "=============================================\n  SUMMARY\n========================================================================================================\n    gates run: 29    failed: 0\n\n    ⇒ ITEM ①: six rows, six exact agreements with 70, after their bank caught my prefilter's\n      length floor.  The headline strengthens to 25.7% against 18.4%.\n    ⇒ ITEM ②: the endpoint moves the floor 0.085 points, so `a sixth` is safe --\n      and the WINDOW moves it 15.0, so the window is what the sentence needs.\n    ⇒ AND the arm-control DIFFERENCE is not convention-safe: -0.0141 to +0.1448 deg.\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.0,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 39.1,
+    "tail": "=============================================\n  SUMMARY\n========================================================================================================\n    gates run: 29    failed: 0\n\n    ⇒ ITEM ①: six rows, six exact agreements with 70, after their bank caught my prefilter's\n      length floor.  The headline strengthens to 25.7% against 18.4%.\n    ⇒ ITEM ②: the endpoint moves the floor 0.085 points, so `a sixth` is safe --\n      and the WINDOW moves it 15.0, so the window is what the sentence needs.\n    ⇒ AND the arm-control DIFFERENCE is not convention-safe: -0.0141 to +0.1448 deg.\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_the_wrap_fix_is_applied_and_agrees_key_for_key_and_the_exposed_convention_is_the_window_not_the_endpoint.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "reads D_M"
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.1,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 10.9,
+    "tail": "  ⌗ ** WHAT THIS DOES NOT SAY. **  That the arm fits: the verified 185-bin refit leaves it at 1.58\n  per bin against the control's 1.01, and that is where the disagreement lives -- in the heights and\n  the damping tail, not in the peak positions.  *And it does not re-open the sky's own quartet, which\n  is `sec:intro`'s and is reproduced here rather than replaced.*\n\n========================================================================================================\n  ✓ ALL CHECKS PASSED\n========================================================================================================\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.1,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 10.9,
+    "tail": "  ⌗ ** WHAT THIS DOES NOT SAY. **  That the arm fits: the verified 185-bin refit leaves it at 1.58\n  per bin against the control's 1.01, and that is where the disagreement lives -- in the heights and\n  the damping tail, not in the peak positions.  *And it does not re-open the sky's own quartet, which\n  is `sec:intro`'s and is reproduced here rather than replaced.*\n\n========================================================================================================\n  ✓ ALL CHECKS PASSED\n========================================================================================================\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_there_is_no_phase_residual_and_the_fourth_peak_is_not_the_damping_envelope.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "reads D_M"
   },
   {
@@ -3144,17 +3224,17 @@
   },
   {
    "default": {
-    "rc": null,
-    "secs": 25.1,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 10.8,
+    "tail": "this file's depths are on the CONTROL background: H0 = 67.4, r0 = 5064.0\n  [ok]  the superseding receipt defines both backgrounds, control and adjudicated (68.60, 0.2973)\n  [ok]  ...and its arm A is this file's CAMB transfer at this file's accuracy settings\n  ** ell = 2..5 here: 0.473 / 0.410 / 0.356 / 0.676 on the control background.\n     The corpus's 0.487 / 0.435 / 0.359 / 0.666 are arm A of\n     `P15_the_low_multipole_depth_gap_closes_and_two_defects_were_cancelling`, on the adjudicated one. **\n  *What this file carries for the corpus is the four-figure gate and the r0-drift table above.*\n"
    },
    "literal": {
-    "rc": null,
-    "secs": 25.1,
-    "tail": "TIMEOUT"
+    "rc": 0,
+    "secs": 11.2,
+    "tail": "this file's depths are on the CONTROL background: H0 = 67.4, r0 = 5064.0\n  [ok]  the superseding receipt defines both backgrounds, control and adjudicated (68.60, 0.2973)\n  [ok]  ...and its arm A is this file's CAMB transfer at this file's accuracy settings\n  ** ell = 2..5 here: 0.473 / 0.410 / 0.356 / 0.676 on the control background.\n     The corpus's 0.487 / 0.435 / 0.359 / 0.666 are arm A of\n     `P15_the_low_multipole_depth_gap_closes_and_two_defects_were_cancelling`, on the adjudicated one. **\n  *What this file carries for the corpus is the four-figure gate and the r0-drift table above.*\n"
    },
    "path": "receipts/P15_CR_cosmology/P15_verify_lowell_boltzmann.py",
-   "verdict": "timed_out",
+   "verdict": "green",
    "why": "reads D_M"
   },
   {
@@ -3218,5 +3298,5 @@
    "why": "names the instrument (path, blob or string)"
   }
  ],
- "timeout_s": 25
+ "timeout_s": 150
 }

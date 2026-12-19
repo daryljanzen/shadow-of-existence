@@ -283,18 +283,31 @@ def _zrec_knob(tree):
 
 
 _bare, _tuples = _zrec_knob(TREE)
-_dflt = None
-if len(_bare) == 1 and isinstance(_bare[0], ast.Call) and len(_bare[0].args) == 1:
-    _inner = _bare[0].args[0]
-    if (isinstance(_inner, ast.Call) and isinstance(_inner.func, ast.Attribute)
-            and _inner.func.attr == 'get' and len(_inner.args) == 2):
-        _dflt = _inner.args[1]
-check('Ⓡ④ the knob is ONE bare-name binding whose DEFAULT is the name already holding the literal, '
-      'so unset it is that literal and nothing about the epoch can respond to a background; the '
-      'literal`s own two bindings are TUPLE targets and are untouched',
-      len(_bare) == 1 and _tuples == 2
-      and isinstance(_dflt, ast.Name) and _dflt.id == 'Z_REC',
-      '1 bare-name binding defaulting to `Z_REC`, beside %d tuple-target literal(s)' % _tuples)
+# ⛭⛭⛭ ** THE TWO FORMS THE KNOB HAS BEEN LANDED IN, ENUMERATED RATHER THAN PINNED -- r8002+60. **
+# *This arm used to pin the ONE form `r7996` landed, whose default is the name already holding the
+#  literal; `r8002` RETIRED that literal at 69`s order `r8001` ②, so unset the knob is now the
+#  instrument`s own `tau = 1` crossing and the literal is one keyword away.  A pin on the first form
+#  reads the second as a defect, which it is not -- so the arm names BOTH forms, each on its exact
+#  value expression (a MOVED default is still red in either), and says which consequence each one
+#  carries.  Every figure in this file is measured on the state where unset IS the literal: under
+#  `r7996`s form that is the default, and under `r8002`s it is `ZREC=literal`, which `r7994` and
+#  `r8002` both measured bit-identical to the pre-retirement instrument.*
+_ZREC_FORMS = {
+    'r7996': "float(os.environ.get('ZREC', Z_REC))",
+    'r8002': ("Z_REC_LITERAL if _zrec_k in ('literal', 'coded') "
+              "else Z_REC_COMPUTED if _zrec_k == '' else float(_zrec_env)"),
+}
+_zform = next((k for k, v in _ZREC_FORMS.items()
+               if len(_bare) == 1 and ast.unparse(_bare[0]) == v), None)
+check('Ⓡ④ the knob is ONE bare-name binding and it is one of the TWO forms this corpus has landed, '
+      'read off the parse tree on its EXACT value expression: `r7996`s, whose default is the name '
+      'already holding the literal, so unset NOTHING about the epoch can respond to a background; '
+      'or `r8002`s retirement, where unset it is the instrument`s own crossing and the literal is '
+      'reachable at `ZREC=literal` -- the state this file`s figures are read on either way; the '
+      'literal`s own two bindings are TUPLE targets and are untouched under both',
+      len(_bare) == 1 and _tuples == 2 and _zform is not None,
+      '1 bare-name binding in the `%s` form, beside %d tuple-target literal(s)'
+      % (_zform, _tuples))
 _readers = REC['z_rec_readers']
 check('Ⓡ⑤ and every reader of the epoch was ENUMERATED off the parse tree BEFORE the knob was '
       'placed, which is what makes the measurement a measurement of the whole chain rather than of '
