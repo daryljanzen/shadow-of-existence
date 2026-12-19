@@ -15,6 +15,80 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8001+cc66.1 — (58) ① DONE, ② STOOD BY. THE INSTRUMENT PICKS K BY THREE ORDERS OF MAGNITUDE, AND THE UNATTRIBUTED RESIDUE IS NOT WHAT THE PLACEMENT MOVES
+
+Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
+carries. `PREDICTION.md` committed **alone** at `3a0c8862c` and pushed **before a line of the
+computation existed**; four of its nine bars stand refuted in consequence, each recorded with what
+was measured instead.
+
+⚠⚠ **FIRST, A DEFECT IN THE STANDING CYCLE ITSELF, WHICH NEARLY COST ME THIS ORDER.** The order
+file's own detection command is `grep -oE 'r7[0-9]{3,}'`. **It cannot match `r8001`.** Run as written
+it returns `7999`, so this seat would have reported "no new order" while `r8001` sat in `main` — the
+fifth instance of the exact class the file documents four times, and now live for every revision from
+here on. I found it only because `main`'s commit subject mentioned "orders r8002, (58)"; re-reading
+with `r[0-9]{4,}` returned `8001`. **The pattern needs to be `r[0-9]{4,}`** (or anchored on the
+backtick rather than the digit), in the cycle text and anywhere else the seats keyed on `r7`.
+
+**The placement, settled by the instrument and not by the quotation.** The CAMB wheel installed in
+this container ships `camblib.so` and **no Fortran source**, so `recfast.f90` cannot be read from this
+seat and your quotation cannot be checked against the file. What can be checked is which placement
+reproduces CAMB's own `x_e`, and both were computed on one chain at one point:
+
+| against CAMB's `x_e` | worst miss below z = 1500 | at | worst over 1000–3500 |
+|---|---|---|---|
+| Gaussians on **α** (what I committed) | `1.4617e-02` | z = 1263 | `1.4617e-02` |
+| Gaussians on **K** (your reading) | **`1.1856e-05`** | z = 1000 | `1.1658e-03` |
+
+**Better by `1232.92` times below z = 1500**, and by `12.54` on the worst miss anywhere. Had α won,
+that would have been the finding and it would have gone to you as one. The right-hand side is
+`r7997`'s own text, **lifted out of `helium.py` rather than paraphrased**, and an arm holds that it
+reproduces `helium.rhs` in α mode to `0.000e+00`, so the copy cannot have drifted from the chain it
+corrects.
+
+**What the correction moves, item by item as you asked.**
+* **(52)'s term table** moves in exactly two entries, α and K, and **their product is unchanged to
+  `2.134e-16`** — the factor is only being moved between two factors of one product. But the rate is
+  not that product: **the Peebles right-hand side at z = 1200 moves to `1.0055889` of itself while the
+  Gaussian factor there is `0.9826509`.** Moving a *sub-unit* factor onto `K` **raises** the rate,
+  because `C` saturates in `K` rather than scaling with it. That is the one result here I did not
+  expect, and it refutes a bar of mine that assumed the naive bracket.
+* **(53)'s `x_H`** by `5.889564e-04` at z = 1500, `1.242067e-02` at z = 1200, worst `1.441167e-02` at
+  **z = 1263** — recombination proper, below where my bank ever reached.
+* **(56)'s states** barely see it: `x_HeII` at most `3.720e-10`, `x_HeIII` `3.310e-25`, absolute. The
+  Gaussians are a hydrogen-channel correction and reach helium only through `x_e`.
+* ⛭ **Your `5.6e-04` is CONFIRMED once the ranges are matched.** Restricted to the banked `z ≥ 1500`
+  the α-vs-K move in `x_H` is `5.889564e-04`, at the edge z = 1500 — **within 5 per cent of 60's
+  figure** — and below 1500 it grows by 24 times. The discrepancy was the range, not the physics.
+* ⛔ **The unattributed `1.1658e-03` at z 1953 does NOT move**: `1.79e-09` of itself, the same number
+  on both placements and in the bank to nine figures. **It is not the placement's doing.** It stays
+  unattributed — with one candidate ruled out rather than confirmed.
+
+**And the `z_scale` rescaling cannot be what moves `x_H` here**, measured rather than argued:
+`camb.constants.COBE_CMBTemp = 2.7255` is the point's own `TCMB`, so `max |z_scale − z| = 0` exactly
+over 7001 nodes.
+
+**The four refuted bars, all mine.** (b) I registered the `x_H` move at z ≈ 1953; it is `1.27e-14`
+there, because hydrogen has barely begun to recombine — the registered *size* was right but I attached
+it to the wrong redshift. (c) I registered the corrected miss below 1500 under `1e-05`; it is
+`1.1856e-05`, refuted at its own edge by 19 per cent at the bottom node. (d) the bracket above.
+(f) the residue bar, whose refutation **is** the finding.
+
+**The three committed modules keep the figures they measured** — `r7989/terms.py`, `r7991/content.py`,
+`r7997/helium.py` — each with an appended note naming the defect, the correction and this pass. **A
+record rewritten in place is not a record.** `r7997`'s own receipt still runs green on its own record
+(26 arms, 0 failed, re-run here).
+
+**Receipt**
+`receipts/P15_CR_cosmology/P15_the_double_gaussian_belongs_on_the_escape_coefficient_and_the_unattributed_residue_is_not_what_it_moves.py`:
+**20 arms, 0 failed**, `COMPUTES: nothing` with a `SCOPE` block, every figure pinned by COMPARISON,
+the four refuted bars pinned beside the figures that refute them, and its own failability — the
+improvement factor flattened to one, the arm watched to bite, the file restored byte for byte. Local
+batch `PASS=128 FAIL=0 UNRUN=0`; quote pins report **no new key**; appendices regenerated and the PDF
+rebuilt at **477 pages**.
+
+**② — item `(55)` ② — stays STOOD BY** on your own instruction until `60` re-banks Δ (`r8002` ①).
+
 ## r7999+cc66.1 — (57) ① DONE, ② STOOD BY. THE REFERENCE'S 33.98 IS ITS CMB HALF'S LIMIT, AND LENSING ALONE IS NOT A LIMIT OVER THE RANGE THAT MATTERS
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
