@@ -22,7 +22,14 @@ and `P15_the_recorded_parameter_widths...` were red before the instrument change
 is what establishes that rather than asserting it, and a run that cannot separate them is reported
 as unseparated instead of being read either way.
 
-    python3 _reddening.py                 the whole class, both arms
+⛭ ** IDEMPOTENT, BECAUSE THIS CONTAINER RESTARTS. **  *Three restarts in forty-five minutes killed
+   three runs of this sweep, each of which began again at member one and died at the same CAMB-heavy
+   member before reaching member forty — so a sweep that starts over can never finish here, whatever
+   its own logic says.*  One JSON per member under `reddening/`, written as soon as that member's two
+   arms return; a member whose file exists is SKIPPED and its verdict read back. ⇒ Re-run until the
+   count is 209; the run that completes it is the run that reports.
+
+    python3 _reddening.py                 the whole class, both arms, resuming
     python3 _reddening.py --list          the class only, without running it
     N=<k> python3 _reddening.py           the first k members, for a timed probe
 """
@@ -45,6 +52,14 @@ FIGURES = ('Z_REC', 'ETA_LS', 'eta_rec', 'R_S', 'L_A', 'D_M', 'kD2inv_of', 'rs_s
 #: generous, because the solves share these four cores: a member cut off by LOAD
 #: must not be reported as a member cut off by the change
 TIMEOUT = int(os.environ.get('RTIMEOUT', '2400'))
+#: where the per-member files go.  They are INTERMEDIATE -- the evidence is
+#: `reddening.json`, which this writes once the count is complete -- so `REDDIR` points
+#: them at a scratch directory and they are not committed.
+PER = os.environ.get('REDDIR') or os.path.join(HERE, 'reddening')
+
+
+def _slug(rel):
+    return re.sub(r'[^A-Za-z0-9]+', '_', rel)[:150]
 
 
 def py_files(d):
@@ -109,8 +124,19 @@ def main():
            'timeout_s': TIMEOUT, 'rows': []}
     buckets = {'pre_existing': [], 'caused': [], 'green': [], 'unseparated': [],
            'timed_out': []}
+    os.makedirs(PER, exist_ok=True)
+    resumed = 0
     for i, m in enumerate(members, 1):
         full = os.path.join(ROOT, m['path'])
+        one = os.path.join(PER, _slug(m['path']) + '.json')
+        if os.path.isfile(one):                     # ⛭ already measured: read it back, do not re-run
+            row = json.load(io.open(one, encoding='utf-8'))
+            rec['rows'].append(row)
+            buckets[row['verdict']].append(m['path'])
+            resumed += 1
+            print('  [%3d/%3d] %-11s (resumed)  %s' % (i, len(members), row['verdict'].upper(),
+                                                      m['path']))
+            continue
         a = run_one(full, {})                       # the default: the epoch RETIRED
         b = run_one(full, {'ZREC': 'literal'})      # the proven-inert control
         #: ⛔ ** A TIMEOUT IS NOT A RED. **  *A first form of this file scored `rc is None` as a
@@ -130,14 +156,21 @@ def main():
             else:
                 k = 'unseparated'                   # red only with the retirement OFF
         row = dict(m, default=a, literal=b, verdict=k)
+        with io.open(one, 'w', encoding='utf-8') as fh:   # ⛭ written BEFORE the next member starts
+            fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
         rec['rows'].append(row)
         buckets[k].append(m['path'])
         print('  [%3d/%3d] %-9s %5.1fs+%5.1fs  %s'
               % (i, len(members), k.upper(), a['secs'], b['secs'], m['path']))
 
     rec['buckets'] = {k: sorted(v) for k, v in buckets.items()}
+    rec['resumed'] = resumed
+    rec['complete'] = (len(rec['rows']) == len(members))
     with io.open(os.path.join(HERE, 'reddening.json'), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(rec, indent=1, sort_keys=True, ensure_ascii=False))
+    print('\n  %d of %d measured (%d resumed from an earlier run)%s'
+          % (len(rec['rows']), len(members), resumed,
+             '' if rec['complete'] else '  -- ⛔ INCOMPLETE, re-run to finish'))
     print('\n  THE CLASS, BY VERDICT')
     print('  ' + '-' * 100)
     for k in ('caused', 'pre_existing', 'unseparated', 'timed_out', 'green'):
