@@ -340,3 +340,46 @@ two `lcdm_S000` solves, which differ by `1.999e-03` relative in `TE`, **also** c
 `config` records. ⇒ *So `config`'s byte-identity is byte-identity whether or not the physics moved:
 it discriminates nothing, and the provenance gap named in premise ⓪ is not a missing field but a
 field that cannot distinguish the two cases at all.*
+
+### ⛭⛭ Ⓐ⑥ — THE REDDENING CLASS, AND ONE MEMBER WHOSE CAUSE IS ESTABLISHED BUT WHOSE MECHANISM IS **NOT YET LOCATED**
+
+The class is built from the import graph and the instrument's published names — **209 members**, of
+which exactly **one** imports the instrument and 208 read names it publishes — and then every member
+is RUN, twice: once at the default and once at `ZREC=literal`, the arm `r7994` proved bit-identical
+to the pre-change instrument. *Red at both is pre-existing and named as such; green at `literal` and
+red at the default is this revision's.* ⛔ *A first form of the enumerator scored a TIMEOUT as a red,
+which would have put a member in `pre_existing` on no evidence at all; a timed-out arm is now its own
+bucket, undecided by name.*
+
+**Member one, repaired.** `P15_the_potential_decay_term_carries_this_band…` — red at the default,
+green at `literal`. What the retirement broke was not its disjunction but a **pin standing beside
+it**: two states were enumerated on the radiation axis while `z_end` was pinned at `53.545 ± 5e-04`
+outside the enumeration. `ETA_END` is set from the epoch, so retiring it moves `eta_end` by
+`-0.0204` and `z_end` by `+1.047e-03`, with `eta_0` unmoved. The repair enumerates the **product**
+of the two switches and moves `z_end` into the state tuple; all fifteen arms pass on all four states.
+
+**Member two — the cause is established and the mechanism is NOT, and that is said rather than
+patched over.** `P15_the_background_returns_the_larger_stretch…` is green at `literal` and red at
+the default, so the retirement causes it. Its failing arm asserts that the file's own background
+reproduces the **instrument's** `D_M` to a part in `10^5`:
+
+| | the file's own background | the instrument |
+|---|---|---|
+| `ZREC=literal` | `14011.458` | `14011.457` |
+| retired (the default) | `14011.458` | **`14008.941`** |
+
+⇒ the instrument's `D_M` falls **`2.516` Mpc** at that configuration. ⛔ **But the epoch cannot do
+that through the distance integral, and the direct scan says so.** Holding the configuration and
+stepping `ZREC` over eight values from `1089.9000` to `1089.9300`:
+
+`D_M` rises **smoothly** by `+0.000966` Mpc per `0.005` in `z` — `+0.193` Mpc per unit `z`, so
+`+0.004` Mpc across the retirement's own `Δz = 0.0209`. **Three orders of magnitude smaller than
+`2.516`, and the opposite sign.**
+
+⇒ *So the red is caused by the retirement and is NOT the distance integral responding to it. The
+mechanism is configuration-specific and is not located here.* ⌗ **The receipt is therefore left RED
+and named, not re-baselined**: a figure re-derived to make an arm pass, on a mechanism nobody has
+found, is exactly the move this line's guards exist to prevent. ⛔ *A first attempt of mine assumed
+the cause was the receipt's hardcoded `Z_REC = 1089.9` and replaced it with a live read; the control
+arm — which had passed — then went red too, and the patch was REVERTED rather than carried, because
+a repair built on a wrong diagnosis is worse than the red it hides.*
