@@ -27,7 +27,8 @@ as unseparated instead of being read either way.
    member before reaching member forty — so a sweep that starts over can never finish here, whatever
    its own logic says.*  One JSON per member under `reddening/`, written as soon as that member's two
    arms return; a member whose file exists is SKIPPED and its verdict read back. ⇒ Re-run until the
-   count is 209; the run that completes it is the run that reports.
+   count is 209.  `reddening.json` is written on EVERY run and carries `complete`, `resumed`
+   and `parked`, so a partial reading is legible as partial rather than mistakeable for the class.
 
     python3 _reddening.py                 the whole class, both arms, resuming
     python3 _reddening.py --list          the class only, without running it

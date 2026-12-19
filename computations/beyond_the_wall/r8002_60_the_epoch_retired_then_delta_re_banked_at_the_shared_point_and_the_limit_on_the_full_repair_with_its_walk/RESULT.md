@@ -383,3 +383,34 @@ found, is exactly the move this line's guards exist to prevent. ⛔ *A first att
 the cause was the receipt's hardcoded `Z_REC = 1089.9` and replaced it with a live read; the control
 arm — which had passed — then went red too, and the patch was REVERTED rather than carried, because
 a repair built on a wrong diagnosis is worse than the red it hides.*
+
+#### Ⓐ⑥ THE WIDE PASS, COMPLETE OVER THE CLASS: **ONE MEMBER IN TWO HUNDRED AND NINE IS THE RETIREMENT'S**
+
+Every one of the **209** members has now been reached. The reading is in `reddening.json`, which
+carries `complete`, `resumed` and `parked` so a partial record says so rather than passing as the
+class.
+
+| verdict | count | what it means |
+|---|---|---|
+| **caused** | **1** | green at `ZREC=literal`, red at the default — **this revision's** |
+| **pre_existing** | **10** | red at BOTH arms — predates the change, named, **not inherited** |
+| **unseparated** | **0** | green at the default and red at `literal` — none, which is the sanity check |
+| **green** | **182** | green at both: in the class by the import graph, untouched in fact |
+| parked | 16 | neither — a short `RTIMEOUT` could not finish them, **undecided by name** |
+
+⇒ **The single `caused` member is the one already named above and deliberately left red** — the
+receipt whose `D_M` falls `2.516` Mpc against a scan that allows `+0.004`. *The retirement's whole
+reachable class, across the import graph and the published names, is that one receipt plus the one
+repaired in this section. Nothing else in the corpus moved.*
+
+⛭ **`unseparated` being empty is not decoration.** That bucket holds a member green with the
+retirement ON and red with it OFF — which would mean the discriminator itself was unsound, since
+`r7994` proved `ZREC=literal` bit-identical to the pre-change instrument. It is empty, so the two
+arms behave as the control says they should.
+
+⌗ **The 16 parks are coverage, not verdicts, and the method is recorded.** The container's uptime
+windows fell to six minutes during this reading, so the sweep was run wide first at a short cap and
+each slow member was parked to its own file — skipped by later short passes, retired only by
+`RETRY_PARKED=1` at a long cap. *A park is a fact about the machine; it is in no bucket, and the
+record reports itself INCOMPLETE while any park stands.* The deep pass is the remaining work on
+Ⓐ⑥ and the class above is the reading as it stands, with its gaps counted.
