@@ -1,0 +1,330 @@
+{
+ "item": 1,
+ "kernel": "camb.correlations.lensed_cls at the inputs` own maximum",
+ "lmax": 4000,
+ "n_tags": 16,
+ "node": 60,
+ "part": "operator",
+ "points": {
+  "H0m": {
+   "cosmology": {
+    "H0": 65.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.013990632357403214,
+   "ee_departure": 0.2075023677300314,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_H0m.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07078076944174239
+  },
+  "H0p": {
+   "cosmology": {
+    "H0": 69.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017989614959227327,
+   "ee_departure": 0.21904504750874243,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_H0p.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07529521301905961
+  },
+  "NSm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.945,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01755925251472509,
+   "ee_departure": 0.21697154408874564,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_NSm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07407022760840332
+  },
+  "NSp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.985,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017171251697934584,
+   "ee_departure": 0.21000490061051091,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_NSp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07202078610867924
+  },
+  "OMm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.3,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.015601949221825446,
+   "ee_departure": 0.20563042295163125,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_OMm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07010707346813772
+  },
+  "OMp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.33,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01811269027463542,
+   "ee_departure": 0.22091619176851607,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_OMp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07589551202520739
+  },
+  "S000": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.0
+   },
+   "cte_peak": 0.01736195065247418,
+   "ee_departure": 0.21344997157078227,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S000.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07303520551215859
+  },
+  "S006": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.06
+   },
+   "cte_peak": 0.017104150023239884,
+   "ee_departure": 0.21009982485796552,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S006.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07184751357584673
+  },
+  "S015": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.15
+   },
+   "cte_peak": 0.01660390613483789,
+   "ee_departure": 0.2038653660389529,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S015.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06960267750370486
+  },
+  "S030": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.3
+   },
+   "cte_peak": 0.01578011954854914,
+   "ee_departure": 0.1939722057975044,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S030.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06592584479099028
+  },
+  "S045": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.45
+   },
+   "cte_peak": 0.015040893996408122,
+   "ee_departure": 0.18523234431077862,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S045.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.06256446834500529
+  },
+  "S060": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": 0.6
+   },
+   "cte_peak": 0.014380223379028313,
+   "ee_departure": 0.1775377496839048,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_S060.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.05956186083557791
+  },
+  "Sm06": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": -0.06
+   },
+   "cte_peak": 0.016850056361766244,
+   "ee_departure": 0.21057068863357986,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_Sm06.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07309851610944107
+  },
+  "Sm12": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02237,
+    "sum": -0.12
+   },
+   "cte_peak": 0.016132244823609806,
+   "ee_departure": 0.20660760526584898,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_Sm12.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07283427087085692
+  },
+  "WBm": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.021570000000000002,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017198815689320086,
+   "ee_departure": 0.21462129207534253,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_WBm.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07277351498144813
+  },
+  "WBp": {
+   "cosmology": {
+    "H0": 67.4,
+    "NS": 0.965,
+    "OM": 0.315,
+    "WB": 0.02317,
+    "sum": 0.0
+   },
+   "cte_peak": 0.017342074010087034,
+   "ee_departure": 0.2123771987605061,
+   "finite": true,
+   "potential": "r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_pp_L2500/lcdm_WBp.json",
+   "potential_reach": [
+    8,
+    2500
+   ],
+   "tt_departure": 0.07342163585722838
+  }
+ },
+ "potential_rule": "spline in log-log across the bank`s own reach; outside it, CAMB`s own C_L^phiphi shape at this point, rescaled to join",
+ "revision": "r7966",
+ "scored": [
+  100,
+  1996
+ ],
+ "spectrum_rule": "spline in log l across the bank`s own axis; outside it, CAMB`s own unlensed shape at THIS point`s cosmology, rescaled to join",
+ "steps": {
+  "H0": 2.0,
+  "NS": 0.02,
+  "OM": 0.015,
+  "WB": 0.0008
+ },
+ "tags": [
+  "S000",
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060",
+  "Sm06",
+  "Sm12",
+  "H0p",
+  "H0m",
+  "OMp",
+  "OMm",
+  "NSp",
+  "NSm",
+  "WBp",
+  "WBm"
+ ],
+ "te_form": "additive and dimensionless: (C_TE_lensed - C_TE_unlensed) / C_TT_unlensed"
+}

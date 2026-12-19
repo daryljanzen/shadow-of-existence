@@ -1,0 +1,1007 @@
+{
+ "carry_tags": [
+  "S000",
+  "Sm06",
+  "Sm12",
+  "H0p",
+  "H0m",
+  "OMp",
+  "OMm",
+  "WBp",
+  "WBm",
+  "NSp",
+  "NSm"
+ ],
+ "config_can_state_the_epoch": false,
+ "config_can_state_the_solver": false,
+ "epoch": "ZREC unset -- the instrument`s own tau = 1 crossing, retired at r8002 ②",
+ "files": [
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S000.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "d9d3b42e689d0a853c61653e2a7b3df1f885a365b566b15d70435b883ea726a4",
+   "tag": "S000"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S000_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "febfb4c257b1fa5f7a873c7893f2e264715d13bfc84659259f8b6cce925403d4",
+   "tag": "S000"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S000.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "2e39a945607770094396766347d889b704cf7cd300f757b8d4cb4c2a750a9272",
+   "tag": "S000"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_Sm06.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "28e690df8b26683db402bfb5e0d52b40d4a0c40284ce969df155a0b3ec730ac3",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_Sm06_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "f843bbd846ebe2e43640b1fd9acafd77fdd169d18ccf340846b297b91ff7c9c5",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_Sm06.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "4b2580f594a35fad92bd209a20359188e1c3c8a6ca2f9e3febd7af231800e6af",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_Sm12.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "6f262caf552d7407905253cf9fe81dd2f8cdaafffbfc04e154f9b19f8b55b0a6",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_Sm12_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "fafdfcc30c24fbde99bf14103d32a3eb1ff4bb6222bcca10f2dffc28374cf5f8",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_Sm12.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "a8f8b58dcbb8a3907efbc662b75393e120b9b85594211b3b3ae7d657ec8c26b8",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_H0p.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "9f4cd0512298dbfe011f688d4bcc65ea4849c34e791a1ca21a457d99f83e8371",
+   "tag": "H0p"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_H0p_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "18475059af6270df45060bc28284e6b93078a7067d0835edd97303f29214522e",
+   "tag": "H0p"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_H0p.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "e931b40e33080b0295740571f485925de9b3e14fda01803216526db6829f83b2",
+   "tag": "H0p"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_H0m.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "817fc62fd8e7fe637728d2a1bf765bb89b1efb49b474f2354312234e5a4dd1fc",
+   "tag": "H0m"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_H0m_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "8899034f9aa495dbe25e633402958c35bf300d3ffcea017dd613720debf22833",
+   "tag": "H0m"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_H0m.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "cb97cf15e32fb7d1c9cd4a1ffb4700614bcd6bdc612a6707745844a41b430ae8",
+   "tag": "H0m"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_OMp.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "fd72b56a07f5fc23945455004f9330f51d34084a2827367e03fbd2fbe9f48547",
+   "tag": "OMp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_OMp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "b5e3af0549bfba12e672eba3ffe819df22337378ee81b20d51fbe42726beddc6",
+   "tag": "OMp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_OMp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "3a6bdac13433189c2efeadaadbaf73c873b765c54d1fa92b1e454c9d2ad5a80f",
+   "tag": "OMp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_OMm.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "282de9c6a1da0e01a60d0b30dc2ddf1df009777cb3622c522586785d68a95164",
+   "tag": "OMm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_OMm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "ba696977dd8bfae30a0e1225555ded836184ee41341f4e713d769e9020a5c2ca",
+   "tag": "OMm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_OMm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "84ffb3a8e7f4989c41cc7bf5c66ac046b53ce8bf801a168eeb08245f850b3f17",
+   "tag": "OMm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_WBp.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "e2eee5bc28e7dffb9e3f1d42abe092a9e8bde974292915e65bbaa5c5fc0e6d29",
+   "tag": "WBp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_WBp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "d6de56acdbe8d03ba226787c016ded0f4eaaeadc0339b7fac011cb5cd8919462",
+   "tag": "WBp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_WBp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "0054bf189a8a695984f85c29a4c056e9edd71bdc5912053d1f3dcda1b052b709",
+   "tag": "WBp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_WBm.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "cbde91468080f9b18bf1052503318c796d52215625c918b3a0f1c8624531c8dd",
+   "tag": "WBm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_WBm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "f26da28ae6698f6be4ad61c043124335255abbf042fcd55de54616024f557956",
+   "tag": "WBm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_WBm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "f9d2e3a6df20b13b7faf0db053f45273d19687d4f7c20d6d6b9dc483230c9fe9",
+   "tag": "WBm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_NSp.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "05eda6489eb31d6877c20c07ef56ab4b159abb564f133fed856a3805f0a1a1da",
+   "tag": "NSp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_NSp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "f0369a96088a2c729e16ae6b7b5a8edc608d0ebb9f0157fea4ffa7472db91dbb",
+   "tag": "NSp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_NSp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "dd3cc4f67967baa8f87fdad440b6ec97bcf19fee2295b9926a7306eab38b7f6f",
+   "tag": "NSp"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_NSm.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "sha256": "dfb076b0fee7598f284c6c35f36de48b9ed213eabf63c76d8fc5b0bdf7c6589d",
+   "tag": "NSm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_NSm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "891de14cd83c4e8f4a41ef017fe39b740a3817ccc26e7d1e6f90814c4cc5b3aa",
+   "tag": "NSm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_NSm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+   "kind": "carry",
+   "sha256": "6bcb5c6bcbe0c86bd417559cec8603ffa5f26a6980157ee3e98d632e9470defb",
+   "tag": "NSm"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S006.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "sha256": "db7e203893dec38cad0df1525cdadab01815d9138df8a3a2071dfc13a4288fb7",
+   "tag": "S006"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S006_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "b366ba241662ef71394ac578751914f0957596347401595ce1a478c70c2e65af",
+   "tag": "S006"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S006.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "f6d26dee2efa7d5b4050de99549f1b8ca95c6344175c750345b677db4d1d13ac",
+   "tag": "S006"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S015.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "sha256": "98769233b4412ec90e207a8cd0da4956790cd617b25b3d8f785ac13107dcf756",
+   "tag": "S015"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S015_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "2c786cc10e52e3f89c7934dcc33638c847cbefb0da81ad09ae91d37a9f3daaea",
+   "tag": "S015"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S015.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "89e166668f215eb2c6de0314eed40c7c55f6e4577c0e1130a885bce84a86ba53",
+   "tag": "S015"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S030.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "sha256": "bffb44bb04db54f9095087947b94c109d84ae62f3c0b21e3a1d15f28467dda2d",
+   "tag": "S030"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S030_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "fa5836826a02f82e26bdb33a2438b66e3c0a72e3ab221ea6995db6af60e2ffee",
+   "tag": "S030"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S030.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "9ad0251350412a2612e98077921daf1301caa436c224d109ad9f855bff13d3dd",
+   "tag": "S030"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S045.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "sha256": "469fa196491ef5872f6bb7c7fc13d354971732a96143579372abf2701e686e8d",
+   "tag": "S045"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S045_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "079943283e6e58579e2d66d10e82af31bb5d1186973fe3da45240d7f692e87f5",
+   "tag": "S045"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S045.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "d00504902216c3cb9e7bea52d119408593a83f804a5a7305113b044a3af50b08",
+   "tag": "S045"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "lcdm_S060.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "sha256": "819bc1fd03ba1da14e9f14385b3971b4a0ceaf3016647078c5136c49a7727a0b",
+   "tag": "S060"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S060_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "dfc53e8cec534845400a24112e36739059a0311721a64f0f2e4aca89ce4236ca",
+   "tag": "S060"
+  },
+  {
+   "arm": "lcdm",
+   "carried": false,
+   "file": "lcdm_S060.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+   "kind": "new",
+   "sha256": "e505f0d931822b87912501c1ca5f2f4331d6ce5e2c2c2249c7945a6d55164c0a",
+   "tag": "S060"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S000.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "c6062f100f7059e93e9f0d9a8ae0b0c170171cfc88daa383fe90108b6690da77",
+   "tag": "S000"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S000_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "647322b9f9b5bc498b674720db3a1913f54645f53dabab71d6e7f9ef61ee3a26",
+   "tag": "S000"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S000.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "81d65a853b8739f669b0da246af7b6b83c213c3acd611a2463c4d774fdf759cf",
+   "tag": "S000"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_Sm06.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "70b0f8ad9db134fd4facc05c243f26a69df3475a93296a196c18332489463576",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_Sm06_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "1f96d669613b410312ffdf14bae505891e4ba18b4e49332f63dea52948d01091",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_Sm06.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "549c425daf5d68fed3b11f89f47c1833529ffec368882bfc41eabf3f5911f9e7",
+   "tag": "Sm06"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_Sm12.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "a419a2fef25d5c588886820670453e87d0c686459795fcfd6ec716965af4bc38",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_Sm12_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "742115ddeaafb3128ea88ae2f79360d0ab0e8b48213a5267884f6e90ffb267c7",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_Sm12.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "458e0aa1b575a1b93f2a7b5cf7738c454d1070d720fce539fb4c7bcace351e8c",
+   "tag": "Sm12"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_H0p.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "1f17b23e1a79f94ab17f551726f470e714063cb9726a02201f7419e3d2d76e96",
+   "tag": "H0p"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_H0p_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "810d64620264a538a53f37f288c9eda4bf124d390f9a1a9f29f6a8668d55e230",
+   "tag": "H0p"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_H0p.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "e05da9a18f9dc6d352264dd5757838155b54050d52ecc41a2bcf39a658ccd064",
+   "tag": "H0p"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_H0m.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "d2288319bdd6123f5db102ba7082c5c72e857a9f3d3f9754d4682c8c10f9b51d",
+   "tag": "H0m"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_H0m_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "4abd40823f6c81b8f6242d28f3ab2a6a086ba3f6a9175b8f6faaee698cf3b584",
+   "tag": "H0m"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_H0m.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "5ac8141b51c42db59d6c51551c3bbd5d78daf74f50ab898995e24e969b720a48",
+   "tag": "H0m"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_OMp.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "44fdb2a6fbb33d8c31c740326aaf2cdff81f01dcc12e5c3818a8481bd1fca579",
+   "tag": "OMp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_OMp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "637fc8bdbde25738269fc8fa3289467ad6e5c61ec4befa9a5313f858108fb76a",
+   "tag": "OMp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_OMp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "0c103cb0f316c9b3f11d219647f814c15578c445022f4e55147696b4452e0a55",
+   "tag": "OMp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_OMm.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "f4fe84e8112c039ca38f418cf2b1525269baea63be96742052a8b9af4a758dbf",
+   "tag": "OMm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_OMm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "c819be8596e17deb7e3009308cca4352f5508da47f36fb09958d039750b08ac6",
+   "tag": "OMm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_OMm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "26f8120e5ccf1301bee10560b0e1db420a4c8343c1769d18ce952ffc0c888ae7",
+   "tag": "OMm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_WBp.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "06c632ddd5663de7202f5c0778f441dce3cd181ddb751aced46c63963692fae6",
+   "tag": "WBp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_WBp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "72286d886c7b75c46a7a43462de92a469302d9fda8ef347eeeaa7052307004fd",
+   "tag": "WBp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_WBp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "513398fac3c3dfa39a849deadd46bec68a67ff885a467f8d64c2b699d6f2e0b1",
+   "tag": "WBp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_WBm.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "6ae95a210cb808708d27961f7b8fbb32eb8b530fe6c14a0d8863ace312015172",
+   "tag": "WBm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_WBm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "9e9e4a855d0354c7d59123f75e81a238f36242c68573e6aea35bca424c20394c",
+   "tag": "WBm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_WBm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "e828b0d555137f8e6245c28fb673226ceab8cfee0314a95c192e8d2be3554e3e",
+   "tag": "WBm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_NSp.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "2643dfc498a844c62a0487878b117461f4b81b82e7dfc9445df9eca8a6eb207c",
+   "tag": "NSp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_NSp_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "68b54cf18da8e7f1d579e360ebebfc60310f65c4e84d323216b744f447f0ed39",
+   "tag": "NSp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_NSp.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "e0857f7dd93cc0d743c5010d7ede1665068e62f5933140df475454e45b6cebbd",
+   "tag": "NSp"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_NSm.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "instrument_blob": "0421f6877f931f916fd06f6ea10d4df363491305",
+   "kind": "carry",
+   "sha256": "fe2b42ca44cbded2aea319cf515fafbe2bfc686c7febb975902693043a14120e",
+   "tag": "NSm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_NSm_tt.npz",
+   "grid": "pol_grid_bvel1_nufd_only",
+   "kind": "carry",
+   "sha256": "7bd3fe55959bfc859f2c81e365ce0406c3801016d2f2eeb15778447ee77171f1",
+   "tag": "NSm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_NSm.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+   "kind": "carry",
+   "sha256": "9fdf3887463e2a510564f1ca7b80a4d1d81e397e8d0527ce8b7654aad7f7eb10",
+   "tag": "NSm"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S006.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "kind": "new",
+   "sha256": "9854e99bb8f52a4efb6857d30799f4f04b112062fed481f64eb5d047cdbad353",
+   "tag": "S006"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S006_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "kind": "new",
+   "sha256": "c3a1b021d60dd80892a09f6ecd76eb70d2317a0507357516db5542d7b8679d67",
+   "tag": "S006"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S006.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+   "kind": "new",
+   "sha256": "41e9d723e8823c38199f2a37afe10f4eaec85358f84ba468064c84d1307e110a",
+   "tag": "S006"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S015.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "kind": "new",
+   "sha256": "f9a07dff5c90714fcf13615b308f24dbadd56d78230ec0b36453bf9555b6f756",
+   "tag": "S015"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S015_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "kind": "new",
+   "sha256": "4131417422a7028e4b2ee1c3b27e684ade7d6946860996432d0a52de254df652",
+   "tag": "S015"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S015.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+   "kind": "new",
+   "sha256": "3efb6f8e6b77484cfd4c8c30ce5cc3549db2488c31cf4a2d1e8e375087838f11",
+   "tag": "S015"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S030.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "kind": "new",
+   "sha256": "295802da44eae2a0fa7409b3ad1039db9b0068f0a4831192dc6677d6a60357f2",
+   "tag": "S030"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S030_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "kind": "new",
+   "sha256": "49c013eef48c0b510dd5fc7a97f152c4827892613a624e0b630935b44e515290",
+   "tag": "S030"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S030.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+   "kind": "new",
+   "sha256": "da0a33b38a8af8eb88898c0326a0fefe013ead3dfdf34f1b34a62c0aa915f22c",
+   "tag": "S030"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S045.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "kind": "new",
+   "sha256": "86898d9ba021c8872b45b22ae54cd22645a6965c1f82e9ee9a0cdd3f493f6b3a",
+   "tag": "S045"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S045_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "kind": "new",
+   "sha256": "ee9e692e0cc7c4e5da338f667fe66429425c91457915cb8131aa5b829cf59d7e",
+   "tag": "S045"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S045.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+   "kind": "new",
+   "sha256": "75f56fdfb02c14d1a50eb4d18263ba17a8840dbe090a760cb8ed7b797eb5c35f",
+   "tag": "S045"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "config_has_recombination_key": false,
+   "config_has_zrec": false,
+   "file": "cr_S060.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0",
+   "kind": "new",
+   "sha256": "43a44c807ac372ae33aa93e30ce22341efd0291fa436a5b8839085ae725aaa17",
+   "tag": "S060"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S060_tt.npz",
+   "grid": "pol_grid_bvel1_nuhier",
+   "kind": "new",
+   "sha256": "3cecd1b1919510dbcb94abc3971f8d62e49ef1432d1703ae022c533b71af7ed7",
+   "tag": "S060"
+  },
+  {
+   "arm": "cr",
+   "carried": true,
+   "file": "cr_S060.json",
+   "grid": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+   "kind": "new",
+   "sha256": "f36575ad8ec9a0494ae620e82536542ae2166b968cb82f246956b6dc1a126553",
+   "tag": "S060"
+  }
+ ],
+ "instrument_blob_live": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+ "item": "① the leg Δ is re-banked on",
+ "lcdm_instrument_blobs": [
+  "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+ ],
+ "leg": "computations/beyond_the_wall/r8002_60_the_epoch_retired_then_delta_re_banked_at_the_shared_point_and_the_limit_on_the_full_repair_with_its_walk/_legs/repaired",
+ "missing": [],
+ "new_tags": [
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060"
+ ],
+ "node": 60,
+ "revision": "r8002",
+ "solver_blob_live": "a7437a43b6a286067fe51460e2c21a22d216f52c",
+ "sources": {
+  "pol/cr_carry": "pol_grid_bvel1_nufd_only",
+  "pol/cr_new": "pol_grid_bvel1_nuhier",
+  "pol/lcdm_carry": "pol_grid_bvel1_nufd_only_r8002",
+  "pol/lcdm_new": "pol_grid_bvel1_nuhier_r8002",
+  "pp/cr_carry": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only",
+  "pp/cr_new": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier",
+  "pp/lcdm_carry": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+  "pp/lcdm_new": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002"
+ }
+}

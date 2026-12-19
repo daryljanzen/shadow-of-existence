@@ -18,7 +18,19 @@
   "_YHE_BBN_C": "(0.2455833431, 0.0096678134563, 0.0133761207207, -0.0058149707632, -0.000955079975244, 2.27067967233e-06)",
   "_YHE_BBN_W0": "0.0222"
  },
+ "bindings_r7992": {
+  "ORPHYS": "os.environ.get('ORPHYS', '1') == '1'"
+ },
+ "bindings_r7996": {
+  "Z_REC": "float(os.environ.get('ZREC', Z_REC))"
+ },
+ "bindings_r7998": {
+  "RBPHYS": "os.environ.get('RBPHYS', '1') == '1'"
+ },
  "blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
+ "blocks_r7998_else": [
+  "RBPHYS"
+ ],
  "by_name": [
   "I_PN",
   "_NH",
@@ -62,6 +74,14 @@
    "byname_passes": true,
    "exact_red": true
   },
+  "RBPHYS's default": {
+   "byname_passes": true,
+   "exact_red": true
+  },
+  "ZREC's default": {
+   "byname_passes": true,
+   "exact_red": true
+  },
   "the helium relation's leading coefficient": {
    "byname_passes": true,
    "exact_red": true
@@ -86,14 +106,26 @@
  "funcs_r7984": [
   "Y_He_bbn"
  ],
+ "funcs_r7998": [
+  "og_h2_phys"
+ ],
+ "names_r7998": [
+  "_OG_H2_PHYS_CACHE"
+ ],
  "pins_are_the_instruments_own_expression": {
   "LMAXNU": true,
   "NEFF_DEFAULT": true,
   "NQ": true,
   "NUHIER": true,
+  "ORPHYS": true,
   "QMAXNU": true,
+  "Z_REC": true,
+  "Z_REC_COMPUTED": true,
+  "Z_REC_LITERAL": true,
   "_YHE_BBN_C": true,
   "_YHE_BBN_W0": true,
-  "_dneff": true
+  "_dneff": true,
+  "_zrec_env": true,
+  "_zrec_k": true
  }
 }

@@ -1,0 +1,208 @@
+{
+ "B2": {
+  "count_equal": true,
+  "landed": {
+   "base_knot_relmax": 0.0,
+   "bins": 555,
+   "g_knot_relmax": {
+    "H0": 0.0,
+    "NS": 0.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
+   "h_knot_relmax": {
+    "H0": 0.0,
+    "NS": 0.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
+   "idx_first": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "idx_last": [
+    607,
+    608,
+    609,
+    610,
+    611,
+    612
+   ],
+   "idx_sha": "f8150289cc7f5bd4359f40b4b983bb0638aa36399d77cb693de5f212ae3f9f36",
+   "nb": 555,
+   "pol_dir": "pol_full",
+   "sg": [
+    0.0,
+    0.03,
+    0.06,
+    0.09,
+    0.12,
+    0.15,
+    0.18,
+    0.21,
+    0.24,
+    0.27,
+    0.3,
+    0.33,
+    0.36,
+    0.39,
+    0.42,
+    0.45,
+    0.48,
+    0.51,
+    0.54,
+    0.57,
+    0.6
+   ],
+   "sg0": 0.0,
+   "sums": [
+    -0.12,
+    -0.06,
+    0.0,
+    0.06,
+    0.15,
+    0.3,
+    0.45,
+    0.6
+   ]
+  },
+  "mask_index_for_index": true,
+  "operator_grid_equal": true,
+  "pass": true,
+  "rebanked": {
+   "base_knot_relmax": 0.0,
+   "bins": 555,
+   "g_knot_relmax": {
+    "H0": 0.0,
+    "NS": 0.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
+   "h_knot_relmax": {
+    "H0": 0.0,
+    "NS": 0.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
+   "idx_first": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "idx_last": [
+    607,
+    608,
+    609,
+    610,
+    611,
+    612
+   ],
+   "idx_sha": "f8150289cc7f5bd4359f40b4b983bb0638aa36399d77cb693de5f212ae3f9f36",
+   "nb": 555,
+   "pol_dir": "pol_full",
+   "sg": [
+    0.0,
+    0.03,
+    0.06,
+    0.09,
+    0.12,
+    0.15,
+    0.18,
+    0.21,
+    0.24,
+    0.27,
+    0.3,
+    0.33,
+    0.36,
+    0.39,
+    0.42,
+    0.45,
+    0.48,
+    0.51,
+    0.54,
+    0.57,
+    0.6
+   ],
+   "sg0": 0.0,
+   "sums": [
+    -0.12,
+    -0.06,
+    0.0,
+    0.06,
+    0.15,
+    0.3,
+    0.45,
+    0.6
+   ]
+  },
+  "sum_nodes_equal": true
+ },
+ "B3": {
+  "base_knot_relmax": 0.0,
+  "g_knot_relmax": {
+   "H0": 0.0,
+   "NS": 0.0,
+   "OM": 0.0,
+   "WB": 0.0
+  },
+  "h_knot_relmax": {
+   "H0": 0.0,
+   "NS": 0.0,
+   "OM": 0.0,
+   "WB": 0.0
+  },
+  "pass": true,
+  "sg0": 0.0,
+  "worst": 0.0
+ },
+ "B4swap": {
+  "against_rebanked": {
+   "projection_delta_a": {
+    "bit_identical": true,
+    "rebanked": -0.6429872383118418,
+    "swapped": -0.6429872383118418
+   },
+   "projection_delta_b": {
+    "bit_identical": true,
+    "rebanked": -1.064682550610545,
+    "swapped": -1.064682550610545
+   },
+   "projection_optima": {
+    "bit_identical": true,
+    "rebanked": -0.42169531229870405,
+    "swapped": -0.42169531229870405
+   },
+   "projection_residual": {
+    "bit_identical": true,
+    "rebanked": 0.5881380463642462,
+    "swapped": 0.5881380463642462
+   }
+  },
+  "cr_files_moved": 32,
+  "cr_files_total": 32,
+  "dir": "/tmp/claude-0/-home-user-shadow-of-existence/3f654921-f94d-5e03-8dca-e6e4ffe98045/scratchpad/swap/r8002_swap_uxy7dutb",
+  "pass": true,
+  "rc": 1,
+  "shape": {
+   "bank_bins_identical": true,
+   "bins": 555,
+   "pol_dir": "pol_full",
+   "projection_delta_a": -0.6429872383118418,
+   "projection_delta_b": -1.064682550610545,
+   "projection_optima": -0.42169531229870405,
+   "projection_residual": 0.5881380463642462
+  },
+  "stderr_tail": ""
+ },
+ "item": "Ⓑ② Ⓑ③ Ⓑ④-swap",
+ "revision": "r8002",
+ "shape_json_restored": true,
+ "tol": 1e-12
+}

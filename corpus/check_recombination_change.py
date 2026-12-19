@@ -16,7 +16,12 @@ gate would say so.
     reference's own crossing, which is the requirement `r7987` ruling 1 set and `r7994` met in a
     worker;
   * and EVERY PART'S OFF END IS STILL REACHABLE -- with all nine off the solver is the pre-change
-    one, so every row banked before `r7996` stays reproducible from the command that made it.
+    one, so every row banked before `r7996` stays reproducible from the command that made it;
+  * and SINCE `r8002` THE EPOCH'S OFF END TOO -- the literal `Z_REC = 1089.9` is retired in favour
+    of the instrument's own `tau = 1` crossing, so `ZREC=literal` must reach the old number to the
+    bit.  ⛔ *Before that revision `ZREC` unset WAS the literal and this gate popped it; the rulers
+    printed below are now read at each configuration's own computed epoch, which is a change in what
+    the rows MEAN and is stated here rather than left to be inferred.*
 
 ** AND IT CARRIES ITS OWN FAILABILITY rather than asserting it. **  The all-off and all-on histories
 must DIFFER, and each part that is supposed to move the epoch must move it; a gate that only checked
@@ -166,7 +171,39 @@ def main():
         '%d switches found in the solver, the ninth and tenth on by default and both held off here'
         % len(SWITCHES))
 
-    print('\n  %d arm(s) checked, %d failed' % (7, len(FAILS)))
+    #: ⛭⛭ `r8002`+60, WITH THE EPOCH RETIRED.  *Until this revision `ZREC` unset WAS the literal,
+    #:   and every read above popped it; now unset is the instrument's own `tau = 1` crossing, so
+    #:   the rulers each row prints are read AT that crossing.  ⇒ The clause the retirement reasons
+    #:   from is that the pre-retirement row stays reproducible, so that is what is asserted --
+    #:   `ZREC=literal` must reach `1089.9` exactly and move the rulers back with it.*
+    lit = read('the eight ON at the LITERAL epoch', dict(EIGHT_ON, ZREC='literal'))
+    if lit is None:
+        arm('the instrument builds at `ZREC=literal`', False)
+        return 1
+    _zl = float(lit['literal_epoch']['Z_REC'])
+    _zr = float(on['literal_epoch']['Z_REC'])
+    _moved = [k for k in ('R_S', 'L_A', 'eta_rec')
+              if lit['rulers'][k] != on['rulers'][k]]
+    _held = [k for k in ('ETA_LS',) if lit['rulers'][k] == on['rulers'][k]]
+    arm('⓼ THE EPOCH IS RETIRED AND ITS OFF END IS EXACT: unset, `Z_REC` is the instrument`s own '
+        '`tau = 1` crossing on its own optical depth, and `ZREC=literal` is `1089.9` to the bit, so '
+        'every row banked at the literal stays reproducible from the command that made it. ⌗ *The '
+        'crossing agrees with `r7990``s own construction although the two build helium`s electrons '
+        'differently -- that one from an inline Saha, this one from the solver`s evolved chain -- '
+        'because helium is neutral at the epoch, which is MEASURED here and not assumed.* ⛭ *And '
+        '`R(eta) = RB_REC a / A_REC` is epoch-INDEPENDENT by construction, so the retirement '
+        'reaches `r_s`, `l_A` and `eta_rec` and cannot reach the diffusion scale: that is why '
+        '`k_D` at the reference`s epoch does not move, and it is asserted rather than noticed.*',
+        _zl == 1089.9 and abs(_zr - on['z_tau1']) < 1e-09 and _zr != 1089.9
+        and len(_moved) == 3 and len(_held) == 1
+        and lit['history']['x_H_sum_of_squares'] == on['history']['x_H_sum_of_squares']
+        and (lit['damping']['k_D_at_the_reference_epoch']
+             == on['damping']['k_D_at_the_reference_epoch']),
+        'literal %.1f, retired %.13f (r7990`s %.13f, apart %.3e); %d ruler(s) moved, '
+        '%d held, the history and k_D at the reference`s epoch identical'
+        % (_zl, _zr, on['z_tau1'], abs(_zr - on['z_tau1']), len(_moved), len(_held)))
+
+    print('\n  %d arm(s) checked, %d failed' % (8, len(FAILS)))
     if FAILS:
         print('  ⛔ THE INSTRUMENT`S IONISATION HISTORY IS NOT WHAT `r7991` RULING 1 AND `r7995` '
               'RULED, OR THE PRE-CHANGE ONE IS NO LONGER REACHABLE.')

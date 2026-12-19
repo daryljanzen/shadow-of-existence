@@ -1,0 +1,530 @@
+{
+ "control": {
+  "label": "landed leg, landed operators",
+  "rc": 0,
+  "shape": {
+   "additive": {
+    "delta_a": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": -0.8489353050606273,
+      "ell 30-200": 0.1464302571839722,
+      "ell 500-800": -0.42101711619218324
+     },
+     "by_spectrum": {
+      "EE": -0.3067509428729238,
+      "TE": 0.12430899181704906,
+      "TT": -0.5218047640546164
+     },
+     "cells": {
+      "EE ell 200-500": -0.6063970960474996,
+      "EE ell 30-200": 0.13840265669530824,
+      "EE ell 500-800": 0.10631465970701785,
+      "TE ell 200-500": -0.2520674495401757,
+      "TE ell 30-200": 0.11556672201280255,
+      "TE ell 500-800": -0.10043978926736966,
+      "TT ell 200-500": 0.009529240527048025,
+      "TT ell 30-200": -0.1075391215241386,
+      "TT ell 500-800": -0.4268919866318314
+     }
+    },
+    "delta_b": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": -0.4724375319125026,
+      "ell 30-200": 0.09457012491654898,
+      "ell 500-800": -0.23384911871156946
+     },
+     "by_spectrum": {
+      "EE": -0.21934028172425218,
+      "TE": -0.37273291517873963,
+      "TT": -0.5731403312284362
+     },
+     "cells": {
+      "EE ell 200-500": -0.3295998127140376,
+      "EE ell 30-200": 0.05470183206546996,
+      "EE ell 500-800": 0.04990387692339119,
+      "TE ell 200-500": -0.159144135022419,
+      "TE ell 30-200": 0.027050512413825466,
+      "TE ell 500-800": -0.0652638780165987,
+      "TT ell 200-500": 0.016306415823953986,
+      "TT ell 30-200": 0.012817780437253564,
+      "TT ell 500-800": -0.2184891176183619
+     }
+    },
+    "optima": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": 0.3764977731481245,
+      "ell 30-200": -0.051860132267423226,
+      "ell 500-800": 0.18716799748061375
+     },
+     "by_spectrum": {
+      "EE": 0.08741066114867159,
+      "TE": -0.49704190699578865,
+      "TT": -0.051335567173819874
+     },
+     "cells": {
+      "EE ell 200-500": 0.27679728333346193,
+      "EE ell 30-200": -0.0837008246298383,
+      "EE ell 500-800": -0.05641078278362667,
+      "TE ell 200-500": 0.09292331451775668,
+      "TE ell 30-200": -0.08851620959897707,
+      "TE ell 500-800": 0.03517591125077096,
+      "TT ell 200-500": 0.006777175296905961,
+      "TT ell 30-200": 0.12035690196139216,
+      "TT ell 500-800": 0.20840286901346947
+     }
+    },
+    "residual": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": 0.04308194843417092,
+      "ell 30-200": -0.21858902350103032,
+      "ell 500-800": 0.8017116550462927
+     },
+     "by_spectrum": {
+      "EE": -0.16448913359213435,
+      "TE": 0.6180383442673572,
+      "TT": 0.3378853157331045
+     },
+     "cells": {
+      "EE ell 200-500": -0.018587240917299474,
+      "EE ell 30-200": -0.10005343915232157,
+      "EE ell 500-800": -0.018573622214176244,
+      "TE ell 200-500": 0.01022954965632922,
+      "TE ell 30-200": -0.030786410542396447,
+      "TE ell 500-800": 0.42760783168616184,
+      "TT ell 200-500": 0.051439639695141204,
+      "TT ell 30-200": -0.08774917380631231,
+      "TT ell 500-800": 0.39267744557430706
+     }
+    }
+   },
+   "b_over_residual": 1.47228038359582,
+   "bank_bins_identical": true,
+   "bank_data_relative": 0.0,
+   "bins": 555,
+   "blind": true,
+   "camb_solves": 0,
+   "delta_a_matches_r7976": 6.439293542825908e-15,
+   "direction_agrees_with_r7976_to": 3.3306690738754696e-15,
+   "failed": [],
+   "item": "(1)-(3) form b, the subtraction, the ranges and the shapes",
+   "largest_readable_range_delta_a": "ell 200-500",
+   "largest_readable_range_residual": "ell 500-800",
+   "largest_template": {
+    "EE": "amplitude",
+    "TE": "shift",
+    "TT": "amplitude"
+   },
+   "livelens": true,
+   "most_left_unexplained": 0.13912708381106142,
+   "node": 0.0,
+   "order_changes_the_shares_by": 0.7312011424473898,
+   "pol_dir": "pol_full",
+   "projection_delta_a": -0.7042467151104908,
+   "projection_delta_b": -1.1652135281314282,
+   "projection_optima": -0.4609668130209369,
+   "projection_residual": 0.7914345264083272,
+   "ran": [
+    "Ⓛ⓿ `ell 2-30` holds ZERO bins on this mask and is reported as UNREADABLE, not as a zero",
+    "Ⓢ⓶ the direction is the SAME vector r7976 used: the residual`s projection on it reproduces r7976`s `+0.79143453` to 1e-12",
+    "Ⓢ⓵ cc66`s bank is on THIS mask bin for bin and carries the same data to 1e-12 relative",
+    "Ⓞ⓿ ⒜ reproduces r7976`s own `-0.70424672` to 1e-10, so the control is the same object",
+    "Ⓞ⓵ the two optima ADD to the shape difference rather than cancel it",
+    "Ⓞ⓶ ⒝ still carries more than half the residual`s pull, with the opposite sign",
+    "Ⓞ⓷ the optima`s contribution is smaller in magnitude than the shape difference",
+    "Ⓞ⓸ᵃ on ⒝ the reference`s own residual is NEGATIVE -- it PENALISES raising `Σ` where the instrument`s pays -- and ⒜ could not say so, having read it at the instrument`s parameters",
+    "Ⓞ⓹ᵃ and that is the SIGN r7977`s uncompensated pair reports from the other side, so the two readings agree rather than needing to be reconciled",
+    "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges",
+    "Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s",
+    "Ⓛ⓷ in that range TE carries more of the residual`s pull than TT",
+    "Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one",
+    "Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location",
+    "Ⓕ⓿ the templates are NOT orthogonal, and the module shows it: the joint fit is reported order-free and the per-template shares move by 0.731201 between the declared order and its reverse",
+    "Ⓕ⓵ the SHIFT template takes the largest single share in that range",
+    "Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range",
+    "Ⓕ⓷ the ranking is the same in TE and TT",
+    "Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference",
+    "Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is",
+    "Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.748782` declared and `0.671643` reversed",
+    "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+   ],
+   "range_bin_counts": {
+    "ell 2-30": {
+     "EE": 0,
+     "TE": 0,
+     "TT": 0,
+     "total": 0
+    },
+    "ell 200-500": {
+     "EE": 33,
+     "TE": 33,
+     "TT": 33,
+     "total": 99
+    },
+    "ell 30-200": {
+     "EE": 12,
+     "TE": 12,
+     "TT": 12,
+     "total": 36
+    },
+    "ell 500-800": {
+     "EE": 33,
+     "TE": 33,
+     "TT": 33,
+     "total": 99
+    }
+   },
+   "ranking_is_order_robust": {
+    "EE": false,
+    "TE": true,
+    "TT": false
+   },
+   "reference_residual_on_a": 0.08718781129783648,
+   "reference_residual_on_b": -0.37377900172310097,
+   "refuted": {
+    "Ⓕ⓵ the SHIFT template takes the largest single share in that range": "Ⓕ⓵ᵃ",
+    "Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range": "Ⓕ⓶ᵃ",
+    "Ⓕ⓷ the ranking is the same in TE and TT": "Ⓕ⓷ᵃ",
+    "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges": "Ⓛ⓵ᵃ",
+    "Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s": "Ⓛ⓶ᵃ"
+   },
+   "revision": "r7978",
+   "seconds": 0.5549132823944092,
+   "shape_range": "ell 500-800",
+   "shapes": {
+    "EE": {
+     "bins": 33,
+     "joint_explained": 0.9611078628903924,
+     "left": 0.038892137109607594,
+     "norm": 2.0632222761167203,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.5591146950253554,
+       "shift": 0.37916482463741114,
+       "width": 0.02282834322762626
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.16187495315072004,
+       "shift": 0.045203424064656474,
+       "width": 0.754029485675016
+      }
+     }
+    },
+    "TE": {
+     "bins": 33,
+     "joint_explained": 0.8608729161889386,
+     "left": 0.13912708381106142,
+     "norm": 2.2860694809820767,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.11141926420825427,
+       "shift": 0.7487818452262642,
+       "width": 0.0006718067544201397
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.00023569143814359473,
+       "shift": 0.6716428220939265,
+       "width": 0.18899440265686868
+      }
+     }
+    },
+    "TT": {
+     "bins": 33,
+     "joint_explained": 0.9029486870389406,
+     "left": 0.0970513129610594,
+     "norm": 2.2024974045800074,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.7917695788431997,
+       "shift": 0.025895749035110185,
+       "width": 0.08528335916063096
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.3149605372996046,
+       "shift": 0.08337110861970587,
+       "width": 0.5046170411196296
+      }
+     }
+    }
+   },
+   "unreadable_ranges": [
+    "ell 2-30"
+   ]
+  },
+  "stderr_tail": "",
+  "stdout_tail": "ED] Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s   -> restated by Ⓛ⓶ᵃ   (the residual ell 500-800, ⒜ ell 200-500)\n  [PASS] Ⓛ⓷ in that range TE carries more of the residual`s pull than TT   (TE +0.42760783 against TT +0.39267745 in ell 500-800)\n\n    per spectrum in ell 500-800:   TT +0.39267745   TE +0.42760783   EE -0.01857362\n\n  Ⓛᵃ  THE RANGE REFUTATIONS, RESTATED AS GATES\n  ------------------------------------------------------------------------------------------------------\n  [PASS] Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one   (30-200 -0.21858902, 200-500 +0.04308195, 500-800 +0.80171166)\n  [PASS] Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location   (the residual peaks in ell 500-800 (+0.80171166) and ⒜ in ell 200-500 (-0.84893531))\n\n  ③  WHAT ⒜`s DIFFERENCE LOOKS LIKE IN ELL 500-800\n  ------------------------------------------------------------------------------------------------------\n    TT (33 bins):  joint explained 0.902949, left 0.097051\n      declared: shift, amplitude, width    shift 0.025896  amplitude 0.791770  width 0.085283\n      reversed: width, amplitude, shift    shift 0.083371  amplitude 0.314961  width 0.504617\n    TE (33 bins):  joint explained 0.860873, left 0.139127\n      declared: shift, amplitude, width    shift 0.748782  amplitude 0.111419  width 0.000672\n      reversed: width, amplitude, shift    shift 0.671643  amplitude 0.000236  width 0.188994\n    EE (33 bins):  joint explained 0.961108, left 0.038892\n      declared: shift, amplitude, width    shift 0.379165  amplitude 0.559115  width 0.022828\n      reversed: width, amplitude, shift    shift 0.045203  amplitude 0.161875  width 0.754029\n  [PASS] Ⓕ⓿ the templates are NOT orthogonal, and the module shows it: the joint fit is reported order-free and the per-template shares move by 0.731201 between the declared order and its reverse   (the largest share moved by 0.731201 between the two orders)\n  [REFUTED] Ⓕ⓵ the SHIFT template takes the largest single share in that range   -> restated by Ⓕ⓵ᵃ   (TT amplitude; TE shift; EE amplitude)\n  [REFUTED] Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range   -> restated by Ⓕ⓶ᵃ   (TT leaves 0.097051; TE leaves 0.139127; EE leaves 0.038892)\n  [REFUTED] Ⓕ⓷ the ranking is the same in TE and TT   -> restated by Ⓕ⓷ᵃ   (TE shift against TT amplitude)\n\n  Ⓕᵃ  THE SHAPE REFUTATIONS, RESTATED AS GATES\n  ------------------------------------------------------------------------------------------------------\n    TT  declared amplitude  reversed width      -> an ARTEFACT of the ordering\n    TE  declared shift      reversed shift      -> ROBUST\n    EE  declared amplitude  reversed width      -> an ARTEFACT of the ordering\n  [PASS] Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference   (TE shift (robust); TT amplitude (artefact); EE amplitude (artefact))\n  [PASS] Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is   (TT explains 0.902949; TE explains 0.860873; EE explains 0.961108)\n  [PASS] Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.748782` declared and `0.671643` reversed   (TE shift 0.748782 / 0.671643 against TT amplitude)\n  [PASS] Ⓔ⓵ every refuted registered call has a restatement that ran and passed   (5 refuted: Ⓕ⓵ᵃ; Ⓕ⓶ᵃ; Ⓕ⓷ᵃ; Ⓛ⓵ᵃ; Ⓛ⓶ᵃ)\n\n  22 arm(s), 0 failed, 5 refuted, 0 CAMB solve(s), 0.6 s\n"
+ },
+ "item": "① Δ re-formed",
+ "rebanked": {
+  "label": "r8002 leg, r8002 operators",
+  "rc": 1,
+  "shape": {
+   "additive": {
+    "delta_a": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": -0.16131744164923073,
+      "ell 30-200": 0.015470683641107246,
+      "ell 500-800": -0.23166249455347984
+     },
+     "by_spectrum": {
+      "EE": -0.026409380062235515,
+      "TE": -0.1827129017197897,
+      "TT": -0.43386495652981627
+     },
+     "cells": {
+      "EE ell 200-500": -0.0587735324418152,
+      "EE ell 30-200": 0.010233182842573747,
+      "EE ell 500-800": 0.00668724374255703,
+      "TE ell 200-500": -0.08575106407481078,
+      "TE ell 30-200": 0.02690878977461925,
+      "TE ell 500-800": -0.08039117896718723,
+      "TT ell 200-500": -0.016792845132604754,
+      "TT ell 30-200": -0.021671288976085754,
+      "TT ell 500-800": -0.15795855932884964
+     }
+    },
+    "delta_b": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": 0.09388215905582478,
+      "ell 30-200": -0.03989885057925504,
+      "ell 500-800": -0.015333341796623004
+     },
+     "by_spectrum": {
+      "EE": -0.05444991676726871,
+      "TE": -0.6717858064040235,
+      "TT": -0.33844682743925325
+     },
+     "cells": {
+      "EE ell 200-500": 0.09566027733300057,
+      "EE ell 30-200": -0.07730465577403393,
+      "EE ell 500-800": -0.05015636154009809,
+      "TE ell 200-500": -0.005266824373319478,
+      "TE ell 30-200": -0.05873742227162507,
+      "TE ell 500-800": -0.045629204660578564,
+      "TT ell 200-500": 0.0034887060961436836,
+      "TT ell 30-200": 0.09614322746640398,
+      "TT ell 500-800": 0.08045222440405364
+     }
+    },
+    "optima": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": 0.25519960070505554,
+      "ell 30-200": -0.05536953422036228,
+      "ell 500-800": 0.21632915275685685
+     },
+     "by_spectrum": {
+      "EE": -0.028040536705033203,
+      "TE": -0.4890729046842339,
+      "TT": 0.09541812909056302
+     },
+     "cells": {
+      "EE ell 200-500": 0.15443380977481577,
+      "EE ell 30-200": -0.08753783861660769,
+      "EE ell 500-800": -0.05684360528265512,
+      "TE ell 200-500": 0.08048423970149132,
+      "TE ell 30-200": -0.08564621204624431,
+      "TE ell 500-800": 0.03476197430660865,
+      "TT ell 200-500": 0.02028155122874844,
+      "TT ell 30-200": 0.11781451644248973,
+      "TT ell 500-800": 0.23841078373290328
+     }
+    },
+    "residual": {
+     "by_range": {
+      "ell 2-30": 0.0,
+      "ell 200-500": -0.4938509672888256,
+      "ell 30-200": -0.0916239791003816,
+      "ell 500-800": 0.5210149867915507
+     },
+     "by_spectrum": {
+      "EE": -0.34314165049028866,
+      "TE": 0.8287064488441149,
+      "TT": 0.10257324801041995
+     },
+     "cells": {
+      "EE ell 200-500": -0.3897229867118597,
+      "EE ell 30-200": 0.02739882037886217,
+      "EE ell 500-800": 0.04371558461410393,
+      "TE ell 200-500": -0.20615114053501146,
+      "TE ell 30-200": 0.053199191002035795,
+      "TE ell 500-800": 0.3895689717929861,
+      "TT ell 200-500": 0.10202315995804546,
+      "TT ell 30-200": -0.17222199048127954,
+      "TT ell 500-800": 0.08773043038446048
+     }
+    }
+   },
+   "b_over_residual": 1.8102596102942217,
+   "bank_bins_identical": true,
+   "bank_data_relative": 0.0,
+   "bins": 555,
+   "blind": true,
+   "camb_solves": 0,
+   "delta_a_matches_r7976": 0.0612594767986554,
+   "direction_agrees_with_r7976_to": 0.2032964800440844,
+   "failed": [
+    "Ⓢ⓶ the direction is the SAME vector r7976 used: the residual`s projection on it reproduces r7976`s `+0.79143453` to 1e-12",
+    "Ⓞ⓿ ⒜ reproduces r7976`s own `-0.70424672` to 1e-10, so the control is the same object",
+    "Ⓞ⓸ᵃ on ⒝ the reference`s own residual is NEGATIVE -- it PENALISES raising `Σ` where the instrument`s pays -- and ⒜ could not say so, having read it at the instrument`s parameters",
+    "Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one",
+    "Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location",
+    "Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference",
+    "Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is",
+    "Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.094586` declared and `0.050620` reversed",
+    "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+   ],
+   "item": "(1)-(3) form b, the subtraction, the ranges and the shapes",
+   "largest_readable_range_delta_a": "ell 500-800",
+   "largest_readable_range_residual": "ell 500-800",
+   "largest_template": {
+    "EE": "width",
+    "TE": "amplitude",
+    "TT": "amplitude"
+   },
+   "livelens": true,
+   "most_left_unexplained": 0.6362991126481389,
+   "node": 0.0,
+   "order_changes_the_shares_by": 0.5214651740714941,
+   "pol_dir": "pol_full",
+   "projection_delta_a": -0.6429872383118418,
+   "projection_delta_b": -1.064682550610545,
+   "projection_optima": -0.42169531229870405,
+   "projection_residual": 0.5881380463642462,
+   "ran": [
+    "Ⓛ⓿ `ell 2-30` holds ZERO bins on this mask and is reported as UNREADABLE, not as a zero",
+    "Ⓢ⓶ the direction is the SAME vector r7976 used: the residual`s projection on it reproduces r7976`s `+0.79143453` to 1e-12",
+    "Ⓢ⓵ cc66`s bank is on THIS mask bin for bin and carries the same data to 1e-12 relative",
+    "Ⓞ⓿ ⒜ reproduces r7976`s own `-0.70424672` to 1e-10, so the control is the same object",
+    "Ⓞ⓵ the two optima ADD to the shape difference rather than cancel it",
+    "Ⓞ⓶ ⒝ still carries more than half the residual`s pull, with the opposite sign",
+    "Ⓞ⓷ the optima`s contribution is smaller in magnitude than the shape difference",
+    "Ⓞ⓸ᵃ on ⒝ the reference`s own residual is NEGATIVE -- it PENALISES raising `Σ` where the instrument`s pays -- and ⒜ could not say so, having read it at the instrument`s parameters",
+    "Ⓞ⓹ᵃ and that is the SIGN r7977`s uncompensated pair reports from the other side, so the two readings agree rather than needing to be reconciled",
+    "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges",
+    "Ⓛ⓶ ⒜`s largest readable range below 800 is the SAME as the residual`s",
+    "Ⓛ⓷ in that range TE carries more of the residual`s pull than TT",
+    "Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one",
+    "Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location",
+    "Ⓕ⓿ the templates are NOT orthogonal, and the module shows it: the joint fit is reported order-free and the per-template shares move by 0.521465 between the declared order and its reverse",
+    "Ⓕ⓵ the SHIFT template takes the largest single share in that range",
+    "Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range",
+    "Ⓕ⓷ the ranking is the same in TE and TT",
+    "Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference",
+    "Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is",
+    "Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.094586` declared and `0.050620` reversed",
+    "Ⓔ⓵ every refuted registered call has a restatement that ran and passed"
+   ],
+   "range_bin_counts": {
+    "ell 2-30": {
+     "EE": 0,
+     "TE": 0,
+     "TT": 0,
+     "total": 0
+    },
+    "ell 200-500": {
+     "EE": 33,
+     "TE": 33,
+     "TT": 33,
+     "total": 99
+    },
+    "ell 30-200": {
+     "EE": 12,
+     "TE": 12,
+     "TT": 12,
+     "total": 36
+    },
+    "ell 500-800": {
+     "EE": 33,
+     "TE": 33,
+     "TT": 33,
+     "total": 99
+    }
+   },
+   "ranking_is_order_robust": {
+    "EE": true,
+    "TE": false,
+    "TT": false
+   },
+   "reference_residual_on_a": -0.05484919194759563,
+   "reference_residual_on_b": -0.4765445042462989,
+   "refuted": {
+    "Ⓕ⓵ the SHIFT template takes the largest single share in that range": "Ⓕ⓵ᵃ",
+    "Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges": "Ⓛ⓵ᵃ"
+   },
+   "revision": "r7978",
+   "seconds": 0.5713038444519043,
+   "shape_range": "ell 500-800",
+   "shapes": {
+    "EE": {
+     "bins": 33,
+     "joint_explained": 0.40215467260012705,
+     "left": 0.597845327399873,
+     "norm": 0.6013335161466665,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.08109506630744898,
+       "shift": 0.022853677328216908,
+       "width": 0.29820592896446085
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.1350456387851981,
+       "shift": 0.1297646038803761,
+       "width": 0.13734442993455218
+      }
+     }
+    },
+    "TE": {
+     "bins": 33,
+     "joint_explained": 0.5846621760777277,
+     "left": 0.41533782392227225,
+     "norm": 0.9096267575590289,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.49007062443586813,
+       "shift": 0.09458554426940069,
+       "width": 6.00737245893382e-06
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.01257078226310632,
+       "shift": 0.050620212370668397,
+       "width": 0.521471181443953
+      }
+     }
+    },
+    "TT": {
+     "bins": 33,
+     "joint_explained": 0.3637008873518611,
+     "left": 0.6362991126481389,
+     "norm": 0.7118756943474943,
+     "orders": {
+      "declared: shift, amplitude, width": {
+       "amplitude": 0.22187238305439788,
+       "shift": 0.010656747938389244,
+       "width": 0.13117175635907394
+      },
+      "reversed: width, amplitude, shift": {
+       "amplitude": 0.09590133529541962,
+       "shift": 0.007990545703076625,
+       "width": 0.2598090063533648
+      }
+     }
+    }
+   },
+   "unreadable_ranges": [
+    "ell 2-30"
+   ]
+  },
+  "stderr_tail": "",
+  "stdout_tail": "l`s   (the residual ell 500-800, ⒜ ell 500-800)\n  [PASS] Ⓛ⓷ in that range TE carries more of the residual`s pull than TT   (TE +0.38956897 against TT +0.08773043 in ell 500-800)\n\n    per spectrum in ell 500-800:   TT +0.08773043   TE +0.38956897   EE +0.04371558\n\n  Ⓛᵃ  THE RANGE REFUTATIONS, RESTATED AS GATES\n  ------------------------------------------------------------------------------------------------------\n  [FAIL] Ⓛ⓵ᵃ `ell 500-800` carries the pull, `ell 30-200` pulls the OTHER way and `ell 200-500` is nearly inert -- so below `ell 800` the pull is a 500-800 object and not a low-multipole one   (30-200 -0.09162398, 200-500 -0.49385097, 500-800 +0.52101499)\n  [FAIL] Ⓛ⓶ᵃ ⒜`s largest readable range is `ell 200-500`, DIFFERENT from the residual`s -- so the pull and the shape difference part in `ell` as well as in spectrum, and r7976`s `89` per cent is a fact about the TOTALS and not a co-location   (the residual peaks in ell 500-800 (+0.52101499) and ⒜ in ell 500-800 (-0.23166249))\n\n  ③  WHAT ⒜`s DIFFERENCE LOOKS LIKE IN ELL 500-800\n  ------------------------------------------------------------------------------------------------------\n    TT (33 bins):  joint explained 0.363701, left 0.636299\n      declared: shift, amplitude, width    shift 0.010657  amplitude 0.221872  width 0.131172\n      reversed: width, amplitude, shift    shift 0.007991  amplitude 0.095901  width 0.259809\n    TE (33 bins):  joint explained 0.584662, left 0.415338\n      declared: shift, amplitude, width    shift 0.094586  amplitude 0.490071  width 0.000006\n      reversed: width, amplitude, shift    shift 0.050620  amplitude 0.012571  width 0.521471\n    EE (33 bins):  joint explained 0.402155, left 0.597845\n      declared: shift, amplitude, width    shift 0.022854  amplitude 0.081095  width 0.298206\n      reversed: width, amplitude, shift    shift 0.129765  amplitude 0.135046  width 0.137344\n  [PASS] Ⓕ⓿ the templates are NOT orthogonal, and the module shows it: the joint fit is reported order-free and the per-template shares move by 0.521465 between the declared order and its reverse   (the largest share moved by 0.521465 between the two orders)\n  [REFUTED] Ⓕ⓵ the SHIFT template takes the largest single share in that range   -> restated by Ⓕ⓵ᵃ   (TT amplitude; TE amplitude; EE width)\n  [PASS] Ⓕ⓶ the three together leave more than 25 per cent of ⒜`s norm unexplained in that range   (TT leaves 0.636299; TE leaves 0.415338; EE leaves 0.597845)\n  [PASS] Ⓕ⓷ the ranking is the same in TE and TT   (TE amplitude against TT amplitude)\n\n  Ⓕᵃ  THE SHAPE REFUTATIONS, RESTATED AS GATES\n  ------------------------------------------------------------------------------------------------------\n    TT  declared amplitude  reversed width      -> an ARTEFACT of the ordering\n    TE  declared amplitude  reversed width      -> an ARTEFACT of the ordering\n    EE  declared width      reversed width      -> ROBUST\n  [FAIL] Ⓕ⓵ᵃ the shift is largest only in `TE`, and `TE` is the ONLY spectrum whose ranking survives reversing the order -- so `TT`s and `EE`s rankings are artefacts of the ordering and are not facts about the difference   (TE amplitude (robust); TT amplitude (artefact); EE width (robust))\n  [FAIL] Ⓕ⓶ᵃ the three leave only `4` to `14` per cent, so the difference IS these three shapes and the next question is which parameter moves them, not what the fourth shape is   (TT explains 0.363701; TE explains 0.584662; EE explains 0.402155)\n  [FAIL] Ⓕ⓷ᵃ the ranking DIFFERS between TE and TT, and the one order-free statement is that `TE`s largest single share is the shift -- `0.094586` declared and `0.050620` reversed   (TE shift 0.094586 / 0.050620 against TT amplitude)\n  [FAIL] Ⓔ⓵ every refuted registered call has a restatement that ran and passed   (unasserted: Ⓛ⓵ `ell 200-500` carries the largest share of the residual`s pull among the readable ranges, Ⓕ⓵ the SHIFT template takes the largest single share in that range)\n\n  22 arm(s), 9 failed, 2 refuted, 0 CAMB solve(s), 0.6 s\n"
+ },
+ "revision": "r8002",
+ "shape_json_restored": true,
+ "shape_json_sha_after": "84ae80f7113f564abce509fef43c8d8f56297679f57cf65093027560831a1b82",
+ "shape_json_sha_before": "84ae80f7113f564abce509fef43c8d8f56297679f57cf65093027560831a1b82"
+}

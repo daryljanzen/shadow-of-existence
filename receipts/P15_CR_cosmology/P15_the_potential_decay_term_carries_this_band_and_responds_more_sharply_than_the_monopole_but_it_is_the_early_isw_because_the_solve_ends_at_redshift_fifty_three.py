@@ -219,28 +219,49 @@ try:
 except Exception as _e:                                                      # pragma: no cover
     _bg = dict(error='%s: %s' % (type(_e).__name__, _e))
 #: ⛭ `r7994+60`: the two conformal times are figures OFF THE LIVE BACKGROUND, and the background
-#:   now has TWO reachable states — `ORPHYS=0`, the radiation this arm was registered on, and the
-#:   adopted default, which raises the photon density formed from the measured temperature.  The
-#:   standing guard says a defence against the tree changing has to ENUMERATE the states it may
-#:   produce and that a disjunction beats a pin, so both states are listed and the live pair must
-#:   be ONE of them.  ⛔ *A THIRD state — any other change to the background — still reddens this,
-#:   which is the failability the enumeration keeps.*  The clause the arm reasons FROM is unchanged
-#:   and is asserted directly: the solve ends above `z = 50` and spans under a fifth of `eta_0`.
-_ETA_STATES = ((1892.4135, 14144.5433, '`ORPHYS=0`, the radiation this arm was registered on'),
-               (1892.1950, 14144.2993, 'the adopted default, `r7994+60`'))
-_eta_state = [w for e, z, w in _ETA_STATES
+#:   now has more than one reachable state.  The standing guard says a defence against the tree
+#:   changing has to ENUMERATE the states it may produce and that a disjunction beats a pin, so the
+#:   states are listed and the live triple must be ONE of them.  ⛔ *A state NOT on this list — any
+#:   other change to the background — still reddens this, which is the failability the enumeration
+#:   keeps.*  The clause the arm reasons FROM is unchanged and is asserted directly: the solve ends
+#:   above `z = 50` and spans under a fifth of `eta_0`.
+#: ⛭⛭ `r8002+60` ADDS THE THIRD STATE, and it also moves `z_end`, which the first form of this arm
+#:   PINNED outside the enumeration at `53.545 ± 5e-04` — so the pin, not the disjunction, is what
+#:   the retirement broke.  *`Z_REC` is no longer the literal `1089.9` but this instrument's own
+#:   `tau = 1` crossing, and `ETA_END` is set from the epoch, so retiring it moves where the solve
+#:   ends: `eta_end` by `-0.0204` and `z_end` by `+1.047e-03`, with `eta_0` unmoved.*  ⇒ `z_end`
+#:   therefore joins the state tuple rather than standing as a pin beside it, which is the same
+#:   correction the guard asks for and which this arm had made for two of its three figures only.
+#: ⛭⛭ AND IT IS ENUMERATED AS A PRODUCT, not as a list that happens to have grown.  Two switches
+#:   reach this background and they are independent, so the states it may produce are the FOUR
+#:   combinations, each measured here and none inferred from the other axis:
+#:
+#:       radiation \ epoch        literal `1089.9`            retired (`tau = 1`)
+#:       `ORPHYS=0`               1892.4134729838             1892.3989025004
+#:       adopted (`r7994+60`)     1892.1950418261             1892.1746103620   <- the default
+#:
+#:   ⌗ *The first form of this arm listed the radiation axis alone and PINNED `z_end` beside it, so
+#:   it could not survive a change on the other axis at all; `r8002`'s retirement is what exposed
+#:   that, and the product is what the guard was asking for in the first place.*
+_ETA_STATES = ((1892.4135, 14144.5433, 53.5450, '`ORPHYS=0` at the literal epoch — the pair this '
+                                                'arm was registered on'),
+               (1892.3989, 14144.5433, 53.5457, '`ORPHYS=0` at the RETIRED epoch'),
+               (1892.1950, 14144.2993, 53.5450, 'the adopted radiation at the literal epoch'),
+               (1892.1746, 14144.2993, 53.5460, 'the adopted radiation at the RETIRED epoch, '
+                                                '`r8002+60` — the live default'))
+_eta_state = [w for e, z, zz, w in _ETA_STATES
               if 'error' not in _bg and abs(_bg['eta_end'] - e) < 5e-03
-              and abs(_bg['eta_0'] - z) < 5e-03]
+              and abs(_bg['eta_0'] - z) < 5e-03 and abs(_bg['z_end'] - zz) < 5e-04]
 check('Ⓓ① the support the registration wrote down is re-derived from the instrument\'s own background '
       'here, not quoted from this revision\'s prose: the solve ends at a conformal time whose '
       'redshift is above fifty while today is zero, so the source spans a small fraction of the '
       'conformal time to today and the epoch that generates the LATE ISW is outside it',
       'error' not in _bg and len(_eta_state) == 1
-      and abs(_bg['z_end'] - 53.545) < 5e-04
+      and _bg['z_end'] > 50.0
       and _bg['eta_end'] / _bg['eta_0'] < 0.20,
       ('eta_end %.4f (z %.4f), eta_0 %.4f, a fraction %.4f of it, which is %s'
        % (_bg['eta_end'], _bg['z_end'], _bg['eta_0'], _bg['eta_end'] / _bg['eta_0'],
-          _eta_state[0] if len(_eta_state) == 1 else 'NEITHER of the two states this background has'))
+          _eta_state[0] if len(_eta_state) == 1 else 'NONE of the %d states this background is enumerated over' % len(_ETA_STATES)))
       if 'error' not in _bg else _bg['error'])
 
 #: ⛭ the generator is tested by WHAT IT PRODUCED, not by what its text says. An earlier version of

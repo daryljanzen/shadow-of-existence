@@ -38,7 +38,11 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
-OUTDIR = os.path.join(HERE, 'pp_L2500')
+#: ⛭⛭ `r8002`+60 — THE PATHS ARE SETTABLE, so a LEG can be put where the landed composite
+#:   is.  *Every default below is the path this file already used, so an unset environment
+#:   reaches the landed behaviour exactly; `r8002`'s `Ⓑ⓪` gates that by rebuilding the
+#:   landed grid with the knobs unset and comparing it to the committed one.*
+OUTDIR = os.environ.get('PPL2500') or os.path.join(HERE, 'pp_L2500')
 LMAX = 2500
 N_ADD = 24
 CARRY_BAR = 1e-11
@@ -68,6 +72,11 @@ def declared_for(bf):
     return extra, hits
 TAGS = ('S006', 'S015', 'S030', 'S045', 'S060', 'Sm06', 'Sm12',
         'H0p', 'H0m', 'OMp', 'OMm', 'NSp', 'NSm', 'WBp', 'WBm')
+#: ⛭ `r8002`: `S000` is NOT in the tuple above because `r7964` extended it and this file was
+#:   written for the other fifteen.  A leg needs its own `S000`, so the set is settable -- and the
+#:   DEFAULT is the fifteen, unchanged, so nothing about the landed run moves.
+TAGS = tuple(t.strip() for t in os.environ['PPTAGS'].split(',') if t.strip()) \
+    if os.environ.get('PPTAGS') else TAGS
 
 
 def sha(path):
@@ -79,6 +88,9 @@ def sha(path):
 
 
 def bank_of(tag):
+    src = os.environ.get('PPSRC')
+    if src:
+        return os.path.join(src, 'lcdm_%s.json' % tag)
     return glob.glob(os.path.join(BW, 'r7884_60_*', '_legs', 'pp_full', 'lcdm_%s.json' % tag))[0]
 
 

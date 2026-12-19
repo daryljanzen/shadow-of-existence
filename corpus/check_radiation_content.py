@@ -33,6 +33,14 @@ removed and every setting collapsed onto one number.
 ⌗ The background is built with the cheap switches (`NOPROJ`, `NK=1`) so this costs seconds, and at
 `MNU=0`, which is where the order states the requirement.
 
+⛭⛭ ** SINCE `r8002` ② THE HELIUM READS PIN `ZREC` TO THE LITERAL, AND THE REASON IS A FINDING. **
+That revision retired the literal epoch for the instrument's own `tau = 1` crossing.  Helium moves
+the ionisation history, the history moves the crossing, and `r_s` is integrated UP TO the crossing,
+so four helium settings now give four sound horizons.  *`r7984`'s claim -- that helium reaches the
+damping scale and not the sound horizon -- is a claim about the sound SPEED and is read at a fixed
+epoch; it is read at one here.  What the retirement opened is measured beside it, in `⓼ᵇ`, rather
+than being absorbed into a looser `⓼`.*
+
 rc=0 green, rc=1 red.  Imports the live module in three subprocesses; writes nothing.
 """
 import os
@@ -135,9 +143,21 @@ def main():
     #:   default's presence.*  ⌗ The gate's NAME is unchanged because renaming a registered gate
     #:   means editing `.github/workflows/gates.yml`, which this seat does not do; what it covers is
     #:   both of the defaults the reference forced, and it says so here.
+    #: ⛭⛭⛭ `r8002`+60 — ** THESE FOUR READS ARE PINNED TO THE LITERAL EPOCH, AND THAT IS THE
+    #:    REPAIR THE RETIREMENT FORCED, NOT A WEAKENING. **  *`r8002` ② retired the literal
+    #:    `Z_REC = 1089.9` in favour of the instrument's own `tau = 1` crossing.  Helium moves the
+    #:    ionisation history, the history moves the crossing, and `r_s` is integrated UP TO the
+    #:    crossing -- so with the epoch computed, four helium settings give four sound horizons and
+    #:    `⓼` below went red on a claim that was never about the sound SPEED.*
+    #:   ⇒ ** The clause the `Y_He` adoption reasons from is that helium enters the ionisation
+    #:     history and the opacity and NOT the sound speed, and that clause is read at a FIXED
+    #:     epoch.**  So it is read at a fixed epoch here, explicitly, and `⓼ᵇ` measures separately
+    #:     what the retirement opened: helium's reach into `r_s` THROUGH the epoch.
     hgot = {}
-    for label, extra in (('YHE unset', {}), ('YHE=literal', {'YHE': 'literal'}),
-                         ('YHE=bbn', {'YHE': 'bbn'}), ('YHE=0.2454', {'YHE': '0.2454'})):
+    for label, extra in (('YHE unset', {'ZREC': 'literal'}),
+                         ('YHE=literal', {'YHE': 'literal', 'ZREC': 'literal'}),
+                         ('YHE=bbn', {'YHE': 'bbn', 'ZREC': 'literal'}),
+                         ('YHE=0.2454', {'YHE': '0.2454', 'ZREC': 'literal'})):
         hgot[label] = read(label, extra)
         if hgot[label] is None:
             arm('the background builds for `%s`' % label, False)
@@ -159,6 +179,25 @@ def main():
         len({v['rs'] for v in (hu, hl, hb, hx)}) == 1
         and len({round(v['kd'], 14) for v in (hu, hl)}) == 2,
         'r_s %.10f everywhere; k_D %.10f against %.10f' % (hu['rs'], hu['kd'], hl['kd']))
+    #: ⛭⛭ `r8002`+60 — WHAT THE RETIREMENT OPENED, MEASURED RATHER THAN LEFT AS A SENTENCE.
+    egot = {}
+    for label, extra in (('YHE=literal, epoch computed', {'YHE': 'literal'}),
+                         ('YHE=bbn, epoch computed', {'YHE': 'bbn'})):
+        egot[label] = read(label, extra)
+        if egot[label] is None:
+            arm('the background builds for `%s`' % label, False)
+            return 1
+        print('    %-28s  Y_P %.10f   r_s %.10f   k_D %.10f'
+              % (label, egot[label]['yp'], egot[label]['rs'], egot[label]['kd']))
+    el, eb = egot['YHE=literal, epoch computed'], egot['YHE=bbn, epoch computed']
+    arm('⓼ᵇ and with the literal epoch RETIRED (`r8002` ②) helium DOES reach the sound horizon -- '
+        'through the epoch and only through it, because the crossing `r_s` is integrated to is read '
+        'off a history helium moves. ⌗ *So `⓼`\'s separation is a statement about the sound SPEED, '
+        'true at any fixed epoch, and NOT about `r_s` as the instrument now reports it; the two are '
+        'different claims and this gate makes both of them.*',
+        el['rs'] != eb['rs'] and hl['rs'] == hb['rs'],
+        'computed epoch: %.10f against %.10f, %+.8f per cent; pinned: identical to the last bit'
+        % (eb['rs'], el['rs'], 100.0 * (eb['rs'] / el['rs'] - 1.0)))
     arm('⓽ and THIS half of the gate can fail too: the two helium settings return two different '
         'damping scales, so a tree where the switch had been removed and they collapsed onto one '
         'would be caught here',
@@ -207,7 +246,7 @@ def main():
         'r_s %.10f against %.10f, %+.8f per cent apart'
         % (p1['rs'], p0['rs'], 100.0 * (p1['rs'] / p0['rs'] - 1.0)))
 
-    print('\n  %d arm(s) checked, %d failed' % (12, len(FAILS)))
+    print('\n  %d arm(s) checked, %d failed' % (13, len(FAILS)))
     if FAILS:
         print('  ⛔ THE INSTRUMENT`S RADIATION, PHOTON OR HELIUM CONTENT IS NOT WHAT `r7981`, '
               '`r7987`, `r7991` AND `r7993` RULED.')

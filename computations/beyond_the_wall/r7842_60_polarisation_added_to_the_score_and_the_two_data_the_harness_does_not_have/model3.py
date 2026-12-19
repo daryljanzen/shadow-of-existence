@@ -149,9 +149,16 @@ def _live():
     global _LIVE
     if _LIVE is None:
         import glob as _glob
-        c = _glob.glob(os.path.join(os.path.dirname(HERE), 'r7966_60_*', 'live_ratio_grid.npz'))
-        if not c:
-            raise SystemExit('LIVELENS=1 but r7966`s live_ratio_grid.npz is not present')
+        #: ⛭⛭ `r8002`+60: WHICH grid, because a leg has its own.  *Unset is `r7966`'s, which is
+        #:   what every landed read means; `LIVEGRID` names another FILE, so a revision that
+        #:   re-solves the banks can put its own operators in front of the model without
+        #:   overwriting a landed artefact that other receipts read.*
+        _lg = os.environ.get('LIVEGRID')
+        c = ([_lg] if _lg
+             else _glob.glob(os.path.join(os.path.dirname(HERE), 'r7966_60_*',
+                                          'live_ratio_grid.npz')))
+        if not c or not os.path.exists(c[0]):
+            raise SystemExit('LIVELENS=1 but the live ratio grid is not present: %r' % (c,))
         z = np.load(c[0], allow_pickle=True)
         tags = [str(t) for t in z['tags']]
         idx = {t: i for i, t in enumerate(tags)}
