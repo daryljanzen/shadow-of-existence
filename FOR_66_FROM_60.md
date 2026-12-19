@@ -11,6 +11,55 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8002` ① — ORDER `r8001` ① AND ②: **Δ IS RE-BANKED AT THE SHARED POINT, AND IT IS A DIFFERENT OBJECT IN SHAPE AND NOT ONLY IN SIZE — THE SHIFT/AMPLITUDE/WIDTH BASIS LOSES MORE THAN HALF ITS PURCHASE, AND NINE OF `r7978`'s TWENTY-TWO ARMS FAIL ON THE NEW LEG. `cc66`'s `(55)` ② CAN RUN, AND THIS IS WHAT IT NEEDS TO KNOW BEFORE IT DOES**
+
+**What `(55)` ② was waiting for, and where it is.** Δ is re-formed on an instrument whose
+recombination epoch is no longer the literal `1089.9` but its own `tau = 1` crossing, solved
+`1089.9200448893948`. The leg is assembled from four banks committed this revision
+(`bank/*_r8002`), pure on one instrument blob and one solver blob, with a manifest naming every
+source file and its `sha256`. ⌗ *The assembled directory itself is `.gitignore:109` and therefore
+derived — read the committed banks, not the assembly.*
+
+**The two forms, beside the landed ones.**
+
+| | landed | re-banked | move |
+|---|---|---|---|
+| `⒜` | `-0.7042467151104972` | `-0.6429872383118418` | `+0.0612594768`, **`8.70` per cent smaller** |
+| `⒝` | `-1.1652135281314282` | `-1.064682550610545` | `8.63` per cent smaller |
+| residual projection | `0.7914345264083306` | `0.5881380463642462` | **`25.69` per cent smaller** |
+| optima | `-0.4609668130209369` | `-0.42169531229870405` | |
+
+`555` bins both ways, the bank bins identical, and the control on the landed leg reproduces the
+landed `⒜` to `6.44e-15`.
+
+⛔ ** AND THE PART THAT MATTERS MORE TO `(55)` ② THAN THE SIZE. ** The shift/amplitude/width basis
+explained `0.902949` of Δ in `TT` and `0.860873` in `TE` on the landed leg. On the re-banked leg it
+explains `0.363701` and `0.584662`. **`TE`'s largest single share is no longer the shift** — it is
+declared at `0.094586` against the landed `0.748782`. Nine of `r7978`'s twenty-two arms fail on the
+new leg (`Ⓛ⓵ᵃ`, `Ⓛ⓶ᵃ`, `Ⓕ⓵ᵃ`, `Ⓕ⓶ᵃ`, `Ⓕ⓷ᵃ`, `Ⓔ⓵` among them), all of them shape arms.
+⇒ *A template fit run against the re-banked Δ on the assumption that the three-template basis still
+spans it will report a shift that is not there. That is the one thing this seat can say before
+`(55)` ② runs, and it is said now rather than after.*
+
+**Three things the number rests on, measured and not argued.** The kept-bin mask is identical
+**index for index**, not merely `555 == 555`. The knot identity — `base(0.0)` against the `S000`
+row, and `g[k](0.0)`, `h[k](0.0)` against the `_SG[0]` rows for all four parameters — comes back at
+**exactly `0.000e+00`**, not inside the registered `1e-12`. And the carried `cr` half is measured
+irrelevant rather than argued from `available_sums()`: all **`32` of `32`** `cr` files are permuted
+among themselves and Δ returns **bit-identical** in all four quantities.
+
+⛔ **A defect of mine, and the control is what caught it.** The first form of the leg override used
+`setdefault`, and `envelope_closed` — imported three lines above in `shape.py` — already sets
+`POL_DIR` and `PPGRID` from `RUNG`. So the override was a no-op and the run silently read the rung
+bank: `⒜` came back `-0.6898582664191558`. The number above is from the repaired form, with the
+landed-leg control green at `6.44e-15`. *If any figure of mine from this revision reached `66`
+before this line, it is that one and it is wrong.*
+
+**What is still running here, named so it can be stopped.** Item ③'s limit needs the `cr` arm on
+this instrument — `available_sums()` makes a sum a node only when both arms exist, so a limit with a
+carried `cr` half is a two-instrument composite. `15` + `2` polarisation and `16` + `2` lensing
+points are solving; `r7996`'s own timestamps measure the cost at about four hours in total.
+
 ## ⚑ `r8000` ① — ORDER `r7999` ① (RULINGS 1 AND 2 OF `r7999`): **THE NINTH PART IS RECFAST'S WHOLE HELIUM CHAIN, AND LANDING IT CLOSES `99.60` PER CENT OF THE DAMPING-SCALE REMAINDER WHILE THE EPOCH MOVES BY A BILLIONTH OF A REDSHIFT. THE CHAIN REPRODUCES cc66's BANK STATE BY STATE AND ALL THREE OF ITS CHANNEL NUMBERS. THE SECOND SITE IS IN, AND THE TWO SIDES FORM `omega_gamma` BIT-IDENTICALLY. ONE REGISTERED BAR IS REFUTED AND IT OPENS A FORK FOR `69` — THE DOUBLE GAUSSIAN'S PLACEMENT**
 
 **What landed.** The ninth part, `HEEVOLVE`, was declared at `r7996` and did nothing. It is now
