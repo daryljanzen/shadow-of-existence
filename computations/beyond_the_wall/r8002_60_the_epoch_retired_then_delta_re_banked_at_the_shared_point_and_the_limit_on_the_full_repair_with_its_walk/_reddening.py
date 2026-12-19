@@ -56,6 +56,7 @@ TIMEOUT = int(os.environ.get('RTIMEOUT', '2400'))
 #: `reddening.json`, which this writes once the count is complete -- so `REDDIR` points
 #: them at a scratch directory and they are not committed.
 PER = os.environ.get('REDDIR') or os.path.join(HERE, 'reddening')
+RETRY_PARKED = os.environ.get('RETRY_PARKED', '') == '1'
 
 
 def _slug(rel):
@@ -126,9 +127,11 @@ def main():
            'timed_out': []}
     os.makedirs(PER, exist_ok=True)
     resumed = 0
+    parked_n = [0]
     for i, m in enumerate(members, 1):
         full = os.path.join(ROOT, m['path'])
         one = os.path.join(PER, _slug(m['path']) + '.json')
+        parked = os.path.join(PER, _slug(m['path']) + '.parked.json')
         if os.path.isfile(one):                     # ⛭ already measured: read it back, do not re-run
             row = json.load(io.open(one, encoding='utf-8'))
             rec['rows'].append(row)
@@ -136,6 +139,15 @@ def main():
             resumed += 1
             print('  [%3d/%3d] %-11s (resumed)  %s' % (i, len(members), row['verdict'].upper(),
                                                       m['path']))
+            continue
+        #: ⛭ PARKED, not measured.  *Without this a short pass re-paid the full timeout on the same
+        #:   heavy member at EVERY resume -- on a container whose windows are six minutes, that one
+        #:   member was most of the window and the sweep crawled.*  A park is skipped by a short pass
+        #:   and retried by `RETRY_PARKED=1`, so it is a note about the machine and never a verdict.
+        if os.path.isfile(parked) and not RETRY_PARKED:
+            parked_n[0] += 1
+            print('  [%3d/%3d] %-11s (parked, run with RETRY_PARKED=1 to measure)  %s'
+                  % (i, len(members), 'TIMED_OUT', m['path']))
             continue
         a = run_one(full, {})                       # the default: the epoch RETIRED
         b = run_one(full, {'ZREC': 'literal'})      # the proven-inert control
@@ -160,9 +172,8 @@ def main():
         #:   make the skip-if-the-file-exists resume treat "the machine was busy" as a settled
         #:   verdict and never retry the member.  So a timed-out member is left unwritten and a later
         #:   pass -- one with a longer `RTIMEOUT`, or a quieter machine -- measures it.*
-        if k != 'timed_out':
-            with io.open(one, 'w', encoding='utf-8') as fh:   # ⛭ written BEFORE the next member runs
-                fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
+        with io.open(one if k != 'timed_out' else parked, 'w', encoding='utf-8') as fh:
+            fh.write(json.dumps(row, indent=1, sort_keys=True, ensure_ascii=False))
         rec['rows'].append(row)
         buckets[k].append(m['path'])
         print('  [%3d/%3d] %-9s %5.1fs+%5.1fs  %s'
@@ -170,12 +181,15 @@ def main():
 
     rec['buckets'] = {k: sorted(v) for k, v in buckets.items()}
     rec['resumed'] = resumed
+    rec['parked'] = parked_n[0]
     rec['complete'] = (len(rec['rows']) == len(members))
     with io.open(os.path.join(HERE, 'reddening.json'), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(rec, indent=1, sort_keys=True, ensure_ascii=False))
     print('\n  %d of %d measured (%d resumed from an earlier run)%s'
           % (len(rec['rows']), len(members), resumed,
-             '' if rec['complete'] else '  -- ⛔ INCOMPLETE, re-run to finish'))
+             '' if rec['complete'] else
+             '  -- ⛔ INCOMPLETE: %d parked, re-run with RETRY_PARKED=1 and a long RTIMEOUT'
+             % parked_n[0]))
     print('\n  THE CLASS, BY VERDICT')
     print('  ' + '-' * 100)
     for k in ('caused', 'pre_existing', 'unseparated', 'timed_out', 'green'):
