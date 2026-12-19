@@ -18,3 +18,4 @@
   cr Sm06 rc=0
   cr S006 rc=0
   cr S015 rc=0
+  cr Sm12 rc=0
