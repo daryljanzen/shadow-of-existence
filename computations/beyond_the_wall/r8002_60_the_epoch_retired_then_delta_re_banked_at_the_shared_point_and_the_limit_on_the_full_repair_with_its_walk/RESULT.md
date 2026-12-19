@@ -315,3 +315,28 @@ first swap rotated only the 16 sum-node files and left the 8 direction files unt
 perturbation did not cover the half the claim is about, and a `cr` direction leaking into Δ would
 have passed it. The driver now asserts the count, which is what makes the second form a measurement
 of the whole carry rather than of a sample of it.
+
+### ⛭⛭ Ⓑ⑤ — THE BANK'S OWN SELF-CONSISTENCY FLOOR IS **EXACTLY ZERO**, AND EVERY BOUND ABOVE IS READ AGAINST IT
+
+Every number in `Ⓐ③` and `Ⓑ④` is a difference between two solves, so "is this difference real" has
+no answer until the bank's repeatability is a **number**. `lcdm_S000` was therefore solved a second
+time **on the same configuration** — the banked directory copied, that one point deleted from the
+copy, and `r7870`'s own `gen_pol_nufd_only.sh` pointed at it, so the second solve takes the same
+invocation, environment and thread pinning as the first rather than a retyped command's.
+
+| save | arrays | every array bit-identical | worst relative |
+|---|---|---|---|
+| `POLSAVE` (`lcdm_S000.npz`) | `D_M`, `Dl`, `Dl_EE`, `Dl_TE`, `l_A`, `ls`, `n_modes`, `ns`, `r_s`, + `arm`, `config`, `sliced` | **yes** | `0.000000e+00` |
+| `SAVE` (`lcdm_S000_tt.npz`) | `D_M`, `Dl`, `l_A`, `ls`, `r_s`, + `arm`, `config` | **yes** | `0.000000e+00` |
+
+⇒ **The floor is `0.000000e+00`** on this point, this configuration, this machine, with the threads
+pinned. `Ⓐ③`'s worst spectrum move — `1.999352e-03` relative, `TE` at `ℓ 1588` — therefore sits
+`1.999e-03` **above** a floor of zero, and the reorder that put item ② before item ① is licensed by
+a measurement rather than by the assumption that the solver is deterministic.
+
+⛭ **And one thing this pair says that the pair in `Ⓐ③` could not.** The two solves here carry
+byte-identical `config` records — which is correct, since nothing about them differs. But `Ⓐ③`'s
+two `lcdm_S000` solves, which differ by `1.999e-03` relative in `TE`, **also** carry byte-identical
+`config` records. ⇒ *So `config`'s byte-identity is byte-identity whether or not the physics moved:
+it discriminates nothing, and the provenance gap named in premise ⓪ is not a missing field but a
+field that cannot distinguish the two cases at all.*
