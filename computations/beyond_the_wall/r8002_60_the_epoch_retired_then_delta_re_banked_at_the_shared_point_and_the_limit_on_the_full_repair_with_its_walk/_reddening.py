@@ -1,0 +1,138 @@
+# -*- coding: utf-8 -*-
+"""r8002 (60) Ⓐ⑥ — THE EPOCH RETIREMENT'S REDDENING CLASS, ENUMERATED BY EXECUTION.
+
+Not "a sample of the receipts that look relevant": the class is built from the IMPORT GRAPH and
+then every member is RUN.  `r7988`'s lesson, carried: a sweep that tests a sample reports the
+sample's colour and calls it the tree's.
+
+** THE DISCRIMINATOR IS THE RETIREMENT'S OWN KNOB, WHICH IS WHY NO CHECKOUT IS NEEDED. **
+`ACOUSTIC_two_arm.Z_REC` is `Z_REC_LITERAL` under `ZREC=literal` and the computed `tau = 1`
+crossing otherwise, and `r7994`'s full-precision panel is bit-identical on both arms at
+`ZREC=literal`.  So each member is run TWICE on ONE tree:
+
+    red at `ZREC=literal` too   ->  PRE-EXISTING.  Not this change's, not inherited, named as such.
+    green at `ZREC=literal`, red at the default  ->  CAUSED BY THE RETIREMENT.  This revision's.
+    green at both               ->  not in the class after all, and the reason is recorded.
+
+⛔ ** TWO OF MINE ARE ALREADY RED AND MUST NOT BE INHERITED. **  `P15_the_baryons_never_clustered...`
+and `P15_the_recorded_parameter_widths...` were red before the instrument change.  The two-arm run
+is what establishes that rather than asserting it, and a run that cannot separate them is reported
+as unseparated instead of being read either way.
+
+    python3 _reddening.py                 the whole class, both arms
+    python3 _reddening.py --list          the class only, without running it
+    N=<k> python3 _reddening.py           the first k members, for a timed probe
+"""
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+BW = os.path.dirname(HERE)
+ROOT = os.path.dirname(os.path.dirname(BW))
+RECEIPTS = os.path.join(ROOT, 'receipts')
+INSTRUMENT = 'ACOUSTIC_two_arm'
+#: the names the instrument publishes that a receipt can read WITHOUT importing it
+FIGURES = ('Z_REC', 'ETA_LS', 'eta_rec', 'R_S', 'L_A', 'D_M', 'kD2inv_of', 'rs_stack_of',
+           'tau_of', 'vis_of', 'xe_history', 'RD_diffusion_direct')
+TIMEOUT = int(os.environ.get('RTIMEOUT', '900'))
+
+
+def py_files(d):
+    out = []
+    for dp, _dn, fn in os.walk(d):
+        if '__pycache__' in dp:
+            continue
+        out += [os.path.join(dp, f) for f in fn if f.endswith('.py')]
+    return sorted(out)
+
+
+def classify(path):
+    """why this file is in the class, or None -- read from its SOURCE, not from a name pattern"""
+    try:
+        src = io.open(path, encoding='utf-8', errors='replace').read()
+    except OSError:
+        return None
+    why = []
+    if re.search(r'\b(import|from)\s+%s\b' % INSTRUMENT, src):
+        why.append('imports the instrument')
+    elif INSTRUMENT in src:
+        why.append('names the instrument (path, blob or string)')
+    hits = [f for f in FIGURES if re.search(r'\b%s\b' % re.escape(f), src)]
+    if hits:
+        why.append('reads %s' % ', '.join(hits[:6]))
+    return ' / '.join(why) if why else None
+
+
+def run_one(path, env_extra):
+    env = dict(os.environ)
+    env.update(OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1', MKL_NUM_THREADS='1',
+               NUMEXPR_NUM_THREADS='1')
+    env.update(env_extra)
+    t0 = time.time()
+    try:
+        p = subprocess.run([sys.executable, path], cwd=os.path.dirname(path), env=env,
+                           capture_output=True, text=True, timeout=TIMEOUT)
+        return {'rc': p.returncode, 'secs': round(time.time() - t0, 1),
+                'tail': (p.stdout[-600:] + p.stderr[-600:])[-900:]}
+    except subprocess.TimeoutExpired:
+        return {'rc': None, 'secs': round(time.time() - t0, 1), 'tail': 'TIMEOUT'}
+
+
+def main():
+    members = []
+    for p in py_files(RECEIPTS):
+        why = classify(p)
+        if why:
+            members.append({'path': os.path.relpath(p, ROOT), 'why': why})
+    print('  %d receipt(s) in the class, built from the import graph and the published names'
+          % len(members))
+    if '--list' in sys.argv:
+        for m in members:
+            print('    %-96s  %s' % (m['path'], m['why']))
+        return 0
+    n = int(os.environ.get('N', '0'))
+    if n:
+        members = members[:n]
+        print('  ⌗ N=%d: a TIMED PROBE over the first %d, not the enumeration' % (n, n))
+
+    rec = {'revision': 'r8002', 'item': 'Ⓐ⑥ the reddening class', 'members': len(members),
+           'timeout_s': TIMEOUT, 'rows': []}
+    buckets = {'pre_existing': [], 'caused': [], 'green': [], 'unseparated': []}
+    for i, m in enumerate(members, 1):
+        full = os.path.join(ROOT, m['path'])
+        a = run_one(full, {})                       # the default: the epoch RETIRED
+        b = run_one(full, {'ZREC': 'literal'})      # the proven-inert control
+        ok_a, ok_b = (a['rc'] == 0), (b['rc'] == 0)
+        if ok_a and ok_b:
+            k = 'green'
+        elif not ok_a and not ok_b:
+            k = 'pre_existing'
+        elif ok_b and not ok_a:
+            k = 'caused'
+        else:
+            k = 'unseparated'                       # red only with the retirement OFF
+        row = dict(m, default=a, literal=b, verdict=k)
+        rec['rows'].append(row)
+        buckets[k].append(m['path'])
+        print('  [%3d/%3d] %-9s %5.1fs+%5.1fs  %s'
+              % (i, len(members), k.upper(), a['secs'], b['secs'], m['path']))
+
+    rec['buckets'] = {k: sorted(v) for k, v in buckets.items()}
+    with io.open(os.path.join(HERE, 'reddening.json'), 'w', encoding='utf-8') as fh:
+        fh.write(json.dumps(rec, indent=1, sort_keys=True, ensure_ascii=False))
+    print('\n  THE CLASS, BY VERDICT')
+    print('  ' + '-' * 100)
+    for k in ('caused', 'pre_existing', 'unseparated', 'green'):
+        print('    %-13s %3d' % (k, len(buckets[k])))
+        for p in sorted(buckets[k])[:40 if k != 'green' else 0]:
+            print('        %s' % p)
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

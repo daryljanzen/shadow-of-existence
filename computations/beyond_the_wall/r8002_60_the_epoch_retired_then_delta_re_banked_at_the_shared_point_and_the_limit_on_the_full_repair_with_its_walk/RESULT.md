@@ -256,3 +256,62 @@ asserting a refutation that is not there, which is the right thing for it to com
 hashes it before, restores it from git after, and asserts the hash came back; `delta.json` records
 both hashes and the restoration. *That is the shape `r8000` used for the pre-change solver it
 materialised out of git.*
+
+### ⛭⛭ Ⓑ② Ⓑ③ Ⓑ④ — THE MASK INDEX-FOR-INDEX, THE KNOTS EXACTLY, AND THE CARRY MEASURED RATHER THAN ARGUED
+
+Δ as reported above rests on three things that a count, a tolerance and an argument would each have
+left open. All three are now measured, by `_carry_and_knots.py`, and recorded in `carry_and_knots.json`.
+
+**Ⓑ② — the kept-bin mask is the SAME MASK, not merely the same weight.** `555 == 555` is satisfied
+by any two masks of that weight, so the count is not the claim. `np.flatnonzero(mod.ok)` is compared
+element by element between the landed composite and this revision's leg:
+
+| | landed composite | this revision's leg |
+|---|---|---|
+| kept bins | `555` | `555` |
+| the index vector itself | identical, element for element | |
+| the sum nodes the mask is formed over | `-0.12, -0.06, 0.00, 0.06, 0.15, 0.30, 0.45, 0.60` | the same eight |
+| the operator grid `_SG` | 21 points, `0.00` to `0.60` | the same 21 |
+
+⌗ *The comparator is the composite `shape.py` reads by its own line 74, not `envelope_closed`'s rung
+bank — which is the distinction the `setdefault` defect above turned on, and it is made explicitly
+here so this check cannot repeat that mistake in the other direction.*
+
+**Ⓑ③ — the knot identity, and it is EXACT.** `Model3.base`, `Model3.g` and `Model3.h` are cubic
+splines, and a spline equals the data it was built from **only at its knots**. Every quantity
+`shape.py` forms is evaluated at `Sum = 0`, which is a knot — so the identity is load-bearing and
+was registered at `1e-12` relative. Re-derived from the bank files through the same
+`_bin_through(operators_at(·), *_load(·))` the constructor uses:
+
+| | `base(0.0)` | `g[k](0.0)` | `h[k](0.0)` |
+|---|---|---|---|
+| `H0` | `0.000000e+00` | `0.000000e+00` | `0.000000e+00` |
+| `OM` | — | `0.000000e+00` | `0.000000e+00` |
+| `WB` | — | `0.000000e+00` | `0.000000e+00` |
+| `NS` | — | `0.000000e+00` | `0.000000e+00` |
+
+⇒ **Not "inside `1e-12`" — exactly zero**, on all nine comparisons, at `_SG[0] = 0.0`.
+
+**Ⓑ④'s swap — the carry is measured irrelevant.** 32 of the leg's 64 polarisation files are the
+`cr` half, carried from the pre-change bank and named as carried. That they cannot reach Δ was an
+**argument**: `Model3('lcdm')` loads `lcdm_*` alone, and the `cr` files enter only
+`available_sums()`, which tests that a path exists. ⛔ *An argument is not a measurement.* So the
+whole `cr` half is **permuted** — the eight sum nodes rotated among themselves and the eight
+direction files among themselves, each carrying its `_tt` partner, with an assertion that **no `cr`
+file was left in place** — and Δ is re-formed on the permuted leg:
+
+| | re-banked leg | leg with the `cr` half permuted | identical |
+|---|---|---|---|
+| `⒜` | `-0.6429872383118418` | `-0.6429872383118418` | **bit for bit** |
+| `⒝` | `-1.064682550610545` | `-1.064682550610545` | **bit for bit** |
+| residual projection | `0.5881380463642462` | `0.5881380463642462` | **bit for bit** |
+| optima | `-0.42169531229870405` | `-0.42169531229870405` | **bit for bit** |
+
+`32 of 32` `cr` files moved; `r7978`'s own `shape.json` restored and its hash asserted back, as in
+item ① above.
+
+⛔ **A defect of mine in the first form of this check, recorded rather than quietly widened.** The
+first swap rotated only the 16 sum-node files and left the 8 direction files untouched — so the
+perturbation did not cover the half the claim is about, and a `cr` direction leaking into Δ would
+have passed it. The driver now asserts the count, which is what makes the second form a measurement
+of the whole carry rather than of a sample of it.
