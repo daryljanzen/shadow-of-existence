@@ -170,3 +170,28 @@ switches to `_SWITCH_SNAPSHOT` is the right repair and it is NOT made inside thi
 leg's points were already being solved when this was measured, and adding a key mid-bank would give
 one bank two config shapes. ⇒ *It is named here as the first act of the next revision rather than
 done badly now, and the manifest carries the fact in the meantime.*
+
+### ⛭⛭ THE REMEDY FOR THE PROVENANCE GAP ALREADY EXISTS ON THIS TREE, IN THE OTHER WRITER
+
+The premise said the banked `config` cannot state the solver or the epoch, and `Ⓐ③` showed that
+directly. **What the premise did not establish is that the POTENTIAL writer already records what the
+SPECTRUM writer does not.** Every `lcdm_*.json` this revision solved carries, beside its switches:
+
+    "recombination": {"RECLEV": true, "RECALPHA": true, "RECGAUSS": true, "RECSTART": true,
+                      "RECNE": true, "RECTM": true, "RECMH": true, "HEMASS": true,
+                      "HEEVOLVE": true, "recorded": 9,
+                      "solver_blob": "a7437a43b6a286067fe51460e2c21a22d216f52c"}
+
+⇒ *So the deferred repair is not "add a key this corpus has never had". It is **"the lensing writer
+already has it and the spectrum writer does not"**, which is a much narrower thing to ask for and a
+much harder one to argue against.*
+
+⌗ **And the existing record is itself one revision behind**, which is the same failure one layer
+down: `recorded: 9` names the nine parts `r7996` landed, and neither `RBSOLV` (`r8000`) nor `RBPHYS`
+(`r7998`) is in the list — so a potential file solved on the ten-part solver says `9`. *That is
+reported rather than repaired here for the same reason the spectrum key is: both halves of the leg
+were already solving when it was found, and a key added mid-bank gives one bank two shapes.*
+
+⌗ *Both halves of this leg do agree on the instrument: all sixteen potentials and all twenty-one
+spectra record `3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e`, and the potentials additionally record
+the solver blob `a7437a43b6a286067fe51460e2c21a22d216f52c`, which is the live solver's.*
