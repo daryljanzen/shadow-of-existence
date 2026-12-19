@@ -13,6 +13,9 @@ crossing otherwise, and `r7994`'s full-precision panel is bit-identical on both 
     red at `ZREC=literal` too   ->  PRE-EXISTING.  Not this change's, not inherited, named as such.
     green at `ZREC=literal`, red at the default  ->  CAUSED BY THE RETIREMENT.  This revision's.
     green at both               ->  not in the class after all, and the reason is recorded.
+    either arm TIMED OUT        ->  UNDECIDED.  ⛔ *A timeout is a fact about the machine's load,
+                                    not about the tree, and scoring it as a red would put a
+                                    receipt in `pre_existing` on no evidence at all.*
 
 ⛔ ** TWO OF MINE ARE ALREADY RED AND MUST NOT BE INHERITED. **  `P15_the_baryons_never_clustered...`
 and `P15_the_recorded_parameter_widths...` were red before the instrument change.  The two-arm run
@@ -39,7 +42,9 @@ INSTRUMENT = 'ACOUSTIC_two_arm'
 #: the names the instrument publishes that a receipt can read WITHOUT importing it
 FIGURES = ('Z_REC', 'ETA_LS', 'eta_rec', 'R_S', 'L_A', 'D_M', 'kD2inv_of', 'rs_stack_of',
            'tau_of', 'vis_of', 'xe_history', 'RD_diffusion_direct')
-TIMEOUT = int(os.environ.get('RTIMEOUT', '900'))
+#: generous, because the solves share these four cores: a member cut off by LOAD
+#: must not be reported as a member cut off by the change
+TIMEOUT = int(os.environ.get('RTIMEOUT', '2400'))
 
 
 def py_files(d):
@@ -102,20 +107,28 @@ def main():
 
     rec = {'revision': 'r8002', 'item': 'Ⓐ⑥ the reddening class', 'members': len(members),
            'timeout_s': TIMEOUT, 'rows': []}
-    buckets = {'pre_existing': [], 'caused': [], 'green': [], 'unseparated': []}
+    buckets = {'pre_existing': [], 'caused': [], 'green': [], 'unseparated': [],
+           'timed_out': []}
     for i, m in enumerate(members, 1):
         full = os.path.join(ROOT, m['path'])
         a = run_one(full, {})                       # the default: the epoch RETIRED
         b = run_one(full, {'ZREC': 'literal'})      # the proven-inert control
-        ok_a, ok_b = (a['rc'] == 0), (b['rc'] == 0)
-        if ok_a and ok_b:
-            k = 'green'
-        elif not ok_a and not ok_b:
-            k = 'pre_existing'
-        elif ok_b and not ok_a:
-            k = 'caused'
+        #: ⛔ ** A TIMEOUT IS NOT A RED. **  *A first form of this file scored `rc is None` as a
+        #:   failure, so a receipt the machine was merely too busy to finish inside `RTIMEOUT`
+        #:   would have been reported as PRE-EXISTING red -- a claim about the tree made out of a
+        #:   fact about the load.  A timed-out arm makes the member UNDECIDED, by its own name.*
+        if a['rc'] is None or b['rc'] is None:
+            k = 'timed_out'
         else:
-            k = 'unseparated'                       # red only with the retirement OFF
+            ok_a, ok_b = (a['rc'] == 0), (b['rc'] == 0)
+            if ok_a and ok_b:
+                k = 'green'
+            elif not ok_a and not ok_b:
+                k = 'pre_existing'
+            elif ok_b and not ok_a:
+                k = 'caused'
+            else:
+                k = 'unseparated'                   # red only with the retirement OFF
         row = dict(m, default=a, literal=b, verdict=k)
         rec['rows'].append(row)
         buckets[k].append(m['path'])
@@ -127,7 +140,7 @@ def main():
         fh.write(json.dumps(rec, indent=1, sort_keys=True, ensure_ascii=False))
     print('\n  THE CLASS, BY VERDICT')
     print('  ' + '-' * 100)
-    for k in ('caused', 'pre_existing', 'unseparated', 'green'):
+    for k in ('caused', 'pre_existing', 'unseparated', 'timed_out', 'green'):
         print('    %-13s %3d' % (k, len(buckets[k])))
         for p in sorted(buckets[k])[:40 if k != 'green' else 0]:
             print('        %s' % p)
