@@ -127,6 +127,26 @@ def main():
     buckets = {'pre_existing': [], 'caused': [], 'green': [], 'unseparated': [],
            'timed_out': []}
     os.makedirs(PER, exist_ok=True)
+    #: ⛔⛭ ** SEED THE CACHE FROM THE COMMITTED RECORD. **  *`PER` was put in a scratch directory so
+    #:   209 small files would not clutter the revision — and a container restart CLEARED it, taking
+    #:   193 measured members with it and sending the sweep back to member one.  The finding itself
+    #:   survived only because `reddening.json` is committed.*  ⇒ So the committed record is read back
+    #:   as the cache whenever a per-member file is missing: the repository is the durable store and
+    #:   the scratch directory is only a working copy of it.
+    _seed = os.path.join(HERE, 'reddening.json')
+    if os.path.isfile(_seed):
+        _n = 0
+        try:
+            for _row in json.load(io.open(_seed, encoding='utf-8')).get('rows', []):
+                _f = os.path.join(PER, _slug(_row['path']) + '.json')
+                if _row.get('verdict') != 'timed_out' and not os.path.isfile(_f):
+                    with io.open(_f, 'w', encoding='utf-8') as _fh:
+                        _fh.write(json.dumps(_row, indent=1, sort_keys=True, ensure_ascii=False))
+                    _n += 1
+        except (OSError, ValueError, KeyError):
+            _n = 0
+        if _n:
+            print('  ⌗ seeded %d member(s) back from the committed reddening.json' % _n)
     resumed = 0
     parked_n = [0]
     for i, m in enumerate(members, 1):
@@ -145,11 +165,28 @@ def main():
         #:   heavy member at EVERY resume -- on a container whose windows are six minutes, that one
         #:   member was most of the window and the sweep crawled.*  A park is skipped by a short pass
         #:   and retried by `RETRY_PARKED=1`, so it is a note about the machine and never a verdict.
-        if os.path.isfile(parked) and not RETRY_PARKED:
-            parked_n[0] += 1
-            print('  [%3d/%3d] %-11s (parked, run with RETRY_PARKED=1 to measure)  %s'
-                  % (i, len(members), 'TIMED_OUT', m['path']))
-            continue
+        if os.path.isfile(parked):
+            #: ⛔ ** THE LADDER ONLY CLIMBS. **  *A park records the cap it hit.  Retrying it under a
+            #:   cap that is no larger cannot change the answer, and doing so anyway is what made the
+            #:   deep pass useless: the FIRST park is the most expensive member, so a 150 s run spent
+            #:   its whole 300 s there, re-parked it, and never reached the other fifteen.*
+            #:   ⇒ So a park is retried only when the current cap EXCEEDS the one it hit, and skipped
+            #:   otherwise with that cap named — which makes 25 → 150 → 600 → 2400 a ladder in fact
+            #:   and not just in intention.
+            _prev = 0.0
+            try:
+                _pj = json.load(io.open(parked, encoding='utf-8'))
+                _prev = max(float(_pj.get('default', {}).get('secs') or 0),
+                            float(_pj.get('literal', {}).get('secs') or 0))
+            except (OSError, ValueError):
+                _prev = 0.0
+            if not RETRY_PARKED or TIMEOUT <= _prev + 1.0:
+                parked_n[0] += 1
+                print('  [%3d/%3d] %-11s (parked at %.0fs; needs RETRY_PARKED=1 and RTIMEOUT > %.0f)'
+                      '  %s' % (i, len(members), 'TIMED_OUT', _prev, _prev, m['path']))
+                continue
+            print('  [%3d/%3d] retrying a park that hit %.0fs, now at %ds  %s'
+                  % (i, len(members), _prev, TIMEOUT, m['path']))
         a = run_one(full, {})                       # the default: the epoch RETIRED
         b = run_one(full, {'ZREC': 'literal'})      # the proven-inert control
         #: ⛔ ** A TIMEOUT IS NOT A RED. **  *A first form of this file scored `rc is None` as a
