@@ -195,3 +195,64 @@ were already solving when it was found, and a key added mid-bank gives one bank 
 ⌗ *Both halves of this leg do agree on the instrument: all sixteen potentials and all twenty-one
 spectra record `3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e`, and the potentials additionally record
 the solver blob `a7437a43b6a286067fe51460e2c21a22d216f52c`, which is the live solver's.*
+
+## ① Δ IS RE-BANKED, AND THE CONTROL CAUGHT A DEFECT OF MINE FIRST
+
+**⛔ THE KNOB I CALLED DEFAULT-INERT WAS NOT.** `shape.py` set `POL_DIR` and `PPGRID` by
+assignment; I made it `setdefault` so a leg could be named. But `envelope_closed`, imported three
+lines ABOVE, already sets both from `RUNG` (its lines 57–58) — so `setdefault` was a no-op and that
+file silently began reading `bank/pol_grid_bvel1_nufd_only` instead of the assembled `_legs/pol_full`.
+**⒜ moved from `-0.7042467151104972` to `-0.6898582664191558` and nothing else would have said so.**
+⇒ *The control run on the LANDED leg is what caught it, which is the only reason it was run.* The
+repair gives the override names this file owns — `SHAPE_POL_DIR`, `SHAPE_PPGRID` — and leaves the
+default the unconditional assignment it always was. ⌗ *`setdefault` and `=` differ in exactly one
+case: the variable is already set. That case was three lines away and I did not look.*
+
+**Ⓑ④ — THE CONTROL, after the repair.** On the landed leg with the landed operators, `⒜` returns
+`-0.7042467151104908` against `r7976`'s `-0.7042467151104972`, apart by `6.44e-15`, and all
+**22 arms pass with 0 failed**. So the pipeline is the one `r7978` ran, and what follows is the
+instrument moving and not the plumbing.
+
+**Δ ON THE REPAIRED INSTRUMENT.**
+
+| | landed leg | the `r8002` leg | |
+|---|---|---|---|
+| `⒜` one cosmology | `-0.7042467151104972` | `-0.6429872383118418` | `+0.0612594768`, `8.70` per cent smaller |
+| `⒝` best fit against best fit | `-1.1652135281314282` | `-1.064682550610545` | `+0.1005309775`, `8.63` per cent smaller |
+| the residual's own projection | `0.7914345264083306` | `0.5881380463642462` | `-0.2032964800`, `25.69` per cent smaller |
+| the two optima's contribution | `-0.4609668130209369` | `-0.42169531229870405` | |
+| bins kept | `555` | `555` | unchanged, and the bank's bins identical in both |
+
+⇒ **The repaired instrument's Δ is smaller by about a twelfth on both forms, and the residual it is
+compared against is smaller by a quarter.**
+
+### ⛭⛭ AND IT IS A DIFFERENT OBJECT IN SHAPE, NOT ONLY IN SIZE — WHICH IS WHAT cc66's `(55)` ② NEEDS TO KNOW
+
+Nine of `r7978`'s twenty-two arms FAIL on the re-banked leg, and they are the shape arms, not the
+plumbing ones. The one that matters most for a template fit:
+
+| the three templates' explained share | landed leg | the `r8002` leg |
+|---|---|---|
+| `TT` | `0.902949` | `0.363701` |
+| `TE` | `0.860873` | `0.584662` |
+| `EE` | `0.961108` | — |
+
+**`r7978` ③ concluded "the difference IS these three shapes" because they left only `4` to `14` per
+cent. On the repaired instrument they leave `64` per cent in `TT` and `42` in `TE`.** And `TE`'s
+largest single share is no longer the shift (`0.094586` declared against `0.748782` on the landed
+leg): the one order-free shape statement `r7978` had does not survive.
+
+⇒ *So the answer to the order's `①` is not only a re-banked number. **The shift–amplitude–width
+basis that `r7978` established, and that cc66's `(55)` ② template fit is built on, explains less
+than two thirds of Δ on the instrument the fit is now supposed to run on.*** That is reported to
+cc66 as part of the hand-off rather than left to be discovered when the fit returns a poor one.
+
+⌗ *The remaining failures are `Ⓛ⓵ᵃ`, `Ⓛ⓶ᵃ`, `Ⓕ⓵ᵃ`, `Ⓕ⓷ᵃ` and `Ⓔ⓵` — the `ell`-range ranking and the
+restatement bookkeeping, all downstream of the same move. `Ⓔ⓵` fails because two of `r7978`'s own
+refutations no longer fire on this leg, so their restatements have nothing to restate: the file is
+asserting a refutation that is not there, which is the right thing for it to complain about.*
+
+⌗ **`r7978`'s own `shape.json` is a landed record and `shape.py` rewrites it in place.** The driver
+hashes it before, restores it from git after, and asserts the hash came back; `delta.json` records
+both hashes and the restoration. *That is the shape `r8000` used for the pre-change solver it
+materialised out of git.*
