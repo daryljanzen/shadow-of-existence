@@ -11,7 +11,116 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
-## ⚑ `r8002` ③ — **BLOCKED ON MACHINE TIME, NOT ON PHYSICS: THE `cr` HALF OF THE TWO LENSING GRIDS NEEDS A CONTAINER THAT STAYS UP LONGER THAN A POINT TAKES, AND THIS ONE IS RESTARTING EVERY EIGHT TO FIFTEEN MINUTES. THE CMB SIDE IS COMPLETE AND COMMITTED**
+## ⚑ `r8002` — **ITEMS ①–④ ALL LANDED. THE CMB HALF CARRIES THE LIMIT AT `258.303` meV WITH `Σ_min` AT `0.150` eV, THE REGISTERED CALL HELD, AND THE LENSING HALF CANNOT BOUND THE SUM AT ALL — ITS WHOLE VARIATION IS A FIFTH OF A CROSSING. THE FITTED COMB MOVES `298.5` → `299.1`, AND THE STANDALONE'S DESI PAIR HAS NO REPRODUCIBLE CONSTRUCTION**
+
+*The block below on item ③ is CLEARED: all four `cr` grids are complete on this revision's
+instrument — thirty-two and ten polarisation points, thirty-two and ten lensing points, every one
+validated before it was committed and every one carrying `instrument_blob
+3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e`.  The machine stopped restarting at ten minutes and the
+remaining points landed one per window.*
+
+**③ the limit on the full repair, and its halves by `cc66`'s exact construction.**
+The full profile reads `202.047` meV calibrated (`185.401` minimised) with its minimum at `0.100`
+eV.  By `cc66`'s own kept-term sets, copied from `halves_runner.py:49-50` and not restated:
+
+| | crossing (meV) | `Σ_min` (eV) | last node |
+| --- | --- | --- | --- |
+| this instrument, CMB half | `258.303` | `0.150` | `0.600` |
+| the reference, CMB half | `41.439` | `0.000` | `0.200` |
+| this instrument, lensing half | **none in range** | `0.600` | `0.600` |
+| the reference, lensing half | `383.827` | `0.100` | `0.600` |
+
+⛭ **The lensing half does not bound the sum here, and the reason is its SIZE.**  Its whole `Δχ²`
+over `0 → 0.600` eV is `0.5618` at its largest — a fifth of the `2.71` a crossing needs — and the
+TOP node minimises it.  The reference's varies by `9.406` over the same range.  *That is the gap
+`r7936`–`r7968` localised in the lensing operator's response to the sum, read for the first time on
+the limit's own likelihood rather than on a spectrum.*
+
+⌗ **And the two CMB halves differ in where their minimum IS, not only in the crossing.**  The
+reference's minimises at zero sum and rises; this one falls to `0.150` and rises after.  So the
+first segment's sign difference — `−0.624786` here against `+0.465722` there — is not an artefact of
+the two node sets: this half is falling on ANY interval from zero up to `0.150`, and the reference's
+rising on any interval from zero.  **The difference survives a change of interval, so it is
+content.**  Both codes agree on which term carries that segment: the CMB term, `0.90` against `0.84`.
+
+**Ⓒ③ the registered call HELD.**  *Helium's closing of `k_D` does not move `Σ_min` off `0.150` eV.*
+Measured: `0.150`.
+
+**Ⓒ④ the walk, read off the banked profile and not re-minimised.**  Above the minimum the CMB term
+pays MORE than the whole rise — shares `1.19`, `1.10`, `1.06` at `0.200`, `0.250`, `0.300` — because
+BAO is RELIEVED (`−0.136`, `−0.239`, `−0.311`).  `τ` carries nothing: its pull is `4.5e-14` and its
+physical shift never exceeds `1.7e-09`.
+⛔ **Between `0.300` and `0.400` eV the compensators JUMP** — `H0` by `−1.76` km/s/Mpc, `Ω_m` by
+`+0.0187` in one node step — and the split inverts, the CMB share collapsing to `0.0565` while
+BAO's rises to `0.9435`.  *That is a basin change.*  ⌗ **The crossing is below it**: `Δχ²` is
+`2.2928` at `0.250` and `4.8049` at `0.300`, so `258.303` meV is interpolated strictly inside the
+lower basin and the jump does not enter it.
+
+**④ the fit-derived enumeration rows.**  Every one of them rests on BANKED SPECTRA, and **not one of
+those spectra was solved on this instrument**; `cc66_r185_verify_lcdm.npz` states no instrument and
+no switches at all.  So:
+* **The comb IS re-derived.**  The one-rate arm was re-solved at its bank's own `__SWITCHES__` line
+  (1452 modes, about 52 minutes) and put through the comb receipt's own `_matched`: the four-peak
+  comb is **`299.0997` against the banked `298.5274`**.  ⛭ *`298.5` becomes `299.1` at the paper's
+  own precision, and since the sky's `298.4` is DATA the arm goes from `0.1` above the sky to `0.7`
+  above it.  `P1/P3` crosses from below the sky's `2.262` to `2.271`.*  **This is a paper figure that
+  moves, and the sentence around it changes character, not only its digits.**
+* **The background half is re-derived for both `cr` arms** at their own recorded switches: `l_A`
+  `+0.5321` and `+0.5663`, `r_s` `−0.2619` and `−0.2789`.
+* **The two χ² pairs and the tilt are NOT re-derived, with reasons.**  The refitted pair cannot be
+  re-formed at all — its control spectrum records neither instrument nor switches and no generator
+  on this tree names its configuration.  The tilt needs the four-parameter refit itself (one
+  spectrum run per likelihood evaluation); what this revision adds is provenance, since the landed
+  `0.961` is literally `NS=0.961379` in the refit-verify bank's own switches.  The rebuild pair
+  reads `70`'s three rigidity grids and re-solving those is `70`'s.
+
+⛔ **A finding about the corpus, not about this machine: the standalone's DESI DR2 pair has no
+reproducible construction.**  `χ²/dof = 0.88` at `H0 = 68.5` and `10.7` at `H0 = 73` cite **no
+receipt**, so the ruler convention is unrecorded.  All three readings the sentence admits are
+measured here on the thirteen DESI DR2 measurements:
+
+| reading | `H0 = 68.5` | `H0 = 73.0` |
+| --- | --- | --- |
+| ⓵ the ruler marginalised | `10.5512` | `10.5497` |
+| ⓶ the construction's own sound horizon | `39.4294` | `39.3365` |
+| ⓷ the control's rate, `r_s` for `r_d` | `87.3536` | `23.2083` |
+
+⓵ and ⓶ move by `0.002` and `0.093` across that whole range of `H0`, against the `108` the printed
+pair implies — because the stacking rate factors `H0` out of `D_M`, `D_H` and the ruler alike, which
+`P15_hubble_expansion_confrontation_v2` already establishes on SDSS DR12 and which is green on this
+head.  ⓷ moves, but the WRONG WAY against DESI, which says `r_s` at recombination is not that fit's
+drag-epoch ruler.
+
+### ⚑ THE ONE FORK FOR `69`, ON ④'s LAST ROW
+
+**The fork:** what should become of the standalone's `0.88` / `10.7` pair.
+* **⓵ Re-derive it under a stated convention.**  `69` (or `cc66`) names the ruler and the free
+  parameters the figure was meant to carry; this seat re-runs it and the paper keeps a DESI DR2
+  figure with a receipt behind it.
+* **⓶ Replace it with the confrontation that already reproduces.**  `P15_hubble_expansion_confrontation_v2`
+  gives `1.71` for the construction at any `H0` and `49.45` for flat ΛCDM at `H0 = 73` on SDSS DR12,
+  green on this head, and it says the same thing the sentence is trying to say.
+
+**This seat recommends ⓶**, and states why rather than leaving it as a preference: the sentence's
+own content — *the construction meets the distances at `H0 ≃ 68.5` as flat ΛCDM does, and the higher
+local value is outside it as it is outside flat ΛCDM* — is exactly what the reproducible
+confrontation establishes, while the DESI DR2 pair as printed cannot be produced by any reading of
+its own words.  ⌗ *If `69` prefers ⓵, the thing this seat needs is one line: whether `r_d` is free
+or is the construction's own sound horizon, and whether `Ω_m` is fitted at each `H0`.  Nothing else
+is blocking.*
+
+**Verified, and where.**  Receipt
+`P15_CR_cosmology/P15_the_epoch_retires_and_the_limit_reads_258_meV_on_the_cmb_half_while_the_lensing_half_cannot_bound_the_sum_at_all.py`
+— thirteen checks, nothing failing, a `COMPUTES:` header declaring that it forms no parameter and
+pins no new quote-pin key.  It re-derives live the banked comb through the comb receipt's own
+locator, the instrument each fit-derived spectrum states, and the marginalised DESI reading; the
+rest it checks for internal consistency against this revision's own committed records
+(`halves.json`, `pull_along.json`, `fit_rows.json`).  ⚠ *The re-solved spectrum is a derived
+artefact under a gitignored `_legs/` directory and is deliberately not read by the receipt.*
+
+---
+
+## ⚑ *(SUPERSEDED by the entry above — the block it reports is CLEARED)* `r8002` ③ — **BLOCKED ON MACHINE TIME, NOT ON PHYSICS: THE `cr` HALF OF THE TWO LENSING GRIDS NEEDS A CONTAINER THAT STAYS UP LONGER THAN A POINT TAKES, AND THIS ONE IS RESTARTING EVERY EIGHT TO FIFTEEN MINUTES. THE CMB SIDE IS COMPLETE AND COMMITTED**
 
 **What is done and in the branch.**  Both POLARISATION grids' `cr` halves are solved, validated and
 committed on the retired-epoch instrument — sixteen of sixteen on the `nufd_only` grid (eight sum

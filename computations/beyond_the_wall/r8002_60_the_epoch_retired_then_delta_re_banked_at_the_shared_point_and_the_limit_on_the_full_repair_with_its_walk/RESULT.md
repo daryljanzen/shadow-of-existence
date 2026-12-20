@@ -610,8 +610,10 @@ row at every node (worst `0.000e+00`) and that the three pulls add to each node'
 | 0.400 | 7.4730 | +0.422306 (0.0565) | +7.050728 (0.9435) |
 | 0.600 | 20.3143 | +14.220637 (0.7000) | +6.093622 (0.3000) |
 
-`tau`'s pull is `4.5e-14` at its largest and its physical shift is exactly zero at every node: in
-this half `tau` is pinned by its prior and carries nothing.
+`tau`'s pull is `4.5e-14` at its largest and its physical shift never exceeds `1.7e-09`: in this
+half `tau` is pinned by its prior and carries nothing.  ⌗ *Not exactly zero — that is what a
+six-decimal print looks like — but the optimiser's own floor under the prior, which is what the
+receipt's clause asserts.*
 
 ⛭ **Above the minimum and up to `0.300` eV the CMB term pays MORE than the whole rise**, shares
 `1.19`, `1.10` and `1.06`, because BAO is RELIEVED as the sum grows — `−0.136`, `−0.239`, `−0.311`.
