@@ -488,3 +488,37 @@ must enumerate the states it may produce* — and this reading obeyed that for t
 forgetting that the OBJECT whose states were being enumerated is not only what the instrument
 computes but the instrument itself.  A knob can hold one and not the other, and before the knob was
 treated as the discriminator it should have been asked what it ranges over.
+
+---
+
+## ③ THE cr HALF'S NODE CLASSES, AND A COMMIT MESSAGE THAT OVERSTATED ITS CHECK
+
+⛭ **The lensing grid's cr half is not sixteen sum nodes.**  It is EIGHT sum nodes
+(`Sm12, Sm06, S000, S006, S015, S030, S045, S060`) and EIGHT derivative nodes
+(`H0±, OM±, NS±, WB±`), the latter sitting at the zero node's sum and stepping exactly one
+fitted coordinate.  Read off the already complete grid of the same name, the steps are
+`CRH0 ± 2.0`, `CROM ± 0.015`, `NS ± 0.020`, `WBH2 ± 0.0008`, taken from the same baseline
+this revision re-solves at — `(68.570730, 0.291246, 1.015066, 0.021643)` — so the two grids
+differ in the instrument they were solved on and not in where they stand.
+
+⌗ **The check that banks each point was written for the sum nodes alone, and reddened a sound
+derivative node.**  Its switch clause required *every switch but `MNU` identical to the
+sibling*, which `H0p` cannot satisfy and should not: the step IS the node.  The clause now
+ranges over the class the tag names — a sum node keeps the baseline's coordinates with `MNU`
+alone moving and agreeing with the point's own `mnu`; a derivative node keeps the baseline's
+sum and steps exactly one coordinate, by the step the complete grid declares rather than by a
+remembered number.  Eleven controls — a wrong step, a second switch moved, a derivative node
+taken off the baseline sum, a refitted sum node, `MNU` disagreeing with `mnu`, another
+instrument, a non-finite bandpower, a negative one, other multipoles, another recombination
+record, and the same refit on the `nuhier` grid — are each red, and all twelve points banked
+so far pass.
+
+⛔ **And the `H0p` commit's own message states the sum-node clause**, because the banking script
+carried one message for every point.  What was actually checked on `H0p` is the derivative-node
+clause above; the message is corrected here rather than by rewriting a pushed commit, and the
+script now writes the clause that was used.
+
+⌗ **The lesson is the guard's: before two stretches are identified by a label, check how
+many-to-one the label is on the object.**  `cr_*` names two node classes, and a check that
+reads it as one class will redden the class it was not written for — which is the benign
+direction, but only by luck.
