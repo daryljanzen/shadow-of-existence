@@ -522,3 +522,108 @@ script now writes the clause that was used.
 many-to-one the label is on the object.**  `cr_*` names two node classes, and a check that
 reads it as one class will redden the class it was not written for — which is the benign
 direction, but only by luck.
+
+---
+
+## ③ THE LIMIT ON THE FULL REPAIR, AND ITS TWO HALVES BY cc66's CONSTRUCTION
+
+The four banks this reads are complete on both arms: the two polarisation grids at 32 and 10
+points, and the two lensing grids re-solved on this revision's instrument at 32 and 10, every
+lensing point recording `PRIMNORM: '1'`, the gated grid and its own sum in its own file.
+
+### Ⓒ① the construction is cc66's, copied and not restated
+
+The terms are `r7853_cc66_*/profile_likeforlike.py:108-119` and the kept sets are
+`r7999_cc66_*/halves_runner.py:49-50`: the CMB half keeps `chi2_cmb + chi2_tau + chi2_bao`, the
+lensing half `chi2_lens + chi2_tau + chi2_bao`.  Both halves therefore DOUBLE-COUNT `tau` and BAO
+and their `d chi2` do not add to the full profile's — cc66's own registered caveat, carried.
+
+⛔ **And "the lensing half drops TT/TE/EE" does not mean an independent half, in either code.**
+`profile_likeforlike.py:110` multiplies the bandpowers by the amplitude the `TT/TE/EE` fit on line
+108 returns, and `model6.pp_model` does the same through `amp_cmb`.  So the lensing half's
+PREDICTION is a function of the CMB fit on both sides: the half is the TERM with `chi2_cmb` dropped
+from the total, not a likelihood that does not see TT/TE/EE.  *Reported because the label is
+two-to-one — "the lensing half" names a term, which exists, and an independent half, which does
+not.*
+
+### Ⓒ② the two tables, side by side
+
+|  | crossing (meV) | Σ_min (eV) | last node (eV) |
+| --- | --- | --- | --- |
+| this instrument, CMB half | 258.303 | 0.150 | 0.600 |
+| the reference, CMB half | 41.439 | 0.000 | 0.200 |
+| this instrument, lensing half | none in range | 0.600 | 0.600 |
+| the reference, lensing half | 383.827 | 0.100 | 0.600 |
+
+The full profiles: this instrument 202.047 meV calibrated (185.401 minimised), the reference
+33.980 meV.
+
+⛭ **The lensing half does not bound the sum on this instrument, and the reason is its SIZE and not
+its shape.**  Its whole `d chi2` over `0 -> 0.600` eV is `0.5618` at its largest, against the
+`2.71` threshold — one fifth of what a crossing needs — and it is the TOP node that minimises it.
+The reference's lensing half varies by `9.406` over the same range and crosses at `383.827` meV.
+*That is the same gap `r7936`–`r7968` localised in the lensing operator's response to the sum,
+read here on the limit's own likelihood rather than on a spectrum.*
+
+⌗ **And the CMB halves differ in the LOCATION of their minimum, not only in the crossing.**  The
+reference's CMB half minimises at zero sum and rises from there; this instrument's falls to
+`0.150` eV and rises after.  So the first segment's sign difference below is not a fact about which
+interval each code took it over: this instrument's CMB half is falling on ANY interval that starts
+at zero and ends at or below `0.150`, and the reference's is rising on any interval starting at
+zero.  *The difference survives a change of interval, so it is content.*
+
+### Ⓒ② the first segment, term by term
+
+This instrument takes it over `0 -> 0.030` eV, the node set it has points at; the reference over
+`0 -> 0.010` — and cc66's record does not carry its own endpoints, so the SHARES are compared and
+the absolute rises are not.
+
+| half, code | summed rise | shares |
+| --- | --- | --- |
+| CMB, this instrument | −0.624786 | cmb 0.9003, bao 0.0997, tau 0.0000 |
+| CMB, the reference | +0.465722 | CMB 0.8423, BAO 0.1579, tau −0.0002 |
+| lensing, this instrument | +0.005407 | lens 0.9997, bao −0.0008, tau 0.0011 |
+| lensing, the reference | −0.009338 | lensing 0.6787, BAO 0.3325, tau −0.0112 |
+
+Both codes agree on WHICH term carries the CMB half's first segment — its own `chi2_cmb`, at `0.90`
+against `0.84` — and disagree on the sign of the move, for the reason stated above.
+
+### Ⓒ③ the registered call held
+
+⚠ Registered before it was computed: *helium's closing of `k_D` does NOT move `Sigma_min` off
+`0.150` eV.*  Measured: the CMB half's `Sigma_min` is `0.150` eV.  **The call stands.**
+
+### Ⓒ④ the per-term pull and the compensator shifts along the CMB half
+
+Read off the banked profile and not re-minimised — `_pull_along.py` evaluates the half's own terms
+at the vectors `halves.json` already carries, and gates that the three terms sum to the `totals`
+row at every node (worst `0.000e+00`) and that the three pulls add to each node's `delta` (worst
+`6.8e-14`).
+
+| Σ (eV) | δχ² | cmb pull (share) | bao pull (share) |
+| --- | --- | --- | --- |
+| 0.000 | 2.5825 | +1.943963 (0.7528) | +0.638500 (0.2472) |
+| 0.060 | 0.8998 | +0.518198 (0.5759) | +0.381579 (0.4241) |
+| 0.150 | 0.0000 | the minimum | the minimum |
+| 0.250 | 2.2928 | +2.531600 (1.1041) | −0.238750 (−0.1041) |
+| 0.300 | 4.8049 | +5.115637 (1.0647) | −0.310786 (−0.0647) |
+| 0.400 | 7.4730 | +0.422306 (0.0565) | +7.050728 (0.9435) |
+| 0.600 | 20.3143 | +14.220637 (0.7000) | +6.093622 (0.3000) |
+
+`tau`'s pull is `4.5e-14` at its largest and its physical shift is exactly zero at every node: in
+this half `tau` is pinned by its prior and carries nothing.
+
+⛭ **Above the minimum and up to `0.300` eV the CMB term pays MORE than the whole rise**, shares
+`1.19`, `1.10` and `1.06`, because BAO is RELIEVED as the sum grows — `−0.136`, `−0.239`, `−0.311`.
+The compensator shifts say the same thing in the parameters: `H0` moves by `+0.011` then back,
+`OM` by `−0.001` to `−0.003`, `WB` by `+0.8e-4` to `+2.3e-4` and `NS` by `+0.003` to `+0.009`, all
+small and smooth.
+
+⛔ **And between `0.300` and `0.400` eV the compensators JUMP and the split inverts.**  `H0` shifts
+by `−1.76` km/s/Mpc and `OM` by `+0.0187` in one node step, and the CMB share collapses from `1.06`
+to `0.0565` while BAO's rises to `0.9435`.  *That is a basin change, not a smooth continuation: the
+fit moves to a different compensating configuration above `0.300` eV.*
+⌗ **The crossing is below it.**  `d chi2` is `2.2928` at `0.250` and `4.8049` at `0.300`, so the
+`2.71` upcrossing that gives `258.303` meV is interpolated strictly inside the LOWER basin, and the
+jump at the next node does not enter the number.  *Stated because a reader who sees the jump would
+otherwise have to take on trust that the crossing is not read across it.*
