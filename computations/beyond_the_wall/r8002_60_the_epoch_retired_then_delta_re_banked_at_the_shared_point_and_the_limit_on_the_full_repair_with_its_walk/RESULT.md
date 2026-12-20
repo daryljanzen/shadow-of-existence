@@ -627,3 +627,109 @@ fit moves to a different compensating configuration above `0.300` eV.*
 `2.71` upcrossing that gives `258.303` meV is interpolated strictly inside the LOWER basin, and the
 jump at the next node does not enter the number.  *Stated because a reader who sees the jump would
 otherwise have to take on trust that the crossing is not read across it.*
+
+---
+
+## ④ THE FIT-DERIVED ENUMERATION ROWS, RE-DERIVED AFTER ①–③
+
+### Ⓓ① what a fit-derived row rests on, and the one fact that decides the whole item
+
+Each of the six figures `r7996`'s enumeration listed as fit-derived comes out of a generator that
+reads BANKED SPECTRA, so "re-derive the row" is "re-solve the spectra the generator reads, then run
+the generator's own fit on them".  Read off each banked file's OWN `config` and `switches`:
+
+| the row | the spectra its generator reads | the instrument each file states |
+| --- | --- | --- |
+| the comb `298.5` against the sky's `298.4` | `r7749_leafgeom_nofit_L2000_cr` | `e5319ce49686` |
+| χ² `186.85` / `186.51` | `r7749_leafgeom_refit_verify_cr` | `e5319ce49686` |
+| | `cc66_r185_verify_lcdm` | **no key states one** |
+| the tilt `0.961` | `r7749_leafgeom_refit_verify_cr` | `e5319ce49686` |
+| χ² `186.135` / `186.007` | 70's three rigidity grids | another seat's |
+| the BAO fit at `H0 68.5` | none — background only | — |
+
+⛔ **Not one of them was solved on this revision's instrument** (`3b163851ea82`), and one states no
+instrument at all.  So no fit figure among them is this instrument's until its arm is re-solved —
+which is the item, not a complaint about it.
+
+**The background half is re-derived for every spectrum that records its own switches**, at those
+switches, so each row carries the move the repairs make at a FIXED configuration:
+
+| spectrum | `l_A` | `D_M` | `r_s` |
+| --- | --- | --- | --- |
+| `r7749_leafgeom_nofit_L2000_cr`, banked | 301.3796 | 13941.6290 | 145.3281 |
+| the same, re-derived here | 301.9117 | 13941.0689 | 145.0661 |
+| the move | **+0.5321** | −0.5602 | −0.2619 |
+| `r7749_leafgeom_refit_verify_cr`, banked | 301.5654 | 13997.7411 | 145.8231 |
+| the same, re-derived here | 302.1317 | 13997.2069 | 145.5442 |
+| the move | **+0.5663** | −0.5342 | −0.2789 |
+
+⌗ The runner is `r7996`'s own `CODE` and `run`, lifted out of its parse tree BY NAME so nothing else
+of that file executes — the same read that landed the enumeration, not a second copy of it.
+
+### Ⓓ② the comb: re-derived, and it MOVES
+
+The one-rate arm was re-solved on this instrument at that bank's own `__SWITCHES__` line — 1452
+modes, about 52 minutes with the machine to itself — and put through the comb receipt's own
+`_matched`, executed from its source and not reimplemented.
+
+| | banked | re-derived | the move |
+| --- | --- | --- | --- |
+| the four-peak comb | 298.5274 | **299.0997** | +0.5723 |
+| the three-peak comb | 295.5001 | 296.0739 | +0.5738 |
+| `P1/P2` | 2.2073 | 2.2158 | +0.0085 |
+| `P1/P3` | 2.2491 | 2.2708 | +0.0217 |
+| the reported `l_A` | 301.3796 | 301.9117 | +0.5321 |
+
+⛭ **So `298.5` becomes `299.1` at the paper's own precision**, and the sentence it sits in changes
+character rather than only its digits: the sky's `298.4` is DATA and does not move, so the arm goes
+from `0.1` ABOVE the sky to `0.7` above it.  *The height ratios move the same way — `P1/P3` crosses
+from below the sky's `2.262` to `2.271`, where `r7783` had recorded them as moving "from above the
+sky to just below it".*
+
+### Ⓓ③ the BAO row: three readings tried, none reproduces the printed pair
+
+The standalone prints `χ²/dof = 0.88` at `H0 = 68.5` and `10.7` per degree of freedom at `H0 = 73`,
+on the thirteen DESI DR2 measurements — six anisotropic pairs and one isotropic, counted here from
+the data themselves.  It cites **no receipt**, so the ruler convention is not recorded and had to be
+tried:
+
+| reading | χ² at `H0 = 68.5` | χ² at `H0 = 73.0` |
+| --- | --- | --- |
+| ⓵ the ruler marginalised | 10.5512 | 10.5497 |
+| ⓶ the construction's own sound horizon | 39.4294 | 39.3365 |
+| ⓷ the control's rate, `r_s` standing in for `r_d` | 87.3536 | 23.2083 |
+
+⛔ **⓵ and ⓶ move by `0.002` and `0.093` in χ² across that whole range of `H0`, against the `108`
+the printed pair implies** — because the construction's stacking rate factors `H0` out of `D_M`,
+`D_H` and the ruler alike, which is exactly what
+`P15_hubble_expansion_confrontation_v2` establishes on SDSS DR12 and which is green on this head.
+*So neither reading CAN print a figure that "degrades steeply toward higher `H0`", and the printed
+pair is not either of them.*
+⛔ **⓷ does move with `H0`, and in the wrong direction against DESI** (87.35 at `68.5`, 23.21 at
+`73.0`), which says `r_s` at recombination is not the drag-epoch ruler that fit wants.  Reported,
+not adopted.
+
+⇒ **The row is NOT RE-DERIVED, and the reason is a gap in the corpus and not in this machine**: the
+printed figures have no named generator and no recorded convention.  All three readings are set down
+here so the next seat does not repeat them, exactly as `r7996` set down the two readings of
+`r = 0.9918`.  *Routed to 69 with the question of whether the standalone's pair should be
+re-derived under a stated convention or replaced by the reproducible SDSS DR12 confrontation.*
+
+### Ⓓ④ the rows not re-derived here, each with its reason
+
+- **χ² `186.85` against `186.51`** — the PAIR cannot be re-formed: the control's own spectrum,
+  `cc66_r185_verify_lcdm`, records neither an instrument blob nor a `__SWITCHES__` line, and no
+  generator on this tree names its configuration, so there is nothing to re-solve it AT.  The arm's
+  side alone is re-solvable — its bank records the refit point `CRH0=68.585672 CROM=0.294463
+  NS=0.961379 WBH2=0.022181` — and would give the arm's χ² at the PREVIOUSLY fitted point, an upper
+  bound on a refitted one, for one 52-minute run.
+- **the tilt `0.961`** — `n_s` is one of the four FITTED parameters, so re-deriving it is re-running
+  the refit: each likelihood evaluation is its own spectrum run.  ⌗ What this revision does add is
+  provenance: the landed figure is literally `NS=0.961379` in the refit-verify bank's own
+  `__SWITCHES__` line, so the row is traceable to a recorded configuration rather than to memory.
+- **χ² `186.135` against `186.007`** — it reads 70's three rigidity grids through 70's own
+  `rigidity.py`.  Re-solving those grids is 70's to do.
+- **the standalone's copies** — no independent fit: they move exactly when the corpus rows move.
+
+⛭ **No background number is printed in a fit figure's place**, which is the rule `r7996` set for this
+table and the reason its "six fit-derived figures" row was honest when it could not reach them.
