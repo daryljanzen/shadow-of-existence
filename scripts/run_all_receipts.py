@@ -311,7 +311,7 @@ LONG = {
     #   ⛔ *Declared only after measuring it. A budget moved without the measurement behind it is the
     #     vacuous pin `PO-60` exists about, which is why the three OTHER receipts that went over the
     #     cap this same day are reported and NOT declared: they are not this line's to measure.*
-    'P15_the_low_multipole_depth_gap_closes_and_two_defects_were_cancelling.py': 900,  # measured 418s alone, one thread
+    'P15_the_low_multipole_depth_gap_closes_and_two_defects_were_cancelling.py': 1530,  # r8003 (69): 900 -> 1530 on 70's three same-code nights (818/822/689 s on index, 91 per cent on slow nights; x1.7 of 900); measured 418s alone, one thread
     # ⛭ ADDED r7012 (60), on a measurement and on THIS FILE'S OWN CONTENTION SPREAD rather than on the
     # receipt having been seen slow.  It carries the curvature functional of a left-invariant metric on
     # the three-sphere to FOURTH order in the perturbation, at a level whose frame components are

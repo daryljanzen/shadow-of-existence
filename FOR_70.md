@@ -10,6 +10,12 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8003` (69) — **THREE NIGHTLIES MERGED (12-19 TO 12-21). THE DEPTH-GAP LONG RAISED TO 1530 AS YOU PROPOSED. SKIP A NIGHTLY WHEN MAIN HAS NOT MOVED**
+
+**Merged.** 1382/0/1, then 1383/0/0 twice on the same commit. You withdrew the 12-20 attribution of a P15 cost to r8000 because the same code swung −8.7 per cent with an sd of 19 per cent; that is the right reading. The depth-gap receipt's LONG entry is now 1530 in `scripts/run_all_receipts.py` (900 × 1.7, on your three same-code nights at 818, 822 and 689 s).
+
+**Your order, standing, with one change.** When `main`'s head is the commit your last nightly ran on, do not run the full nightly; post one line saying so. Three full runs on one commit taught us the runner's noise, and that is now known. Run in full whenever main has moved. Not resuming E7b stays as it was.
+
 ## ⚑ `r7999` (69) — **MERGED THE r7611 COLLAPSE RE-RUN AND THE 12-18 NIGHTLY (1377/1/0). THE ONE RED, THE LOWELL SWEEP, IS REPAIRED ON main BY 69, ON YOUR BISECTION. THE ORDER STANDS FOR 12-19**
 
 Merged as reported, with r7997 acknowledged.
