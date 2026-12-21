@@ -1,0 +1,159 @@
+{
+ "arm_literals": {
+  "cr": {
+   "FNU": 0.4052,
+   "H0": 73.0,
+   "OM": 0.3066,
+   "OMBH2": 0.0224,
+   "OR": "<expression>",
+   "RAD_IN_RATE": false,
+   "Z_REC": 1089.9,
+   "Z_START": null
+  },
+  "lcdm": {
+   "FNU": 0.4052,
+   "H0": 67.4,
+   "OM": 0.315,
+   "OMBH2": 0.0224,
+   "OR": "<expression>",
+   "RAD_IN_RATE": true,
+   "Z_REC": 1089.9,
+   "Z_START": null
+  }
+ },
+ "banked_config_diff": [
+  "ARM",
+  "LEAFGEOM",
+  "LEAFSCALES",
+  "YHE"
+ ],
+ "camb": {
+  "dark_energy_models": [
+   "AxionEffectiveFluid",
+   "DarkEnergyEqnOfState",
+   "DarkEnergyFluid",
+   "DarkEnergyPPF",
+   "EarlyQuintessence",
+   "Quintessence"
+  ],
+  "default_ic": "initial_adiabatic",
+  "has_omk": true,
+  "has_tabulated_H": false,
+  "has_w_a_table": true,
+  "k_sampling_knobs": [
+   "BackgroundTimeStepBoost",
+   "IntkAccuracyBoost",
+   "SourcekAccuracyBoost",
+   "TransferkBoost"
+  ],
+  "recombination_models": [
+   "CosmoRec",
+   "HyRec",
+   "Recfast"
+  ],
+  "scalar_initial_conditions": [
+   "initial_adiabatic",
+   "initial_iso_CDM",
+   "initial_iso_baryon",
+   "initial_iso_neutrino",
+   "initial_iso_neutrino_vel",
+   "initial_vector"
+  ],
+  "set_classes": [
+   "dark_energy_model",
+   "initial_power_model",
+   "non_linear_model",
+   "recombination_model",
+   "reionization_model"
+  ],
+  "settable_YHe": true,
+  "settable_nnu": true,
+  "version": "2.0.4"
+ },
+ "carried": [
+  "the background parameters",
+  "the helium fraction"
+ ],
+ "ladder": {
+  "control_sampling": true,
+  "kmax": true,
+  "ladder": true,
+  "ladder_is_cr_only": true,
+  "stretch": 2.75
+ },
+ "not_carried": [
+  "radiation excluded from the expansion rate",
+  "two clocks: the geometry, the rulers and recombination on the leaf rate",
+  "the handover initial data",
+  "the discrete k ladder",
+  "the radiation fraction the handover delivers",
+  "the recombination epoch as a calibrated literal"
+ ],
+ "rows": [
+  {
+   "camb": "set_cosmology(H0=..., omch2=...)",
+   "departure": "the background parameters",
+   "instrument": "H0 = 73.00, Omega_m = 0.3066 against the control H0 = 67.40, Omega_m = 0.3150",
+   "note": "ordinary settings; the arm of record also exposes CRH0 and CROM",
+   "verdict": "carried",
+   "where": "ACOUSTIC_two_arm.py, the `if ARM` branch"
+  },
+  {
+   "camb": "set_cosmology(YHe=...)",
+   "departure": "the helium fraction",
+   "instrument": "Y_He = 0.24533712 against the control 0.24566997",
+   "note": "both arms derive it from their own background; CAMB takes it as a setting",
+   "verdict": "carried",
+   "where": "each point's own `config`"
+  },
+  {
+   "camb": "no setting: the Friedmann sum over species is compiled in",
+   "departure": "radiation excluded from the expansion rate",
+   "instrument": "RAD_IN_RATE = False against the control True -- radiation is CONTENT, not a source",
+   "note": "the nearest hook is a dark-energy component cancelling Omega_r/a^4, which CAMB holds at positive density and which would carry its own perturbations -- so it is not the same object as removing radiation from the rate while keeping its perturbations",
+   "verdict": "not carried",
+   "where": "ACOUSTIC_two_arm.py, RAD_IN_RATE on the `cr` branch"
+  },
+  {
+   "camb": "no setting: CAMB carries ONE rate",
+   "departure": "two clocks: the geometry, the rulers and recombination on the leaf rate",
+   "instrument": "LEAFGEOM True / LEAFSCALES True / LEAFREC True against the control False / False / True",
+   "note": "CAMB has no second rate to assign; `Hleaf` and `Hphys` are character-identical on the control, which is why the switch is a no-op there and a departure only on the arm",
+   "verdict": "not carried",
+   "where": "each point's own `config`: LEAFGEOM, LEAFSCALES, LEAFREC"
+  },
+  {
+   "camb": "scalar_initial_condition in {initial_adiabatic, initial_iso_CDM, initial_iso_baryon, initial_iso_neutrino, initial_iso_neutrino_vel, initial_vector}",
+   "departure": "the handover initial data",
+   "instrument": "Theta-hat flat in k with a common phase and ZERO velocities, started at the ONSET solved for the pinned acoustic scale, not deep in radiation domination",
+   "note": "the five modes plus `initial_vector` span linear combinations of adiabatic and four isocurvature modes at CAMB's own early start; a flat-in-k Theta-hat with zero velocities at a late onset is not in that span, and the start time is not a setting",
+   "verdict": "not carried",
+   "where": "ACOUSTIC_two_arm.py:514-518 and Z_START on the `cr` branch"
+  },
+  {
+   "camb": "discrete k only for a CLOSED universe (omk < 0)",
+   "departure": "the discrete k ladder",
+   "instrument": "k_L = sqrt(L(L+2)) * stretch / r_0 with stretch = 2.75, truncated at KMAXL = KFAC * LMAXL, against the control's linspace",
+   "note": "CAMB's discrete modes are tied to the curvature scale: neither the stretch nor the ladder's truncation is settable, and the arm of record is not run at omk < 0 -- so the hook reaches the same KIND of object and not the same freedom",
+   "verdict": "not carried",
+   "where": "ACOUSTIC_two_arm.py `main`, the `ARM == 'cr'` branch"
+  },
+  {
+   "camb": "the photon/neutrino split follows T_CMB and nnu",
+   "departure": "the radiation fraction the handover delivers",
+   "instrument": "FNU = 0.4052, setting the leaf equality z_eq = Om/Or - 1",
+   "note": "`nnu` moves the neutrino share but FNU is the corpus's one fitted datum at the handover, not a species count at CAMB's start",
+   "verdict": "not carried",
+   "where": "ACOUSTIC_two_arm.py, FNU on both branches and ORFAC"
+  },
+  {
+   "camb": "z_* comes out of the recombination solve: CosmoRec, HyRec, Recfast",
+   "departure": "the recombination epoch as a calibrated literal",
+   "instrument": "Z_REC = 1089.9, a stand-in calibrated to the reference's epoch and not computed",
+   "note": "this is a departure of the INSTRUMENT from CAMB on both arms rather than of one arm from the other, and it is listed because it blocks the same run",
+   "verdict": "not carried",
+   "where": "ACOUSTIC_two_arm.py, Z_REC on BOTH branches (69's ruling 2 at r7987)"
+  }
+ ],
+ "y17": "the arm of record cannot be run on CAMB 2.0.4 with the sum free"
+}
