@@ -1,0 +1,253 @@
+\documentclass[aps,prd,reprint,superscriptaddress,amsmath,amssymb,nofootinbib]{revtex4-2}
+\usepackage{amsthm}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\TD}{T_{\mathrm{D}}}
+
+% =====================================================================
+% STANDALONE OF P16 (corpus/cosmogenesis_paper.tex), for Phys. Rev. D.
+% Companion of resources/P15_standalone/cosmology_prd.tex, which cites
+% this paper as JanzenCosmogenesis; that entry takes this paper's title
+% when the title is final.
+%
+% THE CUT. A hypothetico-deductive paper on one question: given that a
+% collapse continues into an expanding universe (assumed, as in the
+% companion's (B1)), what does the collapse's thermal history give for
+% the light elements? Kept from the corpus paper: the recollapse
+% threshold, the adiabatic compression and the peak, freeze-out on the
+% cooling leg only, total dissociation, what crosses (baryon number as
+% B-L, the specific entropy as an adiabatic invariant), the network and
+% the data confrontation, the right-handed neutrinos' N_eff and the
+% Dirac--Majorana fork for eta, and the adequacy of the homogeneous
+% interior. Left to the corpus and to the companions: the synthesis
+% spine; the two rate-objects and their three levels (here one
+% assumption, (C2)); the lap, the antimatter progenitor and the action's
+% oddness; the interior's monodromies, the mode map and the composition
+% determination rho = 5.45e-2 (the CQG/GRG standalone (2) and P15); the
+% mass-blindness company; the recursion; the acoustic driving and the
+% diffusion signature (P15's standalone).
+%
+% OUTLINE. Each section's content and sources are in the comment at its
+% head; the section text is written from those.
+% =====================================================================
+
+\begin{document}
+
+\title{The light elements of a universe continued from gravitational collapse:\\ total dissociation, the baryon-to-photon ratio as an adiabatic invariant, and the shared lithium problem}
+
+\author{Daryl Janzen}
+\email{daryl.janzen@usask.ca}
+\affiliation{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+
+\begin{abstract}
+We compute the primordial light-element abundances of a universe that is the continuation of a gravitational collapse in a previous one, with the field equations and the nuclear physics unchanged. A closed Friedmann ball of dust and a positive cosmological constant turns around and recollapses exactly when its mass parameter is at most the Nariai value $2M=2/(3\sqrt\Lambda)$, so every progenitor is sub-Nariai. Its plasma is optically thick, its compression adiabatic, and the infall energy at the horizon, of order the rest mass per nucleon whatever the mass, bounds its peak temperature from below some three and a half orders of magnitude above the deuterium bottleneck; the compression runs on to a density $\rho_{\rm Planck}/6\pi$ one Planck time before the end, independently of the mass. Freeze-out happens only on a cooling history, so no abundance survives from the infall: the progenitor's composition is erased by total dissociation, and the expanding leg is a standard big-bang nucleosynthesis run from free nucleons. What crosses is what a conservation law or an adiabatic invariant protects: baryon number, carried as $B-L$ above the electroweak crossover, and the entropy per baryon, which the peak changes by $5.5\times10^{-10}$ of itself. Nothing in the passage turns gravitational entropy into heat, and the measured baryon-to-photon ratio bounds what could have: the progenitor's horizon entropy is some $10^{42}$ per nucleon, against the $10^{10}$ the light elements read, so less than one part in $10^{34}$ of it can have become heat. Integrated with a multi-nuclide network at the baryon-to-photon ratio of the microwave background, the expanding leg returns deuterium and helium-4 within one standard deviation of their measured primordial values and lithium-7 at the standard threefold excess, the one outcome that would differ if the leg only resembled standard nucleosynthesis. If the theory carries an exact left--right parity, three light right-handed neutrinos would raise $N_{\rm eff}$ by $0.14$ to $0.29$, which the joint microwave-and-abundance determination disfavours at $2.7$ to $4.1\sigma$; the heavy case leaves the standard background, makes the neutrino masses Majorana, and has the baryon asymmetry made on the expanding leg rather than inherited.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+% CONTENT. The black-hole-cosmogenesis line: Pathria (1972); Markov's
+% limiting density and Frolov--Markov--Mukhanov (1989, 1990); Smolin
+% (1992); Easson--Brandenberger (2001); Poplawski (2010); the black-hole
+% universe of Gaztanaga and collaborators (Gaztanaga2025, already in the
+% companion; Pradhan--Gabler--Gaztanaga, MNRAS 537 (2025) 1232, cold
+% collapse bouncing at nuclear saturation density). Each supplies the
+% passage by new physics or a bounce at a finite density; here the
+% passage is assumed to be the classical continuation of the companion
+% (B1), and the question is what the collapse's own thermal history gives
+% for the light elements, which those accounts do not compute. The three
+% objections such a universe meets, and where each is answered:
+% (a) the progenitor's processed composition (Secs. IV--V);
+% (b) the entropy per baryon (Tolman; Zel'dovich--Novikov; Silk;
+%     Penrose's black-hole entropy, 10^44 per baryon in
+%     Durrer--Laukenmann, CQG 13 (1996) 1069) (Sec. VI);
+% (c) anisotropy at the crunch (BKL; Erickson et al.) (Sec. VIII).
+% Results list, as in the companion's introduction.
+
+\section{Assumptions}\label{sec:assumptions}
+% CONTENT. Labelled (C1)--(C5), in the companion's (B1)--(B5) style.
+% (C1) The continuation: the companion's (B1), cited, not re-derived;
+%      what is handed over at the branch point is the plasma's content
+%      (its conserved charges and its entropy per baryon), not a worldline
+%      (the companion's (B4)).
+% (C2) The expanding leg's rate through the nuclear window is the
+%      Friedmann rate with its radiation, H^2 = H_stack^2 + H0^2 Om_r
+%      (1+z)^4 (the companion's Eq. rate-rad). Remark: the geometric part
+%      alone would put the rate ~300 times below standard at T_D and
+%      destroy the freeze-out (receipt P16_cooling_leg_reduction), so
+%      (C2) is load-bearing, and the nucleosynthesis tests it.
+% (C3) Standard microphysics: the Standard Model, the evaluated nuclear
+%      rates, three neutrino species at (4/11)^{1/3}.
+% (C4) The progenitor is an overdensity in a previous universe like this
+%      one: a top-hat, closed Friedmann ball of dust, radiation and
+%      Lambda, its perturbation adiabatic (delta_r = delta_m), so its
+%      composition and its eta are the ambient universe's to first order.
+%      Supports: Planck's isocurvature cap (beta_iso < 0.038); the
+%      receipt P16_the_adiabatic_premise_is_demanded_by_the_data...
+%      (chi^2 206 against 3.3e5).
+% (C5) Used in Secs. VII.C--D only: an exact left--right parity, which
+%      puts a right-handed neutrino in a right-handed lepton doublet,
+%      coupled to a right-handed W (P14 standalone, chiral_walls_prd).
+%      Nothing else rests on it.
+
+\section{The progenitor and its compression}\label{sec:progenitor}
+% CONTENT.
+% A. Lemma (recollapse threshold): the closed dust-Lambda ball turns
+%    around iff A <= 2alpha/3sqrt3, the Einstein-static
+%    (Lemaitre--Eddington) bound, numerically the Nariai 2M; the matched
+%    exterior mass is M = (A/2) sin^3 chi_0 <= A/2, so the exterior is
+%    sub-Nariai. Receipt P16_recollapse_is_the_nariai_threshold.
+%    LITERATURE TO CHECK WHEN WRITTEN: whether the Einstein-static
+%    hemisphere matched to Schwarzschild--de Sitter is recorded as the
+%    Nariai member (Boehmer, constant-density solutions with Lambda, GRG
+%    2004; Markovic--Shapiro, Oppenheimer--Snyder with Lambda, PRD 61
+%    (2000) 084029; Podolsky, extreme SdS, gr-qc/9910029).
+% B. Adiabatic compression: Thomson depth ~1e20, diffusion time 19
+%    orders above free fall, T ~ rho^{1/3}; dissipation (Cordoba--
+%    Martinez-Zoroa) only raises the temperature a lower bound bounds.
+% C. The horizon-crossing density 3c^6/32piG^3M^2 is a floor, not the
+%    peak.
+
+\section{The peak}\label{sec:peak}
+% CONTENT.
+% A. The infall-energy floor: GM/R_s c^2 = 1/2 at the horizon; the
+%    convergence thermalises ~ m_N c^2/2 per nucleon; T_pk ~ 174 MeV,
+%    the QCD crossover to the estimate's accuracy (Borsanyi). Stated as
+%    an argued bound, with its margin. Receipt P16_peak_temperature.
+% B. The regulated peak: rho = 1/6piGt^2 for marginally bound free fall,
+%    mass-free; rho_Planck/6pi at one Planck time; beside Markov's
+%    limiting density. A density, not a temperature. Receipt
+%    P16_the_regulated_peak_is_the_planck_density_over_six_pi.
+% C. Neither value enters the abundances: total dissociation erases the
+%    peak's memory.
+
+\section{Freeze-out on the cooling leg, and total dissociation}\label{sec:trev}
+% CONTENT.
+% A. Freeze-out is a cooling phenomenon: the two-species Boltzmann toy
+%    run cooling leaves a relic, run heating tracks equilibrium to zero
+%    (receipt P16_freezeout_trev_toy). The infall leaves no relic.
+% B. The window is crossed twice; the Planck tail with ~1e9 photons per
+%    baryon destroys deuterium below T9 ~ 1.2 and helium-4 below 15.5;
+%    nothing the infall built survives, and the expanding leg starts
+%    from free nucleons.
+% C. The peak is an erasure: several input compositions through one
+%    thermal lap give one output; a sub-binding peak would transmit the
+%    composition instead (receipt N7_the_peak_is_an_erasure...). So the
+%    progenitor's stellar processing leaves no trace: answer to (a).
+
+\section{What crosses: baryon number and the entropy per baryon}\label{sec:crosses}
+% CONTENT.
+% A. Baryon number is conserved through the network and the peak; above
+%    ~130 GeV the conserved charge is B-L (Kuzmin--Rubakov--
+%    Shaposhnikov; D'Onofrio et al.).
+% B. eta is a ratio; photon number is not conserved; what protects it is
+%    the adiabatic invariance of s/n_b: thermalising the infall adds
+%    3.60 k_B per baryon, the erasure 2.77 k_B, against 1.15e10, a
+%    change of 5.5e-10 (receipt P16_the_network_runs_three_exactly...).
+% C. NEW (not in the corpus paper; to be added there in the same turn):
+%    the entropy-per-baryon objection. Tolman's cycles; Zel'dovich--
+%    Novikov and Silk on finite s/n_b; Penrose's argument that a crunch
+%    full of black holes carries S_BH ~ 1e124, which turned into
+%    radiation gives s/n_b ~ 1e44 (Durrer--Laukenmann postulate that
+%    conversion). Here the progenitor's own horizon entropy is
+%    4piGM^2/hbar c ~ 4.6e121 k_B at M = 4.17e52 kg, ~1.8e42 per
+%    nucleon. Nothing in the classical continuation converts it: the
+%    crossing hands over the plasma's own content (C1). And the measured
+%    eta, at its one-per-cent precision, bounds the conversion: any
+%    addition above ~1e8 k_B per baryon would move eta outside its
+%    error, and deuterium with it. RECEIPT TO WRITE: the horizon entropy
+%    per baryon at the progenitor mass, and the eta and D/H shift as a
+%    function of an added entropy per baryon, through the network's
+%    sensitivity d ln(D/H)/d ln eta = -1.6.
+% D. Where eta comes from: the adiabatic progenitor shares the ambient
+%    universe's eta (C4); the magnitude is a measured datum, as in the
+%    standard cosmology.
+
+\section{The cooling leg is a standard nucleosynthesis}\label{sec:network}
+% CONTENT.
+% A. The network: REACLIB forward and detailed-balance reverse, finite-
+%    temperature weak n<->p, seeded by weak freeze-out; validated against
+%    Fields et al. 2020 and Pitrou et al. 2018 (StarLib D/H sub-percent,
+%    Li 3%); REACLIB D/H 2.8% higher, Li 13% lower; Y_p carries the
+%    standard 1.6% radiative/Coulomb correction (0.2432 -> 0.2471).
+%    Receipts P16_validate_bbn, P16_theory_error_and_likelihood,
+%    P16_Yp_freezeout. Figures fig_abundances and fig_schramm (from
+%    computations/p16_bbn/).
+% B. The confrontation at the Planck eta (6.13 +- 0.04): D at -0.5
+%    sigma (Cooke et al. 2018), Y_p at +0.5 sigma (Aver et al. 2021),
+%    Li-7 at 6--8 sigma; the theory errors from the rate sensitivities.
+%    Why lithium discriminates: D and Y_p are reached by any network at
+%    the Planck eta; the standard lithium excess is reached only by a
+%    network that is the standard one, so the shared miss tells in
+%    favour of the leg being standard BBN (Fields 2011 on the lithium
+%    problem).
+% C. The right-handed neutrinos, under (C5): decoupling near 340 MeV at
+%    the collider bound on W_R; Delta N_eff 0.29 and the floor 0.14; the
+%    network run with them (Y_p 0.2489, 0.2509; D/H 2.55e-5, 2.60e-5);
+%    Planck N_eff 2.99 +- 0.17 places them 1.1--2.0 sigma high, ACT DR6
+%    with helium and deuterium (2.89 +- 0.11) 2.7--4.1 sigma high. The
+%    heavy case: Majorana mass at the lepton-number scale ~1.2e15 GeV,
+%    decay before nucleosynthesis once v_R > 3.5e7 GeV, standard
+%    background. Receipts Y10, Y11.
+% D. The Dirac--Majorana fork for eta: Dirac masses need exact lepton
+%    number; gravity respects no global symmetry (Banks--Seiberg), and a
+%    Planck-suppressed v_R^2/M_Pl splits each pair 1e8 times wider than
+%    the solar data allow (de Gouvea et al.), so the masses are Majorana
+%    unless a gauged lepton number is added (a theory-choice reading,
+%    stated as one); with Majorana masses B-L is erased above
+%    ~5e12 GeV and eta is made on the expanding leg (Fukugita--Yanagida;
+%    Davidson--Ibarra), the right-handed scale near one end of its
+%    window; predictions: normal ordering, lightest 1--9 meV, sum ~64
+%    meV, m_bb 1.5--8 meV. Receipts Y15, Y16, Y17. Neutrinoless double-
+%    beta decay decides.
+
+\section{Adequacy of the homogeneous interior}\label{sec:adequacy}
+% CONTENT. Answer to (c).
+% A. Nonlinearity: delta peaks ~1e-6 at the end of matter domination
+%    and falls to zero at the crunch; linear theory holds with six
+%    orders to spare (receipt P16_the_leading_order_interior_is_adequate).
+% B. Shear: the long-wavelength tensor mode is the Bianchi shear; the
+%    sky's largest permitted tensor amplitude puts it six orders below
+%    the threshold at which it would beat radiation at equality; a
+%    homogeneous shear is a change of background class (no k=0 member of
+%    the S^3 transverse-traceless tower, whose eigenvalues are
+%    L(L+2)-2, lowest 6 at L=2). BKL; Erickson--Wesley--Steinhardt--
+%    Turok.
+% C. Every mode arrives at the branch point frozen (companion,
+%    Prop. census); the interior's monodromy is the subject of a separate
+%    paper and does not enter the abundances.
+
+\section{Discussion}\label{sec:discussion}
+% CONTENT.
+% A. Relation to bouncing and black-hole universes: bounce models
+%    generally assume BBN after the bounce is standard; the black-hole
+%    universe's cold collapse bounces at nuclear saturation density into
+%    an inflation-like expansion; TO CHECK when written: what that model
+%    says of the nuclei and of the reheating. Here the nuclei are
+%    destroyed by the adiabatic infall itself.
+% B. What is measured and what is computed: eta, the radiation fraction
+%    and the primordial spectrum are boundary data, as in the standard
+%    cosmology; the abundances, given eta, are computed.
+% C. Tests: lithium (shared); N_eff (the light right-handed case);
+%    neutrinoless double-beta decay (Majorana, m_bb 1.5--8 meV).
+
+\appendix
+\section{The network}\label{app:network}
+% CONTENT. Reactions, rates, the weak sector, the integration; the
+% validation table against Fields et al. and Pitrou et al.; the
+% receipts' location (the programme repository, computations/p16_bbn/).
+
+\begin{thebibliography}{99}
+\bibitem{JanzenP15} D.~Janzen, The microwave background of a universe continued from gravitational collapse: coherent acoustic phases without inflation, an inherited spectrum, and a low-multipole floor, companion paper.
+\bibitem{JanzenP7} D.~Janzen, Gravitational collapse continued as an expanding universe: the degenerate Schwarzschild--de~Sitter member and the flat-$\Lambda$CDM expansion law, companion paper.
+\bibitem{JanzenCR} D.~Janzen, \emph{Cosmological Relativity}, the papers and their computational receipts, \url{https://github.com/daryljanzen/shadow-of-existence}.
+\bibitem{DurrerLaukenmann1996} R.~Durrer and J.~Laukenmann, The oscillating universe: an alternative to inflation, Class.\ Quantum Grav.\ \textbf{13}, 1069 (1996).
+\end{thebibliography}
+
+\end{document}
