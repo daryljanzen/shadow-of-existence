@@ -8,7 +8,10 @@ and `r8002/_halves.py`'s own twenty lines, read off those files rather than reme
 ⛔ ** THE ONE DEVIATION FROM `_mod()`, MEASURED AND NOT ASSUMED. **  `limits_nuhier._mod()` halves
 `amp_cmb`, and that halving is a REPAIR OF THE INSTRUMENT'S BANK: `r7855+cc66` measured the banked
 binned `TT` at `0.504672` of CAMB's lensed `TT`, so fitting the bank returns an amplitude twice what
-the data implies.  A CAMB leg carries no such factor.  ⇒ Both columns are read BOTH ways -- halved
+the data implies.  A CAMB leg carries no such factor -- MEASURED, and not searched for:
+`Ⓖ④` below forms the leg's OWN binned TT against CAMB's own lensed TT over all 185 bins and
+reports the ratio -- `1.000091`, range `0.996599` to `1.003610` -- so the absence is a number in
+this record and not a search of the source.  ⇒ Both columns are read BOTH ways -- halved
 as `_mod()` writes it and unhalved -- and `Ⓖ④` reports the leg's own ratio, so the choice is a
 measured number in the record rather than a preference.
 

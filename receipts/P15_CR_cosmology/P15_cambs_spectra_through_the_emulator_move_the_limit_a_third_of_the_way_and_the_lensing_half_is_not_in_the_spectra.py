@@ -53,11 +53,18 @@ HALF = J['halves_unhalved']
 CALH, MINH = J['calibrated_halved'], J['minimised_halved']
 HALFH = J['halves_halved']
 
-#: CITED and not re-measured -- `r8002`'s own record and `69`'s `r8003`
-INSTR_CAL, INSTR_CAL_MIN = 202.04660338780596, 0.1
-INSTR_MIN, INSTR_CMB_HALF = 185.40102056273673, 258.303
-INSTR_LENS_RANGE, REF_LENS_RANGE = 0.5618, 9.406
-REF_LIMIT, REF_CMB_HALF = 33.98, 41.439
+#: CITED and not re-measured -- but READ OUT OF `r8002`'s OWN RECORD rather than typed here, so every
+#: figure this row quotes of `60`'s is falsifiable against the file `60` wrote.  `69`'s `r8003`
+#: reference crossing lives in that same record, which is where `60` put it.
+R8002 = json.load(io.open(glob.glob(os.path.join(
+    BW, 'r8002_60_*', 'halves.json'))[0], encoding='utf-8'))
+INSTR_CAL, INSTR_CAL_MIN = R8002['full']['calibrated']['crossing_meV'], 0.1
+INSTR_MIN = R8002['full']['minimised']['crossing_meV']
+INSTR_CMB_HALF = R8002['halves']['cmb']['crossing_meV']
+INSTR_LENS_RANGE = max(R8002['halves']['lens']['delta']) - min(R8002['halves']['lens']['delta'])
+REF_LENS_RANGE = R8002['cc66']['halves']['lens']['last_delta']
+REF_LIMIT = R8002['cc66']['reference_crossing_meV']
+REF_CMB_HALF = R8002['cc66']['halves']['cmb']['crossing_meV']
 
 _ran, _failed = [], []
 
@@ -93,6 +100,25 @@ arm('A3 reionisation off times exp(-2 tau) IS CAMB at tau = 0.054 to 1.2726e-03 
 arm('A4 every gate ran green before a limit was read off the leg',
     J['gates']['failed'] == [] and len(J['gates']['ran']) == 4,
     '%d gate(s), %d failed' % (len(J['gates']['ran']), len(J['gates']['failed'])))
+
+arm('A5 and every figure of 60`s that this row quotes is PINNED AGAINST 60`s OWN RECORD, not typed '
+    'into this receipt: the instrument`s 0.5618 of lensing range is max minus min of `60`s own '
+    'delta column, its CMB half is 258.303 meV, its calibrated and minimised crossings are 202.047 '
+    'and 185.401, and the reference`s are 9.406 of range, 41.439 meV and the 33.98 limit',
+    round(INSTR_LENS_RANGE, 4) == 0.5618 and round(REF_LENS_RANGE, 3) == 9.406
+    and round(INSTR_CMB_HALF, 3) == 258.303 and round(REF_CMB_HALF, 3) == 41.439
+    and round(INSTR_CAL, 3) == 202.047 and round(INSTR_MIN, 3) == 185.401
+    and round(REF_LIMIT, 2) == 33.98,
+    'read out of r8002`s halves.json: 0.5618 / 9.406 / 258.303 / 41.439 / 202.047 / 185.401 / 33.98')
+arm('A6 and every figure THIS pass computed and the row prints is pinned two-sidedly against the '
+    'record this receipt reads: the lensing half`s 0.4542 of range, the CMB half`s 13.5012, the '
+    'halved leg`s 8.507 meV crossing and its 86.8227 of lensing range, and the 5.95 the gap spans',
+    round(HALF['lens']['term_range'], 4) == 0.4542
+    and round(HALF['cmb']['term_range'], 4) == 13.5012
+    and round(MINH['crossing_meV'], 3) == 8.507
+    and round(HALFH['lens']['term_range'], 4) == 86.8227
+    and abs(INSTR_CAL / REF_LIMIT - 5.9461) < 0.0005,
+    '0.4542 / 13.5012 / 8.507 / 86.8227, and the span %.4f' % (INSTR_CAL / REF_LIMIT))
 
 # -- the factor two, absent -- and the operator confirmed as a side effect ------------------------
 print()

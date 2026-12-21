@@ -88,8 +88,10 @@ obtained as a side effect of building the leg.*
 
 **⛭⛭ THE HALVING CONTROL LOCALISES THE LENSING CHANNEL EXACTLY.** `limits_nuhier._mod()`'s factor two
 is a repair of the INSTRUMENT's bank (`r7855+cc66` measured it at `0.504672` of CAMB's lensed TT),
-and `Ⓖ④` says a CAMB leg carries no such factor. Rather than assert that, I applied it anyway and
-read all four places:
+and `Ⓖ④` says a CAMB leg carries no such factor — **measured, not searched for**: that gate forms the
+leg's own binned TT against CAMB's own lensed TT over all `185` bins and reports `1.000091`, range
+`0.996599` to `1.003610`, so the absence is a number in the record. Rather than rest on it, I applied
+the halving anyway and read all four places:
 
 | read | unhalved (of record) | **halved** |
 |---|---|---|
@@ -195,6 +197,25 @@ FAILING GATE** — it is in the gate list at line 121 and the loop collects fail
 refreshed to clear it.** ⛔ *One stale fact found while checking, for 69 to rule on rather than for me
 to change unilaterally: that file's prose still says "the receipts job installs … UNPINNED", which
 has been false since `r6981` pinned `requirements-ci.txt`.*
+
+### ⛔ TWO GATES OF MINE BIT ON THIS PASS, AND BOTH ARE REPORTED RATHER THAN ROUTED ROUND
+
+* **`check_absence_claims`** caught *"a CAMB leg carries no such factor"* in `_limit.py`'s own header
+  and in the section above. The claim is right and it is MEASURED — `Ⓖ④` forms the leg's binned TT
+  against CAMB's own lensed TT over all `185` bins — but neither sentence said so beside itself, which
+  is exactly the collapse the gate exists for. *Repaired by naming the evidence in both places, not
+  by deleting either claim, which the gate's own words name as the wrong remedy.*
+* **`check_figures_pinned`** caught seven figures the INDEX row prints beside my receipt that the
+  receipt would not have failed on: `0.4542`, `13.5012`, `8.507`, `86.8227`, `5.95`, `0.5618` and
+  `9.406`. ⇒ **The repair is worth more than the gate.** The four of mine and the span are now pinned
+  two-sidedly against this pass's own record, and the CITED pair — along with `258.303`, `41.439`,
+  `202.047`, `185.401` and `33.98` — is **no longer typed into the receipt at all**: it is READ OUT OF
+  `r8002`'s own `halves.json` (`0.5618` is max minus min of `60`'s own `delta` column) and pinned
+  against it. *Every figure of `60`'s that my row quotes is now falsifiable against the file `60`
+  wrote, which is a better state than the one the gate found.* ⌗ *`5.95` failed for a subtler reason
+  worth recording: `C6` already pinned it, at `rel_tol=1e-03`, which is `0.0059` — wider than the
+  `0.005` that printing two decimals allows. A pin can be real and still be too loose for the digits
+  the sentence prints.*
 
 ### ⌷ AND THE PDF: COMPILED HERE, FOR THE FIRST TIME ON THIS SEAT
 
