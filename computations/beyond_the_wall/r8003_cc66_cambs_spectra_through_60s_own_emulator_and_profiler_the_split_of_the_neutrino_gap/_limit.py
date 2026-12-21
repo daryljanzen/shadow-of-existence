@@ -196,23 +196,43 @@ def read_halves(m, tag, rec):
     return rec
 
 
-def main():
-    print(__doc__)
-    t0 = time.time()
-    rec = {'leg': os.path.relpath(LEG, os.path.dirname(os.path.dirname(BW)))}
-    gates(rec)
-    for tag, halve in (('unhalved', False), ('halved', True)):
-        print('\n  ══ the CAMB leg, amp_cmb %s ══' % tag, flush=True)
-        rec['minimised_%s' % tag] = EC.closed_envelope(
-            mod(halve), 'THE RULER MINIMISED on the CAMB leg (%s)' % tag)
-        rec['calibrated_%s' % tag] = EC.closed_envelope(
-            calibrated(mod(halve)), 'CALIBRATED on the CAMB leg (%s)' % tag)
-        read_halves(mod(halve), tag, rec)
+def save(rec, t0):
+    """⛔ written after EVERY envelope, not once at the end: each closed envelope is about twenty
+    minutes and a container reclaimed mid-run would otherwise take all of them with it"""
     rec['minutes'] = round((time.time() - t0) / 60.0, 2)
     rec['gates'] = dict(ran=RAN, failed=FAILS)
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps(rec, indent=1, sort_keys=True))
-    print('\n  wrote %s in %.1f min; gates %d/%d'
-          % (os.path.basename(OUT), rec['minutes'], len(RAN) - len(FAILS), len(RAN)))
+    print('  ⌗ saved %s at %.1f min' % (os.path.basename(OUT), rec['minutes']), flush=True)
+
+
+def main():
+    print(__doc__)
+    t0 = time.time()
+    want = [a for a in sys.argv[1:] if not a.startswith('-')] or ['unhalved', 'halved']
+    rec = {}
+    if os.path.exists(OUT):
+        rec = json.load(io.open(OUT, encoding='utf-8'))      # resume: keep what already landed
+    rec['leg'] = os.path.relpath(LEG, os.path.dirname(os.path.dirname(BW)))
+    if 'units' not in rec or '--gates' in sys.argv:
+        gates(rec)
+        save(rec, t0)
+    for tag, halve in (('unhalved', False), ('halved', True)):
+        if tag not in want:
+            continue
+        print('\n  ══ the CAMB leg, amp_cmb %s ══' % tag, flush=True)
+        if 'minimised_%s' % tag not in rec:
+            rec['minimised_%s' % tag] = EC.closed_envelope(
+                mod(halve), 'THE RULER MINIMISED on the CAMB leg (%s)' % tag)
+            save(rec, t0)
+        if 'calibrated_%s' % tag not in rec:
+            rec['calibrated_%s' % tag] = EC.closed_envelope(
+                calibrated(mod(halve)), 'CALIBRATED on the CAMB leg (%s)' % tag)
+            save(rec, t0)
+        if 'halves_%s' % tag not in rec:
+            read_halves(mod(halve), tag, rec)
+            save(rec, t0)
+    print('\n  done in %.1f min; gates %d/%d'
+          % (rec['minutes'], len(RAN) - len(FAILS), len(RAN)))
 
 
 if __name__ == '__main__':
