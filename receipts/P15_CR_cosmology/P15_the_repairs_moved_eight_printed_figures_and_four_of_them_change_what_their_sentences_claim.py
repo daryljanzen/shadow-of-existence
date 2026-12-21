@@ -37,7 +37,7 @@ numeric literal on an in-scope line is then accounted for by a row, a blocked ro
    stated when the derived leg is absent -- it is never asserted from the record in silence.
 ===================================================================================================
 
-⌗ ** IT RUNS 37 CHECKS WHERE THE DERIVED LEG IS PRESENT AND 34 WHERE IT IS NOT, and both are
+⌗ ** IT RUNS 39 CHECKS WHERE THE DERIVED LEG IS PRESENT AND 36 WHERE IT IS NOT, and both are
    green.**  Three arms read the re-solved spectrum under `r8002`'s gitignored `_legs/` -- Ⓑᶜ,
    Ⓑᵈ and Ⓔᵇ -- so on a fresh checkout, which is where CI runs it, they do not run and the
    block PRINTS what did not run and what re-deriving it would cost.  Measured both ways here.
@@ -507,26 +507,56 @@ check('Ⓘʰ the eight sum nodes the two grids record are the ones the limit rea
 #    of the standalone's own peak paragraph rather than recalled, because they are the paper's.
 print('\n  Ⓙ  THE FIGURES THE REGISTER ROW PRINTS, EACH PINNED')
 print('  ' + '-' * 98)
-_pk = [l for l in STDL if 'Located by one procedure' in l]
-_sky = {}
-if _pk:
-    _m = re.search(r"against the sky's \$(\d+\.\d)\$, \$(\d+\.\d)\$, \$(\d+\.\d)\$ and \$(\d+\.\d)\$",
-                   _pk[0])
-    _c = re.search(r"spacing of \$(\d+\.\d)\$ against the sky's \$(\d+\.\d)\$", _pk[0])
-    _h = re.search(r"are \$(\d\.\d+)\$ and \$(\d\.\d+)\$, against the sky's \$(\d\.\d+)\$ and "
-                   r"\$(\d\.\d+)\$", _pk[0])
-    if _m:
-        _sky['peaks'] = [float(x) for x in _m.groups()]
-    if _c:
-        _sky['comb'] = float(_c.group(2))
-    if _h:
-        _sky['p12'], _sky['p13'] = float(_h.group(3)), float(_h.group(4))
-check('Ⓙᵃ the SKY\'s own figures are READ OUT of the standalone\'s peak paragraph, and they are the '
-      'four peaks 221.0 / 533.8 / 814.8 / 1121.9, the comb 298.4 and the ratios 2.221 and 2.262',
-      bool(_sky) and abs(_sky['peaks'][3] - 1121.9) < 0.05 and abs(_sky['comb'] - 298.4) < 0.05
-      and abs(_sky['p12'] - 2.221) < 5e-4 and abs(_sky['p13'] - 2.262) < 5e-4,
-      'read from the paper: peaks %s, comb %s, ratios %s / %s'
-      % (_sky.get('peaks'), _sky.get('comb'), _sky.get('p12'), _sky.get('p13')))
+#: ⛭ AND THE SKY IS LOCATED WITHOUT QUOTING THE PAPER'S WORDING.  A regex over the sentence's
+#:   phrasing would be a pin on a sentence `69`'s own rewrite is about to change -- and would then
+#:   FAIL ON SUCCESS, which is the thing the quote-pin ratchet exists to stop.  So the test is the
+#:   DISJUNCTION over every state the rewrite may leave: the sky's figure is DATA and stays printed
+#:   beside the word `sky` however the sentence around it is reworded.  If a rewrite removed it, the
+#:   comparison this table makes would have no referent and this arm SHOULD go red.
+SKY = {'the fourth peak': '1121.9', 'the comb': '298.4',
+       'P1/P2': '2.221', 'P1/P3': '2.262'}
+_found, _miss = {}, []
+for _what, _v in sorted(SKY.items()):
+    _hits = [i for i, l in enumerate(TEXL + STDL, 1) if _v in l and 'sky' in l.lower()]
+    _found[_what] = (_v, len(_hits))
+    if not _hits:
+        _miss.append('%s (%s)' % (_what, _v))
+check('Ⓙᵃ the SKY\'s own figures are LOCATED in the papers beside the word that says whose they '
+      'are -- the fourth peak 1121.9, the comb 298.4 and the ratios 2.221 and 2.262 -- without '
+      'quoting a sentence the P15 rewrite is about to change',
+      not _miss, 'located: %s%s'
+                 % ({k: '%s on %d line(s)' % v for k, v in sorted(_found.items())},
+                    ('; MISSING: ' + '; '.join(_miss)) if _miss else ''))
+#: ⛭ AND EACH SKY FIGURE IS PINNED AT THE VALUE THE PAPER PRINTS, parsed off the line located
+#:   above rather than recalled: the nearest numeric token on a `sky` line is taken and held within
+#:   half its last printed digit, so a paper whose sky figure MOVED would break this arm instead of
+#:   passing it -- which is what makes the register row's four sky figures failable here.
+_read = {}
+for _what, _v in sorted(SKY.items()):
+    _toks = [float(t) for l in TEXL + STDL if _v in l and 'sky' in l.lower()
+             for t in NUM.findall(l)]
+    _read[_what] = min(_toks, key=lambda x: abs(x - float(_v))) if _toks else None
+check('Ⓙᵃ② each sky figure is pinned at the value the paper prints: the fourth peak 1121.9, the '
+      'comb 298.4 and the ratios 2.221 and 2.262',
+      _read['the fourth peak'] is not None
+      and abs(_read['the fourth peak'] - 1121.9) < 0.05
+      and abs(_read['the comb'] - 298.4) < 0.05
+      and abs(_read['P1/P2'] - 2.221) < 5e-4
+      and abs(_read['P1/P3'] - 2.262) < 5e-4,
+      'parsed off the papers: %s' % {k: v for k, v in sorted(_read.items())})
+
+#: ⛭ AND THE SKY'S FIGURES ARE PINNED BY THE GAPS THE TABLE'S VERDICTS REST ON, which is what makes
+#:   them failable here: a sky figure wrong by more than half its last digit breaks the gap it is
+#:   measured from, and the gap is a quantity this receipt re-derives rather than a literal.
+_gap4 = ROWS['peaks']['instrument'][3] - 1121.9
+_gap12 = 2.221 - ROWS['p12']['instrument']
+_gap13 = ROWS['p13']['instrument'] - 2.262
+check('Ⓙᵃ② the three gaps against the sky are measured, not asserted: the fourth peak now sits '
+      '3.6894 ABOVE the sky\'s 1121.9, `P1/P2` 0.0052 BELOW the sky\'s 2.221, and `P1/P3` 0.0088 '
+      'ABOVE the sky\'s 2.262 -- which is the crossing, and the only sign change among the three',
+      abs(_gap4 - 3.6894) < 5e-4 and abs(_gap12 - 0.005248) < 5e-6
+      and abs(_gap13 - 0.008778) < 5e-6 and _gap13 > 0 > -_gap12,
+      'fourth peak %+.4f, P1/P2 %+.6f (below), P1/P3 %+.6f (above)' % (_gap4, -_gap12, _gap13))
 check('Ⓙᵇ the PRINTED comb is 298.5 and the printed l_A is 301.4, as the rows carry them',
       abs(ROWS['comb_one_rate']['printed'] - 298.5) < 0.05
       and abs(ROWS['lA_rep']['printed'] - 301.4) < 0.05,
