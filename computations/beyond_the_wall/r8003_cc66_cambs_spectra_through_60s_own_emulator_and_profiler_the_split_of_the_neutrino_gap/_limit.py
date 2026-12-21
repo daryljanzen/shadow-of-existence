@@ -25,7 +25,9 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BW = os.path.dirname(HERE)
-LEG = os.path.join(HERE, '_legs', 'camb')
+#: ⌗ `R8003_LEG` lets the SAME runner read the cut leg (`camb_no_negatives`), so the ninth
+#:   envelope that settles `(f)` is this file at a different directory and not a second profiler.
+LEG = os.path.join(HERE, '_legs', os.environ.get('R8003_LEG', 'camb'))
 os.environ['POL_DIR'] = os.path.join(LEG, 'pol')
 os.environ['PPGRID'] = os.path.join(LEG, 'pp')
 R7842 = glob.glob(os.path.join(BW, 'r7842_60_*'))[0]
@@ -49,7 +51,7 @@ import envelope_closed as EC                                                 # n
 HALVES = {'cmb': ('chi2_cmb', 'chi2_tau', 'chi2_bao'),
           'lens': ('chi2_lens', 'chi2_tau', 'chi2_bao')}
 X0 = (67.40, 0.3150, 0.0224, 0.965, 0.054)
-OUT = os.path.join(HERE, 'limit_camb.json')
+OUT = os.path.join(HERE, 'limit_%s.json' % os.environ.get('R8003_LEG', 'camb'))
 FAILS, RAN = [], []
 
 
@@ -200,7 +202,13 @@ def save(rec, t0):
     """⛔ written after EVERY envelope, not once at the end: each closed envelope is about twenty
     minutes and a container reclaimed mid-run would otherwise take all of them with it"""
     rec['minutes'] = round((time.time() - t0) / 60.0, 2)
-    rec['gates'] = dict(ran=RAN, failed=FAILS)
+    #: ⛔ ** MERGED, NOT OVERWRITTEN. **  *A resumed run SKIPS the gates, so writing `RAN` and
+    #:   `FAILS` unconditionally replaced four green gates with two empty lists -- and the receipt's
+    #:   own `A4` arm read that as "no gate ran" and went red.  The record of a gate that ran is not
+    #:   the resuming run's to erase.*
+    if RAN:
+        rec['gates'] = dict(ran=RAN, failed=FAILS)
+    rec.setdefault('gates', dict(ran=[], failed=[]))
     io.open(OUT, 'w', encoding='utf-8').write(json.dumps(rec, indent=1, sort_keys=True))
     print('  ⌗ saved %s at %.1f min' % (os.path.basename(OUT), rec['minutes']), flush=True)
 
