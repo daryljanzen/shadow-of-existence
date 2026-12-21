@@ -234,7 +234,21 @@ library-pin arm, which is this container's rebuilt stack and passes on the runne
 `Ⓒ③` alone, which matches `72`'s reading exactly.)* Main's own run `50902882752` on `41b777b4b` — the
 `r8003` merge, before this branch existed — failed the same two jobs on the same three.
 
-ⓞ **No fix exists anywhere to port.** Main's head IS the note recording them.
+ⓞ **No fix existed anywhere to port when this was written.** Main's head WAS the note recording them.
+
+⛭⛭ **AND IT NOW DOES — THE MERGE WAS THE FIX, as at `r7621`.** `69`'s `e6a37e7b1` landed while this
+section was being written and repairs all three: `60`'s fifteenth-class patch on the `1p57` receipt,
+the background receipt read at the literal epoch in print, and the depth-gap `LONG` on the table's
+step `1500`. **Measured on the merged tree rather than assumed:** the `1p57` receipt `rc=0`, the
+background receipt `rc=0`, and the budget receipt **green on `Ⓒ③`** — the check CI was red on — failing
+only `Ⓑ①`, this container's library pin. ⌷ *The locator diagnosis above was right about the kind of
+defect and is now moot as a routing question; it is left standing because it was written before the
+repair and the record should show which it was.* ⛔ **The merge conflicted in exactly one file —
+`corpus/CR_cosmology.pdf`, which `69` recompiled without this branch's appendix row and this branch
+recompiled with it.** A generated file is never resolved by choosing a side: it was REGENERATED from
+the merged source, three passes to a settled reference list, `478` pages and `3848195` bytes stable
+across the last two, after re-running the appendices from the merged `receipts/INDEX.md`;
+`check_appendix_current` reports both rails matching what their index generates.
 
 ⛭ **ONE DIAGNOSIS, OFFERED AND NOT APPLIED, BECAUSE IT IS CHEAPER THAN WHAT IT LOOKS LIKE.** The second
 receipt prints its **captured** side as `0.0000e4` and `None` while its **computed** side is
