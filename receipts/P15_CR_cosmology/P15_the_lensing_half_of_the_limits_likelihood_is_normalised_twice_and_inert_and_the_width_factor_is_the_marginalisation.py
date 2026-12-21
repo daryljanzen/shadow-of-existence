@@ -252,7 +252,8 @@ _src = io.open(os.path.join(BW, 'ACOUSTIC_two_arm.py'), encoding='utf-8').read()
 #:   names finds NOTHING and would pass a vacuous arm -- a first form of this one reported `0`
 #:   assignments over `661` scanned and went red, which is the right way round for that mistake.
 _zassign, _seen = [], 0
-for node in ast.walk(ast.parse(_src)):
+_ZTREE = ast.parse(_src)
+for node in ast.walk(_ZTREE):
     if isinstance(node, ast.Assign):
         _seen += 1
         for tgt in node.targets:
@@ -283,18 +284,43 @@ def _zroot(v):
             and v.func.attr == 'get' and len(v.args) == 2
             and isinstance(v.args[0], ast.Constant)):
         v = v.args[1]
+    #: ⚭ `r8002` RETIRED the literal at 69's order `r8001` ②: the one bare-name binding became a
+    #:   three-way read whose UNSET branch is the instrument's own `tau = 1` crossing, which DOES
+    #:   respond to the background.  So the clause can no longer be asserted of the live default --
+    #:   it is asserted of the STATE THESE DERIVATIVES WERE BANKED AT, which is the `literal`
+    #:   branch, reachable at `ZREC=literal` and measured bit-identical to the pre-retirement
+    #:   instrument by `r7994` ① and again by `r8002`.  The reader unwraps to THAT branch, and the
+    #:   arm below names which state it is speaking about rather than passing the change over.
+    if (isinstance(v, ast.IfExp) and isinstance(v.test, ast.Compare)
+            and isinstance(v.test.left, ast.Name) and v.test.left.id == '_zrec_k'
+            and len(v.test.ops) == 1 and isinstance(v.test.ops[0], ast.In)):
+        v = v.body
     return v
 _roots = [_zroot(v) for v in _zassign]
 _lits = [v.value for v in _roots if isinstance(v, ast.Constant)]
-#: a default that is the name itself carries the literal already bound at that point forward
-_carry = [v for v in _roots if isinstance(v, ast.Name) and v.id == 'Z_REC']
+#: a default that is the name itself carries the literal already bound at that point forward; after
+#: `r8002` the carrying name is `Z_REC_LITERAL`, bound from `Z_REC` before the knob is read, and the
+#: scan below CHECKS that binding rather than trusting the name
+_carry = [v for v in _roots if isinstance(v, ast.Name) and v.id in ('Z_REC', 'Z_REC_LITERAL')]
+_lit_alias = [n for n in ast.walk(_ZTREE)
+              if isinstance(n, ast.Assign) and len(n.targets) == 1
+              and isinstance(n.targets[0], ast.Name) and n.targets[0].id == 'Z_REC_LITERAL'
+              and isinstance(n.value, ast.Name) and n.value.id == 'Z_REC']
+_retired = any(isinstance(v, ast.Name) and v.id == 'Z_REC_LITERAL' for v in _roots)
 check('Ⓔ⓵ every assignment to the recombination redshift in the instrument\'s source is the '
-      'LITERAL, or an environment read that DEFAULTS to it, so none of them can respond to a '
-      'background -- read off the parse tree over the whole file',
-      bool(_zassign) and len(_lits) + len(_carry) == len(_zassign) and set(_lits) == {1089.9},
-      '%d assignment(s) over %d scanned: %d literal, %d an environment read defaulting to it; '
-      'the literal set is %s'
-      % (len(_zassign), _seen, len(_lits), len(_carry), sorted(set(_lits))))
+      'LITERAL, or an environment read that DEFAULTS to it, or -- after `r8002` retired the '
+      'literal -- the branch of the retirement\'s own read that CARRIES it, so on the state these '
+      'derivatives were banked at (`ZREC=literal`, which `r7994` and `r8002` both measured '
+      'bit-identical to the pre-retirement instrument) none of them can respond to a background; '
+      'and where the carrying name is the alias, the alias\'s own binding to the literal is '
+      'checked here rather than taken on its spelling -- read off the parse tree over the whole file',
+      bool(_zassign) and len(_lits) + len(_carry) == len(_zassign) and set(_lits) == {1089.9}
+      and (not _retired or len(_lit_alias) == 1),
+      '%d assignment(s) over %d scanned: %d literal, %d carrying the literal forward; the literal '
+      'set is %s; the epoch is %s'
+      % (len(_zassign), _seen, len(_lits), len(_carry), sorted(set(_lits)),
+         'RETIRED as the live default, read here on its `literal` branch' if _retired
+         else 'the live default'))
 _D = A24['log_derivatives']
 for w in ('H0', 'OM'):
     _res = _D[w]['theta_star'] - (_D[w]['r_s'] - _D[w]['D_M'])

@@ -1,0 +1,435 @@
+{
+ "background": {
+  "r7749_leafgeom_nofit_L2000_cr.npz": {
+   "env": {
+    "ARM": "cr",
+    "CRH0": "68.60",
+    "CROM": "0.2973",
+    "HIER": "1",
+    "LEAFGEOM": "1",
+    "LEAFREC": "1",
+    "LEAFSCALES": "1",
+    "LMAXL": "2000",
+    "LSTEP": "2",
+    "ZSTART": "3e7"
+   },
+   "moves": {
+    "D_M": -0.5601665722533653,
+    "l_A": 0.532061901531506,
+    "r_s": -0.2619420282107683
+   },
+   "rederived": {
+    "D_M": 13941.068876465988,
+    "l_A": 301.9116581683664,
+    "r_s": 145.06614229872037
+   },
+   "stored": {
+    "D_M": 13941.629043038241,
+    "l_A": 301.3795962668349,
+    "r_s": 145.32808432693113
+   }
+  },
+  "r7749_leafgeom_refit_verify_cr.npz": {
+   "env": {
+    "ARM": "cr",
+    "CRH0": "68.585672",
+    "CROM": "0.294463",
+    "HIER": "1",
+    "LEAFGEOM": "1",
+    "LEAFREC": "1",
+    "LEAFSCALES": "1",
+    "LMAXL": "2000",
+    "LSTEP": "8",
+    "NS": "0.961379",
+    "WBH2": "0.022181",
+    "ZSTART": "3e7"
+   },
+   "moves": {
+    "D_M": -0.5341740780149848,
+    "l_A": 0.5662822552669695,
+    "r_s": -0.2788690096456321
+   },
+   "rederived": {
+    "D_M": 13997.206920974197,
+    "l_A": 302.13173040737075,
+    "r_s": 145.54420475604562
+   },
+   "stored": {
+    "D_M": 13997.741095052212,
+    "l_A": 301.5654481521038,
+    "r_s": 145.82307376569125
+   }
+  }
+ },
+ "bao": {
+  "dof_note": "thirteen measurements: six anisotropic pairs and one isotropic",
+  "n_measurements": 13,
+  "readings": {
+   "construction_own_sound_horizon": {
+    "68.5": {
+     "Om": 0.2971,
+     "chi2": 39.42942344353722,
+     "r_d": 146.17543829407344
+    },
+    "73.0": {
+     "Om": 0.2971,
+     "chi2": 39.33645221811453,
+     "r_d": 137.1705581514914
+    }
+   },
+   "control_rs_for_rd": {
+    "68.5": {
+     "Om": 0.315,
+     "chi2": 87.35357868061061,
+     "r_d": 143.05419447797317
+    },
+    "73.0": {
+     "Om": 0.315,
+     "chi2": 23.208303923231963,
+     "r_d": 138.33464558536673
+    }
+   },
+   "ruler_marginalised": {
+    "68.5": {
+     "Om": 0.2970598195577755,
+     "chi2": 10.551214047622137,
+     "r_d": 148.254468173779
+    },
+    "73.0": {
+     "Om": 0.2970939010872751,
+     "chi2": 10.5496991910174,
+     "r_d": 139.11475482381937
+    }
+   }
+  },
+  "verdict": "NOT RE-DERIVED: the printed 0.88 and 10.7 per degree of freedom have no named generator and no recorded ruler convention, and the three readings the sentence admits are each measured here and each fails to produce them. The corpus`s own reproducible distance confrontation is P15_hubble_expansion_confrontation_v2 on SDSS DR12, which is green on this head and establishes the H0-independence these readings show."
+ },
+ "comb": {
+  "banked": {
+   "a3": 295.5001456494766,
+   "a4": 298.52743007303644,
+   "lA_rep": 301.3795962668349,
+   "p12": 2.207265563958885,
+   "p13": 2.2490654036268705
+  },
+  "move": {
+   "a3": 0.5737931086276262,
+   "a4": 0.5722542487238798,
+   "lA_rep": 0.532061901531506,
+   "p12": 0.00848692130068951,
+   "p13": 0.02171228169332906
+  },
+  "note": "the sky`s 298.4 is DATA and does not move with the instrument; only the arm`s own figure does",
+  "paper_literal": 298.5,
+  "re_derived": true,
+  "rederived": {
+   "a3": 296.07393875810425,
+   "a4": 299.0996843217603,
+   "lA_rep": 301.9116581683664,
+   "p12": 2.2157524852595745,
+   "p13": 2.2707776853201995
+  },
+  "sky_literal": 298.4,
+  "spectrum": "leafgeom_nofit_L2000_cr_r8002.npz"
+ },
+ "head_instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+ "item": "④ the fit-derived enumeration rows",
+ "not_re_derived": [
+  {
+   "cost": "one 1452-mode spectrum run for the arm; the control is blocked, not costly",
+   "row": "chi^2 186.85 against the control`s refitted 186.51",
+   "why": "the PAIR cannot be re-formed: the control`s own spectrum, cc66_r185_verify_lcdm.npz, records neither an instrument blob nor a __SWITCHES__ line, and no generator on this tree names its configuration, so there is nothing to re-solve it at. The arm`s side alone is re-solvable -- its bank records the refit point CRH0=68.585672 CROM=0.294463 NS=0.961379 WBH2=0.022181 -- and would give the arm`s chi^2 at the PREVIOUSLY fitted point, an upper bound on a refitted one, at about 52 minutes for the run."
+  },
+  {
+   "cost": "one spectrum run per likelihood evaluation of a four-parameter search",
+   "row": "the refit`s tilt, 0.961",
+   "why": "n_s is one of the four FITTED parameters, so re-deriving it is re-running the refit, not re-reading a spectrum: each likelihood evaluation is its own spectrum run. ⌗ What this revision CAN add is provenance -- the landed figure is literally NS=0.961379 in the refit-verify bank`s own __SWITCHES__ line, so the row is traceable to a recorded configuration rather than to memory."
+  },
+  {
+   "cost": "three grids, another seat`s",
+   "row": "chi^2 186.135 against 186.007",
+   "why": "it reads 70`s three rigidity grids through 70`s own rigidity.py definitions. Re-solving those grids is 70`s to do, and this seat does not edit or re-bank another seat`s artefacts."
+  },
+  {
+   "cost": "none of its own",
+   "row": "the standalone`s copies of the chi^2 and the tilt",
+   "why": "it carries no independent fit: it moves exactly when the corpus rows above move."
+  }
+ ],
+ "revision": "r8002",
+ "rows": [
+  {
+   "generator": "P15_the_sections_opening_figures_on_the_one_rate_and_the_published_comb_is_298_5_not_298_94.py",
+   "key": "comb",
+   "needle": "\\$298\\.5\\$",
+   "paper": "corpus/CR_cosmology.tex",
+   "paper_lines_found": [
+    235,
+    849,
+    921,
+    997,
+    1110,
+    1745
+   ],
+   "quantity": "the fitted comb, 298.5 against the sky`s 298.4",
+   "spectra": [
+    "r7749_leafgeom_nofit_L2000_cr.npz"
+   ],
+   "spectra_facts": [
+    {
+     "config": {
+      "ARM": "cr",
+      "COMBRHO": null,
+      "KFAC": 2.0,
+      "LEAFGEOM": true,
+      "LEAFREC": true,
+      "LEAFSCALES": true,
+      "LMAXL": 2000.0,
+      "NODRIVE": false,
+      "STACKPERT": false,
+      "VISLEAF": 0.0,
+      "ZSTART": 30000000.0,
+      "instrument": "ACOUSTIC_two_arm.py",
+      "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e"
+     },
+     "env": {
+      "ARM": "cr",
+      "CRH0": "68.60",
+      "CROM": "0.2973",
+      "HIER": "1",
+      "LEAFGEOM": "1",
+      "LEAFREC": "1",
+      "LEAFSCALES": "1",
+      "LMAXL": "2000",
+      "LSTEP": "2",
+      "ZSTART": "3e7"
+     },
+     "file": "r7749_leafgeom_nofit_L2000_cr.npz",
+     "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
+     "keys": [
+      "D_M",
+      "Dl",
+      "arm",
+      "config",
+      "l_A",
+      "ls",
+      "manifest",
+      "r_s",
+      "switches"
+     ],
+     "present": true,
+     "stored": {
+      "D_M": 13941.629043038241,
+      "l_A": 301.3795962668349,
+      "r_s": 145.32808432693113
+     },
+     "switches_recorded": "__SWITCHES__ ARM=cr CRH0=68.60 CROM=0.2973 HIER=1 LEAFGEOM=1 LEAFREC=1 LEAFSCALES=1 LMAXL=2000 LSTEP=2 ZSTART=3e7"
+    }
+   ],
+   "takes": "the one-rate arm`s spectrum and the comb receipt`s own seven-window locator on it"
+  },
+  {
+   "generator": "P15_with_the_projection_distance_on_the_leaf_rate_the_refitted_spectrum_is_level_with_the_control_and_the_bao_fit_does_not_move.py",
+   "key": "chi2_refit",
+   "needle": "186\\.85",
+   "paper": "corpus/CR_cosmology.tex",
+   "paper_lines_found": [
+    135,
+    1063
+   ],
+   "quantity": "chi^2 186.85 against the control`s refitted 186.51",
+   "spectra": [
+    "r7749_leafgeom_refit_verify_cr.npz",
+    "cc66_r185_verify_lcdm.npz"
+   ],
+   "spectra_facts": [
+    {
+     "config": {
+      "ARM": "cr",
+      "COMBRHO": null,
+      "KFAC": 2.0,
+      "LEAFGEOM": true,
+      "LEAFREC": true,
+      "LEAFSCALES": true,
+      "LMAXL": 2000.0,
+      "NODRIVE": false,
+      "STACKPERT": false,
+      "VISLEAF": 0.0,
+      "ZSTART": 30000000.0,
+      "instrument": "ACOUSTIC_two_arm.py",
+      "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e"
+     },
+     "env": {
+      "ARM": "cr",
+      "CRH0": "68.585672",
+      "CROM": "0.294463",
+      "HIER": "1",
+      "LEAFGEOM": "1",
+      "LEAFREC": "1",
+      "LEAFSCALES": "1",
+      "LMAXL": "2000",
+      "LSTEP": "8",
+      "NS": "0.961379",
+      "WBH2": "0.022181",
+      "ZSTART": "3e7"
+     },
+     "file": "r7749_leafgeom_refit_verify_cr.npz",
+     "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
+     "keys": [
+      "D_M",
+      "Dl",
+      "arm",
+      "config",
+      "l_A",
+      "ls",
+      "manifest",
+      "r_s",
+      "switches"
+     ],
+     "present": true,
+     "stored": {
+      "D_M": 13997.741095052212,
+      "l_A": 301.5654481521038,
+      "r_s": 145.82307376569125
+     },
+     "switches_recorded": "__SWITCHES__ ARM=cr CRH0=68.585672 CROM=0.294463 HIER=1 LEAFGEOM=1 LEAFREC=1 LEAFSCALES=1 LMAXL=2000 LSTEP=8 NS=0.961379 WBH2=0.022181 ZSTART=3e7"
+    },
+    {
+     "config": null,
+     "env": {},
+     "file": "cc66_r185_verify_lcdm.npz",
+     "instrument_blob": null,
+     "keys": [
+      "D_M",
+      "Dl",
+      "arm",
+      "l_A",
+      "ls",
+      "r_s"
+     ],
+     "present": true,
+     "stored": {
+      "D_M": 13954.353505619329,
+      "l_A": 301.54271387763947,
+      "r_s": 145.38203856796778
+     },
+     "switches_recorded": null
+    }
+   ],
+   "takes": "the refitted arm and the refitted control, both at L2000, through the 185-bin likelihood"
+  },
+  {
+   "generator": "P15_the_licensed_rebuild_leaves_all_three_rigidity_numbers_where_they_were_and_the_forbidden_one_puts_the_arm_on_the_controls_own_floor.py",
+   "key": "chi2_rebuild",
+   "needle": "186\\.135",
+   "paper": "corpus/CR_cosmology.tex",
+   "paper_lines_found": [
+    1060
+   ],
+   "quantity": "chi^2 186.135 against 186.007",
+   "spectra": [],
+   "spectra_facts": [],
+   "takes": "the same likelihood on 70`s three rigidity grids"
+  },
+  {
+   "generator": "P15_with_the_projection_distance_on_the_leaf_rate_the_refitted_spectrum_is_level_with_the_control_and_the_bao_fit_does_not_move.py",
+   "key": "tilt",
+   "needle": "0\\.961",
+   "paper": "corpus/CR_cosmology.tex",
+   "paper_lines_found": [
+    520,
+    1063,
+    1519,
+    1778
+   ],
+   "quantity": "the refit`s tilt, 0.961",
+   "spectra": [
+    "r7749_leafgeom_refit_verify_cr.npz"
+   ],
+   "spectra_facts": [
+    {
+     "config": {
+      "ARM": "cr",
+      "COMBRHO": null,
+      "KFAC": 2.0,
+      "LEAFGEOM": true,
+      "LEAFREC": true,
+      "LEAFSCALES": true,
+      "LMAXL": 2000.0,
+      "NODRIVE": false,
+      "STACKPERT": false,
+      "VISLEAF": 0.0,
+      "ZSTART": 30000000.0,
+      "instrument": "ACOUSTIC_two_arm.py",
+      "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e"
+     },
+     "env": {
+      "ARM": "cr",
+      "CRH0": "68.585672",
+      "CROM": "0.294463",
+      "HIER": "1",
+      "LEAFGEOM": "1",
+      "LEAFREC": "1",
+      "LEAFSCALES": "1",
+      "LMAXL": "2000",
+      "LSTEP": "8",
+      "NS": "0.961379",
+      "WBH2": "0.022181",
+      "ZSTART": "3e7"
+     },
+     "file": "r7749_leafgeom_refit_verify_cr.npz",
+     "instrument_blob": "e5319ce4968602ca6d8de89fdc871e8f9b0a645e",
+     "keys": [
+      "D_M",
+      "Dl",
+      "arm",
+      "config",
+      "l_A",
+      "ls",
+      "manifest",
+      "r_s",
+      "switches"
+     ],
+     "present": true,
+     "stored": {
+      "D_M": 13997.741095052212,
+      "l_A": 301.5654481521038,
+      "r_s": 145.82307376569125
+     },
+     "switches_recorded": "__SWITCHES__ ARM=cr CRH0=68.585672 CROM=0.294463 HIER=1 LEAFGEOM=1 LEAFREC=1 LEAFSCALES=1 LMAXL=2000 LSTEP=8 NS=0.961379 WBH2=0.022181 ZSTART=3e7"
+    }
+   ],
+   "takes": "the four-parameter refit itself: n_s is one of the fitted parameters"
+  },
+  {
+   "generator": "(the standalone`s own distance fit: background and the DESI DR2 data)",
+   "key": "bao",
+   "needle": "68\\.5",
+   "paper": "resources/P15_standalone/cosmology_prd.tex",
+   "paper_lines_found": [
+    108,
+    199,
+    236
+   ],
+   "quantity": "the BAO fit at H0 68.5, chi^2/dof 0.88 and 10.7 at H0 73",
+   "spectra": [],
+   "spectra_facts": [],
+   "takes": "the baryon-acoustic fit on the repaired background -- no spectrum"
+  },
+  {
+   "generator": "(whatever the corpus rows above take)",
+   "key": "standalone",
+   "needle": "186\\.85|0\\.961",
+   "paper": "resources/P15_standalone/cosmology_prd.tex",
+   "paper_lines_found": [
+    20,
+    199,
+    238
+   ],
+   "quantity": "chi^2 and the tilt, the standalone`s copies",
+   "spectra": [],
+   "spectra_facts": [],
+   "takes": "whatever the corpus rows take; it carries no independent fit"
+  }
+ ]
+}

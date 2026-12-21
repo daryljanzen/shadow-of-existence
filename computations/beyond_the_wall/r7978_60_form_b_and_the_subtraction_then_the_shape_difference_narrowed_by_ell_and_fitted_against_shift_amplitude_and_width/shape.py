@@ -59,8 +59,21 @@ sys.path.insert(0, R7870)
 sys.path.insert(0, R7940)
 import envelope_closed as EC                                                   # noqa: E402,F401
 
-os.environ['POL_DIR'] = os.path.join(R7884, '_legs', 'pol_full')
-os.environ['PPGRID'] = os.path.join(R7884, '_legs', 'pp_full')
+#: ⛭⛭ `r8002`+60 — ** THE LEG IS NAMED BY ITS OWN VARIABLES, AND THE DEFAULT STAYS AN
+#:    UNCONDITIONAL ASSIGNMENT. **  *Δ can be re-formed on a leg without a second copy of this file,
+#:    which is the drift `r7866`'s generator header warns about -- but the override must NOT be
+#:    `setdefault`.*
+#:   ⛔ ** `r8002` TRIED `setdefault` FIRST AND IT BROKE A LANDED READ. **  `envelope_closed`, imported
+#:    three lines above, ALREADY sets `POL_DIR` and `PPGRID` from `RUNG` (its lines 57-58), so
+#:    `setdefault` was a no-op and this file silently read `bank/pol_grid_bvel1_nufd_only` instead of
+#:    the assembled `_legs/pol_full`.  *`⒜` moved from `-0.7042467151104972` to
+#:    `-0.6898582664191558`, and `r8002`'s own control run on the landed leg is what caught it.*
+#:   ⇒ So the default is the assignment it always was, and only `SHAPE_POL_DIR` / `SHAPE_PPGRID`
+#:     redirect it -- names this file owns, which nothing upstream can have set.
+os.environ['POL_DIR'] = (os.environ.get('SHAPE_POL_DIR')
+                         or os.path.join(R7884, '_legs', 'pol_full'))
+os.environ['PPGRID'] = (os.environ.get('SHAPE_PPGRID')
+                        or os.path.join(R7884, '_legs', 'pp_full'))
 sys.path.insert(0, R7846)
 import model3 as M3                                                            # noqa: E402
 import distances as DI                                                         # noqa: E402,F401

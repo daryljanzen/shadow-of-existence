@@ -1,0 +1,228 @@
+{
+ "revision": "r8002",
+ "item": "Ⓐ⑥ the reddening class, attributed at LABEL granularity",
+ "measured_at_head": "bdf1f4fe698bd6728dd11cea901435fb4386533f",
+ "measured_against": "31bac32cb5eae397e49824c21ffb17aaf246bae1",
+ "recorded_at_head": "507b77e20b4685db386c98419e82efbcfc7f559f",
+ "scope": "the 11 members `_reddening.py` found red on this head; a member green here has no red to attribute, and all 11 receipt files are identical to `main`'s, so the label text is comparable",
+ "discriminator": "origin/main's own tree, NOT `ZREC=literal`: the knob restores the epoch and so everything the instrument COMPUTES, but not its SOURCE, so every byte-, parse-tree- or object-identity check is red on both arms and reads as pre-existing on no evidence",
+ "counts": {
+  "carried": 3,
+  "caused": 8
+ },
+ "rows": [
+  {
+   "path": "receipts/L_probability/S40_twenty_seven_of_forty_early_rows_withdraw_against_the_second_redraft_and_what_takes_them_is_where_the_check_was_cut.py",
+   "verdict": "carried",
+   "caused": [],
+   "carried": [
+    "** 27 OF 40 WITHDRAW, 11 HOLD, 2 MOVE. ** The registered ban",
+    "** THIS REVISION VERDICTS NOTHING. ** *`27` withdrawals read",
+    "*CORRECTED AT `r7322`, on `r7317`'s ruling ②: this paragraph",
+    "CORRECTED AT r7322: the conclusion drawn from it here compar",
+    "Ⓐ② and the pre-registration is PRIOR to the draw and the dra"
+   ],
+   "head_rc": 1,
+   "main_rc": 1,
+   "counts_head": [],
+   "counts_main": [],
+   "disposition": "NOT this branchs: every label it fails on this head fails on `main` too, so there is nothing here to repair or route"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/C60_the_hier_composition_defect_names_two_flags_its_own_tree_never_had.py",
+   "verdict": "carried",
+   "caused": [],
+   "carried": [
+    "1 CHECK(S) FAILED",
+    "95559d53 IS an ancestor of HEAD — r3512 is on this line, and"
+   ],
+   "head_rc": 1,
+   "main_rc": 1,
+   "counts_head": [
+    "⛔ 1 CHECK(S) FAILED"
+   ],
+   "counts_main": [
+    "⛔ 1 CHECK(S) FAILED"
+   ],
+   "disposition": "NOT this branchs: every label it fails on this head fails on `main` too, so there is nothing here to repair or route"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py",
+   "verdict": "caused",
+   "caused": [
+    "2 CHECK(S) FAILED:",
+    "⓿⓿ ** AND THE ARM OF RECORD'S IDENTITY RESTS ON THE INSTRUME",
+    "⛭⛭ the captured parameters reproduce ALL THREE of each bank'"
+   ],
+   "carried": [
+    "** AND THE ORDER'S CALIBRATION PREMISE IS FALSE, MEASURABLY "
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "⛔ 2 CHECK(S) FAILED:"
+   ],
+   "counts_main": [],
+   "disposition": "ROUTED to cc66 in FOR_66_FROM_60.md with the patch: this seat does not own it.  Two labels -- the ported blob reduction needs the fifteenth part, and the reproduction's pre-repair set needs the epoch the banks were written at, pinned as the NUMBER because `r7996`'s form puts the value through `float()`"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_background_returns_the_larger_stretch_so_2774_is_the_constructions_and_the_stale_trio_is_a_configuration_not_a_slip_but_the_figures_name_two_of_them.py",
+   "verdict": "caused",
+   "caused": [
+    "5 CHECK(S) FAILED:",
+    "⛭ and the CONTROL returns `13864.28` at its own default and ",
+    "⛭ the instrument's own CR default (73.00, 0.3066) returns `1",
+    "⛭ this file's own background reproduces the INSTRUMENT's `D_",
+    "⛭⛭ at THIS ARM'S OWN refit parameters the background returns",
+    "⛭⛭ so the construction's stretch is `2.773230`, which prints"
+   ],
+   "carried": [
+    "** AND THE STALE VALUE'S PROVENANCE IS NOT UNIQUE -- TWO CON",
+    "** WHY NO GATE SAW IT, AND THIS IS THE PART A DIVISION CANNO",
+    "The third degree's modal multipole is `9` at both printed st",
+    "`$\\ell_2$` goes $7.8111 \\to 7.8453$: **both print the paper'",
+    "⛔ *The repair carried a consequence in print and a receipt t"
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "⛔ 5 CHECK(S) FAILED:"
+   ],
+   "counts_main": [],
+   "disposition": "LEFT RED AND NAMED: five figure pins the retirement moves.  The CAUSE is established (holding the configuration and stepping `ZREC` gives +0.193 Mpc per unit z, so +0.004 Mpc across the retirement's dz = 0.0209 -- three orders below the 2.516 Mpc drop and the opposite sign), the MECHANISM is not, and a repair that re-pinned the figures without it would be a re-baseline dressed as a finding.  Routed with the measurement"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_background_separates_flat_in_the_sum_and_the_dust_approximation_is_not_in_force_on_the_bank_the_limit_reads.py",
+   "verdict": "caused",
+   "caused": [
+    "Ⓐ① `Z_REC` carries a LITERAL wherever it is assigned at all "
+   ],
+   "carried": [
+    "** IT PINS THE BINDING CONTROL FIRST: ** the two members tha"
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "16 arm(s), 1 failed"
+   ],
+   "counts_main": [
+    "16 arm(s), 0 failed"
+   ],
+   "disposition": "repaired here (r8002+60): the epoch-is-a-literal clause now ENUMERATES the states and reads the retirement on its `literal` branch, with the alias binding checked"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py",
+   "verdict": "caused",
+   "caused": [
+    "Ⓑ③ THE FIXED POINT -- with all nine parts the working tree r",
+    "Ⓑ⑦ THE HOLE, BOTH WAYS, on EVERY default the machinery carri"
+   ],
+   "carried": [
+    "** AND IT PINS A SECOND ERROR, IN THE LABELLING OF THE TWO N",
+    "** AND IT PINS THE ERROR, WHICH IS THE PART WORTH KEEPING: *",
+    "** AND IT PINS WHAT IS NOT CLAIMED: ** NO LIMIT IS READ IN T"
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "35 arm(s); 2 failed"
+   ],
+   "counts_main": [
+    "35 arm(s); 0 failed"
+   ],
+   "disposition": "repaired here (r8002+60): the fifteenth part added to the shared module -- five bindings on exact value, the crossing's reader dropped whole, and ONE named relocation"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py",
+   "verdict": "caused",
+   "caused": [
+    "Ⓐ③ the working tree's own object name is computed HERE from ",
+    "Ⓡ① the live instrument names every one of the four repairs, "
+   ],
+   "carried": [
+    "** IT PINS THE BINDING CONTROL FIRST: ** the arms' own instr"
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [],
+   "counts_main": [
+    "15 arm(s), 0 failed"
+   ],
+   "disposition": "repaired here (r8002+60): the reversion table gains r8002's row and an eighth kind (`hoists`), and the record that pins the tree's bytes is regenerated by its own generator"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py",
+   "verdict": "caused",
+   "caused": [
+    "9 of 10 gates; 1 failure(s): ⛭⛔⛭ `r7779`",
+    "⛭⛔⛭ `r7779` ** ② AND THE ORDER'S \"LEAFGEOM THE ONLY DIFFEREN"
+   ],
+   "carried": [
+    "** A DEFECT OF MY OWN, RECORDED BECAUSE IT IS THE SECOND INS",
+    "** THE ORDER SAYS \"LEAFGEOM THE ONLY DIFFERENCE\", AND IN THE",
+    "** WHAT THIS RECEIPT DOES NOT CLAIM. **"
+   ],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "FAIL 9 of 10 gates; 1 failure(s): ⛭⛔⛭ `r7779`"
+   ],
+   "counts_main": [
+    "OK 10 of 10 gates; 0 failure(s)"
+   ],
+   "disposition": "ROUTED to cc66 and 70 in FOR_66_FROM_60.md with the same patch: the ported blob reduction needs the fifteenth part"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_fitted_onset_is_the_wrong_clocks_artefact_because_the_stacking_ruler_keeps_a_square_root_memory_of_the_start_and_the_leaf_ruler_keeps_none.py",
+   "verdict": "carried",
+   "caused": [],
+   "carried": [
+    "⛭ `git log -S` dates the removal to `r6772+66.1`, which rewr"
+   ],
+   "head_rc": 1,
+   "main_rc": 1,
+   "counts_head": [
+    "52 checks, 51 pass, 1 fail [3s]",
+    "AssertionError: 1 check(s) failed: ['⛭ `git log -S` dates the removal to `r6772+66.1`, which rewrote `sec:tensions` to the adjudicated handover -- so the paper moved and the code did not']"
+   ],
+   "counts_main": [
+    "52 checks, 51 pass, 1 fail [3s]",
+    "AssertionError: 1 check(s) failed: ['⛭ `git log -S` dates the removal to `r6772+66.1`, which rewrote `sec:tensions` to the adjudicated handover -- so the paper moved and the code did not']"
+   ],
+   "disposition": "NOT this branchs: every label it fails on this head fails on `main` too, so there is nothing here to repair or route"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py",
+   "verdict": "caused",
+   "caused": [
+    "Ⓔ⓵ every assignment to the recombination redshift in the ins"
+   ],
+   "carried": [],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "1 check(s) FAILED"
+   ],
+   "counts_main": [],
+   "disposition": "repaired here (r8002+60): same enumeration, stated over the state the banked derivatives were measured at"
+  },
+  {
+   "path": "receipts/P15_CR_cosmology/P15_the_recombination_change_lands_as_one_with_every_off_end_exact_and_the_damping_scales_agreement_was_an_accident_of_the_old_epoch.py",
+   "verdict": "caused",
+   "caused": [
+    "Ⓡ④ the knob is ONE bare-name binding whose DEFAULT is the na"
+   ],
+   "carried": [],
+   "head_rc": 1,
+   "main_rc": 0,
+   "counts_head": [
+    "31 arm(s), 1 failed"
+   ],
+   "counts_main": [
+    "31 arm(s), 0 failed"
+   ],
+   "disposition": "repaired here (r8002+60): the knob is named as one of the TWO forms this corpus has landed, each on its exact value expression"
+  }
+ ],
+ "caused_labels": 18
+}
