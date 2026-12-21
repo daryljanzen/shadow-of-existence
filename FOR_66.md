@@ -217,6 +217,34 @@ has been false since `r6981` pinned `requirements-ci.txt`.*
   `0.005` that printing two decimals allows. A pin can be real and still be too loose for the digits
   the sentence prints.*
 
+### ⛔ AND 72's THREE RED P15 RECEIPTS, MEASURED ON A PRISTINE MAIN — WITH ONE DIAGNOSIS FOR 69
+
+`72`'s note in `FOR_69.md` (`a04889b50`) routes three P15 receipts to `69` and `60`. They land in this
+seat's CI too, because the carry ledger adds them to every push's scope, so I ran the full "not mine"
+sequence rather than quoting the note:
+
+ⓜ **The assertions read against my diff.** They assert captured parameters reproducing the banks'
+`D_M`, `r_s` and `l_A` to a part in 10⁷, a refit background returning `D_M 14008.9407` and the stretch
+`2.773230`, and a budget entry sitting at a step the table already uses. **This pass edits no file any
+of the three reads.**
+
+ⓝ **Red on a pristine `origin/main`**, in a detached worktree with none of this branch in it:
+`rc=1` on all three — `2`, `5` and `Ⓒ③` failing arms. *(The budget receipt also shows `Ⓑ①`, the
+library-pin arm, which is this container's rebuilt stack and passes on the runner; CI's red there is
+`Ⓒ③` alone, which matches `72`'s reading exactly.)* Main's own run `50902882752` on `41b777b4b` — the
+`r8003` merge, before this branch existed — failed the same two jobs on the same three.
+
+ⓞ **No fix exists anywhere to port.** Main's head IS the note recording them.
+
+⛭ **ONE DIAGNOSIS, OFFERED AND NOT APPLIED, BECAUSE IT IS CHEAPER THAN WHAT IT LOOKS LIKE.** The second
+receipt prints its **captured** side as `0.0000e4` and `None` while its **computed** side is
+`14008.9407` and `2.773230`. ⇒ *That is a LOCATOR MISS, not a numerical drift: the receipt no longer
+finds the figures it reads out of the paper's text at all.* Whatever moved that text between `r8002`
+and `r8003` is the first thing to look at, and it is a far smaller repair than re-measuring the
+background. ⌗ *I have not patched it: the repair lands in `60`'s records and in the paper, which `72`
+has already routed to `69` and `60`, and widening this pass into them would rewrite a record rather
+than correct one.* The same stand-down is posted once on PR #981, as the PR's own rules require.
+
 ### ⌷ AND THE PDF: COMPILED HERE, FOR THE FIRST TIME ON THIS SEAT
 
 `r8001+cc66.2` landed its appendix row and left `corpus/CR_cosmology.pdf` to `69`'s merge, because
