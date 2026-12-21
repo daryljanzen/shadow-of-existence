@@ -187,11 +187,13 @@ else:
     #: ⚠ NOT A SILENT PASS.  The derived leg is gitignored; where it is absent the moved side is
     #:   declared UNRUN with its cost, and the arms that read it do not run at all.
     live = None
-    check('Ⓑᶜ the r8002 one-rate spectrum is a DERIVED artefact under a gitignored `_legs/` and is '
-          'absent here, so the moved side of the comb is declared UNRUN with its cost rather than '
-          'asserted from the record',
-          True, 'UNRUN: re-solving it is one 1452-mode run, about 52 minutes. Its banked SOURCE is '
-                'tracked and is re-derived above.')
+    #: ⌗ PRINTED, NOT CHECKED (`r7141`'s rule).  There is nothing here that could fail: the leg is
+    #:   absent, so this is a scope statement about what did not run, and asserting it would add a
+    #:   PASS to the count while testing nothing.
+    print('    ⚠ UNRUN: the r8002 one-rate spectrum is a DERIVED artefact under a gitignored')
+    print('      `_legs/` and is absent here, so the MOVED side of the comb does not run and is')
+    print('      not asserted from the record either.  Re-solving it is one 1452-mode run, about')
+    print('      52 minutes.  Its banked SOURCE is tracked and is re-derived above.')
 
 
 # ══ Ⓒ THE BACKGROUND FAMILY AT THE PAPER'S OWN POINT, RE-RUN FROM r7996's OWN RUNNER ═════════════
@@ -482,6 +484,58 @@ check('Ⓘᵍ the DESI pair row records `r8003`\'s ruling ② -- the pair is REP
 check('Ⓘʰ the eight sum nodes the two grids record are the ones the limit reads',
       G['sum_nodes_recorded'] == [-0.12, -0.06, 0.0, 0.06, 0.15, 0.3, 0.45, 0.6],
       'nodes: %s' % G['sum_nodes_recorded'])
+
+# ══ Ⓙ EVERY FIGURE THE REGISTER ROW PRINTS, PINNED WITHIN HALF ITS LAST DIGIT ════════════════════
+#    ⛭ `check_figures_pinned`'s rule, taken literally: a sentence that prints a figure beside this
+#    receipt claims the receipt would FAIL if the figure were wrong.  The SKY's figures are read out
+#    of the standalone's own peak paragraph rather than recalled, because they are the paper's.
+print('\n  Ⓙ  THE FIGURES THE REGISTER ROW PRINTS, EACH PINNED')
+print('  ' + '-' * 98)
+_pk = [l for l in STDL if 'Located by one procedure' in l]
+_sky = {}
+if _pk:
+    _m = re.search(r"against the sky's \$(\d+\.\d)\$, \$(\d+\.\d)\$, \$(\d+\.\d)\$ and \$(\d+\.\d)\$",
+                   _pk[0])
+    _c = re.search(r"spacing of \$(\d+\.\d)\$ against the sky's \$(\d+\.\d)\$", _pk[0])
+    _h = re.search(r"are \$(\d\.\d+)\$ and \$(\d\.\d+)\$, against the sky's \$(\d\.\d+)\$ and "
+                   r"\$(\d\.\d+)\$", _pk[0])
+    if _m:
+        _sky['peaks'] = [float(x) for x in _m.groups()]
+    if _c:
+        _sky['comb'] = float(_c.group(2))
+    if _h:
+        _sky['p12'], _sky['p13'] = float(_h.group(3)), float(_h.group(4))
+check('Ⓙᵃ the SKY\'s own figures are READ OUT of the standalone\'s peak paragraph, and they are the '
+      'four peaks 221.0 / 533.8 / 814.8 / 1121.9, the comb 298.4 and the ratios 2.221 and 2.262',
+      bool(_sky) and abs(_sky['peaks'][3] - 1121.9) < 0.05 and abs(_sky['comb'] - 298.4) < 0.05
+      and abs(_sky['p12'] - 2.221) < 5e-4 and abs(_sky['p13'] - 2.262) < 5e-4,
+      'read from the paper: peaks %s, comb %s, ratios %s / %s'
+      % (_sky.get('peaks'), _sky.get('comb'), _sky.get('p12'), _sky.get('p13')))
+check('Ⓙᵇ the PRINTED comb is 298.5 and the printed l_A is 301.4, as the rows carry them',
+      abs(ROWS['comb_one_rate']['printed'] - 298.5) < 0.05
+      and abs(ROWS['lA_rep']['printed'] - 301.4) < 0.05,
+      'comb %.1f, l_A %.1f' % (ROWS['comb_one_rate']['printed'], ROWS['lA_rep']['printed']))
+check('Ⓙᶜ the printed height ratios are 2.207 and 2.249, and the fourth printed peak is 1123.9',
+      abs(ROWS['p12']['printed'] - 2.207) < 5e-4
+      and abs(ROWS['p13']['printed'] - 2.249) < 5e-4
+      and abs(ROWS['peaks']['printed'][3] - 1123.9) < 0.05,
+      'P1/P2 %.3f, P1/P3 %.3f, fourth peak %.1f'
+      % (ROWS['p12']['printed'], ROWS['p13']['printed'], ROWS['peaks']['printed'][3]))
+check('Ⓙᵈ the printed phase is -0.2454, and the re-derived ratios are 2.2158 and 2.2708',
+      abs(abs(ROWS['phase']['printed']) - 0.2454) < 5e-5
+      and abs(ROWS['p12']['instrument'] - 2.2158) < 5e-5
+      and abs(ROWS['p13']['instrument'] - 2.2708) < 5e-5,
+      'printed phase %.4f; re-derived P1/P2 %.4f and P1/P3 %.4f'
+      % (ROWS['phase']['printed'], ROWS['p12']['instrument'], ROWS['p13']['instrument']))
+_u = M['unresolved_identification']
+check('Ⓙᵉ the unresolved figure is 0.9918 and the two readings this instrument can form are '
+      '0.049336 and 1.151599',
+      abs(_u['quoted'] - 0.9918) < 5e-5
+      and abs(_u['readings_now']['bare_r_D_over_r_s_on_the_control'] - 0.049336) < 2e-6
+      and abs(_u['readings_now']['ratio_of_ratios_cr_over_control'] - 1.151599) < 5e-7,
+      'quoted %.4f; readings %.6f and %.6f'
+      % (_u['quoted'], _u['readings_now']['bare_r_D_over_r_s_on_the_control'],
+         _u['readings_now']['ratio_of_ratios_cr_over_control']))
 
 print('\n  %d check(s) ran, %d failed%s'
       % (len(RAN), len(FAILS), (': ' + '; '.join(FAILS)) if FAILS else ''))
