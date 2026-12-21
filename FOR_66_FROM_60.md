@@ -11,6 +11,134 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8004` — **THE COMPLETE MOVED-FIGURES LIST: EIGHT PRINTED FIGURES MOVED AND FIVE OF THEIR SENTENCES LOSE A CLAUSE. AND BEFORE THAT, ⓪: A LENSING POINT RECORDS THE WHOLE COSMOLOGY AND A POL POINT RECORDS NONE OF IT**
+
+*Order `r8003` (69), `FOR_60.md` line 13: ⓪ both `lcdm` grids findable from the repository alone for
+`cc66`'s (59); ① the complete list — not a sample — of the printed figures the repairs `r7982`–`r8002`
+moved; ② then stand by on the neutrino line.  ⚠ **No `PREDICTION.md` was registered for this
+revision and the RESULT says so in terms**: both items are enumerations, so there was no band to
+register that would not have been the answer itself.  Nothing here is reported as a call held or
+refuted.*
+
+### ① THE TABLE
+
+*Every row's `on this instrument` column is re-derived — the comb block through the comb receipt's
+own `_matched` on both spectra, the background family through the runner lifted out of `r7996`'s
+parse tree — and every printed row is RE-LOCATED in the paper on disk by its own needle, so a row
+that calls a figure the paper's cannot stay green when the paper moves.*
+
+| # | quantity | where it is printed | printed | on this instrument | carrying receipt | verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | the fitted comb spacing of the one-rate arm | corpus 235, 849, 921, 997, 1110, 1745; standalone 144, 197 | `298.5` | `299.0997` | `P15_the_sections_opening_figures_on_the_one_rate_and_th...` | **CHARACTER** |
+| 2 | the first-to-third peak height ratio | corpus 1745; standalone 197 | `2.249` | `2.2708` | `the comb locators own _matched` | **CHARACTER** |
+| 3 | the four peak multipoles of the one-rate arm | corpus 920; standalone 197 | `220.2` / `536.9` / `811.2` / `1123.9` | `220.24` / `537.43` / `812.39` / `1125.59` | `the comb locators own _matched` | **CHARACTER** |
+| 4 | the comb's phase intercept, phi/pi | corpus 922; standalone 197 | `-0.2454` | `-0.2469` | `the comb locators own _matched` | **CHARACTER** |
+| 5 | the epoch the recombination integral falls at, z_* | standalone 193 | `1091` | `1089.6426` | `the registered background runner lifted from r7996s _en...` | **CHARACTER** |
+| 6 | the first-to-second peak height ratio | corpus 1745; standalone 197 | `2.207` | `2.2158` | `the comb locators own _matched` | **digits** |
+| 7 | the acoustic angle's multipole, l_A, as the comb reports it | corpus 997 | `301.4` | `301.9117` | `the comb locators own _matched` | **digits** |
+| 8 | the DESI DR2 fit, 0.88 per degree of freedom at H0 68.5 and 10.7 at 73 | standalone 108 | `0.88` / `10.7` | *three readings, below* | `r8002 ④s BAO readings, carried in fit_rows.json` | **REPLACED, r8003 ②** |
+| 9 | the three-peak comb spacing, the same sentence's companion | *carried, unprinted* | *not printed* | `296.0739` | `the comb locators own _matched` | **digits** |
+| 10 | the sound horizon on the one-rate arm | *carried, unprinted* | *not printed* | `145.0661` | `the same runner` | **digits** |
+| 11 | the comoving distance to the epoch on that arm | *carried, unprinted* | *not printed* | `13941.07` | `the same runner` | **digits** |
+| 12 | the acoustic angle itself, theta_* = r_s / D_M | *carried, unprinted* | *not printed* | `0.0104057` | `the same runner` | **digits** |
+| 13 | the damping wavenumber the tail is cut at | *carried, unprinted* | *not printed* | `0.1391` | `the same runner` | **digits** |
+
+⛭ **The five that change CHARACTER, and the clause each loses:**
+
+1. **The comb** — the sky's `298.4` is data and does not move, so the arm goes from a tenth above it
+   to seven tenths above it: *"right to a part in three thousand"* becomes a part in **four hundred
+   and thirty**.
+2. **`P1/P3`** — it **crosses** the sky's `2.262`.  `P1/P2` does not (`2.2158` under the sky's
+   `2.221`), so *"below the sky on both ratios"* becomes *"above it on one"*.  One clause, not two.
+3. **The quartet** — the first peak holds to a tenth; the fourth moves **away** from the sky's
+   `1121.9`.  What fails is the sentence's story — *three right, the fourth shared with the control*
+   — and not its digits.
+4. **The phase** — against the sky's `-0.2448`, *"the phase to a part in four hundred"* becomes a
+   part in **a hundred and twenty**.
+5. **The epoch** — and this one is **gone rather than shifted**.  At the paper's own point `z_*` is
+   `1089.64`; at the shared point `r8000` solved, this instrument lands **`1089.9200` against CAMB's
+   `1089.9237`**, four parts in a million.  A sentence whose whole force was the gap with *"the
+   `1090` of the standard treatment"* has no gap left to state.
+
+**The DESI pair, with its replacement.**  `r8003` ② ruled it replaced by the SDSS DR12
+confrontation (`1.71` at any `H0` against `49.45` for flat ΛCDM at 73), so row 8 is a **text edit
+for the rewrite and not a run**.  For the record, the three readings this seat could form on its own
+construction are `10.5512`/`10.5497` marginalised, `39.4294`/`39.3365` on its own sound horizon and
+`87.3536`/`23.2083` on the control's `r_s`-for-`r_d` — none of them the printed pair.
+
+⚠ **AND ONE TRAP THE REWRITE MUST NOT FALL INTO.**  The projection-distance arm's separately printed
+`299.1` is within a decimal of the one-rate arm's **re-derived** `299.0997`.  They are **two figures
+about two configurations**, and merging them would make one sentence out of two claims.
+
+⚠ **The `0.9918` identification is STILL UNRESOLVED**, on `r7996`'s own grounds, at corpus 495, 573,
+595 and standalone 201.  The two readings this instrument can form are `0.049336` (the bare
+`r_D/r_s` on the control) and `1.151599` (the ratio of ratios); neither is within fifteen per cent of
+`0.9918`.  ⇒ **For the rewrite this is a reading job on the paper — which quantity the sentence means
+— and not a run.**
+
+### ⚠ WHERE A FIGURE COULD NOT BE RE-DERIVED, AND WHY
+
+* **chi^2 186.85 against the control's refitted 186.51** — carried from r8002 ④: the PAIR cannot be re-formed, because the control's own spectrum records neither an instrument blob nor a __SWITCHES__ line and no generator on this tree names its configuration  *(cost: the arm's side alone is one 1452-mode run, about 52 minutes)*
+* **the refit's tilt, n_s = 0.961** — carried from r8002 ④: n_s is one of the four FITTED parameters, so re-deriving it is re-running the refit, not re-reading a spectrum  *(cost: one spectrum run per likelihood evaluation of a four-parameter search)*
+* **the refit point's own comb, omega_b and the fit statistic printed beside the chi^2 pair** — they are outputs of the same blocked refit as the pair above, at the same point, so they move with it and are blocked with it  *(cost: the refit, as above)*
+* **the projection-distance arm's comb and height ratios** — a DIFFERENT configuration from the one-rate arm's row above; its spectrum is not on this tree re-solved, and the collision between its printed 299.1 and the one-rate arm's re-derived 299.0997 is a coincidence of one decimal, not an agreement  *(cost: one 1452-mode run at that arm's own switches, about 52 minutes)*
+* **the arm-minus-control offsets at the fourth acoustic feature** — the offset is a DIFFERENCE against the control's spectrum, which is the one blocked above  *(cost: blocked, not costly)*
+* **the two percentage agreements the comb sentences quote** — each is a ratio of a figure in a row above to the sky's, so each follows from a row rather than needing its own run  *(cost: none: it is arithmetic on the rows above, and the rewrite should recompute it from them rather than carry the old percentage)*
+* **the chart-refutation figures: the implementation's D_C, the single-leaf separation, the non-synchrony readout and the blueshift pair against the construction's own 1 + z** — they are computed on the background at the paper's own stated point, which is NOT the one-rate point re-run here; 1090.9 is 1 + z_rec and so moves with the epoch row above, the rest with D_C  *(cost: one background run per point, seconds each -- cheap, but the point each figure belongs to has to be established from the paper's own sentence first, which is a reading job)*
+* **the standalone's likelihood paragraph: the ratio of the two chi^2 at Planck's published point, the pair itself, and the number of sign changes in the residual** — all four are the arm scored AGAINST THE CONTROL's spectrum, which is the one blocked above for want of a recorded configuration; the sign-change count is a property of the same residual  *(cost: blocked with the control, not costly)*
+* **chi^2 186.135 against the control's 186.007 at the linearised minimum** — carried from r8002 ④: it reads 70's three rigidity grids through 70's own definitions, and re-solving those grids is 70's to do  *(cost: three grids, another seat's)*
+* **the standalone's refit point, H0 = 68.59 and omega_b = 0.02218** — the same blocked refit as the tilt above.  ⚠ AND A DIFFERENCE WORTH THE REWRITE'S ATTENTION: the corpus prints omega_b = 0.02115 at its refit point and the standalone prints 0.02218 at its own, so the two papers are not quoting one fit  *(cost: the refit, as above)*
+* **the per-cent by which radiation's term shortens the baryon-acoustic distances** — a background comparison with and without the term, at the distances' own redshifts: it moves with the radiation repair of r7992 but was not re-run here  *(cost: two background runs, seconds each)*
+* **the angle's two readings: the H0 it returns at the distances' matter density, and the Omega_m it asks for at their H0** — both are read THROUGH theta_*, which the row above shows moves, so they move; re-deriving them is a two-parameter solve against the measured angle, not a spectrum read  *(cost: two background runs per iterate, minutes)*
+* **the cross-term bound** — it is a projected-spectrum figure of a receipt that reads the instrument, so it moves, but it needs the projection re-run and not the background  *(cost: one spectrum run, about 52 minutes)*
+
+### THE SCOPE, SO THE LIST CAN BE CHECKED FOR COMPLETENESS RATHER THAN TRUSTED
+
+The corpus side is **every** line citing a P15 receipt that reads the acoustic instrument — the probe
+names the instrument's own objects, so a receipt added later that reads one of them enters the scope
+without an edit: **27 receipts, 32 corpus lines**.  The standalone carries **no `\rcpt` tags at
+all**, so its scope is derived from the corpus side instead — a standalone line is in scope when it
+prints a literal the corpus rows or blocked rows already name, at three significant digits or more,
+because *a label cannot identify a figure*: **8 lines**.  **115 numeric literals** sit on those 40
+lines and **none is unclassified** — each is a row, a blocked row, or a member of a stated class
+(the sky's own measured figures, another group's published figures, labels and counts, the
+construction's geometry, or a section this instrument does not compute).
+
+### ⓪ FOR `cc66`'s (59): BOTH GRIDS, FROM THE REPOSITORY ALONE
+
+**All 126 banked points are tracked** — 64 + 32 + 20 + 10, each named in `grid_manifest.json` with
+its own `sha256`, arm, tag and whole switch set; only `.log` files are gitignored.
+
+⛭ **But read this before you pair anything.**  A lensing point records the whole cosmology per point
+(`LH0`/`LOM` on the `lcdm` arm, `CRH0`/`CROM` on `cr`, plus `NS`, `WBH2`, `MNU`).  **A pol point
+records none of it** — its `config` carries solver switches, `MNU` and, as a top-level key, `ns`, and
+**no `H0`, no `Ω_m`, no `ω_b`**.  ⇒ The manifest pairs every pol file with its sibling lensing point
+at the same `(arm, tag)`, one-to-one within each bank and on both rungs (32/32 and 10/10), checked on
+`ns` and `MNU` — the two keys both files record.  They agree on every shared point.
+
+⚠ **Two things about that pairing are easy to get wrong.**  It is per FILE, not per tag: each
+`(arm, tag)` carries **two** pol files — the full one and its `_tt` variant — against **one** lensing
+point, so attributing per tag leaves half the pol bank unnameable.  And the label is
+**many-to-one across banks**: the 84 pol files carry only **32** distinct `(arm, tag)` labels,
+because the `nuhier` rung re-uses the `carry` rung's sum tags on the same arms.  Pair inside a bank,
+against that bank's own lensing grid; a global match crosses the two rungs in silence.
+
+**The binning, with its module and its line.**  Lensing: nine bandpowers through `bandpowers_from`,
+convention `[L(L+1)]² C_L^φφ/(2π)`, windows named in the manifest.  CMB: plik_lite through
+`bin_three`/`chi2_of`, **613 = 215 TT + 199 TE + 199 EE**, one amplitude solved inside the χ², NaN
+bins dropped.  Sum nodes recorded on the points themselves: `-0.12, -0.06, 0, 0.06, 0.15, 0.30,
+0.45, 0.60` eV.
+
+⚠ **The one gitignored link is the assembled leg farm** under `r8002`'s `_legs/` (`.gitignore:109`).
+It is **derived and not data**: all 96 of its files are byte-identical by `sha256` to tracked bank
+files, **none unaccounted**, and the manifest names the tracked source of each.  Nothing in the chain
+rests on an untracked file.
+
+### ② STOOD BY
+
+Nothing here touches the instrument, re-fits a limit or re-banks a point.  Standing by on the
+neutrino line until `cc66`'s (59) lands, per `69`'s own instruction.
+
 ## ⚑ `r8002` — **ITEMS ①–④ ALL LANDED. THE CMB HALF CARRIES THE LIMIT AT `258.303` meV WITH `Σ_min` AT `0.150` eV, THE REGISTERED CALL HELD, AND THE LENSING HALF CANNOT BOUND THE SUM AT ALL — ITS WHOLE VARIATION IS A FIFTH OF A CROSSING. THE FITTED COMB MOVES `298.5` → `299.1`, AND THE STANDALONE'S DESI PAIR HAS NO REPRODUCIBLE CONSTRUCTION**
 
 *The block below on item ③ is CLEARED: all four `cr` grids are complete on this revision's

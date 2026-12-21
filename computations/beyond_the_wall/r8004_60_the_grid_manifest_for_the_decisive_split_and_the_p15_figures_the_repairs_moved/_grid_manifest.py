@@ -165,16 +165,25 @@ def main():
             if dns > 1e-9 or dmn > 1e-9:
                 bad.append((k, dns, dmn))
             filled['%s/%s_%s' % (pol[k]['file'].split('.')[0], k[0], k[1])] = None
-            man['grids'][pol_role]['points'][
-                [i for i, p in enumerate(man['grids'][pol_role]['points'])
-                 if p['file'] == pol[k]['file']][0]]['cosmology_from_sibling'] = {
-                     'sibling': '%s/%s' % (man['grids'][pp_role]['grid'], pp[k]['file']),
-                     'H0': pp[k]['recorded']['H0'], 'OM': pp[k]['recorded']['OM'],
-                     'WBH2': pp[k]['recorded']['WBH2'], 'NS': pp[k]['recorded']['NS'],
-                     'MNU': pp[k]['recorded']['MNU'],
-                     'checked_on': 'ns and MNU, which BOTH files record'}
+            #: ⛭ EVERY pol point at this (arm, tag), not one of them.  Each tag carries TWO pol
+            #:   files -- the full one and its `_tt` variant -- and ONE lensing point, so a
+            #:   per-tag attribution written to a single file would leave HALF the pol bank with
+            #:   no cosmology nameable from the repository, which is exactly the hole Ⓐ② found.
+            for q in man['grids'][pol_role]['points']:
+                if (q['arm'], q['tag']) == k:
+                    q['cosmology_from_sibling'] = {
+                        'sibling': '%s/%s' % (man['grids'][pp_role]['grid'], pp[k]['file']),
+                        'H0': pp[k]['recorded']['H0'], 'OM': pp[k]['recorded']['OM'],
+                        'WBH2': pp[k]['recorded']['WBH2'], 'NS': pp[k]['recorded']['NS'],
+                        'MNU': pp[k]['recorded']['MNU'],
+                        'checked_on': 'ns and MNU, which BOTH files record'}
         g('Ⓐ③ %s: ns and MNU agree on every shared point' % pol_role, not bad,
           'worst mismatch: %s' % (bad[0] if bad else 'none'))
+        _unnamed = [q['file'] for q in man['grids'][pol_role]['points']
+                    if 'cosmology_from_sibling' not in q]
+        g('Ⓐ③ %s: EVERY pol point names its cosmology, the `_tt` variants included' % pol_role,
+          not _unnamed, '%d point(s), %d without a named cosmology'
+                        % (len(man['grids'][pol_role]['points']), len(_unnamed)))
 
     # ── Ⓑ  THE BINNING, FROM THE TWO MODULES THAT DEFINE IT ────────────────────────────────
     print('\n  Ⓑ  THE BINNING OF BOTH HALVES, FROM THE MODULES THAT DEFINE IT')

@@ -2187,6 +2187,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "66.57073",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_H0m.json"
+     },
      "file": "cr_H0m_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2282,6 +2291,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "70.57073",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_H0p.json"
+     },
      "file": "cr_H0p_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2377,6 +2395,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "0.995066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_NSm.json"
+     },
      "file": "cr_NSm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2472,6 +2499,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.035066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_NSp.json"
+     },
      "file": "cr_NSp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2567,6 +2603,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.276246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_OMm.json"
+     },
      "file": "cr_OMm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2662,6 +2707,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.306246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_OMp.json"
+     },
      "file": "cr_OMp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2757,6 +2811,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S000.json"
+     },
      "file": "cr_S000_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -2852,6 +2915,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.06",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S006.json"
+     },
      "file": "cr_S006_tt.npz",
      "recorded": {
       "MNU": 0.06,
@@ -2947,6 +3019,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.15",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S015.json"
+     },
      "file": "cr_S015_tt.npz",
      "recorded": {
       "MNU": 0.15,
@@ -3042,6 +3123,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.30",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S030.json"
+     },
      "file": "cr_S030_tt.npz",
      "recorded": {
       "MNU": 0.3,
@@ -3137,6 +3227,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.45",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S045.json"
+     },
      "file": "cr_S045_tt.npz",
      "recorded": {
       "MNU": 0.45,
@@ -3232,6 +3331,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.60",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_S060.json"
+     },
      "file": "cr_S060_tt.npz",
      "recorded": {
       "MNU": 0.6,
@@ -3327,6 +3435,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "-0.06",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_Sm06.json"
+     },
      "file": "cr_Sm06_tt.npz",
      "recorded": {
       "MNU": -0.06,
@@ -3422,6 +3539,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "-0.12",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_Sm12.json"
+     },
      "file": "cr_Sm12_tt.npz",
      "recorded": {
       "MNU": -0.12,
@@ -3517,6 +3643,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.020843",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_WBm.json"
+     },
      "file": "cr_WBm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -3612,6 +3747,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.00",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.022442999999999998",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/cr_WBp.json"
+     },
      "file": "cr_WBp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -3707,6 +3851,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "65.4",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_H0m.json"
+     },
      "file": "lcdm_H0m_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -3802,6 +3955,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "69.4",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_H0p.json"
+     },
      "file": "lcdm_H0p_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -3897,6 +4059,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.945",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_NSm.json"
+     },
      "file": "lcdm_NSm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -3992,6 +4163,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.985",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_NSp.json"
+     },
      "file": "lcdm_NSp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -4087,6 +4267,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_OMm.json"
+     },
      "file": "lcdm_OMm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -4182,6 +4371,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.33",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_OMp.json"
+     },
      "file": "lcdm_OMp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -4277,6 +4475,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S000.json"
+     },
      "file": "lcdm_S000_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -4372,6 +4579,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.06",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S006.json"
+     },
      "file": "lcdm_S006_tt.npz",
      "recorded": {
       "MNU": 0.06,
@@ -4467,6 +4683,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.15",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S015.json"
+     },
      "file": "lcdm_S015_tt.npz",
      "recorded": {
       "MNU": 0.15,
@@ -4562,6 +4787,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.30",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S030.json"
+     },
      "file": "lcdm_S030_tt.npz",
      "recorded": {
       "MNU": 0.3,
@@ -4657,6 +4891,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.45",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S045.json"
+     },
      "file": "lcdm_S045_tt.npz",
      "recorded": {
       "MNU": 0.45,
@@ -4752,6 +4995,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.60",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_S060.json"
+     },
      "file": "lcdm_S060_tt.npz",
      "recorded": {
       "MNU": 0.6,
@@ -4847,6 +5099,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "-0.06",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_Sm06.json"
+     },
      "file": "lcdm_Sm06_tt.npz",
      "recorded": {
       "MNU": -0.06,
@@ -4942,6 +5203,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "-0.12",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_Sm12.json"
+     },
      "file": "lcdm_Sm12_tt.npz",
      "recorded": {
       "MNU": -0.12,
@@ -5037,6 +5307,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0216",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_WBm.json"
+     },
      "file": "lcdm_WBm_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -5132,6 +5411,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.00",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0232",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002/lcdm_WBp.json"
+     },
      "file": "lcdm_WBp_tt.npz",
      "recorded": {
       "MNU": 0.0,
@@ -6249,6 +6537,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.06",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/cr_S006.json"
+     },
      "file": "cr_S006_tt.npz",
      "recorded": {
       "MNU": 0.06,
@@ -6344,6 +6641,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.15",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/cr_S015.json"
+     },
      "file": "cr_S015_tt.npz",
      "recorded": {
       "MNU": 0.15,
@@ -6439,6 +6745,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.30",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/cr_S030.json"
+     },
      "file": "cr_S030_tt.npz",
      "recorded": {
       "MNU": 0.3,
@@ -6534,6 +6849,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.45",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/cr_S045.json"
+     },
      "file": "cr_S045_tt.npz",
      "recorded": {
       "MNU": 0.45,
@@ -6629,6 +6953,15 @@
     },
     {
      "arm": "cr",
+     "cosmology_from_sibling": {
+      "H0": "68.570730",
+      "MNU": "0.60",
+      "NS": "1.015066",
+      "OM": "0.291246",
+      "WBH2": "0.021643",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/cr_S060.json"
+     },
      "file": "cr_S060_tt.npz",
      "recorded": {
       "MNU": 0.6,
@@ -6724,6 +7057,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.06",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/lcdm_S006.json"
+     },
      "file": "lcdm_S006_tt.npz",
      "recorded": {
       "MNU": 0.06,
@@ -6819,6 +7161,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.15",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/lcdm_S015.json"
+     },
      "file": "lcdm_S015_tt.npz",
      "recorded": {
       "MNU": 0.15,
@@ -6914,6 +7265,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.30",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/lcdm_S030.json"
+     },
      "file": "lcdm_S030_tt.npz",
      "recorded": {
       "MNU": 0.3,
@@ -7009,6 +7369,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.45",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/lcdm_S045.json"
+     },
      "file": "lcdm_S045_tt.npz",
      "recorded": {
       "MNU": 0.45,
@@ -7104,6 +7473,15 @@
     },
     {
      "arm": "lcdm",
+     "cosmology_from_sibling": {
+      "H0": "67.40",
+      "MNU": "0.60",
+      "NS": "0.965",
+      "OM": "0.3150",
+      "WBH2": "0.0224",
+      "checked_on": "ns and MNU, which BOTH files record",
+      "sibling": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002/lcdm_S060.json"
+     },
      "file": "lcdm_S060_tt.npz",
      "recorded": {
       "MNU": 0.6,
