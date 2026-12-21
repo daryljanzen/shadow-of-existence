@@ -233,7 +233,7 @@ KNOBS = ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'ZSTART', 'LEAFSCALE
 #  configuration they were produced under, which the repair keeps exactly reachable and
 #  `corpus/check_radiation_content.py` asserts is still the file's own coded value.  Every claim after
 #  the reproduction is about these banked minima, so none of it turns on the repaired default.*
-_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0', 'RBPHYS': '0'}   # r7995 (69): and the photon repair, adopted
+_PRE_REPAIR = {'DNEFF': '0', 'ORPHYS': '0', 'RBPHYS': '0', 'ZREC': '1089.9'}   # r7995 (69): and the photon repair, adopted
 #   at r7994, off; r7999 (69), on 60's r7998 routing: and `R`'s coefficient repair, adopted at r7998, off --
 #   it moves `r_s` by `+3.078e-05`, which is three hundred times the `1e-7` this reproduction asserts
 _saved = {k: os.environ.get(k) for k in KNOBS}
@@ -291,6 +291,81 @@ check("⛭⛭ the captured parameters reproduce ALL THREE of each bank's stored 
       all(abs(TTMIN[t]['DM'] / TTMIN[t]['DM_banked'] - 1.0) < 1e-7
           and abs(TTMIN[t]['RS'] / TTMIN[t]['rs_banked'] - 1.0) < 1e-7
           and abs(TTMIN[t]['LA'] / TTMIN[t]['lA_banked'] - 1.0) < 1e-7 for t in ('lcdm', 'cr')))
+
+def _hoisted_r8002(old, new):
+    """⛭ THE FIFTEENTH CLASS'S SECOND HALF -- the one RELOCATION, named and bounded.
+
+    *Ported verbatim from `r7884_60_the_controls_limits_on_the_jointly_validated_sector/
+    tighten_nuhier.py:hoisted_r8002`, which is where `60` declares it; this file's own convention
+    is to port the machinery rather than import across revisions.*
+
+    The retired epoch is read off the instrument's own optical depth, so `tau_of` has to EXIST
+    before the epoch is bound: `r8002` hoisted the recombination/visibility run, and the `eta_0` it
+    needs, above the epoch's own three bindings -- equivalently those three moved down past the
+    eleven statements that build the two rates.  ⛔ *NOTHING was added, removed or changed by it:
+    the two statement lists are the same multiset, CHECKED here and never assumed.*
+
+    ⇒ So the class is stated as exactly that relocation and not as a weakening of the identity:
+
+      * the three runs are located in each list BY THEIR OWN ENDPOINTS, never by position --
+        `eta_0 = eg[-1]`; the run from the `storyboard_receipts` path insertion through the binding
+        of `ETA_LS_W`; and the run from the sole `A_REC` binding through the two `RB_REC` bindings
+        that follow it;
+      * each run must be CONTIGUOUS in both lists and dump-identical in order;
+      * with all three removed, the remainders must be ORDERED-identical;
+      * and the DESTINATION is pinned: in the new list the three runs sit consecutively, in that
+        order, immediately after the landed `Jac_of` binding.
+
+    ⛔ *Measured 8 of 8 at `r8002`: a landed constant changed outside the runs, a landed statement
+    deleted outside them, a constant changed inside the recombination run, two landed statements
+    exchanged outside them, the same run relocated to any OTHER place, the epoch guard's branches
+    swapped, the epoch read's own default moved, and a statement added inside the run are each
+    RED -- and the live tree is the only thing that passes.*
+    """
+    import ast as _ast
+
+    def _assign_to(st, name):
+        return (isinstance(st, _ast.Assign) and len(st.targets) == 1
+                and isinstance(st.targets[0], _ast.Name) and st.targets[0].id == name)
+
+    def _runs(body):
+        eta = [i for i, st in enumerate(body)
+               if _assign_to(st, 'eta_0')
+               and _ast.dump(st.value) == _ast.dump(_ast.parse('eg[-1]', mode='eval').body)]
+        head = [i for i, st in enumerate(body)
+                if isinstance(st, _ast.Expr) and isinstance(st.value, _ast.Call)
+                and isinstance(st.value.func, _ast.Attribute) and st.value.func.attr == 'insert'
+                and 'storyboard_receipts' in _ast.dump(st.value)]
+        tail = [i for i, st in enumerate(body) if _assign_to(st, 'ETA_LS_W')]
+        arec = [i for i, st in enumerate(body) if _assign_to(st, 'A_REC')]
+        if not (len(eta) == len(head) == len(tail) == len(arec) == 1) or tail[0] < head[0]:
+            return None
+        j = arec[0]
+        while j + 1 < len(body) and _assign_to(body[j + 1], 'RB_REC'):
+            j += 1
+        if j - arec[0] != 2:
+            return None
+        return [eta[0]], list(range(head[0], tail[0] + 1)), list(range(arec[0], j + 1))
+
+    ro, rn = _runs(old.body), _runs(new.body)
+    if ro is None or rn is None:
+        return False
+    if sorted(_ast.dump(st) for st in old.body) != sorted(_ast.dump(st) for st in new.body):
+        return False
+    flat = rn[0] + rn[1] + rn[2]
+    if flat != list(range(flat[0], flat[0] + len(flat))):
+        return False
+    if not (flat[0] >= 1 and _assign_to(new.body[flat[0] - 1], 'Jac_of')):
+        return False
+    for a, b in zip(ro, rn):
+        if [_ast.dump(old.body[i]) for i in a] != [_ast.dump(new.body[i]) for i in b]:
+            return False
+
+    def _rest(body, r):
+        drop = set(r[0]) | set(r[1]) | set(r[2])
+        return [_ast.dump(st) for i, st in enumerate(body) if i not in drop]
+    return _rest(old.body, ro) == _rest(new.body, rn)
+
 
 def _tree_is_bL_plus_dneff(bL):
     # r7803 (69): ported verbatim from the comb receipt (P15_the_fitted_comb_moves_...), which 70 updated at r7801+70.
@@ -374,7 +449,20 @@ def _tree_is_bL_plus_dneff(bL):
                  #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
                  #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
                  #   the file's only one, so matching it on its exact expression is exact
-                 'Z_REC': "float(os.environ.get('ZREC', Z_REC))",
+                 #: ⛭⛭ FIFTEENTH CLASS -- r8002 (60), at 69's order `r8001` ②: THE LITERAL IS
+                 #:   RETIRED.  Unset, `Z_REC` is now the instrument's own `tau = 1` crossing and
+                 #:   the literal is reachable at `ZREC=literal`.  The retirement's five bindings
+                 #:   are matched on their EXACT value expressions, so a moved default stays red;
+                 #:   `r7996`'s form is KEPT BESIDE the new one, because the older legs carry it.
+                 #:   ⌗ *`Z_REC` is still never swept by name, for `r7996`'s reason: the blob has
+                 #:     the name as an element of a tuple target.*
+                 'Z_REC': ("float(os.environ.get('ZREC', Z_REC))",
+                           "Z_REC_LITERAL if _zrec_k in ('literal', 'coded') "
+                           "else Z_REC_COMPUTED if _zrec_k == '' else float(_zrec_env)"),
+                 'Z_REC_LITERAL': 'Z_REC',
+                 'Z_REC_COMPUTED': 'tau_unity_z()',
+                 '_zrec_env': "os.environ.get('ZREC', '')",
+                 '_zrec_k': '_zrec_env.strip().lower()',
                  #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
                  #   blind to a moved default, which is the one thing the repair moved
                  '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
@@ -468,10 +556,16 @@ def _tree_is_bL_plus_dneff(bL):
             if isinstance(t, _ast.Name) and (t.id in self.NAMES or t.id in self.NAMES9):
                 return None
             # --- eighth class, matched on the EXACT value expression, not by name.
-            if (isinstance(t, _ast.Name) and t.id in self.EXACT
-                    and _ast.dump(node.value)
-                    == _ast.dump(_ast.parse(self.EXACT[t.id], mode='eval').body)):
-                return None
+            #: ⌗ r8002: a name this corpus has landed in MORE THAN ONE exact form carries a
+            #:   tuple of them.  Every form is still matched on its WHOLE value expression, so a
+            #:   moved default is red under each -- the tuple widens which landed files reduce,
+            #:   never what counts as a match.
+            if isinstance(t, _ast.Name) and t.id in self.EXACT:
+                _forms = self.EXACT[t.id]
+                _forms = (_forms,) if isinstance(_forms, str) else _forms
+                if any(_ast.dump(node.value) == _ast.dump(_ast.parse(f, mode='eval').body)
+                       for f in _forms):
+                    return None
             # ⛔ an assignment whose VALUE IS ITSELF a BVEL guard is dead unset -- and the test is on the
             #   whole value and not on its contents, so `out[...] = (-tb if BVEL else -tg) + ...`, whose
             #   value is a BinOp, is REDUCED to the landed line rather than dropped.  `tb` is a landed
@@ -493,7 +587,10 @@ def _tree_is_bL_plus_dneff(bL):
         # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
         def visit_FunctionDef(self, node):
             if (node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn'
-                    or node.name == 'og_h2_phys'):
+                    or node.name == 'og_h2_phys'
+                    #: ⛭ fifteenth class -- r8002: the crossing's own reader, which no landed
+                    #:   line calls.  `Z_REC_COMPUTED`, the name holding its value, goes above.
+                    or node.name == 'tau_unity_z'):
                 return None
             self.generic_visit(node)
             return node
@@ -580,7 +677,12 @@ def _tree_is_bL_plus_dneff(bL):
         _s = _Strip()
         _s.UNIT = _inert_unit_factors(_tr)
         _s.NAMES = _Strip.NAMES | {'FOURPI'} | _s.UNIT
-        return _ast.dump(_ast.parse(old)) == _ast.dump(_s.visit(_tr))
+        _old, _new = _ast.parse(old), _s.visit(_tr)
+        if _ast.dump(_old) == _ast.dump(_new):
+            return True
+        #: ⛭ r8002's SECOND half: the retirement also MOVED landed code, and no strip class can
+        #:   see an order change.  The one relocation is declared and bounded in `_hoisted_r8002`.
+        return _hoisted_r8002(_old, _new)
     except (OSError, SyntaxError):
         return False
 
