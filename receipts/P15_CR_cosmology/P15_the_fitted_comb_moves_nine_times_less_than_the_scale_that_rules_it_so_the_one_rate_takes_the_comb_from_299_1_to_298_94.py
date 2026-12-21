@@ -177,299 +177,38 @@ check("⛭ `r7779` ** ① THE PAIR'S INTENDED DIFFERENCE IS `LEAFGEOM` AND THE B
       f"{differ if differ else 'none'}")
 
 def _tree_is_bL_plus_dneff(bL):
-    """⛭ `r7801+70`: the working tree may be LATER than the LEAFGEOM=1 leg's blob by exactly two additions,
-    the `DNEFF` and `YHE` knobs (PO-24's N_eff and Y_He response banks): their assignments, their
-    `if ... is not None` blocks and their config keys.  Unset, none of it runs, so the instrument that produced the leg is still the one on
-    disk.  Strip exactly those and compare the ASTs; any other difference keeps this row red.
+    """⛭ `r7801+70`: the working tree may be LATER than the LEAFGEOM=1 leg's blob by additions that are
+    inert unset -- the `DNEFF` and `YHE` knobs and their config keys at `r7801+70`, `POLSAVE`'s
+    `config=_resolved_config()` keyword at `r7807+cc66`, and every class landed since -- so the
+    instrument that produced the leg is still the one on disk.  Strip exactly those and compare the
+    ASTs; any other difference keeps this row red.
 
-    ⛭ EXTENDED `r7807+cc66`: a THIRD addition, `POLSAVE`'s `config=_resolved_config()` keyword, added
-    at `69`'s r7807 order so the polarisation bank is decidable.  It is the SAME CLASS as the already
-    named `(c)` -- a metadata key written into a stored array, not a change to the spectrum -- and it
-    is dropped here on that ground and no other.  `POLSAVE` is off unless asked, so on this pair's
-    legs the call does not even execute.  ⛔ *It is dropped ONLY on a `savez` call, so an added
-    `config=` anywhere that could reach a spectrum still keeps this row red.*"""
-    import ast as _ast
-    # --- sixth class -- r7857 (69), applied from 60's r7858 patch: `FOURPI` and the unit factors whose OWN
-    #     assignment is `<something> if FOURPI else 1.0` (and no others) are inert unset; a `Mult`/`Div` by one
-    #     of them collapses to its landed left operand.  60 measured it 8 of 8 against the banked blob: the five
-    #     classes alone leave the head red, the sixth reduces it to the blob, and six controls (a moved landed
-    #     constant, a deleted landed line, a changed landed operand, the guard made live-when-off, a moved
-    #     landed default, an unguarded factor) all stay red.
-    def _inert_unit_factors(tree):
-        out = set()
-        for n in _ast.walk(tree):
-            if not isinstance(n, _ast.Assign) or len(n.targets) != 1:
-                continue
-            t, v = n.targets[0], n.value
-            if not (isinstance(t, _ast.Name) and isinstance(v, _ast.IfExp)):
-                continue
-            if not (isinstance(v.test, _ast.Name) and v.test.id == 'FOURPI'):
-                continue
-            o = v.orelse
-            if (isinstance(o, _ast.Constant) and not isinstance(o.value, bool)
-                    and isinstance(o.value, (int, float)) and o.value == 1):
-                out.add(t.id)
-        return out
-    class _Strip(_ast.NodeTransformer):
-        # the landed four classes, with BVEL added as the fifth -- r7851 (69), applied from 60's r7854 patch,
-        #   measured by 60 on the LEAFGEOM=1 leg's blob: the landed blob is a fixed point, three real changes to
-        #   the landed code and one to the landed branch of the guard keep the row red, and only the dead-unset
-        #   BVEL branch passes
-        # ⌗ r7989 (69): `_yhe_k` added, the twelfth class, at 60's r7988 routing -- the helium adoption
-        #   re-spells `_yhe` through it; the assignment reading it is dropped with the fourth class and the
-        #   `if YHE is not None:` block by the statement filter, so by name is exact here
-        NAMES = {'DNEFF', '_yhe', '_yhe_k', 'YHE', 'MNU', 'ONU',
-                 'I_DB_F', 'I_TBF', '_OG_H2_PHYS_CACHE'}
-        UNIT = set()
-        #: eighth class -- r7877 (69), applied from 60's r7876 patch (measured 8 of 8 controls red): the four
-        #: statements NUPERT adds, each matched on its EXACT value expression, so a moved default stays red
-        EXACT = {'NUPERT': "os.environ.get('NUPERT', '0') == '1'",
-                 'NUSHOFF': "os.environ.get('NUSHOFF', '0') == '1'",
-                 '_NU_NR': '1.0 / 6.0',
-                 'Wnu_of': 'None',
-                 # ⛭ r7879 (69), applied from 60's r7878 patch: the two switches r7878 adds, and the FOUR landed
-                 #   bindings the fifth and seventh classes used to drop BY NAME, now matched on their exact value
-                 #   (60 measured each moved default passing the by-name shape and red after this).  The fourth is
-                 #   not a switch: `_MNU_EARLY` reads the neutrino mass.
-                 'NUPARTS': "os.environ.get('NUPARTS', 'WCE')",
-                 'NUCA': "os.environ.get('NUCA', '0') == '1'",
-                 'BVEL': "os.environ.get('BVEL', '0') == '1'",
-                 'NUFD': ("os.environ.get('NUFD', '0') == '1' "
-                          "and float(os.environ.get('MNU', '0.0')) != 0.0"),
-                 '_NU_ON': ("os.environ.get('NUFD', '0') == '1' "
-                            "and float(os.environ.get('MNU', '0.0')) != 0.0"),
-                 '_MNU_EARLY': "float(os.environ.get('MNU', '0.0'))",
-                 # ⛭ ninth class -- r7885 (69), applied from 60's r7884 routing (tighten_nuhier.py, 7 of 7): the
-                 #   massive species' own Boltzmann hierarchy, NUHIER, whose four bindings are matched on exact value
-                 'NUHIER': "os.environ.get('NUHIER', '0') == '1'",
-                 'NQ': "int(os.environ.get('NQ', '12'))",
-                 'LMAXNU': "int(os.environ.get('LMAXNU', '12'))",
-                 'QMAXNU': "float(os.environ.get('QMAXNU', '20'))",
-                 # ⛭ tenth class -- r7983 (69): the radiation repair r7982 made at 69's r7981 order.  It adds
-                 #   two bindings, matched here on their EXACT value: the N_eff the file's FNU codes, and the
-                 #   default the repair moves DNEFF to.  ⛔ *Unlike the classes above, the repaired default is
-                 #   NOT inert unset: DNEFF now defaults to 3.044 minus the coded value.  What stays exact is
-                 #   that DNEFF=0 skips the block, so at DNEFF=0 -- the configuration the legs were produced
-                 #   under, which check_radiation_content asserts stays reachable -- the tree reduces to the
-                 #   blob.  That is what this row asserts, and a moved FNU or a moved default keeps it red.*
-                 '_n0_file': "FNU / (1.0 - FNU) / 0.22710731766",
-                 'NEFF_DEFAULT': '3.044',
-                 # ⛭ r7993 (69), on 60's r7992 routing: the photon repair's own binding, on its exact value
-                 'ORPHYS': "os.environ.get('ORPHYS', '1') == '1'",
-                 # ⛭ r7999 (69), on 60's r7998 routing: the loading coefficient's guard, PINNED BY VALUE
-                 'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'",
-                 # ⛭ r7997 (69), on 60's r7996 routing: the epoch knob `ZREC`, PINNED BY VALUE AND NEVER BY
-                 #   NAME -- `Z_REC` is a name the banked blob has (as an element of a tuple target), and a
-                 #   by-name rule would strip the instrument's own epoch with it; this bare-name binding is
-                 #   the file's only one, so matching it on its exact expression is exact
-                 'Z_REC': "float(os.environ.get('ZREC', Z_REC))",
-                 #   and `_dneff` itself, taken OUT of the by-name set at 60's r7982 routing: by name it is
-                 #   blind to a moved default, which is the one thing the repair moved
-                 '_dneff': "os.environ.get('DNEFF', repr(NEFF_DEFAULT - _n0_file))",
-                 # ⛭ eleventh class -- r7985 (69): r7984's `YHE=bbn` relation, CAMB's BBN helium fitted as a
-                 #   quadratic.  Its two constants are matched on exact value and its one function is dropped
-                 #   whole below; it is reached only through the `YHE` block, which goes with the fourth class,
-                 #   so unset it does not run.  A moved coefficient keeps the row red.
-                 '_YHE_BBN_W0': '0.0222',
-                 '_YHE_BBN_C': ('(0.2455833431, 0.0096678134563, 0.0133761207207, -0.0058149707632, '
-                                '-0.000955079975244, 2.27067967233e-06)'),
-                 #   and the read-out the gate reads back (what the background carries, after the block),
-                 #   which no landed line uses
-                 'N_EFF': "FNU / (1.0 - FNU) / 0.22710731766"}
-        #: ninth class: names wholly r7882's, functions dropped whole, and two aliases renamed back to the landed names
-        NAMES9 = {'_NH', 'I_PN', '_PSI'}
-        FUNCS9 = {'_nuhier_moments', '_nuhier_rhs', '_nuhier_sigma', '_nuhier_seed'}
-        ALIAS9 = {'I_PNH': 'NVH', '_dnp': 'dn'}
-
-        def visit_Name(self, node):
-            if node.id in self.ALIAS9:
-                return _ast.copy_location(_ast.Name(id=self.ALIAS9[node.id], ctx=node.ctx), node)
-            return node
-
-        def visit_Subscript(self, node):
-            # --- ninth class: `y[:, :y.shape[1]]`, left once `± _NH` is dropped, is the whole of `y`.
-            self.generic_visit(node)
-            s = node.slice
-            if (isinstance(node.value, _ast.Name) and isinstance(s, _ast.Tuple) and len(s.elts) == 2
-                    and all(isinstance(e, _ast.Slice) for e in s.elts)
-                    and s.elts[0].lower is s.elts[0].upper is s.elts[0].step is None
-                    and s.elts[1].lower is None and isinstance(s.elts[1].upper, _ast.Subscript)
-                    and isinstance(s.elts[1].upper.value, _ast.Attribute)
-                    and s.elts[1].upper.value.attr == 'shape'
-                    and isinstance(s.elts[1].upper.value.value, _ast.Name)
-                    and s.elts[1].upper.value.value.id == node.value.id
-                    and isinstance(s.elts[1].upper.slice, _ast.Constant)
-                    and s.elts[1].upper.slice.value == 1):
-                return _ast.copy_location(_ast.Name(id=node.value.id, ctx=node.ctx), node)
-            return node
-
-        # --- fifth class (a): a BVEL-guarded term added to or subtracted from a landed expression,
-        #     whose `orelse` is Constant 0, collapses the whole BinOp back to the landed left operand.
-        def visit_BinOp(self, node):
-            # ⛔ the BVEL test is read BEFORE the children are visited, because `visit_IfExp` below
-            #   would otherwise have already collapsed the guard to its `orelse` and left a `+ 0`.
-            r = node.right
-            # --- ninth class: `± _NH` dropped from an offset.
-            if (isinstance(node.op, (_ast.Add, _ast.Sub)) and isinstance(r, _ast.Name) and r.id == '_NH'):
-                return self.visit(node.left)
-            # --- eighth class: a `* _nush(...)` factor is exactly `1.0` unset; scoped to a CALL of that name.
-            if (isinstance(node.op, _ast.Mult) and isinstance(r, _ast.Call)
-                    and isinstance(r.func, _ast.Name) and r.func.id == '_nush'):
-                return self.visit(node.left)
-            if (isinstance(node.op, (_ast.Mult, _ast.Div)) and isinstance(r, _ast.Name)
-                    and r.id in self.UNIT):
-                return self.visit(node.left)
-            if (isinstance(node.op, (_ast.Add, _ast.Sub)) and isinstance(r, _ast.IfExp)
-                    and isinstance(r.test, _ast.Name) and r.test.id == 'BVEL'
-                    and isinstance(r.orelse, _ast.Constant) and r.orelse.value == 0):
-                return self.visit(node.left)
-            self.generic_visit(node)
-            if isinstance(node.op, _ast.Sub) and isinstance(node.right, _ast.Name) and node.right.id == 'ONU':
-                return node.left
-            return node
-
-        # --- fifth class (b): any other IfExp on BVEL is the landed expression in its `orelse`.
-        def visit_IfExp(self, node):
-            if isinstance(node.test, _ast.Name) and node.test.id == 'NUHIER':     # ninth class
-                return self.visit(node.orelse)
-            self.generic_visit(node)
-            if isinstance(node.test, _ast.Name) and node.test.id == 'BVEL':
-                return node.orelse
-            return node
-
-        def visit_Expr(self, node):
-            if "id='MNU'" in _ast.dump(node) and "id='print'" in _ast.dump(node):
-                return None
-            self.generic_visit(node)
-            return node
-
-        def visit_Call(self, node):
-            self.generic_visit(node)
-            f = node.func
-            if (isinstance(f, _ast.Attribute) and f.attr == 'savez' and node.args
-                    and isinstance(node.args[0], _ast.Name) and node.args[0].id == '_POLS'):
-                node.keywords = [k for k in node.keywords if k.arg != 'config']
-            return node
-
-        def visit_Assign(self, node):
-            t = node.targets[0]
-            if isinstance(t, _ast.Name) and (t.id in self.NAMES or t.id in self.NAMES9):
-                return None
-            # --- eighth class, matched on the EXACT value expression, not by name.
-            if (isinstance(t, _ast.Name) and t.id in self.EXACT
-                    and _ast.dump(node.value)
-                    == _ast.dump(_ast.parse(self.EXACT[t.id], mode='eval').body)):
-                return None
-            # ⛔ an assignment whose VALUE IS ITSELF a BVEL guard is dead unset -- and the test is on the
-            #   whole value and not on its contents, so `out[...] = (-tb if BVEL else -tg) + ...`, whose
-            #   value is a BinOp, is REDUCED to the landed line rather than dropped.  `tb` is a landed
-            #   name elsewhere in this file, which is why this is not a name rule.
-            v = node.value
-            if (isinstance(v, _ast.IfExp) and isinstance(v.test, _ast.Name) and v.test.id == 'BVEL'):
-                return None
-            self.generic_visit(node)
-            # --- ninth class: once the aliases are renamed back, `NVH = NVH` and `dn = dn` are self-assignments.
-            if (len(node.targets) == 1 and isinstance(node.targets[0], _ast.Name)
-                    and isinstance(node.value, _ast.Name) and node.targets[0].id == node.value.id):
-                return None
-            return node
-
-        # --- fifth class (c): an added assertion that only states the layout invariant.
-        #     ⛔ *Scoped to an assert whose test NAMES `BVEL`, and not to asserts generally: a blanket
-        #     assert-drop would let a REMOVED assert through this ratchet, which is the opposite of
-        #     what it is for.*
-        # --- eighth class: the one function the switch introduces, whose unset body is `return 1.0`.
-        def visit_FunctionDef(self, node):
-            if (node.name == '_nush' or node.name in self.FUNCS9 or node.name == 'Y_He_bbn'
-                    or node.name == 'og_h2_phys'):
-                return None
-            self.generic_visit(node)
-            return node
-
-        def visit_Assert(self, node):
-            if "id='BVEL'" in _ast.dump(node.test):
-                return None
-            return node
-
-        def visit_If(self, node):
-            s = _ast.dump(node.test)
-            if "id='DNEFF'" in s or "id='YHE'" in s:
-                return None
-            # --- ninth class: a statement guarded by `if NUHIER:` goes whole, BOTH branches (its `else` binds the
-            #     quadrature to None, which the landed file does not do either).
-            if isinstance(node.test, _ast.Name) and node.test.id == 'NUHIER':
-                return None
-            # --- thirteenth class -- r7993 (69), on 60's r7992 routing: `ORPHYS` forms the photon density
-            #     from the measured temperature instead of splitting the rounded `4.15e-5`.  Its block carries
-            #     an import and a `sys.path` insert as well as assignments, so no by-name sweep reaches it: the
-            #     `if` goes whole, and its guarding binding is matched on exact value below, so a moved default
-            #     stays red.
-            if isinstance(node.test, _ast.Name) and node.test.id == 'ORPHYS':
-                return None
-            # --- fourteenth class -- r7999 (69), on 60's r7998 routing: `RBPHYS` forms `R`'s coefficient as
-            #     `3/(4 omega_gamma)` on the module's own photon density.  ⛔ *Its conditional HAS an `else`,
-            #     and that `else` is the banked leg's own `RB_REC = 31500 * ...` line -- so it is neither
-            #     dropped whole (the thirteenth class) nor pinned by value (the ZREC class) but UNWRAPPED to
-            #     its off branch, like `_NU_ON`'s and `NUPERT`'s below.*  Its guarding binding is matched on
-            #     exact value, so a moved default stays red.
-            if isinstance(node.test, _ast.Name) and node.test.id == 'RBPHYS':
-                if not node.orelse:
-                    return None
-                return [self.visit(n) for n in node.orelse]
-            # --- seventh class -- r7865 (69), on 60's r7864 routing: the Fermi-Dirac background, `NUFD`.
-            #     Its switch is `NUFD and MNU != 0.0`, bound twice (`NUFD` and `_NU_ON`).  `if NUFD:` builds
-            #     the background and is dead unset, so it goes WITH its `else` (which only binds names the
-            #     landed code does not have); `if _NU_ON: <new> else: <landed>` reduces to its landed `else`;
-            #     `if _NU_ON: <new>` with no `else`, standing before the landed lines, goes.  The keys the
-            #     config gained in the same revision (`BVEL`, `MNU`, `FOURPI`, `PRIMNORM_env`, `NUFD`) are
-            #     dropped from the config dict below.  Any other difference keeps the row red.
-            if isinstance(node.test, _ast.Name) and node.test.id == 'NUFD':
-                return None
-            if isinstance(node.test, _ast.Name) and node.test.id == '_NU_ON':
-                if not node.orelse:
-                    return None
-                return [self.visit(n) for n in node.orelse]
-            # --- eighth class: `if NUPERT: <new> else: <landed>` reduces to its landed `else`.
-            if isinstance(node.test, _ast.Name) and node.test.id == 'NUPERT':
-                if not node.orelse:
-                    return None
-                _o = []
-                for _n in node.orelse:
-                    _r = self.visit(_n)
-                    if _r is None:
-                        continue
-                    _o.extend(_r if isinstance(_r, list) else [_r])
-                return _o
-            # --- fifth class (d): `if BVEL:` is dead unset, so it goes;
-            #     `if not BVEL:` wraps a landed statement, so the wrapper goes and the body stays.
-            if isinstance(node.test, _ast.Name) and node.test.id == 'BVEL' and not node.orelse:
-                return None
-            if (isinstance(node.test, _ast.UnaryOp) and isinstance(node.test.op, _ast.Not)
-                    and isinstance(node.test.operand, _ast.Name) and node.test.operand.id == 'BVEL'
-                    and not node.orelse):
-                self.generic_visit(node)
-                return node.body
-            self.generic_visit(node)
-            return node
-
-        def visit_Dict(self, node):
-            self.generic_visit(node)
-            keep = [(k, v) for k, v in zip(node.keys, node.values)
-                    if not (isinstance(k, _ast.Constant) and k.value in ('DNEFF', 'YHE', 'BVEL', 'MNU', 'FOURPI', 'PRIMNORM_env', 'NUFD', 'NUPERT', 'NUSHOFF', 'NUPARTS', 'NUCA', 'LMAXNU', 'NQ', 'NUHIER', 'QMAXNU'))]
-            node.keys = [k for k, _ in keep]
-            node.values = [v for _, v in keep]
-            return node
+    ⛭⛭ ** `r8002`: THIS FUNCTION NO LONGER CARRIES ITS OWN COPY OF THE STRIP. **  It held one, and by
+    the fifteenth class it had gone stale: the epoch's retirement added five bindings and ONE named
+    relocation, the copy did not know either, and this row reddened on an instrument that the shared
+    declaration reduces to the leg's blob EXACTLY.  ⇒ *The classes are now read from the one place
+    that declares them, `r7884_60_*/tighten_nuhier.py`, which is the file every routed tightening
+    patch has extended and the only one controlled against planted changes.  A copy of a read is a
+    read that can disagree with the one of record while both keep passing, and this row is what that
+    costs when it does.*
+    ⌗ `reduces(src, blob_src, how)` takes the WORKING TREE first and the BANKED BLOB second: it
+    strips the tree and compares, so the order is not symmetric and reversing it reads False on a
+    tree that does reduce.
+    """
+    import glob as _glob
     try:
-        old = subprocess.run(['git', 'cat-file', '-p', bL], cwd=ROOT, capture_output=True).stdout.decode()
-        new = open(os.path.join(ROOT, 'computations', 'beyond_the_wall', 'ACOUSTIC_two_arm.py')).read()
+        _r7884 = _glob.glob(os.path.join(ROOT, 'computations', 'beyond_the_wall', 'r7884_60_*'))[0]
+        if _r7884 not in sys.path:
+            sys.path.insert(0, _r7884)
+        import tighten_nuhier as _TN
+        old = subprocess.run(['git', 'cat-file', '-p', bL], cwd=ROOT,
+                             capture_output=True).stdout.decode()
+        new = open(os.path.join(ROOT, 'computations', 'beyond_the_wall',
+                                'ACOUSTIC_two_arm.py')).read()
         if not old:
             return False
-        _tr = _ast.parse(new)
-        _s = _Strip()
-        _s.UNIT = _inert_unit_factors(_tr)
-        _s.NAMES = _Strip.NAMES | {'FOURPI'} | _s.UNIT
-        return _ast.dump(_ast.parse(old)) == _ast.dump(_s.visit(_tr))
-    except (OSError, SyntaxError):
+        return bool(_TN.reduces(new, old, 'exact'))
+    except (OSError, SyntaxError, IndexError, ImportError):
         return False
 
 # ---------------------------------------------------------------- (2) but the blobs differ
@@ -484,10 +223,12 @@ check("⛭⛔⛭ `r7779` ** ② AND THE ORDER'S \"LEAFGEOM THE ONLY DIFFERENCE\"
       "this revision, found the same way -- by reading the configs rather than the file names*",
       bS is not None and bL is not None and bS != bL and (cur == bL or _tree_is_bL_plus_dneff(bL)),
       f"LEAFGEOM-unset blob {bS}; LEAFGEOM=1 blob {bL}; working tree {cur}"
-      + ("" if cur == bL else " (differs from it only by r7801+70's DNEFF and YHE blocks and their config"
-                              " keys, r7807+cc66's POLSAVE `config=` keyword, the same metadata class and"
-                              " off unless asked, and r7982's radiation repair, whose default is live but"
-                              " which DNEFF=0 skips, the configuration this leg was produced under)"))
+      + ("" if cur == bL else " (differs from it only by the classes r7884_60_*/tighten_nuhier.py"
+                              " declares -- fifteen of them as of r8002, each landed with its own switch"
+                              " and its own controls, the newest being the epoch's retirement behind"
+                              " `ZREC` and the ONE named relocation that retirement needs. The reduction"
+                              " is read from that declaration and not from a copy in this file, which is"
+                              " what went stale and reddened this row at r8002)"))
 
 # ---------------------------------------------------------------- (3) and the confound is inert
 def _blob(sha):

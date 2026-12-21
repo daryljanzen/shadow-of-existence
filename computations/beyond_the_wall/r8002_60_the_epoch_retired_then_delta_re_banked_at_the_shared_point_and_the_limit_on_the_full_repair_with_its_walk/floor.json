@@ -1,0 +1,196 @@
+{
+ "A3_resolved_above_floor": true,
+ "A3_worst_move_rel": 0.001999352,
+ "floor_max_rel": 0.0,
+ "item": "Ⓑ⑤ the bank`s self-consistency floor",
+ "point": "lcdm_S000",
+ "polarisation": {
+  "a": "lcdm_S000.npz",
+  "all_bit_identical": true,
+  "arrays": {
+   "D_M": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "Dl": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "Dl_EE": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "Dl_TE": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "arm": {
+    "bytes_identical": true,
+    "dtype": "<U4"
+   },
+   "config": {
+    "bytes_identical": true,
+    "dtype": "<U561"
+   },
+   "l_A": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "ls": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "n_modes": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "ns": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "r_s": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "sliced": {
+    "bytes_identical": true,
+    "dtype": "bool"
+   }
+  },
+  "b": "lcdm_S000.npz",
+  "keys_a": [
+   "D_M",
+   "Dl",
+   "Dl_EE",
+   "Dl_TE",
+   "arm",
+   "config",
+   "l_A",
+   "ls",
+   "n_modes",
+   "ns",
+   "r_s",
+   "sliced"
+  ],
+  "keys_b": [
+   "D_M",
+   "Dl",
+   "Dl_EE",
+   "Dl_TE",
+   "arm",
+   "config",
+   "l_A",
+   "ls",
+   "n_modes",
+   "ns",
+   "r_s",
+   "sliced"
+  ],
+  "keys_equal": true,
+  "label": "the polarisation save (POLSAVE)",
+  "worst_array": null,
+  "worst_max_rel": 0.0
+ },
+ "revision": "r8002",
+ "same_configuration": true,
+ "second_solve_by": "r7870_60_*/gen_pol_nufd_only.sh, on a copy with the point deleted",
+ "temperature": {
+  "a": "lcdm_S000_tt.npz",
+  "all_bit_identical": true,
+  "arrays": {
+   "D_M": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "Dl": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "arm": {
+    "bytes_identical": true,
+    "dtype": "<U4"
+   },
+   "config": {
+    "bytes_identical": true,
+    "dtype": "<U561"
+   },
+   "l_A": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "ls": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 238,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   },
+   "r_s": {
+    "bit_identical": true,
+    "max_rel": 0.0,
+    "n": 1,
+    "n_differing": 0,
+    "rms_rel": 0.0
+   }
+  },
+  "b": "lcdm_S000_tt.npz",
+  "keys_a": [
+   "D_M",
+   "Dl",
+   "arm",
+   "config",
+   "l_A",
+   "ls",
+   "r_s"
+  ],
+  "keys_b": [
+   "D_M",
+   "Dl",
+   "arm",
+   "config",
+   "l_A",
+   "ls",
+   "r_s"
+  ],
+  "keys_equal": true,
+  "label": "the temperature save (SAVE)",
+  "worst_array": null,
+  "worst_max_rel": 0.0
+ }
+}

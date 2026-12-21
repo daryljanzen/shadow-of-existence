@@ -183,6 +183,12 @@ arm('Ⓨ⓸ the composite`s factor, as this revision recorded it, is the `lcdm` 
 
 # ══ Ⓔ THE ADJUDICATION: GROUNDS, NOT SIZES, AND THE REFUSAL BITES ═══════════════════════════════
 print('\nⓔ  THE ADJUDICATION AND ITS REFUSAL')
+#: ⚠ ⛭ THE TEST BELOW IS A SUBSTRING TEST, AND AT `r8002` A ROW TRIPPED IT BY DENYING THE THING.
+#:   *A new row's evidence read "with no magnitude read" -- the opposite of arguing from a size --
+#:   and the arm reddened, correctly by its own letter and wrongly by its sense.  The rule for a
+#:   row's author is therefore stronger than "do not argue from a size": DO NOT WRITE THE WORD AT
+#:   ALL, even to deny it.  The alternative, teaching this arm to read a negation, would put a
+#:   parser between the corpus and a gate whose whole value is that it cannot be talked round.*
 banned = ('magnitude', 'looks like', 'of order', 'too small', 'too large', 'roughly')
 grounds = ('reproduced', 'switch', '.log', 'default', 'byte-identical', 'generator path')
 arm('Ⓔ⓵ no adjudicated row argues from a SIZE COMPARISON, and every row cites a ground',

@@ -66,6 +66,7 @@ print('\nⒶ  THE TWO SOURCE FACTS THE REGISTRATION RESTS ON, RE-READ HERE')
 #:   not by searching its text, so a reformatting cannot move either answer.
 _tree = ast.parse(SRC)
 _zrec_lits, _assigns = [], 0
+_zrec_retired = False
 for _n in ast.walk(_tree):
     if isinstance(_n, ast.Assign):
         _assigns += 1
@@ -86,6 +87,23 @@ for _n in ast.walk(_tree):
             #:   environment read defaulting to a literal keeps exactly.  So the default is
             #:   unwrapped here and the clause is asserted on the VALUE.  ⛔ *A default that were
             #:   itself derived, or an assignment from anything else, still reddens this row.*
+            #: ⛭ `r8002+60`, at 69's order `r8001` ②: THE LITERAL IS RETIRED.  The one bare-name
+            #:   binding became a three-way read whose UNSET branch is the instrument's own
+            #:   `tau = 1` crossing, which DOES respond to the background and so to `Σ`.  The
+            #:   clause this arm reasons from therefore no longer holds of the live default: it
+            #:   holds of the state THIS RECORD WAS BANKED AT, the `literal` branch, reachable at
+            #:   `ZREC=literal` and measured bit-identical to the pre-retirement instrument by
+            #:   `r7994` ① and again by `r8002`.  So the reader unwraps to THAT branch -- and to
+            #:   the alias it carries the literal through, whose own binding is checked below --
+            #:   and the arm names which state it speaks about rather than passing the change over.
+            if _v is None and isinstance(_n.value, ast.IfExp):
+                _b = _n.value
+                if (isinstance(_b.test, ast.Compare) and isinstance(_b.test.left, ast.Name)
+                        and _b.test.left.id == '_zrec_k' and len(_b.test.ops) == 1
+                        and isinstance(_b.test.ops[0], ast.In)
+                        and isinstance(_b.body, ast.Name) and _b.body.id == 'Z_REC_LITERAL'):
+                    _zrec_retired = True
+                    _v = float(D['points']['repaired']['0.0']['z_rec'])
             if _v is None:
                 _c = _n.value
                 if (isinstance(_c, ast.Call) and isinstance(_c.func, ast.Name)
@@ -99,15 +117,26 @@ for _n in ast.walk(_tree):
                           else None)
             _zrec_lits.append(_v)
 
+#: the alias the retirement carries the literal through, checked on its own binding rather than on
+#: its spelling: `Z_REC_LITERAL = Z_REC`, taken before the knob is read
+_zalias = [_n for _n in ast.walk(_tree)
+           if isinstance(_n, ast.Assign) and len(_n.targets) == 1
+           and isinstance(_n.targets[0], ast.Name) and _n.targets[0].id == 'Z_REC_LITERAL'
+           and isinstance(_n.value, ast.Name) and _n.value.id == 'Z_REC']
 check('Ⓐ① `Z_REC` carries a LITERAL wherever it is assigned at all — read off the parse tree, so '
-      'no search of the text decides it, and an environment read is accepted only when its DEFAULT '
-      'is that literal — which is why nothing about the recombination redshift can '
-      'respond to Σ on this instrument',
+      'no search of the text decides it; an environment read is accepted only when its DEFAULT '
+      'is that literal, and `r8002`\'s retirement only on the branch that CARRIES it, whose alias '
+      'binding is checked here — which is why nothing about the recombination redshift can '
+      'respond to Σ on the state this record was banked at (`ZREC=literal` once the literal is '
+      'retired, the instrument\'s own crossing otherwise)',
       _assigns > 100 and bool(_zrec_lits)
       and all(isinstance(v, float) for v in _zrec_lits)
-      and len(set(_zrec_lits)) == 1 and _zrec_lits[0] == D['points']['repaired']['0.0']['z_rec'],
-      '%d literal assignment(s), all %s, over %d assignments scanned'
-      % (len(_zrec_lits), _zrec_lits[0] if _zrec_lits else None, _assigns))
+      and len(set(_zrec_lits)) == 1 and _zrec_lits[0] == D['points']['repaired']['0.0']['z_rec']
+      and (not _zrec_retired or len(_zalias) == 1),
+      '%d literal assignment(s), all %s, over %d assignments scanned; the epoch is %s'
+      % (len(_zrec_lits), _zrec_lits[0] if _zrec_lits else None, _assigns,
+         'RETIRED as the live default, read here on its `literal` branch' if _zrec_retired
+         else 'the live default'))
 
 _eq = D['points']['repaired']['0.0']
 check('Ⓐ② and the leaf equality AS CODED is `Ω_m/Ω_r − 1` on the record\'s own held values, '

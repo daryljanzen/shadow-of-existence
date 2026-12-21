@@ -161,6 +161,29 @@ REVERSIONS = (
                'funcs': ('og_h2_phys',),
                'branches': (),
                'unwraps': ('RBPHYS',)}),
+    #: ⛭⛭⛭ `r8002` RETIRED the literal epoch at `69`'s order `r8001` ②: `Z_REC` unset is now the
+    #:   instrument's own `tau = 1` crossing, and the literal is reachable at `ZREC=literal`.
+    #:   ⛔ *AND IT NEEDS AN EIGHTH KIND, which is why this row carries a key none of the seven
+    #:   above do.*  The five bindings and the one function are ordinary: the bindings go by their
+    #:   targets (`Z_REC` reached, as `r7996`'s row explains, only because the transformer drops on
+    #:   `targets[0]` being a bare `ast.Name` while the leg's own literal sits in a TUPLE target),
+    #:   and `tau_unity_z` by its name.  **What is not ordinary is that the retirement MOVED landed
+    #:   code**: the crossing is read off the optical depth, so `tau_of` has to exist before the
+    #:   epoch is bound, and the recombination run was hoisted above the epoch's own three
+    #:   bindings.  ⇒ No reversion by target, name, position, test or branch can see an ORDER
+    #:   change, so the row declares `hoists`, and the comparison below allows exactly the one
+    #:   relocation that `tighten_nuhier.hoisted_r8002` names and bounds -- the same declaration
+    #:   the blob reductions use, IMPORTED rather than retyped.
+    #:   ⌗ *`_zrec_env` carries a default and still goes by target here, as `ORPHYS`'s and
+    #:     `RBPHYS`'s bindings do: this reverter has always been by-target, and the hole a
+    #:     by-name sweep leaves on a default is what the EXACT-value pins in `tighten_nuhier`
+    #:     exist to close.  The two machineries are not the same measurement.*
+    ('r8002', {'names': ('Z_REC', 'Z_REC_LITERAL', 'Z_REC_COMPUTED', '_zrec_env', '_zrec_k'),
+               'defaulted': (),
+               'tests': (),
+               'funcs': ('tau_unity_z',),
+               'branches': (),
+               'hoists': ('r8002',)}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
@@ -172,6 +195,8 @@ _REWRITES = {k: v for _, g in REVERSIONS for k, v in g.get('rewrites', {}).items
 _BLOCKS = tuple(n for _, g in REVERSIONS for n in g.get('blocks', ()))
 #: ⛭ r7998's kind: a module-level `if` whose OFF BRANCH is the banked leg's own statement
 _UNWRAPS = tuple(n for _, g in REVERSIONS for n in g.get('unwraps', ()))
+#: ⛭ r8002's kind: the one RELOCATION the table declares, allowed on the comparison and nowhere else
+_HOISTS = tuple(n for _, g in REVERSIONS for n in g.get('hoists', ()))
 
 #: ⌗ kept bound for the records and receipts that name r7982's row by these spellings
 R7982_NAMES = REVERSIONS[0][1]['names']
@@ -242,7 +267,28 @@ def revert_r7982(src):
                 node.test = ast.parse(_TESTS[node.test.id], mode='eval').body
             return node
 
-    return ast.dump(_Back().visit(ast.parse(src)))
+    return _Back().visit(ast.parse(src))
+
+
+#: ⛭ r8002: the machinery that declares and bounds the one relocation, IMPORTED from the revision
+#:   that owns it rather than retyped here -- so there is one declaration of the fifteenth part and
+#:   not two that can drift apart.
+sys.path.insert(0, R7884)
+import tighten_nuhier as _TN                                                   # noqa: E402
+
+
+def lands_on(rev_tree, blob_src):
+    """does the reverted tree land on this blob, allowing r8002's ONE named relocation
+
+    ⛔ *The allowance is not a weakening: `hoisted_r8002` requires the two statement lists to be the
+    same MULTISET, each of the three relocated runs to be contiguous and dump-identical in both,
+    the remainders to be ordered-identical with the runs removed, and the destination to be the
+    landed `Jac_of` binding.  Eight controls were measured red against it at r8002.*
+    """
+    blob = ast.parse(blob_src)
+    if ast.dump(blob) == ast.dump(rev_tree):
+        return True
+    return _HOISTS and _TN.hoisted_r8002(blob, rev_tree)
 
 
 print(__doc__)
@@ -348,7 +394,7 @@ for b in (_old, _carry, _new) + ((_live,) if _live not in (_old, _carry, _new) e
 #:   bank's own object exactly.  ⇒ *An identity that has to be re-pinned every time the file moves
 #:   was never checking the file; this one fails the moment a fifth mechanism appears.*
 _rev = revert_r7982(SRC_OF[_live])
-_lands = {b: (_rev == ast.dump(ast.parse(_have[b]))) for b in sorted(_have)}
+_lands = {b: lands_on(_rev, _have[b]) for b in sorted(_have)}
 check('Ⓡ① ⛭ *TODAY\'S FILE IS NOT THE NEW LEG\'S PROGRAM ANY MORE, AND THE DIFFERENCE IS ENUMERATED '
       'RATHER THAN PINNED*: with every mechanism in the declared `REVERSIONS` table undone '
       'structurally — assignments by their targets, default arguments by their position, tests by '

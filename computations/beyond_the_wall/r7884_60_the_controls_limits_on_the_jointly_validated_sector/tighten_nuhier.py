@@ -162,6 +162,97 @@ NAMES_R7998 = {'_OG_H2_PHYS_CACHE'}
 #:   default swept by name is exactly the hole this machinery exists to show.
 EXACT_R7998 = {'RBPHYS': "os.environ.get('RBPHYS', '1') == '1'"}
 
+#: ⛭⛭⛭ r8002+60, at `69`'s order `r8001` ②: **THE LITERAL IS RETIRED.**  The knob `r7996` put on
+#:   the epoch became the epoch itself: unset, `Z_REC` is now the instrument's OWN `tau = 1`
+#:   crossing, and the literal is reachable at `ZREC=literal`.  ⛔ *So `r7996`'s pin no longer
+#:   matches the file, and re-pinning the new form alone is not enough either -- the retirement is
+#:   TWO changes and the second one is a RELOCATION, which no strip class can see.*
+#:   ⇒ Ⓔ takes the five bindings the retirement adds or re-spells, each on its EXACT value
+#:     expression, so a moved default stays red; Ⓕ drops the crossing's own reader whole; and the
+#:   ⇒ comparison itself gains ONE named relocation, declared in `hoisted_r8002` below.
+#:   ⌗ *`Z_REC` is still never swept BY NAME, for `r7996`'s reason: the blob has the name, as an
+#:     element of a tuple target, and a by-name rule would delete the blob's own literal with it.*
+EXACT_R8002 = {
+    'Z_REC': ("Z_REC_LITERAL if _zrec_k in ('literal', 'coded') "
+              "else Z_REC_COMPUTED if _zrec_k == '' else float(_zrec_env)"),
+    'Z_REC_LITERAL': 'Z_REC',
+    'Z_REC_COMPUTED': 'tau_unity_z()',
+    '_zrec_env': "os.environ.get('ZREC', '')",
+    '_zrec_k': '_zrec_env.strip().lower()',
+}
+#: Ⓕ the crossing's own reader, which no landed line calls -- dropped whole, as `r7984`'s relation
+#:   and `r7998`'s photon density are
+FUNCS_R8002 = {'tau_unity_z'}
+
+
+def hoisted_r8002(old, new):
+    """⛭ THE FIFTEENTH PART'S SECOND HALF -- the one RELOCATION, named and bounded.
+
+    The retired epoch is read off the instrument's own optical depth, so `tau_of` has to EXIST
+    before the epoch is bound: `r8002` hoisted the recombination/visibility run, and the `eta_0` it
+    needs, above the epoch's own three bindings -- equivalently those three moved down past the
+    eleven statements that build the two rates.  ⛔ *NOTHING was added, removed or changed by it:
+    the two statement lists are the same multiset, which is CHECKED here and never assumed.*
+
+    ⇒ So the part is stated as exactly that relocation rather than as a weakening of the identity:
+
+      * the three runs are located in each list BY THEIR OWN ENDPOINTS, never by position --
+        `eta_0 = eg[-1]`; the run from the `storyboard_receipts` path insertion through the binding
+        of `ETA_LS_W`; and the run from the sole `A_REC` binding through the two `RB_REC` bindings
+        that follow it;
+      * each run must be CONTIGUOUS in both lists and dump-identical in order;
+      * with all three removed, the remainders must be ORDERED-identical;
+      * and the DESTINATION is pinned: in the new list the three runs sit consecutively, in that
+        order, immediately after the landed `Jac_of` binding.
+
+    ⛔ *Measured 8 of 8 at `r8002`: a landed constant changed outside the runs, a landed statement
+    deleted outside them, a constant changed inside the recombination run, two landed statements
+    exchanged outside them, the same run relocated to any OTHER place, the epoch guard's branches
+    swapped, the epoch read's own default moved, and a statement added inside the run are each
+    RED -- and the live tree is the only thing that passes.*
+    """
+    def _assign_to(st, name):
+        return (isinstance(st, ast.Assign) and len(st.targets) == 1
+                and isinstance(st.targets[0], ast.Name) and st.targets[0].id == name)
+
+    def _runs(body):
+        eta = [i for i, st in enumerate(body)
+               if _assign_to(st, 'eta_0')
+               and ast.dump(st.value) == ast.dump(ast.parse('eg[-1]', mode='eval').body)]
+        head = [i for i, st in enumerate(body)
+                if isinstance(st, ast.Expr) and isinstance(st.value, ast.Call)
+                and isinstance(st.value.func, ast.Attribute) and st.value.func.attr == 'insert'
+                and 'storyboard_receipts' in ast.dump(st.value)]
+        tail = [i for i, st in enumerate(body) if _assign_to(st, 'ETA_LS_W')]
+        arec = [i for i, st in enumerate(body) if _assign_to(st, 'A_REC')]
+        if not (len(eta) == len(head) == len(tail) == len(arec) == 1) or tail[0] < head[0]:
+            return None
+        j = arec[0]
+        while j + 1 < len(body) and _assign_to(body[j + 1], 'RB_REC'):
+            j += 1
+        if j - arec[0] != 2:
+            return None
+        return [eta[0]], list(range(head[0], tail[0] + 1)), list(range(arec[0], j + 1))
+
+    ro, rn = _runs(old.body), _runs(new.body)
+    if ro is None or rn is None:
+        return False
+    if sorted(ast.dump(st) for st in old.body) != sorted(ast.dump(st) for st in new.body):
+        return False
+    flat = rn[0] + rn[1] + rn[2]
+    if flat != list(range(flat[0], flat[0] + len(flat))):
+        return False
+    if not (flat[0] >= 1 and _assign_to(new.body[flat[0] - 1], 'Jac_of')):
+        return False
+    for a, b in zip(ro, rn):
+        if [ast.dump(old.body[i]) for i in a] != [ast.dump(new.body[i]) for i in b]:
+            return False
+    def _rest(body, r):
+        drop = set(r[0]) | set(r[1]) | set(r[2])
+        return [ast.dump(st) for i, st in enumerate(body) if i not in drop]
+    return _rest(old.body, ro) == _rest(new.body, rn)
+
+
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
     ("NUHIER's default", ("NUHIER = os.environ.get('NUHIER', '0') == '1'",
@@ -188,12 +279,15 @@ CONTROLS = [
     #: machinery was written.
     ("ORPHYS's default", ("os.environ.get('ORPHYS', '1') == '1'",
                           "os.environ.get('ORPHYS', '0') == '1'")),
-    #: r7996's one: the epoch knob's default.  ⛭ *Moving it is the sharpest control in this list,
-    #: because the moved default is a DIFFERENT EPOCH -- every ruler in the file would be read
-    #: somewhere else -- and by-name stripping still cannot see it, since the name it strips is
-    #: there either way.  That is the hole at its widest.*
-    ("ZREC's default", ("float(os.environ.get('ZREC', Z_REC))",
-                        "float(os.environ.get('ZREC', 1090.4))")),
+    #: r7996's one, RE-POINTED at r8002 when the literal was retired: the epoch knob's default.
+    #: ⛭ *Moving it is the sharpest control in this list, because the moved default is a DIFFERENT
+    #: EPOCH -- every ruler in the file would be read somewhere else -- and by-name stripping still
+    #: cannot see it, since the name it strips is there either way.  That is the hole at its
+    #: widest.*  ⌗ After the retirement the default is the KEY the read falls back to, so the
+    #: control moves THAT: unset would resolve to the literal again instead of to the crossing,
+    #: which is a different epoch by the same argument and is what the exact value refuses.
+    ("ZREC's default", ("_zrec_env = os.environ.get('ZREC', '')",
+                        "_zrec_env = os.environ.get('ZREC', 'literal')")),
     #: r7998's one: the loading coefficient's own default.  ⛭ *Moving it leaves the conditional
     #: still unwrapped to the SAME off branch, so the only difference is the binding -- blind to
     #: by-name stripping, refused on exact value.  The hole, on the third class.*
@@ -219,6 +313,7 @@ def make_strip_r7882(how):
         NAMES = ((set(base.NAMES) | NAMES_R7882 | NAMES_R7982 | NAMES_R7988 | NAMES_R7998
                   | (set(EXACT_R7882) | set(EXACT_R7982) | set(EXACT_R7984)
                      | set(EXACT_R7992) | set(EXACT_R7996) | set(EXACT_R7998)
+                     | (set(EXACT_R8002) - {'Z_REC'})
                      if how == 'byname' else set()))
                  - ({'_dneff'} if how == 'exact' else set()))
         EXACT82 = dict(EXACT_R7882) if how == 'exact' else {}
@@ -228,6 +323,8 @@ def make_strip_r7882(how):
             EXACT82.update(EXACT_R7992)
             EXACT82.update(EXACT_R7996)
             EXACT82.update(EXACT_R7998)
+            #: last, so the epoch's LIVE form is the pinned one: `r7996`'s is no longer in the file
+            EXACT82.update(EXACT_R8002)
 
         def visit_Name(self, node):                                           #: Ⓐ
             if node.id in ALIAS_R7882:
@@ -236,7 +333,7 @@ def make_strip_r7882(how):
 
         def visit_FunctionDef(self, node):                                    #: Ⓕ
             if (node.name in FUNCS_R7882 or node.name in FUNCS_R7984
-                    or node.name in FUNCS_R7998):
+                    or node.name in FUNCS_R7998 or node.name in FUNCS_R8002):
                 return None
             return super().visit_FunctionDef(node)
 
@@ -313,7 +410,11 @@ def reduces(src, blob_src, how):
     s = S()
     s.UNIT = T._inert_unit_factors(tr)
     s.NAMES = S.NAMES | {'FOURPI'} | s.UNIT | extra
-    return ast.dump(ast.parse(blob_src)) == ast.dump(s.visit(tr))
+    old, new = ast.parse(blob_src), s.visit(tr)
+    if ast.dump(old) == ast.dump(new):
+        return True
+    #: ⛭ r8002's fifteenth part: ONE named relocation, declared and bounded in `hoisted_r8002`
+    return hoisted_r8002(old, new)
 
 
 def reduces_bindings_only(src, blob_src):
@@ -369,6 +470,10 @@ def main():
     _exact_all.update(EXACT_R7984)
     _exact_all.update(EXACT_R7992)
     _exact_all.update(EXACT_R7996)
+    #: ⛭ r8002 LAST, so the epoch's pin is the form the file now carries: `r7996`'s read was
+    #:   REPLACED by the retirement, not kept beside it, and leaving its entry in the set would
+    #:   redden this gate on a binding that no longer exists.
+    _exact_all.update(EXACT_R8002)
     #: ⛭⛭ r7986+60: read on the PARSE TREE, not on the text.  ⛔ *The text form reddened the moment
     #:   `r7984`'s `_YHE_BBN_C` arrived, because that tuple is written across two lines in the
     #:   instrument and the pin is one string -- a red about LINE WRAPPING and not about the value.
