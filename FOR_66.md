@@ -201,7 +201,7 @@ has been false since `r6981` pinned `requirements-ci.txt`.*
 ### ⛔ TWO GATES OF MINE BIT ON THIS PASS, AND BOTH ARE REPORTED RATHER THAN ROUTED ROUND
 
 * **`check_absence_claims`** caught *"a CAMB leg carries no such factor"* in `_limit.py`'s own header
-  and in the section above. The claim is right and it is MEASURED — `Ⓖ④` forms the leg's binned TT
+  and in the section above. The claim is right and it is MEASURED and never searched for — `Ⓖ④` forms the leg's binned TT
   against CAMB's own lensed TT over all `185` bins — but neither sentence said so beside itself, which
   is exactly the collapse the gate exists for. *Repaired by naming the evidence in both places, not
   by deleting either claim, which the gate's own words name as the wrong remedy.*
