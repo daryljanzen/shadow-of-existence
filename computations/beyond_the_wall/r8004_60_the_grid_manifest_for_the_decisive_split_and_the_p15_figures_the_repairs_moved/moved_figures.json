@@ -1,0 +1,747 @@
+{
+ "carried_from_r7996": [
+  {
+   "at_r7996": "301.9595952699749",
+   "instrument": 301.95414759601977,
+   "key": "l_A",
+   "leg": "control",
+   "line": 1270,
+   "moved_since_r7996": true,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "301.375",
+   "quantity": "the control`s l_A",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "144.24302969154718",
+   "instrument": 144.2456737545694,
+   "key": "r_s",
+   "leg": "control",
+   "line": 483,
+   "moved_since_r7996": true,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "144.0 against 144.4",
+   "quantity": "r_s, this side against the reference",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "144.24302969154718",
+   "instrument": 144.2456737545694,
+   "key": "r_s",
+   "leg": "control",
+   "line": 693,
+   "moved_since_r7996": true,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "144.0 against 144.4",
+   "quantity": "r_s, the same pair restated",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "0.2456699685624532",
+   "instrument": 0.2456699685624532,
+   "key": "Y_P",
+   "leg": "control",
+   "line": 922,
+   "moved_since_r7996": false,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "0.2454",
+   "quantity": "Y_P as a literal",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "0.2456699685624532",
+   "instrument": 0.2456699685624532,
+   "key": "Y_P",
+   "leg": "control",
+   "line": 197,
+   "moved_since_r7996": false,
+   "paper": "resources/P15_standalone/cosmology_prd.tex",
+   "printed": "0.2454",
+   "quantity": "Y_P as a literal (standalone)",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "3.044",
+   "instrument": 3.044,
+   "key": "N_EFF",
+   "leg": "control",
+   "line": 293,
+   "moved_since_r7996": false,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "3.044",
+   "quantity": "N_eff quoted as the reference`s",
+   "source": "r7996`s own row, re-measured at its own leg"
+  },
+  {
+   "at_r7996": "303.49254813143125",
+   "instrument": 301.3696665122159,
+   "key": "l_A",
+   "leg": "cr_refit_base",
+   "line": 1299,
+   "moved_since_r7996": true,
+   "paper": "corpus/CR_cosmology.tex",
+   "printed": "302.889",
+   "quantity": "the refit grid`s CR base l_A, at the configuration 70`s census names",
+   "source": "r7996`s own row, re-measured at its own leg"
+  }
+ ],
+ "item": "1",
+ "not_moved": {
+  "geometry": {
+   "literals": [
+    "0.359",
+    "0.36",
+    "0.435",
+    "0.49",
+    "0.490",
+    "0.668",
+    "0.67",
+    "0.8555",
+    "2.6876",
+    "2.774",
+    "2286",
+    "3.0",
+    "302.9",
+    "49.4",
+    "5051",
+    "7.8",
+    "7.85",
+    "85.6"
+   ],
+   "why": "a figure of the construction`s geometry, fixed by Lambda and r_0 rather than by the transfer: it does not move with a recombination or radiation repair"
+  },
+  "label": {
+   "literals": [
+    "0",
+    "0.2",
+    "0.30",
+    "0.4390",
+    "0.8780",
+    "1",
+    "1.0311",
+    "1.4011",
+    "10",
+    "100",
+    "103",
+    "11",
+    "111",
+    "12",
+    "120",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "180",
+    "185",
+    "19",
+    "1996",
+    "2",
+    "2.3759",
+    "20",
+    "2018",
+    "21",
+    "3",
+    "3.3387380",
+    "4",
+    "45",
+    "5",
+    "6",
+    "68.5",
+    "7",
+    "73",
+    "8",
+    "87",
+    "9"
+   ],
+   "why": "a label, an index, a power of ten or a count, not a measured figure"
+  },
+  "literature": {
+   "literals": [
+    "0.954",
+    "1.000000",
+    "1.06",
+    "1.08",
+    "1.0926",
+    "1090",
+    "1490",
+    "1497",
+    "186.51",
+    "2.16",
+    "204",
+    "208",
+    "24",
+    "3.5"
+   ],
+   "why": "a published figure of another code or another group"
+  },
+  "other_section": {
+   "literals": [
+    "0.2338",
+    "0.2973",
+    "0.4835",
+    "4.2",
+    "6.49",
+    "68.60"
+   ],
+   "why": "a figure of a section this instrument does not compute: the handover amplitude and the free oscillator`s ratios"
+  },
+  "sky": {
+   "literals": [
+    "0.0772",
+    "0.2448",
+    "1121.9",
+    "2.200",
+    "2.221",
+    "2.2564",
+    "2.262",
+    "2.264",
+    "221.0",
+    "298.4",
+    "533.8",
+    "814.8"
+   ],
+   "why": "a measured figure of the microwave sky: data, which no repair of this instrument moves"
+  }
+ },
+ "not_re_derived": [
+  {
+   "cost": "the arm`s side alone is one 1452-mode run, about 52 minutes",
+   "literals": [
+    "186.85"
+   ],
+   "quantity": "chi^2 186.85 against the control`s refitted 186.51",
+   "why": "carried from r8002 ④: the PAIR cannot be re-formed, because the control`s own spectrum records neither an instrument blob nor a __SWITCHES__ line and no generator on this tree names its configuration"
+  },
+  {
+   "cost": "one spectrum run per likelihood evaluation of a four-parameter search",
+   "literals": [
+    "0.961"
+   ],
+   "quantity": "the refit`s tilt, n_s = 0.961",
+   "why": "carried from r8002 ④: n_s is one of the four FITTED parameters, so re-deriving it is re-running the refit, not re-reading a spectrum"
+  },
+  {
+   "cost": "the refit, as above",
+   "literals": [
+    "297.7",
+    "0.02115",
+    "0.49836"
+   ],
+   "quantity": "the refit point`s own comb, omega_b and the fit statistic printed beside the chi^2 pair",
+   "why": "they are outputs of the same blocked refit as the pair above, at the same point, so they move with it and are blocked with it"
+  },
+  {
+   "cost": "one 1452-mode run at that arm`s own switches, about 52 minutes",
+   "literals": [
+    "2.291",
+    "2.349",
+    "299.1"
+   ],
+   "quantity": "the projection-distance arm`s comb and height ratios",
+   "why": "a DIFFERENT configuration from the one-rate arm`s row above; its spectrum is not on this tree re-solved, and the collision between its printed 299.1 and the one-rate arm`s re-derived 299.0997 is a coincidence of one decimal, not an agreement"
+  },
+  {
+   "cost": "blocked, not costly",
+   "literals": [
+    "0.00",
+    "0.18",
+    "0.21",
+    "0.2"
+   ],
+   "quantity": "the arm-minus-control offsets at the fourth acoustic feature",
+   "why": "the offset is a DIFFERENCE against the control`s spectrum, which is the one blocked above"
+  },
+  {
+   "cost": "none: it is arithmetic on the rows above, and the rewrite should recompute it from them rather than carry the old percentage",
+   "literals": [
+    "0.34",
+    "0.44"
+   ],
+   "quantity": "the two percentage agreements the comb sentences quote",
+   "why": "each is a ratio of a figure in a row above to the sky`s, so each follows from a row rather than needing its own run"
+  },
+  {
+   "cost": "one background run per point, seconds each -- cheap, but the point each figure belongs to has to be established from the paper`s own sentence first, which is a reading job",
+   "literals": [
+    "14011.456",
+    "14011",
+    "5046.857",
+    "0.360",
+    "8787",
+    "190",
+    "0.099",
+    "0.008",
+    "1090.9"
+   ],
+   "quantity": "the chart-refutation figures: the implementation`s D_C, the single-leaf separation, the non-synchrony readout and the blueshift pair against the construction`s own 1 + z",
+   "why": "they are computed on the background at the paper`s own stated point, which is NOT the one-rate point re-run here; 1090.9 is 1 + z_rec and so moves with the epoch row above, the rest with D_C"
+  },
+  {
+   "cost": "blocked with the control, not costly",
+   "literals": [
+    "0.960",
+    "196.5",
+    "204.7",
+    "87"
+   ],
+   "quantity": "the standalone`s likelihood paragraph: the ratio of the two chi^2 at Planck`s published point, the pair itself, and the number of sign changes in the residual",
+   "why": "all four are the arm scored AGAINST THE CONTROL`s spectrum, which is the one blocked above for want of a recorded configuration; the sign-change count is a property of the same residual"
+  },
+  {
+   "cost": "three grids, another seat`s",
+   "literals": [
+    "186.007",
+    "186.135"
+   ],
+   "quantity": "chi^2 186.135 against the control`s 186.007 at the linearised minimum",
+   "why": "carried from r8002 ④: it reads 70`s three rigidity grids through 70`s own definitions, and re-solving those grids is 70`s to do"
+  },
+  {
+   "cost": "the refit, as above",
+   "literals": [
+    "68.59",
+    "0.02218"
+   ],
+   "quantity": "the standalone`s refit point, H0 = 68.59 and omega_b = 0.02218",
+   "why": "the same blocked refit as the tilt above.  ⚠ AND A DIFFERENCE WORTH THE REWRITE`S ATTENTION: the corpus prints omega_b = 0.02115 at its refit point and the standalone prints 0.02218 at its own, so the two papers are not quoting one fit"
+  },
+  {
+   "cost": "two background runs, seconds each",
+   "literals": [
+    "0.02"
+   ],
+   "quantity": "the per-cent by which radiation`s term shortens the baryon-acoustic distances",
+   "why": "a background comparison with and without the term, at the distances` own redshifts: it moves with the radiation repair of r7992 but was not re-run here"
+  },
+  {
+   "cost": "two background runs per iterate, minutes",
+   "literals": [
+    "68.40",
+    "0.2945"
+   ],
+   "quantity": "the angle`s two readings: the H0 it returns at the distances` matter density, and the Omega_m it asks for at their H0",
+   "why": "both are read THROUGH theta_*, which the row above shows moves, so they move; re-deriving them is a two-parameter solve against the measured angle, not a spectrum read"
+  },
+  {
+   "cost": "one spectrum run, about 52 minutes",
+   "literals": [
+    "0.0014"
+   ],
+   "quantity": "the cross-term bound",
+   "why": "it is a projected-spectrum figure of a receipt that reads the instrument, so it moves, but it needs the projection re-run and not the background"
+  }
+ ],
+ "residue": {
+  "n_covered": 115,
+  "n_literals": 115,
+  "unclassified": []
+ },
+ "revision": "r8004",
+ "rows": [
+  {
+   "attributed_to": "r7749_leafgeom_nofit_L2000_cr.npz, re-solved as ..._r8002",
+   "corpus_lines": [
+    235,
+    849,
+    921,
+    997,
+    1110,
+    1745
+   ],
+   "instrument": 299.0996843217603,
+   "key": "comb_one_rate",
+   "needle": "\\$298\\.5\\$",
+   "printed": 298.5,
+   "quantity": "the fitted comb spacing of the one-rate arm",
+   "receipt": "P15_the_sections_opening_figures_on_the_one_rate_and_the_published_comb_is_298_5_not_298_94 (corpus) / P15_at_its_own_preferred_H0_... (the locator)",
+   "standalone_lines": [
+    144,
+    197
+   ],
+   "verdict": "character",
+   "why": "the arm goes from a tenth above the sky`s 298.4 to seven tenths above it: the sentence`s claim is \"right to a part in three thousand\", which becomes a part in four hundred and thirty"
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [],
+   "instrument": 296.07393875810425,
+   "key": "comb_a3",
+   "needle": "\\$295\\.5\\$",
+   "not_printed": true,
+   "printed": null,
+   "quantity": "the three-peak comb spacing, the same sentence`s companion",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "NOT PRINTED: carried for the rewrite because the four-peak figure above is, and the two are the same fit at two window counts"
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [
+    997
+   ],
+   "instrument": 301.9116581683664,
+   "key": "lA_rep",
+   "needle": "\\$301\\.4\\$",
+   "printed": 301.4,
+   "quantity": "the acoustic angle`s multipole, l_A, as the comb reports it",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "301.4 -> 301.9, half a multipole on a figure printed to one decimal"
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [
+    1745
+   ],
+   "instrument": 2.2157524852595745,
+   "key": "p12",
+   "needle": "\\$2\\.207\\$",
+   "printed": 2.207,
+   "quantity": "the first-to-second peak height ratio",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [
+    197
+   ],
+   "verdict": "digits",
+   "why": "2.207 -> 2.216 against the sky`s 2.221: it moves toward the sky and stays below it"
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [
+    1745
+   ],
+   "instrument": 2.2707776853201995,
+   "key": "p13",
+   "needle": "\\$2\\.249\\$",
+   "printed": 2.249,
+   "quantity": "the first-to-third peak height ratio",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [
+    197
+   ],
+   "verdict": "character",
+   "why": "2.249 -> 2.271 CROSSES the sky`s 2.262: the sentence`s \"below the sky on both ratios\" becomes \"above it on one\""
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [
+    922
+   ],
+   "instrument": -0.2468551702168866,
+   "key": "phase",
+   "needle": "\\\\varphi/\\\\pi=(-0\\.2454)",
+   "printed": -0.2454,
+   "quantity": "the comb`s phase intercept, phi/pi",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [
+    197
+   ],
+   "verdict": "character",
+   "why": "-0.2454 -> -0.2469 against the sky`s -0.2448: the standalone`s \"the phase to a part in four hundred\" becomes a part in a hundred and twenty"
+  },
+  {
+   "attributed_to": "the same spectrum",
+   "corpus_lines": [
+    920
+   ],
+   "instrument": [
+    220.2427801894606,
+    537.4337226945306,
+    812.3906577056696,
+    1125.589416258282
+   ],
+   "key": "peaks",
+   "needle": "\\$220\\.2\\$",
+   "printed": [
+    220.2,
+    536.9,
+    811.2,
+    1123.9
+   ],
+   "quantity": "the four peak multipoles of the one-rate arm",
+   "receipt": "the comb locator`s own `_matched`",
+   "standalone_lines": [
+    197
+   ],
+   "verdict": "character",
+   "why": "the first peak holds to a tenth but the fourth moves 1123.9 -> 1125.6, away from the sky`s 1121.9, so the quartet`s own story -- three right, the fourth shared with the control -- is the part that changes"
+  },
+  {
+   "attributed_to": "the paper`s own one-rate point (68.60, 0.2973), re-run here",
+   "corpus_lines": [],
+   "instrument": 1089.6425928618958,
+   "key": "z_rec_paper_point",
+   "needle": "z_\\*=1091",
+   "printed": 1091.0,
+   "quantity": "the epoch the recombination integral falls at, z_*",
+   "receipt": "the registered background runner lifted from r7996`s `_enumeration.py`",
+   "standalone_lines": [
+    193
+   ],
+   "verdict": "character",
+   "why": "1091 -> 1089.6 at the paper`s own point, and at the shared point the instrument now lands 1089.9200 against CAMB`s 1089.9237: the sentence`s contrast with \"the 1090 of the standard treatment\" is gone, because the two now agree"
+  },
+  {
+   "attributed_to": "the paper`s own point (68.60, 0.2973)",
+   "corpus_lines": [],
+   "instrument": 145.06614229872037,
+   "key": "r_s",
+   "needle": "145\\.3",
+   "not_printed": true,
+   "printed": null,
+   "quantity": "the sound horizon on the one-rate arm",
+   "receipt": "the same runner",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "NOT PRINTED in either paper at this precision: carried because every acoustic figure above is r_s over a distance, and it moves 145.328 -> 145.066 Mpc on the banked-against-re-run comparison r8002 ④ recorded"
+  },
+  {
+   "attributed_to": "the paper`s own point (68.60, 0.2973)",
+   "corpus_lines": [],
+   "instrument": 13941.068876465988,
+   "key": "D_M",
+   "needle": "13941",
+   "not_printed": true,
+   "printed": null,
+   "quantity": "the comoving distance to the epoch on that arm",
+   "receipt": "the same runner",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "NOT PRINTED: the paper`s own distance figure is the chart-refutation D_C below, at a different point; this is the one-rate point`s own D_M, 13941.63 -> 13941.07 Mpc"
+  },
+  {
+   "attributed_to": "the paper`s own point (68.60, 0.2973)",
+   "corpus_lines": [],
+   "instrument": 0.010405668574208646,
+   "key": "theta_star",
+   "needle": "0\\.0104",
+   "not_printed": true,
+   "printed": null,
+   "quantity": "the acoustic angle itself, theta_* = r_s / D_M",
+   "receipt": "the same runner",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "carried for the rewrite: the angle is what the two distance readings below are read through, and it moves with r_s and D_M"
+  },
+  {
+   "attributed_to": "the paper`s own point (68.60, 0.2973)",
+   "corpus_lines": [],
+   "instrument": 0.13907738491688257,
+   "key": "k_D",
+   "needle": "0\\.1390",
+   "not_printed": true,
+   "printed": null,
+   "quantity": "the damping wavenumber the tail is cut at",
+   "receipt": "the same runner",
+   "standalone_lines": [],
+   "verdict": "digits",
+   "why": "not printed as a figure in either paper; listed because every tail sentence rides on it and the rewrite will want its current value"
+  },
+  {
+   "attributed_to": "no construction on this tree reproduces the pair",
+   "corpus_lines": [],
+   "instrument": {
+    "construction_own_sound_horizon": {
+     "68.5": {
+      "Om": 0.2971,
+      "chi2": 39.42942344353722,
+      "r_d": 146.17543829407344
+     },
+     "73.0": {
+      "Om": 0.2971,
+      "chi2": 39.33645221811453,
+      "r_d": 137.1705581514914
+     }
+    },
+    "control_rs_for_rd": {
+     "68.5": {
+      "Om": 0.315,
+      "chi2": 87.35357868061061,
+      "r_d": 143.05419447797317
+     },
+     "73.0": {
+      "Om": 0.315,
+      "chi2": 23.208303923231963,
+      "r_d": 138.33464558536673
+     }
+    },
+    "ruler_marginalised": {
+     "68.5": {
+      "Om": 0.2970598195577755,
+      "chi2": 10.551214047622137,
+      "r_d": 148.254468173779
+     },
+     "73.0": {
+      "Om": 0.2970939010872751,
+      "chi2": 10.5496991910174,
+      "r_d": 139.11475482381937
+     }
+    }
+   },
+   "key": "desi_pair",
+   "needle": "\\\\chi\\^\\{2\\}/\\\\mathrm\\{dof\\}=0\\.88",
+   "printed": [
+    0.88,
+    10.7
+   ],
+   "quantity": "the DESI DR2 fit, 0.88 per degree of freedom at H0 68.5 and 10.7 at 73",
+   "receipt": "r8002 ④`s BAO readings, carried in fit_rows.json",
+   "standalone_lines": [
+    108
+   ],
+   "verdict": "character",
+   "why": "RULED ② by r8003: the pair is replaced by the SDSS DR12 confrontation that does reproduce (1.71 at any H0 against 49.45 for flat LambdaCDM at 73).  The three readings this seat could form give 10.55/10.55, 39.43/39.33 and 87.35/23.21, none of them the printed pair"
+  }
+ ],
+ "scope": {
+  "corpus_lines": [
+   235,
+   283,
+   284,
+   316,
+   340,
+   571,
+   663,
+   851,
+   881,
+   887,
+   923,
+   928,
+   946,
+   996,
+   997,
+   1011,
+   1045,
+   1063,
+   1099,
+   1111,
+   1135,
+   1195,
+   1209,
+   1216,
+   1309,
+   1344,
+   1365,
+   1517,
+   1699,
+   1745,
+   1749,
+   1778
+  ],
+  "n_receipts": 27,
+  "probe": "ACOUSTIC_two_arm|leafgeom|model3|model6|limits_nuhier|envelope_closed|pol_grid|phiphi_grid",
+  "receipts_in_scope": [
+   "C61_the_undriven_premise_is_false_on_the_rate_the_framework_assigns_the_perturbations",
+   "C62_the_diffusion_signature_is_a_wash_and_the_isw_is_not_what_it_turned_on",
+   "C64_the_first_sixty_eight_keys_of_the_prefix_are_read_and_the_repair_owed_fraction_is_four_point_four_per_cent_with_both_mechanisms_present_in_shapes_the_flag_cannot_see",
+   "C65_the_next_sixty_keys_are_all_source_and_none_is_a_repair_so_last_cycles_prediction_is_wrong_and_all_three_repair_forms_already_exist_in_this_prefix",
+   "P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck",
+   "P15_the_admissible_band_is_a_third_and_the_two_entries_differ_against_the_potential",
+   "P15_the_angle_and_the_distances_agree_inside_the_distances_width_and_the_angle_is_the_sharper_measurement",
+   "P15_the_background_returns_the_larger_stretch_so_2774_is_the_constructions_and_the_stale_trio_is_a_configuration_not_a_slip_but_the_figures_name_two_of_them",
+   "P15_the_cross_term_is_not_the_channel_and_every_projected_term_carries_the_excess",
+   "P15_the_envelope_turnover_is_stated_on_a_third_equality_and_the_leaf_background_moves_it",
+   "P15_the_epoch_retires_and_the_limit_reads_258_meV_on_the_cmb_half_while_the_lensing_half_cannot_bound_the_sum_at_all",
+   "P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94",
+   "P15_the_fitted_onset_is_the_wrong_clocks_artefact_because_the_stacking_ruler_keeps_a_square_root_memory_of_the_start_and_the_leaf_ruler_keeps_none",
+   "P15_the_gaussian_residual_survives_on_the_one_rate_at_1_5238_chi2_per_bin_and_the_arms_own_residual_runs_the_other_way",
+   "P15_the_harmonic_expansion_in_the_proper_frame_is_not_bounded_because_no_slicing_of_it_carries_both_the_discrete_source_and_the_projection_distance",
+   "P15_the_height_target_was_below_the_resolution_of_its_own_statistic",
+   "P15_the_kernels_phase_difference_between_the_arms_is_four_orders_below_the_residual_so_the_projection_is_cleared_and_a_fifth_of_the_scale_is_common_mode",
+   "P15_the_likelihood_pair_is_another_instruments_and_the_crossing_run_needed_a_missing_knob",
+   "P15_the_monopole_zero_point_is_not_the_channel_and_the_two_residuals_point_opposite_ways",
+   "P15_the_one_fitted_number_moves_the_scale_and_not_the_peak",
+   "P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_rate_and_the_visibility_ruling_is_withdrawn",
+   "P15_the_papers_1_06_and_the_joint_fits_1_4967_are_one_curve_in_l_D_and_the_one_rate_sizes_are_1_0815_and_1_5238",
+   "P15_the_photon_hierarchy_in_the_transfer",
+   "P15_the_quoted_2_200_was_never_located_and_camb_through_c59s_own_locator_is_2_2043_so_the_agreement_is_0_34_per_cent",
+   "P15_the_route_from_the_handover_amplitude_to_the_spectral_parameters_is_already_in_print_as_the_hbar_sentence_so_the_tilt_passes_exactly_and_horn_two_cannot_carry_it_at_all",
+   "P15_the_sections_opening_figures_on_the_one_rate_and_the_published_comb_is_298_5_not_298_94",
+   "P15_the_symmetric_comparison_was_never_runnable_and_the_quarter_was_two_fifths"
+  ],
+  "standalone_distinctive": [
+   "0.02115",
+   "0.02218",
+   "0.2454",
+   "0.2945",
+   "0.360",
+   "0.49836",
+   "0.960",
+   "0.961",
+   "0.9918",
+   "10.7",
+   "1090.9",
+   "1091",
+   "1123.9",
+   "14011",
+   "14011.456",
+   "144.0",
+   "144.4",
+   "186.007",
+   "186.135",
+   "186.85",
+   "190",
+   "196.5",
+   "2.207",
+   "2.249",
+   "2.291",
+   "2.349",
+   "204.7",
+   "220.2",
+   "297.7",
+   "298.5",
+   "299.1",
+   "3.044",
+   "301.375",
+   "301.4",
+   "302.889",
+   "5046.857",
+   "536.9",
+   "68.40",
+   "68.59",
+   "811.2",
+   "8787"
+  ],
+  "standalone_lines": [
+   20,
+   108,
+   144,
+   193,
+   197,
+   199,
+   236,
+   238
+  ],
+  "standalone_rule": "a standalone line is in scope when it prints a literal the corpus rows or blocked rows name"
+ },
+ "unresolved_identification": {
+  "quoted": 0.9918,
+  "readings_now": {
+   "bare_r_D_over_r_s_on_the_control": 0.04933568915584914,
+   "ratio_of_ratios_cr_over_control": 1.1515994463253747
+  },
+  "sites": [
+   {
+    "line": 495,
+    "paper": "corpus/CR_cosmology.tex"
+   },
+   {
+    "line": 573,
+    "paper": "corpus/CR_cosmology.tex"
+   },
+   {
+    "line": 595,
+    "paper": "corpus/CR_cosmology.tex"
+   },
+   {
+    "line": 201,
+    "paper": "resources/P15_standalone/cosmology_prd.tex"
+   }
+  ],
+  "verdict": "STILL UNRESOLVED on the same grounds r7996 gave: neither reading is within fifteen per cent of the printed 0.9918, so the figure cannot be re-derived until its sentence says which quantity it is.  ⇒ for the rewrite this is a READING job on the paper, not a run."
+ }
+}
