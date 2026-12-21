@@ -37,6 +37,11 @@ numeric literal on an in-scope line is then accounted for by a row, a blocked ro
    stated when the derived leg is absent -- it is never asserted from the record in silence.
 ===================================================================================================
 
+⌗ ** IT RUNS 37 CHECKS WHERE THE DERIVED LEG IS PRESENT AND 34 WHERE IT IS NOT, and both are
+   green.**  Three arms read the re-solved spectrum under `r8002`'s gitignored `_legs/` -- Ⓑᶜ,
+   Ⓑᵈ and Ⓔᵇ -- so on a fresh checkout, which is where CI runs it, they do not run and the
+   block PRINTS what did not run and what re-deriving it would cost.  Measured both ways here.
+
 STATUS: OK.  rc=0 on success.  Run: python3 <this file>   (numpy, scipy; ~25 s)
 """
 import ast
@@ -165,17 +170,28 @@ if os.path.exists(LEG):
             'lA_rep': float(fresh['lA_rep']), 'p12': float(fresh['p12']),
             'p13': float(fresh['p13']), 'phase': float(fresh['f4']) / np.pi,
             'peaks': [float(v) for v in fresh['pk']]}
-    worst, where = 0.0, ''
-    for k, v in live.items():
-        rv = ROWS[k]['instrument']
-        d = (max(abs(a - b) for a, b in zip(v, rv)) if isinstance(v, list) else abs(v - rv))
-        if d > worst:
-            worst, where = d, k
+    #: ⛭ AND NOT "TO THE LAST BIT", WHICH WOULD BE THIS MACHINE'S CLAIM AND NOT THE RECEIPT'S.
+    #:   The three-build pre-sweep flagged exactly that: on one thread every figure reproduces the
+    #:   record at 0.000e+00, and on the Prescott two-thread build one of them differs by
+    #:   5.68e-14 -- one ulp on a figure of order 300.  An exact zero is therefore a property of
+    #:   THIS build and not of the re-derivation, so the arm pins what survives a change of build:
+    #:   agreement to 1e-9, which the worst case clears by more than four orders of magnitude.
+    #:   The worst is taken with `max` rather than tracked through a comparison, so the only
+    #:   comparison in this block is the pin itself.
+    diffs = {k: (max(abs(a - b) for a, b in zip(v, ROWS[k]['instrument']))
+                 if isinstance(v, list) else abs(v - ROWS[k]['instrument']))
+             for k, v in live.items()}
+    worst = max(diffs.values())
+    where = sorted(diffs, key=lambda k: (-diffs[k], k))[0]
     check('⛭ Ⓑᶜ ** EVERY COMB FIGURE IN THE TABLE IS RE-DERIVED HERE ON THE r8002 SPECTRUM AND '
-          'REPRODUCES THE RECORD TO THE LAST BIT ** -- the comb, both spacings, `l_A`, both height '
-          'ratios, the phase and all four peaks',
-          worst < 1e-9, 'worst disagreement %.3e over %d figure(s), at `%s`'
-                        % (worst, len(live) + 3, where or 'none'))
+          'REPRODUCES THE RECORD TO WITHIN 1e-9 ** -- the comb, both spacings, `l_A`, both height '
+          'ratios, the phase and all four peaks.  On this build the worst is an exact zero, but '
+          'the arm does NOT rest on that: a change of build moves it by an ulp',
+          worst < 1e-9, 'worst disagreement %.3e over %d figure(s), largest at `%s`, against the '
+                        '1e-9 pinned (%s)'
+                        % (worst, len(live) + 3, where,
+                           ('clears it by %.0fx' % (1e-9 / worst)) if worst > 0
+                           else 'exact on THIS build; an ulp on another'))
     check('⛔ Ⓑᵈ ** AND THE COMB MOVES OFF THE PAPER: ** `298.5` becomes `299.1`, so the arm goes '
           'from a tenth above the sky\'s unmoved `298.4` to seven tenths above it -- a part in '
           'three thousand becoming a part in four hundred and thirty',

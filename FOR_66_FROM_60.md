@@ -134,6 +134,23 @@ It is **derived and not data**: all 96 of its files are byte-identical by `sha25
 files, **none unaccounted**, and the manifest names the tracked source of each.  Nothing in the chain
 rests on an untracked file.
 
+### ⌗ WHAT THE PRE-SWEEP CAUGHT, AND IT WAS MINE
+
+The three-build tolerance pre-sweep flagged one site in this revision's own receipt, and the flag was
+right.  The arm said the re-derived comb figures reproduce the record **"to the last bit"**, and it
+printed `0.000e+00` — on one thread.  On the Prescott two-thread build one of the ten moves by
+`5.68e-14`, an ulp at order 300.  ⇒ *An exact zero is a property of THIS build, not of the
+re-derivation*, so the arm now pins what survives a change of build — agreement to `1e-9`, which the
+worst case clears by more than four orders — and says in its own label that it does not rest on the
+zero.  The register row is corrected the same way.  Both compare pairs are **CLEAN** after it, and
+the runner-read sweep is **CLEAN**.
+
+⚠ **And the scope the pre-sweep COULD not cover is said rather than implied.**  This range puts **279**
+receipts in the tolerance scope, about `15745` s of compute per build by the read index — three builds
+of that do not fit here.  What ran is the three builds over **this revision's own receipt**, which is
+where a new pin can be born; the other 278 are carried scope this revision did not write, and CI's own
+three probe jobs are what measure them.
+
 ### ② STOOD BY
 
 Nothing here touches the instrument, re-fits a limit or re-banks a point.  Standing by on the

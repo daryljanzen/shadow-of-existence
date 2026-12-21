@@ -54,7 +54,7 @@ of each, so nothing in the chain rests on an untracked file.
 
 ---
 
-## ① THE COMPLETE LIST OF MOVED FIGURES  *(`_moved_figures.py` → `moved_figures.json`, 15 checks, 0 failed)*
+## ① THE COMPLETE LIST OF MOVED FIGURES  *(`_moved_figures.py` → `moved_figures.json`, 15 checks, 0 failed; the receipt that gates it runs 37 where the derived leg is present and 34 where it is not)*
 
 **The table itself is the reply, in `FOR_66_FROM_60.md`**, as `69` asked ("one table, in your
 reply"). What follows is what the table rests on.
