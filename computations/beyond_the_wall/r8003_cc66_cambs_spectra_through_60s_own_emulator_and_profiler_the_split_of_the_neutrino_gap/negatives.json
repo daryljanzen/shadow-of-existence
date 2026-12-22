@@ -1,0 +1,116 @@
+{
+ "node_set_cut": [
+  0.0,
+  0.6
+ ],
+ "node_set_full": [
+  -0.12,
+  0.6
+ ],
+ "profile_nodes": [
+  0.0,
+  0.03,
+  0.06,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "removed": [
+  "pol/cr_Sm06.npz",
+  "pol/lcdm_Sm06.npz",
+  "pol/cr_Sm12.npz",
+  "pol/lcdm_Sm12.npz",
+  "pp/cr_Sm06.json",
+  "pp/lcdm_Sm06.json",
+  "pp/cr_Sm12.json",
+  "pp/lcdm_Sm12.json"
+ ],
+ "rows": [
+  {
+   "cmb_worst_rel": 0.0,
+   "d_chi2_cmb": 0.0,
+   "d_chi2_lens": 0.0,
+   "pp_worst_rel": 0.0,
+   "sum_eV": 0.0
+  },
+  {
+   "cmb_worst_rel": 0.04514898652415633,
+   "d_chi2_cmb": 0.5770253294075474,
+   "d_chi2_lens": -0.008609885748622759,
+   "pp_worst_rel": 0.00018395772221735385,
+   "sum_eV": 0.03
+  },
+  {
+   "cmb_worst_rel": 0.0,
+   "d_chi2_cmb": 0.0,
+   "d_chi2_lens": 0.0,
+   "pp_worst_rel": 0.0,
+   "sum_eV": 0.06
+  },
+  {
+   "cmb_worst_rel": 0.020520211492378038,
+   "d_chi2_cmb": -0.07266675449602644,
+   "d_chi2_lens": 0.000494405547620147,
+   "pp_worst_rel": 9.599258296177915e-05,
+   "sum_eV": 0.1
+  },
+  {
+   "cmb_worst_rel": 0.0,
+   "d_chi2_cmb": 0.0,
+   "d_chi2_lens": 0.0,
+   "pp_worst_rel": 0.0,
+   "sum_eV": 0.15
+  },
+  {
+   "cmb_worst_rel": 1.4252732842782754,
+   "d_chi2_cmb": -0.15455472112921598,
+   "d_chi2_lens": 0.002650076666666834,
+   "pp_worst_rel": 5.41035621173247e-05,
+   "sum_eV": 0.2
+  },
+  {
+   "cmb_worst_rel": 0.013724710924606143,
+   "d_chi2_cmb": -0.18572825272383398,
+   "d_chi2_lens": 0.0028592037825347916,
+   "pp_worst_rel": 3.824555036113786e-05,
+   "sum_eV": 0.25
+  },
+  {
+   "cmb_worst_rel": 0.0,
+   "d_chi2_cmb": 0.0,
+   "d_chi2_lens": 0.0,
+   "pp_worst_rel": 0.0,
+   "sum_eV": 0.3
+  },
+  {
+   "cmb_worst_rel": 0.004743637551338442,
+   "d_chi2_cmb": 0.15465607864234698,
+   "d_chi2_lens": -0.002045705330885994,
+   "pp_worst_rel": 1.5134042278930337e-05,
+   "sum_eV": 0.4
+  },
+  {
+   "cmb_worst_rel": 0.0045763935842690895,
+   "d_chi2_cmb": -0.20994943471487204,
+   "d_chi2_lens": 0.002604303032988753,
+   "pp_worst_rel": 1.5981501098716322e-05,
+   "sum_eV": 0.5
+  },
+  {
+   "cmb_worst_rel": 6.661338147750939e-16,
+   "d_chi2_cmb": 0.0,
+   "d_chi2_lens": 7.815970093361102e-14,
+   "pp_worst_rel": 2.220446049250313e-16,
+   "sum_eV": 0.6
+  }
+ ],
+ "worst_cmb_rel": 1.4252732842782754,
+ "worst_d_chi2_cmb": 0.5770253294075474,
+ "worst_d_chi2_lens": 0.008609885748622759,
+ "worst_pp_rel": 0.00018395772221735385
+}

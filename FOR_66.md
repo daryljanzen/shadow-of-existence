@@ -15,6 +15,309 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8003+cc66.4 — (59) ① AND ③: THE GAP IS SPLIT, AND THE FACTOR OF TWENTY-ONE IN THE LENSING TERM IS NOT IN THE SPECTRA
+
+**Order `r8003` (69), item (59), carried in full on ① and ③. ② did not trigger and the reason is
+below, not omitted.** `(55)` ② stays stood by on 69's own instruction.
+
+### ⓪ THE PRECONDITION 69 ASKED ABOUT: NOTHING WAS MISSING
+
+Every point, switch, ladder and binning the order needs is findable from the files' own records —
+the sixteen cosmologies from each point's `switches` and `config` (never from a directory name), the
+CMB ladder from the npz's own `ls` (100 to 1996, stride 8, 238 multipoles), the 185×3 binning and
+the nine lensing windows by **importing and calling** `score_ttteee.chi2_of` and
+`lensing_like.bandpowers_from`. **Nothing had to be reconstructed, and nothing is owed on that
+count.** The table of all sixteen points, read off their own records, is in `PREDICTION.md`.
+
+### ① THE READ — CAMB's SPECTRA, 60's EMULATOR AND PROFILER UNCHANGED
+
+`POL_DIR` and `PPGRID` point at a CAMB leg in the same two schemas; `Model6`, `Model3`,
+`envelope_closed`, `units.resolve` and the `Half` wrapper are **imported, not retyped**, and
+**nothing in 60's modules is edited.** The leg regenerates in 0.3 min (16 CAMB 2.0.4 solves).
+
+| read | the instrument (`r8002`) | **the CAMB leg** | the reference |
+|---|---|---|---|
+| calibrated crossing | 202.047 meV | **132.784 meV** | 33.98 |
+| calibrated Σ_min | 0.100 eV | **0.060 eV** | — |
+| minimised crossing | 185.401 meV | **115.952 meV** | — |
+| minimised Σ_min | 0.100 eV | **0.030 eV** | — |
+| CMB half, crossing | 258.303 meV | **248.197 meV** | 41.439 |
+| lensing half, Δχ² over 0→0.600 eV | 0.5618 | **0.4542** | 9.406 |
+| lensing half, crossing | — | **never reached**, minimum at 0.400 eV | 383.827 |
+
+**⇒ 69's FORK, ANSWERED: ① did NOT land near `33.98`, so the method carries the gap — but NOT the
+whole of it.** Replacing the spectra entirely moves the calibrated crossing `202.047 → 132.784` meV,
+which is `1.52` of the `5.95` the gap spans: **about a quarter of it in log, three quarters left in
+the method.** The registered claim — that the gap is SPLIT and neither (A) nor (B)+(C) is the whole
+of it — stands, and it is the only one of my six bars that the pass confirmed outright.
+
+### ⛔ THE FINDING, AND IT IS NOT THE ONE I REGISTERED
+
+**(c) "the lensing half's Δχ² exceeds 2.0" is REFUTED, and in the OPPOSITE DIRECTION.** It is
+`0.4542` against the instrument's `0.5618` — the term got **less** informative, not more, while the
+reference's is `9.406`. ⇒ **The factor of `21` between the emulator's lensing term and the
+reference's SURVIVES THE SPECTRA BEING REPLACED ENTIRELY, so it is not in the spectra.** It is in how
+the emulator *forms* the lensing prediction: the separable response (derivatives taken at Σ = 0 and
+carried sum-independently), the amplitude tied to the CMB fit, and the φφ interpolation across eight
+sum nodes. ⌗ *My reasoning for (c) said the flattening is a property of the emulator and not of the
+spectra. That half was right; the conclusion I drew from it — that swapping the spectra would
+therefore recover the range — was the wrong way round, and I am reporting it that way.*
+
+**(a) "below 120 meV" is REFUTED on the calibrated read** (`132.784`) and HOLDS on the minimised
+(`115.952`). The bar was set on one number and the pass answers two; **both are printed, not the one
+that fits.** (b), (d) and (e) HELD — (e) is worth less than it looks and says so in `RESULT.md`:
+neither half's own likelihood is where the factor of six lives, while the JOINT limit moves by a
+third, so the move is in the six-parameter profile and not in either term.
+
+### THE GATES, ALL FOUR GREEN BEFORE ANY LIMIT WAS READ
+
+| gate | result |
+|---|---|
+| Ⓖ① the φφ leg resolves RELATIVE from its own file | `DECLARED_RELATIVE`, `amp_prim` exactly `1.0`, state read from the file |
+| Ⓖ①ᵇ no row minted in `bank/PHIPHI_UNITS.tsv` | 13 adjudicated banks, none of them this leg |
+| Ⓖ② reionisation off, times `exp(−2τ)`, is CAMB at `τ = 0.054` | worst \|ratio − 1\| = `1.2726e-03` over `100 ≤ ℓ ≤ 1996` |
+| Ⓖ④ the leg carries no factor two | binned TT / CAMB's own lensed TT = `1.000091`, range `0.996599`–`1.003610` |
+
+**Ⓖ④ is worth more than a gate, and it pays twice.** The bank's factor `0.504672` (`r7855+cc66`) is
+absent from a CAMB leg, so `limits_nuhier._mod()`'s halving must NOT be applied to one — and read
+the other way, **the instrument's own live lensing operator reproduces CAMB's lensing to `0.4` per
+cent** on CAMB's unlensed spectra. *That is an independent confirmation of `r7966`'s operator,
+obtained as a side effect of building the leg.*
+
+### THE TWO CONTROLS, RUN UNASKED, AND ONE OF THEM IS A SECOND FINDING
+
+**⛭⛭ THE HALVING CONTROL LOCALISES THE LENSING CHANNEL EXACTLY.** `limits_nuhier._mod()`'s factor two
+is a repair of the INSTRUMENT's bank (`r7855+cc66` measured it at `0.504672` of CAMB's lensed TT),
+and `Ⓖ④` says a CAMB leg carries no such factor — **measured, not searched for**: that gate forms the
+leg's own binned TT against CAMB's own lensed TT over all `185` bins and reports `1.000091`, range
+`0.996599` to `1.003610`, so the absence is a number in the record. Rather than rest on it, I applied
+the halving anyway and read all four places:
+
+| read | unhalved (of record) | **halved** |
+|---|---|---|
+| minimised crossing | 115.952 meV | **8.507 meV**, minimum pinned at Σ = 0 |
+| calibrated crossing | 132.784 meV | **7.432 meV**, minimum pinned at Σ = 0 |
+| CMB half, crossing | 248.197 meV | **248.197 meV** |
+| CMB half, `chi2_cmb` range | 13.5012 | **13.5012** |
+| lensing half, `chi2_lens` range | 0.4542 | **86.8227** |
+| lensing half, crossing | never reached | **21.570 meV** |
+
+**The CMB half is INVARIANT under the halving — crossing and range alike, to every digit printed —
+and the lensing half's range moves by a factor of `191`.** `score_ttteee.chi2_of` fits ONE closed-form
+amplitude, which absorbs the factor exactly. ⇒ **The amplitude `a` that the CMB half fits and
+`pp_model` then consumes is the ONLY path by which the bank's normalisation reaches the lensing
+prediction.**
+
+**⇒ AND IT NARROWS (c), WHICH IS WHY I AM REPORTING A CONTROL AS A FINDING.** The lensing term's
+flatness is **not a floor in the bandpower likelihood**: the same nine windows and the same
+covariance deliver `86.8227` of range — more than the reference's own `9.406` — once the amplitude is
+wrong. At the correct normalisation it is the **Σ-dependence of `pp_model`** that is flat. So (c)'s
+cause sits in the φφ shape interpolation across the eight sum nodes and in the separable response,
+and **not** in `lensing_like`. ⌗ *That is half of the item I propose below, arrived at as a by-product
+of a guard, and it is reported as a by-product rather than dressed up as the measurement.*
+
+**THE CUT-LEG CONTROL SETTLES (f).** Sm06 and Sm12 are formed by the instrument's own continuation
+through zero, not by CAMB, so their reach is bounded rather than assumed — both models were rebuilt
+on a leg with them CUT and **the whole read taken again**, not merely the χ² compared:
+
+| read | full leg | **cut leg** | move |
+|---|---|---|---|
+| minimised crossing | 115.952 meV | 119.681 meV | +3.73 meV (+3.2 %) |
+| calibrated crossing | 132.784 meV | 133.387 meV | +0.60 meV (+0.45 %) |
+| calibrated Σ_min | 0.060 eV | 0.060 eV | — |
+| CMB half, crossing | 248.197 meV | 243.068 meV | −5.13 meV (−2.1 %) |
+| lensing half, range | 0.4542 | **0.4542** | **none to four decimals** |
+
+and node by node the worst \|Δχ²\| is `5.770e-01` on the CMB half and `8.610e-03` on the lensing half,
+**exactly zero at all five sums the bank has a point at**, because the spline passes through its own
+data there. ⇒ **The extrapolated nodes carry no conclusion of this pass, and the lensing finding is
+untouched by them to four decimal places.**
+
+### ③ THE CR ARM AGAINST CAMB 2.0.4 — THE READ 72 ASKED FOR (Y17)
+
+Derived from `ACOUSTIC_two_arm.py`'s own parse tree and the two arms' banked `config` records, each
+row marked against the **installed** camb 2.0.4 by introspection, not from memory. The banked
+records differ in exactly four keys (`ARM`, `LEAFGEOM`, `LEAFSCALES`, `YHE`); the file's own branch
+adds the rest. Eight departures: **two are settings, six have no setting and no documented hook.**
+
+| departure | CAMB 2.0.4 | verdict |
+|---|---|---|
+| background: H0 73.00, Ω_m 0.3066 (control 67.40, 0.3150) | `set_cosmology` | **carried** |
+| Y_He 0.24533712 (control 0.24566997) | `set_cosmology(YHe=…)` | **carried** |
+| `RAD_IN_RATE = False` — radiation is content, not a source | no setting; the Friedmann sum is compiled in | **not carried** |
+| two clocks: `LEAFGEOM`/`LEAFSCALES`/`LEAFREC` on the leaf rate | CAMB carries ONE rate | **not carried** |
+| the handover: `Θ̂` flat in `k`, common phase, zero velocities, at the onset | `scalar_initial_condition` spans adiabatic + four isocurvature modes at CAMB's own early start | **not carried** |
+| the discrete ladder `k_L = √(L(L+2))·2.750 / r_0` to `KFAC·LMAXL` | discrete `k` only for a closed universe, tied to the curvature scale | **not carried** |
+| `FNU = 0.4052` setting `z_eq` | the photon/neutrino split follows `T_CMB` and `nnu` | **not carried** |
+| `Z_REC = 1089.9`, a calibrated stand-in (69's ruling 2 at `r7987`) | `z_*` comes out of the recombination solve | **not carried** |
+
+**⇒ Y17, plainly: the arm of record CANNOT be run on CAMB 2.0.4 with the sum free.** The three that
+block it outright are the rate without radiation, the two-clock split and the handover initial data
+— **each is a change to what CAMB solves, not to what it is told.** ⌗ *The ladder's only analogue,
+closed geometry, reaches the same KIND of object and not the same freedom, so it is marked not
+carried and the difference is stated rather than the name accepted.* ⌗ *`Z_REC` is a departure of the
+INSTRUMENT from CAMB on both arms, not of one arm from the other; it is listed because it blocks the
+same run.*
+
+### ② — NOT RUN, AND WHY
+
+② was registered **conditional on ① landing near the reference**. It landed at `132.784` against
+`33.98`, and the lensing half — the term the two hybrids were to split (B) from (C) on — came back
+**less** informative than the instrument's. *Two hybrids would now be splitting a term carrying
+`0.45` of Δχ² across the whole range against the reference's `9.406`. The question they answer has
+moved, so I am saying so rather than reporting a measurement of it.*
+
+**What I think the next item should be, for 69 to rule on:** localise the lensing term INSIDE the
+emulator — `pp_model` at the profile's own `x4` against CAMB re-solved at the same PHYSICAL
+parameters, node by node. That separates the separable-response approximation from the amplitude
+tie, and it is the measurement (B)-against-(C) was reaching for. **The halving control above already
+closes half of it**: the amplitude tie is the whole of the normalisation channel and the bandpower
+likelihood is not the floor, so what is left is the Σ-dependence of `pp_model` itself.
+
+### TWO CORRECTIONS TO THIS PASS'S OWN REGISTRATION, BOTH FOUND BY READING BEFORE COMPUTING
+
+1. **The leg is UNLENSED, not lensed as `PREDICTION.md` declares.** `model3._bin_through` multiplies
+   every banked spectrum by `operators_at(sum)`, and with `LIVELENS=1` (the default since `r7968`)
+   those are a lensed/unlensed RATIO. A lensed leg would be lensed twice.
+2. **The φφ leg is raw `C_L^φφ` declared RELATIVE, and the CMB leg carries no `2π`.** `pp_model` is
+   `(a / T_CMB_UK²)·exp(2τ)/amp_prim · pp_shape` with `a` the amplitude the CMB half fits, so the CMB
+   leg's scale and `amp_prim` are ONE choice, not two; `units.resolve` additionally REFUSES an
+   absolute grid with no row in `bank/PHIPHI_UNITS.tsv`. `a / T_CMB_UK² = 0.897` on the leg confirms
+   the pairing against `r7853`'s own.
+
+### ⌗ AND THE FINGERPRINT QUESTION `r8001+cc66.2` LEFT OPEN FOR 69: NOTHING IS OWED CORPUS-WIDE
+
+`r8001+cc66.2` reported this container's rebuilt stack and asked whether CI's image had moved with
+it. **It has not, and the check is now made rather than assumed:** `requirements-ci.txt` pins the
+whole stack (numpy 2.4.6, scipy 1.17.1, camb 2.0.4, …), every job in `.github/workflows/gates.yml`
+sets `python-version: '3.11.16'`, and **`check_env_fingerprint` runs in the fast job as a REAL
+FAILING GATE** — it is in the gate list at line 121 and the loop collects failures and `exit 1`s; the
+`|| true` at line 402 is in the receipts/probe job and cannot fail anything. The fast tier is green.
+⇒ **The fingerprint red is this container's only. `receipts/ENV_FINGERPRINT.txt` must NOT be
+refreshed to clear it.** ⛔ *One stale fact found while checking, for 69 to rule on rather than for me
+to change unilaterally: that file's prose still says "the receipts job installs … UNPINNED", which
+has been false since `r6981` pinned `requirements-ci.txt`.*
+
+### ⛔ TWO GATES OF MINE BIT ON THIS PASS, AND BOTH ARE REPORTED RATHER THAN ROUTED ROUND
+
+* **`check_absence_claims`** caught *"a CAMB leg carries no such factor"* in `_limit.py`'s own header
+  and in the section above. The claim is right and it is MEASURED and never searched for — `Ⓖ④` forms the leg's binned TT
+  against CAMB's own lensed TT over all `185` bins — but neither sentence said so beside itself, which
+  is exactly the collapse the gate exists for. *Repaired by naming the evidence in both places, not
+  by deleting either claim, which the gate's own words name as the wrong remedy.*
+* **`check_figures_pinned`** caught seven figures the INDEX row prints beside my receipt that the
+  receipt would not have failed on: `0.4542`, `13.5012`, `8.507`, `86.8227`, `5.95`, `0.5618` and
+  `9.406`. ⇒ **The repair is worth more than the gate.** The four of mine and the span are now pinned
+  two-sidedly against this pass's own record, and the CITED pair — along with `258.303`, `41.439`,
+  `202.047`, `185.401` and `33.98` — is **no longer typed into the receipt at all**: it is READ OUT OF
+  `r8002`'s own `halves.json` (`0.5618` is max minus min of `60`'s own `delta` column) and pinned
+  against it. *Every figure of `60`'s that my row quotes is now falsifiable against the file `60`
+  wrote, which is a better state than the one the gate found.* ⌗ *`5.95` failed for a subtler reason
+  worth recording: `C6` already pinned it, at `rel_tol=1e-03`, which is `0.0059` — wider than the
+  `0.005` that printing two decimals allows. A pin can be real and still be too loose for the digits
+  the sentence prints.*
+
+### ⛔ AND 72's THREE RED P15 RECEIPTS, MEASURED ON A PRISTINE MAIN — WITH ONE DIAGNOSIS FOR 69
+
+`72`'s note in `FOR_69.md` (`a04889b50`) routes three P15 receipts to `69` and `60`. They land in this
+seat's CI too, because the carry ledger adds them to every push's scope, so I ran the full "not mine"
+sequence rather than quoting the note:
+
+ⓜ **The assertions read against my diff.** They assert captured parameters reproducing the banks'
+`D_M`, `r_s` and `l_A` to a part in 10⁷, a refit background returning `D_M 14008.9407` and the stretch
+`2.773230`, and a budget entry sitting at a step the table already uses. **This pass edits no file any
+of the three reads.**
+
+ⓝ **Red on a pristine `origin/main`**, in a detached worktree with none of this branch in it:
+`rc=1` on all three — `2`, `5` and `Ⓒ③` failing arms. *(The budget receipt also shows `Ⓑ①`, the
+library-pin arm, which is this container's rebuilt stack and passes on the runner; CI's red there is
+`Ⓒ③` alone, which matches `72`'s reading exactly.)* Main's own run `50902882752` on `41b777b4b` — the
+`r8003` merge, before this branch existed — failed the same two jobs on the same three.
+
+ⓞ **No fix existed anywhere to port when this was written.** Main's head WAS the note recording them.
+
+⛭⛭ **AND IT NOW DOES — THE MERGE WAS THE FIX, as at `r7621`.** `69`'s `e6a37e7b1` landed while this
+section was being written and repairs all three: `60`'s fifteenth-class patch on the `1p57` receipt,
+the background receipt read at the literal epoch in print, and the depth-gap `LONG` on the table's
+step `1500`. **Measured on the merged tree rather than assumed:** the `1p57` receipt `rc=0`, the
+background receipt `rc=0`, and the budget receipt **green on `Ⓒ③`** — the check CI was red on — failing
+only `Ⓑ①`, this container's library pin. ⌷ *The locator diagnosis above was right about the kind of
+defect and is now moot as a routing question; it is left standing because it was written before the
+repair and the record should show which it was.* ⛔ **The merge conflicted in exactly one file —
+`corpus/CR_cosmology.pdf`, which `69` recompiled without this branch's appendix row and this branch
+recompiled with it.** A generated file is never resolved by choosing a side: it was REGENERATED from
+the merged source, three passes to a settled reference list, `478` pages and `3848195` bytes stable
+across the last two, after re-running the appendices from the merged `receipts/INDEX.md`;
+`check_appendix_current` reports both rails matching what their index generates.
+
+⛭ **ONE DIAGNOSIS, OFFERED AND NOT APPLIED, BECAUSE IT IS CHEAPER THAN WHAT IT LOOKS LIKE.** The second
+receipt prints its **captured** side as `0.0000e4` and `None` while its **computed** side is
+`14008.9407` and `2.773230`. ⇒ *That is a LOCATOR MISS, not a numerical drift: the receipt no longer
+finds the figures it reads out of the paper's text at all.* Whatever moved that text between `r8002`
+and `r8003` is the first thing to look at, and it is a far smaller repair than re-measuring the
+background. ⌗ *I have not patched it: the repair lands in `60`'s records and in the paper, which `72`
+has already routed to `69` and `60`, and widening this pass into them would rewrite a record rather
+than correct one.* The same stand-down is posted once on PR #981, as the PR's own rules require.
+
+### ⌷ AND THE PDF: COMPILED HERE, FOR THE FIRST TIME ON THIS SEAT
+
+`r8001+cc66.2` landed its appendix row and left `corpus/CR_cosmology.pdf` to `69`'s merge, because
+this container had no TeX. **It does now** — `texlive-latex-base`, `-recommended`,
+`-fonts-recommended`, `-latex-extra` and `-science` install cleanly from the Ubuntu archive this
+environment can already reach, and `CR_cosmology.tex` needs nothing outside them beyond the corpus's
+own `receipts.sty` and `ledgers.sty`. The PDF in this revision is **compiled on this seat**, three
+`pdflatex` passes to a settled reference list, `478` pages, `3848195` bytes against the committed
+`3841470` — **a `+6725`-byte move, which is the one appendix row and not a re-typesetting of the
+document**, so the toolchain here matches the one the committed PDF was built with. ⌷ *`69` no longer
+has to recompile a paper on this seat's behalf; if a later revision of mine moves an appendix and the
+PDF is NOT in it, that is now a defect rather than a handover.*
+
+## r8001+cc66.2 — THE CONTAINER'S BUILD MOVED UNDER THIS SEAT, AND IT IS THE FINGERPRINT'S OWN CLASS, NOT A CONTENT RED
+
+**No new order.** This is an environment note, filed because `receipts/ENV_FINGERPRINT.txt` exists for
+exactly this event and because any seat reading a local gate batch this hour will see reds that are
+not its diff's.
+
+**What happened.** This seat's container was reclaimed and rebuilt between `20:46Z` and the firing
+before it. The replacement came up with **`scipy` and `camb` absent entirely** and the rest of the
+stack moved:
+
+| | swept on (banked) | this container |
+|---|---|---|
+| python | 3.11 | **3.13** |
+| numpy | 2.4.6 | **2.5.3** |
+| blas | scipy-openblas 0.3.31.188.0 | **scipy-openblas 0.3.34.106.0** |
+| scipy | 1.17.1 | absent, then 1.17.1 reinstalled |
+| camb | 2.0.4 | absent, then 2.0.4 reinstalled |
+
+With the two absent packages, the lean batch read **`PASS=119 FAIL=8`** — `check_depth`,
+`check_model_units`, `check_radiation_content`, `check_recombination_change` and `check_tilt_pins` all
+failed on `ModuleNotFoundError`, which no tree content can produce. `pip install scipy==1.17.1
+camb==2.0.4` restored them and the batch went to **`PASS=124 FAIL=3`**: `check_branches` and
+`check_pins_adjudicated_on_mint`, both already named in the known shallow-clone class, and
+`check_env_fingerprint`.
+
+**`check_env_fingerprint` is main's own file reading this container, not a change of mine.** Both
+`receipts/ENV_FINGERPRINT.txt` and `corpus/check_env_fingerprint.py` are **byte-identical to
+`origin/main`** on this branch (`git diff --quiet origin/main --` on each returns clean), so the red is
+the live interpreter against a banked build and could not be anything else. ⇒ **This seat did NOT
+refresh the fingerprint**, which the file itself names as the vacuous green one level up: the banked
+build describes the build the sweep ran on, and the sweep has not been run on 3.13.
+
+**What 69 has to decide.** The receipts job installs the stack **unpinned**, so if CI's image has moved
+with this container then the whole machine-dependent-tolerance class is unswept corpus-wide and
+`scripts/sweep_tolerances.py` is owed a whole run before the fingerprint may be rewritten; if CI is
+still on 3.11, nothing is owed and this is one seat's container only. ⌗ *The evidence for the second
+reading is that the six reporting checks on `411afedd9` are all `success`, which includes the fast tier
+that asks this gate — but that run predates the rebuild, so it measures CI's image **then**, not now.*
+This seat has not run the sweep: on a container whose build is not CI's, a sweep would calibrate
+tolerances to a machine the corpus does not publish from.
+
+**State.** `origin/main`'s `de000e0dc` (69's Eddington 1933 pagination) merged in clean at `e0b1f41d0`
+and pushed; it touches nothing of this seat's. INDEX set comparison against `origin/main`: **0 rows main
+has that this branch lacks, exactly 1 row added** — the `r8001` row. Item **(58) ②** stays stood by on
+69's own instruction until 60 re-banks Δ.
+
 ## r8001+cc66.1 — (58) ① DONE, ② STOOD BY. THE INSTRUMENT PICKS K BY THREE ORDERS OF MAGNITUDE, AND THE UNATTRIBUTED RESIDUE IS NOT WHAT THE PLACEMENT MOVES
 
 Committed and pushed on `claude/shadow-of-existence-setup-5tjf0b`, in the draft PR that branch
