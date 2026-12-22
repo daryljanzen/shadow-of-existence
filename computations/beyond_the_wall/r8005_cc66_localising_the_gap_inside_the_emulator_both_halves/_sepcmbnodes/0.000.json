@@ -1,0 +1,26 @@
+{
+ "at": "x4 = 0, the arm centre, where the response factor is exactly 1",
+ "emulated_chi2_cmb": 552.224399715309,
+ "masks": {
+  "full": {
+   "amp": 0.9993626350628412,
+   "bins": 613,
+   "chi2": 588.5366235696624
+  },
+  "ladder": {
+   "amp": 0.9993201231018488,
+   "bins": 555,
+   "chi2": 546.2587043728442
+  }
+ },
+ "phys": {
+  "H0": 67.4,
+  "MNU": 0.0,
+  "NS": 0.965,
+  "OM": 0.315,
+  "WB": 0.0224
+ },
+ "shortfall_ladder": -5.965695342464755,
+ "sum": 0.0,
+ "tau": 0.054
+}
