@@ -137,12 +137,6 @@
   }
  },
  "claude/shadow-of-existence-setup-6awafl": {
-  "reads": {
-   "receipts/P15_CR_cosmology/P15_the_optical_depths_clock_is_held_because_the_order_reverses_a_derivation_the_gate_landed_and_the_switch_is_inert_anyway.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50981857708",
-    "since": "8b49949ab52d6ef06b15d5bd521bab2c0e5d7883"
-   }
-  },
   "suite": {
    "receipts/L147_two_arm/B8_the_zero_velocity_band_is_a_third_of_the_gap.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/50981857708",
