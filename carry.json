@@ -2415,6 +2415,11 @@
    }
   },
   "tolerance": {
+   "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51141748675",
+    "since": "36f8ffe6297a12c5617b263a3b22f59559ca4d70",
+    "unmeasured": true
+   },
    "receipts/L_probability/S10_the_sweep_for_exact_counts_could_not_contain_its_own_gate_and_the_class_doubled_in_the_receipts_written_after_its_pin.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51118728692",
     "since": "8f5e027bf62bb9743e1f8c18fa76b2cbb7642f58",
