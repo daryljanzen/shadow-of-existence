@@ -13,10 +13,10 @@ what the naturalness argument offered for it actually describes.
    parameter" and there is no onset to fit; the identity then says the amplitude at ANY placed start
    is that start restated, and "with the handover at the branch point there is no such start".)
 
-** (2) AND THE NATURALNESS ARGUMENT DESCRIBES AN EPOCH NINE ORDERS AWAY FROM THE HANDOVER. **
-   $\rho_r=\rho_m$ occurs at $T\simeq0.8\,$eV.  The handover sits four orders ABOVE the deuterium
-   bottleneck ($0.07\,$MeV), which is what the nucleosynthesis computed on it requires -- so the
-   ratio there is $\sim9\times10^{8}$, and "a handover carrying radiation of order the matter
+** (2) AND THE NATURALNESS ARGUMENT DESCRIBES AN EPOCH AT LEAST FIVE ORDERS AWAY FROM THE HANDOVER. **
+   $\rho_r=\rho_m$ occurs at $T\simeq0.8\,$eV.  The handover lies far ABOVE the deuterium
+   bottleneck ($0.07\,$MeV), which the plasma passes on the way in -- so the ratio is already
+   $\sim9\times10^{4}$ at the bottleneck and grows with T above it, and "a handover carrying radiation of order the matter
    density" would be a handover with $\eta\simeq0.5$: no light elements, no acoustic peaks.
    ** The naturalness question therefore runs the other way -- what must be explained is a BILLION
    photons per baryon, which is the baryogenesis-analogue question already named as open. **
@@ -144,7 +144,7 @@ print(f"  {'epoch':>40} {'T':>16} {'rho_r/rho_m':>14}")
 for name, T in [("rho_r = rho_m (equality)", T_eq),
                 ("the corpus's onset", T_ONSET),
                 ("the deuterium bottleneck", T_BOTTLENECK),
-                ("** P7's own handover: 4 orders above **", 1e4*T_BOTTLENECK),
+                ("four orders above the bottleneck", 1e4*T_BOTTLENECK),
                 ("the rest mass per nucleon", M_N)]:
     tt = f"{T:.3f} eV" if T < 1e3 else f"{T/1e6:.3g} MeV"
     print(f"  {name:>40} {tt:>16} {ratio(T):>14.4g}")
@@ -177,7 +177,7 @@ print()
 print(f"  {'if the handover sits at':>34} {'then O(1) there would mean eta =':>34}")
 for name, T in [("the onset, 1.6 eV", T_ONSET),
                 ("the deuterium bottleneck", T_BOTTLENECK),
-                ("** P7's own handover (4 orders up) **", 1e4*T_BOTTLENECK),
+                ("four orders above the bottleneck", 1e4*T_BOTTLENECK),
                 ("the rest mass per nucleon", M_N)]:
     eta_needed = G_R*RHO_PER_N*T/(F*M_N)
     print(f"  {name:>34} {eta_needed:>34.3g}")
@@ -228,8 +228,8 @@ _p15n = ' '.join(p15.split())
 CHECKS = [
     ("P15 says the naturalness argument fails, by name",
      'One naturalness argument about the handover fails, because it compares a quantity with '
-     'itself at two epochs nine orders apart', _p15n),
-    ("P15 states the handover ratio at ~9e8", r'{\sim}9\times10^{8}', p15),
+     'itself at two epochs at least five orders of magnitude apart in temperature', _p15n),
+    ("P15 states the ratio at the bottleneck at ~9e4", r'{\sim}9\times10^{4}', p15),
     ("P15 states the eta ~ 0.5 consequence", r'\eta\simeq0.5', p15),
     ("P15 states the ratio at a placed start is that start restated, and there is none",
      'is that start read in units of a density rather than an inheritance; with the plasma handed '

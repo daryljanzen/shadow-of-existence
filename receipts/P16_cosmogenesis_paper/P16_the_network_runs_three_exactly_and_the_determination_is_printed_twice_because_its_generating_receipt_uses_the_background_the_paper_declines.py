@@ -214,10 +214,10 @@ D_PAPER, SIG_D_PAPER = float(_dh.group(1)) * 1e-5, float(_dh.group(2)) * 1e-5
 _cA = (float(re.search(r'\\simeq([0-9.]+)\\,k_B\n?\s*per baryon', P16.replace('\n', ' ')).group(1))
        if False else None)
 CL_A = [float(x) for x in (
-    re.search(r'adds \$\\tfrac43 E/T\\simeq([0-9.]+)\\,k_B\$', P16).group(1),
+    re.search(r'per baryon, under \$([0-9.]+)\\,k_B\$', P16).group(1),
     re.search(r'\$([0-9.]+)\\,k_B\$ at four', P16).group(1),
     re.search(r's/n_b\\simeq([0-9.]+)\\times10\^\{10\}', P16).group(1),
-    re.search(r'perturbing \$\\eta\$ by \$([0-9.]+)\\times10\^\{-10\}', P16).group(1))]
+    re.search(r'perturbing \$\\eta\$ by at most \$([0-9.]+)\\times10\^\{-10\}', P16).group(1))]
 # physical constants
 G, C, MPC = 6.674e-11, 2.99792458e8, 3.0857e22
 M_N_MEV, T_PK_MEV = 938.91898, 174.0               # PDG nucleon mass; P16_peak_temperature's T_pk

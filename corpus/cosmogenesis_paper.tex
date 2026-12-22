@@ -155,9 +155,10 @@ universe's collapse.
 
 The result is that the observed pattern is \emph{produced}, not fitted. The infalling
 matter compresses adiabatically---the plasma is optically thick, so the photon bath
-compresses with it---and its peak temperature is bounded below by the infall energy at the
-horizon, of order the rest mass per nucleon, independently of the progenitor's mass: far
-above the deuterium bottleneck ($\TD\simeq0.07$~MeV) for every progenitor---though `every progenitor' carries a condition worth making explicit, since a ball that does not recollapse never reaches the peak at all\rcpt{P16_recollapse_is_the_nariai_threshold}. \emph{For a closed interior with dust and $\Lambda$ a turnaround exists exactly when $A\le2\alpha/3\sqrt3$, which is identically the Nariai mass parameter}---a threshold this paper elsewhere obtains from the horizon cubic's double root, recovered here from whether the ball turns around, with no step in common. \emph{So a progenitor capable of seeding a universe is necessarily sub-Nariai, which is precisely the regime the slicing construction already requires}, and a super-Nariai ball never turns around and never reaches a branch point. The bound holds for every
+compresses with it---so with its entropy per baryon fixed its temperature is a function of its density alone, the
+hot big bang's thermal history run backward and the same for every progenitor, and the compression runs on past
+horizon crossing to a density of $\rho_{\rm Planck}/6\pi$, passing the deuterium bottleneck
+($\TD\simeq0.07$~MeV) and every binding threshold above it on the way in---though `every progenitor' carries a condition worth making explicit, since a ball that does not recollapse never reaches the peak at all\rcpt{P16_recollapse_is_the_nariai_threshold}. \emph{For a closed interior with dust and $\Lambda$ a turnaround exists exactly when $A\le2\alpha/3\sqrt3$, which is identically the Nariai mass parameter}---a threshold this paper elsewhere obtains from the horizon cubic's double root, recovered here from whether the ball turns around, with no step in common. \emph{So a progenitor capable of seeding a universe is necessarily sub-Nariai, which is precisely the regime the slicing construction already requires}, and a super-Nariai ball never turns around and never reaches a branch point. The bound holds for every
 progenitor that does, the end-of-time, cluster-scale final holes the corpus's own forward reading supplies
 included. Past the branch point it becomes the expanding universe and cools back through the
 bottleneck; the effective rate through the nuclear window is exactly the standard Friedmann rate, so the expanding leg \emph{is} a standard big-bang nucleosynthesis run from a dissociated hot start. These are distinct rate-objects---the window rate the
@@ -177,18 +178,17 @@ posited initial hot phase.
 We mark maturity throughout. \emph{Established}: the synthesis spine; the finite-curvature
 seam and the $\kappa=0$ reassignment; the standard effective rate; the time-reversal
 character of freeze-out; the adiabatic heating above the bottleneck; \emph{that a freeze-out
-exists for every progenitor}---forced by a mass-independent floor on the peak temperature three and a half
-orders above the deuterium bottleneck (Sec~\ref{sec:peak}), so the composition is
+exists for every progenitor}---forced because the compression runs the hot big bang's thermal history backward,
+past every binding threshold, to a peak density free of the progenitor's mass (Sec~\ref{sec:peak}), so the composition is
 \emph{synthesized, not inherited}, and the lithium verdict and the in-situ character follow; \emph{The progenitor interior's own structure is developed in the body} (Sec~\ref{sec:interior}): its exact closed solution and the parity split by species, the two monodromies, the interior-to-observed mode map, the determination of the progenitor composition, and the bounds under which the leading-order interior is adequate; and the standard-BBN character of the cooling leg with He-4 and D at observed; and the full
 multi-abundance network itself, integrated explicitly on that cooling leg and returning deuterium,
 helium-4 and helium-3 at their observed values with lithium-7 at the shared over-prediction,
 \emph{jointly} from the single $\eta$, and reproducing standard nucleosynthesis to
 sub-percent on evaluated light-nuclide rates (stable across two independent rate libraries);
 confronted with data at the Planck $\eta$, deuterium and helium-4 fall within $1\sigma$ of the
-measured primordial values (Sec~\ref{sec:network},~\ref{sec:verdict}). \emph{Argued}
-(a physical bound, not a full computation): the thermalization of the infall energy that sets
-that floor---grounded in the metric coincidence of the converging worldlines and robust to the
-four-order margin, but not computed exactly. \emph{Computed}: the regulated peak,
+measured primordial values (Sec~\ref{sec:network},~\ref{sec:verdict}). \emph{Argued}: that the converging worldlines thermalize their bulk infall energy at all, grounded in their
+metric coincidence; the measured $\eta$ places any such thermalization far above horizon crossing
+(Sec~\ref{sec:peak}). \emph{Computed}: the regulated peak,
 a density of $\rho_{\rm Planck}/6\pi$ one Planck time before the branch point and free of the
 progenitor's mass, with no temperature claimed (Sec~\ref{sec:peak}); and, on the interior's own exact
 solution, the crossing itself, carried through the branch point as a dynamical problem---an involution for dust and,
@@ -549,24 +549,32 @@ the most massive it falls below the present cosmic density itself---a peak pinne
 $\rho_{\rm hor}$ would place the hot dense era in our future, which is the reductio of
 reading the horizon-crossing average as the peak.
 
-The physical peak is set instead by an $M$-independent scale: the infall energy. At the
-horizon $GM/R_{s}c^{2}=\tfrac12$ identically, so the kinetic energy the convergence
-delivers is of order the rest mass per nucleon---a few hundred MeV---and its
-thermalization is not a further assumption but what the convergence \emph{is}: worldlines
-arriving metrically coincident (P1) cannot remain cold coherent dust. The peak temperature
-is therefore bounded below by a scale some three and a half orders of magnitude above the
-deuterium bottleneck---the infall energy $\sim\tfrac12 m_N c^{2}$ per nucleon, itself $3.8$ orders
-above it, thermalizing to $\Tpk\simeq174$~MeV, which is the QCD--hadronization scale to within the
-estimate's own accuracy ~\cite{Borsanyi2016} (receipt: \texttt{peak\_temperature.py}\rcpt{P16_peak_temperature})---
+The temperature on the way to the peak needs no estimate, and no mass enters it. The compression is
+adiabatic and the progenitor's entropy per baryon is the ambient universe's (Sec~\ref{sec:interior}),
+$s/n_b\simeq1.15\times10^{10}$, so the infalling plasma's temperature is a function of its baryon density
+alone---the same function the expanding universe follows, read in reverse. \emph{The collapsing leg runs the
+hot big bang's thermal history backward}: it reaches the deuterium bottleneck at the density our own universe had
+there, some ninety-two orders of magnitude below the regulated peak found below, helium-4's binding scale
+eighty-one orders below it, and the QCD and electroweak crossovers~\cite{Borsanyi2016,DOnofrio2014} seventy-eight
+and sixty-five orders below it\rcpt{P16_the_collapsing_leg_runs_the_hot_big_bangs_thermal_history_backward_so_every_binding_threshold_is_passed_on_the_way_in}---
 \begin{equation}
-\Tpk \;\gtrsim\; \mathcal{O}(10^{2})~\text{MeV} \;\gg\; \TD\simeq0.07~\text{MeV},
+T\big|_{s/n_b}\;=\;\TD\simeq0.07~\text{MeV}\quad\text{at}\quad\rho\simeq6\times10^{3}~\mathrm{kg\,m^{-3}},
 \qquad\text{independently of }M,
 \end{equation}
 so the matter peaks fully dissociated and, past the branch point, cools back through the window: a
 freeze-out \emph{exists}, for every progenitor.
 
-That mass-blindness is not isolated, and the company it keeps is worth recording, because it bears on how
-much of the bound is an artefact of the estimate. The corpus establishes a second mass-independence on the
+\emph{The infall energy is where an estimate would mislead.} At the horizon $GM/R_{s}c^{2}=\tfrac12$
+identically, so the bulk kinetic energy of the infall is $\tfrac12m_Nc^{2}=469$~MeV per nucleon whatever the
+mass, and worldlines arriving metrically coincident (P1) cannot remain cold coherent dust. Shared over one
+particle per baryon that energy would read as $174$~MeV, but the bath holds some $10^{9}$ photons per baryon, and
+at that temperature the infall energy is three parts in $10^{10}$ of the bath's energy per baryon: \emph{it does
+not set the temperature; the compression does.} What it can do is add entropy, $\tfrac43E/T$ per baryon wherever
+it thermalizes---at most $3.60\,k_B$ above $174$~MeV, but some ninety times today's $s/n_b$ at the
+horizon-crossing temperature of this paper's worked progenitor, $7$~K. \emph{So the measured $\eta$ says where the convergence can
+thermalize it}: above about $10^{5}$~K, well inside the horizon on the compression\rcpt{P16_the_collapsing_leg_runs_the_hot_big_bangs_thermal_history_backward_so_every_binding_threshold_is_passed_on_the_way_in}.
+
+The horizon identity's mass-blindness is not isolated, and the company it keeps is worth recording. The corpus establishes a second mass-independence on the
 same collapse, by an unrelated route: the perspectival Kretschmann scalar $48M^{2}/r^{6}$, read at a fixed
 \emph{proper interval} from the origin along the bead's outward law, is $64/27\tilde\tau^{4}$---free of the
 progenitor mass, the amplitude's $r\propto M^{1/3}$ cancelling the $M^{2}$ through $6\times\tfrac13=2$
@@ -578,10 +586,10 @@ and the specific infall energy carries $M$.\rcpt{P16_two_mass_blindnesses}
 
 The mass sets a scale and the marker carries it. A third instance sharpens the grouping rather than merely lengthening the list: the lap's own turnaround offset, $\tilde\tau=-i\pi\alpha/3$---where $\sinh^{2}=-1$ and $r^{3}=-2M\alpha^{2}$, the collapse branch's extremum, the imaginary period itself being twice it at $2\pi i\alpha/3$~\cite{JanzenSlicing}---is fixed by the exponent and free of $M$~\cite{JanzenCRframework}, and that shares its \emph{mechanism} with the curvature case---$M$ enters $r^{3}=2M\alpha^{2}\sinh^{2}(3\tilde\tau/2\alpha)$ as a pure amplitude factor and never in the argument, so anything read in the phase is mass-blind while the radius at which it is read carries $M^{1/3}$. 
 
-The horizon identity above is independent of both. So these three are two of one kind and one of another, and the floor here rests on the kind that does not depend on the amplitude at all. \emph{What this does not show, and is asserted nowhere: that any of these results implies
-another, or that the pattern extends to a quantity on which it has not been computed.} Its weight here is narrow and real---the floor
-above is \emph{argued} rather than computed, and a second, independently derived mass-blindness on the same
-collapse is evidence that the blindness belongs to the geometry rather than to the estimate.
+The horizon identity above is independent of both. So these three are two of one kind and one of another, and the horizon identity is of the kind that does not depend on the amplitude at all. \emph{What this does not show, and is asserted nowhere: that any of these results implies
+another, or that the pattern extends to a quantity on which it has not been computed.} Its weight here is narrow---the
+dissociation rests on the thermodynamics above and needs none of them, and an independently derived second
+mass-blindness on the same collapse says that the blindness belongs to the geometry rather than to any one reading of it.
 
 \emph{A fourth instance is computed, by a fourth mechanism, and it is asserted as an instance and not
 as a pattern}: the exact regulated peak---how deep the compression runs on the smooth substrate
@@ -595,8 +603,8 @@ Equating the time remaining with a response time $t$ gives $\rho=1/6\pi Gt^{2}$,
 progenitor mass cancels identically, and at one Planck time of remaining proper time---the last epoch
 the classical description is entitled to---that is exactly
 $\rho_{\rm Planck}/6\pi$\rcpt{P16_the_regulated_peak_is_the_planck_density_over_six_pi}, of the order of the limiting density Markov proposed as a law of nature and Frolov, Markov and Mukhanov used to halt the collapse~\cite{Markov1982,FrolovMarkovMukhanov1989}; here nothing halts it, and the figure is the last density the classical description reaches. \emph{It is a
-density and not a temperature}: the infall-energy expression the floor above rests on leaves its regime
-inside the horizon, so the infall-scale temperature above is neither confirmed nor contradicted by it. And it is
+density and not a temperature}: no temperature is claimed for the peak itself, which lies where the classical
+description ends, and every threshold that matters is passed sixty-five or more orders of magnitude below it. And it is
 downstream-irrelevant here: once dissociation is total, the memory of the peak is erased,
 and the abundances are fixed by the conditions in the window on the cooling leg
 (Secs~\ref{sec:rate}, \ref{sec:network}), not by the peak's value. \emph{The same erasure raises a question this paper answers in effect but does not state: why $\eta$
@@ -617,13 +625,26 @@ What protects the \emph{ratio} is the adiabatic invariance of the specific entro
 the compression above --- optically thick, $T\propto\rho^{1/3}$, nineteen orders between the diffusion and
 free-fall times. \emph{An adiabatic invariant, not a conservation law.}
 
-\emph{And the invariance is quantitative.} Thermalising the infall energy adds $\tfrac43 E/T\simeq3.60\,k_B$
-per baryon at the peak temperature, and erasing the composition adds a few bits --- $2.77\,k_B$ at four ---
+\emph{And the invariance is quantitative.} Thermalising the infall energy adds $\tfrac43 E/T$ per baryon, under $3.60\,k_B$
+wherever it happens above $174$~MeV, and erasing the composition adds a few bits --- $2.77\,k_B$ at four ---
 against a standing $s/n_b\simeq1.15\times10^{10}\,k_B$ per baryon. \emph{So the peak destroys every bit of
-the composition information while perturbing $\eta$ by $5.5\times10^{-10}$\rcpt{P16_the_network_runs_three_exactly_and_the_determination_is_printed_twice_because_its_generating_receipt_uses_the_background_the_paper_declines}.} \emph{$\eta$ survives the
+the composition information while perturbing $\eta$ by at most $5.5\times10^{-10}$\rcpt{P16_the_network_runs_three_exactly_and_the_determination_is_printed_twice_because_its_generating_receipt_uses_the_background_the_paper_declines}.} \emph{$\eta$ survives the
 erasure because $\eta$ is small}, which is the licence the argument needs and is stated here rather than
 assumed. \emph{So $\eta$ crosses the peak because it is protected, and the abundances do not because they are
 not.}
+
+\emph{The same arithmetic meets the standing objection to any universe made from a previous collapse}, which
+concerns entropy rather than composition. Since Tolman, cycles have been charged with accumulating entropy~\cite{Tolman1934}, and
+Penrose's argument places a crunch's entropy near the black-hole value~\cite{Penrose1979}: turned into radiation at
+the passage, that would give a new universe some $10^{44}$ units of entropy per baryon, which is why an oscillating
+universe has been held to need a mechanism that removes it~\cite{DurrerLaukenmann1996}. This progenitor's own horizon
+entropy is $4\pi GM^{2}/\hbar c=4.6\times10^{121}\,k_B$, about $10^{43}$ per baryon, against the $1.15\times10^{10}$
+the light elements read. \emph{Nothing in the continuation converts it}: what crosses is the plasma's own
+state, compressed adiabatically, and the passage adds at most the $6.4\,k_B$ per baryon just computed. \emph{And the measured
+$\eta$ bounds the conversion rather than leaving it to the construction}: any entropy turned into heat is part of
+today's $s/n_b$, so at most one part in $10^{33}$ of the horizon entropy can have become heat, and one part in
+$10^{35}$ if the progenitor shares an $\eta$ like ours. Doubling $s/n_b$ would triple the deuterium
+abundance\rcpt{P16_the_measured_eta_bounds_what_of_the_progenitors_horizon_entropy_can_have_become_heat}.
 
 \emph{Stated once in the language that makes it general}: the peak is an \emph{erasure}, and what an erasure returns is exactly what a conservation law protects. Pushing several very different initial compositions through one thermal lap returns a single final ratio---zero bits of the available information about the input---while the baryon number, carried as a state variable rather than asserted conserved, exits unchanged; and the same machinery run with a \emph{sub-binding} peak transmits the composition instead, so the erasure belongs to the totality of the dissociation and not to the model\rcpt{N7_the_peak_is_an_erasure_channel_and_its_output_is_the_conserved_charge}\ldg{information_theory}. \emph{This is a reading of the paragraph above and adds nothing to its physics}: the conservation law is the argument, and naming it a channel only says why the two fates are the only two available.
 
@@ -993,6 +1014,9 @@ same one the reckoning above turns on~\cite{JanzenShadowExistence}.
 \bibitem{PDG2022} R.~L.~Workman et al.\ (Particle Data Group), \emph{Review of Particle Physics}, Prog.\ Theor.\ Exp.\ Phys.\ \textbf{2022} (2022) 083C01.
 \bibitem{AME2020} M.~Wang, W.~J.~Huang, F.~G.~Kondev, G.~Audi, and S.~Naimi, \emph{The AME 2020 atomic mass evaluation (II). Tables, graphs and references}, Chin.\ Phys.\ C \textbf{45} (2021) 030003.
 \bibitem{Pathria1972} R.~K.~Pathria, \emph{The universe as a black hole}, Nature \textbf{240} (1972) 298.
+\bibitem{Tolman1934} R.~C.~Tolman, \emph{Relativity, Thermodynamics and Cosmology} (Clarendon Press, Oxford, 1934).
+\bibitem{Penrose1979} R.~Penrose, \emph{Singularities and time-asymmetry}, in \emph{General Relativity: An Einstein Centenary Survey}, ed.\ S.~W.~Hawking and W.~Israel (Cambridge University Press, Cambridge, 1979), pp.~581--638.
+\bibitem{DurrerLaukenmann1996} R.~Durrer and J.~Laukenmann, \emph{The oscillating universe: an alternative to inflation}, Class.\ Quantum Grav.\ \textbf{13} (1996) 1069.
 \bibitem{Markov1982} M.~A.~Markov, \emph{Limiting density of matter as a universal law of nature}, JETP Lett.\ \textbf{36} (1982) 265.
 \bibitem{FrolovMarkovMukhanov1989} V.~P.~Frolov, M.~A.~Markov and V.~F.~Mukhanov, \emph{Through a black hole into a new universe?}, Phys.\ Lett.\ B \textbf{216} (1989) 272.
 \bibitem{FrolovMarkovMukhanov1990} V.~P.~Frolov, M.~A.~Markov and V.~F.~Mukhanov, \emph{Black holes as possible sources of closed and semiclosed worlds}, Phys.\ Rev.\ D \textbf{41} (1990) 383.
