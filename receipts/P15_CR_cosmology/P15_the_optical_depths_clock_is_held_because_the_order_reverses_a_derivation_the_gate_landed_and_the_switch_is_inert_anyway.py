@@ -37,6 +37,12 @@ adoption moves none of them, because all of them carry `LEAFGEOM=1`.
    survey of what each banked file RECORDS is read off those files.
 ===================================================================================================
 
+⌗ ** AND THE INSTRUMENT'S BYTES ARE UNTOUCHED BY THIS REVISION, which is why nothing in the
+   byte-identity class moves.**  The hold was first written as a comment block IN the
+   instrument; that changed its object name and reddened the composite receipt, which pins it.
+   ⇒ The explanation lives in the RESULT, the register row, the reply and this docstring
+   instead, and `ACOUSTIC_two_arm.py` is byte-identical to `main`'s.
+
 STATUS: OK.  rc=0 on success.  Run: python3 <this file>   (numpy, scipy; ~4 min)
 """
 import ast

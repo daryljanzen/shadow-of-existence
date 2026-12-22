@@ -54,6 +54,11 @@ made, measured, and **reverted**; the conflict and a patch for each affected rec
 so neither branch moves the limit, the comb or the papers. `VISLEAF=1` reaches the ruled clock
 exactly, whichever way it is settled.
 
+⚠ **And the instrument's bytes are untouched by this revision.** The hold was first written as a
+comment block in the instrument itself; that changed its object name and reddened the composite
+receipt, which pins it. The explanation lives here, in the register row, in the reply and in the
+receipt's docstring instead, and `ACOUSTIC_two_arm.py` is byte-identical to `main`'s.
+
 ⚠ **What the flip reddens, measured while it was in:** ten receipts went red in the scoped suite at
 CI. Six are pre-existing (blob identity and ancestry conditions, red with the switch off too). Two
 are mine and are repaired here by naming the clock their figures were measured at — the same boundary

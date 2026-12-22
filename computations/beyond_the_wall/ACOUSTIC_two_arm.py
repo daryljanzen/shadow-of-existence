@@ -735,19 +735,6 @@ _tp = np.maximum(taup_of(_egrid), 0.0)
 #   ⚠ ** THE ENDPOINT IS ITS OWN BRANCH ON PURPOSE. **  `1 + 1*(Jac - 1)` is not `Jac` in floating
 #     point, and `r6925`'s banked `VISLEAF=1` spectra are the comparison the scan's endpoint is read
 #     against -- so f == 1 takes the r6925 expression UNCHANGED and the bit-identity is gated.
-# ⛔⛭⛭ ** r8004 (60) WAS ORDERED TO ADOPT THIS ON, AND HELD IT OFF, BECAUSE THE ORDER REVERSES A
-#   RECEIPTED DERIVATION THE GATE ITSELF ORDERED AND LANDED. **  `r8003` ⓪ rules that the optical
-#   depth takes the leaf clock.  But `r7095` ordered exactly that question settled "a derivation, not
-#   a preference, and I will land whichever way it falls including against the paper", and the answer
-#   is in this tree as `P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_
-#   rate_and_the_visibility_ruling_is_withdrawn.py`: `tau' = Gamma a / c` is THE SAME EXPRESSION in
-#   both clocks, the whole difference is `t(a)`, and on that derivation `r7092`'s `VISLEAF=1` was
-#   WITHDRAWN.  Four of `cc66`'s receipts carry that derivation in their own gates.
-#   ⇒ ** The adoption is HELD and the conflict is routed to `69` in `FOR_66_FROM_60.md`, with the
-#     patch for each affected receipt. **  It costs nothing to hold: `r8004` ⓪ measured the switch
-#     IDENTICALLY INERT wherever `LEAFGEOM=1`, which is every banked arm run on this tree, so the
-#     adoption moves nothing the limit, the comb or the papers read.  `VISLEAF=1` reaches the ruled
-#     clock exactly, for whichever way `69` settles it.
 _VISLF = float(os.environ.get('VISLEAF', '0'))
 _VISL = _VISLF != 0.0
 _dTau = np.diff(_egrid)
