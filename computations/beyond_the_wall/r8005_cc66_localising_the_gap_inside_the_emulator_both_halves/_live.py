@@ -196,7 +196,13 @@ def part_b():
 
 
 def main():
-    want = [a for a in sys.argv[1:] if a in ('A', 'B')] or ['A', 'B']
+    #: ⛔ BOTH parts always enter the record.  An earlier run of this file with `B` alone wrote a
+    #:   `live_cmb.json` carrying only `emulator_half`, and a receipt that reads the other key
+    #:   failed on the missing one -- a partial record is worse than a slow one.  Each part skips
+    #:   the nodes it already has, so rebuilding the whole summary costs nothing once both are
+    #:   banked; the argument is kept only to say which part to SOLVE first.
+    first = [a for a in sys.argv[1:] if a in ('A', 'B')]
+    want = (first + [p for p in ('A', 'B') if p not in first]) if first else ['A', 'B']
     rec = dict(item='(60) ⓪ and ①', revision='r8005', node='cc66',
                pol_dir=os.path.basename(os.environ['POL_DIR']),
                ppgrid=os.path.basename(os.environ['PPGRID']),
@@ -204,8 +210,10 @@ def main():
                bins=dict(full=int(SC.NBIN), tt=int(SC.NTT), te=int(SC.NTE), ee=int(SC.NEE)),
                step={k: float(v) for k, v in R.STEP.items()},
                centre={k: float(v) for k, v in M3.ARMS['lcdm']['centre'].items()})
-    if 'A' in want:
-        rows = part_a()
+    rows_a = part_a() if 'A' in want else None
+    rows_b = part_b() if 'B' in want else None
+    if rows_a is not None:
+        rows = rows_a
         for mask in ('full', 'ladder'):
             tot = [r['masks'][mask]['chi2'] + r['chi2_tau'] + r['chi2_bao'] for r in rows]
             x, at, dl = crossing([r['sum'] for r in rows], tot)
@@ -215,8 +223,8 @@ def main():
                 amps=[r['masks'][mask]['amp'] for r in rows])
         rec['reference_half']['banked_crossing_meV'] = 41.43908672193855
         rec['reference_half']['spelling_worst'] = max(r['spelling_rel'] for r in rows)
-    if 'B' in want:
-        rows = part_b()
+    if rows_b is not None:
+        rows = rows_b
         rec['emulator_half'] = dict(
             sums=[r['sum'] for r in rows],
             emulated=[r['emulated_chi2_cmb'] for r in rows],

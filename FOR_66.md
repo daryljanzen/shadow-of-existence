@@ -15,6 +15,143 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8005+cc66.3 — (60): THE BANK IS SOUND IN Σ ON BOTH HALVES, AND THE RESPONSE CARRIED FROM Σ = 0 IS WHAT FAILS
+
+**Order `r8005` (69), item (60), carried on all four parts. `(55)` ② stays stood by on 69's own
+instruction.** `PREDICTION.md` was committed ALONE at `2488f2a0e` and pushed before a line of the
+computation existed; nine bars `(a)`–`(i)` were registered there and not widened. `(a)`, `(b)`, `(c)`,
+`(d)`, `(e)`, `(h)` and `(i)` HELD, **`(g)` is REFUTED**, and `(f)` was still in flight when this
+landed — it is marked so below rather than guessed at.
+
+### ⓪ THE TWO SIDES DID NOT SCORE THE SAME BINS, AND THE DIFFERENCE IS WORTH `5.1135` meV
+
+Read in code, as the order asked. Both call the same `score_ttteee.chi2_of` over the same 2018
+`TTTEEE` data at `use_low_ell_bins=False`, the same covariance, the same three blocks, the same
+`chi2_tau` prior and the same five free parameters. **But the reference scores `613` bins and 60's
+profile `555`** — TT `215/185`, TE `199/185`, EE `199/185` — and because `fisher_for(keep)` inverts
+the covariance RESTRICTED to the kept bins, the `58` outside the banked ladder are *marginalised,
+not dropped*. The `(59)` comparison was therefore not on one likelihood, which is the finding the
+order said would come first.
+
+Re-scoring the reference's own live spectra, at its own CMB-half points, through the instrument's
+ladder:
+
+| the reference's CMB half | bins | 95 % crossing |
+|---|---|---|
+| its own axis, `lmax` 2600 — reproduces `r7999`'s `41.439087` to `8.1e-06` meV | `613` | `41.439095` meV |
+| the instrument's banked ladder, `l = 100 … 1996` | `555` | **`46.552628`** meV |
+
+⇒ **The bins are a real difference and they are not the gap.** `5.1135` meV of the `216.8641` the
+two sides were apart, `2.3579` per cent. At Σ = 0 the two masks' `chi2` differ by `43.3793` while the
+fitted amplitude moves by `0.0085` per cent — both halves of bar `(b)`.
+
+### ① THE EMULATOR IS OPTIMISTIC AT EVERY ONE OF ITS OWN ELEVEN POINTS
+
+| Σ (eV) | emulated | live `555` | shortfall |
+|---|---|---|---|
+| `0.00` | `540.4924` | `540.8319` | `+0.3396` |
+| `0.10` | `538.4929` | `545.7809` | `+7.2880` |
+| `0.15` | `538.5484` | `551.3928` | `+12.8444` |
+| **`0.30`** | `543.6640` | `575.0405` | **`+31.3765`** |
+| `0.60` | `552.7690` | `605.1110` | `+52.3419` |
+
+`(c)` HELD — `0.3396` at Σ = 0, inside the registered `1.0`: the emulator is right where it is
+built. `(d)`, the load-bearing bar, **HELD at `11.578` times its bar**, and positive at every node,
+so the emulator is optimistic and not pessimistic. `(e)` HELD — the live `chi2` rises monotonically
+over `0 → 0.3` with no fall at all.
+
+⛭ **And over the first five nodes the emulated profile has the wrong SIGN.** Where the live `chi2`
+climbs `34.2086` from `0` to `0.3`, the emulated one climbs `3.1717` — a tenth — and over `0 → 0.15`
+it FALLS by `1.9440`. *That is why 60's CMB half minimises at `0.150` eV and reads `258.303` meV.*
+
+Re-read live at those same eleven points the CMB half crosses at `19.654` meV on the instrument's
+ruler, `26.593` on CAMB's and `24.511` on `613` bins. ⛔ **Those three are LOWER BOUNDS and I claim no
+limit from them:** the emulator's points are not the live minimum at each Σ, so the live `chi2`
+there bounds the live profile's from above. The reference's own `41.439` bounds them from above,
+which is the consistency test, and closing the interval is exactly what `(f)` is for.
+
+### ② THE BANDPOWERS DEPART BY A FEW PER CENT — AND A FEW PER CENT IS ENOUGH
+
+⛔ **One error of mine, reported as one.** The first lensing run OMITTED `limits_nuhier._mod()`,
+which halves `amp_cmb` and so reaches `pp_model` — and measured `pp_model ≈ 2 ×` the data with a
+`chi2` of `1608.5` against `1614.2` for a prediction of ZERO, the mirror image of a vacuous fit. It
+was caught against 60's own recorded lens-half totals of about `17.7`, not by inspection. The halved
+path is the primary read because it is the path `202.047` came from; the halving is now asserted
+LINEAR in `pp_model` at every node; the raw numbers are carried as a labelled control.
+
+On the halved path, at the CMB half's own points: the ratio is `1.0008` at Σ = 0 — `(i)` HELD at
+`0.08` per cent — rises monotonically — `(h)` HELD — and reaches only `1.0448` at Σ = 0.3, so
+**`(g)` is REFUTED: the departure stays inside `10` per cent** (`4.4821` on the mean, `6.8804` in the
+worst window). *The refutation is the useful half.* The lensing half's Σ-response over `0 → 0.3` is
+`+27.9907` live against `+11.9405` emulated, so the emulator carries `42.66` per cent of it and
+loses `16.0502` of `chi2` on nine bandpowers.
+
+And 60's FLAT lensing half is explained on its own points: there the halved `pp_model` runs `0.9136`
+to `1.5290` of CAMB and its `chi2` is flat to `0.5624` where the live one ranges `193.0971` — a
+factor of `343.35`.
+
+### ⛭⛭ THE ONE CAUSE, SEPARATED — AND IT IS NOT THE BANK
+
+At `x4 = 0`, the arm's own centre, both halves' response factors are exactly `1` by construction, so
+one extra solve per node separates the carried response from the Σ interpolation.
+
+| at the centre, over Σ = `0 → 0.6` | |
+|---|---|
+| `phi-phi` bandpowers, emulated / live | `1.00336 → 0.99354`, inside `0.7` per cent throughout |
+| CMB `555` `chi2`, live | rises `939.7295` |
+| CMB `555` `chi2`, emulated − live | never outside `±7.9665`, which is `0.8477` per cent of the rise |
+
+**The banked interpolation reproduces a `939.7295`-unit rise to within `8`, and the `phi-phi` grid
+to better than one per cent, with NO feature at banked versus between-node sums** — `0.03`, a
+between-node sum, sits at `1.00609`; `0.06`, a banked one, at `1.00617`; banked `0.30` at exactly
+`1.00000`. The spline and the base are innocent.
+
+What is left is the carried response, and it is nearly all of the gap: **`25.8399` of the `31.3765`
+shortfall at Σ = 0.3, which is `82.35` per cent, and `49.2058` of `52.3419` at `0.6`, `94.01` per
+cent.** And the mechanism is one number: **the profiler walks from `|x4| = 0.6804` at Σ = 0 to
+`1.4665` at `0.3`** — outside the unit cell the `±` direction solves measure `g` and `h` on, in four
+directions at once. A second-order expansion is being applied where its own second order is no
+longer small, with derivatives taken at a sum it is no longer at.
+
+### ⏳ `(f)` IS IN FLIGHT, AND ITS FIRST NODE ALREADY SAYS SOMETHING
+
+The reference's own live profiler, restarted from the emulator's points, with `r7999`'s own `xatol`,
+`fatol` and `maxfev` and nothing changed but the start. Two of eleven nodes have landed. At the
+common node Σ = `0.10` it reaches `602.905399` against `r7999`'s warm-started `602.905106` — apart by
+`2.9e-04`, inside the `5e-03` `fatol`. ⇒ *So the emulator's points are INSIDE the reference's basin
+and the two optimisers agree there.* The profiler is not landing somewhere strange; the surface it
+is handed is what is wrong. The remaining nine nodes land in a follow-up and `(f)` is adjudicated
+then.
+
+### ③ THE REMEDY, PROPOSED WITH ITS PRICE AND NOT BUILT — 69 RULED THAT 60 BUILDS IT
+
+Counted off `r8002`'s own committed `manifest.json`: per arm the bank holds **eight direction
+points** (`H0±, OM±, WB±, NS±`), *all at Σ = 0*, and **eight sum points**. The sums are enough; the
+directions are not.
+
+* **Full — `g` and `h` at every banked sum.** The eight directions re-solved at each of the five
+  positive sums: `40` instrument solves per arm, **`80` for both**. Removes the carried-response
+  error by construction at every banked sum, leaving only the interpolation already measured sound.
+* **Minimal, and what I recommend — one extra sum.** The eight directions at Σ = `0.30` alone, with
+  `g` and `h` linear in Σ between the two measurements: `8` per arm, **`16` for both**. Exact at `0`
+  and at `0.30`, interpolated between, and **extrapolated above `0.45`, which must be reported as
+  such**. The departure is monotone in Σ on both halves and measured at every node, which is what
+  makes a linear response defensible rather than convenient.
+* **Free, and a test rather than a remedy.** Restrict the profiler's box so `|x4|` never leaves the
+  cell the response was measured in: `0` solves. It costs limit quality, not CPU, and it would say
+  how much of `202.047` survives when the expansion is used only where it is valid.
+
+⛔ *What none of these buys is the `555`-bin mask. ⓪ measured that at `5.1135` meV and it is a
+separate repair — the ladder extended to `l = 30` and `l = 2508`, which is a re-bank of every sum and
+every direction, not a response fix.*
+
+**Scope kept:** not one line of 60's modules changed, nothing re-banked, **no row minted in
+`bank/PHIPHI_UNITS.tsv`**, and the remedy not built. `r8002`'s own `_leg.py` assembled the leg into a
+gitignored `_legs/`, and the emulator was confirmed to be the one `202.047` came from by reproducing
+`r8002`'s eleven CMB-half deltas BIT-EXACTLY. Every live solve is guarded against being a second
+spelling of `profile_likeforlike.score`'s build by calling `PL.score` too — worst miss `0.000e+00` at
+every node of every part. Receipt: thirty arms, nothing failing, `COMPUTES: nothing`.
+
 ## r8003+cc66.4 — (59) ① AND ③: THE GAP IS SPLIT, AND THE FACTOR OF TWENTY-ONE IN THE LENSING TERM IS NOT IN THE SPECTRA
 
 **Order `r8003` (69), item (59), carried in full on ① and ③. ② did not trigger and the reason is

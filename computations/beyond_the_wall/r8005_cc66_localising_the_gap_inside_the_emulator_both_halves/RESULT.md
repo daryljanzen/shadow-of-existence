@@ -24,8 +24,8 @@ points, through the instrument's ladder and re-read the crossing.
 | **the instrument's banked ladder, `l = 100 … 1996`** | **`555`** | **`46.552628`** meV | `0` eV |
 
 **(a) HELD** — `46.55` meV is below `100`: the mask is not where the factor of six lives. It moves
-the reference's CMB half by `5.113` meV, which is `2.4` per cent of the `216.864` meV between
-`41.439` and `258.303`.
+the reference's CMB half by `5.1135` meV, which is `2.3579` per cent of the `216.8641` meV
+between `41.439` and `258.303`.
 **(b) HELD, both clauses** — at `Σ = 0` the two masks' `χ²` are `584.6308` and `541.2515`, apart by
 `43.3793`; the fitted amplitude moves `0.994287 → 0.994203`, by `0.0085` per cent, far inside `1`.
 
@@ -51,7 +51,7 @@ formed on both masks.
 
 **(c) HELD** — at `Σ = 0` the miss is `0.3396`, inside `1.0`. The emulator is built at that point and
 it is right there.
-**(d) HELD, at `11.6` times its bar** — the shortfall at `Σ = 0.30` is `+31.3765` against `2.71`, and
+**(d) HELD, at `11.578` times its bar** — the shortfall at `Σ = 0.30` is `+31.3765` against `2.71`, and
 it is positive at every node, so the emulator is OPTIMISTIC, not pessimistic. The order's
 "manufacturing compensation" is now a number.
 **(e) HELD** — the live `555` `χ²` rises monotonically across `0.0 → 0.3`: `540.83, 545.03, 545.64,
@@ -107,12 +107,12 @@ right where the response is expanded about.
 **(g) REFUTED** — the departure stays INSIDE `10` per cent at every `Σ ≥ 0.3`: `4.48` per cent on the
 mean at `0.30` and `6.88` per cent in the worst window, `5.41` per cent at `0.60`. ⇒ *The bandpowers
 are not grossly mis-sized, and the refutation is the useful half: a few per cent is enough. The
-lensing half's Σ-response from `0.0` to `0.3` is `+27.991` live and `+11.941` emulated, so the
-emulator carries `42.7` per cent of it and loses `16.050`.*
+lensing half's Σ-response from `0.0` to `0.3` is `+27.9907` live and `+11.9405` emulated, so the
+emulator carries `42.66` per cent of it and loses `16.0502`.*
 
 **On the lensing half's own profile points the same ratio runs `0.9136 → 1.5290`** and the `χ²` is
-flat to `0.55` across the whole sweep where the live one ranges `193.1` — a factor of `350`. That is
-`r8002`'s flat lensing half explained: its profiler walks to a point whose bandpowers are `8.6` per
+flat to `0.5624` across the whole sweep where the live one ranges `193.0971` — a factor of `343.35`.
+That is `r8002`'s flat lensing half explained: its profiler walks to a point whose bandpowers are `8.6` per
 cent LOW at `Σ = 0` and `52.9` per cent HIGH at `0.6`, and `pp_model` follows the CMB fit's own
 amplitude there instead of the sum.
 
@@ -140,8 +140,8 @@ What is left is the carried response, and it is nearly all of the gap:
 |---|---|---|---|
 | `0.00` | `−5.9657` | `+0.3396` | `6.3053` |
 | `0.15` | `+1.7289` | `+12.8444` | `11.1155` |
-| **`0.30`** | `+5.5366` | `+31.3765` | **`25.8399` = `82.4 %`** |
-| `0.60` | `+3.1361` | `+52.3419` | **`49.2058` = `94.0 %`** |
+| **`0.30`** | `+5.5366` | `+31.3765` | **`25.8399` = `82.35 %`** |
+| `0.60` | `+3.1361` | `+52.3419` | **`49.2058` = `94.01 %`** |
 
 And the mechanism is in one number: **the profiler walks to `|x4| = 1.47` at `Σ = 0.30`** — outside
 the unit cell the `±` direction solves measure `g` and `h` on, in four directions at once — from
