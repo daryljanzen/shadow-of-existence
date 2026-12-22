@@ -288,10 +288,11 @@ for tag, env in CFG:
         os.environ.pop(k, None)
     os.environ.update(env)
     os.environ['ORPHYS'] = '0'
-    # r8003 (69): the printed figures were captured at the literal epoch; since r8002 retired it, the
-    # arm's tau = 1 crossing on the default (stacking-clock) visibility is z = 1078.68, which moves D_M
-    # by -2.516 Mpc.  On the leaf clock (VISLEAF=1) it is 1089.643, the control's 1089.643 at the same
-    # point.  That assignment is routed to 60 (r8004 item 0); this receipt reads the configuration in print.
+    # The printed figures of this bare `cr` configuration (no LEAFGEOM) were captured at the literal
+    # epoch.  Computed instead, its tau = 1 crossing on the stacking-clock visibility is z = 1078.68 and
+    # D_M falls by 2.516 Mpc.  The arm of record carries LEAFGEOM=1, where the clock Jacobian is exactly
+    # 1 and the epoch is 1089.6426 on either visibility clock, so the arm is untouched; this receipt
+    # reads the configuration its figures were printed from.
     os.environ['ZREC'] = '1089.9'
     os.environ['NK'] = '120'                       # the background is built before NK is used
     spec = importlib.util.spec_from_file_location(f"ACOUSTIC_two_arm_cc142_{tag}", INSTR)

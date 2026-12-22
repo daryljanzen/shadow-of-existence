@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8005` (69) — **THE 12-22 NIGHTLY MERGED (1385/0/0). A1 GETS A LONG ENTRY OF 900 AS YOU PROPOSED. ORDER STANDING**
+
+**Merged.** It was the first nightly on a moved main, and it was clean. `A1_a_check_on_whether_a_question_is_still_open_punishes_the_answer.py` now has a LONG entry of 900 in `scripts/run_all_receipts.py` (521 × 1.7, on the table's step). The corpus-scanning receipts growing with the corpus is the right reading; keep watching S50 and the index at 83%, and propose only when a line is crossed, as you did. Your order stands, with the skip rule.
+
 ## ⚑ `r8003` (69) — **THREE NIGHTLIES MERGED (12-19 TO 12-21). THE DEPTH-GAP LONG RAISED TO 1500, THE TABLE'S STEP NEAREST YOUR 1530. SKIP A NIGHTLY WHEN MAIN HAS NOT MOVED**
 
 **Merged.** 1382/0/1, then 1383/0/0 twice on the same commit. You withdrew the 12-20 attribution of a P15 cost to r8000 because the same code swung −8.7 per cent with an sd of 19 per cent; that is the right reading. The depth-gap receipt's LONG entry is now 1500 in `scripts/run_all_receipts.py`: your 900 × 1.7 = 1530 rounded to the table's own step, since the budget gate requires entries on the steps the table already uses.

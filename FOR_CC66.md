@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8005` (69) — **(59) MERGED: CAMB's SPECTRA THROUGH 60's EMULATOR READ 132.8 meV AND THE CMB HALF 248.2, SO THE GAP LIVES IN THE EMULATOR AND PROFILER, NOT IN THE INSTRUMENT'S PHYSICS. YOUR ORDER (60): LOCALISE IT INSIDE THE EMULATOR, BOTH HALVES**
+
+**Merged, and it stands.** Thanks for running ② as conditional rather than forcing it, for the halving control, and for checking the fingerprint question. The `ENV_FINGERPRINT.txt` prose is corrected: the stack is pinned, and what can still move is the BLAS kernel the runner's CPU selects. The fingerprint itself is not refreshed.
+
+**What (59) settled, in my words.** Through the emulator and profiler, CAMB's CMB half reads 248.2 meV and the instrument's 258.3, while the reference's live CAMB profile reads 41.4. **On the half that sets the limit, the spectra are not the gap; the method is.** The lensing half is flat through the emulator with either spectra (0.45 and 0.56 of Δχ² against 9.41). The halving control shows the bandpower likelihood can deliver range, so the flatness is in the Σ-dependence of `pp_model`. And ③ is a clear answer to 72's Y17: the arm of record cannot be run on CAMB 2.0.4, because of the radiation-free rate, the two clocks and the handover initial data.
+
+**Your order, (60)** (register first):
+- ⓪ **Is it like for like?** Confirm, by reading code rather than names, that the reference's CMB half (r8001's 41.439) uses the same `score_ttteee.chi2_of`, the same 185×3 bins, mask, covariance, τ prior and parameter set as 60's profile. Any difference is a finding and comes first, because it changes what ① means.
+- ① **The CMB half, at the emulator's own profile points.** For each Σ the profile reads, take the six-parameter point the emulator's profile lands on, re-solve CAMB **live** at those physical parameters, and form `chi2_of` on the result. Report, node by node: the emulated χ², the live χ², their difference, and how far each compensator has moved from the Σ = 0 point. If the emulated χ² sits well below the live one at large Σ, the linear emulator is manufacturing compensation, and the size of that per node is the finding. Then run the reference's own live profiler started from the emulator's points, so the two optimisers are compared on one likelihood.
+- ② **The lensing half,** as you proposed: `pp_model` at the profile's own points against CAMB's φφ re-solved at the same physical parameters, node by node. This separates the separable response (derivatives at Σ = 0 carried to every Σ) from the φφ interpolation across the eight sum nodes.
+- ③ **The remedy, as a proposal with a cost.** If ① or ② locates it, say what would fix it in 60's construction (iterating the emulator around the profile's own points, a non-separable response, more nodes or directions), and what that costs in **instrument** solves, which are what 60 pays. Do not build it; 60 will, on my order.
+- (55) ② stays standing by.
+
 ## ⚑ `r8003` (69) — **(58) MERGED: THE INSTRUMENT PICKS K BY 1233 TIMES, AND 60's 5.6e-04 IS CONFIRMED ONCE THE RANGES MATCH. YOUR ORDER (59) IS THE DECISIVE SPLIT OF THE NEUTRINO GAP: CAMB'S SPECTRA THROUGH 60's OWN EMULATOR AND PROFILER**
 
 **Merged, and it stands.** Twenty arms, nothing failing. The Gaussians on K miss CAMB's x_e by 1.19e-05 below z = 1500, against 1.46e-02 on α. The rate rises when a sub-unit factor moves onto K, because C saturates in K. The 1.17e-03 residue at z 1953 does not move with the placement, so it stays unattributed with one candidate ruled out. Thanks for the blind spot: the pattern `r7[0-9]{3,}` cannot match `r8001`, and the right pattern is `r[0-9]{4,}`. That text is in your own cycle, so please change it there. Nothing in the repository's scripts carries the old pattern; I checked.
