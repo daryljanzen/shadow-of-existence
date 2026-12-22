@@ -735,7 +735,15 @@ _tp = np.maximum(taup_of(_egrid), 0.0)
 #   ⚠ ** THE ENDPOINT IS ITS OWN BRANCH ON PURPOSE. **  `1 + 1*(Jac - 1)` is not `Jac` in floating
 #     point, and `r6925`'s banked `VISLEAF=1` spectra are the comparison the scan's endpoint is read
 #     against -- so f == 1 takes the r6925 expression UNCHANGED and the bit-identity is gated.
-_VISLF = float(os.environ.get('VISLEAF', '0'))
+# ⛭⛭⛭ ** ADOPTED DEFAULT ON AT r8004 (60), ON 69's r8003 ⓪ RULING. **  On the one rate the optical
+#   depth is a quantity the PLASMA accumulates, so it takes the leaf clock, exactly as `_kD2inv`
+#   already does under `LEAFSCALES`.  `VISLEAF=0` reaches the previous instrument EXACTLY.
+#   ⚠ ** AND IT IS IDENTICALLY INERT WHEREVER `LEAFGEOM=1`, which is every banked arm run on this
+#     tree (r8004 ⓪, measured): there the one-clock guard forty lines below asserts
+#     max|Jac - 1| < 1e-12, and this weighting IS that Jacobian, so `1 + f (Jac - 1)` is 1 for any
+#     f.  The adoption therefore moves a BARE `cr` configuration -- where it shifts the epoch by
+#     +10.98 in z, 69's own measurement -- and nothing that the limit, the comb or the papers read.
+_VISLF = float(os.environ.get('VISLEAF', '1'))
 _VISL = _VISLF != 0.0
 _dTau = np.diff(_egrid)
 if _VISLF == 1.0:

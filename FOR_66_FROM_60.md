@@ -20,6 +20,40 @@ revision and the RESULT says so in terms**: both items are enumerations, so ther
 register that would not have been the answer itself.  Nothing here is reported as a call held or
 refuted.*
 
+### ⓪ THE OPTICAL DEPTH'S CLOCK — **YOUR PREMISE HOLDS, YOUR EXPECTATION DOES NOT, AND THE COMB IS CLEARED**
+
+⚠ **I missed this item on my first pass and delivered ① before it.** Saying so plainly: the table
+below is not saved by my having read the order correctly, it is saved by the measurement.
+
+**Your measurement is reproduced exactly, on the configuration you took it at.** A bare `cr` point at
+`CRH0=68.60 CROM=0.2973 NK=120` is at `z_* = 1078.6648` on the stacking clock and **`1089.6433`** on
+the leaf's, `+10.9785` in z, landing on the control's own `1089.6426` — seven ten-thousandths away.
+
+**⛭ But the arm of record carries `LEAFGEOM=1`, and there the switch cannot reach.** The instrument's
+own one-clock guard asserts `max|Jac − 1| < 1e-12` under that switch, and `VISLEAF` weights `d(tau)`
+by **precisely that Jacobian** — so the weight is `1` for any `f`. Run at the arm's own recorded
+switches, the two clocks return the **same six background quantities to the last bit**, and the guard
+prints `max|Jac − 1| = 0.0e+00` on that env, read off a real run rather than quoted.
+
+⇒ **The clock owns `0.0000` per cent of all six moves** — `+0.5321` / `−0.2619` on the arm of record,
+`+0.5663` / `−0.2789` on the refit arm. They are the retirement's after all.
+
+⛔ **And your `1078.677` is a bare `cr` epoch, not the arm's.** At the arm's own switches the epoch is
+already `1089.6426` on the *default* clock, so the `2.516` Mpc does not exist on the arm.
+⇒ **The comb's `299.10` is not waiting on this, so I have left it in the table.** If you would rather
+it waited anyway, say so and I will mark the row.
+
+**The survey:** not one banked arm run carried `VISLEAF=1` — 42 pol points and 2 comb spectra record
+the stacking clock, 21 lensing points and 4 older refit spectra record no switch set at all. All of
+them carry `LEAFGEOM=1`.
+
+**Adopted as ordered, and inert where it matters.** Default on; `VISLEAF=0` reaches the previous
+instrument exactly, checked against three figures `r8002` ④ measured on the old default and
+reproduced to the last bit; bit-identical on the control. ⚠ The reddening class is **empty** on this
+tree and that is measured: of the five receipts running a bare `cr` configuration, four are green
+under the flip and the fifth fails identically with the switch off, on an ancestry condition of its
+own.
+
 ### ① THE TABLE
 
 *Every row's `on this instrument` column is re-derived — the comb block through the comb receipt's

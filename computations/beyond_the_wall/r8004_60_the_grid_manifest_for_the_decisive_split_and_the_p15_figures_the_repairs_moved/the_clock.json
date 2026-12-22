@@ -1,0 +1,231 @@
+{
+ "background": {
+  "r7749_leafgeom_nofit_L2000_cr.npz": {
+   "at_leaf_clock": {
+    "D_M": 13941.068876465988,
+    "Z_REC": 1089.6425928618958,
+    "k_D": 0.13907738491688257,
+    "l_A": 301.9116581683664,
+    "r_s": 145.06614229872037,
+    "theta_star": 0.010405668574208646
+   },
+   "at_stacking_clock": {
+    "D_M": 13941.068876465988,
+    "Z_REC": 1089.6425928618958,
+    "k_D": 0.13907738491688257,
+    "l_A": 301.9116581683664,
+    "r_s": 145.06614229872037,
+    "theta_star": 0.010405668574208646
+   },
+   "env": {
+    "ARM": "cr",
+    "CRH0": "68.60",
+    "CROM": "0.2973",
+    "HIER": "1",
+    "LEAFGEOM": "1",
+    "LEAFREC": "1",
+    "LEAFSCALES": "1",
+    "LMAXL": "2000",
+    "LSTEP": "2",
+    "ZSTART": "3e7"
+   },
+   "moves_reported": {
+    "D_M": -0.5601665722533653,
+    "l_A": 0.532061901531506,
+    "r_s": -0.2619420282107683
+   },
+   "split": {
+    "D_M": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": -0.0,
+     "leaf": 13941.068876465988,
+     "move_rederived_pct": -0.004017942024738384,
+     "move_reported_pct": -0.5601665722533653,
+     "stacking": 13941.068876465988,
+     "stored": 13941.629043038241
+    },
+    "l_A": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": 0.0,
+     "leaf": 301.9116581683664,
+     "move_rederived_pct": 0.17654211105267725,
+     "move_reported_pct": 0.532061901531506,
+     "stacking": 301.9116581683664,
+     "stored": 301.3795962668349
+    },
+    "r_s": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": -0.0,
+     "leaf": 145.06614229872037,
+     "move_rederived_pct": -0.18024185030988338,
+     "move_reported_pct": -0.2619420282107683,
+     "stacking": 145.06614229872037,
+     "stored": 145.32808432693113
+    }
+   },
+   "stored": {
+    "D_M": 13941.629043038241,
+    "l_A": 301.3795962668349,
+    "r_s": 145.32808432693113
+   }
+  },
+  "r7749_leafgeom_refit_verify_cr.npz": {
+   "at_leaf_clock": {
+    "D_M": 13997.206920974197,
+    "Z_REC": 1089.813673960149,
+    "k_D": 0.13929488436535478,
+    "l_A": 302.13173040737075,
+    "r_s": 145.54420475604562,
+    "theta_star": 0.010398089102901955
+   },
+   "at_stacking_clock": {
+    "D_M": 13997.206920974197,
+    "Z_REC": 1089.813673960149,
+    "k_D": 0.13929488436535478,
+    "l_A": 302.13173040737075,
+    "r_s": 145.54420475604562,
+    "theta_star": 0.010398089102901955
+   },
+   "env": {
+    "ARM": "cr",
+    "CRH0": "68.585672",
+    "CROM": "0.294463",
+    "HIER": "1",
+    "LEAFGEOM": "1",
+    "LEAFREC": "1",
+    "LEAFSCALES": "1",
+    "LMAXL": "2000",
+    "LSTEP": "8",
+    "NS": "0.961379",
+    "WBH2": "0.022181",
+    "ZSTART": "3e7"
+   },
+   "moves_reported": {
+    "D_M": -0.5341740780149848,
+    "l_A": 0.5662822552669695,
+    "r_s": -0.2788690096456321
+   },
+   "split": {
+    "D_M": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": -0.0,
+     "leaf": 13997.206920974197,
+     "move_rederived_pct": -0.003816144865001108,
+     "move_reported_pct": -0.5341740780149848,
+     "stacking": 13997.206920974197,
+     "stored": 13997.741095052212
+    },
+    "l_A": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": 0.0,
+     "leaf": 302.13173040737075,
+     "move_rederived_pct": 0.18778088097856213,
+     "move_reported_pct": 0.5662822552669695,
+     "stacking": 302.13173040737075,
+     "stored": 301.5654481521038
+    },
+    "r_s": {
+     "clock_pct": 0.0,
+     "clock_share_of_reported": -0.0,
+     "leaf": 145.54420475604562,
+     "move_rederived_pct": -0.19123791759712822,
+     "move_reported_pct": -0.2788690096456321,
+     "stacking": 145.54420475604562,
+     "stored": 145.82307376569125
+    }
+   },
+   "stored": {
+    "D_M": 13997.741095052212,
+    "l_A": 301.5654481521038,
+    "r_s": 145.82307376569125
+   }
+  }
+ },
+ "control": {
+  "arm_leaf": {
+   "D_M": 14011.39954998835,
+   "Z_REC": 1089.6432792355208,
+   "k_D": 0.1274927472234618,
+   "l_A": 301.6,
+   "r_s": 145.94864022796662,
+   "theta_star": 0.010416421265218146
+  },
+  "arm_stacking": {
+   "D_M": 14008.9379768928,
+   "Z_REC": 1078.6647753646446,
+   "k_D": 0.12245407235855364,
+   "l_A": 301.6,
+   "r_s": 145.92299944562822,
+   "theta_star": 0.010416421265218146
+  },
+  "control": {
+   "D_M": 13941.068876465988,
+   "Z_REC": 1089.6425928618958,
+   "k_D": 0.13907738491688257,
+   "l_A": 301.8986627299645,
+   "r_s": 145.07238677194658,
+   "theta_star": 0.0104061164934666
+  },
+  "control_bit_identical_worst": 0.0,
+  "point": {
+   "ARM": "cr",
+   "CRH0": "68.60",
+   "CROM": "0.2973",
+   "NK": "120"
+  }
+ },
+ "item": "0",
+ "one_clock_line": "__ONECLOCK__ LEAFGEOM=1: one clock end to end -- max|Jac-1| = 0.0e+00, max|rs_stack-rs_leaf| = 0.0e+00 Mpc",
+ "revision": "r8004",
+ "survey": {
+  "70's and cc66's refit spectra": {
+   "by_recorded_VISLEAF": {
+    "0.0": 3,
+    "NO CONFIG": 4
+   },
+   "example": [
+    "0.0",
+    "NO CONFIG"
+   ],
+   "n_files": 7
+  },
+  "the arm of record: lensing banks": {
+   "by_recorded_VISLEAF": {
+    "ABSENT": 21
+   },
+   "example": [
+    "ABSENT"
+   ],
+   "n_files": 21
+  },
+  "the arm of record: pol banks": {
+   "by_recorded_VISLEAF": {
+    "0.0": 42
+   },
+   "example": [
+    "0.0"
+   ],
+   "n_files": 42
+  },
+  "the comb's banked source": {
+   "by_recorded_VISLEAF": {
+    "0.0": 2
+   },
+   "example": [
+    "0.0"
+   ],
+   "n_files": 2
+  },
+  "the comb's re-solve": {
+   "by_recorded_VISLEAF": {
+    "0.0": 1
+   },
+   "example": [
+    "0.0"
+   ],
+   "n_files": 1
+  }
+ },
+ "survey_verdict": "every banked arm run is on the STACKING clock (VISLEAF=0), and the older refit spectra record no switch set at all.  So adopting VISLEAF=1 as the default moves every arm figure that is RE-SOLVED and leaves every figure that is READ from a bank where it is -- which is the reddening class this adoption owes.",
+ "verdict": "THE RULING`S PREMISE HOLDS, AND ITS EXPECTATION DOES NOT.  On a bare `cr` point the optical depth is on the stacking clock and `VISLEAF=1` moves the epoch by +10.98 in z, which is 69`s own measurement reproduced.  But the ARM OF RECORD carries `LEAFGEOM=1`, under which the instrument`s own guard asserts max|Jac-1| < 1e-12, and `VISLEAF` weights d(tau) by exactly that Jacobian -- so the switch is IDENTICALLY INERT on every banked arm run and the clock owns 0.0000 per cent of all six moves `r8002` reported.  The 2.516 Mpc is the clock`s at 69`s bare point and does not exist on the arm.  \u21d2 The adoption is therefore byte-identical wherever it matters, and the comb`s 299.10 is NOT waiting on it."
+}

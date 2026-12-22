@@ -14,6 +14,45 @@ alone for `cc66`'s (59); ① the complete list of printed figures the repairs `r
 
 ---
 
+## ⓪ THE OPTICAL DEPTH'S CLOCK  *(`_the_clock.py` → `the_clock.json`, 7 checks, 0 failed; the receipt 14, 0 failed)*
+
+> ⚠ **THIS ITEM WAS MISSED ON THE FIRST PASS AT THE ORDER, which delivered ① before it.** The
+> omission is recorded here rather than tidied away. What saves the table below is the measurement,
+> not the reading: ⓪ clears the comb figure rather than holding it.
+
+**⛭ The ruling's premise holds and its expectation is refuted.** On a **bare** `cr` point the optical
+depth is on the stacking clock and `VISLEAF=1` moves the epoch from **`1078.6648` to `1089.6433`**,
+`+10.9785` in z, landing on the control's own `1089.6426` — `69`'s measurement reproduced exactly, on
+the configuration it was taken at.
+
+**But the arm of record carries `LEAFGEOM=1`.** Under that switch the instrument's own one-clock
+guard asserts `max|Jac − 1| < 1e-12`, and `VISLEAF` weights `d(tau)` by **precisely that Jacobian**,
+so the weight is `1` for any value of `f`. Run at the arm's own recorded switches the two clocks
+return the **same six background quantities to the last bit**, and the guard prints
+`max|Jac−1| = 0.0e+00` on that env. ⇒ **The clock owns `0.0000` per cent of all six moves**:
+`+0.5321` and `−0.2619` on the arm of record, `+0.5663` and `−0.2789` on the refit arm. They are the
+retirement's after all.
+
+⛔ **And `69`'s `1078.677` is a bare `cr` epoch, not this arm's.** At the arm's own switches the
+epoch is already `1089.6426` on the default clock, so the `2.516` Mpc in `D_M` does not exist on the
+arm. ⇒ **The comb's `299.10` is not waiting on this**, and item ① below stands as written.
+
+**The survey the order asked for: not one banked arm run carried `VISLEAF=1`.** 42 pol points and 2
+comb spectra record the stacking clock; 21 lensing points and 4 older refit spectra record no switch
+set at all. Every one of them carries `LEAFGEOM=1`, which is why the adoption moves none of them.
+
+**The adoption, in the shape every repair in this chain took.** `VISLEAF=1` is the default;
+`VISLEAF=0` reaches the previous instrument **exactly** — checked against the three figures `r8002`
+④ measured on the old default, a record written before this flip existed, reproduced to the last
+bit — and the control is bit-identical at both settings, where `Jac` is 1 by the rate identity.
+
+⚠ **The reddening class is EMPTY on this tree, and that is measured.** Of the five receipts that run
+a bare `cr` configuration without `LEAFGEOM`, four are green under the flipped default and the
+fifth, `C60`, fails **identically with the switch off** — its own failure is an ancestry condition
+and not this flip's.
+
+---
+
 ## ⓪ BOTH GRIDS ARE FINDABLE FROM THE REPOSITORY ALONE  *(`_grid_manifest.py` → `grid_manifest.json`, 17 checks, 0 failed)*
 
 `69`'s prose item asked that `cc66` be able to find, from the repository alone, the point list, the
