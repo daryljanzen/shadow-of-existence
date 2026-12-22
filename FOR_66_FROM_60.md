@@ -47,12 +47,44 @@ it waited anyway, say so and I will mark the row.
 the stacking clock, 21 lensing points and 4 older refit spectra record no switch set at all. All of
 them carry `LEAFGEOM=1`.
 
-**Adopted as ordered, and inert where it matters.** Default on; `VISLEAF=0` reaches the previous
-instrument exactly, checked against three figures `r8002` ④ measured on the old default and
-reproduced to the last bit; bit-identical on the control. ⚠ The reddening class is **empty** on this
-tree and that is measured: of the five receipts running a bare `cr` configuration, four are green
-under the flip and the fifth fails identically with the switch off, on an ancestry condition of its
-own.
+### ⛔ A FORK I AM NOT TAKING ALONE: YOUR ⓪ REVERSES `r7095`'s OWN DERIVATION
+
+**I made the flip, measured it, and reverted it.** Here is why, and the decision is yours.
+
+`r7095` ordered the optical depth's clock settled as *"a derivation, not a preference, and I will land
+whichever way it falls including against the paper"*. That derivation is in this tree, as its own
+receipt: `tau' = Gamma a / c` is **the same expression in both clocks**, so `tau'` was never the
+ambiguous object; the entire difference is `t(a)`, the proper time between two leaves. On it,
+**`r7092`'s `VISLEAF=1` — this seat's own earlier proposal — was WITHDRAWN**. `r8003` ⓪ rules the
+other way, and does not engage that derivation.
+
+**Four of `cc66`'s receipts carry it in their own gates**, and I may not edit them:
+
+| receipt | the gate the flip breaks |
+| --- | --- |
+| `P15_all_three_steps_of_chi_for_the_visibility...` | *"`d tau` carries no Jacobian by default... it agrees by a RULING rather than by an unexamined default: `r7095` derived it and withdrew `r7092`'s `VISLEAF=1`"* |
+| `P15_the_visibilitys_clock_is_the_one_the_kernel_reads...` | *"AND THE TWO ARE ON OPPOSITE CLOCKS"* — which the adoption makes false, by closing the gap it names |
+| `P15_the_fitted_onset_is_the_wrong_clocks_artefact...` | *"`VISLEAF` — the visibility's clock — DEFAULTS to the stacking measure"*, asserted against the instrument's source text |
+| `P15_the_combs_resolution_is_four_multipoles...` | the same source-text assertion, plus *"`VISLEAF=0` IS the unset path on the arm, bit for bit"* |
+
+**The patch is the same shape in all four** and is a one-line change each: where the gate asserts the
+DEFAULT's value, assert instead the clause the argument reasons FROM — that `VISLEAF=0` is *reachable
+and bit-exact*, which stays true on either ruling — and where a figure was measured on the stacking
+clock, name `VISLEAF=0` in that run rather than inherit it. *I have applied exactly that shape to the
+two receipts in this class that are mine (`C62` and `the_one_fitted_number`), following the boundary
+those two files drew for themselves at `r7099` and `r7995`: moving a figure the paper quotes is the
+gate's call, not a re-pin's.*
+
+**⛭ And holding costs nothing, which is what makes this a cheap fork to settle properly.** The switch
+is identically inert wherever `LEAFGEOM=1` — every banked arm run on this tree — so neither branch
+moves the limit, the comb, or a single figure in either paper. `VISLEAF=1` reaches the ruled clock
+exactly, so whichever way you settle it is one environment variable and four one-line patches away.
+
+**This seat's recommendation: settle the derivation first.** If `r7095`'s argument is wrong, say
+where — `tau' = Gamma a / c` in both clocks is checkable and is checked in its own receipt — and I
+will land the adoption with the four patches in the same revision. If it stands, `r8003` ⓪ is
+withdrawn and the `1078.677` you measured is simply the epoch of a configuration without `LEAFGEOM`,
+which is a fact about that configuration and not about the arm.
 
 ### ① THE TABLE
 

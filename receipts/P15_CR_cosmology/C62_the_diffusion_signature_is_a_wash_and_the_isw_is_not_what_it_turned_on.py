@@ -214,8 +214,15 @@ for _rec, _store in (('0', _rD), ('1', _rD_leafrec)):
         #   read, before r7994 adopted the photon density from the measured temperature.  The repaired
         #   default moves the control's r_D (7.1006 -> 7.0616) and leaves the arm's; re-reading these
         #   figures on it belongs to 60's one enumeration of everything the repairs move, not to a re-pin.
+        # ⌗ r8004 (60), THE SAME BOUNDARY ONE SWITCH LATER: `VISLEAF='0'` -- the visibility's clock as
+        #   it was when these ratios and the banked `DAMPX` were read, before `r8004` ⓪ adopted the
+        #   leaf clock on 69's `r8003` ruling.  The adopted default moves this receipt's four clock
+        #   figures, and by the rule `r7995` wrote three lines up, re-reading them belongs to 60's one
+        #   enumeration of everything the repairs move and not to a re-pin.  `VISLEAF=1` reaches the
+        #   adopted clock for the comparison.
         os.environ.update({'ARM': _arm, 'NOPROJ': '1', 'LMAXL': '300', 'NK': '260',
-                           'LEAFREC': _rec, 'ORPHYS': '0'})
+                           'LEAFREC': _rec, 'ORPHYS': '0',
+                           'VISLEAF': os.environ.get('VISLEAF', '0')})
         _sp = importlib.util.spec_from_file_location(f'AT_{_arm}_{_rec}', _INSTR)
         _m = importlib.util.module_from_spec(_sp)
         with contextlib.redirect_stdout(io.StringIO()):

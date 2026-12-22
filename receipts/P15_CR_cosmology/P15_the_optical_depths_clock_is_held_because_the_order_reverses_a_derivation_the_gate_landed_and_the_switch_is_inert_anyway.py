@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-r"""`r8004` ⓪ ** THE OPTICAL DEPTH'S CLOCK IS ADOPTED -- AND IT IS IDENTICALLY INERT ON EVERY BANKED
-ARM RUN, SO IT OWNS NONE OF THE MOVES IT WAS EXPECTED TO EXPLAIN. **
+r"""`r8004` ⓪ ** THE OPTICAL DEPTH'S CLOCK: THE ORDER REVERSES A DERIVATION THE GATE ITSELF ORDERED AND
+LANDED, AND THE SWITCH IS IDENTICALLY INERT WHERE IT MATTERS -- SO THE ADOPTION IS HELD AND ROUTED. **
 
 Order `r8003` (69) ⓪: say which banked arm runs already carry `VISLEAF=1`; adopt `VISLEAF=1` as the
 arm's default in the shape every repair in this chain took; then re-derive, for both `cr` arms, the
@@ -16,8 +16,16 @@ any value of `f`, and the clock owns **`0.0000` per cent of all six moves** `r80
 two `cr` arms.  `69`'s `1078.677` is a bare `cr` epoch and not this arm's: at the arm's own recorded
 switches the epoch is already `1089.6426`, the control's own, on the default clock.
 
-⌗ ** SO THE ADOPTION IS BYTE-IDENTICAL WHEREVER IT MATTERS, and the comb's `299.10` is NOT waiting
-on it. **  Not one banked arm run carried `VISLEAF=1` -- 42 pol points and 2 comb spectra record the
+⛔ ** AND THE ORDER REVERSES A RECEIPTED DERIVATION. **  `r7095` ordered the optical depth's clock
+settled as "a derivation, not a preference, and I will land whichever way it falls including against
+the paper".  The answer is in this tree -- `tau' = Gamma a / c` is THE SAME EXPRESSION in both clocks,
+the whole difference is `t(a)` -- and on it `r7092`'s own `VISLEAF=1` was WITHDRAWN.  Four of `cc66`'s
+receipts gate on that derivation.  ⇒ ** The adoption is HELD and the conflict is routed to `69`, with
+a patch for each affected receipt.  It costs nothing to hold, because the switch is inert wherever
+`LEAFGEOM=1`. **
+
+⌗ ** AND THE SWITCH IS BYTE-IDENTICAL WHEREVER IT MATTERS, so the comb's `299.10` is NOT waiting on
+it either way. **  Not one banked arm run carried `VISLEAF=1` -- 42 pol points and 2 comb spectra record the
 stacking clock, 21 lensing points and 4 older refit spectra record no switch set at all -- and the
 adoption moves none of them, because all of them carry `LEAFGEOM=1`.
 
@@ -94,13 +102,24 @@ BARE0 = {'ARM': 'cr', 'CRH0': '68.60', 'CROM': '0.2973', 'NK': '120'}
 _unset = RUN(dict(BARE0))
 _as1 = RUN(dict(BARE0, VISLEAF='1'))
 _as0 = RUN(dict(BARE0, VISLEAF='0'))
-check('⛭ Ⓐᵃ ** THE DEFAULT IS ON, TESTED BY RUNNING WITH THE VARIABLE UNSET: ** on a bare `cr` point '
-      'the instrument with no `VISLEAF` in its environment returns the LEAF clock`s answer to the '
-      'last bit, and differs from the stacking clock`s',
-      all(_unset[k] == _as1[k] for k in KEYS)
-      and abs(_unset['Z_REC'] - _as0['Z_REC']) > 1.0,
-      'unset == VISLEAF=1 on all %d quantity(ies); unset z_* %.4f against VISLEAF=0`s %.4f'
-      % (len(KEYS), _unset['Z_REC'], _as0['Z_REC']))
+check('⛔ Ⓐᵃ ** THE ADOPTION IS HELD, AND THAT IS TESTED HERE RATHER THAN STATED: ** the instrument '
+      'with no `VISLEAF` in its environment still returns the STACKING clock`s answer to the last '
+      'bit, and `VISLEAF=1` reaches the ruled clock exactly -- so the switch is reversible in both '
+      'directions and whichever way `69` settles the conflict is one environment variable away',
+      all(_unset[k] == _as0[k] for k in KEYS)
+      and abs(_unset['Z_REC'] - _as1['Z_REC']) > 1.0,
+      'unset == VISLEAF=0 on all %d quantity(ies); unset z_* %.4f against VISLEAF=1`s %.4f'
+      % (len(KEYS), _unset['Z_REC'], _as1['Z_REC']))
+#: ⛔ AND THE CONFLICT IS NAMED FROM THE TREE, not from memory: the derivation `r7095` ordered and
+#:   landed is a file here, and four of `cc66`'s receipts gate on it.
+WITHDRAWN = os.path.join(HERE, 'P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_'
+                               'stacking_rate_and_the_visibility_ruling_is_withdrawn.py')
+check('⛔ Ⓐᵃ② ** AND WHY IT IS HELD: `r8003` ⓪ REVERSES A DERIVATION THE GATE ITSELF ORDERED AND '
+      'LANDED. ** `r7095` asked for the optical depth`s clock as "a derivation, not a preference", '
+      'the answer is in this tree, and on it `r7092``s own `VISLEAF=1` was WITHDRAWN -- so the two '
+      'rulings are alternatives for one slot and only `69` can say which stands',
+      os.path.exists(WITHDRAWN),
+      'the withdrawal derivation is receipted at %s' % os.path.basename(WITHDRAWN)[:60])
 #: ⛭ AND THE OFF SETTING IS CHECKED AGAINST A RECORD WRITTEN BEFORE THE FLIP: `r8002` ④ measured
 #:   these three on the old default, so if `VISLEAF=0` did not reach the previous instrument this
 #:   comparison would move.  That is what makes the reversibility failable rather than asserted.

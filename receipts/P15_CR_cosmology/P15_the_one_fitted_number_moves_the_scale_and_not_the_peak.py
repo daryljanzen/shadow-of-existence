@@ -181,8 +181,17 @@ def run(arm, env):
 # (`LEAFREC=1 python3 this_file.py`) and put to the gate, rather than changed here: some of these
 # figures are quoted in `P15`'s prose, and moving a paper figure is the gate's call -- the same
 # boundary `r7099` drew for itself over the diffusion figures.*
+# ⛔⛭⛭ AND r8004 (60) DREW THE SAME BOUNDARY AGAIN, FOR THE VISIBILITY'S CLOCK.  *`r8004` ⓪ adopted
+# `VISLEAF=1` on 69's `r8003` ruling, which moves `l_1` and the first-peak deficit below -- two of the
+# figures this receipt holds against `P15`'s own quoted `204`.  By the rule this receipt wrote for
+# itself at `r7099`, four lines up: moving a figure the paper quotes is the GATE's call, not this
+# file's.*  ⇒ *The clock this receipt's figures were MEASURED at is named explicitly here, so the
+# receipt keeps measuring its own subject, and the question of re-measuring them on the adopted clock
+# is ROUTED to 69 in `FOR_66_FROM_60.md` rather than answered by an edit.  `VISLEAF=1 python3
+# this_file.py` reaches the adopted clock for the comparison.*
     e = dict(os.environ, ARM=arm, LMAXL='520', LSTEP='2',
-             LEAFREC=os.environ.get('LEAFREC', '1'))
+             LEAFREC=os.environ.get('LEAFREC', '1'),
+             VISLEAF=os.environ.get('VISLEAF', '0'))
     e.update(env)
     e['PYTHONPATH'] = os.pathsep.join(
         [os.path.join(ROOT, 'storyboard_receipts'),

@@ -41,15 +41,25 @@ arm. ⇒ **The comb's `299.10` is not waiting on this**, and item ① below stan
 comb spectra record the stacking clock; 21 lensing points and 4 older refit spectra record no switch
 set at all. Every one of them carries `LEAFGEOM=1`, which is why the adoption moves none of them.
 
-**The adoption, in the shape every repair in this chain took.** `VISLEAF=1` is the default;
-`VISLEAF=0` reaches the previous instrument **exactly** — checked against the three figures `r8002`
-④ measured on the old default, a record written before this flip existed, reproduced to the last
-bit — and the control is bit-identical at both settings, where `Jac` is 1 by the rate identity.
+**⛔ AND THE ADOPTION IS HELD, because the order reverses a derivation the gate itself ordered and
+landed.** `r7095` asked for the optical depth's clock as *"a derivation, not a preference, and I will
+land whichever way it falls including against the paper"*. The answer is in this tree —
+`tau' = Gamma a / c` is **the same expression in both clocks**, the whole difference is `t(a)` — and
+on it **`r7092`'s own `VISLEAF=1` was WITHDRAWN**. Four of `cc66`'s receipts gate on that derivation,
+and I may not edit them.
 
-⚠ **The reddening class is EMPTY on this tree, and that is measured.** Of the five receipts that run
-a bare `cr` configuration without `LEAFGEOM`, four are green under the flipped default and the
-fifth, `C60`, fails **identically with the switch off** — its own failure is an ancestry condition
-and not this flip's.
+⇒ **The two rulings are alternatives for one slot and only `69` can say which stands.** The flip was
+made, measured, and **reverted**; the conflict and a patch for each affected receipt are routed in
+`FOR_66_FROM_60.md`. It costs nothing to hold: the switch is identically inert wherever `LEAFGEOM=1`,
+so neither branch moves the limit, the comb or the papers. `VISLEAF=1` reaches the ruled clock
+exactly, whichever way it is settled.
+
+⚠ **What the flip reddens, measured while it was in:** ten receipts went red in the scoped suite at
+CI. Six are pre-existing (blob identity and ancestry conditions, red with the switch off too). Two
+are mine and are repaired here by naming the clock their figures were measured at — the same boundary
+`r7099` and `r7995` drew on this receipt pair for the two previous clock flips, which is that moving
+a figure the paper quotes is the gate's call and not a re-pin's. **Four are `cc66`'s and carry the
+`r7095` derivation in their own gates**; their patches are routed, not applied.
 
 ---
 
