@@ -60,6 +60,7 @@ LIVE = _read('live_cmb.json')
 LENS = _read('lens_half.json')
 SEP = _read('lens_separation.json')
 SEPC = _read('cmb_separation.json')
+RP = _read('reprofile.json')
 REF, EMU = LIVE['reference_half'], LIVE['emulator_half']
 
 #: CITED and not re-measured -- read out of `r8002`'s OWN record rather than typed here
@@ -346,6 +347,57 @@ arm('E7 and every SUM LABEL the row prints is the record`s own node and not a ty
     % (SEP['sums'][1], SEP['sums'][2], _C['sums'][4], SEP['sums'][_IRESP],
        R8002['halves']['cmb']['min_at']))
 
+# ── H. bar (f): the reference`s own profiler restarted from the emulator`s points ───────────
+print()
+_BF = RP['bar_f']
+_DG = RP['diagnostic']
+_CM = {round(float(c['sum']), 2): c for c in _BF['comparisons']}
+arm('H1 all eleven nodes landed and the re-profiled curve is STRICTLY MONOTONE in sum, with no '
+    'node at maxfev and nfev between 170 and 276 -- a search that had fallen into another basin '
+    'would be expected to break the monotone run or to exhaust its evaluations',
+    RP['n_nodes'] == 11 and RP['strictly_monotone'] is True
+    and RP['any_hit_maxfev'] is False and RP['nfev_range'] == [170, 276],
+    '%d nodes, monotone %r, maxfev %r, nfev %r'
+    % (RP['n_nodes'], RP['strictly_monotone'], RP['any_hit_maxfev'], RP['nfev_range']))
+arm('H2 four of the five COMMON nodes with `r7999` hold the bar: 0.00 by +2.9078e-03, 0.03 by '
+    '-4.8335e-06, 0.10 by +2.9339e-04 and 0.15 by +1.0653e-03, every one inside 5e-03',
+    _BF['n_common'] == 5 and _BF['n_holds'] == 4
+    and abs(_CM[0.0]['apart'] - 2.9078e-03) < 1e-07
+    and abs(_CM[0.03]['apart'] + 4.8335e-06) < 1e-09
+    and abs(_CM[0.1]['apart'] - 2.9339e-04) < 1e-08
+    and abs(_CM[0.15]['apart'] - 1.0653e-03) < 1e-07,
+    '%d of %d hold: %+.4e / %+.4e / %+.4e / %+.4e'
+    % (_BF['n_holds'], _BF['n_common'], _CM[0.0]['apart'], _CM[0.03]['apart'],
+       _CM[0.1]['apart'], _CM[0.15]['apart']))
+arm('H3 and the fifth does NOT: at sum = 0.20 the re-profiled 614.635966 sits +9.6929e-03 above '
+    '`r7999`s warm-started 614.626273, against a 5e-03 bar, so ** BAR (f) IS FAILED ** -- recorded '
+    'as failed and not softened after the fact',
+    _BF['verdict'] == 'FAILED' and _BF['failed_at'] == [0.2]
+    and abs(_CM[0.2]['reprofiled'] - 614.635966) < 5e-06
+    and abs(_CM[0.2]['r7999_warm'] - 614.626273) < 5e-07
+    and abs(_CM[0.2]['apart'] - 9.6929e-03) < 1e-07 and abs(_BF['threshold'] - 5e-03) < 1e-09,
+    '%s at %r: %.6f against %.6f, apart %+.4e, bar %g'
+    % (_BF['verdict'], _BF['failed_at'], _CM[0.2]['reprofiled'], _CM[0.2]['r7999_warm'],
+       _CM[0.2]['apart'], _BF['threshold']))
+arm('H4 and A FINER TOLERANCE ALONE CHANGES NOTHING: re-run at sum = 0.20 from the SAME emulator '
+    'start with fatol 5e-04, ten times finer, it returns 614.635966 again -- identical to the '
+    'coarse run in every printed digit -- so the cause is a collapsed simplex at that start and '
+    'not a loose stopping rule',
+    _DG['finer_tolerance_alone_changes_nothing'] is True
+    and abs(_DG['from_emulator'] - 614.635966) < 5e-06
+    and abs(_DG['from_emulator'] - _DG['coarse']) < 1e-09
+    and abs(_DG['fatol'] - 5e-04) < 1e-09,
+    'from_emulator %.6f against coarse %.6f at fatol %g'
+    % (_DG['from_emulator'], _DG['coarse'], _DG['fatol']))
+arm('H5 while ONE RESTART from where the coarse run stopped reaches 614.625280, which is '
+    '-9.9316e-04 BELOW `r7999`s warm total -- so the emulator`s point IS inside the reference`s '
+    'basin, the bar`s own reading of a high miss is refuted, and by its own second clause '
+    '`r7999`s warm path was itself stuck at that node',
+    _DG['restart_descends_below_r7999'] is True
+    and abs(_DG['from_where_it_stopped'] - 614.625280) < 5e-06
+    and abs(_DG['restart_apart'] + 9.9316e-04) < 1e-08,
+    'restart %.6f, apart %+.4e' % (_DG['from_where_it_stopped'], _DG['restart_apart']))
+
 # ── F. what is NOT claimed ──────────────────────────────────────────────────────────────────────
 print()
 arm('F1 the three live crossings at the emulator`s own points -- 19.654 meV on the instrument`s '
@@ -354,11 +406,15 @@ arm('F1 the three live crossings at the emulator`s own points -- 19.654 meV on t
     'consistent with the reference`s own 41.439 bounding them from above, which is the test',
     REF_CMB_HALF > 26.593 > 19.654 and abs(REF_CMB_HALF - 41.439) < 5e-04,
     'the reference`s %.4f meV bounds 26.593 and 19.654 from above' % REF_CMB_HALF)
-arm('F2 and `(f)` -- the reference`s own live profiler restarted from the emulator`s points -- was '
-    'STILL IN FLIGHT when this row landed, so it is marked in flight in the record and adjudicated '
-    'in a later pass rather than guessed at here',
-    not os.path.exists(os.path.join(D, 'reprofile.json')),
-    'no `reprofile.json` beside the record, which is what in flight means here')
+arm('F2 and the Sigma = 0.20 re-run at a finer tolerance is NOT bar `(f)` and does not adjudicate '
+    'it: a different tolerance is a different profile, as `_reprofile.py`s own docstring says.  It '
+    'is a diagnostic of WHY the bar failed, the bar still reads FAILED, and whether `(f)` should be '
+    're-registered with a restart and a wider threshold is `69`s ruling and is asked, not taken',
+    os.path.exists(os.path.join(D, 'reprofile.json')) and _BF['verdict'] == 'FAILED'
+    and _DG['cause'].startswith('simplex collapse')
+    and 'REFUTED' in _DG['that_reading_is']
+    and any('not the bar' in t for t in RP['not_claimed']),
+    'the record carries the failure and the diagnostic separately: %r' % _BF['verdict'])
 arm('F3 and `60`s limit of record is CITED, not re-read: its calibrated crossing is 202.047 meV and '
     'its CMB half 258.303, read out of `r8002`s own `halves.json`, with the reference`s 33.98 and '
     '41.439 from the same file',

@@ -1,0 +1,17 @@
+{
+ "bar_f_at_0p20_as_registered": "FAILED (+9.6929e-03 against a 5e-03 bar)",
+ "best_fine": 614.6252798401382,
+ "best_fine_apart": -0.0009931598617640702,
+ "coarse": 614.6359659001566,
+ "coarse_apart": 0.009692900156665019,
+ "fatol": 0.0005,
+ "maxfev": 1500,
+ "r7999_warm": 614.626273,
+ "runs": {
+  "from_emulator": 614.6359659001566,
+  "from_where_it_stopped": 614.6252798401382
+ },
+ "sum": 0.2,
+ "verdict": "the basin IS shared: a finer tolerance descends to or below r7999, so (f)-at-0.20 is the stopping rule and not the surface",
+ "xatol": 0.0001
+}

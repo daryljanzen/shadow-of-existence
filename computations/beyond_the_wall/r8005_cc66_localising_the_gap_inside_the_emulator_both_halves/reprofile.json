@@ -1,0 +1,226 @@
+{
+ "any_hit_maxfev": false,
+ "bar_f": {
+  "comparisons": [
+   {
+    "apart": 0.002907762894210464,
+    "holds": true,
+    "r7999_warm": 595.88411,
+    "reprofiled": 595.8870177628942,
+    "sum": 0.0
+   },
+   {
+    "apart": -4.83347400859202e-06,
+    "holds": true,
+    "r7999_warm": 597.684683,
+    "reprofiled": 597.6846781665259,
+    "sum": 0.03
+   },
+   {
+    "apart": 0.00029338748163354467,
+    "holds": true,
+    "r7999_warm": 602.905106,
+    "reprofiled": 602.9053993874817,
+    "sum": 0.1
+   },
+   {
+    "apart": 0.0010652643597950373,
+    "holds": true,
+    "r7999_warm": 608.243681,
+    "reprofiled": 608.2447462643598,
+    "sum": 0.15
+   },
+   {
+    "apart": 0.009692900156665019,
+    "holds": false,
+    "r7999_warm": 614.626273,
+    "reprofiled": 614.6359659001566,
+    "sum": 0.2
+   }
+  ],
+  "failed_at": [
+   0.2
+  ],
+  "n_common": 5,
+  "n_holds": 4,
+  "registered": "lands at a total no higher than r7999`s own warm-started total at every common node, to 5e-3 (its own fatol)",
+  "threshold": 0.005,
+  "verdict": "FAILED",
+  "worst_apart": 0.009692900156665019,
+  "worst_sum": 0.2
+ },
+ "diagnostic": {
+  "bar_s_own_reading_of_a_high_miss": "the emulator`s points are outside the reference`s basin",
+  "bar_s_own_reading_of_a_low_miss": "r7999`s warm path was stuck at that node",
+  "cause": "simplex collapse at that start, NOT a loose tolerance and NOT a different basin",
+  "coarse": 614.6359659001566,
+  "fatol": 0.0005,
+  "finer_tolerance_alone_changes_nothing": true,
+  "from_emulator": 614.6359659001566,
+  "from_where_it_stopped": 614.6252798401382,
+  "maxfev": 1500,
+  "node": 0.2,
+  "restart_apart": -0.0009931598617640702,
+  "restart_descends_below_r7999": true,
+  "that_reading_is": "REFUTED -- one restart reaches 614.625280, below r7999`s warm total",
+  "that_reading_is_now": "SUPPORTED at 0.20 by 9.9316e-04",
+  "why": "the bar was registered AT the minimiser`s own fatol, so it cannot separate a surface difference from its own stopping rule",
+  "xatol": 0.0001
+ },
+ "kept": [
+  "chi2_cmb",
+  "chi2_tau",
+  "chi2_bao"
+ ],
+ "machinery": "profile_likeforlike.score, mode rd_camb, Nelder-Mead over H0/Om/ombh2/ns/tau, xatol 1e-3, fatol 5e-3, maxfev 500 -- r7999`s own, only the start changed",
+ "n_nodes": 11,
+ "nfev_range": [
+  170,
+  276
+ ],
+ "nodes": {
+  "0.000": {
+   "chi2_bao": 11.267100840289865,
+   "chi2_cmb": 584.6187617811581,
+   "chi2_tau": 0.0011551414461355108,
+   "half_total": 595.8870177628942,
+   "hit_maxfev": false,
+   "nfev": 276,
+   "sum": 0.0,
+   "total_full": 605.2399119781217
+  },
+  "0.030": {
+   "chi2_bao": 11.486651245090563,
+   "chi2_cmb": 586.1977624443812,
+   "chi2_tau": 0.0002644770541830177,
+   "half_total": 597.6846781665259,
+   "hit_maxfev": false,
+   "nfev": 262,
+   "sum": 0.03,
+   "total_full": 607.742151987037
+  },
+  "0.060": {
+   "chi2_bao": 11.872165618885397,
+   "chi2_cmb": 588.262023168404,
+   "chi2_tau": 0.0004879012945946474,
+   "half_total": 600.1346766885839,
+   "hit_maxfev": false,
+   "nfev": 262,
+   "sum": 0.06,
+   "total_full": 611.5314680635287
+  },
+  "0.100": {
+   "chi2_bao": 12.310122222633355,
+   "chi2_cmb": 590.5949384739148,
+   "chi2_tau": 0.00033869093352460777,
+   "half_total": 602.9053993874817,
+   "hit_maxfev": false,
+   "nfev": 170,
+   "sum": 0.1,
+   "total_full": 616.2112389366758
+  },
+  "0.150": {
+   "chi2_bao": 13.211874884082276,
+   "chi2_cmb": 595.0328600557764,
+   "chi2_tau": 1.1324501145541027e-05,
+   "half_total": 608.2447462643598,
+   "hit_maxfev": false,
+   "nfev": 180,
+   "sum": 0.15,
+   "total_full": 625.7897478829458
+  },
+  "0.200": {
+   "chi2_bao": 13.946174455111926,
+   "chi2_cmb": 600.6897906433262,
+   "chi2_tau": 8.01718555608602e-07,
+   "half_total": 614.6359659001566,
+   "hit_maxfev": false,
+   "nfev": 251,
+   "sum": 0.2,
+   "total_full": 637.9929393152778
+  },
+  "0.250": {
+   "chi2_bao": 15.497305010827755,
+   "chi2_cmb": 606.4484592009646,
+   "chi2_tau": 0.0007334863115788607,
+   "half_total": 621.9464976981039,
+   "hit_maxfev": false,
+   "nfev": 201,
+   "sum": 0.25,
+   "total_full": 651.6593099651444
+  },
+  "0.300": {
+   "chi2_bao": 16.921824341889824,
+   "chi2_cmb": 613.132313065323,
+   "chi2_tau": 0.0007203733479090197,
+   "half_total": 630.0548577805607,
+   "hit_maxfev": false,
+   "nfev": 231,
+   "sum": 0.3,
+   "total_full": 667.4154806587132
+  },
+  "0.400": {
+   "chi2_bao": 20.499122678471604,
+   "chi2_cmb": 628.1879236537839,
+   "chi2_tau": 0.0008788523509571773,
+   "half_total": 648.6879251846065,
+   "hit_maxfev": false,
+   "nfev": 214,
+   "sum": 0.4,
+   "total_full": 703.3183442688651
+  },
+  "0.500": {
+   "chi2_bao": 24.49249116398313,
+   "chi2_cmb": 645.8566301540903,
+   "chi2_tau": 0.0022822576759977,
+   "half_total": 670.3514035757495,
+   "hit_maxfev": false,
+   "nfev": 218,
+   "sum": 0.5,
+   "total_full": 744.7969199507252
+  },
+  "0.600": {
+   "chi2_bao": 29.173801901033773,
+   "chi2_cmb": 665.2370611562063,
+   "chi2_tau": 0.0011424801891344377,
+   "half_total": 694.4120055374292,
+   "hit_maxfev": false,
+   "nfev": 255,
+   "sum": 0.6,
+   "total_full": 790.3680299536453
+  }
+ },
+ "not_claimed": [
+  "that bar (f) passes -- it does not, and the diagnostic is not the bar",
+  "that a restart was part of the registered protocol -- it was not",
+  "that the other ten nodes were re-run at the finer tolerance"
+ ],
+ "strictly_monotone": true,
+ "sums": [
+  0.0,
+  0.03,
+  0.06,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.5,
+  0.6
+ ],
+ "totals": [
+  595.8870177628942,
+  597.6846781665259,
+  600.1346766885839,
+  602.9053993874817,
+  608.2447462643598,
+  614.6359659001566,
+  621.9464976981039,
+  630.0548577805607,
+  648.6879251846065,
+  670.3514035757495,
+  694.4120055374292
+ ],
+ "what": "r8005 (cc66) item (60) (1) second part -- the reference`s own live profiler, restarted from the emulator`s points, and bar (f)`s adjudication"
+}

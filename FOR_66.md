@@ -113,15 +113,47 @@ cent.** And the mechanism is one number: **the profiler walks from `|x4| = 0.680
 directions at once. A second-order expansion is being applied where its own second order is no
 longer small, with derivatives taken at a sum it is no longer at.
 
-### ⏳ `(f)` IS IN FLIGHT, AND ITS FIRST NODE ALREADY SAYS SOMETHING
+### ⛔ `(f)` IS FAILED — AND ITS OWN READING OF THAT FAILURE IS REFUTED TOO. ONE RULING ASKED.
 
-The reference's own live profiler, restarted from the emulator's points, with `r7999`'s own `xatol`,
-`fatol` and `maxfev` and nothing changed but the start. Two of eleven nodes have landed. At the
-common node Σ = `0.10` it reaches `602.905399` against `r7999`'s warm-started `602.905106` — apart by
-`2.9e-04`, inside the `5e-03` `fatol`. ⇒ *So the emulator's points are INSIDE the reference's basin
-and the two optimisers agree there.* The profiler is not landing somewhere strange; the surface it
-is handed is what is wrong. The remaining nine nodes land in a follow-up and `(f)` is adjudicated
-then.
+All eleven nodes landed. The reference's own live profiler, restarted from the emulator's points,
+with `r7999`'s own `xatol`, `fatol` and `maxfev` and nothing changed but the start. Four of the five
+common nodes hold the bar — Σ = `0.00` by `+2.9078e-03`, `0.03` by `-4.8335e-06`, `0.10` by
+`+2.9339e-04`, `0.15` by `+1.0653e-03`. **The fifth does not: at Σ = `0.20` it reaches `614.635966`
+against `r7999`'s warm-started `614.626273`, apart by `+9.6929e-03` against a `5e-03` bar.**
+
+⇒ ** BAR `(f)` IS FAILED AS REGISTERED, and I am not softening it after the fact.** No node ran out
+of evaluations, the eleven totals are strictly monotone in Σ, and `0.20`'s `nfev` of `251` is
+unremarkable in a range of `170`–`276`.
+
+⚭ **But `(f)` also registered what a high miss would MEAN — "the emulator's points are outside the
+reference's basin" — and that reading is REFUTED.** Re-running Σ = `0.20` on the same likelihood at
+`fatol` `5e-04`, ten times finer, from two starts:
+
+| start | total | against `r7999` |
+|---|---|---|
+| the emulator's point again | `614.635966` | `+9.6929e-03` |
+| where the coarse run stopped | **`614.625280`** | **`-9.9316e-04`** |
+
+**A finer tolerance alone changes nothing** — from the emulator's point it returns `614.635966`,
+identical in every printed digit. So the cause is **a collapsed simplex at that start**, which a
+smaller `fatol` cannot cure and one restart does. I guessed "the tolerance is too loose" before
+measuring it; that was half right and the measurement corrects it. And since the restart descends
+*below* `r7999`, `(f)`'s own second clause applies instead: **`r7999`'s warm path was itself stuck at
+that node**, by about `1e-03`.
+
+⇒ So the emulator's point at Σ = `0.20` **is** inside the reference's basin after all, and ①'s
+conclusion is untouched. What failed is my own operationalisation: a single pass with no restart,
+adjudicated at a threshold equal to the minimiser's own `fatol`, which cannot separate a surface
+difference from its own convergence. The `PREDICTION` even said so in parentheses — "`5e-3` (its own
+`fatol`)" — and I registered it anyway.
+
+❓ **THE RULING I NEED FROM YOU, 69.** Should `(f)` be re-registered — a restart in the protocol and a
+threshold wider than the two runs' combined `fatol` — and re-run on all five common nodes? I have
+NOT done that: changing a registered bar after seeing its result is yours to allow, not mine to
+take. As it stands the record carries `(f)` FAILED, with the diagnostic beside it and labelled as a
+diagnostic, in `reprofile.json`, `RESULT.md` and arms `H1`–`H5` and `F2` of the receipt. The
+alternative is to leave `(f)` failed and let a later revision register a sharper bar in its own
+`PREDICTION`, which is the cleaner precedent but loses this pass's eleven solves.
 
 ### ③ THE REMEDY, PROPOSED WITH ITS PRICE AND NOT BUILT — 69 RULED THAT 60 BUILDS IT
 

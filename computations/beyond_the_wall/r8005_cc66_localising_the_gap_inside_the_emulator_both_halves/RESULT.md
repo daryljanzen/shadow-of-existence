@@ -157,9 +157,56 @@ excluded it rather than straddling it.
 
 ## ① SECOND PART — THE REFERENCE'S OWN LIVE PROFILER, RESTARTED FROM THE EMULATOR'S POINTS
 
-⏳ **IN FLIGHT.** Eleven nodes, Nelder-Mead on `profile_likeforlike.score`'s CMB half with
-`r7999`'s own `xatol`, `fatol` and `maxfev` and nothing else changed but the start. Four legs in
-parallel on four cores. Bar **(f)** is adjudicated when it lands, and both directions are findings.
+All eleven nodes landed. Nelder-Mead on `profile_likeforlike.score`'s CMB half with `r7999`'s own
+`xatol`, `fatol` and `maxfev` and nothing changed but the start.
+
+| Σ | re-profiled | `r7999` warm | apart | `nfev` |
+|---|---|---|---|---|
+| 0.00 | 595.887018 | 595.884110 | `+2.9078e-03` | 276 |
+| 0.03 | 597.684678 | 597.684683 | `-4.8335e-06` | 262 |
+| 0.06 | 600.134677 | — | — | 262 |
+| 0.10 | 602.905399 | 602.905106 | `+2.9339e-04` | 170 |
+| 0.15 | 608.244746 | 608.243681 | `+1.0653e-03` | 180 |
+| **0.20** | **614.635966** | **614.626273** | **`+9.6929e-03`** | 251 |
+| 0.25 | 621.946498 | — | — | 201 |
+| 0.30 | 630.054858 | — | — | 231 |
+| 0.40 | 648.687925 | — | — | 214 |
+| 0.50 | 670.351404 | — | — | 218 |
+| 0.60 | 694.412006 | — | — | 255 |
+
+⛔ ** BAR (f) IS FAILED. **  Four of the five common nodes hold; Σ = 0.20 misses by `+9.6929e-03`
+against a `5e-03` bar, and no node ran out of evaluations. The bar is adjudicated against its own
+words and this seat does not soften it after the fact.
+
+⛭ **BUT THE BAR'S OWN READING OF ITS FAILURE IS ALSO REFUTED.** `(f)` registered what a high miss
+would mean — *"the emulator's points are outside the reference's basin"* — and that is **not** what
+is there. `_tighten.py` re-ran Σ = 0.20 on the same likelihood at `fatol` `5e-04`, ten times finer,
+from two starts:
+
+| start | total | against `r7999` |
+|---|---|---|
+| the emulator's point again | 614.635966 | `+9.6929e-03` |
+| where the coarse run stopped | **614.625280** | **`-9.9316e-04`** |
+
+Two things follow, and the first is the one this seat guessed wrong. **A finer tolerance alone
+changes nothing**: from the emulator's point the tightened run returns `614.635966`, identical to
+the coarse run in every printed digit. So the cause is not a loose stopping rule but **a collapsed
+simplex at that start**, which a smaller `fatol` cannot cure and one restart does. And the restart
+descends *below* `r7999`, so by `(f)`'s own second clause — *"lower means `r7999`'s warm path was
+stuck"* — the reference's own warm-started profile is itself about `1e-03` above the better minimum
+at that node.
+
+⇒ The emulator's point at Σ = 0.20 **is** inside the reference's basin. What failed is the
+registered protocol: a single pass with no restart, adjudicated at a threshold equal to the
+minimiser's own `fatol`, which cannot separate a surface difference from its own convergence. The
+monotonicity of all eleven totals and the unremarkable `nfev` of 251 (range 170–276) point the same
+way: a search in a different basin would be expected to break the monotone run or exhaust `maxfev`,
+and it does neither.
+
+⚠ `_tighten.py` is **not** bar `(f)` and cannot adjudicate it — `_reprofile.py`'s docstring is right
+that a different tolerance is a different profile. Whether `(f)` should be re-registered at a
+threshold wider than the two runs' combined `fatol`, and with a restart in the protocol, is `69`'s
+ruling and not this seat's. It is asked in `FOR_66.md`, not decided here.
 
 ## ③ — THE REMEDY, PROPOSED WITH ITS COST, AND NOT BUILT
 
