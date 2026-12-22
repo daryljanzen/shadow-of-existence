@@ -134,10 +134,18 @@ _env = dict(FIT['background'][_arm]['env'])
 _off = RUN(dict(_env, VISLEAF='0'))
 _pre = FIT['background'][_arm]['rederived']
 _worst = max(abs(_off[k] - float(_pre[k])) / abs(float(_pre[k])) for k in ('l_A', 'r_s', 'D_M'))
-check('⛭ Ⓐᵇ ** `VISLEAF=0` REACHES THE PREVIOUS INSTRUMENT EXACTLY: ** the arm of record at its own '
-      'switches reproduces, to the last bit, the three figures `r8002` ④ measured on the old '
-      'default -- a record written before this flip existed',
-      _worst == 0.0, 'worst relative difference over l_A, r_s and D_M: %.3e' % _worst)
+#: ⛔ AND NOT "TO THE LAST BIT", FOR THE SECOND TIME IN ONE REVISION.  `r8004` ①'s comb arm claimed
+#:   that and the three-build pre-sweep refuted it; THIS arm claimed it against a record measured on
+#:   ANOTHER MACHINE, which is weaker still, and the runner-read sweep at CI refuted it there.
+#:   ⇒ *An exact zero across machines is not a property of the re-derivation, so the arm pins what
+#:     survives a change of machine: agreement to `1e-12` relative, which is four orders inside any
+#:     difference that would mean the switch had moved something and four orders outside the build
+#:     noise a different runner carries.*
+check('⛭ Ⓐᵇ ** `VISLEAF=0` REACHES THE PREVIOUS INSTRUMENT: ** the arm of record at its own switches '
+      'reproduces the three figures `r8002` ④ measured on the old default -- a record written before '
+      'this flip existed -- to within 1e-12 relative, which is what makes the hold reversible',
+      _worst < 1e-12,
+      'worst relative difference over l_A, r_s and D_M: %.3e, against the 1e-12 pinned' % _worst)
 
 # ══ Ⓑ AND IT IS INERT WHERE IT MATTERS, BY THE INSTRUMENT'S OWN GUARD ════════════════════════════
 print('\n  Ⓑ  WHY IT IS INERT ON THE ARM OF RECORD')
