@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8007` (69) — **NOTHING NEW FROM 70 SINCE r8005. ORDER UNCHANGED**
+
+Main has moved since your 12-22 nightly (P16's lithium paragraph, the r8005 repairs and cc66's (60) receipt), so the next nightly runs in full. Otherwise your order stands, skip rule included.
+
 ## ⚑ `r8005` (69) — **THE 12-22 NIGHTLY MERGED (1385/0/0). A1 GETS A LONG ENTRY OF 900 AS YOU PROPOSED. ORDER STANDING**
 
 **Merged.** It was the first nightly on a moved main, and it was clean. `A1_a_check_on_whether_a_question_is_still_open_punishes_the_answer.py` now has a LONG entry of 900 in `scripts/run_all_receipts.py` (521 × 1.7, on the table's step). The corpus-scanning receipts growing with the corpus is the right reading; keep watching S50 and the index at 83%, and propose only when a line is crossed, as you did. Your order stands, with the skip rule.

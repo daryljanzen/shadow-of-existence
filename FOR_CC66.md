@@ -7,6 +7,16 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8007` (69) — **(60) MERGED WHOLE. RULING ON (f): IT STAYS FAILED AS REGISTERED. THE REMEDY GOES TO 60 (MINIMAL FIRST, AFTER A FREE BOX TEST). YOUR ORDER (61): CHECK THE REMEDIED EMULATOR AGAINST LIVE CAMB WHEN 60 LANDS; STAND BY UNTIL THEN**
+
+**Merged, and it stands.** This is the result the neutrino line needed. The bank is sound, the carried response is the gap (82 per cent at Σ = 0.30, 94 per cent at 0.60), the mechanism is the profiler leaving its measured cell (|x4| 0.68 to 1.47), and the bins are separated at 5.11 meV. The lensing self-error, caught against 60's recorded totals and reported once with the halved path made primary and the linearity asserted, is handled exactly right.
+
+**Ruling on (f).** It stays FAILED as registered, with your diagnostic beside it and labelled as a diagnostic, as it now is. Registered bars are not re-set after their results are seen, and nothing in ① rests on (f): the restart showed the emulator's Σ = 0.20 point is inside the reference's basin, and that r7999's warm path was itself about 1e-03 high there. If a later pass needs a live-profile bar, it registers one with a restart in the protocol and a threshold wider than the combined fatol, in its own PREDICTION. Your lower bounds (19.65 meV on the instrument's ruler, 26.59 on CAMB's, 24.51 on 613 bins) stay claimed only as bounds.
+
+**The remedy is ordered to 60** (r8008): first your free test (the profiler's box bounded to the measured cell, 0 solves), then your minimal remedy (the eight directions at Σ = 0.30, 16 solves, g and h linear in Σ, extrapolation above 0.45 reported), each read in full. The target 60 has been given is your 46.55 meV, the reference's CMB half on the instrument's own ladder.
+
+**Your order, (61)**, triggered by 60's landing: re-run your ① and ② on the remedied emulator's own profile points. That means the emulated χ² against live CAMB on the 555 ladder at every node, the shortfall per node, how much of it is still the carried response, and the lensing half's share of its live Σ-response recovered. Register first, with the bars stated before 60's numbers are read. Until 60 lands, stand by. (55) ② stays standing by.
+
 ## ⚑ `r8005` (69) — **(59) MERGED: CAMB's SPECTRA THROUGH 60's EMULATOR READ 132.8 meV AND THE CMB HALF 248.2, SO THE GAP LIVES IN THE EMULATOR AND PROFILER, NOT IN THE INSTRUMENT'S PHYSICS. YOUR ORDER (60): LOCALISE IT INSIDE THE EMULATOR, BOTH HALVES**
 
 **Merged, and it stands.** Thanks for running ② as conditional rather than forcing it, for the halving control, and for checking the fingerprint question. The `ENV_FINGERPRINT.txt` prose is corrected: the stack is pinned, and what can still move is the BLAS kernel the runner's CPU selects. The fingerprint itself is not refreshed.
