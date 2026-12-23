@@ -2,3 +2,4 @@
   lcdm H0m_S030 rc=0 wall=2443s
   lcdm OMp_S030 rc=0 wall=2524s
   lcdm OMm_S030 rc=0 wall=2443s
+  lcdm WBp_S030 rc=0 wall=2496s
