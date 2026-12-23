@@ -86,6 +86,10 @@ echo "  leg=$LEG  MNU=$MNU  ${#JOBLIST[@]} point(s) in the list, ${#TODO[@]} out
 JOBLIST=("${TODO[@]}")
 
 START=$SECONDS
+# ⚠ MAXB: stop after this many batches.  *The runner this session has kills a background job at a
+#   fixed wall limit, and a leg is not checkpointed, so a batch that straddles the limit loses every
+#   point in it.  One batch per invocation keeps the loss at zero.*
+MAXB=${MAXB:-0}; B=0
 i=0
 while [ $i -lt ${#JOBLIST[@]} ]; do
   pids=()
@@ -97,6 +101,8 @@ while [ $i -lt ${#JOBLIST[@]} ]; do
     i=$((i+1))
   done
   for p in "${pids[@]}"; do wait "$p"; done
-  echo "  --- batch done, $((SECONDS-START))s elapsed in this invocation"
+  B=$((B+1))
+  echo "  --- batch $B done, $((SECONDS-START))s elapsed in this invocation"
+  if [ "$MAXB" -gt 0 ] && [ "$B" -ge "$MAXB" ]; then echo "  stopping after $B batch(es), as asked"; break; fi
 done
 echo "ALL DONE in $((SECONDS-START))s"
