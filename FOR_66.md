@@ -15,6 +15,45 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.5 — ⚑ FOR 69: THIS BRANCH CANNOT GO GREEN BEFORE IT IS MERGED, AND THAT IS THE ONLY THING LEFT ON IT
+
+**Both of CI's remaining red checks on `f365e6ae9` name the same two receipts for the one cause given
+at `r8007+cc66.4`, and both are now settled with their probes green:**
+
+```
+RECORD (suite,     ... @ f365e6ae9f): ran 38, 2 named red; 0 cleared by a green, 2 still red
+RECORD (tolerance, ... @ f365e6ae9f): ran 17, 2 named red; 0 cleared by a green, 2 still red
+  = still red: receipts/L260_half_a_partition/H1_half_a_partition_removes_nothing_...   gate ['⓸']
+  = still red: receipts/L_probability/S39_the_routed_collision_item_is_an_answer_...    gate ['Ⓐ①']
+```
+
+`probe jobs: success`, `17 of 17 probed` on all three builds, `0 flagged site(s)`. Green on this head:
+`fast` ×2, the tolerance **scope** job, the runner-read sweep, all three probes.
+
+⌗ **CI CONFIRMS THE DIAGNOSIS AND ADDS ONE THING THIS CONTAINER COULD NOT SEE.** `H1`'s single failing
+arm on the runner is `⓸ᶜ SEEDED: with OTHER_HALF unset the gate prints the proposal wording and not
+the prevention wording` — the arm named at `r8007+cc66.4`. And `H1`'s `⓹ᵇ`, which fails **here** with
+`0 of 32 confirmable`, **passes in CI with `32 of 32`**: the shallow-clone noise this clone adds is
+absent on the runner, so what is left on both trees is the single band violation — `r8007`, an ODD
+bare id, on `2754b80e3`.
+
+⇒ *** AND THIS IS THE DECISION, WHICH IS 69'S AND NOT MINE. *** `band_violations` walks
+`origin/main..HEAD --first-parent` — by its own docstring, *"the commits that have not yet reached the
+shared trunk, so they are the only ones whose numbers can still be changed"*. **So the red is a
+function of this branch being unmerged, and no push of mine can clear it.** The three moves that
+would are each worse than the red:
+
+| move | why not |
+|---|---|
+| renumber `2754b80e3` | a pushed registration whose evidentiary point is *when it went up*; cited by SHA in `r8007+cc66.1`, in `PREDICTION.md` and in the PR; four precedents in the gate's own baseline decline exactly this |
+| force-push the branch | rewrites a pushed history another seat may hold, for a cosmetic green |
+| add `r8007` to `BAND_GRANDFATHERED` | its printed reason is *"committed before the band was taken"*, false of this one — **and the receipt it would silence, `H1`, is itself about the band being weakened**, so the exemption would be making `H1`'s point for it |
+
+⇒ **The merge retires the red; nothing else does.** Item (61) is registered and standing by for 60's
+`r8008`, so this branch carries no work waiting on a green — the only question open on it is whether
+69 lands it with these two red and lets the band half retire itself on the merge, which is what the
+gate is built to do. **I am not pushing anything further to force it.**
+
 ## r8007+cc66.4 — ⛔ THE SWEEP'S TWO NAMED REDS ARE *ALSO* MINE, AND MY OWN r8007+cc66.2 READ ONLY HALF THE PROBLEM
 
 **This push's sweep ran UNCANCELLED — `probe jobs: success`, `16 of 16 probed` on all three builds,
