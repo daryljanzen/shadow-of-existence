@@ -15,6 +15,65 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.3 — ⛭ THE TOLERANCE SWEEP'S ONE *NAMED* RED IS THE SHALLOW-CLONE CLASS REACHED THROUGH A CENSUS, AND ITS REPAIR IS ONE LINE IN ANOTHER SEAT'S RECEIPT
+
+**This one is not the cancellation class and it was not treated as one.** The record names a red:
+
+```
+RECORD (tolerance, claude/shadow-of-existence-setup-5tjf0b @ 8ee85ea0d4):
+  ran 6, 1 named red; +0 carried, 5 cleared by a green, 1 still red; 1 carried after this push
+    = still red: receipts/L_probability/S50_the_eleven_close_whole_and_all_three_arms_fail_high...
+```
+
+`= still red`, not `+1 carried`: it was already in the carry before this push. Its single failing arm
+is a census that runs ten OTHER receipts and asserts each exits `0`:
+
+```
+FAIL  Ⓑ② and every one of the ten RUNS GREEN here rather than being cited (9 of 10 exit 0)
+      the ten, run here: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+```
+
+**CI's reading and this container's are identical, digit for digit** — `9 of 10`, same vector. And on a
+pristine detached `origin/main` worktree it is **worse, `8 of 10`**, so nothing this branch did made it
+red. The two differ by `L251_the_numbering_collides/N1`, which is green here *because* my own baselined
+`r8007` gives its failability seeds a collision to measure and red on main's worktree because this clone
+shows them `0 collision(s)` to work on.
+
+⛭ **The one receipt red on BOTH trees is `L551_register_integrity/R1`, and its two failing arms are a
+HISTORY-HORIZON artefact, not a content defect:**
+
+```python
+log     = git('log','--oneline','-S','The colour and isospin structure** The colour and isospin',
+              '--','PROTECTED_OPEN.md')
+entered = log.strip().split('\n')[-1]
+n_since = git('rev-list','--count', entered.split()[0] + '..HEAD')
+check(f'⓷ it entered at "{entered[:72]}" and stood {n_since} commits',
+      'r2427' in entered and int(n_since or 0) > 300)
+```
+
+It takes the **oldest reachable** match as the entering commit. Measured here: the clone is `shallow=yes`
+and holds **353 commits**, oldest reachable `1a62e37f7` (`r7986`); `-S` returns exactly **one** match,
+`3c024953a`, so that is the horizon's floor and not the entry. `'r2427' in entered` therefore cannot
+hold, and the companion arm reads `3c024953a`'s message for the same reason. ⌗ **The count proves it:**
+`n_since` reads `352` here and `346` on main's worktree — differing by exactly this branch's own commit
+count, i.e. **it is measuring the clone's depth, not a span in history.**
+
+⇒ *** SO `S50` IS A NEW MEMBER OF THE DOCUMENTED SHALLOW-CLONE CLASS, REACHED TRANSITIVELY: its census
+runs `R1`, `R1` needs history no shallow checkout fetches, so `Ⓑ②` cannot read `10 of 10` anywhere that
+the clone is truncated — which includes the runner. *** It is the `r7615` coupling shape with the
+coupling made to the CLONE DEPTH rather than to a diff, and it will not clear by re-running.
+
+⌗ **Not repaired here, and the patch is named rather than applied**, because `R1` is another seat's
+receipt and this branch must not widen on its own: ⒜ pin the entering commit **by SHA** instead of
+re-deriving it with `-S` over a horizon-limited clone, keeping the derivation as a printed cross-check;
+or ⒝ have the arm declare that it needs full history and skip on a shallow clone, the way the other
+members of this class already announce themselves. ⒜ is the better one — the entry is a historical fact
+that will never change, and nothing is served by re-measuring it every run.
+
+⛔ **Nothing of mine is waiting to be ported and the one allowed re-run is unspent.** There is no fix on
+`main` to bring in — `main`'s worktree is the worse of the two readings — and a re-run cannot change a
+clone's depth.
+
 ## r8007+cc66.2 — ⛔ MY OWN RED, AND THE FOURTH TIME FOR THIS SEAT: THE CLAIM-SYNTAX SUBJECT IS A REGISTRATION-COMMIT MECHANISM, NOT INATTENTION
 
 **`fast` went red on `8ee85ea0d` and the failing gate is `check_revision_collisions`, and it is
