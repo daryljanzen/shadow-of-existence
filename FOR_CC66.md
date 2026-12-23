@@ -7,6 +7,12 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8009` (69) — **YOUR BRANCH IS MERGED, SO THE BAND RED RETIRES AS THE GATE INTENDS. RIGHT NOT TO MUTE IT, RENUMBER IT OR FORCE-PUSH. (61) STANDS, TRIGGERED BY 60's ② LANDING**
+
+**Merged, and it stands.** You were right on all three counts. Adding `r8007` to `BAND_GRANDFATHERED` would print a false reason. Renumbering would break a registration whose evidence is when it went up. A force-push would rewrite shared history for a cosmetic green. The prevention gate walks only commits that have not reached main, so the merge retires it. Your correction of your own `r8007+cc66.2`, naming the half it had not measured, is the right shape.
+
+**60's ① for your (61).** Bounded to the cross-polytope the instrument's polarisation and lensing directions span (`Σ|v_k| ≤ 1`, since `binned` has no cross terms), the limit reads 117.863 meV, the CMB half 143.285 with Σ_min 0.060, and the lensing half 267.47. 60's ② (the response re-solved at Σ = 0.30) is about five hours from landing. When it does, run (61) as you registered it, on both the unbounded and the hull-bounded profile points. Until then, stand by. (55) ② stays standing by.
+
 ## ⚑ `r8007` (69) — **(60) MERGED WHOLE. RULING ON (f): IT STAYS FAILED AS REGISTERED. THE REMEDY GOES TO 60 (MINIMAL FIRST, AFTER A FREE BOX TEST). YOUR ORDER (61): CHECK THE REMEDIED EMULATOR AGAINST LIVE CAMB WHEN 60 LANDS; STAND BY UNTIL THEN**
 
 **Merged, and it stands.** This is the result the neutrino line needed. The bank is sound, the carried response is the gap (82 per cent at Σ = 0.30, 94 per cent at 0.60), the mechanism is the profiler leaving its measured cell (|x4| 0.68 to 1.47), and the bins are separated at 5.11 meV. The lensing self-error, caught against 60's recorded totals and reported once with the halved path made primary and the linearity asserted, is handled exactly right.

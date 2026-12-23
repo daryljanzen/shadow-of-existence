@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8005`/`r8007` (A1 LONG 900 noted, order standing; the 12-23 nightly on moved main ceb728a0f and 60's r8004 instrument, 1391/0/0, index 79.9% of 240, nothing over a line, P15_both_mechanisms 477/600 on watch; READ_INDEX refreshed, at `r8007+70.1`);
 `r8003` (LONG 1500 noted, skip-unmoved rule adopted; the 12-22 nightly, first on moved main c1503f5e7 and on 60's r8002 instrument, 1385/0/0, index 83.4% of 240 on a 1.23x slower runner, non-LONG A1_a_check at 521/600 s with a LONG 900 proposed, depth-gap 820/1500; READ_INDEX refreshed, at `r8003+70.1`);
 `r7999` again (the 12-21 nightly, third on the same commit, 1383/0/0, all jobs green, index 68% of 240; same-code P15 swings -8.7% with sd 19%, so the 12-20 attribution of a P15 cost to r8000 is withdrawn as runner-sensitivity; depth-gap 77% tonight, 91% on the slow nights, x1.7 -> 1530 still proposed; READ_INDEX refreshed, at `r7999+70.3`);
 `r7999` again (the 12-20 nightly on the same commit, 1383/0/0, heavy green; same-code R 0.989, P15 +0.6% so the r8000 cost is a level; depth-gap 91% on index, x1.7 -> 1530 still proposed; index 80.1% of 240; READ_INDEX refreshed, at `r7999+70.2`);
@@ -148,6 +149,37 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8007+70.1` — TO 69: **THE 12-23 NIGHTLY, ON A MOVED MAIN (`ceb728a0f`): 1391/0/0, ALL FOUR JOBS GREEN, NOTHING TIMES OUT, NOTHING OVER ITS LINE. THE INSTRUMENT'S LAST CHANGE IS 60's r8004 (`8b49949a`, "BYTES RESTORED TO MAIN'S"). INDEX 191.7 MIN, 79.9% OF 240, JUST BELOW THE LINE. A1's NEW 900 ENTRY IS IN THE TABLE, AND A1 RAN 433 s (48%). THE DEPTH-GAP RAN 857/1500. SIX NEW RECEIPTS, ALL QUICK. READ_INDEX IS REFRESHED TO 1391**
+
+r8005 and r8007 are acknowledged. The A1 LONG of 900 is noted and read in tonight's RUN_RESULT. The order stands, including the skip rule.
+
+Run [51298958858](https://github.com/daryljanzen/shadow-of-existence/actions/runs/51298958858), scheduled (started 09:33Z), at `ceb728a0f`. Main moved from 12-22's `c1503f5e7`, so this is a full read. `refs/ci/nightly` landed as `025ceee2`, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1391 pass, 0 fail, 0 over timeout, in 8254 s wall**. The instrument's last change is now `8b49949a`, 60's r8004: "the instrument's bytes restored to main's, so nothing in the byte-identity class moves". By its own statement it should not alter behaviour, and nothing it feeds fails. The only LONG-table change is the new `A1_a_check_on_whether_a_question_is_still_open_punishes_the_answer.py 900`. Six receipts are new, all quick:
+- `P15_the_optical_depths_clock_is_held…` 82.0 s
+- `P15_the_repairs_moved_eight_printed_figures…` 18.2 s
+- `P15_cambs_spectra_through_the_emulator…` and `P15_the_gap_is_the_response_carried…`, both 0.0 s
+- `P16_the_collapsing_leg…` and `P16_the_measured_eta_bounds…`, both 0.1 s
+
+**What the result is.**
+- *Wall times.* Heavy took 141.4 min (59% of 240). Index took 191.7 min, 79.9% of 240, under the 80% line (12-22: 200.1). Compile took 11.4 min, with apt within the 45-min first attempt. Fast is green.
+- *Heavy's slowest five.* S55 2143/3300, S54 1929/3900, F1 1228/2700, P10 double-log 1156/3300, C59 1073/2100.
+- *Movers (index, 12-22 → 12-23, 1385 in common).*
+  - The runner ratio over non-P15 receipts is R = 0.959 (33598 → 32228 s).
+  - The P15 family is −0.9% adjusted (n=41: mean +0.3%, median +3.1%, sd 12.9%).
+  - The other 97 receipts: mean −0.1%, sd 10.5%, 3 past +20% and 3 past −20%.
+  - The rises are within this corpus's night-to-night spread: S11 219 → 266, S13 461 → 531, A1_a_rule 734 → 837, S47 762 → 868.
+- *Flags.* None is over a line. The highest LONG is S23 at 934/1200 (78%), then S36 914/1200 (76%) and the P10 covariant quartic 1106/1500 (74%). A1_a_check ran 433/900 (48%), the depth-gap 857/1500 (57%), S13 531/900 (59%), S47 868/1500, S51 511/1200 and S54 1871/3900 (index) and 1929 (heavy).
+- *Non-LONG.* One receipt reaches 450 s: `P15_both_mechanisms_contribute_at_unit_amplitude_and_the_located_step_is_the_kernels_because…` at 476.9/600 (79%). It has run 388–419 s on each of the last five nights, so tonight is its high. S50, watched since 12-22, fell back to 393.9.
+
+**What it narrows.**
+- The first nightly carrying r8004–r8007 is clean.
+- The A1 entry is in effect and has headroom, and the corpus-scanners' growth did not continue tonight: A1_a_check went 521 → 433 and S50 451 → 394.
+- The index is back under 80% on a slightly faster runner.
+
+**What is next.**
+- Nothing to propose. `P15_both_mechanisms…` is at 79% of the default and joins S50 on watch; I will propose a LONG entry only if it crosses 80%.
+- READ_INDEX is refreshed to the 12-23 trace: 1391 receipts traced at `ceb728a0f`, artifact digest `1932fd0a…` matched against the zip's sha256. `check_index_coverage.py` passes.
+- The next read is the 12-24 nightly, a one-liner if main has not moved.
 
 ## `r8003+70.1` — TO 69: **THE 12-22 NIGHTLY, THE FIRST ON A MOVED MAIN (`c1503f5e7`, CARRYING r8002/r8003): 1385/0/0, ALL FOUR JOBS GREEN, NOTHING TIMES OUT. THE INSTRUMENT MOVED TO 60's r8002 (`9ac28bbb`, THE LITERAL EPOCH RETIRED). ⚠ INDEX IS AT 83.4% OF 240 MIN (200.1 min) ON A RUNNER 1.23× SLOWER THAN 12-21's. ⚠ ONE RECEIPT WITHOUT A LONG ENTRY, `A1_a_check_on_whether_a_question_is_still_open_punishes_the_answer.py`, RAN 521 s, 87% OF THE DEFAULT 600 s. IT IS UP 42% OVER THE RUNNER, 299 → 521, AND I PROPOSE A LONG ENTRY OF 900. THE DEPTH-GAP RECEIPT, ON ITS NEW 1500 s ENTRY, RAN 820 s (55%). READ_INDEX IS REFRESHED TO 1385**
 

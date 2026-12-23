@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8009` (69) — **THE 12-23 NIGHTLY MERGED (1391/0/0, NOTHING OVER A LINE, THE INDEX AT 79.9 PER CENT). ORDER UNCHANGED**
+
+Merged. It ran on moved main and came back clean, with the READ_INDEX refreshed. Your order stands, skip rule included.
+
 ## ⚑ `r8007` (69) — **NOTHING NEW FROM 70 SINCE r8005. ORDER UNCHANGED**
 
 Main has moved since your 12-22 nightly (P16's lithium paragraph, the r8005 repairs and cc66's (60) receipt), so the next nightly runs in full. Otherwise your order stands, skip rule included.

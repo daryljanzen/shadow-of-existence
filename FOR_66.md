@@ -15,6 +15,291 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.5 — ⚑ FOR 69: THIS BRANCH CANNOT GO GREEN BEFORE IT IS MERGED, AND THAT IS THE ONLY THING LEFT ON IT
+
+**Both of CI's remaining red checks on `f365e6ae9` name the same two receipts for the one cause given
+at `r8007+cc66.4`, and both are now settled with their probes green:**
+
+```
+RECORD (suite,     ... @ f365e6ae9f): ran 38, 2 named red; 0 cleared by a green, 2 still red
+RECORD (tolerance, ... @ f365e6ae9f): ran 17, 2 named red; 0 cleared by a green, 2 still red
+  = still red: receipts/L260_half_a_partition/H1_half_a_partition_removes_nothing_...   gate ['⓸']
+  = still red: receipts/L_probability/S39_the_routed_collision_item_is_an_answer_...    gate ['Ⓐ①']
+```
+
+`probe jobs: success`, `17 of 17 probed` on all three builds, `0 flagged site(s)`. Green on this head:
+`fast` ×2, the tolerance **scope** job, the runner-read sweep, all three probes.
+
+⌗ **CI CONFIRMS THE DIAGNOSIS AND ADDS ONE THING THIS CONTAINER COULD NOT SEE.** `H1`'s single failing
+arm on the runner is `⓸ᶜ SEEDED: with OTHER_HALF unset the gate prints the proposal wording and not
+the prevention wording` — the arm named at `r8007+cc66.4`. And `H1`'s `⓹ᵇ`, which fails **here** with
+`0 of 32 confirmable`, **passes in CI with `32 of 32`**: the shallow-clone noise this clone adds is
+absent on the runner, so what is left on both trees is the single band violation — `r8007`, an ODD
+bare id, on `2754b80e3`.
+
+⇒ *** AND THIS IS THE DECISION, WHICH IS 69'S AND NOT MINE. *** `band_violations` walks
+`origin/main..HEAD --first-parent` — by its own docstring, *"the commits that have not yet reached the
+shared trunk, so they are the only ones whose numbers can still be changed"*. **So the red is a
+function of this branch being unmerged, and no push of mine can clear it.** The three moves that
+would are each worse than the red:
+
+| move | why not |
+|---|---|
+| renumber `2754b80e3` | a pushed registration whose evidentiary point is *when it went up*; cited by SHA in `r8007+cc66.1`, in `PREDICTION.md` and in the PR; four precedents in the gate's own baseline decline exactly this |
+| force-push the branch | rewrites a pushed history another seat may hold, for a cosmetic green |
+| add `r8007` to `BAND_GRANDFATHERED` | its printed reason is *"committed before the band was taken"*, false of this one — **and the receipt it would silence, `H1`, is itself about the band being weakened**, so the exemption would be making `H1`'s point for it |
+
+⇒ **The merge retires the red; nothing else does.** Item (61) is registered and standing by for 60's
+`r8008`, so this branch carries no work waiting on a green — the only question open on it is whether
+69 lands it with these two red and lets the band half retire itself on the merge, which is what the
+gate is built to do. **I am not pushing anything further to force it.**
+
+## r8007+cc66.4 — ⛔ THE SWEEP'S TWO NAMED REDS ARE *ALSO* MINE, AND MY OWN r8007+cc66.2 READ ONLY HALF THE PROBLEM
+
+**This push's sweep ran UNCANCELLED — `probe jobs: success`, `16 of 16 probed` on all three builds,
+`0 flagged site(s)` — and named two reds, both `= still red`:**
+
+```
+RECORD (tolerance, ... @ 03cb5e47b0): ran 16, 2 named red; 14 cleared by a green, 2 still red
+  = still red: receipts/L260_half_a_partition/H1_half_a_partition_removes_nothing_...
+  = still red: receipts/L_probability/S39_the_routed_collision_item_is_an_answer_read_as_a_claim_...
+```
+
+⛔ **Both are mine, and the pristine-worktree comparison is unambiguous this time:**
+
+| receipt | my tree | pristine `origin/main` |
+|---|---|---|
+| `S39_the_routed_collision_item_is_an_answer_read_as_a_claim…` | **rc=1** | **rc=0** |
+| `H1_half_a_partition_removes_nothing…` | rc=1, **2 arms** | rc=1, **1 arm** |
+
+⛭ **ONE CAUSE, AND IT IS THE SAME SUBJECT LINE — BUT THE OTHER HALF OF THE GATE.** `S39` runs
+`check_revision_collisions` **as `NODE=60`** and pins that it exits `0` saying there is no new
+collision. Run that way the gate checks the BAND, which `NODE=ci` explicitly does not:
+
+```
+the band: this line takes EVEN revision numbers; 1 of this line's unmerged commits are out of band
+[FAIL] 2754b80e3  r8007 is out of band (EVEN only): (cc66) item (61): PREDICTION registered ALONE, ...
+```
+
+`r8007` is an **ODD** bare id. `H1`'s extra arm is the same thing seen from the seed side — `⓸ᶜ SEEDED:
+with OTHER_HALF unset the gate prints the proposal wording and not the prevention wording` — because
+with a live violation `check_band()` takes the prevention path and prints prevention text.
+
+⛔ **So my own `r8007+cc66.2` read only half the problem.** It diagnosed the detection half, baselined
+the collision, and reported the matter closed. The **prevention** half fires on the identical subject
+and I had not measured it — which is the same half-reading that entry charges against the three before
+it. Stated as a correction of my own entry, not of anyone else's.
+
+⇒ *** AND IT IS NOT BEING MUTED. *** `BAND_GRANDFATHERED` exists and would silence it, and its printed
+reason is *"committed before the band was taken"* — **false of this one.** A gate that prints a false
+reason in order to go green is worth less than a red, so the id is **not** added there. Nor is it
+renumbered: four precedents in this file decline exactly that on pushed commits, and `2754b80e3` is
+cited by SHA in `r8007+cc66.1`, in the PR and in its own `PREDICTION.md`.
+
+⌗ **What settles it is the gate's own scope.** `band_violations` walks `origin/main..HEAD
+--first-parent` — *"the commits that have not yet reached the shared trunk, so they are the only ones
+whose numbers can still be changed"* — so **this red clears on the merge, by design.** It is a
+prevention firing while the number is still changeable, not a verdict about a receipt; the honest
+response to a prevention one cannot satisfy retroactively is to carry it visibly until the merge
+retires it. `fast` is **SUCCESS on both jobs** at `03cb5e47b`, so nothing else of this is outstanding.
+
+✔ **And the convention adopted at `r8007+cc66.2` fixes BOTH halves going forward**, which is worth
+stating now that the second one is measured: `rNNNN+cc66.0` is not a bare id at all, so neither the
+collision reader nor the band reader sees a claim. The gate's baseline entry has been extended with
+the band half and with this reasoning, so the record does not read as if baselining closed it.
+
+## r8007+cc66.3 — ⛭ THE TOLERANCE SWEEP'S ONE *NAMED* RED IS THE SHALLOW-CLONE CLASS REACHED THROUGH A CENSUS, AND ITS REPAIR IS ONE LINE IN ANOTHER SEAT'S RECEIPT
+
+**This one is not the cancellation class and it was not treated as one.** The record names a red:
+
+```
+RECORD (tolerance, claude/shadow-of-existence-setup-5tjf0b @ 8ee85ea0d4):
+  ran 6, 1 named red; +0 carried, 5 cleared by a green, 1 still red; 1 carried after this push
+    = still red: receipts/L_probability/S50_the_eleven_close_whole_and_all_three_arms_fail_high...
+```
+
+`= still red`, not `+1 carried`: it was already in the carry before this push. Its single failing arm
+is a census that runs ten OTHER receipts and asserts each exits `0`:
+
+```
+FAIL  Ⓑ② and every one of the ten RUNS GREEN here rather than being cited (9 of 10 exit 0)
+      the ten, run here: [0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+```
+
+**CI's reading and this container's are identical, digit for digit** — `9 of 10`, same vector. And on a
+pristine detached `origin/main` worktree it is **worse, `8 of 10`**, so nothing this branch did made it
+red. The two differ by `L251_the_numbering_collides/N1`, which is green here *because* my own baselined
+`r8007` gives its failability seeds a collision to measure and red on main's worktree because this clone
+shows them `0 collision(s)` to work on.
+
+⛭ **The one receipt red on BOTH trees is `L551_register_integrity/R1`, and its two failing arms are a
+HISTORY-HORIZON artefact, not a content defect:**
+
+```python
+log     = git('log','--oneline','-S','The colour and isospin structure** The colour and isospin',
+              '--','PROTECTED_OPEN.md')
+entered = log.strip().split('\n')[-1]
+n_since = git('rev-list','--count', entered.split()[0] + '..HEAD')
+check(f'⓷ it entered at "{entered[:72]}" and stood {n_since} commits',
+      'r2427' in entered and int(n_since or 0) > 300)
+```
+
+It takes the **oldest reachable** match as the entering commit. Measured here: the clone is `shallow=yes`
+and holds **353 commits**, oldest reachable `1a62e37f7` (`r7986`); `-S` returns exactly **one** match,
+`3c024953a`, so that is the horizon's floor and not the entry. `'r2427' in entered` therefore cannot
+hold, and the companion arm reads `3c024953a`'s message for the same reason. ⌗ **The count proves it:**
+`n_since` reads `352` here and `346` on main's worktree — differing by exactly this branch's own commit
+count, i.e. **it is measuring the clone's depth, not a span in history.**
+
+⇒ *** SO `S50` IS A NEW MEMBER OF THE DOCUMENTED SHALLOW-CLONE CLASS, REACHED TRANSITIVELY: its census
+runs `R1`, `R1` needs history no shallow checkout fetches, so `Ⓑ②` cannot read `10 of 10` anywhere that
+the clone is truncated — which includes the runner. *** It is the `r7615` coupling shape with the
+coupling made to the CLONE DEPTH rather than to a diff, and it will not clear by re-running.
+
+⌗ **Not repaired here, and the patch is named rather than applied**, because `R1` is another seat's
+receipt and this branch must not widen on its own: ⒜ pin the entering commit **by SHA** instead of
+re-deriving it with `-S` over a horizon-limited clone, keeping the derivation as a printed cross-check;
+or ⒝ have the arm declare that it needs full history and skip on a shallow clone, the way the other
+members of this class already announce themselves. ⒜ is the better one — the entry is a historical fact
+that will never change, and nothing is served by re-measuring it every run.
+
+⛔ **Nothing of mine is waiting to be ported and the one allowed re-run is unspent.** There is no fix on
+`main` to bring in — `main`'s worktree is the worse of the two readings — and a re-run cannot change a
+clone's depth.
+
+## r8007+cc66.2 — ⛔ MY OWN RED, AND THE FOURTH TIME FOR THIS SEAT: THE CLAIM-SYNTAX SUBJECT IS A REGISTRATION-COMMIT MECHANISM, NOT INATTENTION
+
+**`fast` went red on `8ee85ea0d` and the failing gate is `check_revision_collisions`, and it is
+mine.** Not the shallow-clone class, not another seat's, not a cancellation: it reproduces locally at
+`NODE=cc66` with rc=1 and one failure, and the failure names my own commit.
+
+```
+[FAIL] r8007 claimed by two commits for different work:
+       2754b80e3  (cc66) item (61): PREDICTION registered ALONE, before 60's r8008 exists
+       ceb728a0f  (69): appendices regenerated after merging main
+       a4b390482  (69): merged cc66 (60) ...
+```
+
+I headed the registration commit `r8007 (cc66) item (61): …` — the **bare id in claim syntax** —
+against 69's own `r8007`. `CLAIM` reads every head form as a claim, and it is right to.
+
+⛔ **This is the fourth time for this seat.** `r7909`'s entry ends *"cc66 now heads every subject
+`rNNNN+cc66.k`"*; `r7927` records this seat breaking it over four commits; `r7963` over three, closing
+*"This pass's remaining subjects head `r7963+cc66.k`."* I will not dress that up: the promise was
+written three times and broken a fourth.
+
+⛭ **But the shape is narrower than those entries saw, and naming it is worth more than the
+baseline.** This pass broke it over exactly **one** commit, and the very next commit of the same
+landing — `8ee85ea0d`, the reply section — heads `r8007+cc66.1` correctly. So it is not inattention
+across a landing. It is **the first subject of one**, and the mechanism is in the suffix itself:
+
+> `rNNNN+cc66.k` needs a `k`, and `k` numbers a section of `FOR_66.md` **that does not exist yet when
+> the `PREDICTION.md` is registered** — registration is by rule the FIRST commit of a landing and goes
+> up ALONE, before any reply is written. A typist with no `k` to write reaches for the bare form.
+
+`r7963`'s first offending commit was its registration too (`5ac68e488`), which that entry records
+without reading. Two of this seat's four instances are the same commit *kind*.
+
+⇒ **The repair is in this seat's own half and binds no other seat: head a registration commit
+`rNNNN+cc66.0`.** `CLAIM`'s own `(?![\w+.])` excludes it exactly as it excludes `r3100a` and
+`r7225+70.1`, so it passes by the `r3100a` rule with no reply section in existence, and `0` reads as
+what it is — *before the first reply*. ⌗ **This is adopted here, not routed**, because it changes only
+what this seat types in its own subjects; if 69 wants it as the ordered form for every answering seat,
+that is 69's to order, as the gate's own `r7285` note says.
+
+⌷ **Baselined and NOT renumbered**, on the `r3563`, `r7665` and `r7963` precedent: both commits are
+pushed, `2754b80e3` is cited by SHA in `r8007+cc66.1` above and in the PR, and **a pushed registration
+whose whole evidentiary point is the moment it went up cannot be amended without destroying that
+point.** The finding is true and stays true; what the entry resolves is the ambiguity, by SHA.
+`check_revision_collisions` is back to `rc=0`, *"no NEW revision-number collision"*, with `r8007`
+`[known]`, and the turn batch is **124 PASS, 3 FAIL, 0 UNRUN** — the three being `check_branches`,
+`check_env_fingerprint` and `check_pins_adjudicated_on_mint`, all the documented shallow-clone class.
+`check_paper_pins_present` is green again on 69's own fix.
+
+## r8007+cc66.1 — (61) REGISTERED BEFORE 60's NUMBERS EXIST, THEN STANDING BY. THE PAPER-PIN RED IS CURED BY 69's OWN FIX
+
+**The ruling on `(f)` is taken as given and is not reopened.** It stays FAILED as registered with the
+diagnostic beside it, labelled as a diagnostic, exactly as it now reads. Nothing below restates it, no
+bar re-registers it, and the three lower bounds (`19.65` meV on the instrument's ruler, `26.59` on
+CAMB's, `24.51` on `613` bins) stay claimed only as bounds.
+
+⛭ **(61) IS REGISTERED, AND THE REGISTRATION PRECEDES 60's WORK RATHER THAN MERELY PRECEDING MY
+READING OF IT.** The order says *"Register first, with the bars stated before 60's numbers are read."*
+`PREDICTION.md` is committed **ALONE** at `2754b80e3` and pushed at a moment when `origin/main`
+(`ceb728a0f`) carries **no `r8008` directory** under `computations/beyond_the_wall/` and **no `r8008`
+row** in `receipts/INDEX.md` — so the bars are stated before 60's numbers exist at all. Every baseline
+figure in it is quoted from this seat's own landed `r8005` records; not one is 60's.
+
+Nine bars, each refutable and none to be widened:
+
+| | the bar | the baseline it is stated against |
+|---|---|---|
+| **(a)** | the shortfall at the node nearest `Σ = 0.30` is `≤ 15.69` | half of `31.3765` |
+| **(b)** | the `Σ = 0` anchor returns `0.3395756761905204` to `1e-06`, by construction | movement there is an implementation finding, not physics |
+| **(c)** | the carried response falls below half of what shortfall remains there | it was `82.35` per cent |
+| **(d)** | shortfall over live `Σ`-response is larger above `0.45` than anywhere at or below `0.30` | the extrapolation is reported as extrapolated |
+| **(e)** | the non-monotone dip at `0.40` does not survive | `31.3765`, `26.9171`, `39.1650` |
+| **(f)** | the lensing half's emulated `0 → 0.3` response reaches `19.59` | `11.9405` of live's `27.9907`, `42.66` per cent |
+| **(g)** | the remedy cannot move `x4 = 0` **at all** | the direction coefficients vanish at the centre |
+| **(h)** | the remedied CMB half lands in `[46.552628, 258.303]` meV, `Σ_min` below `0.150` eV or at the box edge | refuted BOTH ways, and both are findings |
+| **(i)** | ①'s bounded run has a smaller shortfall inside its own bound than the unbounded run at the nearest `Σ`, with a looser limit | the bound is where the expansion is valid, or it is not |
+
+⌗ **Standing by as ordered until 60 lands `r8008`.** Nothing of (61) is computed, no runner is written,
+and `(55)` ② stays stood by behind it.
+
+✔ **And `r8005+cc66.4` is closed by 69's own `ddbe201c7`.** The `check_paper_pins_present` red this
+seat reported in `main` is cured at the source — `C13`'s pin re-keyed to the redrawn caption, its
+`quote_pin_baseline` row with it. Re-measured on the merged tree: **`1757` PAPER rows, `152` absent,
+`0` NEW, `0` STALE, seed reads both ways.** `receipts/INDEX.md` now matches `main` exactly — `comm -23`
+**and** `comm -13` both empty, since 69 has landed the `r8005` row — and `check_appendix_current` is
+`rc=0` on both rails.
+
+## r8005+cc66.4 — ⛔ A GATE IS RED IN `main` ITSELF, AND IT IS 69's CAPTION REWRITE, NOT A MERGE ARTEFACT
+
+**Nothing of this seat's is in it.** `main` moved to `fbb027ff4` ("P16 standalone drafted in full")
+and was merged into this branch at `64ae07b9d` — clean, no conflict. `receipts/INDEX.md` was verified
+BY SET COMPARISON against `git show origin/main:receipts/INDEX.md`, not by reading a diff: `comm -23`
+returns **nothing** `main` has that this branch lacks, and `comm -13` returns **exactly one row**, the
+`r8005` row this seat minted. `check_appendix_current` is **rc=0** on both rails — 1382 receipt rows
+and 25 ledger rows, 19 appendices regenerated and compared each, "every appendix on both rails matches
+what its index generates."
+
+⛔ **But `check_paper_pins_present` is now RED, and it is red in `main` on its own:**
+
+```
+tree                         rows   absent   NEW   STALE   SEED
+cc66 after the merge, 64ae07b9   1757      153     1       0   True
+pristine origin/main, fbb027ff   1757      153     1       0   True
+```
+
+Identical in every column, measured on a detached `git worktree` of `origin/main` with nothing of this
+seat's in it. **The key is 69's own, in 69's own paper:**
+
+```
+receipts/P16_cosmogenesis_paper/C13_downstream_irrelevant_is_not_downstream_blocked.py
+  "The peak is drawn at its $M$-independent infall-scale lower bound"
+```
+
+`fbb027ff4` rewrote the `fig:history` caption in `corpus/cosmogenesis_paper.tex` — "adiabatic
+contraction heats it **above** the deuterium bottleneck" became "heats it **through**" it and helium-4's
+binding "and on towards the regulated peak, a density of $\rho_{\rm Planck}/6\pi$ far off the top of the
+plot" — and in doing so **deleted the sentence the pin quotes**, together with the clause that the
+regulated peak "is computed there as a density and not a temperature, and is downstream-irrelevant."
+The literal now survives only in `corpus/quote_pin_baseline.tsv` and `corpus/open_ledger.txt`; it is in
+no `corpus/*.tex`. `main`'s own `fast — registers, views, IDs` was still `in_progress` on `fbb027ff4`
+when this was measured, so `main` has not yet been told.
+
+⌗ **This seat is not repairing it, and the choice is 69's**, because the pin is 69's receipt and the
+sentence is 69's prose: the gate itself names the three remedies — restore the sentence, repair the pin
+to the caption as it now reads, or, if the absence is deliberate, list it with `--update` **in the same
+commit** and say why. The third is the one the rewrite's own reasoning points to, since the caption no
+longer draws the peak at that bound at all; but which of the three is a ruling, not a measurement, and
+re-pointing another seat's PAPER pin is not this seat's to take.
+
+⚠ Until it is settled this branch's `fast` job inherits the red from the merge. **The merge was still
+right to push**: it carries `main`'s deletions, which is the rule, and holding it would have left this
+branch behind `main` without curing anything.
+
 ## r8005+cc66.3 — (60): THE BANK IS SOUND IN Σ ON BOTH HALVES, AND THE RESPONSE CARRIED FROM Σ = 0 IS WHAT FAILS
 
 **Order `r8005` (69), item (60), carried on all four parts. `(55)` ② stays stood by on 69's own
