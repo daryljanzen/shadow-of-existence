@@ -2763,9 +2763,20 @@
    }
   },
   "tolerance": {
+   "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51313251833",
+    "since": "ad4c6bf7802e2be49ba8c423ec586aaae55f53e9",
+    "unmeasured": true
+   },
+   "receipts/L259_the_distance_from_the_present/D1_a_check_pinned_to_a_distance_from_the_present_is_pinned_to_the_present.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51313251833",
+    "since": "ad4c6bf7802e2be49ba8c423ec586aaae55f53e9",
+    "unmeasured": true
+   },
    "receipts/L559_the_registry_from_files_inward/O1_the_registry_was_turned_outward_and_the_arrow_still_pointed_one_way.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
-    "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde"
+    "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
+    "unmeasured": true
    },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
@@ -3167,6 +3178,11 @@
     "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51313251833",
+    "since": "ad4c6bf7802e2be49ba8c423ec586aaae55f53e9",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
     "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
@@ -3372,6 +3388,11 @@
     "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_shear_coefficient_derived_not_remembered.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51313251833",
+    "since": "ad4c6bf7802e2be49ba8c423ec586aaae55f53e9",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_signatures_tail_tilt_is_far_outside_the_skys_on_the_joint_planck_act_arm_and_an_effective_multipole_is_not_a_support.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
     "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
@@ -3489,7 +3510,8 @@
    },
    "receipts/P17_geometric_core_paper/P17_the_frontier_item_is_a_result_and_the_cosmogenesis_paper_reaches_it_the_other_way.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
-    "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde"
+    "since": "36acc3dcdb77491f4d976400a6cc178c8fa80dde",
+    "unmeasured": true
    },
    "receipts/P18_CR_synthesis/P18_every_figure_traces_to_its_companion_and_the_two_defects_are_a_superseded_acoustic_cluster_and_a_register_count_from_a_retired_document.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51304736650",
