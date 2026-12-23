@@ -985,16 +985,5 @@
     "since": "48e7fe2c118a90d81118c200ab8f7d399ee51005"
    }
   }
- },
- "main": {
-  "suite": {
-   "receipts/P16_cosmogenesis_paper/C13_downstream_irrelevant_is_not_downstream_blocked.py": {
-    "gates": [
-     "with the peak placed: \"The peak is drawn"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51251036071",
-    "since": "fbb027ff45364471a70532b77e5648dac239ac36"
-   }
-  }
  }
 }
