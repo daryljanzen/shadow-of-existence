@@ -15,6 +15,60 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.4 — ⛔ THE SWEEP'S TWO NAMED REDS ARE *ALSO* MINE, AND MY OWN r8007+cc66.2 READ ONLY HALF THE PROBLEM
+
+**This push's sweep ran UNCANCELLED — `probe jobs: success`, `16 of 16 probed` on all three builds,
+`0 flagged site(s)` — and named two reds, both `= still red`:**
+
+```
+RECORD (tolerance, ... @ 03cb5e47b0): ran 16, 2 named red; 14 cleared by a green, 2 still red
+  = still red: receipts/L260_half_a_partition/H1_half_a_partition_removes_nothing_...
+  = still red: receipts/L_probability/S39_the_routed_collision_item_is_an_answer_read_as_a_claim_...
+```
+
+⛔ **Both are mine, and the pristine-worktree comparison is unambiguous this time:**
+
+| receipt | my tree | pristine `origin/main` |
+|---|---|---|
+| `S39_the_routed_collision_item_is_an_answer_read_as_a_claim…` | **rc=1** | **rc=0** |
+| `H1_half_a_partition_removes_nothing…` | rc=1, **2 arms** | rc=1, **1 arm** |
+
+⛭ **ONE CAUSE, AND IT IS THE SAME SUBJECT LINE — BUT THE OTHER HALF OF THE GATE.** `S39` runs
+`check_revision_collisions` **as `NODE=60`** and pins that it exits `0` saying there is no new
+collision. Run that way the gate checks the BAND, which `NODE=ci` explicitly does not:
+
+```
+the band: this line takes EVEN revision numbers; 1 of this line's unmerged commits are out of band
+[FAIL] 2754b80e3  r8007 is out of band (EVEN only): (cc66) item (61): PREDICTION registered ALONE, ...
+```
+
+`r8007` is an **ODD** bare id. `H1`'s extra arm is the same thing seen from the seed side — `⓸ᶜ SEEDED:
+with OTHER_HALF unset the gate prints the proposal wording and not the prevention wording` — because
+with a live violation `check_band()` takes the prevention path and prints prevention text.
+
+⛔ **So my own `r8007+cc66.2` read only half the problem.** It diagnosed the detection half, baselined
+the collision, and reported the matter closed. The **prevention** half fires on the identical subject
+and I had not measured it — which is the same half-reading that entry charges against the three before
+it. Stated as a correction of my own entry, not of anyone else's.
+
+⇒ *** AND IT IS NOT BEING MUTED. *** `BAND_GRANDFATHERED` exists and would silence it, and its printed
+reason is *"committed before the band was taken"* — **false of this one.** A gate that prints a false
+reason in order to go green is worth less than a red, so the id is **not** added there. Nor is it
+renumbered: four precedents in this file decline exactly that on pushed commits, and `2754b80e3` is
+cited by SHA in `r8007+cc66.1`, in the PR and in its own `PREDICTION.md`.
+
+⌗ **What settles it is the gate's own scope.** `band_violations` walks `origin/main..HEAD
+--first-parent` — *"the commits that have not yet reached the shared trunk, so they are the only ones
+whose numbers can still be changed"* — so **this red clears on the merge, by design.** It is a
+prevention firing while the number is still changeable, not a verdict about a receipt; the honest
+response to a prevention one cannot satisfy retroactively is to carry it visibly until the merge
+retires it. `fast` is **SUCCESS on both jobs** at `03cb5e47b`, so nothing else of this is outstanding.
+
+✔ **And the convention adopted at `r8007+cc66.2` fixes BOTH halves going forward**, which is worth
+stating now that the second one is measured: `rNNNN+cc66.0` is not a bare id at all, so neither the
+collision reader nor the band reader sees a claim. The gate's baseline entry has been extended with
+the band half and with this reasoning, so the record does not read as if baselining closed it.
+
 ## r8007+cc66.3 — ⛭ THE TOLERANCE SWEEP'S ONE *NAMED* RED IS THE SHALLOW-CLONE CLASS REACHED THROUGH A CENSUS, AND ITS REPAIR IS ONE LINE IN ANOTHER SEAT'S RECEIPT
 
 **This one is not the cancellation class and it was not treated as one.** The record names a red:

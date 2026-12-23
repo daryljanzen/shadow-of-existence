@@ -353,6 +353,19 @@ BASELINE = {
             #:     the PR, and a pushed registration whose whole evidentiary point is the moment it went up
             #:     cannot be amended without destroying that point.  The finding is TRUE and stays true;
             #:     what this entry resolves is the ambiguity, with the four SHAs above.*
+            #:   ⛔⛭ ** AND BASELINING CLOSED ONLY THE DETECTION HALF.  THE PREVENTION HALF STILL FIRES ON
+            #:     THE SAME SUBJECT, AND IT IS RIGHT TO. **  *`r8007` is an ODD bare id, so `check_band()`
+            #:     under `NODE=60` names `2754b80e3` as out of band -- measured, with `S39` (which runs this
+            #:     gate as `NODE=60` itself) and `L260/B1`'s sibling `H1` ⓸ᶜ going red on this branch and
+            #:     green on `origin/main`.  The first entry above read the collision and did not measure
+            #:     this, which is the same half-reading it charges.*
+            #:   ⇒ *** NOT GRANDFATHERED, DELIBERATELY: `BAND_GRANDFATHERED`'s printed reason is
+            #:       "committed before the band was taken", which is FALSE of this one, and a gate that
+            #:       prints a false reason to go green is worth less than a red.  `band_violations` walks
+            #:       `origin/main..HEAD --first-parent`, so this clears ON THE MERGE by the gate's own
+            #:       design -- it is a prevention, not a verdict, and muting a prevention is the one
+            #:       repair that cannot be right.  The adopted `rNNNN+cc66.0` silences BOTH halves for
+            #:       the future, a suffixed id being no bare id at all. ***
             'r8007',
             'r6853',      # ⛭ r6855 (66), ATTRIBUTION CORRECTED r6857 on 60's report: the other
                           #   r6853 is NODE 64's (aafa3939), not node 60's -- 66 named 60 twice and
