@@ -12,10 +12,8 @@
 
 % =====================================================================
 % STANDALONE OF P16 (corpus/cosmogenesis_paper.tex), for Phys. Rev. D.
-% Companion of resources/P15_standalone/cosmology_prd.tex, which cites
-% this paper as JanzenCosmogenesis; that entry takes this paper's title
-% when the title is final.
-%
+% Companion of resources/P15_standalone/cosmology_prd.tex, which it
+% cites as JanzenP15.
 % =====================================================================
 
 \begin{document}
@@ -94,7 +92,7 @@ The ball of Eq.~\eqref{eq:closed} turns around and recollapses exactly when $A\l
 A turnaround is a zero of the right-hand side, which exists exactly when $f(a)=A/a+a^{2}/\alpha^{2}$ dips to $1$. Its minimum is at $a_*^{3}=A\alpha^{2}/2$, where $A/a_*=2a_*^{2}/\alpha^{2}$ and $f(a_*)=3a_*^{2}/\alpha^{2}=3(A/2)^{2/3}\alpha^{-2/3}$. So $f(a_*)\le1$ exactly when $A\le2\alpha/3\sqrt3$. The Nariai member has $M=\alpha/3\sqrt3$, so $2M=2\alpha/3\sqrt3$.
 \end{proof}
 
-At the bound the minimum sits at $a_*=\alpha/\sqrt3$, and the ball is the Einstein static universe, whose instability Eddington showed~\cite{Eddington1930}; $\alpha/\sqrt3$ is also the radius at which the Nariai member's two horizons coincide. The static counterpart is known: at $\Lambda=4\pi\rho_0$, the Einstein-static value, a static ball of constant density cannot be joined to Schwarzschild--de~Sitter, and the Nariai solution is the exterior it takes~\cite{Boehmer2004}. A ball cut at polar angle $\chi_0$ of its three-sphere has exterior mass $M=\tfrac43\pi\rho(a\sin\chi_0)^{3}=\tfrac12A\sin^{3}\chi_0\le\tfrac12A$, so a ball that recollapses has a sub-Nariai exterior. Radiation, which the progenitor carries at $\rho_r/\rho_m\lesssim10^{-3}$ at turnaround, makes the ball easier to collapse and does not move the threshold at that fraction~\cite{JanzenCR}. \emph{Every progenitor is therefore sub-Nariai}, which is the regime in which the Schwarzschild--de~Sitter family has three horizon roots and the construction of Ref.~\cite{JanzenP7} applies.
+At the bound the minimum sits at $a_*=\alpha/\sqrt3$, and the ball is the Einstein static universe, whose instability Eddington showed~\cite{Eddington1930}; $\alpha/\sqrt3$ is also the radius at which the Nariai member's two horizons coincide. The static counterpart is known: at $\Lambda=4\pi\rho_0$, the Einstein-static value, a static ball of constant density cannot be joined to Schwarzschild--de~Sitter, and the Nariai solution is the exterior it takes~\cite{Boehmer2004}. A ball cut at polar angle $\chi_0$ of its three-sphere has exterior mass $M=\tfrac43\pi\rho(a\sin\chi_0)^{3}=\tfrac12A\sin^{3}\chi_0\le\tfrac12A$, so a ball that recollapses has a sub-Nariai exterior. Radiation, which the progenitor carries at $\rho_r/\rho_m\lesssim10^{-3}$ at turnaround, makes the ball easier to collapse and does not move the threshold at that fraction~\cite{JanzenCR}. \emph{Every progenitor is therefore sub-Nariai}, which is the regime in which the Schwarzschild--de~Sitter metric has distinct black-hole and cosmological horizons and the construction of Ref.~\cite{JanzenP7} applies.
 
 \subsection{The compression is adiabatic}
 
@@ -146,11 +144,17 @@ A freeze-out is the departure of an abundance from equilibrium when its governin
 
 \subsection{Total dissociation}
 
-The window is crossed twice, once on the way in and once on the way out, and on the way in the plasma passes every binding threshold (Table~\ref{tab:thresholds}). With of order $10^{9}$ photons per baryon, the Planck tail destroys a nucleus well below $B/k$, where the photons above its binding energy $B$ fall to one per baryon, $B/kT\simeq\ln(1/\eta)=21.2$: at $T_9\simeq1.2$ for deuterium and $15.5$ for helium-4. That is the temperature at which the tail stops destroying a nucleus as fast as it forms. The equilibrium abundance, which carries the entropy of the free nucleons as well, turns over lower, at $\TD\simeq0.07$~MeV for deuterium, the bottleneck of the standard calculation. Every nucleus the progenitor's stars built is therefore destroyed on the way in, and the expanding leg begins from free neutrons and protons in weak equilibrium.
+The window is crossed twice, once on the way in and once on the way out, and on the way in the plasma passes every binding threshold (Table~\ref{tab:thresholds}). With of order $10^{9}$ photons per baryon, the Planck tail destroys a nucleus well below $B/k$, where the photons above its binding energy $B$ fall to one per baryon, $B/kT\simeq\ln(1/\eta)=21.2$: at $T_9\simeq1.2$ for deuterium and $15.5$ for helium-4. That is the temperature at which the tail stops destroying a nucleus as fast as it forms. The equilibrium abundance, which carries the entropy of the free nucleons as well, turns over lower, at $\TD\simeq0.07$~MeV for deuterium, the bottleneck of the standard calculation. Every nucleus the progenitor's stars built is therefore destroyed on the way in, and the expanding leg begins from free neutrons and protons in weak equilibrium. Figure~\ref{fig:history} shows the whole history.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_history.pdf}
+\caption{The local temperature of the infalling matter along its worldline (schematic in time). Adiabatic compression carries it through the deuterium bottleneck (dashed) and helium-4's binding (dash-dot) at densities no progenitor's mass enters, and on towards the regulated peak far off the top of the plot (Sec.~\ref{sec:peak}). Past the branch point the expansion cools it back through the window, where deuterium freezes out (open circle).}
+\label{fig:history}
+\end{figure}
 
 \subsection{The peak is an erasure}
 
-The same statement can be put as a test that could have failed. Pushing several very different initial compositions through one thermal lap returns a single final composition, which carries no information about the input, while the baryon number, carried as a state variable rather than imposed, exits unchanged. Run with a peak below the binding thresholds, the same network transmits the input composition instead~\cite{JanzenCR}. The erasure belongs to the totality of the dissociation, and not to the model: \emph{the progenitor's stellar processing leaves no trace in the light elements}, which answers objection~(a).
+The same statement can be put as a test that could have failed. Pushing several very different initial compositions through one compression and re-expansion returns a single final composition, which carries no information about the input, while the baryon number, carried as a state variable rather than imposed, exits unchanged. Run with a peak below the binding thresholds, the same network transmits the input composition instead~\cite{JanzenCR}. The erasure belongs to the totality of the dissociation, and not to the model: \emph{the progenitor's stellar processing leaves no trace in the light elements}, which answers objection~(a).
 
 \section{What crosses: baryon number and the entropy per baryon}\label{sec:crosses}
 
@@ -160,7 +164,7 @@ Total dissociation destroys nuclear binding but not baryon number, which the net
 
 \subsection{The entropy per baryon is an adiabatic invariant}
 
-Baryon number protects the numerator of $\eta=n_b/n_\gamma$; photon number is not conserved, and the peak is where the bath is reprocessed. What protects the ratio is the adiabatic invariance of $s/n_b$, since $n_\gamma/n_b=(s/n_b)/(s/n_\gamma)$ with $s/n_\gamma=\pi^{4}g_{*s}/45\zeta(3)=7.04$ after electron--positron annihilation. The invariance is quantitative. Erasing the composition adds a few bits, four bits being $4\ln2=2.77$ per baryon, and thermalizing the infall energy adds at most $3.60$ per baryon above $174$~MeV (Sec.~\ref{sec:peak}), against $s/n_b=1.15\times10^{10}$. \emph{So the passage destroys every bit of the composition while changing $\eta$ by at most $5.5\times10^{-10}$ of itself.} An adiabatic invariant, not a conservation law, carries $\eta$ across, and it can because $\eta$ is small.
+Baryon number protects the numerator of $\eta=n_b/n_\gamma$; photon number is not conserved, and the peak is where the bath is reprocessed. What protects the ratio is the adiabatic invariance of $s/n_b$, since $n_\gamma/n_b=(s/n_b)/(s/n_\gamma)$ with $s/n_\gamma=\pi^{4}g_{*s}/45\zeta(3)=7.04$ after electron--positron annihilation. The invariance is quantitative. Erasing the composition adds a few bits, four bits being $4\ln2=2.77$ per baryon; the infall energy, which the homogeneous collapse of (C4) has no relative motion to thermalize, would add at most $3.60$ per baryon thermalized anywhere above $174$~MeV (Sec.~\ref{sec:peak}); and both stand against $s/n_b=1.15\times10^{10}$. \emph{So the passage destroys every bit of the composition while changing $\eta$ by at most $5.5\times10^{-10}$ of itself.} An adiabatic invariant, not a conservation law, carries $\eta$ across, and it can because $\eta$ is small.
 
 On the exact closed solution the branch point itself adds nothing. Near the branch point, where $\Lambda$ is negligible, the closed dust-and-radiation ball obeys $a''+a=A/2$ in conformal time $\sigma$, a prime denoting $\dd/\dd\sigma$, with solution
 \begin{equation}
@@ -176,7 +180,7 @@ Objection~(b) is that a crunch carries a gravitational entropy which, turned int
 \frac{S_{\rm BH}}{k_B}=\frac{4\pi GM^{2}}{\hbar c}=4.6\times10^{121},
 \label{eq:SBH}
 \end{equation}
-which at $M=4.17\times10^{52}$~kg is $1.9\times10^{42}$ per nucleon and, with the measured baryon fraction~\cite{Planck2018}, $1.2\times10^{43}$ per baryon. The light elements read $s/n_b=7.04/\eta=1.15\times10^{10}$ at $\eta_{10}=6.13\pm0.04$~\cite{Planck2018}.
+which at $M=4.17\times10^{52}$~kg is $1.85\times10^{42}$ per nucleon and, with the measured baryon fraction~\cite{Planck2018}, $1.2\times10^{43}$ per baryon. The light elements read $s/n_b=7.04/\eta=1.15\times10^{10}$ at $\eta_{10}=6.13\pm0.04$~\cite{Planck2018}.
 
 Nothing in the continuation converts the horizon entropy into heat: what crosses is the plasma's own state, compressed adiabatically, and the passage adds at most the $6.4$ per baryon of the previous subsection. \emph{And the measured $\eta$ bounds the conversion rather than leaving it to the construction.} Any entropy turned into heat at the passage is part of today's $s/n_b$, so with no premise about the progenitor's own $\eta$ at most $9.8\times10^{-34}$ of the horizon entropy can have become heat. If the progenitor shares an $\eta$ like ours, as (C4) gives (below), the error on $\eta$ caps any addition at $7.5\times10^{7}$ per baryon, $6.4\times10^{-36}$ of the horizon entropy. The light elements see the difference directly: $D/H$ scales as $\eta^{-1.60}$ in the network of Sec.~\ref{sec:network}, so a passage that doubled $s/n_b$ would triple the deuterium abundance, a shift of over a hundred standard deviations. The same bound places any thermalization of the infall energy above about $10^{5}$~K, where its $\tfrac43E/T$ falls below $7.5\times10^{7}$ per baryon.
 
@@ -188,7 +192,7 @@ The progenitor is a small adiabatic perturbation of the ambient universe (C4), a
 
 \subsection{The network}
 
-The expanding leg begins at the branch point from free neutrons and protons in weak equilibrium and cools on the rate~\eqref{eq:rate}. That is the initial state and the history of the standard calculation, so the leg is a standard big-bang nucleosynthesis, and its abundances are computed rather than assumed. We integrate a multi-nuclide network on it (Fig.~\ref{fig:history} shows the thermal history it runs on): eight nuclides from the neutron to beryllium-7, every rate among them from an evaluated compilation, forward and by detailed balance reverse, with the finite-temperature weak conversion $n\leftrightarrow p$ carrying Fermi--Dirac leptons and the measured neutron lifetime~\cite{PDG2022}, on the standard relativistic background (Appendix~\ref{app:network}). Figure~\ref{fig:abundances} shows the abundances freezing out. At the baryon-to-photon ratio of the microwave background~\cite{Planck2018} it returns
+The expanding leg begins at the branch point from free neutrons and protons in weak equilibrium and cools on the rate~\eqref{eq:rate}. That is the initial state and the history of the standard calculation, so the leg is a standard big-bang nucleosynthesis, and its abundances are computed rather than assumed. We integrate a multi-nuclide network on it: eight nuclides from the neutron to beryllium-7, every rate among them from an evaluated compilation, forward and by detailed balance reverse, with the finite-temperature weak conversion $n\leftrightarrow p$ carrying Fermi--Dirac leptons and the measured neutron lifetime~\cite{PDG2022}, on the standard relativistic background (Appendix~\ref{app:network}). Figure~\ref{fig:abundances} shows the abundances freezing out. At the baryon-to-photon ratio of the microwave background~\cite{Planck2018} it returns
 \begin{equation}
 \begin{aligned}
 &Y_p=0.247,\qquad D/H=2.50\times10^{-5},\\
@@ -197,12 +201,6 @@ The expanding leg begins at the branch point from free neutrons and protons in w
 \label{eq:abundances}
 \end{equation}
 on the StarLib evaluation~\cite{Sallaska2013}, $Y_p$ with the correction below, which lands deuterium on the standard values~\cite{Fields2020,Pitrou2018} to under a per cent and lithium-7 to $3\%$. The REACLIB compilation~\cite{Cyburt2010} run on the same network gives $D/H$ $2.8\%$ higher and lithium-7 $13\%$ lower, a spread comparable to the propagated rate errors below. $Y_p$ carries the standard $1.6\%$ radiative and Coulomb correction that a Born-level weak network omits, which takes the network's $0.2432$ to $0.2471$; it is set by the neutron lifetime and $\eta$, not by the nuclear rates. The network recovers the standard dependence on $\eta$, $\dd\ln(D/H)/\dd\ln\eta=-1.60$ and the lithium valley, and conserves baryon number through the integration~\cite{JanzenCR}.
-
-\begin{figure}[t]
-\includegraphics[width=\columnwidth]{fig_history.pdf}
-\caption{The local temperature of the infalling matter along its worldline (schematic in time). Adiabatic compression carries it through the deuterium bottleneck (dashed) and helium-4's binding (dash-dot) at densities no progenitor's mass enters, and on towards the regulated peak far off the top of the plot (Sec.~\ref{sec:peak}). Past the branch point the expansion cools it back through the window, where deuterium freezes out (open circle).}
-\label{fig:history}
-\end{figure}
 
 \begin{figure}[t]
 \includegraphics[width=\columnwidth]{fig_abundances.pdf}
@@ -238,7 +236,7 @@ The two cases are not on an equal footing. Dirac masses need lepton number to be
 
 Everything above runs on a closed ball of dust and radiation with no anisotropy, and two things could spoil that.
 
-\emph{Nonlinearity.} The curvature perturbation $\zeta$ grows as $|\sigma|^{-3}$ on the contracting leg, so the perturbations are largest where the interior is trusted most. The margin can be read off the sky by running the transfer chain of Ref.~\cite{JanzenP15} backward: the density contrast $\delta=\tfrac{1}{10}k^{2}\sigma^{2}\zeta$ peaks where matter domination ends, at about $10^{-6}$, independently of the composition, and below equality its growth reverses, $\delta\propto|\sigma|$, and it falls to zero at the branch point~\cite{JanzenCR}. Linear theory holds through the whole passage with six orders of magnitude to spare.
+\emph{Nonlinearity.} The curvature perturbation $\zeta$ grows as $|\sigma|^{-3}$ on the contracting leg, so the perturbations are largest near the branch point, which is where the homogeneous interior has to hold. The margin can be read off the sky by running the transfer chain of Ref.~\cite{JanzenP15} backward: the density contrast $\delta=\tfrac{1}{10}k^{2}\sigma^{2}\zeta$ peaks where matter domination ends, at about $10^{-6}$, independently of the composition, and below equality its growth reverses, $\delta\propto|\sigma|$, and it falls to zero at the branch point~\cite{JanzenCR}. Linear theory holds through the whole passage with six orders of magnitude to spare.
 
 \emph{Anisotropy.} A Bianchi shear enters $(\dd a/\dd\sigma)^{2}$ as $+\Sigma^{2}/a^{2}$ and dominates as $a\to0$, which is the standard difficulty of contracting cosmologies~\cite{BKL1970,Erickson2004}. But the shear is not a free datum here. At $k=0$ the tensor equation is $h''+2(a'/a)h'=0$, so $h'\propto a^{-2}$ and $\Sigma=a^{2}h'/2$ is constant: the shear is the long-wavelength growing tensor mode, which the sky bounds. Granting the progenitor the largest tensor amplitude the data permit, $r<0.032$, puts the induced shear six orders of magnitude below the threshold at which it would overtake radiation at equality~\cite{JanzenCR}, and the amplitude the companion construction predicts puts it some fifty orders below that~\cite{JanzenP15}. A genuinely homogeneous shear is not a perturbation of a closed ball at all. On the unit three-sphere the transverse-traceless Laplacian has eigenvalues $L(L+2)-2$, so $k^{2}=0$ would need $L(L+2)=2$, which no non-negative integer gives; the tower starts at $6$ for $L=2$, and none of its members is pure gauge. Homogeneous shear would therefore change the background from Friedmann to Bianchi~IX. This paper works, as the construction of (C1) does, in the spherically symmetric class.
 
