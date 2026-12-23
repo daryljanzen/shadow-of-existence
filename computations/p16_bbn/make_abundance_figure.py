@@ -10,9 +10,12 @@ import matplotlib.pyplot as plt
 from scipy.interpolate import interp1d
 from scipy.integrate import solve_ivp
 import bbn_network as B
+import os
+STANDALONE = os.environ.get('STANDALONE')   # set to a directory: the P16 standalone's figure, Planck eta, no title or box
+ETA10 = 6.13 if STANDALONE else 6.14
 
 # re-run with dense output and capture the trajectory
-t_bg,T9_bg,rho_bg,tT9,trho,eta = B.build_background(eta10=6.14)
+t_bg,T9_bg,rho_bg,tT9,trho,eta = B.build_background(eta10=ETA10)
 rc,nuclist,dropped = B.build_network()   # REACLIB: robust single-solve; freeze-out shape is library-independent
 from pynucastro import Composition
 nuc = rc.unique_nuclei
@@ -71,16 +74,20 @@ ax.set_xscale('log'); ax.set_yscale('log'); ax.invert_xaxis()
 ax.set_xlim(3.0,T9_end); ax.set_ylim(1e-13,2)
 ax.set_xlabel('$T_9$  (temperature $/10^9$ K) — cooling leg $\\rightarrow$')
 ax.set_ylabel('abundance  (molar fraction, or per-H ratio)')
-ax.set_title('D1: light elements freezing out on the collapse cooling leg\n'
+if not STANDALONE:
+    ax.set_title('D1: light elements freezing out on the collapse cooling leg\n'
              '(REACLIB network + thermal $n\\leftrightarrow p$, standard window rate, $\\eta_{10}=6.14$)',fontsize=10)
 ax.legend(loc='lower left',fontsize=8,ncol=2,framealpha=0.9)
 # annotate final values
 Yf=sol.y[:,-1]
 txt=(f"final:  $Y_p$={4*Yf[idx['he4']]:.3f}   D/H={Yf[idx['d']]/Yf[idx['p']]:.2e}\n"
      f"$^3$He/H={Yf[idx['he3']]/Yf[idx['p']]:.2e}   $^7$Li/H={(Yf[idx['li7']]+Yf[idx['be7']])/Yf[idx['p']]:.2e}")
-ax.text(0.42,0.97,txt,transform=ax.transAxes,fontsize=8,va='top',ha='left',
-        bbox=dict(boxstyle='round',fc='white',ec='0.7'))
+if not STANDALONE:
+    ax.text(0.42,0.97,txt,transform=ax.transAxes,fontsize=8,va='top',ha='left',
+            bbox=dict(boxstyle='round',fc='white',ec='0.7'))
 plt.tight_layout()
+if STANDALONE:
+    plt.savefig(os.path.join(STANDALONE,'fig_abundances.pdf')); print('wrote the standalone fig_abundances.pdf'); raise SystemExit
 plt.savefig('fig_abundances.pdf')
 # r4607: PNG beside the PDF so the HTML chapter can show the
 # figure; the PDF is what the typeset paper uses.
