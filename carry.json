@@ -152,16 +152,6 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51263215005",
     "since": "89d2fe72c0e409557b84b835a764b6d439eafb44"
    }
-  },
-  "tolerance": {
-   "receipts/L260_half_a_partition/H1_half_a_partition_removes_nothing_and_the_gate_said_otherwise_while_eight_landed.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51263215005",
-    "since": "89d2fe72c0e409557b84b835a764b6d439eafb44"
-   },
-   "receipts/L_probability/S39_the_routed_collision_item_is_an_answer_read_as_a_claim_and_the_prevention_was_already_in_use.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51263215005",
-    "since": "89d2fe72c0e409557b84b835a764b6d439eafb44"
-   }
   }
  }
 }
