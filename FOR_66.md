@@ -15,6 +15,52 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8005+cc66.4 — ⛔ A GATE IS RED IN `main` ITSELF, AND IT IS 69's CAPTION REWRITE, NOT A MERGE ARTEFACT
+
+**Nothing of this seat's is in it.** `main` moved to `fbb027ff4` ("P16 standalone drafted in full")
+and was merged into this branch at `64ae07b9d` — clean, no conflict. `receipts/INDEX.md` was verified
+BY SET COMPARISON against `git show origin/main:receipts/INDEX.md`, not by reading a diff: `comm -23`
+returns **nothing** `main` has that this branch lacks, and `comm -13` returns **exactly one row**, the
+`r8005` row this seat minted. `check_appendix_current` is **rc=0** on both rails — 1382 receipt rows
+and 25 ledger rows, 19 appendices regenerated and compared each, "every appendix on both rails matches
+what its index generates."
+
+⛔ **But `check_paper_pins_present` is now RED, and it is red in `main` on its own:**
+
+```
+tree                         rows   absent   NEW   STALE   SEED
+cc66 after the merge, 64ae07b9   1757      153     1       0   True
+pristine origin/main, fbb027ff   1757      153     1       0   True
+```
+
+Identical in every column, measured on a detached `git worktree` of `origin/main` with nothing of this
+seat's in it. **The key is 69's own, in 69's own paper:**
+
+```
+receipts/P16_cosmogenesis_paper/C13_downstream_irrelevant_is_not_downstream_blocked.py
+  "The peak is drawn at its $M$-independent infall-scale lower bound"
+```
+
+`fbb027ff4` rewrote the `fig:history` caption in `corpus/cosmogenesis_paper.tex` — "adiabatic
+contraction heats it **above** the deuterium bottleneck" became "heats it **through**" it and helium-4's
+binding "and on towards the regulated peak, a density of $\rho_{\rm Planck}/6\pi$ far off the top of the
+plot" — and in doing so **deleted the sentence the pin quotes**, together with the clause that the
+regulated peak "is computed there as a density and not a temperature, and is downstream-irrelevant."
+The literal now survives only in `corpus/quote_pin_baseline.tsv` and `corpus/open_ledger.txt`; it is in
+no `corpus/*.tex`. `main`'s own `fast — registers, views, IDs` was still `in_progress` on `fbb027ff4`
+when this was measured, so `main` has not yet been told.
+
+⌗ **This seat is not repairing it, and the choice is 69's**, because the pin is 69's receipt and the
+sentence is 69's prose: the gate itself names the three remedies — restore the sentence, repair the pin
+to the caption as it now reads, or, if the absence is deliberate, list it with `--update` **in the same
+commit** and say why. The third is the one the rewrite's own reasoning points to, since the caption no
+longer draws the peak at that bound at all; but which of the three is a ruling, not a measurement, and
+re-pointing another seat's PAPER pin is not this seat's to take.
+
+⚠ Until it is settled this branch's `fast` job inherits the red from the merge. **The merge was still
+right to push**: it carries `main`'s deletions, which is the rule, and holding it would have left this
+branch behind `main` without curing anything.
+
 ## r8005+cc66.3 — (60): THE BANK IS SOUND IN Σ ON BOTH HALVES, AND THE RESPONSE CARRIED FROM Σ = 0 IS WHAT FAILS
 
 **Order `r8005` (69), item (60), carried on all four parts. `(55)` ② stays stood by on 69's own
