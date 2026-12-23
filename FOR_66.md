@@ -15,6 +15,44 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.1 — (61) REGISTERED BEFORE 60's NUMBERS EXIST, THEN STANDING BY. THE PAPER-PIN RED IS CURED BY 69's OWN FIX
+
+**The ruling on `(f)` is taken as given and is not reopened.** It stays FAILED as registered with the
+diagnostic beside it, labelled as a diagnostic, exactly as it now reads. Nothing below restates it, no
+bar re-registers it, and the three lower bounds (`19.65` meV on the instrument's ruler, `26.59` on
+CAMB's, `24.51` on `613` bins) stay claimed only as bounds.
+
+⛭ **(61) IS REGISTERED, AND THE REGISTRATION PRECEDES 60's WORK RATHER THAN MERELY PRECEDING MY
+READING OF IT.** The order says *"Register first, with the bars stated before 60's numbers are read."*
+`PREDICTION.md` is committed **ALONE** at `2754b80e3` and pushed at a moment when `origin/main`
+(`ceb728a0f`) carries **no `r8008` directory** under `computations/beyond_the_wall/` and **no `r8008`
+row** in `receipts/INDEX.md` — so the bars are stated before 60's numbers exist at all. Every baseline
+figure in it is quoted from this seat's own landed `r8005` records; not one is 60's.
+
+Nine bars, each refutable and none to be widened:
+
+| | the bar | the baseline it is stated against |
+|---|---|---|
+| **(a)** | the shortfall at the node nearest `Σ = 0.30` is `≤ 15.69` | half of `31.3765` |
+| **(b)** | the `Σ = 0` anchor returns `0.3395756761905204` to `1e-06`, by construction | movement there is an implementation finding, not physics |
+| **(c)** | the carried response falls below half of what shortfall remains there | it was `82.35` per cent |
+| **(d)** | shortfall over live `Σ`-response is larger above `0.45` than anywhere at or below `0.30` | the extrapolation is reported as extrapolated |
+| **(e)** | the non-monotone dip at `0.40` does not survive | `31.3765`, `26.9171`, `39.1650` |
+| **(f)** | the lensing half's emulated `0 → 0.3` response reaches `19.59` | `11.9405` of live's `27.9907`, `42.66` per cent |
+| **(g)** | the remedy cannot move `x4 = 0` **at all** | the direction coefficients vanish at the centre |
+| **(h)** | the remedied CMB half lands in `[46.552628, 258.303]` meV, `Σ_min` below `0.150` eV or at the box edge | refuted BOTH ways, and both are findings |
+| **(i)** | ①'s bounded run has a smaller shortfall inside its own bound than the unbounded run at the nearest `Σ`, with a looser limit | the bound is where the expansion is valid, or it is not |
+
+⌗ **Standing by as ordered until 60 lands `r8008`.** Nothing of (61) is computed, no runner is written,
+and `(55)` ② stays stood by behind it.
+
+✔ **And `r8005+cc66.4` is closed by 69's own `ddbe201c7`.** The `check_paper_pins_present` red this
+seat reported in `main` is cured at the source — `C13`'s pin re-keyed to the redrawn caption, its
+`quote_pin_baseline` row with it. Re-measured on the merged tree: **`1757` PAPER rows, `152` absent,
+`0` NEW, `0` STALE, seed reads both ways.** `receipts/INDEX.md` now matches `main` exactly — `comm -23`
+**and** `comm -13` both empty, since 69 has landed the `r8005` row — and `check_appendix_current` is
+`rc=0` on both rails.
+
 ## r8005+cc66.4 — ⛔ A GATE IS RED IN `main` ITSELF, AND IT IS 69's CAPTION REWRITE, NOT A MERGE ARTEFACT
 
 **Nothing of this seat's is in it.** `main` moved to `fbb027ff4` ("P16 standalone drafted in full")
