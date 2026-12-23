@@ -264,6 +264,50 @@ def main():
           % (ref['halves']['lens']['min_at'], lens['cube']['crossing_meV'],
              lens['ball']['crossing_meV'], lens['hull']['crossing_meV']))
 
+    # ── Ⓖ every figure this revision's row and reply print, pinned two-sidedly here ───────────
+    sums = [float(x) for x in box['halves']['hull']['cmb']['sums']]
+    check('⛭ Ⓖᵃ ** THE ELEVEN SUM NODES ARE THE READ\'S OWN AND INCLUDE `0.25` AND `0.30` **, which '
+          'is what makes the two nodes the non-monotone fallback is reported at nodes and not labels',
+          len(sums) == 11 and any(abs(s_ - 0.25) < 1e-12 for s_ in sums)
+          and any(abs(s_ - 0.30) < 1e-12 for s_ in sums),
+          'the nodes: %s' % ' '.join('%.2f' % s_ for s_ in sums))
+
+    fb = {('ball', 0.30): None, ('hull', 0.25): None, ('hull', 0.30): None}
+    for b in ('ball', 'hull'):
+        for s_, d in nonmono[b]:
+            fb[(b, round(s_, 2))] = d
+    check('⛭ Ⓖᵇ ** THE THREE FALLBACKS ARE `1.742`, `1.800` AND `0.662` IN `chi2` **, pinned to half '
+          'a printed digit, so the figures the row prints would fail here if they were wrong',
+          fb[('ball', 0.30)] is not None and abs(fb[('ball', 0.30)] + 1.742) < 5e-4
+          and fb[('hull', 0.25)] is not None and abs(fb[('hull', 0.25)] + 1.800) < 5e-4
+          and fb[('hull', 0.30)] is not None and abs(fb[('hull', 0.30)] + 0.662) < 5e-4,
+          'ball at 0.30 %+.4f; hull at 0.25 %+.4f and at 0.30 %+.4f'
+          % (fb[('ball', 0.30)], fb[('hull', 0.25)], fb[('hull', 0.30)]))
+
+    share = 100.0 * cal_c['hull'] / c_none
+    check('⛭ Ⓖᶜ ** THE HULL KEEPS `58.33` PER CENT OF `202.0466` **, and the CMB half\'s four '
+          'crossings are `258.3031`, `258.3031`, `216.8186` and `143.2849` meV',
+          abs(share - 58.33) < 5e-3
+          and abs(float(cmb['cube']['crossing_meV']) - 258.3031) < 5e-5
+          and abs(float(ref['halves']['cmb']['crossing_meV']) - 258.3031) < 5e-5
+          and abs(float(cmb['ball']['crossing_meV']) - 216.8186) < 5e-5
+          and abs(float(cmb['hull']['crossing_meV']) - 143.2849) < 5e-5,
+          'the share %.4f per cent; the four crossings %.4f %.4f %.4f %.4f meV'
+          % (share, ref['halves']['cmb']['crossing_meV'], cmb['cube']['crossing_meV'],
+             cmb['ball']['crossing_meV'], cmb['hull']['crossing_meV']))
+
+    check('⛭ Ⓖᵈ ** AND THE CALIBRATED COLUMN\'S FOUR FIGURES ARE `202.0466`, `202.0466`, `177.7553` '
+          'AND `117.8625` meV, WITH `Sigma_min` AT `0.100`, `0.100`, `0.100` AND `0.060` eV **',
+          abs(c_none - 202.0466) < 5e-5 and abs(cal_c['cube'] - 202.0466) < 5e-5
+          and abs(cal_c['ball'] - 177.7553) < 5e-5 and abs(cal_c['hull'] - 117.8625) < 5e-5
+          and all(abs(float(cal['whole'][b]['min_at']) - 0.100) < 1e-9
+                  for b in ('none', 'cube', 'ball'))
+          and abs(float(cal['whole']['hull']['min_at']) - 0.060) < 1e-9,
+          'crossings %.4f %.4f %.4f %.4f meV; minima %s'
+          % (c_none, cal_c['cube'], cal_c['ball'], cal_c['hull'],
+             ' '.join('%.3f' % float(cal['whole'][b]['min_at'])
+                      for b in ('none', 'cube', 'ball', 'hull'))))
+
     print('\n  %d check(s) ran, %d failed%s'
           % (len(RAN), len(FAILS), (': ' + '; '.join(FAILS)) if FAILS else ''))
     return 1 if FAILS else 0
