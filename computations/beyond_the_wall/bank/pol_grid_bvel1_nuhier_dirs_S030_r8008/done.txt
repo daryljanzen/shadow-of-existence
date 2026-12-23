@@ -1,0 +1,3 @@
+  lcdm H0m_S030 rc=0 wall=4504s
+  lcdm OMp_S030 rc=0 wall=4507s
+  lcdm H0p_S030 rc=0 wall=4513s
