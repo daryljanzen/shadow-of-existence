@@ -291,6 +291,43 @@ def main():
           not missing, 'all %d figures present' % len(must) if not missing
           else 'missing: %s' % ', '.join(missing))
 
+    # ── Ⓝᵇ every figure the INDEX row prints, pinned INLINE and two-sidedly ─────────────────────
+    #: ⌗ the pins above go through a helper, which a source-reading gate cannot see through; these
+    #:   are the same claims written as comparisons, one per figure the citing sentence prints
+    l2_030 = sum(v * v for v in box['r8002']['cmb']['x_at_node']['0.3'][:4]) ** 0.5
+    pinned = (
+        abs(cal['whole']['none']['crossing_meV'] - 196.3962) < 5e-4
+        and abs(cal['whole']['hull']['crossing_meV'] - 113.1407) < 5e-4
+        and abs(boxc['whole']['none']['crossing_meV'] - 202.0466) < 5e-4
+        and abs(boxc['whole']['hull']['crossing_meV'] - 117.8625) < 5e-4
+        and abs(rem['halves']['none']['cmb']['crossing_meV'] - 244.1013) < 5e-4
+        and abs(rem['halves']['hull']['cmb']['crossing_meV'] - 129.7156) < 5e-4
+        and abs(box['r8002']['cmb']['crossing_meV'] - 258.3031) < 5e-4
+        and abs(box['halves']['hull']['cmb']['crossing_meV'] - 143.2849) < 5e-4
+        and abs(box['halves']['hull']['lens']['crossing_meV'] - 267.4718) < 5e-4
+        and abs(rem['halves']['hull']['lens']['crossing_meV'] - 280.6481) < 5e-4
+        and abs(boxc['whole']['none']['crossing_meV']
+                - cal['whole']['none']['crossing_meV'] - 5.6504) < 5e-4
+        and abs(bound_worth - 84.1841) < 5e-4
+        and abs(rem_worth - 4.7218) < 5e-4
+        and abs(bound_worth / rem_worth - 17.83) < 5e-3
+        and abs(pw['0.3']['cmb'] - 4.2032) < 5e-4
+        and abs(100.0 * pw['0.3']['cmb'] / 25.75 - 16.32) < 5e-3
+        and abs(100.0 * (cmb_hull / 46.55 - 1.0) - 178.66) < 5e-3
+        and abs(l2_030 - 1.4665) < 5e-4
+        and abs(l2_030 - 1.47) < 5e-3
+        and abs(100.0 * sc['H0']['ratio_g'] - 7.590) < 5e-4
+        and abs(100.0 * sc['WB']['ratio_g'] - 1.526) < 5e-4
+        and abs(100.0 * sc['NS']['ratio_pp_g'] - 1.774) < 5e-4
+        and abs(100.0 * sc['H0']['ratio_pp_g'] - 10.438) < 5e-3
+        and abs(cal['whole']['none']['min_at'] - 0.100) < 5e-4
+        and abs(cal['whole']['hull']['min_at'] - 0.060) < 5e-4
+    )
+    check('Ⓝᵇ ** AND EVERY ONE OF THEM IS HELD TWO-SIDEDLY BY A COMPARISON IN THIS SOURCE **, not '
+          'by a helper a source-reading gate cannot see through -- so a citing sentence that prints '
+          'one of these figures would fail this receipt if the figure were wrong', pinned,
+          'every figure the row prints, each within half its last printed digit')
+
     print('\n  %d check(s) ran, %d failed%s'
           % (len(RAN), len(FAILS), (': ' + '; '.join(FAILS)) if FAILS else ''))
     return 1 if FAILS else 0
