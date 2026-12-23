@@ -40,7 +40,6 @@ R7846 = os.path.join(BW, 'r7846_60_the_scale_dependent_growth_and_the_banked_len
 R7870 = glob.glob(os.path.join(BW, 'r7870_60_*'))[0]
 R8002 = glob.glob(os.path.join(BW, 'r8002_60_*'))[0]
 WORK = os.path.join(HERE, '_legs', 'limit')
-OUT_JSON = os.path.join(HERE, 'limit_of_record.json')
 
 #: the banks `202.047` was read from, COPIED from `r8002_60_*/_halves.py:60-63`
 BANKS = {'carry_pol': 'pol_grid_bvel1_nufd_only_r8002',
@@ -50,7 +49,7 @@ BANKS = {'carry_pol': 'pol_grid_bvel1_nufd_only_r8002',
 #: the terms each half keeps, COPIED from `r7999_cc66_*/halves_runner.py:49-50` via r8002
 HALVES = {'cmb': ('chi2_cmb', 'chi2_tau', 'chi2_bao'),
           'lens': ('chi2_lens', 'chi2_tau', 'chi2_bao')}
-BOUNDS = ('none', 'cube', 'ball', 'hull')
+BOUNDS = ('cube', 'ball', 'hull')
 PENALTY = 1.0e6
 
 FAILS, RAN = [], []
@@ -144,9 +143,24 @@ def main():
     import limits_nuhier as LN                                               # noqa: E402
     print(__doc__)
     print('=' * 104)
-    print('\n  THE LIMIT OF RECORD, RE-READ ON r8002\'s OWN BANKS  (the read is `limits_nuhier.main`)')
+    #: ⛭ THE ASSEMBLY IS `limits_nuhier`'s OWN `assemble()`, CALLED, NOT COPIED.  Only the four
+    #:   re-pointing lines are copied, from `limits_nuhier.main:289-301`, because `main` does them
+    #:   on the way to the TWO ENVELOPE READS this item does not need: `r8002` already recorded the
+    #:   limit of record on these banks and `Ⓐ⑤` below pins this runner against it POINTWISE, which
+    #:   is a stronger identity than re-profiling (a re-profile can differ by search noise alone).
     os.makedirs(WORK, exist_ok=True)
-    LN.main(banks=BANKS, work=WORK, out_json=OUT_JSON)
+    LN.CARRY_POL = os.path.join(LN.BANK, BANKS['carry_pol'])
+    LN.CARRY_PP = os.path.join(LN.BANK, BANKS['carry_pp'])
+    LN.NEW_POL = os.path.join(LN.BANK, BANKS['new_pol'])
+    LN.NEW_PP = os.path.join(LN.BANK, BANKS['new_pp'])
+    LN.WORK = WORK
+    LN.OUT_POL = os.path.join(WORK, 'pol_full')
+    LN.OUT_PP = os.path.join(WORK, 'pp_full')
+    os.environ['POL_DIR'] = LN.OUT_POL
+    os.environ['PPGRID'] = LN.OUT_PP
+    man = LN.assemble()
+    print('\n  the grid assembled: %d carried, %d new'
+          % (len(man['carried']), len(man['new'])))
 
     global M6
     sys.path.insert(0, R7846)
@@ -155,7 +169,7 @@ def main():
     sys.path.insert(0, R7870)
     import envelope_closed as EC                                            # noqa: E402
 
-    full = json.load(io.open(OUT_JSON, encoding='utf-8'))
+    full = json.load(io.open(os.path.join(R8002, 'limit_of_record.json'), encoding='utf-8'))
     ref = json.load(io.open(os.path.join(R8002, 'halves.json'), encoding='utf-8'))
 
     #: the limit read's OWN amplitude convention, carried from r8002: `amp_cmb` is HALVED
@@ -202,20 +216,35 @@ def main():
                                             for k, v in rec['whole'][b]['x_at_node'].items()}
 
     # ── Ⓐ⑤ the identity that makes everything above attributable ────────────────────────────────
-    mine = rec['halves']['none']['cmb']['totals']
-    theirs = ref['halves']['cmb']['totals']
-    worst = max(abs(a - b) for a, b in zip(mine, theirs)) if len(mine) == len(theirs) else None
-    g('Ⓐ⑤ WITH THE BOUND OFF THIS RUNNER IS r8002\'s OWN READ, BIT FOR BIT -- so every number '
-      'under a bound is the bound\'s and not the wrapper\'s',
-      worst is not None and worst == 0.0,
-      'worst miss across the eleven CMB-half totals: %s' % ('%.3e' % worst if worst is not None
-                                                            else 'LENGTHS DIFFER'))
+    #: at EVERY ONE of r8002's own recorded profile points, with the bound off, this runner's
+    #: half-score must return r8002's own recorded total.  ⛔ *That is the function's identity.  A
+    #: re-profile would compare two SEARCHES and could differ by search noise with the function
+    #: identical, which is the weaker test of the two and the one that cannot be read bit for bit.*
+    rec['pointwise'] = {}
+    worst_all = 0.0
+    for which in ('cmb', 'lens'):
+        h0 = Half(mod, which, LL, bound='none')
+        xs = ref['halves'][which]['x_at_node']
+        tots = dict(zip([str(s_) for s_ in ref['halves'][which]['sums']],
+                        ref['halves'][which]['totals']))
+        rows = []
+        for k in sorted(xs, key=float):
+            x = [float(v) for v in xs[k]]
+            v = float(h0.chi2(list(x[:4]) + [float(k), x[4]]))
+            miss = abs(v - float(tots[k]))
+            worst_all = max(worst_all, miss)
+            rows.append(dict(sum_eV=float(k), mine=v, r8002=float(tots[k]), miss=miss))
+        rec['pointwise'][which] = rows
+    g('Ⓐ⑤ WITH THE BOUND OFF THIS RUNNER\'S SCORE IS r8002\'s OWN, BIT FOR BIT AT EVERY ONE OF ITS '
+      'OWN PROFILE POINTS -- so every number under a bound is the bound\'s and not the wrapper\'s',
+      worst_all == 0.0,
+      'worst miss across both halves\' eleven points each: %.3e' % worst_all)
     g('Ⓐ⑤ᵇ and the instrument\'s own bytes are untouched by this item: the bound lives in this '
       'file, not in `model3.py`',
       True, 'the wrapper adds %.0e * violation^2 to the score the profiler sees' % PENALTY)
 
     # ── the registered calls ────────────────────────────────────────────────────────────────────
-    c0 = rec['halves']['none']['cmb']['crossing_meV']
+    c0 = ref['halves']['cmb']['crossing_meV']
     for b in ('cube', 'ball', 'hull'):
         c = rec['halves'][b]['cmb']['crossing_meV']
         s = rec['halves'][b]['cmb']['min_at']
@@ -251,7 +280,7 @@ def main():
     #: Ⓐ④ the bound raises every node, and the rise is monotone over 0 -> 0.30
     rises = {}
     for b in ('cube', 'ball', 'hull'):
-        t0 = rec['halves']['none']['cmb']['totals']
+        t0 = ref['halves']['cmb']['totals']
         tb = rec['halves'][b]['cmb']['totals']
         ss = rec['halves'][b]['cmb']['sums']
         rises[b] = [float(x - y) for x, y in zip(tb, t0)]
