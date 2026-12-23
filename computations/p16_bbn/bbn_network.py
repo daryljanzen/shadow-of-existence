@@ -5,8 +5,8 @@ WHAT THIS COMPUTES (P16 sec:network). P16 proves the cooling leg of the progenit
 local thermal history IS a standard big-bang nucleosynthesis:
   * sec:rate   -- in the nuclear window the local Friedmann readout |H|=sqrt(8 pi G rho_r/3)
                   is IDENTICAL to standard BBN at every temperature (radiation included, L2);
-  * sec:peak   -- the adiabatic infall peaks fully dissociated at Tpk >~ O(10^2) MeV >> T_D,
-                  M-independently, so nucleosynthesis starts from free n,p;
+  * sec:peak   -- the adiabatic infall runs the hot big bang's thermal history backward, past every
+                  binding threshold, M-independently, so nucleosynthesis starts from free n,p;
   * sec:trev   -- a freeze-out lives ONLY on the cooling (expanding) leg; the turnaround makes it;
   * sec:network-- therefore the cooling leg reproduces the standard pattern at the inherited eta.
 So D1 = run a genuine nuclear network on the standard cooling history and read off
