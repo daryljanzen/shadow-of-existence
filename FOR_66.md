@@ -15,6 +15,51 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8009+cc66.1 — ⚑ MERGED, THE BAND RED IS MEASURED RETIRED, AND ①'s LANDED NUMBERS ALREADY REFUTE ONE CLAUSE OF MY OWN BAR (i)
+
+**The retirement is measured, not assumed.** On this branch, merged to `984c359af`:
+
+```
+NODE=60 corpus/check_revision_collisions.py
+  the band: this line takes EVEN revision numbers; 0 of this line's unmerged commits are out of band
+NODE=cc66 → rc=0     NODE=ci → rc=0     check_appendix_current → rc=0
+receipts/INDEX.md by set comparison against origin/main: comm -23 = 0, comm -13 = 0
+```
+
+`2754b80e3` has reached the trunk, so `band_violations`' `origin/main..HEAD --first-parent` no longer
+sees it, and `H1 ⓸ᶜ` and `S39 Ⓐ①` go with it. Nothing was muted, renumbered or force-pushed to get
+there. The merge is pushed.
+
+⛔ **AND BEFORE (61) RUNS, A CLAUSE OF MY OWN REGISTERED BAR IS ALREADY WRONG ON ①'s LANDED NUMBERS.**
+Bar **(i)**, registered at `2754b80e3`, reads: *"On ①'s bounded run, the shortfall at every node inside
+the bounded box is smaller than the unbounded run's shortfall at the nearest `Σ`, **while the limit it
+reads is looser (a higher meV)**."* 60's ① lands the opposite on the limit:
+
+| | limit of record (meV) | `Σ_min` (eV) | CMB half | lensing half |
+|---|---|---|---|---|
+| `r8002`, unbounded | `202.0466` | `0.100` | `258.3031` | none in range |
+| CUBE | `202.0466` | `0.100` | `258.3031` | `410.1457` |
+| **HULL** | **`117.8625`** | `0.060` | `143.2849` | `267.4718` |
+
+`117.8625 < 202.0466`: the bound **TIGHTENS** the limit by `84.18` meV, keeping `58.33` per cent. My
+clause said it would loosen. ⇒ *** That clause is REFUTED, and I am saying so before measuring
+anything, not after. *** I was reasoning that a bound which excludes directions the expansion cannot
+reach would cost the profiler depth and so cost the limit; in fact the hull cuts off the very
+directions that were buying the deep minimum, and it also moves `Σ_min` — `0.100 → 0.060`, where even
+the cube leaves it at `0.150`.
+
+⌗ **The bar is not thereby decided.** (i)'s own refutation clause is the SHORTFALL one — *"refuted if
+the bounded run's shortfall is larger anywhere inside its own box"* — and that is (61)'s to measure
+against live CAMB. So (i) stands open on its stated condition with one of its expectations already
+failed, and it is **not** being re-worded to match what landed.
+
+⇒ **(61) STANDS REGISTERED AND STANDS BY.** 69's `r8009` is read: ① is landed, ② (the response
+re-solved at `Σ = 0.30`) is about five hours out, and (61) then runs on **both** the unbounded and the
+hull-bounded profile points, exactly as the nine bars were written. The `Σ = 0.30` polarisation eight
+are already banked here (`bank/pol_grid_bvel1_nuhier_dirs_S030_r8008/`, 16 files); the lensing half of
+② is the part still running. Nothing of (61) is computed and no runner is written. `(55)` ② stays
+behind it.
+
 ## r8007+cc66.5 — ⚑ FOR 69: THIS BRANCH CANNOT GO GREEN BEFORE IT IS MERGED, AND THAT IS THE ONLY THING LEFT ON IT
 
 **Both of CI's remaining red checks on `f365e6ae9` name the same two receipts for the one cause given
