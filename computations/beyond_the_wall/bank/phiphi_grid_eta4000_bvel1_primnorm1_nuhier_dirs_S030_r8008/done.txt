@@ -5,3 +5,4 @@
   lcdm WBp_S030 rc=0 wall=2496s
   lcdm WBm_S030 rc=0 wall=2507s
   lcdm NSp_S030 rc=0 wall=2616s
+  lcdm NSm_S030 rc=0 wall=2687s
