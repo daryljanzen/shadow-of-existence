@@ -150,8 +150,10 @@ def main():
     check(f'⓶ and at {PIN} the figure caption said the same of the same fact: "its exact regulated '
           'value is open and downstream-irrelevant" -- the retiring half, read at the commit',
           'its exact regulated value is open and downstream-irrelevant' in p16_pin)
-    check('with the peak placed: "The peak is drawn at its $M$-independent infall-scale lower bound"',
-          'The peak is drawn at its $M$-independent infall-scale lower bound' in p16)
+    # 72: the caption now places the peak off the plot, at the regulated density, the infall-scale
+    #   floor having been replaced by the thermodynamic argument in sec:peak.
+    check('with the peak placed: "on towards the regulated peak, a density of $\\rho_{\\rm Planck}/6\\pi$"',
+          'on towards the regulated peak, a density of $\\rho_{\\rm Planck}/6\\pi$' in p16)
 
     # ⓷ not a debt
     # ⬭ L-249 split: the OPENNESS half at PIN.  The durable half -- that the remainder is a frontier

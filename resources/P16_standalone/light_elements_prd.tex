@@ -16,9 +16,6 @@
 % this paper as JanzenCosmogenesis; that entry takes this paper's title
 % when the title is final.
 %
-% Sections I--VI are written. Sections VII--IX and the appendix are
-% outlined in the comment at the head of each; their text is written
-% from those.
 % =====================================================================
 
 \begin{document}
@@ -188,78 +185,81 @@ Nothing in the continuation converts the horizon entropy into heat: what crosses
 The progenitor is a small adiabatic perturbation of the ambient universe (C4), and the ratio of its radiation-to-matter content to the background's is $(1+\delta_r)/(1+\delta_m)=1+(\delta_r-\delta_m)+O(\delta^{2})$. So its entropy per baryon, and its $\eta$, are the ambient universe's to first order exactly when the perturbation is adiabatic; an isocurvature mode, $\delta_r\neq\delta_m$, is a composition perturbation. The magnitude of $\eta$ is then a boundary datum, inherited and measured, as it is in the standard cosmology~\cite{JanzenP15}. What the expanding leg does to it depends on whether the neutrino masses conserve $B-L$, which Sec.~\ref{sec:network}\,D takes up.
 
 \section{The cooling leg is a standard nucleosynthesis}\label{sec:network}
-% CONTENT.
-% A. The network: REACLIB forward and detailed-balance reverse, finite-
-%    temperature weak n<->p, seeded by weak freeze-out; validated against
-%    Fields et al. 2020 and Pitrou et al. 2018 (StarLib D/H sub-percent,
-%    Li 3%); REACLIB D/H 2.8% higher, Li 13% lower; Y_p carries the
-%    standard 1.6% radiative/Coulomb correction (0.2432 -> 0.2471).
-%    Receipts P16_validate_bbn, P16_theory_error_and_likelihood,
-%    P16_Yp_freezeout. Figures fig_abundances and fig_schramm (from
-%    computations/p16_bbn/).
-% B. The confrontation at the Planck eta (6.13 +- 0.04): D at -0.5
-%    sigma (Cooke et al. 2018), Y_p at +0.5 sigma (Aver et al. 2021),
-%    Li-7 at 6--8 sigma; the theory errors from the rate sensitivities.
-%    Why lithium discriminates: D and Y_p are reached by any network at
-%    the Planck eta; the standard lithium excess is reached only by a
-%    network that is the standard one, so the shared miss tells in
-%    favour of the leg being standard BBN (Fields 2011 on the lithium
-%    problem).
-% C. The right-handed neutrinos, under (C5): decoupling near 340 MeV at
-%    the collider bound on W_R; Delta N_eff 0.29 and the floor 0.14; the
-%    network run with them (Y_p 0.2489, 0.2509; D/H 2.55e-5, 2.60e-5);
-%    Planck N_eff 2.99 +- 0.17 places them 1.1--2.0 sigma high, ACT DR6
-%    with helium and deuterium (2.89 +- 0.11) 2.7--4.1 sigma high. The
-%    heavy case: Majorana mass at the lepton-number scale ~1.2e15 GeV,
-%    decay before nucleosynthesis once v_R > 3.5e7 GeV, standard
-%    background. Receipts Y10, Y11.
-% D. The Dirac--Majorana fork for eta: Dirac masses need exact lepton
-%    number; gravity respects no global symmetry (Banks--Seiberg), and a
-%    Planck-suppressed v_R^2/M_Pl splits each pair 1e8 times wider than
-%    the solar data allow (de Gouvea et al.), so the masses are Majorana
-%    unless a gauged lepton number is added (a theory-choice reading,
-%    stated as one); with Majorana masses B-L is erased above
-%    ~5e12 GeV and eta is made on the expanding leg (Fukugita--Yanagida;
-%    Davidson--Ibarra), the right-handed scale near one end of its
-%    window; predictions: normal ordering, lightest 1--9 meV, sum ~64
-%    meV, m_bb 1.5--8 meV. Receipts Y15, Y16, Y17. Neutrinoless double-
-%    beta decay decides.
+
+\subsection{The network}
+
+The expanding leg begins at the branch point from free neutrons and protons in weak equilibrium and cools on the rate~\eqref{eq:rate}. That is the initial state and the history of the standard calculation, so the leg is a standard big-bang nucleosynthesis, and its abundances are computed rather than assumed. We integrate a multi-nuclide network on it (Fig.~\ref{fig:history} shows the thermal history it runs on): eight nuclides from the neutron to beryllium-7, every rate among them from an evaluated compilation, forward and by detailed balance reverse, with the finite-temperature weak conversion $n\leftrightarrow p$ carrying Fermi--Dirac leptons and the measured neutron lifetime~\cite{PDG2022}, on the standard relativistic background (Appendix~\ref{app:network}). Figure~\ref{fig:abundances} shows the abundances freezing out. At the baryon-to-photon ratio of the microwave background~\cite{Planck2018} it returns
+\begin{equation}
+\begin{aligned}
+&Y_p=0.247,\qquad D/H=2.50\times10^{-5},\\
+&{}^{3}\mathrm{He}/\mathrm{H}=1.05\times10^{-5},\qquad {}^{7}\mathrm{Li}/\mathrm{H}=5.1\times10^{-10},
+\end{aligned}
+\label{eq:abundances}
+\end{equation}
+on the StarLib evaluation~\cite{Sallaska2013}, $Y_p$ with the correction below, which lands deuterium on the standard values~\cite{Fields2020,Pitrou2018} to under a per cent and lithium-7 to $3\%$. The REACLIB compilation~\cite{Cyburt2010} run on the same network gives $D/H$ $2.8\%$ higher and lithium-7 $13\%$ lower, a spread comparable to the propagated rate errors below. $Y_p$ carries the standard $1.6\%$ radiative and Coulomb correction that a Born-level weak network omits, which takes the network's $0.2432$ to $0.2471$; it is set by the neutron lifetime and $\eta$, not by the nuclear rates. The network recovers the standard dependence on $\eta$, $\dd\ln(D/H)/\dd\ln\eta=-1.60$ and the lithium valley, and conserves baryon number through the integration~\cite{JanzenCR}.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_history.pdf}
+\caption{The local temperature of the infalling matter along its worldline (schematic in time). Adiabatic compression carries it through the deuterium bottleneck (dashed) and helium-4's binding (dash-dot) at densities no progenitor's mass enters, and on towards the regulated peak far off the top of the plot (Sec.~\ref{sec:peak}). Past the branch point the expansion cools it back through the window, where deuterium freezes out (open circle).}
+\label{fig:history}
+\end{figure}
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_abundances.pdf}
+\caption{The light elements freezing out on the expanding leg, from the multi-nuclide network of Appendix~\ref{app:network} integrated on the rate~\eqref{eq:rate} from free nucleons at the \emph{Planck} $\eta$, on the REACLIB rates; the freeze-out is the same on the StarLib rates, whose final values Eq.~\eqref{eq:abundances} quotes. Deuterium rises through the bottleneck (dotted) and burns down to its relic; helium-4 plateaus; helium-3 and lithium-7 settle at their standard values.}
+\label{fig:abundances}
+\end{figure}
+
+\subsection{The confrontation}
+
+At the \emph{Planck} baryon-to-photon ratio, $\eta_{10}=6.13\pm0.04$ ($\Omega_bh^{2}=0.02237$)~\cite{Planck2018}, the network meets the independently measured primordial values: deuterium at $-0.5\sigma$ from the metal-poor damped Lyman-$\alpha$ determination $D/H=(2.527\pm0.030)\times10^{-5}$~\cite{Cooke2018}, and helium-4 at $+0.5\sigma$ from the helium-recombination determination $Y_p=0.2453\pm0.0034$~\cite{Aver2021}, the theory errors propagated from the reaction-rate uncertainties through the network's own sensitivity coefficients~\cite{JanzenCR}. Lithium-7 sits six to eight standard deviations above its measured value of $1.6\times10^{-10}$, the standard lithium problem~\cite{Fields2011}. Figure~\ref{fig:schramm} shows the three against $\eta$.
+
+The three outcomes do not weigh alike. Deuterium and helium-4 at their measured values are reached by any network that runs standard rates at the \emph{Planck} $\eta$, so agreement there discriminates weakly between histories. A lithium excess \emph{of the standard size} is reached only by a network that is the standard one. Since what is argued is an identity, that the expanding leg is a standard nucleosynthesis and not one resembling it, a network that reproduced deuterium and helium-4 while missing the standard lithium excess would count against it. The shared miss is therefore the outcome that discriminates, and it tells in the identity's favour. The lithium problem itself is unchanged, and this paper does not address it.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{fig_schramm.pdf}
+\caption{The light-element abundances against the baryon-to-photon ratio (points, the network on the StarLib rates rerun across $\eta$, $Y_p$ with the $1.6\%$ correction), with the measured primordial values ($\pm1\sigma$, shaded) and the \emph{Planck} $\eta$ (grey). Deuterium and helium-4 cross their measured bands at the \emph{Planck} $\eta$; lithium-7 lies above its band.}
+\label{fig:schramm}
+\end{figure}
+
+\subsection{The right-handed neutrinos}
+
+Under (C5) each generation carries a right-handed neutrino coupled to a right-handed $W$. The compression puts it in equilibrium, and it decouples near $340$~MeV when that $W$ sits at its collider bound, and higher for a heavier one. $N_{\rm eff}$ counts species that were thermalized and are still relativistic, each diluted by the entropy released after it decoupled~\cite{SteigmanOliveSchramm1979}, so the count turns on the state's mass. Light at nucleosynthesis, the three states add $\Delta N_{\rm eff}=0.29$ at the collider bound and $0.14$ once decoupling lies above the electroweak scale. The lower figure is a floor and not a choice, since the left--right states are not in the plasma when the right-handed neutrino decouples, so no right-handed scale dilutes it further~\cite{JanzenCR}. Run with them added to the expansion rate at the \emph{Planck} $\eta$, the network moves $Y_p$ from $0.2471$ to $0.2489$ and $0.2509$ and raises $D/H$ by $2\%$ and $4\%$, so helium-4 from $+0.5$ to $+1.0$ and $+1.5$ standard deviations and deuterium from $-0.5$ to $+0.6$ and $+1.8$; the shift is the same at neighbouring baryon densities, so it is the extra radiation and not a rereading of $\eta$. Each abundance alone therefore stays within two standard deviations. \emph{Planck}'s $N_{\rm eff}=2.99\pm0.17$~\cite{Planck2018} places the range $1.1$ to $2.0$ standard deviations high, and the joint determination from the Atacama Cosmology Telescope's sixth data release with the measured helium and deuterium, $N_{\rm eff}=2.89\pm0.11$~\cite{ACTDR6ext}, places it $2.7$ to $4.1$ high, where the Standard Model's own $3.044$ sits $1.4$ high.
+
+So the data point to the heavy case, or to an entropy release after decoupling by a factor of two to three~\cite{JanzenCR}. Heavier than an MeV, the right-handed neutrino must decay before nucleosynthesis. With its Majorana mass at the lepton-number scale the measured neutrino masses fix, about $1.2\times10^{15}$~GeV, it does so through its mixing with the left-handed neutrino once the right-handed scale exceeds about $3.5\times10^{7}$~GeV, leaving the standard background, the plasma diluted by at most a factor of two near that floor and by nothing above it~\cite{JanzenCR}. That floor is the lower end of the right-handed window $3.5\times10^{7}\lesssim v_R\lesssim2\times10^{13}$~GeV of Ref.~\cite{JanzenP14}.
+
+\subsection{Inherited or made: the fork for $\eta$}
+
+Whether $\eta$ is inherited or made on the expanding leg turns on whether the neutrino masses conserve $B-L$, which the Standard Model leaves open. If lepton number is exact the masses are Dirac, $B-L$ is conserved throughout, and $\eta$ leaves the expanding leg as it entered it: inherited, with no baryogenesis to supply. The right-handed neutrinos are then light Dirac partners, and the light case above applies. If the masses are Majorana, the lepton-number violation they require is in equilibrium wherever the plasma is hotter than about $5\times10^{12}$~GeV, a temperature the measured masses fix alone; with the sphalerons also active there, $B-L$ is driven to zero on the infall and again on the expanding leg, and the right-handed neutrinos' own inverse decays erase what survives if they are heavier than about $100$~GeV~\cite{JanzenCR}. With Majorana masses, then, $\eta$ is made on the expanding leg, by the decays of the states that give the neutrinos their masses~\cite{FukugitaYanagida1986}, its size set by phases the construction does not fix. Made by the right-handed neutrinos themselves, the standard bound on the asymmetry they can make~\cite{DavidsonIbarra2002} puts them above about $3\times10^{10}$~GeV once the lepton flavours are resolved, which is a right-handed scale above about $6\times10^{12}$~GeV. Made by heavier states, which can produce at most about $2.5\times10^{-8}$ before washout, it survives the right-handed neutrinos if they are lighter than about $100$~GeV, a right-handed scale below about $4\times10^{8}$~GeV. With order-one couplings the right-handed scale therefore lies near one end of its window, between about $3.5\times10^{7}$ and $4\times10^{8}$~GeV or between about $6\times10^{12}$ and $2\times10^{13}$~GeV~\cite{JanzenCR}.
+
+The two cases are not on an equal footing. Dirac masses need lepton number to be an exact symmetry. Gravity is not expected to respect global symmetries~\cite{BanksSeiberg2011}, and broken at the Planck scale, lepton number gives the right-handed neutrinos a Majorana mass $v_R^{2}/M_{\rm Pl}$ that splits each would-be Dirac pair, at every right-handed scale the collider bound leaves, a hundred million times more widely than the solar-neutrino data allow~\cite{deGouvea2009}. Keeping the masses Dirac therefore needs an exact, gauged lepton symmetry, which the construction does not supply. We take the reading that adds none, with the masses Majorana and $\eta$ made on the expanding leg, and state it as a choice between theories rather than a derivation. With order-one couplings it puts the light masses in normal ordering, the lightest between about $1$ and $9$~meV and their sum near $64$~meV, and the effective mass neutrinoless double-beta decay measures between about $1.5$ and $8$~meV~\cite{JanzenCR}. Neutrinoless double-beta decay decides between the cases. In both, the magnitude of $\eta$ is measured and not derived: inherited from the progenitor in the first, set by couplings outside the construction in the second.
 
 \section{Adequacy of the homogeneous interior}\label{sec:adequacy}
-% CONTENT. Answer to (c).
-% A. Nonlinearity: delta peaks ~1e-6 at the end of matter domination
-%    and falls to zero at the crunch; linear theory holds with six
-%    orders to spare (receipt P16_the_leading_order_interior_is_adequate).
-% B. Shear: the long-wavelength tensor mode is the Bianchi shear; the
-%    sky's largest permitted tensor amplitude puts it six orders below
-%    the threshold at which it would beat radiation at equality; a
-%    homogeneous shear is a change of background class (no k=0 member of
-%    the S^3 transverse-traceless tower, whose eigenvalues are
-%    L(L+2)-2, lowest 6 at L=2). BKL; Erickson--Wesley--Steinhardt--
-%    Turok.
-% C. Every mode arrives at the branch point frozen (companion,
-%    Prop. census); the interior's monodromy is the subject of a separate
-%    paper and does not enter the abundances.
+
+Everything above runs on a closed ball of dust and radiation with no anisotropy, and two things could spoil that.
+
+\emph{Nonlinearity.} The curvature perturbation $\zeta$ grows as $|\sigma|^{-3}$ on the contracting leg, so the perturbations are largest where the interior is trusted most. The margin can be read off the sky by running the transfer chain of Ref.~\cite{JanzenP15} backward: the density contrast $\delta=\tfrac{1}{10}k^{2}\sigma^{2}\zeta$ peaks where matter domination ends, at about $10^{-6}$, independently of the composition, and below equality its growth reverses, $\delta\propto|\sigma|$, and it falls to zero at the branch point~\cite{JanzenCR}. Linear theory holds through the whole passage with six orders of magnitude to spare.
+
+\emph{Anisotropy.} A Bianchi shear enters $(\dd a/\dd\sigma)^{2}$ as $+\Sigma^{2}/a^{2}$ and dominates as $a\to0$, which is the standard difficulty of contracting cosmologies~\cite{BKL1970,Erickson2004}. But the shear is not a free datum here. At $k=0$ the tensor equation is $h''+2(a'/a)h'=0$, so $h'\propto a^{-2}$ and $\Sigma=a^{2}h'/2$ is constant: the shear is the long-wavelength growing tensor mode, which the sky bounds. Granting the progenitor the largest tensor amplitude the data permit, $r<0.032$, puts the induced shear six orders of magnitude below the threshold at which it would overtake radiation at equality~\cite{JanzenCR}, and the amplitude the companion construction predicts puts it some fifty orders below that~\cite{JanzenP15}. A genuinely homogeneous shear is not a perturbation of a closed ball at all. On the unit three-sphere the transverse-traceless Laplacian has eigenvalues $L(L+2)-2$, so $k^{2}=0$ would need $L(L+2)=2$, which no non-negative integer gives; the tower starts at $6$ for $L=2$, and none of its members is pure gauge. Homogeneous shear would therefore change the background from Friedmann to Bianchi~IX. This paper works, as the construction of (C1) does, in the spherically symmetric class.
+
+Every mode arrives at the branch point outside its horizon and frozen~\cite{JanzenP15}, so nothing in the perturbations reaches the abundances.
 
 \section{Discussion}\label{sec:discussion}
-% CONTENT.
-% A. Relation to bouncing and black-hole universes: bounce models
-%    generally assume BBN after the bounce is standard; the black-hole
-%    universe's cold collapse bounces at nuclear saturation density into
-%    an inflation-like expansion; TO CHECK when written: what that model
-%    says of the nuclei and of the reheating. Here the nuclei are
-%    destroyed by the adiabatic infall itself.
-% B. What is measured and what is computed: eta, the radiation fraction
-%    and the primordial spectrum are boundary data, as in the standard
-%    cosmology; the abundances, given eta, are computed.
-% C. Tests: lithium (shared); N_eff (the light right-handed case);
-%    neutrinoless double-beta decay (Majorana, m_bb 1.5--8 meV).
+
+\emph{Relation to bouncing and black-hole universes.} The bouncing models we have found take the nucleosynthesis after the bounce to be the standard one and do not follow the thermal history across it. The black-hole universe of Gazta\~naga and collaborators is the closest neighbour of this construction. There a cold collapse inside a black hole is halted at nuclear saturation density, at energy densities of order $\mathrm{GeV}^{4}$ well before nucleosynthesis, by the exclusion principle; the bounce may drive an inflation-like expansion and reheating, and the baryon-to-photon ratio is a datum the bounce is to supply~\cite{Gaztanaga2022,Gaztanaga2025}. Here the collapsing plasma is hot and carries the ambient entropy per baryon, there is no bounce, the nuclei are destroyed by the compression itself, and $\eta$ is either inherited through an adiabatic invariant or made on the expanding leg according to the neutrino masses. The two accounts can be told apart by what reaches the light elements: here only baryon number and the entropy per baryon do, and the expanding leg needs no reheating.
+
+\emph{What is measured and what is computed.} The magnitude of $\eta$, the radiation fraction and the primordial spectrum are boundary data, as they are in the standard cosmology~\cite{JanzenP15}. Given $\eta$, the abundances are computed, from a hot phase that the continuation of the collapse supplies rather than one posited to produce them. The passage destroys the progenitor's composition and keeps its entropy per baryon, and the measured $\eta$ in turn bounds any gravitational entropy the passage could have turned into heat.
+
+\emph{Tests.} Lithium-7 at the standard excess is shared with the standard cosmology, and it is the outcome that tells in favour of the expanding leg being a standard nucleosynthesis. Under (C5) the light right-handed neutrinos predict $\Delta N_{\rm eff}$ between $0.14$ and $0.29$, which the joint microwave-background and abundance determination already weighs against at $2.7$ to $4.1\sigma$, and the heavy case predicts Majorana masses in normal ordering with an effective double-beta mass between about $1.5$ and $8$~meV.
+
+\begin{acknowledgments}
+Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
+\end{acknowledgments}
 
 \appendix
 \section{The network}\label{app:network}
-% CONTENT. Reactions, rates, the weak sector, the integration; the
-% validation table against Fields et al. and Pitrou et al.; the
-% receipts' location (the programme repository, computations/p16_bbn/).
+
+The network carries the neutron, proton, deuteron, triton, helium-3, helium-4, lithium-7 and beryllium-7, with every strong, electromagnetic and nuclear-weak rate among them taken from an evaluated compilation, the StarLib evaluation~\cite{Sallaska2013} for the quoted values and the JINA REACLIB database~\cite{Cyburt2010} as an independent check, both through \texttt{pynucastro}; reverse rates follow by detailed balance. The weak interconversion $n\leftrightarrow p$ is integrated over the finite-temperature lepton phase space with Fermi--Dirac electrons and neutrinos, normalised to the neutron lifetime $\tau_n=879.4$~s~\cite{PDG2022}. The background is the standard radiation-dominated one, with $g_*(T)$ and $g_{*s}(T)$ through electron--positron annihilation and three neutrino species decoupling instantaneously to $(4/11)^{1/3}$ of the photon temperature, so the integration runs on $N_{\rm eff}=3$; the non-instantaneous correction to $3.044$~\cite{Mangano2005} moves helium-4 and deuterium by less than a third of what the right-handed states move them at their floor, and is below the network's resolution. The baryon density is carried at fixed $n_b/s$, normalised to $\eta$. The integration starts from nucleons in weak equilibrium at $T_9=9$ and runs to $T_9=0.08$. The code, the validation against Refs.~\cite{Fields2020,Pitrou2018}, the rate-error propagation and every figure quoted are in the programme's public repository~\cite{JanzenCR}.
 
 \begin{thebibliography}{99}
 \bibitem{Pathria1972} R.~K.~Pathria, The universe as a black hole, Nature \textbf{240}, 298 (1972).
@@ -289,6 +289,22 @@ The progenitor is a small adiabatic perturbation of the ambient universe (C4), a
 \bibitem{Borsanyi2016} S.~Borsanyi et al., Calculation of the axion mass based on high-temperature lattice quantum chromodynamics, Nature \textbf{539}, 69 (2016).
 \bibitem{DOnofrio2014} M.~D'Onofrio, K.~Rummukainen, and A.~Tranberg, Sphaleron rate in the minimal Standard Model, Phys.\ Rev.\ Lett.\ \textbf{113}, 141602 (2014).
 \bibitem{KuzminRubakovShaposhnikov1985} V.~A.~Kuzmin, V.~A.~Rubakov, and M.~E.~Shaposhnikov, On anomalous electroweak baryon-number non-conservation in the early universe, Phys.\ Lett.\ B \textbf{155}, 36 (1985).
+\bibitem{Gaztanaga2022} E.~Gazta\~naga, The black hole universe, part II, Symmetry \textbf{14}, 1984 (2022).
+\bibitem{Cooke2018} R.~J.~Cooke, M.~Pettini, and C.~C.~Steidel, One percent determination of the primordial deuterium abundance, Astrophys.\ J.\ \textbf{855}, 102 (2018).
+\bibitem{Aver2021} E.~Aver et al., Improving helium abundance determinations with Leo~P as a case study, J.\ Cosmol.\ Astropart.\ Phys.\ \textbf{03} (2021) 027.
+\bibitem{Fields2020} B.~D.~Fields, K.~A.~Olive, T.-H.~Yeh, and C.~Young, Big-Bang nucleosynthesis after Planck, J.\ Cosmol.\ Astropart.\ Phys.\ \textbf{03} (2020) 010.
+\bibitem{Pitrou2018} C.~Pitrou, A.~Coc, J.-P.~Uzan, and E.~Vangioni, Precision big bang nucleosynthesis with improved helium-4 predictions, Phys.\ Rep.\ \textbf{754}, 1 (2018).
+\bibitem{Fields2011} B.~D.~Fields, The primordial lithium problem, Annu.\ Rev.\ Nucl.\ Part.\ Sci.\ \textbf{61}, 47 (2011).
+\bibitem{Sallaska2013} A.~L.~Sallaska et al., STARLIB: a next-generation reaction-rate library for nuclear astrophysics, Astrophys.\ J.\ Suppl.\ Ser.\ \textbf{207}, 18 (2013).
+\bibitem{Cyburt2010} R.~H.~Cyburt et al., The JINA REACLIB database: its recent updates and impact on type-I X-ray bursts, Astrophys.\ J.\ Suppl.\ Ser.\ \textbf{189}, 240 (2010).
+\bibitem{PDG2022} R.~L.~Workman et al.\ (Particle Data Group), Review of particle physics, Prog.\ Theor.\ Exp.\ Phys.\ \textbf{2022}, 083C01 (2022).
+\bibitem{Mangano2005} G.~Mangano, G.~Miele, S.~Pastor, T.~Pinto, O.~Pisanti, and P.~D.~Serpico, Relic neutrino decoupling including flavour oscillations, Nucl.\ Phys.\ B \textbf{729}, 221 (2005).
+\bibitem{SteigmanOliveSchramm1979} G.~Steigman, K.~A.~Olive, and D.~N.~Schramm, Cosmological constraints on superweak particles, Phys.\ Rev.\ Lett.\ \textbf{43}, 239 (1979).
+\bibitem{ACTDR6ext} E.~Calabrese et al.\ (ACT Collaboration), The Atacama Cosmology Telescope: DR6 constraints on extended cosmological models, arXiv:2503.14454 (2025).
+\bibitem{FukugitaYanagida1986} M.~Fukugita and T.~Yanagida, Baryogenesis without grand unification, Phys.\ Lett.\ B \textbf{174}, 45 (1986).
+\bibitem{DavidsonIbarra2002} S.~Davidson and A.~Ibarra, A lower bound on the right-handed neutrino mass from leptogenesis, Phys.\ Lett.\ B \textbf{535}, 25 (2002).
+\bibitem{BanksSeiberg2011} T.~Banks and N.~Seiberg, Symmetries and strings in field theory and gravity, Phys.\ Rev.\ D \textbf{83}, 084019 (2011).
+\bibitem{deGouvea2009} A.~de~Gouv\^ea, W.-C.~Huang, and J.~Jenkins, Pseudo-Dirac neutrinos in the new standard model, Phys.\ Rev.\ D \textbf{80}, 073007 (2009).
 \end{thebibliography}
 
 \end{document}
