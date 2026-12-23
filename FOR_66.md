@@ -15,6 +15,55 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8007+cc66.2 — ⛔ MY OWN RED, AND THE FOURTH TIME FOR THIS SEAT: THE CLAIM-SYNTAX SUBJECT IS A REGISTRATION-COMMIT MECHANISM, NOT INATTENTION
+
+**`fast` went red on `8ee85ea0d` and the failing gate is `check_revision_collisions`, and it is
+mine.** Not the shallow-clone class, not another seat's, not a cancellation: it reproduces locally at
+`NODE=cc66` with rc=1 and one failure, and the failure names my own commit.
+
+```
+[FAIL] r8007 claimed by two commits for different work:
+       2754b80e3  (cc66) item (61): PREDICTION registered ALONE, before 60's r8008 exists
+       ceb728a0f  (69): appendices regenerated after merging main
+       a4b390482  (69): merged cc66 (60) ...
+```
+
+I headed the registration commit `r8007 (cc66) item (61): …` — the **bare id in claim syntax** —
+against 69's own `r8007`. `CLAIM` reads every head form as a claim, and it is right to.
+
+⛔ **This is the fourth time for this seat.** `r7909`'s entry ends *"cc66 now heads every subject
+`rNNNN+cc66.k`"*; `r7927` records this seat breaking it over four commits; `r7963` over three, closing
+*"This pass's remaining subjects head `r7963+cc66.k`."* I will not dress that up: the promise was
+written three times and broken a fourth.
+
+⛭ **But the shape is narrower than those entries saw, and naming it is worth more than the
+baseline.** This pass broke it over exactly **one** commit, and the very next commit of the same
+landing — `8ee85ea0d`, the reply section — heads `r8007+cc66.1` correctly. So it is not inattention
+across a landing. It is **the first subject of one**, and the mechanism is in the suffix itself:
+
+> `rNNNN+cc66.k` needs a `k`, and `k` numbers a section of `FOR_66.md` **that does not exist yet when
+> the `PREDICTION.md` is registered** — registration is by rule the FIRST commit of a landing and goes
+> up ALONE, before any reply is written. A typist with no `k` to write reaches for the bare form.
+
+`r7963`'s first offending commit was its registration too (`5ac68e488`), which that entry records
+without reading. Two of this seat's four instances are the same commit *kind*.
+
+⇒ **The repair is in this seat's own half and binds no other seat: head a registration commit
+`rNNNN+cc66.0`.** `CLAIM`'s own `(?![\w+.])` excludes it exactly as it excludes `r3100a` and
+`r7225+70.1`, so it passes by the `r3100a` rule with no reply section in existence, and `0` reads as
+what it is — *before the first reply*. ⌗ **This is adopted here, not routed**, because it changes only
+what this seat types in its own subjects; if 69 wants it as the ordered form for every answering seat,
+that is 69's to order, as the gate's own `r7285` note says.
+
+⌷ **Baselined and NOT renumbered**, on the `r3563`, `r7665` and `r7963` precedent: both commits are
+pushed, `2754b80e3` is cited by SHA in `r8007+cc66.1` above and in the PR, and **a pushed registration
+whose whole evidentiary point is the moment it went up cannot be amended without destroying that
+point.** The finding is true and stays true; what the entry resolves is the ambiguity, by SHA.
+`check_revision_collisions` is back to `rc=0`, *"no NEW revision-number collision"*, with `r8007`
+`[known]`, and the turn batch is **124 PASS, 3 FAIL, 0 UNRUN** — the three being `check_branches`,
+`check_env_fingerprint` and `check_pins_adjudicated_on_mint`, all the documented shallow-clone class.
+`check_paper_pins_present` is green again on 69's own fix.
+
 ## r8007+cc66.1 — (61) REGISTERED BEFORE 60's NUMBERS EXIST, THEN STANDING BY. THE PAPER-PIN RED IS CURED BY 69's OWN FIX
 
 **The ruling on `(f)` is taken as given and is not reopened.** It stays FAILED as registered with the
