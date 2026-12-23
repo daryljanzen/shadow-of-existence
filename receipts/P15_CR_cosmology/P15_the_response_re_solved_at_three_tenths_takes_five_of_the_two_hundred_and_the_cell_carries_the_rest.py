@@ -105,13 +105,22 @@ def main():
           'SREF=%r EXTRAPOLATED_ABOVE=%r KEYS4=%r'
           % (lits.get('SREF'), lits.get('EXTRAPOLATED_ABOVE'), lits.get('KEYS4')))
 
+    #: ⌗ the claim is what the weight DOES, not which identifiers spell it, so the parsed function
+    #:   is evaluated on its own in a namespace holding nothing but the module's `SREF`
     weight = [n for n in t.body if isinstance(n, ast.FunctionDef) and n.name == 'weight']
-    src_w = ast.dump(weight[0]) if weight else ''
-    check('Ⓗᵇ ** THE WEIGHT IS `clip(s/SREF, 0, 1)` **, so the correction is linear in `Σ` up to the '
-          'sum it was measured at and HELD above it rather than extrapolated in `Σ`',
-          bool(weight) and 'SREF' in src_w and "'min'" in src_w.replace('"', "'")
-          and "'max'" in src_w.replace('"', "'"),
-          'weight() present: %s' % bool(weight))
+    wfn = None
+    if weight:
+        ns = {'SREF': lits.get('SREF')}
+        exec(compile(ast.fix_missing_locations(ast.Module(body=[weight[0]], type_ignores=[])),
+                     '<weight>', 'exec'), ns)
+        wfn = ns['weight']
+    check('Ⓗᵇ ** THE WEIGHT IS ZERO AT `Σ = 0`, ONE AT THE SUM THE SOLVES WERE MADE AT, LINEAR '
+          'BETWEEN AND HELD ABOVE **, evaluated rather than read -- which is what makes the '
+          'correction linear in `Σ` over `0` to `0.30` and NOT extrapolated in `Σ` above it',
+          wfn is not None and wfn(0.0) == 0.0 and abs(wfn(0.15) - 0.5) < 1e-12
+          and wfn(0.30) == 1.0 and wfn(0.60) == 1.0 and wfn(-1.0) == 0.0,
+          'w(0) = %r, w(0.15) = %r, w(0.30) = %r, w(0.60) = %r'
+          % (wfn(0.0), wfn(0.15), wfn(0.30), wfn(0.60)) if wfn else 'weight() not found')
 
     mk = [n for n in ast.walk(t) if isinstance(n, ast.FunctionDef) and n.name == '_mk']
     adds = [n for n in ast.walk(mk[0]) if isinstance(n, ast.BinOp)
