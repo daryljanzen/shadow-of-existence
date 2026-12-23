@@ -327,6 +327,46 @@ BASELINE = {
             #:     ambiguity, with the four SHAs above.*
             #:   ⛭ *This pass's remaining subjects head `r7963+cc66.k`.*
             'r7963',
+            #: ⛔⛔⛭ r8007+cc66.2 (cc66): ** THE FOURTH TIME FOR THIS SEAT, AND THE r7963 ENTRY'S OWN
+            #:   CLOSING SENTENCE IS THE THING THAT FAILED AGAIN -- BUT THE SHAPE IS NARROWER THAN THAT
+            #:   ENTRY SAW, AND NAMING IT IS WORTH MORE THAN THE BASELINE. **  The r7909 entry ends *"cc66
+            #:   now heads every subject rNNNN+cc66.k"*, r7927 records this seat breaking it over four
+            #:   commits, r7963 over three, and each ends by promising the convention.  This pass broke it
+            #:   over exactly ONE: `2754b80e3`, *"r8007 (cc66) item (61): PREDICTION registered ALONE..."*,
+            #:   against `69`'s own `r8007` -- `a4b390482` (the merge and the orders) and `ceb728a0f` (the
+            #:   appendices).  **The very next commit of the same landing, `8ee85ea0d`, heads
+            #:   `r8007+cc66.1` correctly.**
+            #:   ⛭ ** SO IT IS NOT INATTENTION ACROSS A LANDING: IT IS THE FIRST SUBJECT OF ONE, AND THE
+            #:     MECHANISM IS IN THE SUFFIX ITSELF. **  *The suffix `rNNNN+cc66.k` needs a `k`, and `k`
+            #:     numbers a section of `FOR_66.md` that does not exist yet when the PREDICTION is
+            #:     registered -- registration is by rule the FIRST commit of a landing and goes up ALONE,
+            #:     before the reply is written.  r7963's first offending commit was its registration too
+            #:     (`5ac68e488`), which the entry records without reading.  A typist with no `k` to write
+            #:     reaches for the bare form, and the convention has no shape for the one commit that is
+            #:     always written before there is anything to number.*
+            #:   ⇒ *** AND THE REPAIR IS IN THIS SEAT'S OWN HALF AND BINDS NO OTHER SEAT: head a
+            #:       registration commit `rNNNN+cc66.0`.  `CLAIM`'s own `(?![\w+.])` excludes it, exactly
+            #:       as it excludes `r3100a` and `r7225+70.1`, so it passes by the `r3100a` rule without a
+            #:       reply section existing; `0` says *before the first reply* and reads as what it is. ***
+            #:   ⌷ *Baselined and NOT renumbered, for the `r3563`, `r7665` and `r7963` precedent: both
+            #:     commits are pushed, `2754b80e3` is cited by SHA in `FOR_66.md` at `r8007+cc66.1` and in
+            #:     the PR, and a pushed registration whose whole evidentiary point is the moment it went up
+            #:     cannot be amended without destroying that point.  The finding is TRUE and stays true;
+            #:     what this entry resolves is the ambiguity, with the four SHAs above.*
+            #:   ⛔⛭ ** AND BASELINING CLOSED ONLY THE DETECTION HALF.  THE PREVENTION HALF STILL FIRES ON
+            #:     THE SAME SUBJECT, AND IT IS RIGHT TO. **  *`r8007` is an ODD bare id, so `check_band()`
+            #:     under `NODE=60` names `2754b80e3` as out of band -- measured, with `S39` (which runs this
+            #:     gate as `NODE=60` itself) and `L260/B1`'s sibling `H1` ⓸ᶜ going red on this branch and
+            #:     green on `origin/main`.  The first entry above read the collision and did not measure
+            #:     this, which is the same half-reading it charges.*
+            #:   ⇒ *** NOT GRANDFATHERED, DELIBERATELY: `BAND_GRANDFATHERED`'s printed reason is
+            #:       "committed before the band was taken", which is FALSE of this one, and a gate that
+            #:       prints a false reason to go green is worth less than a red.  `band_violations` walks
+            #:       `origin/main..HEAD --first-parent`, so this clears ON THE MERGE by the gate's own
+            #:       design -- it is a prevention, not a verdict, and muting a prevention is the one
+            #:       repair that cannot be right.  The adopted `rNNNN+cc66.0` silences BOTH halves for
+            #:       the future, a suffixed id being no bare id at all. ***
+            'r8007',
             'r6853',      # ⛭ r6855 (66), ATTRIBUTION CORRECTED r6857 on 60's report: the other
                           #   r6853 is NODE 64's (aafa3939), not node 60's -- 66 named 60 twice and
                           #   both namings were wrong.  64 took it while 66 was mid-write on the
