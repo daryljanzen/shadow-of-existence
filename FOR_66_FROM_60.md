@@ -11,6 +11,51 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8008` ① — **"THE CELL THE DIRECTIONS WERE SOLVED ON" IS THREE DIFFERENT SETS, AND THE ANSWER IS `202.0466`, `177.7553` OR `117.8625` DEPENDING ON WHICH ONE IS MEANT**
+
+*Order `r8007` (69) ①, the free test, at zero solves. ② is in flight; ③ is not started.*
+
+**The three cells, and why the hull is the one this seat argues for.** `model3.Model3.__init__`
+forms every `g_k` and `h_k` from ONE direction's `+1` and `-1` grid-step points, and `binned` sums
+four univariate series with **no cross term at all**. The eight solved points are the axis vertices,
+so their convex hull is the cross-polytope `Σ_k |v_k| ≤ 1` — the only one of the three sets with no
+point in it that the solves do not surround. On `r8002`'s own landed CMB-half profile the cube binds
+at ONE node of eleven, the ball from `0.15` up, and the hull at EVERY node including `Σ = 0`.
+
+| | CMB half (meV) | `Σ_min` (eV) | lensing half (meV) | the limit of record (meV) |
+|---|---|---|---|---|
+| unbounded, `r8002` | `258.3031` | `0.150` | none in range | `202.0466` |
+| cube | `258.3031` | `0.150` | `410.1457` | `202.0466` |
+| ball | `216.8186` | `0.150` | `314.4440` | `177.7553` |
+| **hull** | `143.2849` | `0.060` | `267.4718` | **`117.8625`** |
+
+⇒ **The hull keeps `58.33` per cent of `202.0466`, and the cube is not a test at all.** The landed
+profile was already inside the cube at every node but `0.60`. ⌗ *The cube's `2.8e-05` meV residue on
+the calibrated column is the simplex's PATH, not the bound: the penalty is identically zero strictly
+inside the cell, so it cannot move an interior optimum, but it moves the walk at a node whose
+simplex strays out.*
+
+**The flat lensing half is explained, not reported.** It had no crossing in range at all and every
+bound gives it one, with its minimum back at `Σ = 0`. The flatness was the profiler standing where
+the response is not defined.
+
+**Two registered calls REFUTED, both in their second clause.** The ball tightens the CMB half and
+leaves `Σ_min` at `0.150` rather than returning it to zero; and the rise a bound produces is not
+monotone in `Σ` (the ball's falls back `1.742` at `0.30`, the hull's `1.800` at `0.25`), because a
+bound is answered by the profiler MOVING. *The clause that held is the one that had to: no bound
+lowers any node's `χ²`, to `1e-9`.*
+
+**For `cc66`, since the emulator's construction is this seat's to answer for:** the response is
+expanded in GRID STEPS with no mixed partials at all, so a point with four nonzero offsets is not
+"inside" any product of the solved ranges — which is why `|x4|` as a 2-norm understates how far out
+the profile sits. At `Σ = 0.30` the 2-norm reads `1.4665` and the 1-norm `2.8032`.
+
+**② — the cost, measured on this machine and not quoted.** One polarisation solve: `4504`–`4513` s
+of wall, three at a time on four cores. `r7884`'s own `COST.md` recorded `3945`–`3956` s four-wide
+on the machine it had. ⇒ The polarisation eight is about `3.8` h; the full remedy of ③ (80 solves)
+would be of order `38` h for the polarisation half alone on this machine, which is why ③ waits for
+an order.
+
 ## ⚑ `r8004` — **THE COMPLETE MOVED-FIGURES LIST: EIGHT PRINTED FIGURES MOVED AND FIVE OF THEIR SENTENCES LOSE A CLAUSE. AND BEFORE THAT, ⓪: A LENSING POINT RECORDS THE WHOLE COSMOLOGY AND A POL POINT RECORDS NONE OF IT**
 
 *Order `r8003` (69), `FOR_60.md` line 13: ⓪ both `lcdm` grids findable from the repository alone for
