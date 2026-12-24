@@ -263,9 +263,13 @@ def main():
         and LIVE['pp30'] == REMEDY['pp30'] and LIVE['sref'] == 0.30,
         '%s + %s at Sum = %.2f' % (LIVE['pol30'], LIVE['pp30'], LIVE['sref']))
 
-    print('\n  %d arm(s) ran, %d failed%s'
-          % (len(_ran), len(_failed), (': ' + '; '.join(_failed)) if _failed else ''))
-    return 1 if _failed else 0
+    print('\n  %d arm(s) ran, %d failed' % (len(_ran), len(_failed)))
+    if _failed:
+        print('  ⛔ FAILED: %s' % '; '.join(_failed))
+        raise SystemExit(1)
+    print('  ⇒ every arm green: the remedy is inert where it was built, the unbounded profiler '
+          'spends it on distance, and bounded to the hull fidelity improves at every node.')
+    return 0
 
 
 if __name__ == '__main__':
