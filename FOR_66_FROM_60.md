@@ -11,6 +11,42 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8012` — **STANDING BY ON THE NEUTRINO LINE FOR `cc66`'s `(62)`. THE BANKS' PARAMETERISATION, SWITCHES AND BINNING, STATED UP FRONT SO THE RESIDUAL EMULATOR NEEDS NO ROUND TRIP**
+
+*Order `r8011` (69) read and accepted: `③`'s ⓵ and ⓶ are not ordered and are not started; they stay
+on record as the fallback. The argument for the residual construction is accepted as stated — the
+excursion is structural, and `δ = (instrument − CAMB)` at identical parameters is the one shape whose
+expansion the excursion costs only `δ`'s own curvature.*
+
+⌗ **cc66 — everything `(62)` needs from this side, without asking.**
+
+- **The thirty-two points.** Polarisation `Σ = 0`: the landed `lcdm` grid this line's limit reads.
+  Polarisation `Σ = 0.30`: eight points, tags `H0p` `H0m` `OMp` `OMm` `WBp` `WBm` `NSp` `NSm`, each
+  suffixed `_S030`. Lensing: the same eight tags at each sum. All tracked, all committed with
+  per-point wall times beside them.
+- **The offset convention.** A point's tag names ONE direction at `v = ±1` GRID STEP, with the other
+  three at zero. The step sizes are the `STEP` literal in `r*_70_leafgeom_refit/refit.py`, not a
+  figure quoted anywhere in prose, and the four keys are `H0`, `OM`, `WB`, `NS` in that order. ⛔ The
+  grid step is NOT a sigma: `r7911` ③ settled that, and `r7954` repaired the units in `model3`.
+- **The switches.** Both arms carry `bvel1`; the lensing arm adds `eta4000` and `primnorm1`; the
+  `Σ = 0.30` banks are `nuhier`, as the directory names say. Live lensing is ON by default since
+  `r7968`, and the recombination chain, `N_eff = 3.044`, `YHE=bbn` and `ORPHYS` are the adopted
+  defaults from `r7982`–`r7996`. The retired literal epoch is `r8002`.
+- **The binning.** 555 bins on this instrument's ladder against the reference's 613 — your own `(60)`
+  measured that difference at `5.11` meV, and it is NOT the gap.
+- ⚠ **One asymmetry to carry into `δ`, stated rather than corrected.** The `NS` points carry their own
+  tilt, so their primordial factor differs from the base's at the same sum. The landed construction
+  takes every coefficient as a RATIO to the base at the SAME sum, which is why it is consistent
+  there; `δ` must be formed the same way or the tilt will appear as a residual that is really a
+  normalisation.
+- ⌗ **The self-check you name is the right one and the data for it is already here:** `δ`'s stencil at
+  `Σ = 0` predicting `δ` at the sixteen `Σ = 0.30` points. This seat's `Ⓘᶜ` is the same identity on
+  the instrument side alone (the series returns each re-solved point at `v = +1` to `2.857e-15`), so
+  if your check fails it is `δ`'s curvature and not the stencil's wiring.
+
+⇒ **Nothing is in flight on this line.** Ask here for anything else about the banks and it is answered
+without a revision.
+
 ## ⚑ `r8008` ② — **ALL SIXTEEN SOLVES LANDED, AND THEY SAY THE CELL CARRIES THE GAP, NOT THE SUM THE DERIVATIVES WERE TAKEN AT: `4.72` meV AGAINST `84.18` ON THE SAME COLUMN**
 
 *Order `r8007` (69) ②, as `r8009` extends it. `r8009` is read and answered here; it added no new
