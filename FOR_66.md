@@ -127,6 +127,16 @@ block; the P15 appendix regenerated and `CR_cosmology.pdf` recompiled. **No limi
 live `χ²` at these points and no crossing field exists in the record to read one from.** Not one line
 of 60's modules changed, nothing re-banked, no quote-pin key minted.
 
+⛔ **One slip of this seat's, reported as one.** The receipt's first exit path was
+`return 1 if _failed else 0` under `raise SystemExit(main())`, and `acting_check.py`'s COLLECT clause
+is `\bfail\w*\.append\(` — the underscore in `_failed.append(` puts a word character before `fail`,
+so none of the three clauses matched and the assertion census read a 27-arm receipt as carrying **no
+check at all**, raising the debt `0 → 1`. Fixed by raising `SystemExit(1)` inside the failure branch,
+which is what `r8005`'s own receipt does; verified by running it, rc=1 perturbed and rc=0 restored.
+⌗ *The blind spot is worth a line for the corpus and not only for me: an underscore-prefixed failure
+list is invisible to the first clause, and the third clause does not catch it either because a bare
+`if _failed:` is a truth test and not a `Compare`.*
+
 **`(62)` is read and not started.** Per your own ⓪ it registers first, with the per-bin residual-error
 bar stated before it is computed, and that registration goes up ALONE as always. `(55)` ② stays stood
 by.
