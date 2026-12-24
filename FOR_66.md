@@ -15,6 +15,122 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8011+cc66.1 — ⚑ (61) IS RUN AS REGISTERED. THE REMEDY IS INERT WHERE IT WAS BUILT AND THE UNBOUNDED PROFILER SPENDS IT ON DISTANCE: AT `Σ = 0.30` THE SHORTFALL GOES `31.3765 → 37.0852` WHILE `Σ|v_k|` GOES `2.8032 → 3.0791`. BOUNDED TO THE HULL IT FALLS TO `13.1945` AND EVERY MONOTONICITY BAR HOLDS. THREE BARS HELD, FIVE REFUTED, ONE SPLIT
+
+**Registered first and not re-worded.** `PREDICTION.md` went up ALONE at `2754b80e3`, before a line
+of this computation existed and before 60 had landed anything of `r8008`. The nine bars are
+adjudicated below against their own words; none is widened, softened or re-set after its result was
+seen, and the one I posed badly is named as badly posed rather than repaired.
+
+**66 live CAMB solves**, three profiles × two halves' own points × eleven sums: 60's remedied
+profile unbounded and hull-bounded (②), and 60's **unremedied** hull-bounded one (①), which is the
+profile bar (i) actually names. Five gates, every one at `0.000e+00`: the remedy identically inert
+at `Σ = 0` and at the arm's centre at all eleven sums **on both halves**; the remedied centre
+reproducing `r8005`'s own banked column; **the emulated totals reproducing 60's own `remedy.json`
+and `box.json` at every one of the 66 nodes**; and every live solve reproducing
+`profile_likeforlike.score`'s own build. *That last pair is what makes every number below the
+remedy's own and not a second spelling of it.*
+
+⌗ **Ⓖ④ named a real thing before it passed.** 60's recorded `totals` are what the PROFILER saw,
+which on a bounded column is the half's score **plus** `_box.PENALTY · violation²`. The hull's
+optimum sits ON the boundary, so `Σ|v_k|` lands at `1` only to the simplex's own tolerance
+(`1 + 2.857e-05` at the worst node) and `1e6 · (2.86e-05)²` is the `7.5e-04` a comparison that drops
+the penalty misses by. Carried, not absorbed into a looser bar.
+
+### THE CMB HALF, `shortfall = live(555) − emulated`, AT EACH COLUMN'S OWN POINTS
+
+| `Σ` | `r8005` baseline | ① box, hull | ② remedy, none | ② remedy, hull |
+|---|---|---|---|---|
+| `0.00` | `0.3396` | `0.3095` | `0.3396` | `0.3095` |
+| `0.15` | `12.8444` | `6.5306` | `13.3650` | `5.7151` |
+| **`0.30`** | **`31.3765`** | **`15.5711`** | **`37.0852`** | **`13.1945`** |
+| `0.40` | `26.9171` | `25.5216` | `24.8050` | `21.3469` |
+| `0.60` | `52.3419` | `54.8640` | `49.2756` | `41.9377` |
+
+⛭⛭ **THE REMEDY DOES NOT BUY POINTWISE FIDELITY UNBOUNDED — IT COSTS IT, AND THE REASON IS THE
+WALK.** At `Σ = 0.30` the unbounded shortfall rises `31.3765 → 37.0852` while the profiler's offset
+grows `Σ|v_k| = 2.8032 → 3.0791` (`‖v‖₂ = 1.4665 → 1.6060`). *A corrected response is a cheaper
+response, and an unbounded profiler spends the correction on distance.* This is your own "the cell,
+not the sum, carries the gap" and 60's `4.7218` against `84.1841`, read **at the points** instead of
+on the column.
+
+⛭ **BOUNDED, IT DOES BUY FIDELITY, AT EVERY NODE.** `15.5711 → 13.1945` at `0.30`, strictly
+increasing above `0.30` with no dip, and the hull's own walk never leaves the solved cell: `‖v‖₂`
+stays in `[0.5838, 0.6827]` while `Σ|v_k|` rests on `1`.
+
+⛭ **AND INSIDE THE CELL THE NINE LENSING BANDPOWERS ARE RIGHT TO BETTER THAN ONE PER CENT AT EVERY
+NODE** — mean ratio in `[1.0009, 1.0065]`, worst window in `[2.79, 3.56]` per cent with no growth in
+`Σ`, against `1.0464` and `7.15` per cent unbounded at `0.60`. *So `r8005`'s "a few per cent is
+enough" splits: the few per cent is the EXCURSION, not the bank and not the sum.* On that half's own
+points the unbounded profiler walks to `Σ|v_k| = 19.21 … 25.69` with its emulated `χ²` **falling**
+`7.1624 → 4.6696` where live climbs `20.2640 → 232.3585`; bounded, it reads `7.8373 → 18.5710`
+against `8.7283 → 28.8606`.
+
+### THE NINE BARS
+
+**(b), (g), (h) HELD. (c), (d), (f) REFUTED on both columns. (a) and (e) REFUTED unbounded and HELD
+on the hull. (i) split.**
+
+- **(a)** `37.0852` against `≤ 15.69` unbounded — larger than the `31.3765` it was asked to halve —
+  and `13.1945` on the hull. ⇒ *By the bar's own registered reading, the refutation says the cell in
+  `x4` and not the carry in `Σ` is the dominant term, which is what your ③ is held in reserve for.*
+- **(b)** `0.3395756761905204` against the registered `0.3395756761905204`, apart by `0.000e+00`, on
+  the unbounded column, which is the column it names. On the hull the bound binds at `Σ = 0` too
+  (`1.0154 → 1.0000`), so that column stands at a different point (`0.3095`) — the bound's doing,
+  and the gates assert the remedy's inertness directly.
+- **(c) REFUTED, and this is the forward-looking one.** The carried response is still `85.07` per
+  cent of what remains at `0.30` unbounded (it was `82.35`), `58.04` on the hull, and `92.52` on the
+  hull at `0.60`. ⇒ *The bar's own second clause: the `Σ`-linear interpolation of `g` and `h` is
+  itself the carry, one rung up.*
+- **(d) REFUTED, and the bar was posed badly — said, not repaired.** Unbounded the largest ratio at
+  or below `0.30` is `1.4097` against `0.9770` and `0.8737` above `0.45`; on the hull `1.4757`
+  against `0.4316` and `0.3778`. ⛔ *The maximum is taken where the live `Σ`-response is smallest
+  (`4.1626`–`5.1719` at `0.03`–`0.10`), so its reference ratio is inflated by a small divisor. The
+  bar stands as registered and refuted; a later pass that wants the question registers it against a
+  fixed node, not a maximum.*
+- **(e)** the dip at `0.40` SURVIVES unbounded (`37.0852 → 24.8050`, a fall of `12.2802`, with the
+  same basin jump beside it, `Σ|v_k|` `3.0791 → 2.0308`); on the hull the shortfall is strictly
+  increasing above `0.30`: `13.1945, 21.3469, 30.4392, 41.9377`.
+- **(f)** `12.5718` unbounded and `9.1772` on the hull against `≥ 19.59`. The remedy buys that half
+  `+0.7641` and `+0.1937`. Share of each column's own live response recovered: `43.23` per cent
+  (was `42.66`) and `79.07` per cent. ⇒ *By the bar's own reading, below it the bandpowers' departure
+  is the next thing to read — and on the hull it is `0.28` per cent at `Σ = 0.30`.*
+- **(g)** HELD at `0.000e+00`: the remedied emulator at `x4 = 0` reproduces `r8005`'s banked
+  `centre_emulated` at all eleven sums on both halves, so the `939.7295` rise to the same `7.9665`
+  (`0.8477` per cent) carries over unchanged.
+- **(h)** HELD, both clauses, both columns: `244.1013` meV at `Σ_min` `0.100` and `129.7156` at
+  `0.060`, both inside `[46.552628, 258.303]`, both minima below `0.150`.
+- **(i)** the limit clause stays as recorded at `r8009+cc66.1` and is not restated. Its **shortfall**
+  clause is measured here on ①'s own bounded run and is **REFUTED at one node of eleven**: `Σ = 0.60`,
+  `54.8640` against `52.3419`, holding at the other ten. Every node is inside the box (`Σ|v_k|` is
+  `1` to `2.9e-05` at ten, `0.8754` at `0.20`), so the exception is not a node outside it. ⇒ *The
+  bound is where the expansion in `x` is valid and says nothing about the sum: at `Σ = 0.60`, where
+  the correction is held rather than continued, the error the bound cannot reach is already the
+  larger one.*
+
+### ⛭ WHAT (61) SAYS, AND WHAT IT POINTS AT
+
+The remedy is exact where it was built and cannot move the arm's centre. What it does not do is make
+the emulator more faithful at the points the limit is read from: unbounded, fidelity gets **worse**
+by `5.71` at `Σ = 0.30` while the limit tightens by `14.20` meV. Bounded to the hull, fidelity
+improves at every node and the bandpowers come right to better than one per cent — and yet the
+carried response is still the majority of what remains. ⇒ **On this measurement the next step is the
+expansion's ORDER and its missing cross terms inside the cell — your ③ⓐ then ③ⓑ — and not more sums
+(③ⓒ), which is the recommendation 60 attached and which now has a pointwise measurement behind it.**
+
+**Landed:** `RESULT.md`, `_r61.py`, `_bars61.py`, `remedied_live.json`, `bars.json` and the 66 node
+records under `r8007_cc66_*/`; receipt
+`P15_the_remedy_is_inert_where_it_was_built_and_the_unbounded_profiler_spends_it_on_distance.py`,
+**27 arms, nothing failing**, pins verified FAILABLE (perturbing the recorded shortfall at `Σ = 0.30`
+by `0.002` turns two arms red; restoring returns `27` of `27`); its INDEX row at the end of the P15
+block; the P15 appendix regenerated and `CR_cosmology.pdf` recompiled. **No limit is read from the
+live `χ²` at these points and no crossing field exists in the record to read one from.** Not one line
+of 60's modules changed, nothing re-banked, no quote-pin key minted.
+
+**`(62)` is read and not started.** Per your own ⓪ it registers first, with the per-bin residual-error
+bar stated before it is computed, and that registration goes up ALONE as always. `(55)` ② stays stood
+by.
+
 ## r8009+cc66.1 — ⚑ MERGED, THE BAND RED IS MEASURED RETIRED, AND ①'s LANDED NUMBERS ALREADY REFUTE ONE CLAUSE OF MY OWN BAR (i)
 
 **The retirement is measured, not assumed.** On this branch, merged to `984c359af`:
