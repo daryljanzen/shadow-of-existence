@@ -1,0 +1,186 @@
+\documentclass{iopjournal}
+
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{amsthm}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+\newcommand{\dd}{\mathrm{d}}
+
+% =====================================================================
+% STANDALONE (2) OF P16 (corpus/cosmogenesis_paper.tex, sec:interior),
+% for Class. Quantum Grav. (alternate: Gen. Rel. Grav.). Companion of
+% resources/P16_standalone/light_elements_prd.tex (the nucleosynthesis
+% paper), which treats the same interior's thermal history.
+%
+% THE CUT. A short mathematical-physics paper on one object: the closed
+% Friedmann universe of dust and radiation at its crunch, and what its
+% exact solution does to linear perturbations there. Everything except
+% Sec. 7 is general relativity on a textbook background with no further
+% assumption; Sec. 6 uses the classical continuation through the crunch
+% of the companion construction, and Sec. 8 applies the results to a
+% progenitor whose collapse continues into our universe.
+% Kept from P16 sec:interior: the species parity of the exact solution;
+% the indicial jump (-1,2) -> (0,1) and the forced logarithm; the
+% unipotent monodromy, -2 pi i/rho (tensor) and -4 pi i/rho (scalar);
+% the apparent pole of z_S at turnaround; every mode frozen at the
+% crunch; the crossing as an involution and the unread sign of
+% sqrt(B); the shear as the k = 0 tensor mode and the transverse-
+% traceless floor at L = 2; and, as the application, the composition
+% rho = 5.45e-2 and the linearity and shear margins.
+% Left to the corpus: the periodic (band) reading and its three
+% obstacles; the recursion and the null-to-null correspondence; the
+% mode-content (adiabatic/isocurvature) discussion, which the
+% nucleosynthesis paper and the P15 standalone carry; the WKB
+% leaked-branch bound.
+%
+% OUTLINE. Each section's content and sources are in the comment at its
+% head; the section text is written from those.
+% =====================================================================
+
+\begin{document}
+
+\articletype{Paper}
+
+\title{The crunch of a closed dust-and-radiation universe: species parity, a forced logarithm, and the unipotent monodromy of its perturbations}
+
+\author{Daryl Janzen}
+\affil{Department of Physics and Engineering Physics, University of Saskatchewan, 116 Science Place, Saskatoon, SK S7N 5E2, Canada}
+\email{daryl.janzen@usask.ca}
+
+\keywords{closed Friedmann universe, big crunch, cosmological perturbations, regular singular points, monodromy, bouncing cosmology}
+
+\begin{abstract}
+In conformal time the closed Friedmann universe of dust and radiation obeys a driven harmonic oscillator, $a''+a=A/2$, and its exact solution splits by species: the dust term is the whole even part and the radiation term the whole odd part, a split the linearity of the equation forces. At the crunch the two derivatives separate by species, and the singular point of the perturbation equations changes character with the first trace of radiation. For dust alone the indicial exponents are $(-1,2)$; any radiation moves them to $(0,1)$, where the potential's first correction falls on the resonance and forces a logarithm. The jump is discrete, so pure dust is a measure-zero exception rather than the leading term of an expansion in the radiation content, and the local monodromy is unipotent. Its off-diagonal entry is $-2\pi i/\rho$ for tensors, with $\rho=2\sqrt B/A$ the ratio of the radiation and dust amplitudes, and $-4\pi i/\rho$ for scalars, twice the tensor's, a difference carried by the perturbation variable and not by the background. The scalar variable's pole at turnaround is apparent and contributes no monodromy. Every mode is frozen at the crunch, so the monodromy is a local statement about the singular point and not an operator that acts on a phase. Continued classically through the crunch, the dust solution is an involution, while radiation reverses the sign of its own amplitude, a sign that no quantity written on the scale factor reads. A homogeneous shear cannot arise as a perturbation of the closed ball: the transverse-traceless spectrum of the three-sphere starts at $L=2$ and contains no pure-gauge member, so shear is either a change of background to Bianchi~IX or the long-wavelength tensor mode, which observation bounds. Applied to a progenitor whose collapse continues into a universe like ours, the results give $\rho\simeq5.45\times10^{-2}$, linear theory through the whole collapse with six orders of magnitude to spare, and a shear six orders below the level at which it would matter.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+% CONTENT. How perturbations pass a crunch or a bounce is usually
+% settled by matching across a surface (Deruelle--Mukhanov, PRD 52
+% (1995) 5549; Durrer--Vernizzi, PRD 66 (2002) 083503; Copeland--Wands,
+% hep-th/0609183) or by following them through a regularised bounce
+% (Gordon--Turok, PRD 67 (2003) 123508: in general the evolution must be
+% followed in detail rather than matched); a review is Battefeld--Peter,
+% Phys. Rep. 571 (2015) 1. This paper does neither: it takes the one
+% crunch whose background is known exactly in closed form, the closed
+% dust-and-radiation Friedmann universe, and reads the passage off the
+% singular point of its perturbation equations. Results list.
+
+\section{The background: a driven oscillator split by species}\label{sec:background}
+% CONTENT. a'' + a = A/2 in conformal time sigma for k = +1 dust and
+% radiation (Lambda dropped: near the crunch it enters at order a^3 and
+% does not touch the singular point; stated with its term). Exact
+% solution a = (A/2)(1 - cos sigma) + sqrt(B) sin sigma; first integral
+% a'^2 = B + A a - a^2. Proposition: the parity splits by species with
+% no cross terms, forced by linearity. The vacuum member (the cycloid
+% r'' + r = M of the Schwarzschild interior) is the even member at B = 0
+% (companion P7). rho = 2 sqrt(B)/A; rho_r/rho_m = rho^2 A/(4a) diverges
+% at the crunch, so any radiation dominates there. At sigma -> 0:
+% a' -> sqrt(B) (radiation), a'' -> A/2 (dust).
+
+\section{The singular point and its monodromy}\label{sec:monodromy}
+% CONTENT. Mode equations u'' + (omega^2 - z''/z) u = 0; tensors
+% z_T = a M_Pl/2 exactly, so z_T''/z_T = a''/a -> 1/(rho x) (x the
+% conformal time to the crunch). Pure dust: a ~ sigma^2, z''/z = 2/x^2,
+% exponents (-1, 2), differing by three. Any radiation: a regular
+% singular point with exponents (0, 1); the 1/x term lands on the
+% resonance at the first step and forces the logarithm. Proposition:
+% the local monodromy is unipotent, [[1, 2 pi i p], [0, 1]], with
+% p = a''/a'|_crunch = -1/rho (sign: the collapsing leg, a' = -sqrt B).
+% The jump is discrete; pure dust is measure-zero, not the leading term
+% of a series in B. Verified against the exact background to better than
+% one per cent with no fitted constant (receipt
+% P16_the_mixing_is_two_pi_over_rho). Frobenius/Fuchs references: Ince
+% (1926); Wasow; Coddington--Levinson.
+
+\section{The scalar sector}\label{sec:scalar}
+% CONTENT. The hydrodynamical variable on the closed two-fluid interior,
+% z_S = a (a + 4B/3A)/a' (SOURCE TO CITE when written: the perfect-fluid
+% Mukhanov variable on a closed background); proportional to a at both
+% ends, differing at second order, so z_S''/z_S -> 2/(rho x): the scalar
+% off-diagonal is -4 pi i/rho, twice the tensor's, at any A and rho
+% (receipt P16_the_scalar_monodromy_is_four_pi_over_rho). The sound speed
+% runs from 0.018 at turnaround to 1/sqrt3 at the crunch. Its pole at
+% turnaround (H = 0) is apparent: continued around it in the complex
+% plane the transfer is real and the Wronskian preserved; no monodromy.
+
+\section{Every mode is frozen at the crunch}\label{sec:frozen}
+% CONTENT. |aH| = |a'/a| diverges as 1/x while c_s saturates at 1/sqrt3,
+% so c_s k/|aH| -> c_s k x -> 0 for every k: every mode exits the sound
+% horizon strictly before the crunch and arrives as a constant
+% (receipt P16_every_mode_is_frozen_at_the_crossing). A constant carries
+% an amplitude and no phase, so the monodromy is a local statement about
+% the singular point's indicial structure, not an operator composed on
+% oscillating data.
+
+\section{Continuation through the crunch}\label{sec:crossing}
+% CONTENT. Under the classical continuation of the companion
+% construction (P7 standalone; the only section to use it): for dust
+% alone a has a double zero and is even, so the crossing is an
+% involution carrying density and reversed rate to the mirrored step
+% (receipt P16_the_crossing_is_an_involution...). Radiation makes the
+% zero simple: a(-sigma) is the member with sqrt(B) -> -sqrt(B), an
+% involution on the family; the map is invertible but not species-
+% blind (receipt ..._reverses_the_radiation_amplitude...). No quantity
+% written on the scale factor reads the sign: the first integral carries
+% B, and ten are checked (both densities, rho_r/rho_m, H^2, the areal
+% acceleration, c_s^2, the sound- and particle-horizon integrands, the
+% turnaround scale factor, the acoustic phase) (receipt
+% P16_no_observable_reads_the_sign_of_the_radiation_amplitude). The sign
+% labels which direction along sigma is called forward.
+
+\section{Shear}\label{sec:shear}
+% CONTENT. A Bianchi shear enters (da/dsigma)^2 as +Sigma^2/a^2 and wins
+% as a -> 0: a ~ |sigma|^{1/2}, z''/z = -1/(4 sigma^2), a degenerate
+% indicial pair (1/2, 1/2), a logarithm at zeroth order: a different
+% singular point, not a correction to this one (BKL 1970; Erickson et
+% al. 2004). Two statements. (i) At k = 0 the tensor equation gives
+% h' ~ a^{-2}, so Sigma = a^2 h'/2 is constant: the shear is the long-
+% wavelength tensor mode. (ii) A homogeneous shear is not a perturbation
+% of the closed ball: on the unit S^3 the transverse-traceless Laplacian
+% has eigenvalues L(L+2) - 2 from L = 2 with multiplicities
+% 2(L-1)(L+3) (Higuchi, J. Math. Phys. 28 (1987) 1553; Rubin--Ordonez,
+% J. Math. Phys. 25 (1984) 2888; Gerlach--Sengupta, J. Math. Phys. 19
+% (1978) 2652), k^2 = 0 needs L(L+2) = 2, which no integer gives, and no
+% member is pure gauge (the TT space meets the image of
+% xi -> L_xi g in zero at every level) (receipt
+% P16_order_two_answered_positive...). So homogeneous shear is a change
+% of background class to Bianchi IX.
+
+\section{Application: a progenitor that continues into a universe like ours}\label{sec:application}
+% CONTENT. Hypothesis stated: the collapse continues into an expanding
+% universe whose matter-radiation equality is the progenitor's (the
+% companion construction; one integration constant A = 2M on both legs,
+% the plasma crossing). Then rho = sqrt(2 a_eq/M) and, with
+% a_eq = 1.49 Mpc, rho = 5.45e-2 and rho_r/rho_m|max = 7.4e-4; the
+% residues are -2 pi i/rho = -115 i and -4 pi i/rho = -231 i. Linearity:
+% zeta/zeta_out = (2/3 pi)(rho/|sigma|)^3, delta = k^2 sigma^2 zeta/10
+% peaks at ~1e-6 at the end of matter domination, independently of the
+% composition; six orders to spare (receipt
+% P16_the_leading_order_interior_is_adequate). Shear: Sigma =
+% (3/8) M^2 |sigma|^3 h on the matter leg against M^2 rho^3/2; the
+% largest tensor amplitude the sky permits (r < 0.032) puts it six
+% orders below. Frozen modes: the observed range, ell 28 to 2475, exits
+% before the crunch, the highest with 0.065 per cent of the collapse to
+% run. Mode map L -> ell = sqrt(L(L+2)) D_C/r_0 (P15 standalone).
+% CHECK WHEN WRITTEN: the a_eq and M on the same background as the P15
+% standalone; the numbers against the receipts.
+
+\section{Discussion}\label{sec:discussion}
+% CONTENT. What the exact crunch settles that matching cannot: the
+% transfer is read off a regular singular point of Fuchs type rather
+% than chosen at a surface; radiation, however little, fixes its class;
+% the sector difference is a property of the perturbation variable.
+% What it does not settle: the behaviour of an incoming oscillation
+% (none arrives), and anything requiring a map between harmonic bases
+% across passages (no such map is used).
+
+\section*{Acknowledgments}
+Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
+
+\section*{References}
+% To be assembled from the sources named above when the sections are written.
+
+\end{document}
