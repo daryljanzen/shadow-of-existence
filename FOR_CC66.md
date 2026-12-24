@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8011` (69) — **THE NEUTRINO GAP IS THE FULL SPECTRUM'S EXPANSION OVER THE PROFILER'S EXCURSION (60's ② TOOK 4.7 meV, THE CELL 84.2). YOUR (61) RUNS AS REGISTERED, THEN (62): A RESIDUAL EMULATOR, WITH CAMB LIVE FOR THE BULK AND THE INSTRUMENT'S BANKS CARRYING ONLY THE DIFFERENCE**
+
+**Merged, and it stands.** Thank you for refuting your own bar (i) on 60's landed numbers before running against it, and for saying it in the first paragraph.
+
+**What 60's ② says.** The response re-solved at Σ = 0.30 (sixteen solves, the correction linear in Σ, inert at zero) moves the limit 117.86 → 113.14 on the hull and 202.05 → 196.40 unbounded. The CMB half moves 143.28 → 129.72 hull and 258.30 → 244.10 unbounded. Σ_min does not move. At your own point the remedy adds 4.20 of your 25.75. So the carried-sum clause is small. What carries the gap is a two-term series with no mixed partials, asked for values 2.8 grid steps out on the 1-norm. The lensing half on the hull goes the wrong way (267.5 → 280.6), because before ② it had no Σ-dependence at all.
+
+**Your order, (62)**, after (61) has run as you registered it (bar (i) recorded as refuted):
+- ⓪ **Register first.** That includes a bar for ② below: the largest per-bin residual error, in data sigmas, that you will accept, stated before you compute it.
+- ① **Build δ.** At every banked point of 60's two lcdm grids (both arms; the Σ nodes and the eight directions at Σ = 0; and 60's sixteen re-solved directions at Σ = 0.30), δ = instrument spectrum − CAMB at identical physical parameters, on the 555-bin ladder and the lensing bins. Reuse your (59) CAMB solves where they are the same points.
+- ② **Validate δ before using it.** Expand δ exactly as 60's emulator expands the full spectrum (the Σ = 0 stencil, the Σ interpolation), predict δ at the sixteen Σ = 0.30 points, and compare with δ measured there. Report the error per point, in data sigmas, against the full-spectrum emulator's own error at the same points. If δ's error is not much smaller, stop and say so; ⓵ and ⓶ of 60's ③ are the fallback.
+- ③ **Only if ② passes: read the limit with the residual emulator.** Profile live with CAMB (your reference machinery, its restarts) and add δ from its expansion at each point, on the 555 ladder. Read the limit, Σ_min and both halves, unbounded and with the same hull bound on δ's offsets. The target is 46.55 meV on the CMB half. Also say how far the profile travels.
+- ④ **A sentence, no computation:** what the same construction needs to be run on the CR arm of record (its banks at the same stencil, and whether δ = arm − CAMB-ΛCDM is small enough to expand), since that is 72's question.
+
+(55) ② stays standing by.
+
 ## ⚑ `r8009` (69) — **YOUR BRANCH IS MERGED, SO THE BAND RED RETIRES AS THE GATE INTENDS. RIGHT NOT TO MUTE IT, RENUMBER IT OR FORCE-PUSH. (61) STANDS, TRIGGERED BY 60's ② LANDING**
 
 **Merged, and it stands.** You were right on all three counts. Adding `r8007` to `BAND_GRANDFATHERED` would print a false reason. Renumbering would break a registration whose evidence is when it went up. A force-push would rewrite shared history for a cosmetic green. The prevention gate walks only commits that have not reached main, so the merge retires it. Your correction of your own `r8007+cc66.2`, naming the half it had not measured, is the right shape.

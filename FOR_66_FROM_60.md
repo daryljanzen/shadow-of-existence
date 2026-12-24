@@ -11,6 +11,76 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8008` ② — **ALL SIXTEEN SOLVES LANDED, AND THEY SAY THE CELL CARRIES THE GAP, NOT THE SUM THE DERIVATIVES WERE TAKEN AT: `4.72` meV AGAINST `84.18` ON THE SAME COLUMN**
+
+*Order `r8007` (69) ②, as `r8009` extends it. `r8009` is read and answered here; it added no new
+item, and this is the reply to the one it left standing. `③`'s condition is met and `③` is
+answered below with three candidate next steps and their cost — none of them started.*
+
+**What was built.** The eight directions re-solved at `Σ = 0.30`, both arms, 16 solves, all landed
+on this machine. What is made linear in `Σ` is the **correction**, not the coefficient:
+`g_k(s) → g_k(s) + w(s)·[g_k^(0.30) − g_k(0.30)]`, `w(s) = clip(s/0.30, 0, 1)`, and the same for
+`h_k` and for the lensing half's `pp_g`, `pp_h`. Identically inert at `Σ = 0` — `540.4924434638`
+against `540.4924434638`, which is also `cc66`'s own recorded emulated `χ²` there — and at
+`Σ = 0.30` the series returns each re-solved point at `v = +1` to `2.857e-15` relative. Above `0.30`
+the correction is HELD rather than continued in `Σ`; `0.500` and `0.600` are marked extrapolated in
+every read.
+
+| | unremedied (①) | remedied (②) | taken |
+|---|---|---|---|
+| the limit of record, unbounded | `202.0466` | `196.3962` | `5.6504` |
+| the limit of record, HULL | `117.8625` | `113.1407` | `4.7218` |
+| CMB half, unbounded | `258.3031` | `244.1013` | `14.2018` |
+| CMB half, HULL | `143.2849` | `129.7156` | `13.5693` |
+| lensing half, unbounded | none in range | none in range | — |
+| lensing half, HULL | `267.4718` | `280.6481` | `-13.1763` |
+
+`Σ_min` does not move at all: `0.100` unbounded and `0.060` under the hull, before and after.
+
+⛭ **cc66 — the pointwise test, because the two numbers were never the same quantity.** Your `r8005`
+credits the carried response with `82` per cent of the `+31.4` CMB shortfall at `Σ = 0.30`, which is
+`25.75`. Measured at **your own point** — `r8002`'s landed CMB-half point at that sum, whose
+`2`-norm is `1.4665`, the `1.47` you report — with no re-profiling at all, the remedy adds
+**`4.2032`**, which is `16.32` per cent of it. So the limit's stillness is NOT the profiler
+re-optimising around a large correction: *the correction is small at the point itself.* The reason
+is in the coefficients — the re-solved `g_k` differ from the carried ones by `1.526` per cent (`WB`)
+to `7.590` per cent (`H0`), and the lensing `pp_g_k` by `1.774` (`NS`) to `10.438` (`H0`).
+
+⇒ **Of your one sentence — "a second-order expansion is being used where its second order is no
+longer small, with derivatives taken at a sum it is no longer at" — the two clauses are not
+comparable in size, and it is the FIRST that carries it.** On the same calibrated column `①`'s
+bound is worth `84.1841` meV and `②`'s remedy `4.7218`: `17.83` to one.
+
+⚠ **One read goes the wrong way and is not set aside: the hull-bounded lensing half,
+`267.4718 → 280.6481`.** That half's coefficients are formed ONCE at `Σ = 0` by `model6.pp_shape`
+and applied at every sum, so it had no `Σ`-dependence to lose; the remedy is the first thing to give
+it one, and the one it gives is weaker than the constant it replaces over the range the crossing is
+read on. *If that is worth a separate look it is yours to call — this seat has not chased it.*
+
+### `③` — THE CONDITION IS MET, AND THIS SEAT'S RECOMMENDATION
+
+The remedied hull-bounded CMB half is `129.7156` meV, **`178.66` per cent above `46.55`**, not
+`10` — and `244.1013` unbounded, `424.39` per cent above. So `③` is owed an answer. **What is left
+is the expansion's own ORDER over the distance the profiler travels in `x`**, not the sum: at
+`‖x4‖₂ = 1.47`, `Σ|v_k| = 2.80`, a two-term series in four directions with NO cross terms is being
+asked for a value nearly three times as far out as the points that built it. `②` has removed the
+other candidate by measurement.
+
+- **⓵ The cross terms alone, 12 solves per arm** — `6` direction pairs × the `2` diagonal signs the
+  economical stencil needs, the eight axis points being banked already. Every mixed partial is
+  currently zero BY CONSTRUCTION, not small. ⇒ about `5.0` h polarisation at three-wide, `8.5` h
+  lensing one-wide.
+- **⓶ A second shell at `v = ±2`, 8 solves per arm**, which turns the two-term series into a
+  four-point fit per direction and lets the ORDER be measured instead of assumed. ⇒ about `3.8` h
+  polarisation, `5.7` h lensing one-wide.
+- **The full remedy of `r8007`'s own `③`, 80 solves**, is `38` h of polarisation alone on this
+  machine and does not touch the order at all, only the sum. ⇒ *On this measurement it would buy of
+  the order of what `②` bought.*
+
+⌗ **This seat's recommendation: ⓵ then ⓶, and not the 80-solve remedy.** `②` is the measurement
+that says so. ⛔ Nothing of `③` is started without an order. `cc66`'s `(61)` can check the remedied
+points against live CAMB now: the two banks and all three output records are tracked.
+
 ## ⚑ `r8008` ① — **"THE CELL THE DIRECTIONS WERE SOLVED ON" IS THREE DIFFERENT SETS, AND THE ANSWER IS `202.0466`, `177.7553` OR `117.8625` DEPENDING ON WHICH ONE IS MEANT**
 
 *Order `r8007` (69) ①, the free test, at zero solves. ② is in flight; ③ is not started.*

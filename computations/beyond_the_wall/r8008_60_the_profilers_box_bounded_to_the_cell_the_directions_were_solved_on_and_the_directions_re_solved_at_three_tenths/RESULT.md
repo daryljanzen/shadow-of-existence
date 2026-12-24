@@ -3,7 +3,7 @@ kind: RESULT
 revision: r8008
 node: 60
 ---
-# r8008 (60) — THE CELL THE DIRECTIONS WERE SOLVED ON IS THE CROSS-POLYTOPE, AND BOUNDING THE PROFILER TO IT LEAVES 117.86 OF THE 202.05
+# r8008 (60) — THE CELL THE DIRECTIONS WERE SOLVED ON IS THE CROSS-POLYTOPE, AND BOUNDING THE PROFILER TO IT LEAVES 117.86 OF THE 202.05; RE-SOLVING THE RESPONSE AT THREE TENTHS TAKES ONLY 4.72 MORE
 
 Order `r8007` (69), items ① ② ③. Registered at `a9d4fe413` — `PREDICTION.md` alone, pushed before a
 line of the computation existed, with all three candidate cells named in advance and a falsifiable
@@ -61,7 +61,98 @@ the bound's rather than the wrapper's.*
   direction the rise is smaller, not larger. The first clause held: no bound lowers any node's `χ²`,
   to `1e-9`, which it could not without saying the landed profile was unconverged there.*
 
-## ② — IN FLIGHT, AND THE COST IS MEASURED HERE
+## ② — THE RESPONSE RE-SOLVED AT `Σ = 0.30`: `5.65` meV OF THE `202.047`, AND THE CELL CARRIES THE REST
+
+The eight directions re-solved at `Σ = 0.30`, `lcdm` polarisation and lensing: **16 solves, all
+sixteen landed.**  What is made linear in `Σ` is the CORRECTION, not the coefficient —
+
+    g_k(s)  ->  g_k(s) + w(s) · [ g_k^(0.30) - g_k(0.30) ]        w(s) = clip(s / 0.30, 0, 1)
+
+— and the same for `h_k` and for the lensing half's `pp_g`, `pp_h`, which `model6.pp_shape` forms
+ONCE from the `Σ = 0` points and applies at every sum, so the remedy gives that half a
+`Σ`-dependence it did not have at all.  Above `0.30` the correction is HELD rather than extrapolated
+in `Σ`; `0.500` and `0.600` are marked extrapolated in every read.
+
+**Both registered gates passed.**  At `Σ = 0` the remedy is identically inert —
+`540.4924434638` against `540.4924434638`, which is also `cc66`'s own recorded emulated `χ²` there —
+and at `Σ = 0.30` the series returns each re-solved point at `v = +1` to `2.857e-15` relative, the
+identity `check_model_units` asserts at `Σ = 0` now asserted at the sum the directions were solved
+at.
+
+| | unremedied (①) | remedied (②) | taken |
+|---|---|---|---|
+| the limit of record, unbounded | `202.0466` | `196.3962` | `5.6504` |
+| the limit of record, HULL | `117.8625` | `113.1407` | `4.7218` |
+| CMB half, unbounded | `258.3031` | `244.1013` | `14.2018` |
+| CMB half, HULL | `143.2849` | `129.7156` | `13.5693` |
+| lensing half, unbounded | none in range | none in range | — |
+| lensing half, HULL | `267.4718` | `280.6481` | `-13.1763` |
+
+`Σ_min` does not move at all: `0.100` unbounded and `0.060` under the hull, before and after.
+
+⛭ **THE CELL, NOT THE SUM THE DERIVATIVES WERE TAKEN AT, CARRIES THE GAP.**  On the same calibrated
+column, `①`'s bound is worth `84.1841` meV and `②`'s remedy `4.7218` — a ratio of `17.83` to one.
+*So of `cc66`'s one sentence — "a second-order expansion is being used where its second order is no
+longer small, with derivatives taken at a sum it is no longer at" — the two clauses are not
+comparable in size, and it is the first that carries it.*
+
+### THE POINTWISE TEST, WHICH IS WHY THAT IS A MEASUREMENT AND NOT A COMPARISON OF TWO COLUMNS
+
+`cc66`'s `r8005` credits the carried response with `82` per cent of a `+31.4` shortfall at
+`Σ = 0.30`, which is `25.75`.  The remedy is measured at the SAME POINT — `r8002`'s own landed CMB
+half point at that sum, whose `2`-norm is `1.4665`, the `1.47` `cc66` reports — with no re-profiling:
+
+| at `r8002`'s own landed point | `Σ = 0.15` | `Σ = 0.30` | `Σ = 0.60` |
+|---|---|---|---|
+| `Δχ²` the remedy adds, CMB half | `0.4500` | `4.2032` | `9.2769` |
+| `Δχ²` the remedy adds, lensing half | `0.0915` | `0.7734` | `1.1104` |
+
+⇒ **The remedy adds `4.2032` where the carried response was credited with `25.75`: `16.32` per
+cent of it.**  *The limit's stillness is therefore NOT the profiler re-optimising around the correction —
+the correction is small at the point itself.  What is left over is the expansion's ORDER at
+`‖x4‖₂ = 1.47`, which is what `①` was bounding and what `③` is for.*
+
+And the reason it is small is visible in the coefficients: the re-solved `g_k` differ from the
+carried ones by `1.526` per cent (`WB`) to `7.590` per cent (`H0`) at `Σ = 0.30`, and the lensing
+`pp_g_k` by `1.774` per cent (`NS`) to `10.438` per cent (`H0`).
+
+⚠ **The remedy LOOSENS the hull-bounded lensing half, `267.4718 → 280.6481`.**  It is reported
+rather than set aside: that half's response had no `Σ`-dependence before, so the remedy is the first
+thing to give it one, and it gives it one that is weaker — not stronger — than the constant it
+replaces over the range the crossing is read on.
+
+## ③ — THE CONDITION IS MET, AND WHAT IS LEFT IS THE CELL SIZE IN `x`, NOT IN `Σ`
+
+`r8007` ③: *only if `②` leaves the CMB half more than about `10` per cent above `46.55` meV, say
+what is left and propose the next step with its cost.*  The remedied, hull-bounded CMB half is
+`129.7156` meV — **`178.66` per cent above `46.55`**, not `10` — so the condition is met with room
+to spare, and on the unbounded column it is `244.1013`, `424.39` per cent above.
+
+**What is left, named from the measurement rather than guessed:** the quadratic expansion's own
+ORDER over the distance the profiler travels in `x`.  `②` has now removed the other candidate —
+the derivatives were re-taken at the sum the profiler is actually at, and that is worth `4.72` meV
+on the limit and `4.20` in `χ²` at the point where the shortfall is `31.4`.  What remains is that at
+`‖x4‖₂ = 1.47`, `Σ|v_k| = 2.80`, a two-term series in four directions with NO cross terms is being
+asked for a value nearly three times as far out as the points that built it.
+
+**The next step, with its cost, in increasing order of what it buys:**
+
+- **ⓐ The cross terms alone, 12 solves per arm** (`6` direction pairs × the `2` diagonal signs the
+  economical stencil needs, the eight axis points being banked already). `binned` sums four
+  UNIVARIATE series, so every mixed partial is currently zero BY CONSTRUCTION — not small, zero.
+  ⇒ about `5.0` h for the polarisation twelve at three-wide, `8.5` h for the lensing twelve
+  one-wide.
+- **ⓑ A second shell at `v = ±2`, 8 solves per arm**, which converts the two-term series into a
+  four-point fit in each direction and lets the ORDER be measured rather than assumed. ⇒ about
+  `3.8` h polarisation at three-wide, `5.7` h lensing one-wide.
+- **ⓒ The full remedy of `r8007`'s own `③` — the directions at every banked sum, 80 solves** — which
+  is `38` h of polarisation alone on this machine and does NOT touch the order, only the sum. ⇒ *On
+  this measurement it would buy of the order of what `②` bought, and is the worst of the three.*
+
+⌗ *This seat's recommendation, attached in `FOR_66_FROM_60.md`: ⓐ then ⓑ, and not ⓒ.  `②` is the
+measurement that says so.*  ⛔ **Nothing of ③ is started without an order.**
+
+## ② — THE COST, MEASURED HERE
 
 The eight directions re-solved at `Σ = 0.30`, `lcdm` polarisation and lensing: 16 solves.
 
