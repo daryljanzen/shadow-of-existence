@@ -8,6 +8,8 @@
 \theoremstyle{remark}
 \newtheorem{remark}{Remark}
 \newcommand{\dd}{\mathrm{d}}
+% Receipt markers trace each statement to its check in the companion repository~\cite{JanzenCR}; they print nothing.
+\newcommand{\rcpt}[1]{\relax}
 
 % =====================================================================
 % STANDALONE (2) OF P16 (corpus/cosmogenesis_paper.tex, sec:interior),
@@ -53,58 +55,142 @@
 \keywords{closed Friedmann universe, big crunch, cosmological perturbations, regular singular points, monodromy, bouncing cosmology}
 
 \begin{abstract}
-In conformal time the closed Friedmann universe of dust and radiation obeys a driven harmonic oscillator, $a''+a=A/2$, and its exact solution splits by species: the dust term is the whole even part and the radiation term the whole odd part, a split the linearity of the equation forces. At the crunch the two derivatives separate by species, and the singular point of the perturbation equations changes character with the first trace of radiation. For dust alone the indicial exponents are $(-1,2)$; any radiation moves them to $(0,1)$, where the potential's first correction falls on the resonance and forces a logarithm. The jump is discrete, so pure dust is a measure-zero exception rather than the leading term of an expansion in the radiation content, and the local monodromy is unipotent. Its off-diagonal entry is $-2\pi i/\rho$ for tensors, with $\rho=2\sqrt B/A$ the ratio of the radiation and dust amplitudes, and $-4\pi i/\rho$ for scalars, twice the tensor's, a difference carried by the perturbation variable and not by the background. The scalar variable's pole at turnaround is apparent and contributes no monodromy. Every mode is frozen at the crunch, so the monodromy is a local statement about the singular point and not an operator that acts on a phase. Continued classically through the crunch, the dust solution is an involution, while radiation reverses the sign of its own amplitude, a sign that no quantity written on the scale factor reads. A homogeneous shear cannot arise as a perturbation of the closed ball: the transverse-traceless spectrum of the three-sphere starts at $L=2$ and contains no pure-gauge member, so shear is either a change of background to Bianchi~IX or the long-wavelength tensor mode, which observation bounds. Applied to a progenitor whose collapse continues into a universe like ours, the results give $\rho\simeq5.45\times10^{-2}$, linear theory through the whole collapse with six orders of magnitude to spare, and a shear six orders below the level at which it would matter.
+In conformal time the closed Friedmann universe of dust and radiation obeys a driven harmonic oscillator, $a''+a=A/2$, and its exact solution splits by species: the dust term is the whole even part and the radiation term the whole odd part, a split the linearity of the equation forces. At the crunch the two derivatives separate by species, and the singular point of the perturbation equations changes character with the first trace of radiation. For dust alone the indicial exponents are $(-1,2)$; any radiation moves them to $(0,1)$, where the potential's first correction falls on the resonance and forces a logarithm. The jump is discrete: the local monodromy is the identity for pure dust and a non-trivial unipotent for any radiation, so pure dust is not the leading term of an expansion in the radiation content. The off-diagonal entry is $-2\pi i/\rho$ for tensors, with $\rho=2\sqrt B/A$ the ratio of the radiation and dust amplitudes, and $-4\pi i/\rho$ for scalars, twice the tensor's, a difference carried by the perturbation variable and not by the background. The scalar variable's pole at turnaround is apparent, because the background is reflection-symmetric about its turnaround, and contributes no monodromy. Every mode is frozen at the crunch, so the monodromy is a local statement about the singular point and not an operator that acts on a phase. Continued classically through the crunch, the dust solution is an involution, while radiation reverses the sign of its own amplitude, a sign that no quantity written on the scale factor reads. A homogeneous shear cannot arise as a perturbation of the closed ball: the transverse-traceless spectrum of the three-sphere starts at $L=2$ and contains no pure-gauge member, so shear is either a change of background to Bianchi~IX or the long-wavelength tensor mode, which observation bounds. Applied to a progenitor whose collapse continues into a universe like ours, the results give $\rho\simeq5.45\times10^{-2}$, linear theory through the whole collapse with six orders of magnitude to spare, and a shear six orders below the level at which it would matter.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
-% CONTENT. How perturbations pass a crunch or a bounce is usually
-% settled by matching across a surface (Deruelle--Mukhanov, PRD 52
-% (1995) 5549; Durrer--Vernizzi, PRD 66 (2002) 083503; Copeland--Wands,
-% hep-th/0609183) or by following them through a regularised bounce
-% (Gordon--Turok, PRD 67 (2003) 123508: in general the evolution must be
-% followed in detail rather than matched); a review is Battefeld--Peter,
-% Phys. Rep. 571 (2015) 1. This paper does neither: it takes the one
-% crunch whose background is known exactly in closed form, the closed
-% dust-and-radiation Friedmann universe, and reads the passage off the
-% singular point of its perturbation equations. Results list.
+A collapsing universe that ends in a crunch, or a contracting phase that is followed by expansion, poses the same question for every linear perturbation it carries: what the passage through the singular point does to it. Two approaches dominate the literature. The first matches the perturbation across a surface on which the background changes abruptly, with junction conditions derived from the Einstein equations~\cite{DeruelleMukhanov1995}; these conditions were adapted to the pre-big-bang and ekpyrotic scenarios, where the matching surface sits at the transition between a contracting and an expanding phase~\cite{DurrerVernizzi2002,CopelandWands2007}. The second follows the perturbation through a bounce in which neither general relativity nor the weak energy condition is violated, and concludes that in general the evolution must be followed in detail rather than matched~\cite{GordonTurok2003}. Both approaches are reviewed in~\cite{BattefeldPeter2015}.
+
+This paper takes a third route, available for one background. The closed Friedmann universe filled with dust and radiation has an exact solution in conformal time, and at its crunch the perturbation equations have a regular singular point in the sense of Fuchs~\cite{Ince1926,CoddingtonLevinson1955}. What the crunch does to a mode can then be read from the local theory of that point: its indicial exponents, the logarithm they may force, and the monodromy that results. No surface is chosen and the background is not modified.
+
+The results are these. The exact solution splits by species, the dust term being its whole even part and the radiation term its whole odd part (Sec.~\ref{sec:background}). At the crunch any radiation at all moves the indicial exponents from $(-1,2)$ to $(0,1)$ and forces a logarithm, so the local monodromy jumps from the identity at zero radiation to a non-trivial unipotent at every positive radiation content, with off-diagonal entry $-2\pi i/\rho$ for tensor modes (Sec.~\ref{sec:monodromy}); here $\rho=2\sqrt B/A$ is the ratio of the radiation and dust amplitudes defined below. For scalar modes the entry is $-4\pi i/\rho$, twice the tensor value, and the scalar variable's pole at turnaround is apparent because the background is reflection-symmetric there (Sec.~\ref{sec:scalar}). Every mode is frozen at the crunch (Sec.~\ref{sec:frozen}). Under a classical continuation through the crunch, the dust solution maps to itself while the radiation amplitude changes sign, and no quantity built from the scale factor detects the sign (Sec.~\ref{sec:crossing}). A homogeneous shear changes the singular point's type, but it is either the long-wavelength tensor mode or a change of background, since the transverse-traceless spectrum of the three-sphere has no member at zero eigenvalue (Sec.~\ref{sec:shear}). Section~\ref{sec:application} applies the results to a progenitor whose collapse continues into a universe like ours, and Sec.~\ref{sec:discussion} compares them with the matching approach.
+
+The isotropic crunch is not the generic approach to a singularity, which is oscillatory~\cite{BKL1970}. The analysis below is linear about the isotropic background, and Sec.~\ref{sec:shear} states what a homogeneous anisotropy does to it.
 
 \section{The background: a driven oscillator split by species}\label{sec:background}
-% CONTENT. a'' + a = A/2 in conformal time sigma for k = +1 dust and
-% radiation (Lambda dropped: near the crunch it enters at order a^3 and
-% does not touch the singular point; stated with its term). Exact
-% solution a = (A/2)(1 - cos sigma) + sqrt(B) sin sigma; first integral
-% a'^2 = B + A a - a^2. Proposition: the parity splits by species with
-% no cross terms, forced by linearity. The vacuum member (the cycloid
-% r'' + r = M of the Schwarzschild interior) is the even member at B = 0
-% (companion P7). rho = 2 sqrt(B)/A; rho_r/rho_m = rho^2 A/(4a) diverges
-% at the crunch, so any radiation dominates there. At sigma -> 0:
-% a' -> sqrt(B) (radiation), a'' -> A/2 (dust).
+Take the closed Friedmann metric in conformal time,
+\begin{equation}
+\dd s^{2}=a(\sigma)^{2}\left(-\dd\sigma^{2}+\dd\Omega_{3}^{2}\right),
+\end{equation}
+with $\dd\Omega_{3}^{2}$ the metric of the unit three-sphere, $c=1$, and $a$ the curvature radius. Dust and radiation have energy densities $\epsilon_{m}$ and $\epsilon_{r}$ with $\tfrac{8\pi G}{3}\epsilon_{m}=A/a^{3}$ and $\tfrac{8\pi G}{3}\epsilon_{r}=B/a^{4}$, where $A$ (a length) and $B$ (an area) are constants. The Friedmann equation is then the first integral
+\begin{equation}\label{eq:first}
+a'^{2}=B+Aa-a^{2},
+\end{equation}
+and differentiating it gives
+\begin{equation}\label{eq:osc}
+a''+a=\frac{A}{2},
+\end{equation}
+a harmonic oscillator driven by a constant. With $\sigma=0$ at the initial zero of $a$, the solution is
+\begin{equation}\label{eq:exact}
+a(\sigma)=\frac{A}{2}\left(1-\cos\sigma\right)+\sqrt{B}\,\sin\sigma .
+\end{equation}
+
+\begin{proposition}[Species parity]\label{prop:parity}
+About $\sigma=0$ the even part of~\eqref{eq:exact} is the dust term $\tfrac{A}{2}(1-\cos\sigma)$ and the odd part is the radiation term $\sqrt B\sin\sigma$; there is no cross term.
+\end{proposition}
+\begin{proof}
+Equation~\eqref{eq:osc} is linear, so its general solution is the particular solution $A/2$ plus a combination of $\cos\sigma$ and $\sin\sigma$. The condition $a(0)=0$ sets the coefficient of $\cos\sigma$ to $-A/2$, and~\eqref{eq:first} at $a=0$ sets $a'(0)=\sqrt B$, the coefficient of $\sin\sigma$. The even and odd parts of a combination of $1$, $\cos\sigma$ and $\sin\sigma$ are read off term by term.
+\end{proof}
+The split is forced by the linearity of~\eqref{eq:osc} and is not a property of particular values of $A$ and $B$\rcpt{P16_radiation_is_the_odd_part}. At $B=0$ the solution is the dust cycloid of Friedmann and of the Oppenheimer--Snyder collapse~\cite{Friedmann1922,OppenheimerSnyder1939}, the even member of the family; radiation is what turns on the odd mode.
+
+The scale factor returns to zero at the crunch,
+\begin{equation}
+\sigma_{c}=2\pi-2\arctan\rho,\qquad \rho\equiv\frac{2\sqrt B}{A},
+\end{equation}
+and there the two derivatives also separate by species. At $a=0$, \eqref{eq:first} gives $a'(\sigma_{c})=-\sqrt B$, the radiation amplitude, and~\eqref{eq:osc} gives $a''(\sigma_{c})=A/2$, the dust amplitude. Their ratio is the one combination of the two amplitudes that enters what follows:
+\begin{equation}\label{eq:p}
+\frac{a''}{a'}\bigg|_{\sigma_{c}}=-\frac{1}{\rho}.
+\end{equation}
+The ratio of the densities is $\epsilon_{r}/\epsilon_{m}=B/(Aa)=A\rho^{2}/(4a)$, which diverges as $a\to0$, so any radiation dominates the last stage of the collapse however little of it there is. At $B=0$ the crunch is a double zero of $a$; for every $B>0$ it is a simple zero.
+
+The solution is also reflection-symmetric about its turnaround. Writing~\eqref{eq:exact} as $a=A/2-R\cos(\sigma-\varphi)$ with $R=\sqrt{A^{2}/4+B}$ and $\varphi=-\arctan\rho$ shows that $a(\sigma_{t}+t)=a(\sigma_{t}-t)$ about $\sigma_{t}=\pi+\varphi=\pi-\arctan\rho$, where $a'=0$.
+
+A cosmological constant adds $(\Lambda/3)a^{4}$ to~\eqref{eq:first} and $(2\Lambda/3)a^{3}$ to the right side of~\eqref{eq:osc}. The global parity split of Proposition~\ref{prop:parity} then no longer holds, since the equation is no longer linear, but none of the local results below changes. They use only $a$, $a'$ and $a''$ at the crunch, where the added term and its contribution to $a''$ vanish, and the reflection symmetry about a turning point, which every solution of an equation of the form $a''=F(a)$ has.
 
 \section{The singular point and its monodromy}\label{sec:monodromy}
-% CONTENT. Mode equations u'' + (omega^2 - z''/z) u = 0; tensors
-% z_T = a M_Pl/2 exactly, so z_T''/z_T = a''/a -> 1/(rho x) (x the
-% conformal time to the crunch). Pure dust: a ~ sigma^2, z''/z = 2/x^2,
-% exponents (-1, 2), differing by three. Any radiation: a regular
-% singular point with exponents (0, 1); the 1/x term lands on the
-% resonance at the first step and forces the logarithm. Proposition:
-% the local monodromy is unipotent, [[1, 2 pi i p], [0, 1]], with
-% p = a''/a'|_crunch = -1/rho (sign: the collapsing leg, a' = -sqrt B).
-% The jump is discrete; pure dust is measure-zero, not the leading term
-% of a series in B. Verified against the exact background to better than
-% one per cent with no fitted constant (receipt
-% P16_the_mixing_is_two_pi_over_rho). Frobenius/Fuchs references: Ince
-% (1926); Wasow; Coddington--Levinson.
+Each linear mode considered here obeys an equation of the form
+\begin{equation}\label{eq:mode}
+v''+\left(\omega^{2}-\frac{z''}{z}\right)v=0,
+\end{equation}
+with $z(\sigma)$ a background function particular to the sector and $\omega^{2}(\sigma)$ analytic at the crunch. For transverse-traceless tensor modes, expanded in the tensor harmonics of the unit three-sphere at level $L\geq2$, the canonical variable is $v=z_{T}h$ with
+\begin{equation}
+z_{T}=\frac{aM_{\rm Pl}}{2},\qquad \omega_{T}^{2}=L(L+2),
+\end{equation}
+which holds for any matter content without anisotropic stress~\cite{Lifshitz1946,MFB1992}. Since $z_{T}\propto a$, $z_{T}''/z_{T}=a''/a$ exactly.
+
+Let $s=\sigma-\sigma_{c}$, so that the collapse is $s<0$, and suppose $z$ is analytic near $s=0$. Two cases arise.
+
+\begin{lemma}\label{lem:frob}
+If $z$ has a simple zero at $s=0$, then $z''/z=q/s+O(1)$ with
+\begin{equation}\label{eq:q}
+q=\frac{z''(\sigma_{c})}{z'(\sigma_{c})},
+\end{equation}
+the point is a regular singular point of~\eqref{eq:mode} with exponents $0$ and $1$, and~\eqref{eq:mode} has solutions
+\begin{equation}
+v_{1}=s+O(s^{2}),\qquad v_{0}=1+q\,v_{1}\ln s+O(s).
+\end{equation}
+Continued once around $s=0$, $v_{1}\mapsto v_{1}$ and $v_{0}\mapsto v_{0}+2\pi i\,q\,v_{1}$: the local monodromy is unipotent with off-diagonal entry $2\pi i\,q$, and it is trivial exactly when $q=0$. If instead $z$ has a double zero, $z''/z=2/s^{2}+O(s^{-1})$ and the exponents are $-1$ and $2$.
+\end{lemma}
+\begin{proof}
+With $z=z_{1}s+z_{2}s^{2}+O(s^{3})$ and $z_{1}\neq0$, $z''/z=2z_{2}/(z_{1}s)+O(1)$, and $2z_{2}/z_{1}=z''(\sigma_{c})/z'(\sigma_{c})$. The indicial equation of $v''=(q/s+O(1))v$ is $r(r-1)=0$. The exponents differ by an integer, so the solution belonging to the smaller exponent may carry a logarithm. For a power series $v=1+c_{1}s+c_{2}s^{2}+\dots$ the term $q/s$ in $(z''/z)\,v$ has no counterpart in $v''$, so no such series exists when $q\neq0$; the logarithmic term $q\,v_{1}\ln s$ supplies it, since $(s\ln s)''=1/s$. The continuation $\ln s\mapsto\ln s+2\pi i$ gives the monodromy. For a double zero, $z''/z=2/s^{2}+\dots$ and $r(r-1)=2$.
+\end{proof}
+
+For the tensor modes $q_{T}=a''/a'$ at the crunch, which is~\eqref{eq:p}. When $B>0$ the zero of $a$ is simple, and Lemma~\ref{lem:frob} gives the following.
+
+\begin{proposition}[The tensor monodromy]\label{prop:tensor}
+For every $\rho>0$ the crunch is a regular singular point of the tensor equation with exponents $(0,1)$, and its local monodromy is unipotent with off-diagonal entry
+\begin{equation}
+2\pi i\,q_{T}=-\frac{2\pi i}{\rho}.
+\end{equation}
+At $\rho=0$ the exponents are $(-1,2)$ and the local monodromy is the identity.
+\end{proposition}
+\begin{proof}
+The case $\rho>0$ is Lemma~\ref{lem:frob} with~\eqref{eq:p}. At $\rho=0$, $a=\tfrac{A}{2}(1-\cos s)$ about the crunch is even in $s$, so $a''/a-\omega_{T}^{2}=2/s^{2}+b_{0}+b_{2}s^{2}+\dots$ has no odd powers. In the series $v=s^{-1}\sum_{n}c_{n}s^{n}$ for the exponent $-1$ the recursion reads $n(n-3)c_{n}=\sum_{j\geq0}b_{j}c_{n-2-j}$, with $b_{j}=0$ for odd $j$. It gives $c_{1}=0$, and at the resonant step $n=3$ its right side is $b_{0}c_{1}=0$. So no logarithm appears, both solutions are single-valued near the crunch, and the monodromy is the identity.
+\end{proof}
+
+The indicial jump is discrete, so pure dust is not the leading term of an expansion in the radiation content: the conjugacy class of the monodromy is the identity at $\rho=0$ and a non-trivial unipotent at every $\rho>0$, and no choice of basis makes the family continuous at $\rho=0$. In the basis of Lemma~\ref{lem:frob}, normalised in the conformal time of the unit three-sphere, the off-diagonal entry is smallest for the largest radiation content and diverges as $\rho\to0$. Continuing the tensor equation numerically around the crunch on the exact background reproduces $2\pi/\rho$ to better than one per cent at $\rho=0.1$, $0.2$, $0.4$ and $0.8$, with no fitted constant\rcpt{P16_the_mixing_is_two_pi_over_rho}.
 
 \section{The scalar sector}\label{sec:scalar}
-% CONTENT. The hydrodynamical variable on the closed two-fluid interior,
-% z_S = a (a + 4B/3A)/a' (SOURCE TO CITE when written: the perfect-fluid
-% Mukhanov variable on a closed background); proportional to a at both
-% ends, differing at second order, so z_S''/z_S -> 2/(rho x): the scalar
-% off-diagonal is -4 pi i/rho, twice the tensor's, at any A and rho
-% (receipt P16_the_scalar_monodromy_is_four_pi_over_rho). The sound speed
-% runs from 0.018 at turnaround to 1/sqrt3 at the crunch. Its pole at
-% turnaround (H = 0) is apparent: continued around it in the complex
-% plane the transfer is real and the Wronskian preserved; no monodromy.
+The scalar perturbations considered here are adiabatic, for which the mixture, at fixed entropy per particle, behaves as a single barotropic fluid with sound speed
+\begin{equation}
+c_{s}^{2}=\frac{\dd P}{\dd\epsilon}=\frac{4B/3}{3Aa+4B},
+\end{equation}
+which is smallest at turnaround, where $a$ is largest, and rises to $1/3$ at the crunch. On a spatially curved Friedmann background the perfect-fluid scalar mode obeys~\eqref{eq:mode} with $\omega_{S}^{2}=c_{s}^{2}L(L+2)$ and
+\begin{equation}\label{eq:zS}
+z_{S}\propto\frac{a^{2}\sqrt{\epsilon+P}}{c_{s}\mathcal{H}},\qquad\mathcal{H}=\frac{a'}{a},
+\end{equation}
+the curvature entering only through $z_{S}$ and the harmonic eigenvalue~\cite{MFB1992,BrechetHobsonLasenby2009}. With $\tfrac{8\pi G}{3}(\epsilon+P)=A/a^{3}+\tfrac43B/a^{4}$, \eqref{eq:zS} reduces, up to a constant factor, to
+\begin{equation}\label{eq:zSclosed}
+z_{S}=\frac{a\left(a+\frac{4B}{3A}\right)}{a'}=a\,f,\qquad f\equiv\frac{a+4B/3A}{a'},
+\end{equation}
+which is exact on the whole collapse\rcpt{P16_the_scalar_monodromy_is_four_pi_over_rho}. When $B=0$ the sound speed vanishes and~\eqref{eq:zS} degenerates; the comparison with zero radiation is carried by the tensor sector.
+
+\begin{proposition}[The scalar monodromy]\label{prop:scalar}
+For every $A$ and every $\rho>0$ the crunch is a regular singular point of the scalar equation with exponents $(0,1)$, and its local monodromy is unipotent with off-diagonal entry
+\begin{equation}
+2\pi i\,q_{S}=-\frac{4\pi i}{\rho},
+\end{equation}
+twice the tensor value.
+\end{proposition}
+\begin{proof}
+At the crunch $f=(4B/3A)/(-\sqrt B)=-2\rho/3$, which is finite and non-zero, so $z_{S}=af$ has a simple zero there and Lemma~\ref{lem:frob} applies. From $z_{S}'=a'f+af'$ and $z_{S}''=a''f+2a'f'+af''$ at $a=0$,
+\begin{equation}
+q_{S}=\frac{z_{S}''}{z_{S}'}\bigg|_{\sigma_{c}}=\frac{a''}{a'}+2\,\frac{f'}{f},\qquad \frac{f'}{f}=\frac{a'}{a+4B/3A}-\frac{a''}{a'}.
+\end{equation}
+At the crunch the first term of $f'/f$ is $-\sqrt B\cdot3A/(4B)=-3/(2\rho)$ and the second is $1/\rho$, so $f'/f=-1/(2\rho)$ and $q_{S}=-1/\rho-1/\rho=-2/\rho$.
+\end{proof}
+
+Both $z_{T}$ and $z_{S}$ vanish linearly at the crunch, so the two sectors share the indicial exponents; they differ at second order in $s$, and that difference sets the residue. The factor of two is therefore a property of the perturbation variable, not of the background, and it holds at every $A$ and $\rho$. A symbolic computation confirms $q_{S}=-2/\rho$ and $q_{T}=-1/\rho$ in closed form, and a numerical evaluation of $z_{S}''/z_{S}$ near the crunch returns residues $2.000$ and $1.000$ in units of $1/(\rho|s|)$ at three different pairs $(A,\rho)$\rcpt{P16_the_scalar_monodromy_is_four_pi_over_rho}.
+
+The scalar variable has one further singular point. At turnaround $a'=0$, so $z_{S}$ has a simple pole, $z_{S}''/z_{S}=2/t^{2}+O(1)$ with $t=\sigma-\sigma_{t}$, and the exponents there are $-1$ and $2$, which differ by an integer.
+
+\begin{proposition}[The turnaround is apparent]\label{prop:turn}
+For every $L$ the solutions of the scalar equation are single-valued around $\sigma_{t}$, so the turnaround contributes no monodromy.
+\end{proposition}
+\begin{proof}
+By the reflection symmetry of Sec.~\ref{sec:background}, $a$, $\epsilon$, $P$ and $c_{s}^{2}$ are even in $t$ and $a'$ is odd, so $z_{S}$ in~\eqref{eq:zSclosed} is odd and $z_{S}''/z_{S}-c_{s}^{2}L(L+2)$ is even in $t$. The argument in the proof of Proposition~\ref{prop:tensor} at $\rho=0$ then applies word for word: the resonant step of the exponent $-1$ series meets a vanishing right side, and no logarithm appears.
+\end{proof}
+This uses only the symmetry about a turning point, so it holds with a cosmological constant as well. The symbolic computation finds the obstruction at the resonant step to vanish identically in $L$, and a numerical continuation of the transfer around $\sigma_{t}$ on a semicircle in the complex plane returns a real matrix, to a part in $10^{6}$, with unit determinant\rcpt{P16_the_scalar_monodromy_is_four_pi_over_rho}.
 
 \section{Every mode is frozen at the crunch}\label{sec:frozen}
 % CONTENT. |aH| = |a'/a| diverges as 1/x while c_s saturates at 1/sqrt3,
@@ -125,9 +211,10 @@ In conformal time the closed Friedmann universe of dust and radiation obeys a dr
 % involution on the family; the map is invertible but not species-
 % blind (receipt ..._reverses_the_radiation_amplitude...). No quantity
 % written on the scale factor reads the sign: the first integral carries
-% B, and ten are checked (both densities, rho_r/rho_m, H^2, the areal
-% acceleration, c_s^2, the sound- and particle-horizon integrands, the
-% turnaround scale factor, the acoustic phase) (receipt
+% B, and nine are checked (both densities, rho_r/rho_m, H^2, the areal
+% acceleration, c_s^2, the particle-horizon integrand, the turnaround
+% scale factor, and the sound-horizon integrand, whose accumulation is
+% the acoustic phase) (receipt
 % P16_no_observable_reads_the_sign_of_the_radiation_amplitude). The sign
 % labels which direction along sigma is called forward.
 
@@ -180,7 +267,37 @@ In conformal time the closed Friedmann universe of dust and radiation obeys a dr
 \section*{Acknowledgments}
 Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
 
-\section*{References}
-% To be assembled from the sources named above when the sections are written.
+\begin{thebibliography}{99}
+
+\bibitem{DeruelleMukhanov1995} N.~Deruelle and V.~F.~Mukhanov, \emph{On matching conditions for cosmological perturbations}, Phys.\ Rev.\ D \textbf{52} (1995) 5549--5555, arXiv:gr-qc/9503050.
+
+\bibitem{DurrerVernizzi2002} R.~Durrer and F.~Vernizzi, \emph{Adiabatic perturbations in pre-big bang models: matching conditions and scale invariance}, Phys.\ Rev.\ D \textbf{66} (2002) 083503, arXiv:hep-ph/0203275.
+
+\bibitem{CopelandWands2007} E.~J.~Copeland and D.~Wands, \emph{Cosmological matching conditions}, J.\ Cosmol.\ Astropart.\ Phys.\ JCAP06(2007)014, arXiv:hep-th/0609183.
+
+\bibitem{GordonTurok2003} C.~Gordon and N.~Turok, \emph{Cosmological perturbations through a general relativistic bounce}, Phys.\ Rev.\ D \textbf{67} (2003) 123508, arXiv:hep-th/0206138.
+
+\bibitem{BattefeldPeter2015} D.~Battefeld and P.~Peter, \emph{A critical review of classical bouncing cosmologies}, Phys.\ Rep.\ \textbf{571} (2015) 1--66, arXiv:1406.2790.
+
+\bibitem{Ince1926} E.~L.~Ince, \emph{Ordinary Differential Equations} (London: Longmans, Green, 1926).
+
+\bibitem{CoddingtonLevinson1955} E.~A.~Coddington and N.~Levinson, \emph{Theory of Ordinary Differential Equations} (New York: McGraw-Hill, 1955).
+
+\bibitem{BKL1970} V.~A.~Belinskii, I.~M.~Khalatnikov and E.~M.~Lifshitz, \emph{Oscillatory approach to a singular point in the relativistic cosmology}, Adv.\ Phys.\ \textbf{19} (1970) 525--573.
+
+\bibitem{Friedmann1922} A.~Friedmann, \emph{\"Uber die Kr\"ummung des Raumes}, Z.\ Phys.\ \textbf{10} (1922) 377--386.
+
+\bibitem{OppenheimerSnyder1939} J.~R.~Oppenheimer and H.~Snyder, \emph{On continued gravitational contraction}, Phys.\ Rev.\ \textbf{56} (1939) 455--459.
+
+\bibitem{Lifshitz1946} E.~M.~Lifshitz, \emph{On the gravitational stability of the expanding universe}, J.\ Phys.\ (USSR) \textbf{10} (1946) 116--129.
+
+\bibitem{MFB1992} V.~F.~Mukhanov, H.~A.~Feldman and R.~H.~Brandenberger, \emph{Theory of cosmological perturbations}, Phys.\ Rep.\ \textbf{215} (1992) 203--333.
+
+\bibitem{BrechetHobsonLasenby2009} S.~D.~Brechet, M.~P.~Hobson and A.~N.~Lasenby, \emph{First-order adiabatic perturbations of a perfect fluid about a general FLRW background using the 1+3 covariant and gauge-invariant formalism}, arXiv:0909.5384 (2009).
+
+\bibitem{JanzenCR} D.~Janzen, \emph{Cosmological Relativity}, the papers and their computational receipts, \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+% Sections 5--9 add their references here when written.
+\end{thebibliography}
 
 \end{document}
