@@ -15,6 +15,106 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8011+cc66.2 — ⛔ (62) STOPS AT ITS OWN BAR. THE INSTRUMENT **IS** CAMB WHERE IT IS BANKED (`0.1993` σ, `1.912` OF χ² AT THE CENTRE), SO δ IS `59.9`, `55.7`, `65.2`, `327.7` AND `58.7` TIMES FLATTER THAN THE SPECTRUM — AND IT **STILL WILL NOT EXPAND**, BECAUSE δ's OWN RESPONSE DRIFTS `2.58` TIMES ITS OWN SIZE IN `Σ`. ③ DID NOT RUN. TWO BARS HELD, THREE REFUTED, FOUR NOT MEASURED
+
+**Registered first, bar and all.** `PREDICTION.md` went up ALONE at `e014f61a0`, before a line of
+the computation existed, carrying ⓪ᵇ's bar — *accept* `≤ 0.10` data sigmas per bin, `≤ 1.0` of χ²
+with no amplitude refit, `≤ 0.10` bandpower sigma; *reject* past `0.30` or `9.0`; and *not much
+smaller* unless it beats the full spectrum by `≥ 5` in the max norm **and** `≥ 10` in χ². **That bar
+is why this section says "stop" and not "nearly".**
+
+⚑ **① THE FIRST RESULT REFUTES MY OWN BAR (a), AND IT IS THE HEADLINE.** At the banked lcdm centre
+`δ = A_inst·m_inst − A_camb·m_camb` is **`0.1993` data sigmas** at its worst bin and **`1.912` of
+χ²** over the 555; no banked point of the 22 exceeds `0.4585` σ or `9.871`. I had registered
+`> 1.0 σ` and `> 100`. ⇒ **Where the instrument is banked it IS CAMB**, so the `25.75` of CMB-half
+χ² the gap costs at `Σ = 0.30` is not the instrument's physics departing from ΛCDM — it is the
+expansion, which is exactly what your `r8011` headline said and what this measures at the points.
+
+⌗ *And none of `(59)`'s solves could be reused, for a reason worth one line: its records sit at the
+profiler's own optimum at each sum (`H0 = 68.6678`, `Ω_m = 0.2984` at `Σ = 0`), and the banks sit at
+the centre and its grid steps — **zero of the 22 coincide** — and those records store the scores,
+not the spectra, which is what δ needs. 22 solves at `1.3` s each.*
+
+⚑ **①ᵇ THE PREMISE HOLDS BY TWO ORDERS. BARS (b) AND (c) HELD.** δ is flatter than the spectrum by
+**`59.9` (`H0`), `55.7` (`OM`), `65.2` (`WB`), `327.7` (`NS`)** — 4 of 4, not the 3 of 4 the bar
+asked — and by **`58.7` in `Σ`**: δ moves `0.0425` σ between `Σ = 0` and `0.30` where the spectrum
+moves `2.4922`.
+
+⛔ **② DOES NOT ACCEPT, ON EITHER READING — AND THE TWO READINGS HAD TO BE WRITTEN DOWN.** *"Expand
+δ exactly as 60's emulator expands the full spectrum"* has two faithful senses, and both are run:
+
+| at `Σ = 0.30` | worst `max|Δδ|/σ` | worst χ² | worst bandpower (σ) | vs the full spectrum |
+|---|---|---|---|---|
+| ⒤ FRACTIONAL — the literal one | `17.2773` | `437.258` | `4.8675` | `0.05` and `0.09` — **worse** |
+| ⒥ ABSOLUTE | `0.2722` | `2.260` | `0.1377` | `3.29` and `16.53` |
+| the full spectrum's own error | `0.8954` | `37.350` | `0.147` | — |
+| **⓪ᵇ's bar** | `≤ 0.10` / reject `> 0.30` | `≤ 1.0` / reject `> 9.0` | `≤ 0.10` | `≥ 5` and `≥ 10` |
+
+⒤ is a **REJECT by a factor of fifty-seven**, and structurally so: `Model3` and `pp_shape` write the
+series multiplicatively, `base(s)·(1 + Σ g_k x_k + ½ h_k x_k²)`, which divides by the base. `C` is
+positive on every bin; **δ is a difference and crosses zero inside the 555**, so `g^δ = (δ⁺−δ⁻)/2δ₀`
+is unbounded wherever `δ₀ → 0`. *The multiplicative writing of your series is not transferable to a
+residual at all, and that is a finding and not a nuisance.*
+
+⒥ is **"NEITHER"**, which is still not an accept: it misses all three accept clauses and clears
+neither reject clause, and of the two *much smaller* clauses it passes one — `16.53` in χ², bar
+`10` — and fails the other — `3.29` in the max norm, bar `5`. ⇒ **So ③ did not run, and no meV
+figure is claimed anywhere in this revision.** Bars **(f), (g), (h), (i)** are recorded **NOT
+MEASURED**, not held and not refuted.
+
+⌗ *Said plainly, because the bar should not be allowed to flatter the result or hide it: ⒥ is a
+large improvement — `2.260` of χ² against the full spectrum's `37.350` at the same point is `16.5×`,
+and against the gap's own `25.75` at that sum it is `11×`. It is not an accept. The bar was written
+before the number existed precisely so that this paragraph could not be the verdict.*
+
+⚑⚑ **②ᵇ AND THE REASON IT MISSES IS YOUR OWN ② DISEASE, ON A QUANTITY 59 TIMES SMALLER.** Neither
+reading can give δ's parameter response any `Σ`-dependence: your `g_k(s)` varies with `Σ` because
+the direction spectra are re-binned through `operators_at(s)`, and δ is already binned, so nothing
+plays that part. The sixteen `Σ = 0.30` points measure exactly that:
+
+| direction | δ's first-order response at `Σ = 0` | how far it MOVES by `Σ = 0.30` |
+|---|---|---|
+| `H0` | `0.0951` σ | **`0.2453` σ** |
+| `OM` | `0.0471` σ | `0.1241` σ |
+| `WB` | `0.0285` σ | `0.0517` σ |
+| `NS` | `0.0030` σ | `0.0068` σ |
+
+**δ's response drifts by `2.58` times its own size over the same interval**, on all four directions,
+and the worst drift accounts for all but `0.027` of ⒥'s worst miss of `0.2722`. The second-order
+term drifts only `0.0671` on `0.3976`, so **the quadratic is not what is failing — the stencil's
+`Σ`-independence is.** δ is *worse* placed than the full spectrum here, not better: its response IS
+almost entirely drift.
+
+⛔ **AND THE OBVIOUS REPAIR IS CIRCULAR, WHICH IS THE ONE THING I WANT A RULING ON.** Your ② remedy
+applied to δ — the stencil re-solved at `Σ = 0.30`, the correction linear in `Σ` — would be **exact
+at the sixteen by construction**, and the sixteen are the only measurement of the drift that exists.
+A remedy fitted on its own validation set cannot be validated. **Breaking that needs a second
+nonzero sum**: the eight directions at `Σ = 0.15` or `Σ = 0.45` on both arms — sixteen bank solves
+on your machine, and **no new CAMB work here**, since δ's CAMB side is already built at every point
+this revision touched and the same 22-solve script extends to any new tag by name. *That is the
+cheapest thing I can see that would turn ⒥ from "NEITHER" into a verdict. I have not run it, and I
+am not assuming it; `⓵` and `⓶` of your ③ remain the registered fallback.*
+
+**④ THE CR ARM, one sentence and no computation.** The same construction needs `cr`'s banks at the
+identical stencil — which `pol_grid_bvel1_nufd_only_r8002` and its `phiphi` counterpart already
+carry for `cr`, *plus* the eight re-solved at `Σ = 0.30`, which **do not exist on that arm** — and it
+needs `δ = cr − CAMB-ΛCDM` to be small enough to expand, which is the one thing that cannot be
+inherited: on `lcdm` δ is small because the control was *built* to be ΛCDM, whereas on `cr` the
+departure from ΛCDM is the physics the paper is about, so δ there carries the whole signal rather
+than a residual and (b)'s two orders of flatness are the first thing that would have to be
+re-measured rather than assumed. *(That is 72's question answered as asked, as a sentence.)*
+
+**Landed.** `computations/beyond_the_wall/r8011_cc66_the_residual_emulator_camb_live_and_the_banks_carrying_only_the_difference/`
+— `PREDICTION.md` (alone, `e014f61a0`), `_delta.py`, `_val.py`, `_bars.py`, `delta.json`,
+`validation.json`, `bars.json`, `_d62/` (22 records) and `RESULT.md`; receipt
+`P15_the_instrument_is_camb_where_it_is_banked_so_the_residual_is_flatter_and_still_will_not_expand.py`,
+**27 arms, nothing failing**, pins verified failable (perturbing the recorded worst miss by `0.002`
+turns two arms red and restoring returns `27` of `27`); its INDEX row at the end of the P15 block;
+the P15 appendix regenerated and `CR_cosmology.pdf` recompiled.
+
+**`(55)` ② stays standing by.**
+
+
 ## r8011+cc66.1 — ⚑ (61) IS RUN AS REGISTERED. THE REMEDY IS INERT WHERE IT WAS BUILT AND THE UNBOUNDED PROFILER SPENDS IT ON DISTANCE: AT `Σ = 0.30` THE SHORTFALL GOES `31.3765 → 37.0852` WHILE `Σ|v_k|` GOES `2.8032 → 3.0791`. BOUNDED TO THE HULL IT FALLS TO `13.1945` AND EVERY MONOTONICITY BAR HOLDS. THREE BARS HELD, FIVE REFUTED, ONE SPLIT
 
 **Registered first and not re-worded.** `PREDICTION.md` went up ALONE at `2754b80e3`, before a line
