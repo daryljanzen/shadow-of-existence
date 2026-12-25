@@ -226,32 +226,32 @@ L(L+2)-2,\qquad L\geq2,
 with multiplicities $2(L-1)(L+3)$, each level assembled from the two chiralities~\cite{RubinOrdonez1984,Higuchi1987,GerlachSengupta1978}. A zero eigenvalue would need $L(L+2)=2$, which no integer gives, and the lowest value is $6$, at $L=2$. No member of the spectrum is pure gauge. The trace of $\mathcal{L}_{\xi}g$ is $2\nabla\!\cdot\xi$, and on the unit three-sphere, where the Ricci tensor is $2g$, its divergence is $\nabla^{2}\xi+\nabla(\nabla\!\cdot\xi)+2\xi$. A transverse-traceless $\mathcal{L}_{\xi}g$ therefore needs $\nabla\!\cdot\xi=0$ and $\nabla^{2}\xi=-2\xi$, whose solutions are the divergence-free vector harmonics at the lowest level: the six Killing vectors, for which $\mathcal{L}_{\xi}g=0$\rcpt{P16_order_two_answered_positive_the_tensor_floor_is_derivable_on_the_constructions_own_three_sphere_because_the_transverse_traceless_laplacian_is_L_times_L_plus_two_minus_two_and_the_lowest_member_is_L_equals_two}. So the floor is not an artefact of gauge. A homogeneous shear on the closed ball therefore replaces the Friedmann background by a Bianchi~IX one; within the perturbations of the closed Friedmann universe, anisotropy enters only through the tensor tower from $L=2$, which Secs.~\ref{sec:monodromy} and~\ref{sec:frozen} treat.
 
 \section{Application: a progenitor that continues into a universe like ours}\label{sec:application}
-% CONTENT. Hypothesis stated: the collapse continues into an expanding
-% universe whose matter-radiation equality is the progenitor's (the
-% companion construction; one integration constant A = 2M on both legs,
-% the plasma crossing). Then rho = sqrt(2 a_eq/M) and, with
-% a_eq = 1.49 Mpc, rho = 5.45e-2 and rho_r/rho_m|max = 7.4e-4; the
-% residues are -2 pi i/rho = -115 i and -4 pi i/rho = -231 i. Linearity:
-% zeta/zeta_out = (2/3 pi)(rho/|sigma|)^3, delta = k^2 sigma^2 zeta/10
-% peaks at ~1e-6 at the end of matter domination, independently of the
-% composition; six orders to spare (receipt
-% P16_the_leading_order_interior_is_adequate). Shear: Sigma =
-% (3/8) M^2 |sigma|^3 h on the matter leg against M^2 rho^3/2; the
-% largest tensor amplitude the sky permits (r < 0.032) puts it six
-% orders below. Frozen modes: the observed range, ell 28 to 2475, exits
-% before the crunch, the highest with 0.065 per cent of the collapse to
-% run. Mode map L -> ell = sqrt(L(L+2)) D_C/r_0 (P15 standalone).
-% CHECK WHEN WRITTEN: the a_eq and M on the same background as the P15
-% standalone; the numbers against the receipts.
+This section assumes, as in~\cite{JanzenCR}, that the collapsing interior continues into an expanding universe with the same integration constant $A=2M$ on both sides, where $M$ is the progenitor's mass expressed as the length $GM/c^{2}$, and that the photon--baryon plasma crosses. The progenitor's equality radius $a_{\rm eq}=A\rho^{2}/4$ is then the expanding universe's, $a_{\rm eq}=r_{0}/(1+z_{\rm eq})=1.49$~Mpc, with $r_{0}$ its present curvature radius, and with $GM/c^{2}=1.00\times10^{3}$~Mpc ($M=4.17\times10^{52}$~kg) the composition is
+\begin{equation}
+\rho=\sqrt{\frac{2a_{\rm eq}}{M}}\simeq5.45\times10^{-2}.
+\end{equation}
+At turnaround, where $a\simeq A$ for $\rho\ll1$, the radiation-to-dust ratio is $\epsilon_{r}/\epsilon_{m}\simeq\rho^{2}/4=7.4\times10^{-4}$ and the sound speed is $c_{s}\simeq\rho/3=0.018$. The off-diagonal entries of Propositions~\ref{prop:tensor} and~\ref{prop:scalar} are $-2\pi i/\rho\simeq-115\,i$ for tensors and $-4\pi i/\rho\simeq-231\,i$ for scalars.
+
+\paragraph{Frozen modes.} Under the mode map $\ell\simeq\sqrt{L(L+2)}\,D_{C}/r_{0}$ of~\cite{JanzenCR}, with $D_{C}$ the comoving distance to last scattering, and $D_{C}/r_{0}\simeq2.75$, the multipoles measured in the cosmic microwave background, $\ell\simeq28$ to $2475$, are the wavenumbers $\sqrt{L(L+2)}\simeq10$ to $900$. Every one of them leaves the sound horizon before the crunch, as Sec.~\ref{sec:frozen} requires, and the highest does so with $0.065$ per cent of the collapse, in conformal time, still to run\rcpt{P16_every_mode_is_frozen_at_the_crossing}.
+
+\paragraph{Linearity.} On the contracting leg the growing mode increases toward the crunch, so linear theory is most at risk exactly where it is used. The margin can be read from the observed amplitude by running the transfer backward. To leading order in $|s|$, which suffices because equality falls at $|s|\simeq\rho\ll1$, the background~\eqref{eq:crunchcentred} is $a=M(\rho|s|+s^{2}/2)$. The long-wavelength growing mode is then $\zeta=\int_{|s|}^{\infty}\dd s'/a^{2}$ in closed form: it is $C(\rho/|s|)^{3}$ on the matter-dominated leg, with $C=4/(3M^{2}\rho^{3})$, and $1/(M^{2}\rho^{2}|s|)$ near the crunch, where it is the logarithmic solution $v_{0}$ of Lemma~\ref{lem:frob}. The construction of~\cite{JanzenCR} takes the expanding universe's primordial amplitude $\zeta_{\rm out}$ to be the constant mode into which the monodromy feeds $v_{0}$, with entry $2\pi/\rho$; this gives $\zeta_{\rm out}=(3\pi/2)\,C$, and so
+\begin{equation}
+\frac{\zeta(s)}{\zeta_{\rm out}}=\frac{2}{3\pi}\left(\frac{\rho}{|s|}\right)^{3}
+\end{equation}
+on the matter-dominated leg\rcpt{P16_the_leading_order_interior_is_adequate}. There the density contrast is $\delta=\tfrac23(k/a H)^{2}\Phi$ with $aH=2/|s|$ and $\Phi=\tfrac35\zeta$, that is $\delta=\tfrac1{10}k^{2}s^{2}\zeta$. It peaks at the end of matter domination, $|s|\simeq\rho$, at the break mode $k=1/\rho$ of the transferred spectrum, where
+\begin{equation}
+\delta_{\rm max}=\frac{\zeta_{\rm out}}{15\pi}\simeq9.7\times10^{-7}
+\end{equation}
+for the observed $\zeta_{\rm out}^{2}=2.1\times10^{-9}$. The value does not depend on the composition, since $k^{2}\rho^{2}=1$ at the break mode. After equality the growth reverses: in radiation domination $aH=1/|s|$ and $\delta\propto|s|$, which falls to zero at the crunch. Linear theory therefore holds through the whole collapse with six orders of magnitude to spare, and the tensor amplitude at equality, at the largest value the observed tensor-to-scalar ratio $r<0.032$ permits, is $1.7\times10^{-6}$, likewise six orders below unity\rcpt{P16_the_leading_order_interior_is_adequate}.
+
+\paragraph{Shear.} On the matter-dominated leg, $a=Ms^{2}/2$ and $h\propto|s|^{-3}$ give $\Sigma=a^{2}h'/2=\tfrac38M^{2}|s|^{3}h$, which is constant, as Sec.~\ref{sec:shear} requires. The shear would overtake the radiation at equality if $\Sigma^{2}/a_{\rm eq}^{2}$ reached $B$, that is if $\Sigma$ reached $M^{2}\rho^{3}/2$. The ratio of the two is $\tfrac34h_{\rm eq}$, and at the same largest permitted tensor amplitude it is $1.3\times10^{-6}$\rcpt{P16_the_leading_order_interior_is_adequate}. The shear-dominated singular point of Sec.~\ref{sec:shear} is therefore six orders of magnitude away from being reached.
 
 \section{Discussion}\label{sec:discussion}
-% CONTENT. What the exact crunch settles that matching cannot: the
-% transfer is read off a regular singular point of Fuchs type rather
-% than chosen at a surface; radiation, however little, fixes its class;
-% the sector difference is a property of the perturbation variable.
-% What it does not settle: the behaviour of an incoming oscillation
-% (none arrives), and anything requiring a map between harmonic bases
-% across passages (no such map is used).
+Matching conditions transfer a perturbation across a surface on which the background changes abruptly, and the result depends on what is required to be continuous there~\cite{DeruelleMukhanov1995,DurrerVernizzi2002,CopelandWands2007}; Gordon and Turok found that following the perturbation through a non-singular bounce in detail can give a different answer~\cite{GordonTurok2003}. The closed dust-and-radiation crunch is a case where the detailed evolution is exact, and what it shows is that the passage is governed by a regular singular point of Fuchs type, whose structure is fixed before any matching question is asked. Whether radiation is present at all decides the class of the local monodromy: the identity for pure dust, a non-trivial unipotent for any radiation. How much radiation is present decides only the entry, $-2\pi i/\rho$ for tensors and $-4\pi i/\rho$ for scalars. The factor of two between the sectors belongs to the perturbation variables, which agree to first order at the crunch and differ at second.
+
+Because every mode arrives at the crunch frozen, the monodromy couples amplitudes and not phases: it feeds the growing solution of the contracting leg into the constant solution, which is the mode an expanding universe observes. That coupling is the quantity the matching literature argues over when it asks how the growing mode of a contraction connects to the constant mode of the expansion that follows~\cite{DurrerVernizzi2002,BattefeldPeter2015}. Here its strength at the crunch is a property of the exact background, and the application of Sec.~\ref{sec:application} uses it as such.
+
+Three things lie outside what the crunch itself determines. The continuation through it is a hypothesis, used in Secs.~\ref{sec:crossing} and~\ref{sec:application} and nowhere else. An incoming free oscillation is not treated, because none reaches the crunch. And a shear-dominated crunch is a different singular point, reached only by leaving the closed Friedmann class for Bianchi~IX; the generic approach to a singularity is of that oscillatory kind~\cite{BKL1970}, and within the closed Friedmann perturbations the tensor tower from $L=2$ is the whole of the anisotropy, which Sec.~\ref{sec:application} bounds.
 
 \section*{Acknowledgments}
 Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
@@ -294,7 +294,6 @@ Large language model assistance (Anthropic's Claude) was used in preparing this 
 
 \bibitem{Higuchi1987} A.~Higuchi, \emph{Symmetric tensor spherical harmonics on the $N$-sphere and their application to the de Sitter group SO($N$,1)}, J.\ Math.\ Phys.\ \textbf{28} (1987) 1553--1566; erratum \textbf{43} (2002) 6385.
 
-% Sections 8--9 add their references here when written.
 \end{thebibliography}
 
 \end{document}

@@ -37,6 +37,23 @@ print("  Run the transfer chain BACKWARDS from the observed amplitude rather tha
 print("  assumed one: zeta(sigma)/zeta_out = (2/3pi)(rho/|sigma|)^3, and in matter domination")
 print("  delta = (2/3)(k/aH)^2 Phi with aH = 2/|sigma| and Phi = (3/5)zeta, so")
 print("     ** delta(sigma) = (1/10) k^2 sigma^2 zeta(sigma) **, peaking where matter domination ends.")
+# The factor 2/3pi is derived here, exactly, rather than carried.  On the collapse background
+# a = M(rho|sigma| + sigma^2/2) the long-wavelength growing mode is zeta = int_|sigma|^inf ds/a^2, in
+# closed form across equality: C (rho/|sigma|)^3 on the matter leg and c/|sigma| at the crunch, where
+# it is the logarithmic Frobenius solution v_0 = a zeta.  The crunch monodromy feeds v_0 into the
+# constant mode v_1 = sigma with entry 2 pi/rho, and that constant is the output.
+_s, _t, _M, _r = sp.symbols('sigma t M rho', positive=True)
+_a = _M * (_r * _t + _t**2 / 2)
+_I = sp.simplify(sp.integrate(1 / _a**2, (_t, _s, sp.oo)))
+_C = sp.simplify(sp.limit(_I * _s**3, _s, sp.oo) / _r**3)
+_c0 = sp.simplify(sp.limit(_I * _s, _s, 0))
+_z1 = _M * _r
+_ratio = sp.simplify((2 * sp.pi / _r) * (_c0 * _z1) / _z1 / _C)
+print(f"  DERIVED: matter-leg coefficient C = {_C}, crunch coefficient {_c0}, so zeta_out/C = {_ratio}")
+print("     and zeta(sigma)/zeta_out = (2/3pi)(rho/|sigma|)^3 exactly:", sp.simplify(_ratio - 3 * sp.pi / 2) == 0)
+if sp.simplify(_ratio - 3 * sp.pi / 2) != 0:
+    fail.append("transfer factor 2/3pi")
+print()
 zeta_out = np.sqrt(AS_OBS)
 h_out = np.sqrt(R_BOUND * AS_OBS)
 print()
@@ -73,7 +90,7 @@ if roots != [sp.Rational(1, 2)]:
     fail.append("shear exponents")
 print()
 print(f"  {'crunch':>30} {'a ∝':>14} {'exponents':>14} {'monodromy':>18}")
-for nm, ap, ex, mo in [("dust only", "sigma^2", "(-1, 2)", "diagonal"),
+for nm, ap, ex, mo in [("dust only", "sigma^2", "(-1, 2)", "identity"),
                        ("with radiation", "sigma", "(0, 1)", "2 pi/rho"),
                        ("** with ANY shear **", "sigma^(1/2)", "(1/2, 1/2)", "** degenerate **")]:
     print(f"  {nm:>30} {ap:>14} {ex:>14} {mo:>18}")
