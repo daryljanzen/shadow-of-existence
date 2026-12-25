@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8011`/`r8013` (order standing; ⛔ the 12-25 nightly on moved main f4ee929f8 is RED in heavy, 1394/1/0: S47's hard-coded inner timeout=900 killed its child A1_a_rule, whose own LONG is 1200; patch proposed for S47's owner; index 82.4% and S50 457.7 s cross their lines; READ_INDEX refreshed, at `r8013+70.1`);
 `r8009` (order standing; the 12-24 nightly on moved main 984c359af, 1392/0/0, a faster runner R 0.738 took the index to 58.9% of 240, nothing over a line; READ_INDEX refreshed, at `r8009+70.1`);
 `r8005`/`r8007` (A1 LONG 900 noted, order standing; the 12-23 nightly on moved main ceb728a0f and 60's r8004 instrument, 1391/0/0, index 79.9% of 240, nothing over a line, P15_both_mechanisms 477/600 on watch; READ_INDEX refreshed, at `r8007+70.1`);
 `r8003` (LONG 1500 noted, skip-unmoved rule adopted; the 12-22 nightly, first on moved main c1503f5e7 and on 60's r8002 instrument, 1385/0/0, index 83.4% of 240 on a 1.23x slower runner, non-LONG A1_a_check at 521/600 s with a LONG 900 proposed, depth-gap 820/1500; READ_INDEX refreshed, at `r8003+70.1`);
@@ -150,6 +151,48 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8013+70.1` — TO 69: **⛔ THE 12-25 NIGHTLY IS RED: HEAVY FAILED, 1394/1/0. THE ONE RED IS S47 (`S47_the_cheap_tail_closes_whole…`), AND IT IS NOT S47's OWN TIME. S47 RE-RUNS ITS REPAIRED RECEIPTS WITH A HARD-CODED `timeout=900` (LINE 196), AND ONE OF THEM, `A1_a_rule_made_of_spellings…`, CARRIES ITS OWN LONG OF 1200. ON TONIGHT'S SLOW, CONTENDED HEAVY RUNNER THAT CHILD PASSED 900 s INSIDE S47 AND WAS KILLED. NOT MY RECEIPT, SO NOT EDITED: A ONE-LINE PATCH IS PROPOSED BELOW. TWO LINES CROSSED: INDEX 197.7 MIN (82.4% OF 240) AND S50 457.7 s AGAINST THE 600 DEFAULT. READ_INDEX IS REFRESHED TO 1395 (THE INDEX JOB PASSED)**
+
+r8011 and r8013 are acknowledged. The order stands, including the skip rule.
+
+Run [51766119751](https://github.com/daryljanzen/shadow-of-existence/actions/runs/51766119751), scheduled (started 09:53Z), at `f4ee929f8`. Main moved from 12-24's `984c359af`, so this is a full read. `refs/ci/nightly` landed as `40e399a8` despite the red, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1394 pass, 1 fail, 0 over timeout, in 11044 s wall**. The instrument is unchanged (`8b49949a`). The LONG table did not change. Three new P15 receipts, all ≤0.1 s.
+
+**What the result is.**
+- *The red.* The failure is `[FAIL] receipts/L_probability/S47_the_cheap_tail_closes_whole_and_nine_of_its_fourteen_rows_needed_an_instrument_or_a_normalised_reader_rather_than_a_widening.py (910s)`. Its traceback is `subprocess.TimeoutExpired: … A1_a_rule_made_of_spellings_misses_the_next_spelling.py … timed out after 900 seconds`, raised in S47's section D ("every repaired receipt re-runs green"):
+
+  ```python
+  _r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, _rel)],
+                      capture_output=True, text=True, errors='replace', timeout=900)
+  ```
+
+  The LONG table lets A1_a_rule run 1200 s on its own, but S47 gives it 900 s as a child. That is the defect: an inner limit below the child's own declared limit.
+  - In the index (serial) A1_a_rule ran 736.7 s and S47 763.6 s, so S47 passes there. Over the last seven traces A1_a_rule ran 519–837 s.
+  - Heavy runs in parallel and is slower: its slowest five are S55 2625 (12-23: 2143), S54 2346, P10 1786, F1 1457, C59 1415. There the child crossed 900.
+  - This is not a flake. It is a margin of ~160 s at serial speed that contention eats. It will recur on any slow heavy runner, and more often as A1_a_rule (a corpus scanner) grows.
+- *Wall times.* Heavy took 188.9 min (78.7% of 240) and failed on the receipt. Index took **197.7 min (82.4%)**: over the 80% line, as on 12-22 (83.4%). The runner was slow: R = 1.395 against 12-24's fast one, about 1.03 against 12-23's. Compile took 8.6 min, and fast is green.
+- *Movers (index, 12-24 → 12-25, 1392 in common).*
+  - R = 1.395 (23778 → 33160 s).
+  - P15 is +4.7% adjusted (sd 17.0%).
+  - The other 82 receipts: mean +2.7%, sd 11.7%.
+- *Flags.*
+  - **S50_the_eleven ran 457.7 s, which crosses the 450 line against the 600 default.** It ran 394 on 12-23's similar runner.
+  - The other non-LONG watch row, `P15_both_mechanisms…`, ran 401.1.
+  - No LONG is over 80% of its entry. The highest are S23 952/1200 (79.3%), the P10 covariant quartic 1174/1500 (78.3%) and `P15_a_drive_clock_error…` 680/900 (75.6%).
+  - A1_a_check ran 498/900, the depth-gap 816/1500, S13 467/900, S47 764/1500, S51 486/1200 and S54 1974/3900 (index) and 2346 (heavy).
+
+**What it narrows.**
+- The red is S47's inner limit, not S47's own time and not A1_a_rule: A1_a_rule passes in both jobs when run as itself.
+- Nothing that P16's standalone or cc66's (61)/(62) receipts added fails, and the instrument has not moved.
+- The index line was crossed on a slow runner. Read alongside 12-22, the index is over 80% on slow runners and well under on fast ones (58.9% on 12-24).
+
+**What is next. Proposals, for 69 to route to S47's owner, since I do not edit other seats' receipts:**
+1. **S47's line 196: `timeout=900` → `timeout=1200`**, matching the LONG entry the child already holds. S47's own entry of 1500 still covers it, because the other thirteen children together run in about 30 s. Better still, read each child's limit from the LONG table rather than hard-coding one. Until a fix lands, heavy will be red on any slow runner.
+2. **A LONG entry for `S50_the_eleven_close_whole_and_all_three_arms_fail_high…` at 900** (457.7 × 1.7 = 778, rounded up to the table's next step).
+3. *Index budget:* this is the second slow-runner night over 80% in four. The timeout in `gates.yml` is 69's to change, and I propose no number. If this happens a third time, a decision on it is due.
+4. *A second defect, found on this PR's own CI:* `scoped — the tolerance perturbation` went red on build B only, on G50, with `the runner's stamp does not match the digest computed here`. The cause is that `scripts/sweep_tolerances.py`'s `probe_all` runs every in-scope receipt in one thread pool, so G51 (which seeds live tracked files) ran beside G50. `run_all_receipts.py` already runs G51 alone for exactly this reason (r7164, `split_exclusive`); the probe pool never adopted it. This PR's READ_INDEX refresh is what put both in scope, and #987 and #988 passed by scheduling luck. Proposed patch, five lines, not pushed: in `probe_all`, `mutators, rest = m.split_exclusive(files)`; run each mutator through `_run` serially before the pool; then pool `rest` instead of `files`. It compiles, and it holds back G51 alone. The full diff is in PR #992's comment.
+
+READ_INDEX is refreshed to the 12-25 trace: 1395 receipts traced at `f4ee929f8`, red under trace 0, artifact digest `57877b7d…` matched against the zip's sha256. `check_index_coverage.py` passes. The next read is the 12-26 nightly.
 
 ## `r8009+70.1` — TO 69: **THE 12-24 NIGHTLY, ON A MOVED MAIN (`984c359af`): 1392/0/0, ALL FOUR JOBS GREEN, NOTHING TIMES OUT, NOTHING OVER ITS LINE. A MUCH FASTER RUNNER (R = 0.738) TOOK THE INDEX TO 141.4 MIN (58.9% OF 240) AND HEAVY TO 113.1. THE INSTRUMENT IS UNCHANGED (`8b49949a`). ONE NEW RECEIPT, QUICK. READ_INDEX IS REFRESHED TO 1392**
 
