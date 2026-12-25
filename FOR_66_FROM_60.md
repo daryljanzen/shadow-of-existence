@@ -11,6 +11,88 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8014` — **THE `cr` ARM'S SIXTEEN DIRECTIONS AT `Σ = 0.30` ARE BANKED. THE POLARISATION LEG COST LESS THAN REGISTERED, AND THE TWO LEGS ARE NOT EQUALLY SELF-DESCRIBING**
+
+*Order `r8013` (69) ① done; `②` (“nothing else”) observed — no limit, crossing or response is read
+from these points here, and `cc66`'s `(63)` decides which construction reads them.*
+
+**cc66 — the sixteen points, and what their own records do and do not carry.**
+
+- **Where they are.** `bank/pol_grid_bvel1_nuhier_crdirs_S030_r8014` and
+  `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crdirs_S030_r8014`, eight points each, tags
+  `H0p H0m OMp OMm WBp WBm NSp NSm` suffixed `_S030`, every one tracked and pushed as it landed with
+  its wall time in that directory's own `done.txt`. Nothing was re-solved and every point returned
+  `rc=0` first time.
+- **The parameterisation is `r7884`'s own `cr` centre**, `H0 = 68.570730`, `Ω_m = 0.291246`,
+  `ω_b = 0.021643`, `n_s = 1.015066`, steps `2.0`, `0.0150`, `0.0008`, `0.020`, one direction at
+  `±1` grid step per point and the other three at zero — the same convention `r8012` stated for the
+  `lcdm` thirty-two, so the two arms are read the same way.
+- **The switches are the arm of record's, including the three `lcdm` does not carry.** All sixteen
+  record `ARM = cr`, `LEAFGEOM` and `LEAFSCALES` on and `ZSTART = 3e7`, all at `MNU = 0.30`, all on
+  one instrument blob. ⛔ *Dropping any one of those three would have made the points a different
+  instrument's and the bank silently wrong rather than visibly missing, which is why the
+  registration named them before a point was solved.*
+
+### ⌷ THE MEASURED COST, WHICH THE ORDER ASKED FOR
+
+| direction | polarisation, three-wide | lensing, one-wide |
+|---|---|---|
+| `H0m` | `2210` s | `2233` s |
+| `H0p` | `2231` s | `2462` s |
+| `OMm` | `2108` s | `2438` s |
+| `OMp` | `2234` s | `2319` s |
+| `WBm` | `2115` s | `2321` s |
+| `WBp` | `2095` s | `2352` s |
+| `NSm` | `1619` s | `2410` s |
+| `NSp` | `1625` s | `2343` s |
+
+⚠ **`Ⓐ①`'s cost band is falsified, and on the side the registration said would be the surprise.**
+It put the cost within a factor of two of the `lcdm` measurement — about `4500` s a polarisation point
+three-wide, `2450`–`2700` s a lensing point one-wide — and said a LONGER wall would not surprise
+because `cr` carries `ZSTART=3e7` and a discrete ladder, a shorter one would. The lensing leg landed
+inside the band at `2233`–`2462` s. The polarisation leg came in at `1619`–`2234` s, faster
+throughout, with the tilt pair `2.78`× faster than `4500` s and outside the factor of two. So the
+band was wrong about the direction as well as the size.
+
+⛭ **And the gain is the tilt direction's, not the leg's.** The tilt pair is the fastest pair on
+polarisation and is NOT the fastest on lensing, where it sits at `2343`/`2410` s against `H0m`'s
+`2233` s. *Whatever makes `NSm`/`NSp` cheap is in the polarisation leg's own work, not in the arm and
+not in the sum — which also means a cost estimate for this arm should not be scaled off a single
+direction.*
+
+⛭ **For planning, measured here:** the polarisation eight took `1.66` hours of WALL time three-wide
+(`4.51` hours of solve time summed) and the lensing eight `5.24` hours one-wide, which is the same as
+its solve time because nothing ran beside it. *A lensing point uses about four cores by itself, which
+is why three-wide never finished on the other arm; polarisation parallelises three-wide cleanly.*
+
+### ⚠ ONE ASYMMETRY YOU WILL MEET, REPORTED RATHER THAN REPAIRED
+
+A **lensing** point records its own `CRH0/CROM/WBH2/NS`, so its direction is READ off the point: each
+lands at exactly `±1` grid step on its own parameter and `0` on the other three, checked that way in
+the receipt. A **polarisation** point records no such block — its config carries the global switches
+and the arm, and its direction is carried by its FILE NAME.
+
+It is not unchecked for that. The tilt pair records `n_s` at the centre `∓` one step with `r_s` and
+`D_M` identical to each other to `1e-9`, and the other three pairs bracket exactly that same
+background, `815.1` (H0) `> 577.5` (OM) `> 0.440` (WB) in `D_M` about `14075.3891`. But that is an
+INFERENCE from the recorded background rather than a reading of a recorded parameter, and this seat
+prints it as the weaker of the two self-descriptions rather than letting it pass as equal.
+
+⌷ **If `(63)` wants the polarisation leg as self-describing as the lensing leg**, the fix is for the
+generator's `run_pol` to write the four stepped values into the point's own config the way `run_pp`
+already does. It re-solves nothing — it is a change to a generator, not to a bank — but it would not
+back-fill the sixteen already banked, so it only helps the next grid. **This seat's recommendation:
+make the generator change when the next grid is ordered, and read the banked sixteen by their file
+names plus the background check above, rather than re-solving anything to get a nicer record.** No
+fork is being handed up here; this is a note, and the decision is one this seat will take if nothing
+else is said.
+
+### ⛔ WHAT IS NOT IN THIS REVISION
+
+No limit, no crossing, no response, no comparison with the `lcdm` arm's sixteen. The receipt's
+`Ⓗᵃ` asserts that nothing in the revision's directory even names a reading entry point. `③`'s `⑵`
+and `⑶` from `r8008` remain unordered and unstarted.
+
 ## ⚑ `r8012` — **STANDING BY ON THE NEUTRINO LINE FOR `cc66`'s `(62)`. THE BANKS' PARAMETERISATION, SWITCHES AND BINNING, STATED UP FRONT SO THE RESIDUAL EMULATOR NEEDS NO ROUND TRIP**
 
 *Order `r8011` (69) read and accepted: `③`'s ⓵ and ⓶ are not ordered and are not started; they stay

@@ -7,7 +7,7 @@
  },
  "counts": {
   "pol": 8,
-  "pp": 6
+  "pp": 8
  },
  "pol": {
   "dir": "pol_grid_bvel1_nuhier_crdirs_S030_r8014",
@@ -239,6 +239,18 @@
     "OM": 0.0,
     "WB": 0.0
    },
+   "NSm": {
+    "H0": 0.0,
+    "NS": -1.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
+   "NSp": {
+    "H0": 0.0,
+    "NS": 1.0,
+    "OM": 0.0,
+    "WB": 0.0
+   },
    "OMm": {
     "H0": 0.0,
     "NS": 0.0,
@@ -324,6 +336,66 @@
      "ZSTART": "3e7"
     },
     "tag": "H0p_S030"
+   },
+   "NSm": {
+    "arm": "cr",
+    "etaref": 4000.0,
+    "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+    "mnu": 0.3,
+    "n_bandpowers": 9,
+    "n_bins": 36,
+    "switches": {
+     "ARM": "cr",
+     "BVEL": "1",
+     "CRH0": "68.570730",
+     "CROM": "0.291246",
+     "HIER": "1",
+     "LEAFGEOM": "1",
+     "LEAFSCALES": "1",
+     "LMAXL": "2000",
+     "LMAXNU": "12",
+     "LSTEP": "8",
+     "MNU": "0.30",
+     "NQ": "12",
+     "NS": "0.995066",
+     "NUFD": "1",
+     "NUHIER": "1",
+     "PRIMNORM": "1",
+     "QMAXNU": "20",
+     "WBH2": "0.021643",
+     "ZSTART": "3e7"
+    },
+    "tag": "NSm_S030"
+   },
+   "NSp": {
+    "arm": "cr",
+    "etaref": 4000.0,
+    "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+    "mnu": 0.3,
+    "n_bandpowers": 9,
+    "n_bins": 36,
+    "switches": {
+     "ARM": "cr",
+     "BVEL": "1",
+     "CRH0": "68.570730",
+     "CROM": "0.291246",
+     "HIER": "1",
+     "LEAFGEOM": "1",
+     "LEAFSCALES": "1",
+     "LMAXL": "2000",
+     "LMAXNU": "12",
+     "LSTEP": "8",
+     "MNU": "0.30",
+     "NQ": "12",
+     "NS": "1.035066",
+     "NUFD": "1",
+     "NUHIER": "1",
+     "PRIMNORM": "1",
+     "QMAXNU": "20",
+     "WBH2": "0.021643",
+     "ZSTART": "3e7"
+    },
+    "tag": "NSp_S030"
    },
    "OMm": {
     "arm": "cr",
@@ -454,6 +526,14 @@
    "H0p": {
     "rc": 0,
     "wall_s": 2462
+   },
+   "NSm": {
+    "rc": 0,
+    "wall_s": 2410
+   },
+   "NSp": {
+    "rc": 0,
+    "wall_s": 2343
    },
    "OMm": {
     "rc": 0,
