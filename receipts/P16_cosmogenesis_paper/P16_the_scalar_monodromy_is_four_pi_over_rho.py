@@ -20,6 +20,8 @@ The \\rcpt link resolved, the receipt ran, and the claim in the paper had no com
           i/rho.  ** The two sectors differ; before this they were one number. **
   PART 5  ** THE TURNAROUND POLE OF z_S IS APPARENT: continuing around it returns a real transfer
           with the Wronskian preserved, so it contributes no monodromy of its own. **
+  PART 6  ** BOTH IN CLOSED FORM: the residues -2/rho and -1/rho exactly at every A and B, and the
+          turnaround pole apparent for every k, because the background is even about turnaround. **
 
 ** SCOPE, STATED. **  Everything here is local to the background and to a SINGLE passage.  Nothing
 in this receipt uses a cycle, a periodic map, or any identification of the progenitor's harmonic
@@ -265,6 +267,58 @@ for k in [80.0, 150.0, 300.0]:
         fail.append(f"turnaround pole k={k}")
 print("  ** real to a part in 1e6 and the Wronskian preserved: the pole is apparent and the extra")
 print("     singular point contributes no monodromy. **")
+
+# =====================================================================
+print()
+print("=" * 78)
+print("PART 6 — BOTH RESULTS IN CLOSED FORM")
+print("=" * 78)
+# The residue of z''/z at a simple zero of an analytic z is z''/z' there, so the two residues are
+# exact functions of A and B; and the turnaround pole is apparent because the background is
+# reflection-symmetric about its turnaround, which no numerical contour can show for every k.
+s6 = sp.symbols('s')
+rho6 = 2 * sp.sqrt(Bsym) / Asym
+sc6 = 2 * sp.pi - 2 * sp.atan(rho6)
+a6 = (Asym / 2) * (1 - sp.cos(sc6 + s6)) + sp.sqrt(Bsym) * sp.sin(sc6 + s6)
+z6 = a6 * (a6 + 4 * Bsym / (3 * Asym)) / sp.diff(a6, s6)
+res_S = sp.simplify((sp.diff(z6, s6, 2) / sp.diff(z6, s6)).subs(s6, 0))
+res_T = sp.simplify((sp.diff(a6, s6, 2) / sp.diff(a6, s6)).subs(s6, 0))
+print(f"  at the crunch, s = sigma - sigma_c:  scalar residue z_S''/z_S' = {res_S}")
+print(f"                                       tensor residue a''/a'     = {res_T}")
+print("  ** that is -2/rho and -1/rho exactly, at every A and B. **")
+if sp.simplify(res_S + 2 / rho6) != 0 or sp.simplify(res_T + 1 / rho6) != 0:
+    fail.append("closed-form residues")
+
+st6 = sp.pi - sp.atan(rho6)
+at6 = lambda x: (Asym / 2) * (1 - sp.cos(st6 + x)) + sp.sqrt(Bsym) * sp.sin(st6 + x)
+sym = sp.simplify(sp.expand_trig(at6(s6) - at6(-s6)))
+print(f"\n  a(sigma_t + s) - a(sigma_t - s) = {sym}:  the background is even about its turnaround,")
+print("  so z_S^2 and c_s^2 are even there and the equation for zeta = v/z_S is reflection-invariant.")
+if sym != 0:
+    fail.append("turnaround symmetry")
+print("  The even Frobenius solution then cannot meet the resonance at the odd exponent: the")
+print("  obstruction to the exponent -1 series at its third step, with k left symbolic --")
+k6 = sp.symbols('k', positive=True)
+for Av, Bv in [(2, sp.Rational(3, 1000)), (5, sp.Rational(7, 10))]:
+    sub = {Asym: Av, Bsym: Bv}
+    st_n = (sp.pi - sp.atan(rho6)).subs(sub)
+    an = (sp.Integer(Av) / 2) * (1 - sp.cos(st_n + s6)) + sp.sqrt(Bv) * sp.sin(st_n + s6)
+    zn = an * (an + 4 * sp.Integer(Bv) / (3 * Av)) / sp.diff(an, s6)
+    Qn = sp.diff(zn, s6, 2) / zn - sp.Rational(4, 3) * Bv / (3 * Av * an + 4 * Bv) * k6 ** 2
+    ser = sp.series(Qn, s6, 0, 3).removeO()
+    q = {j: sp.simplify(ser.coeff(s6, j)) for j in range(-2, 3)}
+    c = [sp.Integer(1)]
+    for n in range(1, 4):
+        rhs = sum(q[j] * c[n - 2 - j] for j in range(-1, n - 1) if 0 <= n - 2 - j < len(c))
+        if n == 3:
+            obs = sp.simplify(sp.N(sp.expand(rhs), 30))
+            break
+        c.append(sp.simplify(rhs / (n * (n - 3))))
+    lead = sp.N(q[-2], 15)
+    print(f"     A = {Av}, B = {Bv}:  leading coefficient {lead},  obstruction {obs}")
+    if abs(lead - 2) > 1e-12 or obs != 0:
+        fail.append(f"turnaround obstruction A={Av}")
+print("  ** zero identically in k: no logarithm at turnaround for any mode, so no monodromy there. **")
 
 # =====================================================================
 print()

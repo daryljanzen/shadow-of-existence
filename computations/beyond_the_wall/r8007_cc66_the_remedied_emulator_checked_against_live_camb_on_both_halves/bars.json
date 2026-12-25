@@ -1,0 +1,47 @@
+[
+ {
+  "bar": "a",
+  "verdict": "REFUTED unbounded, HELD on the hull",
+  "text": "the node nearest `Σ = 0.30` is `Σ = 0.30` itself on both columns.  Unbounded the shortfall is `37.0852`, which is not `≤ 15.69` and is LARGER than the `31.3765` it was asked to halve; on the hull it is `13.1945`, inside the bar."
+ },
+ {
+  "bar": "b",
+  "verdict": "HELD on the unbounded column, which is the column it names",
+  "text": "the remedied unbounded `Σ = 0` shortfall is `0.3395756761905204` against the registered `0.3395756761905204`, apart by `0.000e+00`, inside `1e-06`.  On the hull the bound binds at `Σ = 0` too (`Σ|v_k|` `1.0154 → 1.0000`), so that column stands at a DIFFERENT point and reads `0.3095`; that is the bound`s doing and not the remedy`s, and gates Ⓖ①-Ⓖ③ assert the remedy`s inertness directly, at `0.000e+00`."
+ },
+ {
+  "bar": "c",
+  "verdict": "REFUTED on both columns",
+  "text": "of the shortfall at `Σ = 0.30` the carried response accounts for `85.07` per cent unbounded (it was `82.35`) and `58.04` per cent on the hull -- both above half.  By the bar`s own second clause that says the `Σ`-linear interpolation of `g` and `h` is itself the carry, one rung up."
+ },
+ {
+  "bar": "d",
+  "verdict": "REFUTED on both columns",
+  "text": "shortfall over the live `Σ`-response to the same node.  Unbounded the largest ratio at or below `0.30` is `1.4097` and the nodes above `0.45` read `0.9770` at `0.50`, `0.8737` at `0.60`; on the hull `1.4757` against `0.4316` at `0.50`, `0.3778` at `0.60`."
+ },
+ {
+  "bar": "e",
+  "verdict": "REFUTED unbounded, HELD on the hull",
+  "text": "the dip at `0.40` SURVIVES unbounded -- `37.0852` at `0.30`, `24.8050` at `0.40`, a fall of `12.2802` -- so the remedied shortfall is not strictly increasing above `0.30` there; on the hull it is (`13.1945, 21.3469, 30.4392, 41.9377` across `0.30, 0.40, 0.50, 0.60`), with no dip."
+ },
+ {
+  "bar": "f",
+  "verdict": "REFUTED on both columns",
+  "text": "the remedied emulated `0 → 0.3` `Σ`-response of the lensing half is `12.5718` unbounded and `9.1772` on the hull, both short of `19.59`.  Against each column`s own live response the share recovered is `43.23` per cent unbounded (it was `42.66` against `27.9907`) and `79.07` per cent on the hull -- so on the hull the FRACTION recovered nearly doubles while the absolute response falls, because the bound shrinks the live response too (`11.6059`)."
+ },
+ {
+  "bar": "g",
+  "verdict": "HELD, at `0.000e+00`",
+  "text": "gates Ⓖ②/Ⓖ③: the remedied emulator at `x4 = 0` reproduces `r8005``s own banked `centre_emulated` at every one of the eleven sums, on BOTH halves, to `0.000e+00`.  The live solve there is the same physical point, so the `939.7295` rise to the same `7.9665` (`0.8477` per cent) carries over unchanged.  The remedy cannot move the arm`s centre because `g` and `h` multiply `x4` and `pp_shape``s factor is `1` there."
+ },
+ {
+  "bar": "h",
+  "verdict": "HELD, both clauses, on both columns",
+  "text": "60`s remedied CMB half is `244.1013` meV unbounded with `Σ_min` `0.100` eV and `129.7156` meV on the hull with `Σ_min` `0.060` eV.  Both sit inside `[46.552628, 258.303]` and both `Σ_min` are below `0.150` eV.  Neither passes the reference, and neither is worse than `r8002`."
+ },
+ {
+  "bar": "i",
+  "verdict": "the limit clause was recorded REFUTED at `r8009+cc66.1`; the SHORTFALL clause is now measured and is REFUTED at one node of eleven",
+  "text": "on ①`s own bounded run the shortfall is smaller than the unbounded run`s at the same `Σ` at ten of the eleven nodes and LARGER at `Σ = 0.60` (`54.8640` against `52.3419`).  Every node is inside the box (`Σ|v_k|` is `1` to `2.9e-05` at ten and `0.8754` at `0.20`), so the exception is not a node outside it.  ⇒ *The bound is where the expansion in `x` is valid and says nothing about the sum: at `Σ = 0.60` the error the bound cannot reach is already the larger one.*"
+ }
+]

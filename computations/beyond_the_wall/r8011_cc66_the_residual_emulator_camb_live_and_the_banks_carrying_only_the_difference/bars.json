@@ -1,0 +1,91 @@
+{
+ "bars": [
+  {
+   "bar": "a",
+   "measured": "max|\u03b4|/\u03c3 = 0.1993 (bar > 1.0) and chi2(\u03b4) = 1.912 (bar > 100) -- \u03b4 at the banked centre is a FIFTH of a data sigma per bin and under two units of chi2, so the instrument agrees with CAMB where it is banked and the whole gap is the expansion",
+   "text": "\u03b4 IS NOT SMALL AT THE CENTRE: max|\u03b4|/\u03c3 > 1.0 and chi2(\u03b4) > 100 at \u03a3 = 0",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "b",
+   "measured": "4 of 4 keys clear the factor: H0 59.9, OM 55.7, WB 65.2, NS 327.7",
+   "text": "\u03b4 IS FLATTER IN THE PARAMETERS THAN THE SPECTRUM IS, by a factor >= 3 on at least three of the four directions at \u03a3 = 0",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "c",
+   "measured": "\u03b4 moves 0.0425 sigma where the spectrum moves 2.4922: a factor of 58.7 (bar 3)",
+   "text": "AND FLATTER IN \u03a3, by a factor >= 3 between \u03a3 = 0 and \u03a3 = 0.30",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "d",
+   "measured": "the order's own FRACTIONAL reading is a REJECT at worst 17.2773 sigma and chi2 437.258; the ABSOLUTE reading is NEITHER -- worst 0.2722 sigma (bar 0.10), chi2 2.260 (bar 1.0), bandpowers 0.1377 sigma (bar 0.10). Neither accepts.",
+   "text": "\u2461 PASSES ON THE ACCEPT BAR at all sixteen arm-points",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "e",
+   "measured": "absolute: 3.29 in max (bar 5) and 16.53 in chi2 (bar 10) at the worst point -- one clause of the two; fractional is WORSE than the full spectrum, 0.05 and 0.09",
+   "text": "AND BEATS THE FULL SPECTRUM BY >= 5 IN THE MAX NORM AND >= 10 IN chi2 at every one of the sixteen",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "f",
+   "measured": "\u2462 did not run: \u24ea\u1d47's bar makes \u2462 conditional on \u2461 ACCEPTING, and neither reading accepts. Recorded as NOT MEASURED rather than assumed either way.",
+   "text": "\u2462 LANDS WITHIN 5 meV OF 46.55 on the CMB half, unbounded",
+   "verdict": "NOT MEASURED"
+  },
+  {
+   "bar": "g",
+   "measured": "\u2462 did not run: \u24ea\u1d47's bar makes \u2462 conditional on \u2461 ACCEPTING, and neither reading accepts. Recorded as NOT MEASURED rather than assumed either way.",
+   "text": "AND THE HULL BOUND BECOMES INERT, the two halves within 5 meV",
+   "verdict": "NOT MEASURED"
+  },
+  {
+   "bar": "h",
+   "measured": "\u2462 did not run: \u24ea\u1d47's bar makes \u2462 conditional on \u2461 ACCEPTING, and neither reading accepts. Recorded as NOT MEASURED rather than assumed either way.",
+   "text": "THE PROFILE TRAVELS LESS: \u03a3|v_k| below 2.8032 and below 3.0791",
+   "verdict": "NOT MEASURED"
+  },
+  {
+   "bar": "i",
+   "measured": "\u2462 did not run: \u24ea\u1d47's bar makes \u2462 conditional on \u2461 ACCEPTING, and neither reading accepts. Recorded as NOT MEASURED rather than assumed either way.",
+   "text": "THE LENSING HALF COMES RIGHT TOO, within 20 meV of the CMB half",
+   "verdict": "NOT MEASURED"
+  }
+ ],
+ "flatness": {
+  "parameters": {
+   "H0": {
+    "delta": 0.19015408743610707,
+    "factor": 59.855105195634785,
+    "spectrum": 11.381692906868123
+   },
+   "NS": {
+    "delta": 0.006025033533610855,
+    "factor": 327.655423718373,
+    "spectrum": 1.974134915372671
+   },
+   "OM": {
+    "delta": 0.09413306659951558,
+    "factor": 55.66311223894805,
+    "spectrum": 5.239739451525208
+   },
+   "WB": {
+    "delta": 0.05704687833624388,
+    "factor": 65.17021775752696,
+    "spectrum": 3.7177574835601606
+   }
+  },
+  "sum": {
+   "delta": 0.0424598817158602,
+   "factor": 58.694316707904825,
+   "spectrum": 2.492153744810876
+  }
+ },
+ "held": 2,
+ "not_measured": 4,
+ "refuted": 3,
+ "revision": "r8011"
+}

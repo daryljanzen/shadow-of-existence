@@ -18,7 +18,7 @@ WHAT IS CLAIMED.
       integrand, the turnaround scale factor, and the sound-horizon integrand, whose
       accumulation is the phase P15's transfer reads -- and none depends on the sign.
   (4) ONE OF THEM IS EVEN ONLY AS A POSITIVE ROOT, and that distinction is the result's
-      hinge.  c_s is a SPEED, the positive root of c_s^2 = B/(3(Aa+B)); substituting
+      hinge.  c_s is a SPEED, the positive root of c_s^2 = 4B/(3(3Aa+4B)); substituting
       sqrt(B) -> -sqrt(B) flips the SYMBOL sympy prints for it while the QUANTITY does not
       move.  Classified on the square as well as on the expression, it is even.
   (5) THE SIGN IS THE BRANCH LABEL.  a'(0) = sqrt(B) IS odd, and a(eta), a'(eta) at fixed
@@ -91,14 +91,17 @@ def classify(expr):
 
 
 ap_a = sp.sqrt(B + A * a_ - a_**2)
-cs2 = sp.simplify(sp.Rational(1, 3) * (B / a_**4) / (B / a_**4 + A / a_**3))
+# the adiabatic sound speed of the mixture, dP/drho with P = rho_r/3: the enthalpy weights the
+# radiation by 4/3, so c_s^2 = (1/3)(4/3)rho_r/(rho_m + (4/3)rho_r) = 4B/(3(3Aa + 4B))
+cs2 = sp.simplify(sp.Rational(1, 3) * (sp.Rational(4, 3) * B / a_**4) / (A / a_**3 + sp.Rational(4, 3) * B / a_**4))
+assert sp.simplify(cs2 - 4 * B / (3 * (3 * A * a_ + 4 * B))) == 0
 observables = (
     ("rho_m = A/a^3", A / a_**3),
     ("rho_r = B/a^4", B / a_**4),
     ("rho_r/rho_m -- the ratio r7475 names", sp.simplify((B / a_**4) / (A / a_**3))),
     ("H^2 = (a'/a^2)^2", sp.simplify((B + A * a_ - a_**2) / a_**4)),
     ("a'' = A/2 - a", A / 2 - a_),
-    ("c_s^2 = (1/3) rho_r/(rho_r+rho_m)", cs2),
+    ("c_s^2 = dP/drho = 4B/(3(3Aa+4B))", cs2),
     ("particle-horizon integrand 1/a'(a)", sp.simplify(1 / ap_a)),
     ("turnaround scale factor, the root of a' = 0",
      sp.simplify(sp.solve(sp.Eq(B + A * a_ - a_**2, 0), a_)[1])),
