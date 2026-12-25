@@ -45,19 +45,19 @@
   },
   {
    "bar": "h",
-   "measured": "\u2461 needs 60's cr directions at \u03a3 = 0.30, ordered at r8014 and about nine hours of instrument time. No such bank exists in the tree (checked by name and by glob under computations/beyond_the_wall/bank/). Recorded as NOT MEASURED rather than inferred from lcdm's 2.58, which (62) \u2463 already said could not be inherited.",
+   "measured": "the number IS reported: the worst first-order ratio is 1.0647 on NS (bar > 1.00, lcdm 2.58), the response moving 0.0141 sigma on a response of 0.0132, and all four keys read H0 1.0062, OM 1.0119, WB 0.9436, NS 1.0647. A sign-independent leg offset cancels exactly out of an antisymmetric response, but the offset's OWN odd part across each +/- pair does not, and the ratio sits 6.5% above its own bar -- too close to call across a setting change. 60's r8014 cr bank landed at r8015, so \u2461 RAN -- but \u2461\u1d9c found the repaired leg banks its two arms at different DNEFF (lcdm 0.04437, cr None) while that new bank sits at the lcdm/CAMB value, so the Sigma = 0 stencil and the Sigma = 0.30 points differ in N_eff as well as in Sigma. Moving the CONTROL's N_eff from 3.044 to 3.0 and nothing else is worth 0.5307 sigma and 28.971 chi2 at the cr centre, 62.6% of delta_cr's own max norm there. The registered comparison is a Sigma-drift; this one is not it.",
    "text": "\u03b4_cr's FIRST-ORDER RESPONSE DRIFTS BY MORE THAN ITS OWN SIZE between \u03a3 = 0 and \u03a3 = 0.30, as it did by 2.58 on lcdm",
    "verdict": "NOT MEASURED"
   },
   {
    "bar": "i",
-   "measured": "\u2461 needs 60's cr directions at \u03a3 = 0.30, ordered at r8014 and about nine hours of instrument time. No such bank exists in the tree (checked by name and by glob under computations/beyond_the_wall/bank/). Recorded as NOT MEASURED rather than inferred from lcdm's 2.58, which (62) \u2463 already said could not be inherited. \u26ed What CAN be read today is the \u03a3 AXIS ALONE, out of sample, by holding each banked sum node out of its own spline: REJECT over all six nodes and NEITHER over the four interior ones, worst interior 0.1085 \u03c3 and 0.716 chi2. That is a DIAGNOSTIC and not this bar.",
+   "measured": "the number IS reported: \u24ea\u1d47 returns REJECT on the fractional reading (worst 2.1793 sigma, 74.493 chi2, 7.5177 bandpower sigma) and REJECT on the absolute one (worst 1.0113 sigma, 61.737 chi2, 0.1281 bandpower sigma), against ACCEPT at 0.10 / 1.0 / 0.10 and REJECT past 0.30 / 9.0, and the residual-over-spectrum factor is 0.47 and 0.97 -- BELOW ONE, so delta carries no advantage over the full cr spectrum at these points. The narrow words of this bar are satisfied, but the REJECT is dominated by the even offset between the two legs -- one common vector, pairwise correlation 0.9819 to 0.9999 across the four directions, 0.9705 sigma in max -- and NOT by the expansion, so it is not counted as held. 60's r8014 cr bank landed at r8015, so \u2461 RAN -- but \u2461\u1d9c found the repaired leg banks its two arms at different DNEFF (lcdm 0.04437, cr None) while that new bank sits at the lcdm/CAMB value, so the Sigma = 0 stencil and the Sigma = 0.30 points differ in N_eff as well as in Sigma. Moving the CONTROL's N_eff from 3.044 to 3.0 and nothing else is worth 0.5307 sigma and 28.971 chi2 at the cr centre, 62.6% of delta_cr's own max norm there. The registered comparison is a Sigma-drift; this one is not it.",
    "text": "AND \u24ea\u1d47 DOES NOT RETURN ACCEPT ON EITHER READING",
    "verdict": "NOT MEASURED"
   },
   {
    "bar": "j",
-   "measured": "\u2462 recommends the ABSOLUTE residual with a \u03a3-dependent response -- the first of the three 69 names -- because \u2460 shows the direction stencil is the cheap axis on cr and the \u03a3 axis is the dear one, which is the OPPOSITE diagnosis from lcdm. It needs an independent validation set: the eight cr directions at a SECOND nonzero sum, \u03a3 = 0.15, so that 60's r8014 \u03a3 = 0.30 points can be the fitting set and these the validation set, or the other way round -- 16 instrument solves on 60's machine and 8 CAMB solves here, plus two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30) (4 further instrument solves).",
+   "measured": "\u2462 recommends the ABSOLUTE residual with a Sigma-dependent response -- the first of the three 69 names -- because (1) shows the direction stencil is the cheap axis on cr and the Sigma axis is the dear one, which is the OPPOSITE diagnosis from lcdm. BUT NOTHING SHOULD BE BUILT ON THE PRESENT cr BANKS AT ALL, because (2)c found the repaired leg banks its two arms at different DNEFF -- lcdm at 0.04437234, cr at None -- and the control is at CAMB's own 3.044, so delta_cr as (1) measured it is in the majority an N_eff mismatch and not the arm. The first ask is a MATCHED REBANK of the cr arm at DNEFF = 0.04437234, not a new sum -- 14 points, 28 instrument solves, about 17 to 19 hours one-wide, at r8014's own 2100 to 2460 seconds a leg, and 14 CAMB solves here; the minimum for \u2461 alone is 10 of those 14 -- the eight Sigma = 0 directions and the centre at Sigma = 0 and 0.30 -- which with 60's r8014 points already banked makes the Sigma-drift a within-setting difference: 20 instrument solves, about 12 to 14 hours one-wide. It then needs an independent validation set: AFTER the rebank, the eight cr directions at a SECOND nonzero sum, Sigma = 0.15, so that 60's r8014 Sigma = 0.30 points can be the fitting set and these the validation set, or the other way round -- 16 instrument solves on 60's machine and 8 CAMB solves here, plus two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30) (4 further instrument solves).",
    "text": "\u2462 NAMES A CONSTRUCTION REQUIRING A VALIDATION SET INDEPENDENT OF ITS FITTING SET, and therefore a further sum, with its solve count stated",
    "verdict": "HELD"
   }
@@ -79,11 +79,96 @@
   "also": "two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30)",
   "also_instrument_solves": 4,
   "camb_solves_here": 8,
-  "construction": "the ABSOLUTE residual with a \u03a3-dependent response -- the first of the three 69 names -- because \u2460 shows the direction stencil is the cheap axis on cr and the \u03a3 axis is the dear one, which is the OPPOSITE diagnosis from lcdm",
-  "further_sum": "the eight cr directions at a SECOND nonzero sum, \u03a3 = 0.15, so that 60's r8014 \u03a3 = 0.30 points can be the fitting set and these the validation set, or the other way round",
+  "construction": "the ABSOLUTE residual with a Sigma-dependent response -- the first of the three 69 names -- because (1) shows the direction stencil is the cheap axis on cr and the Sigma axis is the dear one, which is the OPPOSITE diagnosis from lcdm",
+  "further_sum": "AFTER the rebank, the eight cr directions at a SECOND nonzero sum, Sigma = 0.15, so that 60's r8014 Sigma = 0.30 points can be the fitting set and these the validation set, or the other way round",
   "instrument_solves": 16,
-  "needs_independent_validation": true
+  "minimum_for_item_two": "10 of those 14 -- the eight Sigma = 0 directions and the centre at Sigma = 0 and 0.30 -- which with 60's r8014 points already banked makes the Sigma-drift a within-setting difference: 20 instrument solves, about 12 to 14 hours one-wide",
+  "needs_independent_validation": true,
+  "precondition": "BUT NOTHING SHOULD BE BUILT ON THE PRESENT cr BANKS AT ALL, because (2)c found the repaired leg banks its two arms at different DNEFF -- lcdm at 0.04437234, cr at None -- and the control is at CAMB's own 3.044, so delta_cr as (1) measured it is in the majority an N_eff mismatch and not the arm. The first ask is a MATCHED REBANK of the cr arm at DNEFF = 0.04437234, not a new sum",
+  "rebank_camb_solves_here": 14,
+  "rebank_hours_one_wide": "about 17 to 19 hours one-wide, at r8014's own 2100 to 2460 seconds a leg",
+  "rebank_instrument_solves": 28,
+  "rebank_points": 14
  },
  "refuted": 6,
- "revision": "r8013"
+ "revision": "r8013",
+ "second_item": {
+  "drift": [
+   {
+    "first_order_drift_sigma": 0.28656305865553366,
+    "first_order_ratio": 1.0062135731057686,
+    "first_order_scale_sigma": 0.28479347358735285,
+    "key": "H0",
+    "lens_drift_bp_sigma": 0.08830738864550028,
+    "lens_scale_bp_sigma": 0.49513460659245917,
+    "second_order_drift_sigma": 0.9173250260034401,
+    "second_order_scale_sigma": 0.38025308916652956
+   },
+   {
+    "first_order_drift_sigma": 0.15872532416958607,
+    "first_order_ratio": 1.0118520322810047,
+    "first_order_scale_sigma": 0.1568661415955984,
+    "key": "OM",
+    "lens_drift_bp_sigma": 0.05894226202967341,
+    "lens_scale_bp_sigma": 0.3649099070001564,
+    "second_order_drift_sigma": 0.9506276443513794,
+    "second_order_scale_sigma": 0.1048646567947403
+   },
+   {
+    "first_order_drift_sigma": 0.06230568699077046,
+    "first_order_ratio": 0.9435787698270205,
+    "first_order_scale_sigma": 0.06603125142609187,
+    "key": "WB",
+    "lens_drift_bp_sigma": 0.011051617179239144,
+    "lens_scale_bp_sigma": 0.021218171876821065,
+    "second_order_drift_sigma": 0.9552390709669288,
+    "second_order_scale_sigma": 0.01928233739231488
+   },
+   {
+    "first_order_drift_sigma": 0.014083402226849296,
+    "first_order_ratio": 1.0646976620807094,
+    "first_order_scale_sigma": 0.013227606980301327,
+    "key": "NS",
+    "lens_drift_bp_sigma": 0.10805960535800892,
+    "lens_scale_bp_sigma": 1.0075585774704243,
+    "second_order_drift_sigma": 0.9576097285376377,
+    "second_order_scale_sigma": 0.0006483150733376288
+   }
+  ],
+  "legs_split": true,
+  "neff_move": {
+   "chi2": 28.97100714533776,
+   "max_sigma": 0.530665122699377,
+   "move": "N_eff 3.044 -> 3.0",
+   "nnu": 3.0,
+   "share_of_delta_chi2": 0.5415546423160191,
+   "share_of_delta_max": 0.6264492063503447,
+   "yhe": 0.24474817899878573
+  },
+  "verdict": {
+   "absolute": {
+    "accept": false,
+    "call": "REJECT",
+    "much_smaller": false,
+    "reject": true,
+    "worst_bp_sigma": 0.12812087456195043,
+    "worst_chi2": 61.73711794394256,
+    "worst_factor_chi2": 0.8863519629725942,
+    "worst_factor_sigma": 0.9748209945867559,
+    "worst_max_sigma": 1.0112783506693659
+   },
+   "fractional": {
+    "accept": false,
+    "call": "REJECT",
+    "much_smaller": false,
+    "reject": true,
+    "worst_bp_sigma": 7.517711097942711,
+    "worst_chi2": 74.49328470968732,
+    "worst_factor_chi2": 0.8856539181036999,
+    "worst_factor_sigma": 0.47405835052997713,
+    "worst_max_sigma": 2.1792682786144355
+   }
+  },
+  "worst_first_order_ratio": 1.0646976620807094
+ }
 }

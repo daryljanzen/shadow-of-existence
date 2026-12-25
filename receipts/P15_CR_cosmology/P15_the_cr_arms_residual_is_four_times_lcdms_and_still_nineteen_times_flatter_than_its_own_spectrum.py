@@ -10,9 +10,10 @@ the INDEX row and `FOR_66.md` print by two-sided COMPARISON against those record
 SCOPE
   * does NOT read a limit, a crossing or a `Sigma_min` on the CR arm or anywhere else.  Order
     `r8013` says so explicitly, and NO meV figure appears anywhere in this revision;
-  * does NOT measure ② of the order.  60's `cr` directions at `Sum = 0.30` are ordered at `r8014`
-    and have not landed, so bars `(h)` and `(i)` are recorded NOT MEASURED -- not inferred from
-    `lcdm`'s `2.58`, which `(62)` ④ already said could not be inherited;
+  * does NOT carry ② of the order.  60's `cr` directions at `Sum = 0.30` landed at `r8015` and ②
+    is reported by its OWN receipt beside this one; bars `(h)` and `(i)` stay NOT MEASURED, because
+    that bank sits at a different `DNEFF` from the `Sum = 0` stencil -- never inferred from `lcdm`'s
+    `2.58`, which `(62)` ④ already said could not be inherited;
   * does NOT touch 60's modules.  `Model3`, `Model6`, `score_ttteee`, `lensing_like` and
     `profile_likeforlike` were imported and called unchanged, and the grid is `r8002`'s own
     gitignored assembled leg;
@@ -81,8 +82,12 @@ def main():
     arm('Ⓐ① the arm is cr and the kept set is the banked ladder\'s 555 of 613',
         D['arm'] == 'cr' and D['kept_bins'] == 555 and D['bandpowers'] == 9,
         'arm %s, %d kept bins, %d bandpowers' % (D['arm'], D['kept_bins'], D['bandpowers']))
-    arm('Ⓐ② FOURTEEN points measured, not sixteen',
-        len(P) == 14, '%d points' % len(P))
+    _reg = [t for t in ('S000', 'S006', 'S015', 'S030', 'S045', 'S060')] \
+        + ['%s%s' % (k, g) for k in ('H0', 'OM', 'WB', 'NS') for g in ('p', 'm')]
+    arm('Ⓐ② FOURTEEN registered points measured, not sixteen -- the rest are 60\'s r8014 bank',
+        len(_reg) == 14 and all(t in P for t in _reg)
+        and all(t in _reg or t.endswith('_S030') for t in P),
+        '%d registered of %d in the record' % (len(_reg), len(P)))
     ex = {e['tag']: e for e in D['excluded']}
     arm('Ⓐ③ and the two excluded are the NEGATIVE sums, named with their reason',
         set(ex) == {'Sm06', 'Sm12'}
@@ -104,9 +109,11 @@ def main():
     arm('Ⓐ⑦ the six sum nodes and the eight directions at Sum = 0 are all present',
         all(k in P for k in ('S000', 'S006', 'S015', 'S030', 'S045', 'S060'))
         and all('%s%s' % (k, s) in P for k in ('H0', 'OM', 'WB', 'NS') for s in ('p', 'm')),
-        '%d of 14 keys' % sum(1 for k in P))
-    arm('Ⓐ⑧ and 60\'s cr Sum = 0.30 bank is recorded as NOT LANDED',
-        D['cr_S030_bank'] is None, 'cr_S030_bank = %s' % D['cr_S030_bank'])
+        '%d keys in the record' % sum(1 for k in P))
+    arm('Ⓐ⑧ and 60\'s cr Sum = 0.30 bank is recorded BY NAME now that r8014 has landed',
+        D['cr_S030_bank'] is not None and 'cr' in D['cr_S030_bank']
+        and 'S030' in D['cr_S030_bank'],
+        'cr_S030_bank = %s' % D['cr_S030_bank'])
 
     # ── Ⓑ  ① -- THE SIZE OF δ_cr ─────────────────────────────────────────────────────────────────
     print('\nⒷ  ① THE SIZE OF δ_cr AT THE CENTRE AND AT THE WORST POINT')
@@ -259,7 +266,7 @@ def main():
     print('\nⒼ  ③ THE RECOMMENDATION, WITH THE SOLVES IT ASKS FOR')
     RC = B['recommendation']
     arm('Ⓖ① it names the ABSOLUTE residual with a Σ-dependent response, the first of 69\'s three',
-        'ABSOLUTE residual' in RC['construction'] and 'Σ-dependent' in RC['construction'],
+        'ABSOLUTE residual' in RC['construction'] and 'Sigma-dependent' in RC['construction'],
         RC['construction'][:72] + '...')
     arm('Ⓖ② it says an independent validation set is needed, and names the second nonzero sum',
         RC['needs_independent_validation'] is True and '0.15' in RC['further_sum'],
