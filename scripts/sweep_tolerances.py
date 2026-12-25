@@ -551,9 +551,14 @@ def probe_all(root, out, jobs, env_extra, only=None):
         files = [f for f in files if os.path.relpath(f, root) in only]
     out = os.path.abspath(out)            # the child runs from the receipt's directory: a relative log lands there
     os.makedirs(out, exist_ok=True)
+    # The receipts that seed live tracked files (G51) run alone first, as run_all_receipts does
+    # (split_exclusive); in the pool they rewrite files a sibling is hashing.
+    mutators, rest = m.split_exclusive(files)
+    for f in mutators:
+        _run(root, os.path.relpath(f, root), 2 * max(900, m.budget(f, 600)), out, env_extra)
     with ThreadPoolExecutor(max_workers=jobs) as ex:
         list(ex.map(lambda f: _run(root, os.path.relpath(f, root), 2 * max(900, m.budget(f, 600)),
-                                   out, env_extra), files))
+                                   out, env_extra), rest))
     # ⛭ r7007+70.1 (PO-67 ⓶): A TIMEOUT UNDER CONTENTION IS NOT YET "UNMEASURED".  `L274/H1` runs sixteen
     #   times inside its budget on every build measured, and timed out on the one build whose parallel pass
     #   took nearly twice as long as its siblings'.  So a probe that timed out is re-run ONCE, ALONE, on

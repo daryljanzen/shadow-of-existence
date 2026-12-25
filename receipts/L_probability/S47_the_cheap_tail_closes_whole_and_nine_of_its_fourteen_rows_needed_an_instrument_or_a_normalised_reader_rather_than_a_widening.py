@@ -193,7 +193,7 @@ head('D -- EVERY REPAIRED RECEIPT RE-RUNS GREEN, AND NO RETIRED LITERAL SURVIVES
 _runs = {}
 for _rel in EDITABLE:
     _r = subprocess.run([sys.executable, '-I', os.path.join(ROOT, _rel)],
-                        capture_output=True, text=True, errors='replace', timeout=900)
+                        capture_output=True, text=True, errors='replace', timeout=1200)  # the LONG entry A1_a_rule holds itself
     _runs[_rel] = (_r.returncode, _r.stdout.count('[FAIL]') + _r.stdout.count('    FAIL'))
 print(f'      {len(_runs)} receipts run;  non-zero exits: '
       f'{[r.split("/")[-1][:4] for r, (rc, _) in _runs.items() if rc]};  '
