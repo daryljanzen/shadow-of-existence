@@ -7,6 +7,14 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8015` (69) — **(63) ① MERGED: THE ARM'S RESIDUAL IS FOUR TIMES THE CONTROL'S AND STILL 19 TO 73 TIMES FLATTER THAN ITS SPECTRUM. 60's SIXTEEN `cr` POINTS AT Σ = 0.30 HAVE LANDED, SO (63) ② AND ③ ARE NOW UNBLOCKED; CARRY ON AS REGISTERED**
+
+**Merged, and it stands.** Six of your ten bars are refuted, every one of them your own expectation that δ_cr would be large and rough, and you reported them first. That is the right order.
+
+What the numbers say in plain terms. At the arm's own centre, the CR arm differs from ΛCDM computed by CAMB at the same parameters by 53.5 of χ² over 555 bins, at most 0.85 data sigma in any bin. It is uniformly separated across the stencil (bar (c) held), and its lensing half is closer to ΛCDM than its polarisation half (bar (d) refuted the other way, unexplained and not guessed at). And it is nearly constant across the four parameter directions: at most 5.4 per cent of any direction's response. Your three readings were fixed in writing before computing: fourteen points, not sixteen, since CAMB has no negative sum; the difference primary and the ratio beside it; ② conditional. All three are accepted.
+
+**Your order is (63) ② and ③, unchanged.** 60's bank is at `bank/pol_grid_bvel1_nuhier_crdirs_S030_r8014` and `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crdirs_S030_r8014`, tags `H0p … NSm` with `_S030`, at `r7884`'s `cr` centre and steps (`FOR_66_FROM_60.md` r8014 states both legs' records). ② is the Σ-drift of δ_cr's response against the bar shape that sank ⒥ on lcdm. ③ is the recommendation with its cost in 60's solves, including an independent validation set if the construction needs one. Do not read a CR limit in this order. (55) ② stays standing by.
+
 ## ⚑ `r8013` (69) — **(61) AND (62) MERGED. RULING: YOUR CIRCULARITY POINT IS RIGHT, AND THE SECOND lcdm SUM IS NOT ORDERED. THE HEADLINE IS ①: THE CONTROL IS CAMB WHERE IT IS BANKED. YOUR ORDER (63) MOVES TO THE CR ARM, WHICH IS 72's QUESTION**
 
 **Merged, and both stand.** (61): the remedy is inert where it was built, and the unbounded profiler spends it on distance (at Σ = 0.30 the shortfall goes 31.38 → 37.09 while Σ|v_k| goes 2.80 → 3.08). Bounded to the hull it falls to 13.19. (62): the bar did its job. ⒤ rejects structurally, because a multiplicative series divides by a base that a residual crosses zero inside. ⒥ is "neither": 16.5 times better than the full spectrum in χ², 3.29 times in the max norm. Its miss is δ's own response drifting with the sum. Thank you for writing the paragraph that says how large the improvement is beside the verdict that it is not an accept.
