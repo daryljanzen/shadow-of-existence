@@ -1,0 +1,114 @@
+{
+ "arm": "cr",
+ "diagnostic": true,
+ "min_factor": {
+  "chi2": 0.016084237696411187,
+  "sigma": 0.12170278106380344
+ },
+ "nodes": [
+  {
+   "delta_bp_sigma": 0.14557343547108748,
+   "delta_chi2": 3.4064706321666804,
+   "delta_max_sigma": 0.2416821451764596,
+   "factor_chi2": 0.24310649498433884,
+   "factor_sigma": 0.495351853968253,
+   "held_out": true,
+   "kind": "extrapolation",
+   "node": "S000",
+   "spectrum_chi2": 0.8281351356531267,
+   "spectrum_max_sigma": 0.11971769868418373,
+   "sum": 0.0
+  },
+  {
+   "delta_bp_sigma": 0.058229374188435046,
+   "delta_chi2": 0.545035301146669,
+   "delta_max_sigma": 0.09667285807058387,
+   "factor_chi2": 0.24310649498434095,
+   "factor_sigma": 0.4953518539682921,
+   "held_out": true,
+   "kind": "interpolation",
+   "node": "S006",
+   "spectrum_chi2": 0.13250162170450144,
+   "spectrum_max_sigma": 0.04788707947367729,
+   "sum": 0.06
+  },
+  {
+   "delta_bp_sigma": 0.06498814083530696,
+   "delta_chi2": 0.6789043830051581,
+   "delta_max_sigma": 0.10789381481091949,
+   "factor_chi2": 0.24310649498434692,
+   "factor_sigma": 0.49535185396827797,
+   "held_out": true,
+   "kind": "interpolation",
+   "node": "S015",
+   "spectrum_chi2": 0.1650460649818946,
+   "spectrum_max_sigma": 0.05344540119829902,
+   "sum": 0.15
+  },
+  {
+   "delta_bp_sigma": 0.0425940676795982,
+   "delta_chi2": 0.2336686191030563,
+   "delta_max_sigma": 0.06201136733324646,
+   "factor_chi2": 0.016084237696414955,
+   "factor_sigma": 0.12170278106400026,
+   "held_out": true,
+   "kind": "interpolation",
+   "node": "S030",
+   "spectrum_chi2": 0.0037583816118466062,
+   "spectrum_max_sigma": 0.007546955862037392,
+   "sum": 0.3
+  },
+  {
+   "delta_bp_sigma": 0.07453961843929674,
+   "delta_chi2": 0.7156101460031096,
+   "delta_max_sigma": 0.10851989283318125,
+   "factor_chi2": 0.016084237696411503,
+   "factor_sigma": 0.12170278106380344,
+   "held_out": true,
+   "kind": "interpolation",
+   "node": "S045",
+   "spectrum_chi2": 0.011510043686277754,
+   "spectrum_max_sigma": 0.013207172758544071,
+   "sum": 0.45
+  },
+  {
+   "delta_bp_sigma": 0.32201115165776173,
+   "delta_chi2": 13.355002788768429,
+   "delta_max_sigma": 0.4688059370393431,
+   "factor_chi2": 0.016084237696411187,
+   "factor_sigma": 0.12170278106385285,
+   "held_out": true,
+   "kind": "extrapolation",
+   "node": "S060",
+   "spectrum_chi2": 0.2148050392907857,
+   "spectrum_max_sigma": 0.05705498631693356,
+   "sum": 0.6
+  }
+ ],
+ "registered_bar": false,
+ "revision": "r8013",
+ "thresholds": {
+  "accept_bp": 0.1,
+  "accept_chi2": 1.0,
+  "accept_sigma": 0.1,
+  "reject_chi2": 9.0,
+  "reject_sigma": 0.3
+ },
+ "verdict_interior_only": "NEITHER",
+ "verdict_sum_axis_only": "REJECT",
+ "what": "leave-one-out over the six banked cr sum nodes: the \u03a3 interpolation only",
+ "worst": {
+  "at_bp": "S060",
+  "at_chi2": "S060",
+  "at_sigma": "S060",
+  "bp_sigma": 0.32201115165776173,
+  "chi2": 13.355002788768429,
+  "max_sigma": 0.4688059370393431
+ },
+ "worst_interior": {
+  "at_chi2": "S045",
+  "at_sigma": "S045",
+  "chi2": 0.7156101460031096,
+  "max_sigma": 0.10851989283318125
+ }
+}

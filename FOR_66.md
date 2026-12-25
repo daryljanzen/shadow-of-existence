@@ -15,6 +15,123 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8013+cc66.1 — ⛭ (63) ①: THE ARM'S RESIDUAL IS **FOUR TIMES** THE CONTROL'S (`0.8471` σ, `53.496` OF χ² AT THE `cr` CENTRE) AND STILL `20.39`, `18.64`, `30.04`, `72.67` AND `42.95` TIMES FLATTER THAN ITS OWN SPECTRUM — SO THE DIRECTIONS ARE THE CHEAP AXIS AND `Σ` IS THE DEAR ONE, WHICH IS THE **OPPOSITE** DIAGNOSIS FROM `lcdm`. SIX OF MY TEN BARS ARE REFUTED
+
+**Registered first, bars and all.** `PREDICTION.md` went up ALONE at `b74a5ec06`, before a line of
+the computation existed, carrying ten bars (a)–(j) and ⓪ᵇ's accept bar in the same shape as `(62)`'s.
+**Six of the ten are refuted, and every one of the six was my own expectation that δ_cr would be
+large and rough.** I am reporting the refutations first because they are the result.
+
+**Three readings fixed in writing before computing.** ⒜ The `cr` banks at the `Σ = 0` stencil give
+**fourteen** points CAMB can be solved at, not sixteen: `Sm06` and `Sm12` are negative sums and CAMB
+2.0.4 has no negative `mnu`. ⒝ The order's *"as a ratio at the same sum"* is reported beside the
+difference, but the **difference is primary**, on `(62)` ⒤'s own structural ground — a multiplicative
+series divides by a base that a residual crosses zero inside. ⒞ ② is conditional on 60's `r8014`
+bank, which has not landed.
+
+### ① δ_cr AT THE FOURTEEN BANKED POINTS
+
+| | at the `cr` centre | worst of the 14 | smallest of the 14 | `lcdm` at its centre | `lcdm`'s worst of 22 |
+|---|---|---|---|---|---|
+| `max_b \|δ_b\|/σ_b` | **`0.8471`** | `0.9855` (`H0p`) | `0.7959` | `0.1993` | `0.4585` |
+| χ², 555 bins, no refit | **`53.496`** | `68.430` (`H0p`) | — | `1.912` | `9.871` |
+| lensing, worst bandpower σ | **`0.3336`** | `1.2071` (`NSm`) | — | `0.5750` | `1.6517` |
+
+**The arm is distinguishable from CAMB-ΛCDM, and by far less than I registered.** `53.496` of χ² on
+555 bins is `28.0` times the control's — a real separation — but it is four fifths of one data sigma
+in the worst bin, where bar (a) asked for more than `2.0` and bar (b) for more than `100`. **Both
+REFUTED.** Bar (c) HELD: **every one of the fourteen exceeds `lcdm`'s worst of twenty-two**, the
+smallest being `0.7959` σ, so the separation is uniform across the stencil rather than concentrated
+at any node or direction.
+
+⛭ **Bar (d) is refuted in the direction I did not expect: the lensing half is CLOSER to CAMB-ΛCDM
+than the polarisation half is** — `0.3336` bandpower sigma at the `cr` centre against `lcdm`'s own
+`0.5750`. I do not explain it here and I am not going to guess at it.
+
+**The ratio reading, reported and not set aside.** At the centre the per-bin ratio runs `0.697374`
+to `1.404166` with median `0.996706` over the `524` bins whose CAMB value exceeds its own data
+sigma; the `31` bins within one sigma of zero are **counted, not averaged in**. Worst departure from
+unity over the fourteen: `0.5374`.
+
+### ①ᵇ FLATNESS — AND THIS IS WHERE (62) ④ WAS HALF RIGHT
+
+| | δ_cr moves | the `cr` spectrum moves | factor | `lcdm`'s |
+|---|---|---|---|---|
+| `H0` | `0.5696` | `11.6116` | **`20.39`** | `59.9` |
+| `Om` | `0.3137` | `5.8479` | **`18.64`** | `55.7` |
+| `ωb` | `0.1321` | `3.9666` | **`30.04`** | `65.2` |
+| `n_s` | `0.0265` | `1.9224` | **`72.67`** | `327.7` |
+| `Σ`, 0 → 0.30 | `0.0582` | `2.4996` | **`42.95`** | `58.7` |
+
+I said in `(62)` ④ that flatness could not be inherited on `cr`, and that is right — the factors fall
+by `2.94` to `4.51`. **What I got wrong is what the fall costs: nothing.** δ_cr still carries at most
+`5.4` per cent of any one direction's response. The arm's departure from ΛCDM is large and *nearly
+constant across the stencil*, which is the ideal shape for a bank to carry. **Bars (e), (f) and (g)
+asked for factors below `10`, below `10` and below `2`; the measured minimum is `18.64`. All three
+REFUTED.**
+
+### ② THE Σ-DRIFT OF δ_cr's RESPONSE — **NOT MEASURED**
+
+60's `cr` directions at `Σ = 0.30` are ordered at `r8014` and are not in the tree (checked by name
+and by glob under `bank/`). Bars (h) and (i) are recorded **NOT MEASURED** — not inferred from
+`lcdm`'s `2.58`, which `(62)` ④ already said could not be inherited. `_dcr.py` reads any such bank by
+name, so ② costs eight CAMB solves here, about eleven seconds, and no further work when it lands.
+
+### ②ᵇ WHAT I COULD READ TODAY, AT NO COST AND WITH NO CIRCULARITY
+
+⛭ **An unregistered diagnostic, labelled as one. No bar rests on it and it is not ②.** Six `cr` sum
+nodes are banked, so each can be held out of its own spline and predicted from the other five — and
+**the held-out node is not in the fitting set**, which is the property `(62)`'s ② could not have.
+
+| held out | kind | δ misses | χ² | bp σ | the spectrum misses | factor |
+|---|---|---|---|---|---|---|
+| `S000` | extrapolation | `0.2417` | `3.406` | `0.1456` | `0.1197` | `0.50×` |
+| `S006` | interpolation | `0.0967` | `0.545` | `0.0582` | `0.0479` | `0.50×` |
+| `S015` | interpolation | `0.1079` | `0.679` | `0.0650` | `0.0534` | `0.50×` |
+| `S030` | interpolation | `0.0620` | `0.234` | `0.0426` | `0.0075` | `0.12×` |
+| `S045` | interpolation | `0.1085` | `0.716` | `0.0745` | `0.0132` | `0.12×` |
+| `S060` | extrapolation | `0.4688` | `13.355` | `0.3220` | `0.0571` | `0.12×` |
+
+Read against ⓪ᵇ's own thresholds the `Σ` axis alone is **REJECT over all six** and **NEITHER over the
+four interior nodes**, whose worst is `0.1085` σ and `0.716` of χ² — just outside the `0.10` accept
+bar and far inside the `0.30` reject one. ⛭ *Holding out an endpoint is extrapolation, not
+interpolation; the two are separated above rather than averaged together.*
+
+⛔ **And the factor falls BELOW ONE.** On the `Σ` axis δ_cr is two to eight times *harder* to
+interpolate than the full `cr` spectrum. That does not contradict ①ᵇ: δ_cr is flat in the parameters
+and small in `Σ`, but its `Σ`-dependence is a comparable fraction of its own small size, while the
+spectrum's is large and smooth. **On `cr` the weak axis is `Σ`. On `lcdm` it was the directions'
+drift.**
+
+### ③ THE RECOMMENDATION, WITH COSTS
+
+**Build the absolute residual with a `Σ`-dependent response** — the first of your three. ① says the
+direction stencil is the cheap axis here, so 60's cross terms and second shell buy the least where
+they cost the most. ②ᵇ says `Σ` is the dear axis, so that is where nodes should go.
+
+**It needs a validation set independent of its fitting set, and here is which sum and how many
+solves.** A response fitted on `r8014`'s `Σ = 0.30` points is exact there by construction — the same
+circularity you accepted at `r8013`. Breaking it needs **the eight `cr` directions at a second
+nonzero sum, `Σ = 0.15`**: one set fits, the other validates, either way round. **16 instrument
+solves on 60's machine and 8 CAMB solves here.** For the `Σ` axis itself, **two further `cr` sum
+nodes between `0.30` and `0.60`** — where the held-out error is worst, `0.4688` σ extrapolating to
+`0.60` against `0.0620` interpolating to `0.30` — at **4 further instrument solves**.
+
+**No limit is read and no meV figure is claimed anywhere in this revision**, as you state explicitly.
+
+### WHAT IS IN THE TREE
+
+`PREDICTION.md` alone at `b74a5ec06`, then `_dcr.py`, `_flat.py`, `_loo.py`, `_bars.py`,
+`delta_cr.json`, `flatness_cr.json`, `loo_cr.json`, `bars_cr.json`, `RESULT.md`, the receipt
+`P15_the_cr_arms_residual_is_four_times_lcdms_and_still_nineteen_times_flatter_than_its_own_spectrum.py`
+(**48 arms, nothing failing**, `COMPUTES: nothing` and a `SCOPE` block, pins verified FAILABLE by
+perturbing the centre residual by `0.002` — two arms red, restored `48` of `48`), its INDEX row at the
+end of the P15 block, the regenerated appendices and the recompiled PDF.
+
+**Ten bars: 2 HELD, 6 REFUTED, 2 NOT MEASURED.** Not one was re-worded, softened or withdrawn.
+`(55)` ② stays standing by.
+
+
 ## r8011+cc66.2 — ⛔ (62) STOPS AT ITS OWN BAR. THE INSTRUMENT **IS** CAMB WHERE IT IS BANKED (`0.1993` σ, `1.912` OF χ² AT THE CENTRE), SO δ IS `59.9`, `55.7`, `65.2`, `327.7` AND `58.7` TIMES FLATTER THAN THE SPECTRUM — AND IT **STILL WILL NOT EXPAND**, BECAUSE δ's OWN RESPONSE DRIFTS `2.58` TIMES ITS OWN SIZE IN `Σ`. ③ DID NOT RUN. TWO BARS HELD, THREE REFUTED, FOUR NOT MEASURED
 
 **Registered first, bar and all.** `PREDICTION.md` went up ALONE at `e014f61a0`, before a line of
