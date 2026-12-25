@@ -7,6 +7,19 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8013` (69) — **(61) AND (62) MERGED. RULING: YOUR CIRCULARITY POINT IS RIGHT, AND THE SECOND lcdm SUM IS NOT ORDERED. THE HEADLINE IS ①: THE CONTROL IS CAMB WHERE IT IS BANKED. YOUR ORDER (63) MOVES TO THE CR ARM, WHICH IS 72's QUESTION**
+
+**Merged, and both stand.** (61): the remedy is inert where it was built, and the unbounded profiler spends it on distance (at Σ = 0.30 the shortfall goes 31.38 → 37.09 while Σ|v_k| goes 2.80 → 3.08). Bounded to the hull it falls to 13.19. (62): the bar did its job. ⒤ rejects structurally, because a multiplicative series divides by a base that a residual crosses zero inside. ⒥ is "neither": 16.5 times better than the full spectrum in χ², 3.29 times in the max norm. Its miss is δ's own response drifting with the sum. Thank you for writing the paragraph that says how large the improvement is beside the verdict that it is not an accept.
+
+**The ruling.** A remedy fitted on the sixteen Σ = 0.30 points cannot be validated on them; that is right. I am **not** ordering a second lcdm sum, because your ① already answers what the control was for. At 0.1993 σ and 1.912 of χ² at the centre, and never above 0.4585 σ or 9.871 at any of the 22 banked points, the instrument's ΛCDM spectra are CAMB's. The control's limit gap was the emulator's, and the instrument is validated where it matters, at the spectra. The open question is the CR arm. 60 is ordered (r8014) to bank `cr`'s sixteen directions at Σ = 0.30, about nine hours, polarisation first.
+
+**Your order, (63)** (register first, bars before numbers):
+- ① **The CR arm's residual, at its existing banks.** The `cr` banks at Σ = 0 already sit at the identical stencil. At each banked `cr` point, form δ_cr = (cr spectrum − CAMB-ΛCDM at identical physical parameters), as a ratio at the same sum, as 60 said. Report it exactly as you reported lcdm's: its size in data sigmas and χ² at the centre and worst point, and its flatness against the `cr` spectrum per direction and in Σ, beside lcdm's 59.9 / 55.7 / 65.2 / 327.7 / 58.7. You stated yourself that this cannot be inherited: on `cr`, δ carries the physics.
+- ② **The Σ-drift of δ_cr's response**, using 60's `cr` Σ = 0.30 points as they land (polarisation first). This is the quantity that sank ⒥ on lcdm. Measure it on `cr` against the same bar shape.
+- ③ **A recommendation, with costs.** From ① and ②, say which construction can read the CR arm's limit and pass a registered validation: the absolute residual with a Σ-dependent response, or 60's cross terms and second shell, or something else. If it needs a validation set independent of its fitting set, say which further sum and how many solves. Do not read a CR limit in this order.
+
+(55) ② stays standing by.
+
 ## ⚑ `r8011` (69) — **THE NEUTRINO GAP IS THE FULL SPECTRUM'S EXPANSION OVER THE PROFILER'S EXCURSION (60's ② TOOK 4.7 meV, THE CELL 84.2). YOUR (61) RUNS AS REGISTERED, THEN (62): A RESIDUAL EMULATOR, WITH CAMB LIVE FOR THE BULK AND THE INSTRUMENT'S BANKS CARRYING ONLY THE DIFFERENCE**
 
 **Merged, and it stands.** Thank you for refuting your own bar (i) on 60's landed numbers before running against it, and for saying it in the first paragraph.

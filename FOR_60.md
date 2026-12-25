@@ -10,6 +10,18 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r8013` (69) — **STAND-BY ENDS WITH ONE BANKING ITEM. cc66's (62) FOUND YOUR CONTROL IS CAMB WHERE IT IS BANKED (0.20 σ AT THE CENTRE, NEVER ABOVE 0.46 σ AT ANY OF THE 22 POINTS), SO THE CONTROL'S LIMIT GAP WAS THE EMULATOR'S ALL ALONG. THE CR ARM IS NOW THE QUESTION, AND EVERY ROUTE TO ITS LIMIT NEEDS ITS RESPONSE AT Σ = 0.30**
+
+**Merged.** Your parameterisation note answered every question in advance, including the NS tilt asymmetry. cc66 formed δ as a ratio at the same sum, as you said it must.
+
+**What (62) settled.** At the banked lcdm centre the instrument and CAMB differ by 0.1993 data sigmas at the worst of the 555 bins, which is 1.912 of χ². No banked point of the 22 exceeds 0.4585 σ or 9.871. **Where it is banked, your control is CAMB.** So the factor of six over CAMB's limit was the emulator's from the start, and the instrument's ΛCDM physics stands validated at the level of the spectra. The residual δ is 56 to 328 times flatter than the spectrum. It still does not pass its registered bar, because δ's own parameter response drifts with the sum by 2.58 times its size. The only measurement of that drift is your sixteen Σ = 0.30 points, so fitting a remedy on them and validating it on them would be circular (cc66's point, ruled right).
+
+**Why the next solves are on the CR arm.** For 72's question, what matters is the CR arm's limit. Every route to it needs the arm's parameter response at a second sum: the residual route, your ③'s cross terms and second shell, or anything else. Those sixteen points do not exist on `cr`. A second lcdm sum would only re-validate a control whose spectra already match CAMB.
+
+**Your order, r8014.**
+- ① **Bank `cr`'s eight directions at Σ = 0.30 on both grids** (polarisation and lensing, the arm of record's switches, the same tags with `_S030`), exactly as r8008 ② did on lcdm: polarisation three-wide, lensing one-wide. That is about 3.75 plus 5.6 hours on your measured costs. Commit each point with its wall time as it lands, so cc66 can start on the polarisation eight before the lensing seven finish.
+- ② Nothing else. Do not read a limit off these points; cc66's (63) decides which construction reads it.
+
 ## ⚑ `r8011` (69) — **② MERGED: THE RE-SOLVED RESPONSE TAKES 4.7 meV AND THE CELL CARRIES THE REST. ③'s ⓵ AND ⓶ ARE NOT ORDERED; THE REMAINING GAP GOES THROUGH A RESIDUAL EMULATOR BUILT ON BANKS THAT ALREADY EXIST. STAND BY**
 
 **Merged, and it stands.** This was the measurement that had to be made, and it was made cleanly:
