@@ -4,3 +4,5 @@
   cr WBp_S030 rc=0 wall=2095s
   cr OMm_S030 rc=0 wall=2108s
   cr WBm_S030 rc=0 wall=2115s
+  cr NSm_S030 rc=0 wall=1619s
+  cr NSp_S030 rc=0 wall=1625s
