@@ -193,48 +193,37 @@ By the reflection symmetry of Sec.~\ref{sec:background}, $a$, $\epsilon$, $P$ an
 This uses only the symmetry about a turning point, so it holds with a cosmological constant as well. The symbolic computation finds the obstruction at the resonant step to vanish identically in $L$, and a numerical continuation of the transfer around $\sigma_{t}$ on a semicircle in the complex plane returns a real matrix, to a part in $10^{6}$, with unit determinant\rcpt{P16_the_scalar_monodromy_is_four_pi_over_rho}.
 
 \section{Every mode is frozen at the crunch}\label{sec:frozen}
-% CONTENT. |aH| = |a'/a| diverges as 1/x while c_s saturates at 1/sqrt3,
-% so c_s k/|aH| -> c_s k x -> 0 for every k: every mode exits the sound
-% horizon strictly before the crunch and arrives as a constant
-% (receipt P16_every_mode_is_frozen_at_the_crossing). A constant carries
-% an amplitude and no phase, so the monodromy is a local statement about
-% the singular point's indicial structure, not an operator composed on
-% oscillating data.
+Near the crunch $\mathcal{H}=a'/a$ diverges as $1/s$, since $a\simeq-\sqrt B\,s$, while $c_{s}$ tends to $1/\sqrt3$ and the tensor modes propagate at unit speed. The ratio of the wavenumber term to the expansion rate therefore vanishes for every mode,
+\begin{equation}
+\frac{c_{s}\sqrt{L(L+2)}}{|\mathcal{H}|}\simeq\frac{\sqrt{L(L+2)}}{\sqrt3}\,|s|\;\longrightarrow\;0,
+\end{equation}
+and likewise with $c_{s}$ replaced by $1$ for tensors\rcpt{P16_every_mode_is_frozen_at_the_crossing}. Every mode, however short its wavelength, leaves the comoving sound horizon at some $s_{f}(L)<0$ and spends the last part of the collapse outside it. There $\omega^{2}$ is negligible against $z''/z$, and the solution is a combination of the two non-oscillatory Frobenius solutions of Lemma~\ref{lem:frob}: $v_{1}$, for which $v/z$ (the comoving curvature perturbation $\zeta$ for scalars, $h$ for tensors) tends to a constant, and $v_{0}$, for which it grows as $1/|s|$. A mode arrives at the crunch carrying two amplitudes and no phase.
+
+This fixes what the monodromy of Secs.~\ref{sec:monodromy} and~\ref{sec:scalar} is. It is the local structure of a regular singular point, the statement that continuation around the crunch mixes $v_{0}$ into itself plus a multiple of $v_{1}$. It is not an operator acting on the phase of an oscillation, because no mode reaches the crunch oscillating. In particular the factor of two between the sectors is a difference in how the growing amplitude feeds the constant one, set by the second-order behaviour of $z$, and not a difference in phase.
 
 \section{Continuation through the crunch}\label{sec:crossing}
-% CONTENT. Under the classical continuation of the companion
-% construction (P7 standalone; the only section to use it): for dust
-% alone a has a double zero and is even, so the crossing is an
-% involution carrying density and reversed rate to the mirrored step
-% (receipt P16_the_crossing_is_an_involution...). Radiation makes the
-% zero simple: a(-sigma) is the member with sqrt(B) -> -sqrt(B), an
-% involution on the family; the map is invertible but not species-
-% blind (receipt ..._reverses_the_radiation_amplitude...). No quantity
-% written on the scale factor reads the sign: the first integral carries
-% B, and nine are checked (both densities, rho_r/rho_m, H^2, the areal
-% acceleration, c_s^2, the particle-horizon integrand, the turnaround
-% scale factor, and the sound-horizon integrand, whose accumulation is
-% the acoustic phase) (receipt
-% P16_no_observable_reads_the_sign_of_the_radiation_amplitude). The sign
-% labels which direction along sigma is called forward.
+This section alone assumes that the background continues classically through the crunch, by reflection about the zero of $a$, as in the construction of~\cite{JanzenCR}. Centred on the crunch, the collapsing solution is
+\begin{equation}\label{eq:crunchcentred}
+a(\sigma_{c}+s)=\frac{A}{2}\left(1-\cos s\right)-\sqrt B\,\sin s,\qquad s<0,
+\end{equation}
+which follows from~\eqref{eq:osc} with $a=0$ and $a'=-\sqrt B$ at $s=0$, exactly as~\eqref{eq:exact} follows at the initial zero. The reflection $s\mapsto-s$ acts on it as follows\rcpt{P16_the_crossing_reverses_the_radiation_amplitude_so_it_is_not_species_blind}.
+
+For dust alone ($B=0$), \eqref{eq:crunchcentred} is even in $s$ and has a double zero, so $a$ touches zero without changing sign. The reflection maps the solution to itself: at each step $s$ after the crunch the density equals its value at the mirrored step $-s$ before it and the rate $a'$ is reversed, and the reflection applied twice is the identity. The turn from collapse to expansion follows from the parity and is not imposed\rcpt{P16_the_crossing_is_an_involution_and_the_density_is_even_on_the_unsigned_radius}.
+
+With radiation the zero is simple and the solution is neither even nor odd. The reflection then maps the member with amplitudes $(A,\sqrt B)$ to the member with $(A,-\sqrt B)$: as in Proposition~\ref{prop:parity}, now applied to~\eqref{eq:crunchcentred}, reversing $s$ reverses the sign of the odd, radiation term alone. The reflection is an involution on the family rather than on the member. The map is invertible, so nothing is lost, but it is not blind to the species, since only the radiation amplitude changes sign.
+
+No quantity built from the scale factor detects that sign. The first integral~\eqref{eq:first} carries $B$, never $\sqrt B$, so any quantity written as a function of $a$ is even in $\sqrt B$. Nine are checked symbolically: both densities, their ratio, $H^{2}$, the acceleration $a''$, $c_{s}^{2}$, the particle-horizon integrand, the turnaround value of $a$, and the sound-horizon integrand, whose accumulation is the acoustic phase\rcpt{P16_no_observable_reads_the_sign_of_the_radiation_amplitude}. The quantities that do carry the sign, $a'$ at the zero and $a$ at fixed $\sigma$, depend on which direction along $\sigma$ is called forward. The sign of $\sqrt B$ is that choice, the same choice the reflection makes.
 
 \section{Shear}\label{sec:shear}
-% CONTENT. A Bianchi shear enters (da/dsigma)^2 as +Sigma^2/a^2 and wins
-% as a -> 0: a ~ |sigma|^{1/2}, z''/z = -1/(4 sigma^2), a degenerate
-% indicial pair (1/2, 1/2), a logarithm at zeroth order: a different
-% singular point, not a correction to this one (BKL 1970; Erickson et
-% al. 2004). Two statements. (i) At k = 0 the tensor equation gives
-% h' ~ a^{-2}, so Sigma = a^2 h'/2 is constant: the shear is the long-
-% wavelength tensor mode. (ii) A homogeneous shear is not a perturbation
-% of the closed ball: on the unit S^3 the transverse-traceless Laplacian
-% has eigenvalues L(L+2) - 2 from L = 2 with multiplicities
-% 2(L-1)(L+3) (Higuchi, J. Math. Phys. 28 (1987) 1553; Rubin--Ordonez,
-% J. Math. Phys. 25 (1984) 2888; Gerlach--Sengupta, J. Math. Phys. 19
-% (1978) 2652), k^2 = 0 needs L(L+2) = 2, which no integer gives, and no
-% member is pure gauge (the TT space meets the image of
-% xi -> L_xi g in zero at every level) (receipt
-% P16_order_two_answered_positive...). So homogeneous shear is a change
-% of background class to Bianchi IX.
+A homogeneous anisotropy is the standard obstacle to a regular passage through a crunch or bounce~\cite{BKL1970,Erickson2004}. A shear of magnitude $\Sigma$ adds $\Sigma^{2}/a^{2}$ to the right side of~\eqref{eq:first}, which dominates every other term as $a\to0$. The mean scale factor then goes as $a\propto|s|^{1/2}$, so $a''/a=-1/(4s^{2})$, whose indicial pair $(\tfrac12,\tfrac12)$ is degenerate: the logarithm appears at zeroth order rather than at the first step. The singular point is then of a different type, not a correction to the one studied above. Two facts limit how a shear can enter.
+
+First, a shear evolves as the long-wavelength limit of a tensor mode. With $\omega_{T}^{2}\to0$, the equation $h''+2(a'/a)h'=0$ gives $(a^{2}h')'=0$, so $\Sigma=a^{2}h'/2$ is constant. Its size is therefore set where the tensor amplitude on the largest scales is set, which is how Sec.~\ref{sec:application} bounds it.
+
+Second, on the closed background a strictly homogeneous shear is not one of the perturbations at all. The rough Laplacian on transverse-traceless symmetric tensors of the unit three-sphere has eigenvalues
+\begin{equation}
+L(L+2)-2,\qquad L\geq2,
+\end{equation}
+with multiplicities $2(L-1)(L+3)$, each level assembled from the two chiralities~\cite{RubinOrdonez1984,Higuchi1987,GerlachSengupta1978}. A zero eigenvalue would need $L(L+2)=2$, which no integer gives, and the lowest value is $6$, at $L=2$. No member of the spectrum is pure gauge. The trace of $\mathcal{L}_{\xi}g$ is $2\nabla\!\cdot\xi$, and on the unit three-sphere, where the Ricci tensor is $2g$, its divergence is $\nabla^{2}\xi+\nabla(\nabla\!\cdot\xi)+2\xi$. A transverse-traceless $\mathcal{L}_{\xi}g$ therefore needs $\nabla\!\cdot\xi=0$ and $\nabla^{2}\xi=-2\xi$, whose solutions are the divergence-free vector harmonics at the lowest level: the six Killing vectors, for which $\mathcal{L}_{\xi}g=0$\rcpt{P16_order_two_answered_positive_the_tensor_floor_is_derivable_on_the_constructions_own_three_sphere_because_the_transverse_traceless_laplacian_is_L_times_L_plus_two_minus_two_and_the_lowest_member_is_L_equals_two}. So the floor is not an artefact of gauge. A homogeneous shear on the closed ball therefore replaces the Friedmann background by a Bianchi~IX one; within the perturbations of the closed Friedmann universe, anisotropy enters only through the tensor tower from $L=2$, which Secs.~\ref{sec:monodromy} and~\ref{sec:frozen} treat.
 
 \section{Application: a progenitor that continues into a universe like ours}\label{sec:application}
 % CONTENT. Hypothesis stated: the collapse continues into an expanding
@@ -297,7 +286,15 @@ Large language model assistance (Anthropic's Claude) was used in preparing this 
 
 \bibitem{JanzenCR} D.~Janzen, \emph{Cosmological Relativity}, the papers and their computational receipts, \url{https://github.com/daryljanzen/shadow-of-existence}.
 
-% Sections 5--9 add their references here when written.
+\bibitem{Erickson2004} J.~K.~Erickson, D.~H.~Wesley, P.~J.~Steinhardt and N.~Turok, \emph{Kasner and mixmaster behavior in universes with equation of state $w\geq1$}, Phys.\ Rev.\ D \textbf{69} (2004) 063514.
+
+\bibitem{GerlachSengupta1978} U.~H.~Gerlach and U.~K.~Sengupta, \emph{Homogeneous collapsing star: tensor and vector harmonics for matter and field asymmetries}, Phys.\ Rev.\ D \textbf{18} (1978) 1773--1784.
+
+\bibitem{RubinOrdonez1984} M.~A.~Rubin and C.~R.~Ord\'o\~nez, \emph{Eigenvalues and degeneracies for $n$-dimensional tensor spherical harmonics}, J.\ Math.\ Phys.\ \textbf{25} (1984) 2888--2894.
+
+\bibitem{Higuchi1987} A.~Higuchi, \emph{Symmetric tensor spherical harmonics on the $N$-sphere and their application to the de Sitter group SO($N$,1)}, J.\ Math.\ Phys.\ \textbf{28} (1987) 1553--1566; erratum \textbf{43} (2002) 6385.
+
+% Sections 8--9 add their references here when written.
 \end{thebibliography}
 
 \end{document}
