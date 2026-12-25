@@ -179,9 +179,18 @@ def main():
           'D_M spans %.1f (H0) > %.1f (OM) > %.3f (WB), all about %.4f'
           % (spans['H0'], spans['OM'], spans['WB'], dm0))
 
+    check('Ⓓᶜ ** AND EVERY FIGURE THE INDEX ROW PRINTS FOR THAT BRACKETING IS HELD HERE INLINE **, '
+          'each within half its last printed digit, so a citing sentence that printed one of them '
+          'wrongly would fail this receipt',
+          abs(spans['H0'] - 815.1) < 5e-2
+          and abs(spans['OM'] - 577.5) < 5e-2
+          and abs(spans['WB'] - 0.440) < 5e-4
+          and abs(dm0 - 14075.3891) < 5e-5,
+          'the three D_M spans and the background they bracket')
+
     bins_ok = all(pol[t]['n_bins'] == pol['H0m']['n_bins'] for t in TAGS) \
         and all(len(pp[t]['ls']) == len(pp['H0m']['ls']) for t in TAGS)
-    check('Ⓓᶜ ** AND EVERY POINT ON A LEG CARRIES THE SAME BINNING **, so the eight are differenced '
+    check('Ⓓᵈ ** AND EVERY POINT ON A LEG CARRIES THE SAME BINNING **, so the eight are differenced '
           'on one grid', bins_ok,
           '%d polarisation bins, %d lensing bins' % (pol['H0m']['n_bins'], len(pp['H0m']['ls'])))
 
