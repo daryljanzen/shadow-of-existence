@@ -135,13 +135,5 @@
     "unmeasured": true
    }
   }
- },
- "claude/shadow-of-existence-setup-wgcmvt": {
-  "tolerance": {
-   "receipts/L237_gates_check_declarations/G50_the_receipt_runner_gate_was_green_because_its_cache_had_no_expiry.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/51791228306",
-    "since": "3cba76bd21d4a5174f4976c4730703a0a4138092"
-   }
-  }
  }
 }
