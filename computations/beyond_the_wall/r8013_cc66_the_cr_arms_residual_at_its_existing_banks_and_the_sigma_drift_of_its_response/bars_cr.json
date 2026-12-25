@@ -1,0 +1,89 @@
+{
+ "arm": "cr",
+ "bars": [
+  {
+   "bar": "a",
+   "measured": "max|\u03b4|/\u03c3 = 0.8471 (bar > 2.0). It is 4.25 times lcdm's, not ten: the arm's departure from CAMB-LCDM at the banked centre is FOUR FIFTHS of one data sigma in its worst bin, where this seat registered more than two.",
+   "text": "\u03b4_cr AT THE cr CENTRE EXCEEDS lcdm's BY A FACTOR 10 IN THE MAX NORM: max|\u03b4|/\u03c3 > 2.0 against (62)'s 0.1993",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "b",
+   "measured": "chi2(\u03b4) = 53.496 (bar > 100), which is 28.0 times lcdm's and still under half the bar. In chi2 the arm IS plainly distinguishable from CAMB-LCDM -- 53 units on 555 bins -- but not by the margin registered.",
+   "text": "AND EXCEEDS 100 IN chi2 OVER THE 555 BINS against (62)'s 1.912",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "c",
+   "measured": "the smallest of the 14 is 0.7959 \u03c3 (bar > 0.4585), and the largest 0.9855 \u03c3 at H0p. Every banked cr point is further from CAMB than lcdm's worst, so the separation is uniform across the stencil rather than concentrated anywhere.",
+   "text": "NO cr POINT OF THE 14 IS AS SMALL AS lcdm's WORST OF 22: every point > 0.4585 \u03c3",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "d",
+   "measured": "the worst of the nine bandpowers is 0.3336 \u03c3 (bar > 1.0) -- SMALLER than lcdm's own 0.5750 at its centre. The lensing half of the arm is closer to CAMB-LCDM than the polarisation half is, which this seat did not expect and does not explain here. The worst over all 14 is 1.2071 at NSm.",
+   "text": "THE LENSING HALF AT THE cr CENTRE EXCEEDS 1.0 BANDPOWER SIGMA against (62)'s 0.5750",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "e",
+   "measured": "the smallest factor is 18.64 on OM (bar < 10); all four are H0 20.39, OM 18.64, WB 30.04, NS 72.67. \u03b4_cr is 2.9 to 4.5 times less flat than lcdm's \u03b4 and still 19 to 73 times flatter than the cr spectrum itself: the direction stencil carries \u03b4_cr an order of magnitude more easily than it carries the spectrum.",
+   "text": "\u03b4_cr IS NOT FLAT THE WAY lcdm's WAS: the flatness factor is BELOW 10 on at least one of the four directions, against lcdm's 59.9 / 55.7 / 65.2 / 327.7",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "f",
+   "measured": "the \u03a3 factor is 42.95 (bar < 10): \u03b4_cr moves 0.0582 \u03c3 where the cr spectrum moves 2.4996.",
+   "text": "AND THE \u03a3 FLATNESS FACTOR IS BELOW 10 between \u03a3 = 0 and \u03a3 = 0.30, against lcdm's 58.7",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "g",
+   "measured": "the smallest factor is 18.64 (bar < 2), so \u03b4_cr carries at most 5.4 per cent of any one direction's response. The banks are NOT doing the physics direction by direction; the arm's departure is nearly constant across the stencil.",
+   "text": "THE STRONG FORM: for at least one direction the factor is BELOW 2, i.e. \u03b4_cr carries at least half of that direction's whole response",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "h",
+   "measured": "\u2461 needs 60's cr directions at \u03a3 = 0.30, ordered at r8014 and about nine hours of instrument time. No such bank exists in the tree (checked by name and by glob under computations/beyond_the_wall/bank/). Recorded as NOT MEASURED rather than inferred from lcdm's 2.58, which (62) \u2463 already said could not be inherited.",
+   "text": "\u03b4_cr's FIRST-ORDER RESPONSE DRIFTS BY MORE THAN ITS OWN SIZE between \u03a3 = 0 and \u03a3 = 0.30, as it did by 2.58 on lcdm",
+   "verdict": "NOT MEASURED"
+  },
+  {
+   "bar": "i",
+   "measured": "\u2461 needs 60's cr directions at \u03a3 = 0.30, ordered at r8014 and about nine hours of instrument time. No such bank exists in the tree (checked by name and by glob under computations/beyond_the_wall/bank/). Recorded as NOT MEASURED rather than inferred from lcdm's 2.58, which (62) \u2463 already said could not be inherited. \u26ed What CAN be read today is the \u03a3 AXIS ALONE, out of sample, by holding each banked sum node out of its own spline: REJECT over all six nodes and NEITHER over the four interior ones, worst interior 0.1085 \u03c3 and 0.716 chi2. That is a DIAGNOSTIC and not this bar.",
+   "text": "AND \u24ea\u1d47 DOES NOT RETURN ACCEPT ON EITHER READING",
+   "verdict": "NOT MEASURED"
+  },
+  {
+   "bar": "j",
+   "measured": "\u2462 recommends the ABSOLUTE residual with a \u03a3-dependent response -- the first of the three 69 names -- because \u2460 shows the direction stencil is the cheap axis on cr and the \u03a3 axis is the dear one, which is the OPPOSITE diagnosis from lcdm. It needs an independent validation set: the eight cr directions at a SECOND nonzero sum, \u03a3 = 0.15, so that 60's r8014 \u03a3 = 0.30 points can be the fitting set and these the validation set, or the other way round -- 16 instrument solves on 60's machine and 8 CAMB solves here, plus two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30) (4 further instrument solves).",
+   "text": "\u2462 NAMES A CONSTRUCTION REQUIRING A VALIDATION SET INDEPENDENT OF ITS FITTING SET, and therefore a further sum, with its solve count stated",
+   "verdict": "HELD"
+  }
+ ],
+ "flatness": {
+  "min_factor": 18.63976374463639,
+  "min_key": "OM",
+  "parameters": {
+   "H0": 20.3859275923275,
+   "NS": 72.66550066830956,
+   "OM": 18.63976374463639,
+   "WB": 30.036099177921376
+  },
+  "sum": 42.94734837694158
+ },
+ "held": 2,
+ "not_measured": 2,
+ "recommendation": {
+  "also": "two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30)",
+  "also_instrument_solves": 4,
+  "camb_solves_here": 8,
+  "construction": "the ABSOLUTE residual with a \u03a3-dependent response -- the first of the three 69 names -- because \u2460 shows the direction stencil is the cheap axis on cr and the \u03a3 axis is the dear one, which is the OPPOSITE diagnosis from lcdm",
+  "further_sum": "the eight cr directions at a SECOND nonzero sum, \u03a3 = 0.15, so that 60's r8014 \u03a3 = 0.30 points can be the fitting set and these the validation set, or the other way round",
+  "instrument_solves": 16,
+  "needs_independent_validation": true
+ },
+ "refuted": 6,
+ "revision": "r8013"
+}
