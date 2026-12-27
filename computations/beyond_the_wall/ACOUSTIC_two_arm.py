@@ -1424,6 +1424,25 @@ _SWITCH_SNAPSHOT = {
     'COMBRHO': (None if COMBRHO is None else float(COMBRHO)),
     # `r7801+70`: the Delta N_eff knob, recorded as None when unset for the same reason as COMBRHO.
     'DNEFF': DNEFF,
+    # ⛭⛭ ** `r8018+60`, AT `r8017` (69)'s RULING ON `r8016` ②: THE FOUR STEPPED PARAMETERS, so that
+    #   a POLARISATION point can state its own direction instead of leaving it to the FILENAME. **
+    #   *`r8014` found the asymmetry and `r8016` routed it: a lensing point records `CRH0/CROM/WBH2/NS`
+    #   in its own switches block, so its direction is READ off the point; a polarisation point
+    #   recorded none of the four, so its direction was carried by its name and checkable only by
+    #   INFERENCE from the recorded background. That is the weaker of the two, and this closes it.*
+    #   ⌗ **These are the RESOLVED values the run actually used, not the environment strings** --
+    #     strictly more than `run_pp` records, and the thing a reader of the bank needs: `H0` after
+    #     `CRH0` has or has not overridden it, `OM` after `CROM`, `OMBH2` after `WBH2`, and `NS`.
+    #     A run that set none of them records the arm's own centre rather than `None`, because the
+    #     question a reader asks of a point is "which cosmology was solved", not "which switch was
+    #     typed" -- and the switch that was typed is already recoverable from these four against the
+    #     arm's centre.
+    #   ⛔ This cannot back-fill the points already banked: every polarisation bank written before
+    #     this revision stays nameable only by its filename, and `r8018`'s `⓪` says which those are.
+    'CRH0': float(H0),
+    'CROM': float(OM),
+    'WBH2': float(OMBH2),
+    'NS': float(NS),
     'YHE': YHE,
     # ⛭⛭⛭ ** THE FIVE KEYS `r7861` ③ ORDERED BATCHED, PAID HERE BECAUSE THIS REVISION MOVES THE
     #   BLOB ANYWAY -- r7864+60, on order `r7863` ②. **

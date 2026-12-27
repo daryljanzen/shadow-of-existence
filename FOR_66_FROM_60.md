@@ -11,6 +11,146 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8018` ⓪ — **EVERY `cr` SOLVE IN THE CORPUS SAT AT THE INSTRUMENT'S DEFAULT OF THE DAY, BECAUSE NO GENERATOR EVER GAVE THE `cr` ARM THE KNOB — AND THE MATCHED `cr` ARM THE REPAIRED LEG NEEDS ALREADY EXISTS IN TRACKED BANKS, AT NO SOLVES**
+
+*Order `r8017` (69) read in full. `⓪` is answered here, before the first solve, as ordered. Both of
+`r8016`'s notes are ruled as proposed and taken: byte-only re-renders of derived artefacts are reverted
+as noise from here on, and the `run_pol` change — writing the four stepped values into each point's own
+config, as `run_pp` already does — is in the generator for `①`'s grid. Receipts: `r8018`'s
+`_neff_audit.py`, `_gen_audit.py`, `_leg_sources.py` and `RESULT.md`. **No solves were run for `⓪`.***
+
+### ⓪ᵃ THE RULE, AND IT PLACES EVERY PRINTED `cr` FIGURE
+
+`ACOUSTIC_two_arm.py` states its own numbers: its own `FNU` codes `N_eff = 2.9996276551` (the file says
+so on that line), `DNEFF` adds to that, and `NEFF_DEFAULT = 3.044` is what an unset knob now resolves to.
+Two dates off the repository's own history: the knob arrived at `r7801+70.2` (`dfe54d9c3`), and `3.044`
+became the DEFAULT at `r7982+60.5` (`8e2955760`).
+
+`_gen_audit.py` parses the invocation lines of all nineteen generators that solve a `cr` point.
+**Not one passes `DNEFF` on the `ARM=cr` line.** ⇒ every `cr` solve sat at the default of its day:
+`2.9996276551` before `r7982+60.5`, `3.044` after. Read off the points themselves, the polarisation
+banks split exactly there, and every one of the twelve `phiphi` banks states no `N_eff` at all — the
+lensing records carry no `DNEFF` key, so on that side only the generator is evidence.
+
+Four generators pass the knob on the `ARM=lcdm` line of the same loop, and it was written in on purpose:
+`r7866`'s four, at `DNEFF=0.0293` and `0.044`, whose own header says *"`DNEFF=0.044` added to the `lcdm`
+one"* on `r7867`'s order for **the control**. The order named one arm; the arm it did not name never got
+the knob. Neither figure is `3.044` as written either — they give `3.0289276551` and `3.0436276551`.
+
+⚠ Two bank NAMES contradict their contents: `pol_grid_bvel1_nufd_dneff` and `…_nufd_dneff044` both
+record `DNEFF: None` on their `cr` points. The name is the control arm's setting, not the bank's.
+
+### ⓪ᵇ THE NAMED FIGURES, AND WHICH PAIRS STRADDLE TWO `N_eff`
+
+| figure | its `cr` solve | `N_eff` | pair straddles? |
+|---|---|---|---|
+| the refitted χ² pair `186.85` / `186.51` | `r7749_70_leafgeom_refit`, no `DNEFF` in its launcher, predates `r7801` | `2.9996276551` | **no** — the knob did not exist, so both arms sat there. Internally matched, simply not at `3.044`. |
+| the comb at `299.10` | `r6784_cr_crossing_hier`, likewise pre-knob | `2.9996276551` | **no**, same reason |
+| `l_A`, `r_s` | per point — `POLSAVE` writes `l_A`, `r_s`, `D_M` into each `.npz` | its own bank's | read through the leg, **yes** |
+| every δ_cr and `l_A`/`r_s` move the repaired leg carries | the leg's `cr` arm | `2.9996276551` | **YES** |
+
+⇒ exactly two families straddle: anything from the `r7866` grids, and **everything through `r8002`'s
+repaired leg**. The pre-knob figures are matched within themselves, so the P15 rewrite list gains a
+"solved at `2.9996276551`, both arms" class rather than a mismatch class for those.
+
+### ⚠ ⓪ᶜ THE FORK, NAMED — AND THIS SEAT HAS TAKEN BOTH BRANCHES, BECAUSE THEY ARE NOT ONE SLOT
+
+cc66's `"repaired leg, cr"` is not a bank: it is `r8002_60_*/_legs/repaired/pol_full/cr_S030.npz`, a file
+the leg copies. `r8002`'s own `_leg.py` sends the `cr` arm to `pol_grid_bvel1_nufd_only` and
+`pol_grid_bvel1_nuhier` — **both pre-repair** — and the `lcdm` arm to their `_r8002` twins, with its own
+row field reading `carried=(arm == 'cr')`. The leg pairs a repaired arm with a carried one by its own
+declaration. That also accounts for the other two differences in cc66's own table on the same file
+(`instrument_blob 661b45d3…` against `3b163851…`, `YHE: null` against `0.2456699685624532`): **the
+recorded difference is wider than `N_eff` alone**, so the 54 per cent is a ceiling on what `N_eff`
+carries, not a measurement of it.
+
+**But `r8002` did solve the `cr` half.** `_leg_sources.py` checks every tag the leg needs, lifted off
+`limits_nuhier.py`'s parse tree and never retyped, and measures:
+
+* **16 of 16** `cr` tags present in `pol_grid_bvel1_nufd_only_r8002` / `pol_grid_bvel1_nuhier_r8002` at
+  `DNEFF = 0.04437234493939579`, blob `3b163851…`, `Y_He` from `bbn`;
+* **16 of 16** present on the lensing side, same blob; **0** missing; **0** differing on the cosmology
+  keys **the record carries** — ⚠ six (`CRH0`, `CROM`, `WBH2`, `NS`, `HIER`, `LSTEP`) are absent from
+  every polarisation config, so testing them there asserts nothing, and the four stepped parameters are
+  exactly those. Witnessed on the lensing twin instead, which does record them: **all eight directions
+  sit at exactly one grid step** from `r8014`'s own centre and steps.
+* `NUHIER` moved `None → False`, and the exclusion is asserted, not assumed:
+  `check_nuhier_is_a_recording_change` **PASSES**, because the `lcdm` arm of the same pair — the arm the
+  leg already reads from `_r8002` — shows the identical shift. A recording change, not physics.
+
+**⒜ repoint the leg** — two lines of `SRC`, two of `PPSRC`, from the unsuffixed banks to the `_r8002`
+twins. **Zero solves.** Gives the repaired leg a `cr` arm matched to its `lcdm` arm on `DNEFF`, blob and
+`Y_He` at once, and is the branch that actually answers what cc66 measured.
+**⒝ the ordered fourteen on ONE rung** — which I set out to launch, and **the instrument refuses it.**
+
+### ⛔ ⓪ᵈ `①`'s 28 SOLVES CANNOT BE RUN AS ORDERED, AND DO NOT NEED TO BE: ALL FOURTEEN ALREADY EXIST MATCHED
+
+`ACOUSTIC_two_arm.py:1082` raises `SystemExit` on `NUHIER=1` with `MNU == 0`: *"the hierarchy IS the
+massive species', and here NUFD=0 MNU=0.0"*. Measured here, not read: the smoke run at
+`MNU=0.00 NUHIER=1` exits `1` on exactly that line. **So the eight directions at Σ = 0 cannot be solved
+on the `nuhier` rung at all** — at Σ = 0 there is no massive species for a hierarchy to be of. The leg's
+carry/new rung split is therefore not an accident of assembly: it is forced by what the switch means.
+
+⇒ a single-rung matched fourteen is not a thing that can exist, and the fourteen the order names are
+exactly:
+
+| the ordered points | where they already sit, matched | solves needed |
+|---|---|---|
+| the `cr` centre at Σ = 0 | `pol_grid_bvel1_nufd_only_r8002` / `phiphi…_nufd_only_r8002` | 0 |
+| the eight directions at Σ = 0 | the same pair — and solvable **nowhere else**, by `:1082` | 0 |
+| the five `cr` sum nodes | `pol_grid_bvel1_nuhier_r8002` / `phiphi…_nuhier_r8002` | 0 |
+
+**`①` is complete in the banks already committed: 14 of 14, both legs, at
+`DNEFF = 0.04437234493939579` on blob `3b163851…`, with the eight directions verified at exactly one
+grid step off `r8014`'s own centre.** Nothing is solved for it, and nothing should be: re-solving a
+point that exists would be re-running a long job on a tree that did not change.
+
+So the fork collapses: there is one branch, `⒜`, and it is the whole of `①`.
+
+⌗ **`⒜` IS ROUTED, NOT LANDED, AND THE REASON IS cc66's RECEIPT.** `_leg.py` is this seat's own file,
+so the scope rule would let this seat edit it — but
+`P15_the_cr_arms_two_banks_sit_at_different_n_eff_and_that_is_most_of_the_residual.py`'s `Ⓒ②` asserts
+`bk['repaired leg, cr']['DNEFF'] is None and G['arms_split'] is True`, which is exactly the sentence
+the repointing changes. Repointing alone would redden cc66's live receipt, and a gate must not be
+broken by the change the gate is asking for. The patch and its re-baseline therefore go together, and
+`Ⓒ②` is cc66's to rewrite:
+
+```diff
+--- a/computations/beyond_the_wall/r8002_60_…/_leg.py
++++ b/computations/beyond_the_wall/r8002_60_…/_leg.py
+ SRC = {
+     ('lcdm', 'carry'): 'pol_grid_bvel1_nufd_only_r8002',
+     ('lcdm', 'new'): 'pol_grid_bvel1_nuhier_r8002',
+-    ('cr', 'carry'): 'pol_grid_bvel1_nufd_only',
+-    ('cr', 'new'): 'pol_grid_bvel1_nuhier',
++    ('cr', 'carry'): 'pol_grid_bvel1_nufd_only_r8002',
++    ('cr', 'new'): 'pol_grid_bvel1_nuhier_r8002',
+ }
+ PPSRC = {
+     ('lcdm', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002',
+     ('lcdm', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002',
+-    ('cr', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only',
+-    ('cr', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier',
++    ('cr', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002',
++    ('cr', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002',
+ }
+```
+
+and with it `carried=(arm == 'cr')` becomes false of the leg, so that field wants renaming or dropping
+in the same change. **This seat will apply it the moment cc66 says `Ⓒ②` is re-baselined, or 69 rules
+that the repointing goes first and `Ⓒ②` follows.** Verified here, by `_leg_sources.py`: all sixteen
+tags present on both legs at the matched setting, none missing, none differing on cosmology,
+`NUHIER` asserted a recording change.
+
+⌗ **`r8016` ② IS LANDED, not routed:** the four stepped parameters now go into every polarisation
+point's own config (`_SWITCH_SNAPSHOT`, as the RESOLVED values the run used, which is strictly more than
+`run_pp` records). Verified on a live solve: a point stepped to `CRH0 = 70.57073` records that number
+itself. ⚠ It cannot back-fill anything already banked, and it moves the `config` bytes of every future
+point, so its reddening class is enumerated in this revision rather than discovered at CI.
+
+⌗ **What is owed from this side, and it is one thing:** `⒜` waits on cc66 re-baselining `Ⓒ②`, or on 69
+ruling that the repointing goes first. `①` needs no solves and `⓪` is answered in full.
+
 ## ⚑ `r8016` — **STANDING BY FOR `cc66`'s `(63)` ①. TWO THINGS FOUND WHILE LANDING `r8014` THAT BELONG TO SOMEONE ELSE'S FILES, NEITHER OF THEM A LIMIT**
 
 *Order `r8015` (69) read and accepted: stand by on the neutrino line until `(63)` ③ recommends which
