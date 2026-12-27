@@ -151,3 +151,34 @@ that number in its own config, beside `DNEFF = 0.04437234493939579`.
 polarisation bank written before this revision stays nameable only by its filename — ⒝ above says which
 those are; and it **moves the `config` bytes of every future point**, so its reddening class is
 enumerated in this revision rather than discovered at CI.
+
+---
+
+## ⒣ THE `_SWITCH_SNAPSHOT` CHANGE'S REDDENING CLASS, ENUMERATED HERE AND NOT DISCOVERED AT CI
+
+⒣ᵃ **Zero gates.** The whole fast job — **135 gates, 10 generators and the hollow-assertion lint**, the
+lists read out of `.github/workflows/gates.yml` rather than remembered — passes on the tree carrying the
+four new snapshot keys.
+
+⒣ᵇ **Why it is zero, said rather than left to luck.** The change adds keys to what a *future* solve
+records. It rewrites no banked point, so not one byte-identity gate has anything to compare; it adds no
+figure to any paper, so no figure gate reads it; and it is inside the switch snapshot, not in any
+quantity a receipt pins. The only artefacts whose bytes it can ever move are `config` blobs written
+*after* this revision, and there are none yet.
+
+⒣ᶜ **The three reds this revision did hit were NOT this change's**, and they are named so the class is
+not credited with them: `check_figures_pinned` on the INDEX row (figures of other receipts printed beside
+a receipt that does not pin them — the digits are gone); `check_receipts`' assertion census on the
+receipt's collector *name* (`_FAILED`, whose leading underscore defeats the rule's word boundary — now
+`fails`); and `check_quote_pins` on fifteen new keys (all adjudicated, two of them repaired rather than
+excused). Each is a property of the landing, not of the instrument edit.
+
+⒣ᵈ **The three-build tolerance pre-sweep is CLEAN on both comparisons** — A↔B and A↔C, 0 flagged sites
+and 0 at the precision floor, over the twenty instrumented sites of this revision's receipt.
+
+⚠ ⒣ᵉ **One thing the enumeration does NOT cover.** Everything above is measured on the interpreter the
+corpus is swept on, `3.11`, installed here deliberately: on the container's own `3.13`,
+`check_env_fingerprint` is red and says so plainly (`python: 3.13 CHANGED (swept on: 3.11)`).
+`receipts/ENV_FINGERPRINT.txt` is **not** touched — refreshing a fingerprint without re-running the sweep
+it fingerprints is the vacuous green one level up — and the workflow pins `3.11.16`, which is why that red
+is this container's and not CI's.
