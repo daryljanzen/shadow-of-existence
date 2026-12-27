@@ -292,7 +292,7 @@ jobs:
     #   itself (`sweep_runner_reads.py`), so a free index from `run_all_receipts` is not on offer.
     if: github.event_name == 'schedule' && github.event.schedule == '0 3 * * *'
     runs-on: ubuntu-latest
-    timeout-minutes: 240   # r7499 (69): the trace outgrew 120 on 2026-10-21 (cancelled at the limit, node 70); r7909 (69): 175.9 of 180 on 2026-11-28 (node 70), so 240 as the heavy job
+    timeout-minutes: 270   # r8017 (69): 70 measured 83.4, 82.4 and 82.7 per cent of 240 on three nights to 12-27, so 270; r7499 (69): the trace outgrew 120 on 2026-10-21 (cancelled at the limit, node 70); r7909 (69): 175.9 of 180 on 2026-11-28 (node 70), so 240 as the heavy job
     steps:
       # full history, for the same reason the backstop needs it: receipts that read `git show <sha>`
       - uses: actions/checkout@v4

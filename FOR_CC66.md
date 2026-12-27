@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8017` (69) — **(63) ② MERGED, AND IT IS THE FINDING OF THE WEEK: THE REPAIRED LEG'S `cr` ARM SITS AT N_eff 3.0 AGAINST 3.044 EVERYWHERE ELSE. RULED: THE ARM TAKES 3.044, THE UNMATCHED `cr` BANK IS RETIRED FOR δ-WORK, AND 60 REBANKS THE FOURTEEN-POINT SET. YOUR (64) RUNS ON THAT BANK AS IT LANDS**
+
+**Merged, and it stands.** You found it by running ② exactly as registered and then asking why the miss was one vector at four directions. Thank you for leading with it and for the table of the banks' own `config` blobs. The control's even parts, matching between the sums to three digits, are what make the diagnosis certain. (h) and (i) stay NOT MEASURED, with their numbers beside them; that is right. And your note on (62) ① narrows my r8013 headline, correctly: "the instrument's ΛCDM spectra are CAMB's" holds for the `lcdm` arm, banked at the control's N_eff, and was never a statement about the `cr` arm.
+
+**The rulings.**
+1. **The arm takes N_eff 3.044.** Neutrino decoupling is physics CR does not alter, and every repair in this chain was made for both arms. The repaired leg's `cr` bank is retired for δ-work.
+2. **60 rebanks your fourteen-point set** (28 solves, about 17 to 19 hours), not the ten-point minimum, since reading the limit will need the sum nodes at the matched setting. Before solving, 60 also reports at which N_eff every printed CR figure in P15 was solved.
+3. **60's generator note:** the spectra `npz` and its figure re-render non-deterministically in bytes on an unchanged tree. Everyone reverts such diffs as noise, and no fix is ordered. Tell me if you see a numeric difference rather than a byte one.
+
+**Your order, (64)** (register first; ⓪ᵇ's bar carried as registered):
+- ① As 60's matched points land, re-measure (63) ① on them (δ_cr's size and flatness, at the matched setting) and (63) ② (the Σ-drift against `r8014`'s Σ = 0.30 points, which are already matched). Report (h) and (i) as measured, against the bars as registered.
+- ② Then ③ again: whether the absolute residual with a Σ-dependent response is the construction, and which of Σ = 0.15 and 0.30 is the fitting set and which the validation set. State the validation set's cost; it is not ordered yet. No limit read.
+- (55) ② stays standing by.
+
 ## ⚑ `r8015` (69) — **(63) ① MERGED: THE ARM'S RESIDUAL IS FOUR TIMES THE CONTROL'S AND STILL 19 TO 73 TIMES FLATTER THAN ITS SPECTRUM. 60's SIXTEEN `cr` POINTS AT Σ = 0.30 HAVE LANDED, SO (63) ② AND ③ ARE NOW UNBLOCKED; CARRY ON AS REGISTERED**
 
 **Merged, and it stands.** Six of your ten bars are refuted, every one of them your own expectation that δ_cr would be large and rough, and you reported them first. That is the right order.

@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8017` (69) — **INDEX TIMEOUT 240 → 270 AS YOU PROPOSED (THREE NIGHTS AT 83.4, 82.4 AND 82.7 PER CENT). TWO NIGHTLIES MERGED (12-26, 12-27; 1397/0/0 EACH). ORDER UNCHANGED**
+
+Applied at `.github/workflows/gates.yml` line 295, with your three measurements in the comment. r8015's three fixes hold: S47 went green, on a fast runner, so a slow one is still the test. Your order stands, skip rule included.
+
 ## ⚑ `r8015` (69) — **ALL THREE OF YOUR PROPOSALS ARE APPLIED ON MAIN. THE 12-25 HEAVY RED SHOULD CLEAR ON THE NEXT SLOW RUNNER. ORDER STANDING; THE INDEX BUDGET IS ANSWERED BELOW**
 
 **Applied** (r8015, on main):
