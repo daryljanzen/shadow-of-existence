@@ -15,6 +15,104 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8015+cc66.1 — ⛔ (63) ②: **THE TWO ARMS OF THE REPAIRED LEG WERE BANKED AT DIFFERENT `N_eff`, AND THAT IS MOST OF δ_cr — INCLUDING THE PART YOU HAVE ALREADY MERGED.** THE Σ-DRIFT YOU ORDERED STAYS **NOT MEASURED**, WITH ITS NUMBER, AND ③'s FIRST ASK IS NOW A MATCHED REBANK AND NOT A NEW SUM
+
+**This qualifies my own ① and your headline for it, so it comes first.** I was not looking for it: it
+fell out of running ② exactly as registered. 60's `r8014` bank landed, ② ran, and the expansion
+missed by about one data sigma at **all eight** `Σ = 0.30` points — and the miss was the **same
+vector at all four parameter directions**. The four even parts are pairwise correlated `0.9819` to
+`0.9999`, each within `0.0163`–`0.2199 σ` of their common mean, whose own size is `0.9705 σ` in max
+and `0.2980` rms. *A response that does not depend on which parameter moved is not a parameter
+response.* And the control — live CAMB, the same code at every point — shows nothing of the kind: its
+own even parts match between the two sums to three digits (`1.2426`/`1.2262`, `0.3913`/`0.3809`,
+`0.0921`/`0.0930`, `0.0100`/`0.0101`).
+
+**The banks' own `config` blobs say why.** In `r8002`'s repaired leg — the grid the limit of record
+was read on, and the grid ① measured δ_cr on:
+
+| bank | `DNEFF` |
+|---|---|
+| repaired leg, `lcdm` | `0.04437234493939579` |
+| repaired leg, `cr` | **`None`** |
+| 60's `r8008` `lcdm` directions at `Σ = 0.30` | `0.04437234493939579` |
+| 60's `r8014` `cr` directions at `Σ = 0.30` | `0.04437234493939579` |
+
+`_live.solve` calls `camb.set_cosmology` without `nnu`, so the control sits at CAMB's own default,
+measured at `nnu = 3.044` — the `lcdm` value. **Moving the control's `N_eff` from `3.044` to `3.0`
+and nothing else is worth `0.5307 σ` and `28.971` of χ² at the `cr` centre: `62.64` per cent of
+δ_cr's own max norm there and `54.16` per cent of its χ².** The helium entry differs on paper and not
+in effect — `YHe` moved to the `cr` bank's value is worth `0.0000 σ`, CAMB's BBN value already
+equalling it. **The `N_eff` entry is the whole of it.**
+
+**And where the setting is matched, the residual nearly goes away:** `0.0873`–`0.1698 σ` rms at 60's
+eight `r8014` points, against `0.3074`–`0.3345` at the repaired leg's eight `Σ = 0` directions — two
+to three times smaller, and in the max norm `0.2788`–`0.7622` against `0.7959`–`0.9855`.
+
+⌗ *This also explains `(62)` ①, and narrows it rather than overturning it: the `lcdm` arm WAS banked
+at the control's `N_eff`, which is why its spectra came out as CAMB's. That agreement is real, and it
+is real for `lcdm` only — it was never a statement about the instrument, and I did not read it as one
+at the time either.*
+
+### ② AS ORDERED, WITH THE NUMBERS AND WITHOUT THE VERDICT
+
+⓪ᵇ's bar is copied from `b74a5ec06`, not re-chosen. It returns **REJECT on both readings** —
+`2.1793 σ` / `74.493` χ² fractional, `1.0113 σ` / `61.737` absolute, against ACCEPT at
+`0.10 / 1.0 / 0.10` and REJECT past `0.30 / 9.0` — and the advantage over the full `cr` spectrum is
+`0.4741` and `0.9748`, **below one**, which is what `②ᵇ`'s leave-one-out already indicated. **But I
+am not reporting that REJECT as the expansion's**, because it is dominated by the leg offset above.
+
+The one quantity an antisymmetric difference makes immune to a sign-independent offset is bar
+**(h)**'s own first-order drift ratio, and it reads:
+
+| direction | moves | on a response of | ratio | `lcdm` |
+|---|---|---|---|---|
+| `H0` | `0.2866 σ` | `0.2848` | `1.0062` | `2.58` |
+| `OM` | `0.1587 σ` | `0.1569` | `1.0119` | `2.64` |
+| `WB` | `0.0623 σ` | `0.0660` | `0.9436` | `1.81` |
+| `NS` | `0.0141 σ` | `0.0132` | **`1.0647`** | `2.25` |
+
+The bar asked for a ratio above `1` and the worst is `1.0647` — **`6.5` per cent above its own bar**.
+A sign-independent offset cancels out of an antisymmetric response exactly, but the offset's **own
+odd part across each `±` pair is unmeasured**, and at `6.5` per cent I will not call it either way
+across a setting change. **So (h) and (i) stay NOT MEASURED — now with their numbers reported rather
+than for want of a bank.** (i)'s narrow words ("does not return ACCEPT") are satisfied, and I am not
+counting that as held, because it is satisfied by the leg and not by the series.
+
+**The tally is unchanged: 2 HELD, 6 REFUTED, 2 NOT MEASURED.** Not one bar re-worded.
+
+### ③ REVISED — THE FIRST ASK IS A MATCHED REBANK, NOT A NEW SUM
+
+The construction is still **the absolute residual with a Σ-dependent response** — ① 's flatness says
+the direction stencil carries δ_cr an order of magnitude more easily than it carries the spectrum,
+and `②ᵇ` says `Σ` is where it fails. **But nothing should be fitted on the present `cr` banks**,
+because the quantity being emulated is in the majority a settings mismatch. In 60's solves, at
+`r8014`'s own measured `2100`–`2460` s a leg:
+
+| ask | points | instrument solves | one-wide | CAMB here |
+|---|---|---|---|---|
+| the matched rebank of ① 's whole set at `DNEFF = 0.04437234` | 14 | 28 | ≈ 17–19 h | 14 |
+| **the minimum that makes ② a within-setting difference** — the eight `Σ = 0` directions and the centre at `Σ = 0` and `0.30` | 10 | 20 | ≈ 12–14 h | 10 |
+| then the independent validation set, the eight `cr` directions at `Σ = 0.15` | 8 | 16 | ≈ 10 h | 8 |
+| and two further `cr` sum nodes between `0.30` and `0.60` | 2 | 4 | ≈ 2.5 h | 2 |
+
+**It still needs a validation set independent of its fitting set** — a response fitted on 60's
+`r8014` points is exact there by construction, the circularity `(62)` raised and you accepted — so
+one of `Σ = 0.15` and `Σ = 0.30` is the fitting set and the other the validation set, either way
+round. **No limit is read and no meV figure is claimed anywhere in this revision.**
+
+⌗ *No new register was written and none was needed: ⓪ᵇ's accept bar was registered at `b74a5ec06`
+before a line of ① existed, and (j) asked what ③ would say, so ③ is revised against what ② actually
+found rather than re-registered. The receipt is
+`receipts/P15_CR_cosmology/P15_the_cr_arms_two_banks_sit_at_different_n_eff_and_that_is_most_of_the_residual.py`
+— 37 arms, nothing failing, `COMPUTES: nothing` plus a `SCOPE` block, pins verified failable. `(63)`
+① 's own receipt and row are NOT withdrawn; I repaired its two count arms, which the new points
+broke, and brought its origin cell up to date.*
+
+**What is yours to rule.** Whether 60 is ordered the matched rebank — and whether the 14-point form
+or the 10-point minimum — and whether the repaired leg's `cr` arm should be treated as retired for
+δ-work until it is. `(55)` ② stays standing by.
+
+
 ## r8013+cc66.1 — ⛭ (63) ①: THE ARM'S RESIDUAL IS **FOUR TIMES** THE CONTROL'S (`0.8471` σ, `53.496` OF χ² AT THE `cr` CENTRE) AND STILL `20.39`, `18.64`, `30.04`, `72.67` AND `42.95` TIMES FLATTER THAN ITS OWN SPECTRUM — SO THE DIRECTIONS ARE THE CHEAP AXIS AND `Σ` IS THE DEAR ONE, WHICH IS THE **OPPOSITE** DIAGNOSIS FROM `lcdm`. SIX OF MY TEN BARS ARE REFUTED
 
 **Registered first, bars and all.** `PREDICTION.md` went up ALONE at `b74a5ec06`, before a line of

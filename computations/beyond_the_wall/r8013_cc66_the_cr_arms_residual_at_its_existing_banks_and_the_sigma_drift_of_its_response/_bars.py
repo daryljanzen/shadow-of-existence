@@ -7,8 +7,11 @@ expectations about how large and how rough δ_cr would be, and SIX OF THOSE SEVE
 `cr` arm's residual is four times `lcdm`'s and still an order of magnitude flatter than its own
 spectrum.  The bars are adjudicated as registered, not re-set to fit.
 
-A bar whose measurement ② would have supplied is NOT MEASURED, because 60's `r8014` `cr` bank has
-not landed -- not held, and not inferred from `lcdm`.
+60's `r8014` `cr` bank HAS now landed (`r8015`), so ② ran -- and ②ᶜ found that the repaired leg
+banks its two arms at DIFFERENT `DNEFF` (`lcdm` at 0.04437, `cr` at `None`) while 60's new bank sits
+at the `lcdm`/CAMB value.  ②'s comparison therefore straddles an N_eff change as well as a Σ change,
+and **(h) and (i) stay NOT MEASURED -- now WITH their numbers reported** rather than for want of a
+bank.  Neither is read as held on a comparison the register did not ask for.
 
     python3 _bars.py           writes `bars_cr.json`
 """
@@ -27,13 +30,27 @@ VERDICTS = []
 #: ③'s recommendation, stated here as DATA so that bar (j) is adjudicated against what ③ actually
 #: says and not against a paraphrase of it.  `RESULT.md` carries the same words.
 RECOMMENDATION = dict(
-    construction='the ABSOLUTE residual with a Σ-dependent response -- the first of the three 69 '
-                 'names -- because ① shows the direction stencil is the cheap axis on cr and the '
-                 'Σ axis is the dear one, which is the OPPOSITE diagnosis from lcdm',
+    construction='the ABSOLUTE residual with a Sigma-dependent response -- the first of the three 69 '
+                 'names -- because (1) shows the direction stencil is the cheap axis on cr and the '
+                 'Sigma axis is the dear one, which is the OPPOSITE diagnosis from lcdm',
+    precondition='BUT NOTHING SHOULD BE BUILT ON THE PRESENT cr BANKS AT ALL, because (2)c found '
+                 'the repaired leg banks its two arms at different DNEFF -- lcdm at 0.04437234, cr '
+                 'at None -- and the control is at CAMB\'s own 3.044, so delta_cr as (1) measured '
+                 'it is in the majority an N_eff mismatch and not the arm. The first ask is a '
+                 'MATCHED REBANK of the cr arm at DNEFF = 0.04437234, not a new sum',
+    rebank_points=14,
+    rebank_instrument_solves=28,
+    rebank_hours_one_wide='about 17 to 19 hours one-wide, at r8014\'s own 2100 to 2460 '
+                          'seconds a leg',
+    rebank_camb_solves_here=14,
+    minimum_for_item_two='10 of those 14 -- the eight Sigma = 0 directions and the centre at '
+                         'Sigma = 0 and 0.30 -- which with 60\'s r8014 points already banked makes '
+                         'the Sigma-drift a within-setting difference: 20 instrument solves, about '
+                         '12 to 14 hours one-wide',
     needs_independent_validation=True,
-    further_sum='the eight cr directions at a SECOND nonzero sum, Σ = 0.15, so that 60\'s r8014 '
-                'Σ = 0.30 points can be the fitting set and these the validation set, or the other '
-                'way round',
+    further_sum='AFTER the rebank, the eight cr directions at a SECOND nonzero sum, Sigma = 0.15, so '
+                'that 60\'s r8014 Sigma = 0.30 points can be the fitting set and these the '
+                'validation set, or the other way round',
     instrument_solves=16,
     camb_solves_here=8,
     also='two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst '
@@ -52,6 +69,8 @@ def main():
     D = json.load(io.open(os.path.join(HERE, 'delta_cr.json'), encoding='utf-8'))
     F = json.load(io.open(os.path.join(HERE, 'flatness_cr.json'), encoding='utf-8'))
     L = json.load(io.open(os.path.join(HERE, 'loo_cr.json'), encoding='utf-8'))
+    V = json.load(io.open(os.path.join(HERE, 'validation_cr.json'), encoding='utf-8'))
+    G = json.load(io.open(os.path.join(HERE, 'legs_cr.json'), encoding='utf-8'))
     P, S, FD = D['points'], F['size'], F['directions']
     c = S['centre']
     factors = {k: FD[k]['factor'] for k in KEYS4}
@@ -115,18 +134,41 @@ def main():
         'arm\'s departure is nearly constant across the stencil.' % (fmin, 100.0 / fmin))
 
     # ── (h) and (i) ────────────────────────────────────────────────────────────────────────────
-    why = ("② needs 60's cr directions at Σ = 0.30, ordered at r8014 and about nine hours of "
-           "instrument time. No such bank exists in the tree (checked by name and by glob under "
-           "computations/beyond_the_wall/bank/). Recorded as NOT MEASURED rather than inferred "
-           "from lcdm's 2.58, which (62) ④ already said could not be inherited.")
+    neff = G['moves'][0]
+    why = ("60's r8014 cr bank landed at r8015, so ② RAN -- but ②ᶜ found the repaired leg banks its "
+           "two arms at different DNEFF (lcdm 0.04437, cr None) while that new bank sits at the "
+           "lcdm/CAMB value, so the Sigma = 0 stencil and the Sigma = 0.30 points differ in N_eff "
+           "as well as in Sigma. Moving the CONTROL's N_eff from 3.044 to 3.0 and nothing else is "
+           "worth %.4f sigma and %.3f chi2 at the cr centre, %.1f%% of delta_cr's own max norm "
+           "there. The registered comparison is a Sigma-drift; this one is not it."
+           % (neff['max_sigma'], neff['chi2'], 100.0 * neff['share_of_delta_max']))
+    dr = max(V['drift'], key=lambda d: d['first_order_ratio'])
     bar('h', 'δ_cr\'s FIRST-ORDER RESPONSE DRIFTS BY MORE THAN ITS OWN SIZE between Σ = 0 and '
-        'Σ = 0.30, as it did by 2.58 on lcdm', 'NOT MEASURED', why)
+        'Σ = 0.30, as it did by 2.58 on lcdm', 'NOT MEASURED',
+        'the number IS reported: the worst first-order ratio is %.4f on %s (bar > 1.00, lcdm 2.58), '
+        'the response moving %.4f sigma on a response of %.4f, and all four keys read %s. A '
+        'sign-independent leg offset cancels exactly out of an antisymmetric response, but the '
+        'offset\'s OWN odd part across each +/- pair does not, and the ratio sits %.1f%% above its '
+        'own bar -- too close to call across a setting change. %s'
+        % (dr['first_order_ratio'], dr['key'], dr['first_order_drift_sigma'],
+           dr['first_order_scale_sigma'],
+           ', '.join('%s %.4f' % (d['key'], d['first_order_ratio']) for d in V['drift']),
+           100.0 * (dr['first_order_ratio'] - 1.0), why))
+    vf, va = V['verdict']['fractional'], V['verdict']['absolute']
     bar('i', 'AND ⓪ᵇ DOES NOT RETURN ACCEPT ON EITHER READING', 'NOT MEASURED',
-        why + ' ⛭ What CAN be read today is the Σ AXIS ALONE, out of sample, by holding each banked '
-        'sum node out of its own spline: %s over all six nodes and %s over the four interior ones, '
-        'worst interior %.4f σ and %.3f chi2. That is a DIAGNOSTIC and not this bar.'
-        % (L['verdict_sum_axis_only'], L['verdict_interior_only'],
-           L['worst_interior']['max_sigma'], L['worst_interior']['chi2']))
+        'the number IS reported: ⓪ᵇ returns %s on the fractional reading (worst %.4f sigma, %.3f '
+        'chi2, %.4f bandpower sigma) and %s on the absolute one (worst %.4f sigma, %.3f chi2, '
+        '%.4f bandpower sigma), against ACCEPT at 0.10 / 1.0 / 0.10 and REJECT past 0.30 / 9.0, and '
+        'the residual-over-spectrum factor is %.2f and %.2f -- BELOW ONE, so delta carries no '
+        'advantage over the full cr spectrum at these points. The narrow words of this bar are '
+        'satisfied, but the REJECT is dominated by the even offset between the two legs -- one '
+        'common vector, pairwise correlation %.4f to %.4f across the four directions, %.4f '
+        'sigma in max -- and NOT by the expansion, so it is not counted as held. %s'
+        % (vf['call'], vf['worst_max_sigma'], vf['worst_chi2'], vf['worst_bp_sigma'],
+           va['call'], va['worst_max_sigma'], va['worst_chi2'], va['worst_bp_sigma'],
+           vf['worst_factor_sigma'], va['worst_factor_sigma'],
+           V['common_even']['corr_lo'], V['common_even']['corr_hi'],
+           V['common_even']['max_sigma'], why))
 
     # ── (j) ────────────────────────────────────────────────────────────────────────────────────
     R = RECOMMENDATION
@@ -134,10 +176,15 @@ def main():
         'and therefore a further sum, with its solve count stated',
         'HELD' if (R['needs_independent_validation'] and R['further_sum']
                    and R['instrument_solves']) else 'REFUTED',
-        '③ recommends %s. It needs an independent validation set: %s -- %d instrument solves on '
-        '60\'s machine and %d CAMB solves here, plus %s (%d further instrument solves).'
-        % (R['construction'], R['further_sum'], R['instrument_solves'], R['camb_solves_here'],
-           R['also'], R['also_instrument_solves']))
+        '③ recommends %s. %s -- %d points, %d instrument solves, %s, and %d CAMB '
+        'solves here; the minimum for ② alone is %s. It then needs an independent validation set: '
+        '%s -- %d instrument solves on 60\'s machine and %d CAMB solves here, plus %s (%d further '
+        'instrument solves).'
+        % (R['construction'], R['precondition'], R['rebank_points'],
+           R['rebank_instrument_solves'], R['rebank_hours_one_wide'],
+           R['rebank_camb_solves_here'], R['minimum_for_item_two'], R['further_sum'],
+           R['instrument_solves'], R['camb_solves_here'], R['also'],
+           R['also_instrument_solves']))
 
     held = sum(1 for v in VERDICTS if v['verdict'] == 'HELD')
     ref = sum(1 for v in VERDICTS if v['verdict'] == 'REFUTED')
@@ -145,6 +192,9 @@ def main():
     print('\n  %d HELD, %d REFUTED, %d NOT MEASURED of %d bars' % (held, ref, nm, len(VERDICTS)))
     out = dict(revision='r8013', arm='cr', bars=VERDICTS, held=held, refuted=ref,
                not_measured=nm, recommendation=RECOMMENDATION,
+               second_item=dict(verdict=V['verdict'], drift=V['drift'],
+                                worst_first_order_ratio=V['worst_first_order_ratio'],
+                                legs_split=G['arms_split'], neff_move=G['moves'][0]),
                flatness=dict(parameters=factors, min_factor=fmin, min_key=fmin_k, sum=sfac))
     with io.open(os.path.join(HERE, 'bars_cr.json'), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(out, indent=1, sort_keys=True))

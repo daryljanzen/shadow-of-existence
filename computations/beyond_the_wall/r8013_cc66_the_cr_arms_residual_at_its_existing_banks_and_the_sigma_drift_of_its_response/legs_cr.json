@@ -1,0 +1,100 @@
+{
+ "arm": "cr",
+ "arms_split": true,
+ "banked": [
+  {
+   "DNEFF": 0.04437234493939579,
+   "MNU": 0.3,
+   "YHE": 0.2456699685624532,
+   "bank": "repaired leg, lcdm",
+   "file": "lcdm_S030.npz",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+  },
+  {
+   "DNEFF": null,
+   "MNU": 0.3,
+   "YHE": null,
+   "bank": "repaired leg, cr",
+   "file": "cr_S030.npz",
+   "instrument_blob": "661b45d3ec4ec512f28326a0f465a1068a9049c0"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "MNU": 0.3,
+   "YHE": 0.2456699685624532,
+   "bank": "60's r8008 lcdm dirs",
+   "file": "lcdm_H0p_S030.npz",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "MNU": 0.3,
+   "YHE": 0.24533711619192264,
+   "bank": "60's r8014 cr dirs",
+   "file": "cr_H0p_S030.npz",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+  }
+ ],
+ "camb_default": {
+  "nnu": 3.044,
+  "yhe": 0.2453376315121924
+ },
+ "delta_cr_centre": {
+  "chi2": 53.496,
+  "max_sigma": 0.8471
+ },
+ "diagnostic": true,
+ "item": "\u2461\u1d9c the repaired leg banks its two arms at different N_eff",
+ "matched_vs_split": {
+  "matched (60 r8014, \u03a3 = 0.30)": {
+   "chi2_hi": 25.590585419071285,
+   "chi2_lo": 6.050633063429785,
+   "max_sigma_hi": 0.7621814084066578,
+   "max_sigma_lo": 0.2787563195373727,
+   "n": 8,
+   "rms_hi": 0.1697986959433402,
+   "rms_lo": 0.08729095393292179
+  },
+  "split (repaired leg, \u03a3 = 0)": {
+   "chi2_hi": 68.43033433917415,
+   "chi2_lo": 52.107605362774315,
+   "max_sigma_hi": 0.9854570493738142,
+   "max_sigma_lo": 0.7959432279093857,
+   "n": 8,
+   "rms_hi": 0.3345365231622471,
+   "rms_lo": 0.3074121919322923
+  }
+ },
+ "moves": [
+  {
+   "chi2": 28.97100714533776,
+   "max_sigma": 0.530665122699377,
+   "move": "N_eff 3.044 -> 3.0",
+   "nnu": 3.0,
+   "share_of_delta_chi2": 0.5415546423160191,
+   "share_of_delta_max": 0.6264492063503447,
+   "yhe": 0.24474817899878573
+  },
+  {
+   "chi2": 1.0184585898305013e-08,
+   "max_sigma": 1.8130579436921707e-05,
+   "move": "YHe -> the cr bank's 0.2453371",
+   "nnu": 3.044,
+   "share_of_delta_chi2": 1.9038032560013855e-10,
+   "share_of_delta_max": 2.1403115850456508e-05,
+   "yhe": 0.24533711619192264
+  },
+  {
+   "chi2": 28.179214181759185,
+   "max_sigma": 0.5210153943541342,
+   "move": "both",
+   "nnu": 3.0,
+   "share_of_delta_chi2": 0.5267536672229547,
+   "share_of_delta_max": 0.61505771969559,
+   "yhe": 0.24533711619192264
+  }
+ ],
+ "r8014_closes_it": true,
+ "registered_bar": false,
+ "revision": "r8013"
+}
