@@ -369,7 +369,10 @@ for _n in sorted(_S):
 _absent = [_k for _k in _sample_keys if _k not in _rows_then]
 #: r7795 (69): a row RE-POINTED because its paper was rewritten (P15/P7 on one rate, r7767-r7789) is not a verdict on
 #:   this sample; its key moves to the new literal and its note says so, so it is excluded by that note.
-_REPOINT = 'rewritten on one rate; re-pointed to the sentence that replaced it'
+#: the chat seat (72): the marker is the general clause, so any row whose paper sentence was rewritten and whose
+#:   key moved to the replacement is excluded the same way; the r7795 rows carry it and still match.  First use
+#:   beyond r7795: P16's homogeneous-shear clause, corrected (linearised Bianchi IX is one chirality of L = 2).
+_REPOINT = 're-pointed to the sentence that replaced it'
 _verdicted = [_k for _k in _sample_keys if _rows_now.get(_k) != _rows_then.get(_k)
               and not any(_REPOINT in _v and _v.split('\t')[0] == _k[0] for _v in _rows_now.values()
                           if _rows_then.get(_k) and _v.split('\t')[6:7] and _rows_then[_k].split('\t')[6] in _v)]
