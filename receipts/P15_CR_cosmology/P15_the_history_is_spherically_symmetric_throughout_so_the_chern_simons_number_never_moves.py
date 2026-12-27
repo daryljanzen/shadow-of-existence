@@ -48,8 +48,8 @@ independent things fix it, and the third is the one that cannot be argued around
   (iii) ** The two members are not even in the same class: the twisted member's transverse block is
        a TORUS and the history's spatial sections are a closed S^3. **  P11 builds the Gowdy member
        on "the torus block", residual T^2; P15's layer is "the closed S^3", whose "tensor tower
-       starts at L = 2 and has no k = 0 member".  P16 draws the consequence itself: a homogeneous
-       shear "would be a change of background class, from FRW to Bianchi IX".  ** Different
+       starts at L = 2 and has no k = 0 member".  P16 draws the consequence itself: a shear of the
+       flat, Bianchi I kind "has no counterpart on a closed ball".  ** Different
        topology is not a deformation, so no path through the cut family joins them. **
 
 Q2 -- NO TWIST ANYWHERE ON THE PATH, AND THE PERTURBATIVE LEVEL IS ANSWERED TOO, NOT WAVED AT.  The
