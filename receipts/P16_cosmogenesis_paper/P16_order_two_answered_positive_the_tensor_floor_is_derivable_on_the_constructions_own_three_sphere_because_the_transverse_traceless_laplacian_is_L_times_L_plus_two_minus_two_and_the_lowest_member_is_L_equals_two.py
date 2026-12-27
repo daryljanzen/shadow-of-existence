@@ -401,9 +401,10 @@ gate("Ⓓ④  and each degree is assembled from TWO EQUAL HALVES at the two leve
 
 gate("Ⓓ⑤  ⛭⛭⛭ SO THE `$k=0$` MEMBER IS ABSENT BY ARITHMETIC AND NOT BY FIAT: `$k^2=L(L+2)-2=0$`"
      " requires `$L(L+2)=2$`, and no non-negative integer satisfies it -- the nearest members are"
-     " `$-2$` at `$L=0$` and `$1$` at `$L=1$`.  ** The homogeneous shear has no tensor mode to be,"
-     " which is exactly what the paper's clause says -- and the clause is READ here, inside the gate"
-     " that discharges it, rather than recalled beside it **",
+     " `$-2$` at `$L=0$` and `$1$` at `$L=1$`.  ** So a shear of the flat, Bianchi I kind, with no"
+     " restoring term, has no counterpart on this sphere, which is what the paper's clause says --"
+     " and the clause is READ here, inside the gate that discharges it, rather than recalled beside"
+     " it **",
      not any(Lv * (Lv + 2) == 2 for Lv in range(0, 200))
      and 0 * 2 - 2 == -2 and 1 * 3 - 2 == 1
      and sp.Integer(0) not in DEG
@@ -416,12 +417,18 @@ gate("Ⓔ①  the sentence this order names is in `P16` verbatim, read from the 
      " remembered, and it is the one the derivation above discharges",
      'the $S^3$ tensor tower starts at $L=2$ and has no $k=0$ member' in PAPER)
 
-gate("Ⓔ②  and the paper uses it for exactly what the derivation supports -- that a genuinely"
-     " homogeneous shear is not a perturbation of the closed ball but a change of background CLASS"
-     " -- so the floor is load-bearing for a scope statement and the receipt reaches it",
-     'a genuinely homogeneous shear is not a perturbation of a closed ball at all' in PAPER
-     and 'd be a change of background class' in PAPER
-     and 'd be a change of background class, from FRW to Bianchi~IX' in PAPER)
+gate("Ⓔ②  and the paper uses it for exactly what the derivation supports.  ** The homogeneous"
+     " anisotropy a closed ball carries is Bianchi IX's, homogeneous under one SU(2) factor, and at"
+     " linear order it is the level `$2j=0$` of this instrument: the five symmetric traceless tensors"
+     " with constant components in the left-invariant frame.  Ⓒ① gives that level dimension `$5$` and"
+     " Ⓒ② gives it the single eigenvalue `$6$`, so those five are one chirality of `$L=2$` -- a member"
+     " of the tower, not a change of background.  Only the flat (Bianchi I) shear is absent, and the"
+     " paper says both **",
+     LEVELS[0]['full'] == 5
+     and list(LEVELS[0]['spec'].keys()) == [sp.Integer(6)]
+     and 'Bianchi~I kind has no counterpart on a closed ball' in PAPER
+     and 'the five symmetric traceless tensors with constant components in the left-invariant frame are transverse, and their eigenvalue is $6$, which is $L=2$' in PAPER
+     and 'the background becomes Bianchi~IX only if that member grows nonlinear' in PAPER)
 
 gate("Ⓔ③  and the paper's adjacent step is the one that makes the floor matter: at `$k=0$` the"
      " tensor equation gives a CONSTANT shear, so the Bianchi shear IS the long-wavelength tensor"

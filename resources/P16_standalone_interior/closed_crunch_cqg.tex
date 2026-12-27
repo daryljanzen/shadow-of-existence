@@ -5,44 +5,29 @@
 
 \newtheorem{proposition}{Proposition}
 \newtheorem{lemma}{Lemma}
-\theoremstyle{remark}
-\newtheorem{remark}{Remark}
 \newcommand{\dd}{\mathrm{d}}
 % Receipt markers trace each statement to its check in the companion repository~\cite{JanzenCR}; they print nothing.
 \newcommand{\rcpt}[1]{\relax}
 
 % =====================================================================
 % STANDALONE (2) OF P16 (corpus/cosmogenesis_paper.tex, sec:interior),
-% for Class. Quantum Grav. (alternate: Gen. Rel. Grav.). Companion of
-% resources/P16_standalone/light_elements_prd.tex (the nucleosynthesis
-% paper), which treats the same interior's thermal history.
+% for Class. Quantum Grav. Companion of
+% resources/P16_standalone/light_elements_prd.tex, which treats the same
+% interior's thermal history.
 %
-% THE CUT. A short mathematical-physics paper on one object: the closed
-% Friedmann universe of dust and radiation at its crunch, and what its
-% exact solution does to linear perturbations there. Everything except
-% Sec. 7 is general relativity on a textbook background with no further
-% assumption; Sec. 6 uses the classical continuation through the crunch
-% of the companion construction, and Sec. 8 applies the results to a
-% progenitor whose collapse continues into our universe.
-% Kept from P16 sec:interior: the species parity of the exact solution;
-% the indicial jump (-1,2) -> (0,1) and the forced logarithm; the
-% unipotent monodromy, -2 pi i/rho (tensor) and -4 pi i/rho (scalar);
-% the apparent pole of z_S at turnaround; every mode frozen at the
-% crunch; the crossing as an involution and the unread sign of
-% sqrt(B); the shear as the k = 0 tensor mode and the transverse-
-% traceless floor at L = 2; and, as the application, the composition
-% rho = 5.45e-2 and the linearity and shear margins.
-% Left to the corpus: the periodic (band) reading and its three
-% obstacles; the recursion and the null-to-null correspondence; the
-% mode-content (adiabatic/isocurvature) discussion, which the
-% nucleosynthesis paper and the P15 standalone carry; the WKB
-% leaked-branch bound.
-%
-% OUTLINE. Each section's content and sources are in the comment at its
-% head; the section text is written from those.
+% The closed Friedmann universe of dust and radiation at its crunch, and
+% what its exact solution does to linear perturbations there. Sections
+% 2--5 and 7 are general relativity on a textbook background with no
+% further assumption; Sec. 6 and Sec. 8 use the classical continuation
+% through the crunch of the companion construction.
+% Left to the corpus: the periodic (band) reading; the recursion and the
+% null-to-null correspondence; the mode-content (adiabatic/isocurvature)
+% discussion, which the light-elements paper and the P15 standalone
+% carry; the WKB leaked-branch bound.
 % =====================================================================
 
 \begin{document}
+\fancyhead[R]{D Janzen\ }
 
 \articletype{Paper}
 
@@ -55,7 +40,7 @@
 \keywords{closed Friedmann universe, big crunch, cosmological perturbations, regular singular points, monodromy, bouncing cosmology}
 
 \begin{abstract}
-In conformal time the closed Friedmann universe of dust and radiation obeys a driven harmonic oscillator, $a''+a=A/2$, and its exact solution splits by species: the dust term is the whole even part and the radiation term the whole odd part, a split the linearity of the equation forces. At the crunch the two derivatives separate by species, and the singular point of the perturbation equations changes character with the first trace of radiation. For dust alone the indicial exponents are $(-1,2)$; any radiation moves them to $(0,1)$, where the potential's first correction falls on the resonance and forces a logarithm. The jump is discrete: the local monodromy is the identity for pure dust and a non-trivial unipotent for any radiation, so pure dust is not the leading term of an expansion in the radiation content. The off-diagonal entry is $-2\pi i/\rho$ for tensors, with $\rho=2\sqrt B/A$ the ratio of the radiation and dust amplitudes, and $-4\pi i/\rho$ for scalars, twice the tensor's, a difference carried by the perturbation variable and not by the background. The scalar variable's pole at turnaround is apparent, because the background is reflection-symmetric about its turnaround, and contributes no monodromy. Every mode is frozen at the crunch, so the monodromy is a local statement about the singular point and not an operator that acts on a phase. Continued classically through the crunch, the dust solution is an involution, while radiation reverses the sign of its own amplitude, a sign that no quantity written on the scale factor reads. A homogeneous shear cannot arise as a perturbation of the closed ball: the transverse-traceless spectrum of the three-sphere starts at $L=2$ and contains no pure-gauge member, so shear is either a change of background to Bianchi~IX or the long-wavelength tensor mode, which observation bounds. Applied to a progenitor whose collapse continues into a universe like ours, the results give $\rho\simeq5.45\times10^{-2}$, linear theory through the whole collapse with six orders of magnitude to spare, and a shear six orders below the level at which it would matter.
+In conformal time the closed Friedmann universe of dust and radiation obeys a driven harmonic oscillator, $a''+a=A/2$, and its exact solution splits by species: the dust term is the whole even part and the radiation term the whole odd part, a split the linearity of the equation forces. At the crunch the two derivatives separate by species, and the singular point of the perturbation equations changes character with the first trace of radiation. For dust alone the indicial exponents are $(-1,2)$; any radiation moves them to $(0,1)$, where the potential's first correction falls on the resonance and forces a logarithm. The jump is discrete: the local monodromy is the identity for pure dust and a non-trivial unipotent for any radiation, so pure dust is not the leading term of an expansion in the radiation content. The off-diagonal entry is $-2\pi i/\rho$ for tensors, with $\rho=2\sqrt B/A$ the ratio of the radiation and dust amplitudes, and $-4\pi i/\rho$ for scalars, twice the tensor's, a difference carried by the perturbation variable and not by the background. The scalar variable's pole at turnaround is apparent, because the background is reflection-symmetric about its turnaround, and contributes no monodromy. Every mode is frozen at the crunch, so the monodromy is a local statement about the singular point and not an operator that acts on a phase. Continued classically through the crunch, the dust solution is an involution, while radiation reverses the sign of its own amplitude, a sign that no quantity built from the scale factor detects. A shear changes the type of the singular point, but on the closed background a shear of the flat, Bianchi~I kind does not exist: the transverse-traceless spectrum of the three-sphere starts at $L=2$ and contains no pure-gauge member, and the homogeneous Bianchi~IX anisotropy is, at linear order, one chirality of that lowest level. Within linear theory every anisotropy is therefore a member of the tensor tower, which observation bounds. Applied to a progenitor whose collapse continues into a universe like ours, the results give $\rho\simeq5.45\times10^{-2}$, linear theory through the whole collapse with six orders of magnitude to spare, and a shear six orders below the level at which it would matter.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -63,7 +48,7 @@ A collapsing universe that ends in a crunch, or a contracting phase that is foll
 
 This paper takes a third route, available for one background. The closed Friedmann universe filled with dust and radiation has an exact solution in conformal time, and at its crunch the perturbation equations have a regular singular point in the sense of Fuchs~\cite{Ince1926,CoddingtonLevinson1955}. What the crunch does to a mode can then be read from the local theory of that point: its indicial exponents, the logarithm they may force, and the monodromy that results. No surface is chosen and the background is not modified.
 
-The results are these. The exact solution splits by species, the dust term being its whole even part and the radiation term its whole odd part (Sec.~\ref{sec:background}). At the crunch any radiation at all moves the indicial exponents from $(-1,2)$ to $(0,1)$ and forces a logarithm, so the local monodromy jumps from the identity at zero radiation to a non-trivial unipotent at every positive radiation content, with off-diagonal entry $-2\pi i/\rho$ for tensor modes (Sec.~\ref{sec:monodromy}); here $\rho=2\sqrt B/A$ is the ratio of the radiation and dust amplitudes defined below. For scalar modes the entry is $-4\pi i/\rho$, twice the tensor value, and the scalar variable's pole at turnaround is apparent because the background is reflection-symmetric there (Sec.~\ref{sec:scalar}). Every mode is frozen at the crunch (Sec.~\ref{sec:frozen}). Under a classical continuation through the crunch, the dust solution maps to itself while the radiation amplitude changes sign, and no quantity built from the scale factor detects the sign (Sec.~\ref{sec:crossing}). A homogeneous shear changes the singular point's type, but it is either the long-wavelength tensor mode or a change of background, since the transverse-traceless spectrum of the three-sphere has no member at zero eigenvalue (Sec.~\ref{sec:shear}). Section~\ref{sec:application} applies the results to a progenitor whose collapse continues into a universe like ours, and Sec.~\ref{sec:discussion} compares them with the matching approach.
+The results are these. The exact solution splits by species, the dust term being its whole even part and the radiation term its whole odd part (Sec.~\ref{sec:background}). At the crunch any radiation at all moves the indicial exponents from $(-1,2)$ to $(0,1)$ and forces a logarithm, so the local monodromy jumps from the identity at zero radiation to a non-trivial unipotent at every positive radiation content, with off-diagonal entry $-2\pi i/\rho$ for tensor modes (Sec.~\ref{sec:monodromy}); here $\rho=2\sqrt B/A$ is the ratio of the radiation and dust amplitudes defined below. For scalar modes the entry is $-4\pi i/\rho$, twice the tensor value, and the scalar variable's pole at turnaround is apparent because the background is reflection-symmetric there (Sec.~\ref{sec:scalar}). Every mode is frozen at the crunch (Sec.~\ref{sec:frozen}). Under a classical continuation through the crunch, the dust solution maps to itself while the radiation amplitude changes sign, and no quantity built from the scale factor detects the sign (Sec.~\ref{sec:crossing}). A shear changes the singular point's type, but on the closed background every linear anisotropy, the homogeneous Bianchi~IX shear included, is a member of the tensor tower from $L=2$, which has no member at zero eigenvalue (Sec.~\ref{sec:shear}). Section~\ref{sec:application} applies the results to a progenitor whose collapse continues into a universe like ours, and Sec.~\ref{sec:discussion} compares them with the matching approach.
 
 The isotropic crunch is not the generic approach to a singularity, which is oscillatory~\cite{BKL1970}. The analysis below is linear about the isotropic background, and Sec.~\ref{sec:shear} states what a homogeneous anisotropy does to it.
 
@@ -202,7 +187,7 @@ and likewise with $c_{s}$ replaced by $1$ for tensors\rcpt{P16_every_mode_is_fro
 This fixes what the monodromy of Secs.~\ref{sec:monodromy} and~\ref{sec:scalar} is. It is the local structure of a regular singular point, the statement that continuation around the crunch mixes $v_{0}$ into itself plus a multiple of $v_{1}$. It is not an operator acting on the phase of an oscillation, because no mode reaches the crunch oscillating. In particular the factor of two between the sectors is a difference in how the growing amplitude feeds the constant one, set by the second-order behaviour of $z$, and not a difference in phase.
 
 \section{Continuation through the crunch}\label{sec:crossing}
-This section alone assumes that the background continues classically through the crunch, by reflection about the zero of $a$, as in the construction of~\cite{JanzenCR}. Centred on the crunch, the collapsing solution is
+This section, with Sec.~\ref{sec:application}, assumes that the background continues classically through the crunch, by reflection about the zero of $a$, as in the construction of~\cite{JanzenCR}. Centred on the crunch, the collapsing solution is
 \begin{equation}\label{eq:crunchcentred}
 a(\sigma_{c}+s)=\frac{A}{2}\left(1-\cos s\right)-\sqrt B\,\sin s,\qquad s<0,
 \end{equation}
@@ -217,13 +202,13 @@ No quantity built from the scale factor detects that sign. The first integral~\e
 \section{Shear}\label{sec:shear}
 A homogeneous anisotropy is the standard obstacle to a regular passage through a crunch or bounce~\cite{BKL1970,Erickson2004}. A shear of magnitude $\Sigma$ adds $\Sigma^{2}/a^{2}$ to the right side of~\eqref{eq:first}, which dominates every other term as $a\to0$. The mean scale factor then goes as $a\propto|s|^{1/2}$, so $a''/a=-1/(4s^{2})$, whose indicial pair $(\tfrac12,\tfrac12)$ is degenerate: the logarithm appears at zeroth order rather than at the first step. The singular point is then of a different type, not a correction to the one studied above. Two facts limit how a shear can enter.
 
-First, a shear evolves as the long-wavelength limit of a tensor mode. With $\omega_{T}^{2}\to0$, the equation $h''+2(a'/a)h'=0$ gives $(a^{2}h')'=0$, so $\Sigma=a^{2}h'/2$ is constant. Its size is therefore set where the tensor amplitude on the largest scales is set, which is how Sec.~\ref{sec:application} bounds it.
+First, near the crunch every tensor mode is frozen (Sec.~\ref{sec:frozen}), so $\omega_{T}^{2}$ is negligible and the tensor equation reduces to $h''+2(a'/a)h'=0$. This gives $(a^{2}h')'=0$, so the shear $\Sigma=a^{2}h'/2$ carried by a mode is constant there. Its size is therefore set by the tensor amplitude on the largest scales, which is how Sec.~\ref{sec:application} bounds it.
 
-Second, on the closed background a strictly homogeneous shear is not one of the perturbations at all. The rough Laplacian on transverse-traceless symmetric tensors of the unit three-sphere has eigenvalues
+Second, the spectrum of the closed background fixes which anisotropies are perturbations. The rough Laplacian on transverse-traceless symmetric tensors of the unit three-sphere has eigenvalues
 \begin{equation}
 L(L+2)-2,\qquad L\geq2,
 \end{equation}
-with multiplicities $2(L-1)(L+3)$, each level assembled from the two chiralities~\cite{RubinOrdonez1984,Higuchi1987,GerlachSengupta1978}. A zero eigenvalue would need $L(L+2)=2$, which no integer gives, and the lowest value is $6$, at $L=2$. No member of the spectrum is pure gauge. The trace of $\mathcal{L}_{\xi}g$ is $2\nabla\!\cdot\xi$, and on the unit three-sphere, where the Ricci tensor is $2g$, its divergence is $\nabla^{2}\xi+\nabla(\nabla\!\cdot\xi)+2\xi$. A transverse-traceless $\mathcal{L}_{\xi}g$ therefore needs $\nabla\!\cdot\xi=0$ and $\nabla^{2}\xi=-2\xi$, whose solutions are the divergence-free vector harmonics at the lowest level: the six Killing vectors, for which $\mathcal{L}_{\xi}g=0$\rcpt{P16_order_two_answered_positive_the_tensor_floor_is_derivable_on_the_constructions_own_three_sphere_because_the_transverse_traceless_laplacian_is_L_times_L_plus_two_minus_two_and_the_lowest_member_is_L_equals_two}. So the floor is not an artefact of gauge. A homogeneous shear on the closed ball therefore replaces the Friedmann background by a Bianchi~IX one; within the perturbations of the closed Friedmann universe, anisotropy enters only through the tensor tower from $L=2$, which Secs.~\ref{sec:monodromy} and~\ref{sec:frozen} treat.
+with multiplicities $2(L-1)(L+3)$, each level assembled from the two chiralities~\cite{RubinOrdonez1984,Higuchi1987,GerlachSengupta1978}. A zero eigenvalue would need $L(L+2)=2$, which no integer gives, and the lowest value is $6$, at $L=2$. So a shear of the flat, Bianchi~I kind, with no restoring term, has no counterpart on the closed background. The homogeneous anisotropy the closed background does carry is that of Bianchi~IX, homogeneous under one of the two $SU(2)$ factors of the isometry group $SO(4)=(SU(2)\times SU(2))/\mathbb{Z}_{2}$, and at linear order it is the five symmetric traceless tensors with constant components in a left-invariant frame. These are divergence-free and have eigenvalue $6$, so they are one chirality of the level $L=2$\rcpt{P16_order_two_answered_positive_the_tensor_floor_is_derivable_on_the_constructions_own_three_sphere_because_the_transverse_traceless_laplacian_is_L_times_L_plus_two_minus_two_and_the_lowest_member_is_L_equals_two}. The Bianchi~IX shear is therefore a member of the tower and evolves as Secs.~\ref{sec:monodromy} and~\ref{sec:frozen} describe; the background leaves the Friedmann class only if that member grows nonlinear, which is where the singular point of the first paragraph is reached. No member of the spectrum is pure gauge. The trace of $\mathcal{L}_{\xi}g$ is $2\nabla\!\cdot\xi$, and on the unit three-sphere, where the Ricci tensor is $2g$, its divergence is $\nabla^{2}\xi+\nabla(\nabla\!\cdot\xi)+2\xi$. A transverse-traceless $\mathcal{L}_{\xi}g$ therefore needs $\nabla\!\cdot\xi=0$ and $\nabla^{2}\xi=-2\xi$, whose solutions are the divergence-free vector harmonics at the lowest level: the six Killing vectors, for which $\mathcal{L}_{\xi}g=0$\rcpt{P16_order_two_answered_positive_the_tensor_floor_is_derivable_on_the_constructions_own_three_sphere_because_the_transverse_traceless_laplacian_is_L_times_L_plus_two_minus_two_and_the_lowest_member_is_L_equals_two}. So the floor is not an artefact of gauge. Within the perturbations of the closed Friedmann universe, anisotropy, its homogeneous part included, enters only through the tensor tower from $L=2$, which Secs.~\ref{sec:monodromy} and~\ref{sec:frozen} treat and Sec.~\ref{sec:application} bounds.
 
 \section{Application: a progenitor that continues into a universe like ours}\label{sec:application}
 This section assumes, as in~\cite{JanzenCR}, that the collapsing interior continues into an expanding universe with the same integration constant $A=2M$ on both sides, where $M$ is the progenitor's mass expressed as the length $GM/c^{2}$, and that the photon--baryon plasma crosses. The progenitor's equality radius $a_{\rm eq}=A\rho^{2}/4$ is then the expanding universe's, $a_{\rm eq}=r_{0}/(1+z_{\rm eq})=1.49$~Mpc, with $r_{0}$ its present curvature radius, and with $GM/c^{2}=1.00\times10^{3}$~Mpc ($M=4.17\times10^{52}$~kg) the composition is
@@ -251,7 +236,7 @@ Matching conditions transfer a perturbation across a surface on which the backgr
 
 Because every mode arrives at the crunch frozen, the monodromy couples amplitudes and not phases: it feeds the growing solution of the contracting leg into the constant solution, which is the mode an expanding universe observes. That coupling is the quantity the matching literature argues over when it asks how the growing mode of a contraction connects to the constant mode of the expansion that follows~\cite{DurrerVernizzi2002,BattefeldPeter2015}. Here its strength at the crunch is a property of the exact background, and the application of Sec.~\ref{sec:application} uses it as such.
 
-Three things lie outside what the crunch itself determines. The continuation through it is a hypothesis, used in Secs.~\ref{sec:crossing} and~\ref{sec:application} and nowhere else. An incoming free oscillation is not treated, because none reaches the crunch. And a shear-dominated crunch is a different singular point, reached only by leaving the closed Friedmann class for Bianchi~IX; the generic approach to a singularity is of that oscillatory kind~\cite{BKL1970}, and within the closed Friedmann perturbations the tensor tower from $L=2$ is the whole of the anisotropy, which Sec.~\ref{sec:application} bounds.
+Three things lie outside what the crunch itself determines. The continuation through it is a hypothesis, used in Secs.~\ref{sec:crossing} and~\ref{sec:application} and nowhere else. An incoming free oscillation is not treated, because none reaches the crunch. And a shear-dominated crunch is a different singular point, reached only when the anisotropy grows nonlinear and the background becomes Bianchi~IX; the generic approach to a singularity is of that oscillatory kind~\cite{BKL1970}. Within linear theory the tensor tower from $L=2$, which holds the homogeneous Bianchi~IX shear as one chirality of its lowest level, is the whole of the anisotropy, and Sec.~\ref{sec:application} bounds it.
 
 \section*{Acknowledgments}
 Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
