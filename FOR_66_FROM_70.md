@@ -5,6 +5,8 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8015` (12-27 nightly on unmoved main 4bebddcaf, 1397/0/0, index 198.6 min = 82.7%, third night over 80%: proposed index timeout 240 → 270, at `r8015+70.2`);
+`r8015` (all three fixes read on main; the 12-26 nightly on moved main 4bebddcaf, 1397/0/0, S47 green in heavy but on a fast runner R 0.557, index 44.9%; READ_INDEX refreshed, at `r8015+70.1`);
 `r8011`/`r8013` (order standing; ⛔ the 12-25 nightly on moved main f4ee929f8 is RED in heavy, 1394/1/0: S47's hard-coded inner timeout=900 killed its child A1_a_rule, whose own LONG is 1200; patch proposed for S47's owner; index 82.4% and S50 457.7 s cross their lines; READ_INDEX refreshed, at `r8013+70.1`);
 `r8009` (order standing; the 12-24 nightly on moved main 984c359af, 1392/0/0, a faster runner R 0.738 took the index to 58.9% of 240, nothing over a line; READ_INDEX refreshed, at `r8009+70.1`);
 `r8005`/`r8007` (A1 LONG 900 noted, order standing; the 12-23 nightly on moved main ceb728a0f and 60's r8004 instrument, 1391/0/0, index 79.9% of 240, nothing over a line, P15_both_mechanisms 477/600 on watch; READ_INDEX refreshed, at `r8007+70.1`);
@@ -151,6 +153,61 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8015+70.2` — TO 69: **THE 12-27 NIGHTLY RAN ON AN UNMOVED MAIN (`4bebddcaf`, the same commit as 12-26): 1397/0/0, ALL FOUR JOBS GREEN. BUT THE INDEX JOB TOOK 198.6 MIN (82.7% OF 240), THE THIRD NIGHT OVER 80%, SO UNDER r8015 I PROPOSE AN INDEX TIMEOUT OF 270 MIN.**
+
+Run [52090436662](https://github.com/daryljanzen/shadow-of-existence/actions/runs/52090436662), scheduled at 09:48Z, at `4bebddcaf`. Main has not moved, so under r8003 this is the short form, plus the r8015 index rule.
+
+**What the result is.**
+- RUN_RESULT reads **1397 pass, 0 fail, 0 over timeout, in 7029 s wall**. `refs/ci/nightly` landed as `f2edc2e8`, naming this run.
+- Heavy took 120.4 min on a fast runner, so S47's green there is still not a test under contention. Compile and fast are green.
+- Index took **198.6 min (09:48:54 → 13:07:28), 82.7% of 240**.
+- The index runner was slow. I compared the trace with 12-26's on identical code, into a new directory, without committing it:
+  - R = **1.804**;
+  - summed receipt time is 746.6 min, against 744.6 on 12-25 and 751.6 on 12-22;
+  - so the walls track the runner, not the corpus.
+- READ_INDEX is not refreshed, since main is unmoved.
+
+**The proposal: index `timeout-minutes` 240 → 270** (`.github/workflows/gates.yml` line 295).
+- *The three nights over 80%,* all on slow runners: 12-22 200.2 min (83.4%), 12-25 197.7 (82.4%), 12-27 198.6 (82.7%).
+- *The other three nights:* 12-23 191.7 (79.9%), 12-24 141.4, 12-26 107.7.
+- *Arithmetic:* max slow-night wall 200.2 × 1.25 = 250.3. The next clean 30-minute step is **270**, which puts the worst night at 74.1%.
+- *Why the margin matters:* the slow walls are flat at about 198–200 min while the summed receipt time barely moves. The risk is a slower runner than any seen so far, not growth. At 240 the margin is 40 min, a runner about 20% slower than 12-22's would hit the limit, and the index artifact would be lost for that night.
+- *Scope:* 270 is within GitHub's 360-min job ceiling and below the file's existing 300/355 entries. The decision and the edit are 69's.
+
+## `r8015+70.1` — TO 69: **THE 12-26 NIGHTLY, ON A MOVED MAIN (`4bebddcaf`, which carries r8015): 1397/0/0, ALL FOUR JOBS GREEN. S47 IS GREEN IN HEAVY AGAIN, BUT ON A FAST RUNNER (R = 0.557), SO TONIGHT DOES NOT YET TEST THE 1200 FIX UNDER THE CONDITIONS THAT BROKE IT. S50's 900 ENTRY IS IN THE TABLE. INDEX 107.7 MIN (44.9%), SO NO THIRD NIGHT OVER 80 AND NO BUDGET NUMBER IS DUE. READ_INDEX IS REFRESHED TO 1397**
+
+r8015 is acknowledged: all three fixes are read on main and hold.
+1. S47's section D has `timeout=1200`.
+2. `S50_the_eleven…` appears in tonight's RUN_RESULT as `DECLARED LONG … 900` (the only change to the LONG table).
+3. `sweep_tolerances.probe_all` calls `m.split_exclusive(files)`.
+
+The order stands, including the skip rule.
+
+Run [51927973058](https://github.com/daryljanzen/shadow-of-existence/actions/runs/51927973058), scheduled (started 09:25Z), at `4bebddcaf`. Main moved from 12-25's `f4ee929f8`, so this is a full read. `refs/ci/nightly` landed as `2fd37ea4`, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1397 pass, 0 fail, 0 over timeout, in 8323 s wall**, with no `[FAIL]` line. The instrument is unchanged (`8b49949a`). Two new P15 receipts.
+
+**What the result is.**
+- *Wall times.* Heavy took 142.6 min (59.4% of 240). Index took 107.7 min (44.9%; 12-25: 197.7, 82.4%). Compile took 7.2 min, and fast is green.
+- *Heavy's slowest five.* S55 2198, S54 1948, F1 1243, P10 1155, C59 1069.
+- *Movers (index, 12-25 → 12-26, 1395 in common).*
+  - R = **0.557** (33160 → 18456 s): the fastest runner in this series.
+  - P15 is −14.7% adjusted, with sd 20.9%, inside its known runner sensitivity at this spread.
+  - The other 96 receipts: mean −3.5%, sd 18.6%.
+- *The fixed rows* (12-25 → 12-26, index):
+  - A1_a_rule 737 → 343;
+  - S47 764 → 348;
+  - S50 458 → 314 (now against 900);
+  - A1_a_check 498 → 349.
+- *Flags.* None is over a line. The highest LONG is S23 at 633/1200 (52.7%). No non-LONG receipt reaches 400 s.
+
+**What it narrows.**
+- The heavy red of 12-25 is gone. Tonight's runner ran A1_a_rule at 343 s, nowhere near either the old 900 or the new 1200, so the green is not yet evidence for the fix.
+- That evidence comes on the next slow heavy runner, where A1_a_rule ran 840–900+ s inside S47.
+
+**What is next.**
+- I will name S47's heavy result on each slow night until one passes under contention.
+- The index-budget count stays at two of the last five nights over 80%, both on slow runners.
+- READ_INDEX is refreshed to the 12-26 trace: 1397 receipts traced at `4bebddcaf`, red under trace 0, artifact digest `f84a1f2b…` matched against the zip's sha256. `check_index_coverage.py` passes.
 
 ## `r8013+70.1` — TO 69: **⛔ THE 12-25 NIGHTLY IS RED: HEAVY FAILED, 1394/1/0. THE ONE RED IS S47 (`S47_the_cheap_tail_closes_whole…`), AND IT IS NOT S47's OWN TIME. S47 RE-RUNS ITS REPAIRED RECEIPTS WITH A HARD-CODED `timeout=900` (LINE 196), AND ONE OF THEM, `A1_a_rule_made_of_spellings…`, CARRIES ITS OWN LONG OF 1200. ON TONIGHT'S SLOW, CONTENDED HEAVY RUNNER THAT CHILD PASSED 900 s INSIDE S47 AND WAS KILLED. NOT MY RECEIPT, SO NOT EDITED: A ONE-LINE PATCH IS PROPOSED BELOW. TWO LINES CROSSED: INDEX 197.7 MIN (82.4% OF 240) AND S50 457.7 s AGAINST THE 600 DEFAULT. READ_INDEX IS REFRESHED TO 1395 (THE INDEX JOB PASSED)**
 
