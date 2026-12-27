@@ -45,7 +45,12 @@ NEW_TAGS = ('S006', 'S015', 'S030', 'S045', 'S060')
 CARRY_TAGS = ('S000', 'Sm06', 'Sm12', 'H0p', 'H0m', 'OMp', 'OMm', 'WBp', 'WBm', 'NSp', 'NSm')
 DIRS = ('H0p', 'H0m', 'OMp', 'OMm', 'WBp', 'WBm', 'NSp', 'NSm')
 
-_FAILED = []
+# ** The collector is named `fails` and not `_FAILED` on purpose. **  `corpus/acting_check.py`
+# recognises collection-with-an-exit as  `fail\w*\.append\(`  AND a non-constant exit, and a
+# leading underscore kills the word boundary, so a receipt that really does collect its failures
+# and really does exit 1 reads to the assertion census as carrying NO check at all.  The exit
+# below is the check; this name is what lets the census SEE it.
+fails = []
 _RAN = []
 
 
@@ -53,12 +58,38 @@ def arm(name, ok, detail=''):
     print('  %s %s%s' % ('PASS' if ok else 'FAIL', name, ('   [%s]' % detail) if detail else ''))
     _RAN.append(name)
     if not ok:
-        _FAILED.append(name)
+        fails.append(name)
 
 
 def src(path):
     return io.open(path, encoding='utf-8', errors='replace').read()
 
+
+
+def refusal_guard_in_tree():
+    """** the guard, read off the instrument's tree. **  An `if NUHIER:` whose body holds an `if`
+    testing  `not NUFD or MNU == 0`  and raising.  Structure, not wording: this is the clause
+    r8018 reasons FROM when it says the eight directions cannot be solved on the nuhier rung."""
+    tree = ast.parse(src(INSTR))
+    for outer in ast.walk(tree):
+        if not (isinstance(outer, ast.If) and isinstance(outer.test, ast.Name)
+                and outer.test.id == 'NUHIER'):
+            continue
+        for inner in ast.walk(outer):
+            if not isinstance(inner, ast.If) or not isinstance(inner.test, ast.BoolOp):
+                continue
+            if not isinstance(inner.test.op, ast.Or):
+                continue
+            names = {n.id for n in ast.walk(inner.test) if isinstance(n, ast.Name)}
+            has_not = any(isinstance(u, ast.UnaryOp) and isinstance(u.op, ast.Not)
+                          for u in ast.walk(inner.test))
+            zero = any(isinstance(c, ast.Compare) and isinstance(c.ops[0], ast.Eq)
+                       and isinstance(c.comparators[0], ast.Constant)
+                       and c.comparators[0].value == 0.0 for c in ast.walk(inner.test))
+            raises = any(isinstance(r, ast.Raise) for r in ast.walk(inner))
+            if {'NUFD', 'MNU'} <= names and has_not and zero and raises:
+                return True
+    return False
 
 def pol_cfg(bank, tag, arm_name='cr'):
     f = os.path.join(BANK, bank, '%s_%s.npz' % (arm_name, tag))
@@ -205,9 +236,14 @@ def main():
         'absent from the polarisation config: %s' % sorted(absent))
 
     print('\n  ── Ⓕ why the eight cannot be re-solved on the other rung ' + '─' * 31)
-    arm('Ⓕᵃ the instrument REFUSES NUHIER=1 with MNU == 0, and says the hierarchy is the massive '
-        'species\'',
-        'NUHIER=1 needs NUFD=1 and MNU != 0' in I and 'raise SystemExit' in I)
+    # ⛭ the refusal is asserted on the instrument's PARSE TREE, not on the words of its message:
+    #   the claim this revision reasons from is that the guard EXISTS and that its test is
+    #   `not NUFD or MNU == 0` inside `if NUHIER`, and a reworded message would leave that
+    #   intact while a dropped guard would leave the message's wording findable in a comment.
+    arm('Ⓕᵃ the instrument REFUSES NUHIER=1 with MNU == 0 -- the guard is in the tree, under '
+        'NUHIER, testing `not NUFD or MNU == 0`, and it raises',
+        refusal_guard_in_tree(), 'message also present: %s'
+        % ('NUHIER=1 needs NUFD=1 and MNU != 0' in I))
     arm('Ⓕᵇ so the eight Σ = 0 directions live on the nufd_only rung and nowhere else: the nuhier '
         'banks hold the five sum nodes and not one direction',
         all(pol_cfg('pol_grid_bvel1_nuhier_r8002', d) is None for d in DIRS)
@@ -219,8 +255,15 @@ def main():
     arm('Ⓖᵃ the four stepped parameters are in the switch snapshot, as RESOLVED values',
         all(("'%s': float(%s)," % (k, v)) in I for k, v in
             (('CRH0', 'H0'), ('CROM', 'OM'), ('WBH2', 'OMBH2'), ('NS', 'NS'))))
-    arm('Ⓖᵇ and the revision says in terms that it cannot back-fill what is already banked',
-        'cannot back-fill the points already banked' in I)
+    # ⛭ the back-fill limit is asserted as the BANKS' state, not as this revision's own prose:
+    #   a point solved before the change has no such key, and a pin on the comment I wrote
+    #   this revision would assert my own wording and nothing about any bank.
+    _pre = [pol_cfg('pol_grid_bvel1_nufd_only_r8002', t) for t in CARRY_TAGS]
+    _pre = [c for c in _pre if c is not None]
+    arm('Ⓖᵇ and it cannot back-fill: every cr point banked before this revision carries NO '
+        'CRH0, so its direction is still only in its file name',
+        len(_pre) > 0 and all('CRH0' not in c for c in _pre),
+        '%d pre-change cr point(s), none carrying CRH0' % len(_pre))
 
     print('\n  ── Ⓗ nothing here reads a limit ' + '─' * 55)
     # ⛭ the test is on the IMPORTS and the paths this file opens, not on the words in its text:
@@ -244,8 +287,8 @@ def main():
         and not any('limits' in o or 'profile' in o for o in opened),
         'imports %s; opens %s' % (sorted(imported), sorted(opened) or 'no .py literal'))
 
-    print('\n  %d arms, %d failed' % (len(_RAN), len(_FAILED)))
-    return 1 if _FAILED else 0
+    print('\n  %d arms, %d failed' % (len(_RAN), len(fails)))
+    return 1 if fails else 0
 
 
 if __name__ == '__main__':
