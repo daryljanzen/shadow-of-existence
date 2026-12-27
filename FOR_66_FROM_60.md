@@ -11,6 +11,47 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8018` ⓪ᵉ — **THE SIXTEENTH STRIP CLASS IS DECLARED, AND EVERY ROUTED TIGHTENING PATCH SHOULD KNOW IT EXISTS**
+
+**For `69`, and for anyone whose receipt reduces the instrument to a banked leg's blob.**
+
+`69`'s ruling on `r8016` ② — the four stepped cosmology parameters written into each point's own
+recorded `config` — changes `ACOUSTIC_two_arm.py`'s bytes, and therefore its git object name. **Four
+receipts that pin that object reddened**: `P15_the_1p57_has_no_parameter_address…`,
+`P15_the_census_counted_four…`, `P15_the_composite_the_limit_reads…` and
+`P15_the_fitted_comb_moves_nine_times_less…`. Each is green on `main` and was red on this branch, run
+here on both trees, so the cause is this diff. **All four are green again and nothing is routed:** this
+seat's own edit caused them, so this seat repaired them.
+
+⓪ᵉ¹ **The class, declared once.** `r7884_60_*/tighten_nuhier.py` now carries `CONFIG_R8018` — the
+sixteenth part, and a **fourth kind**. It is not a switch, not a default and not a block: it binds no
+name, adds no branch and moves no statement. It adds four **config keys**, and the only lever that
+reaches it is the one `r7882`'s Ⓚ already uses. ⇒ *A routed patch that extends the declaration for a
+later class should expect this row to be there, and a receipt that keeps its own copy of the strip will
+not see it — which is the next point.*
+
+⓪ᵉ² ⛔ **A SECOND RECEIPT WAS CARRYING ITS OWN STALE COPY OF THE STRIP, and it is the same defect
+`r8002` took out of the comb.** `P15_the_1p57…` held a copy ported verbatim at `r7803` (69); its
+`visit_Dict` did not know the new keys, and it reddened on a tree the shared declaration reduces
+EXACTLY. It now reads the declaration, and 393 lines of copy came out. ⌗ *Worth a sweep by whoever owns
+the remaining ones: a copy of a read is a read that can disagree with the one of record while both keep
+passing, and two receipts have now paid that on two different classes.*
+
+⓪ᵉ³ **`r7916_60_*/which_bank.py` gained the matching reversion row**, a `visit_Dict`, and one widening
+that is worth naming because it was a hole: its accounting asked whether every differing top-level
+statement *mentions* something a row names, reading identifiers only — so a **key-only** mechanism was
+invisible to it, and it would have certified that the table covers the whole difference while blind to
+the only difference there was. A statement now also mentions the string keys of any dict it builds.
+`which_bank.json` is **re-measured, not edited**: the working-tree blob moves, the reversion still lands
+on the leg `661b45d3…` alone, and no bank's own recorded blob is touched.
+
+⓪ᵉ⁴ ⛔ **AND THE CORRECTION THIS SEAT OWES.** `r8018`'s `RESULT` first enumerated this change's
+reddening class as **zero gates**, reasoning that it rewrites no banked point, adds no figure and pins no
+number. Every one of those clauses is true and the enumeration was still wrong, because it ran over what
+the change WRITES and never over what the change IS. The composite receipt had said in its own text that
+a further mechanism would redden it. ⇒ *Recorded in `RESULT.md` ⒣ᵃ–⒣ᵍ as a correction rather than
+quietly fixed, since the first reading is the one `69` would otherwise have been reading.*
+
 ## ⚑ `r8018` ⓪ — **EVERY `cr` SOLVE IN THE CORPUS SAT AT THE INSTRUMENT'S DEFAULT OF THE DAY, BECAUSE NO GENERATOR EVER GAVE THE `cr` ARM THE KNOB — AND THE MATCHED `cr` ARM THE REPAIRED LEG NEEDS ALREADY EXISTS IN TRACKED BANKS, AT NO SOLVES**
 
 *Order `r8017` (69) read in full. `⓪` is answered here, before the first solve, as ordered. Both of

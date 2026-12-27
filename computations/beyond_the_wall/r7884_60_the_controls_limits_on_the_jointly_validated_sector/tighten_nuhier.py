@@ -253,6 +253,17 @@ def hoisted_r8002(old, new):
     return _rest(old.body, ro) == _rest(new.body, rn)
 
 
+#: ⛭⛭ r8018+60, AT `69`'s RULING ON `r8016` ②: **THE SIXTEENTH PART, AND IT IS A FOURTH CLASS.**
+#:   The ruling put the four stepped cosmology parameters into each point's OWN recorded config, so
+#:   `_SWITCH_SNAPSHOT` now carries `CRH0`, `CROM`, `WBH2` and `NS` beside `DNEFF`.  ⛔ *It is not a
+#:   switch, not a default and not a block: it adds no branch and reads no environment — it only
+#:   WRITES four numbers the instrument already holds into the record it already writes.  So the
+#:   reduction cannot reach it by any name or value it strips elsewhere; it is reached as CONFIG
+#:   KEYS, the same lever `r7882`'s Ⓚ uses, and that is the whole of the class.*  ⌗ Declared here
+#:   rather than pinned in the receipts that read it, because the receipts ask this module what the
+#:   named differences ARE: four of them reddened at `r8018` for want of this line alone.
+CONFIG_R8018 = ('CRH0', 'CROM', 'NS', 'WBH2')
+
 #: ⛭ each control moves a DEFAULT, which is exactly what by-name stripping cannot see
 CONTROLS = [
     ("NUHIER's default", ("NUHIER = os.environ.get('NUHIER', '0') == '1'",
@@ -304,7 +315,8 @@ def make_strip_r7882(how):
     """
     _cfg0 = T.CONFIG_R7878
     try:
-        T.CONFIG_R7878 = tuple(_cfg0) + CONFIG_R7882              #: Ⓚ, in every mode
+        T.CONFIG_R7878 = (tuple(_cfg0) + CONFIG_R7882
+                          + CONFIG_R8018)     #: Ⓚ, in every mode, the sixteenth part included
         base, extra = T.make_strip(True, True)
     finally:
         T.CONFIG_R7878 = _cfg0

@@ -156,15 +156,45 @@ enumerated in this revision rather than discovered at CI.
 
 ## ⒣ THE `_SWITCH_SNAPSHOT` CHANGE'S REDDENING CLASS, ENUMERATED HERE AND NOT DISCOVERED AT CI
 
-⒣ᵃ **Zero gates.** The whole fast job — **135 gates, 10 generators and the hollow-assertion lint**, the
-lists read out of `.github/workflows/gates.yml` rather than remembered — passes on the tree carrying the
-four new snapshot keys.
+⛔⛔ **⒣ᵃ THIS SECTION FIRST SAID "ZERO GATES", AND IT WAS WRONG. FOUR RECEIPTS REDDENED.** The fast
+job does pass — **135 gates, 10 generators and the hollow-assertion lint**, the lists read out of
+`.github/workflows/gates.yml` rather than remembered — and the three-build pre-sweep below is clean. But
+the fast job is not the corpus: CI's scoped tolerance job ran **215** receipts and reported **4** that
+did not run to exit 0 on any build, and those four are
+`P15_the_1p57_has_no_parameter_address…`, `P15_the_census_counted_four…`,
+`P15_the_composite_the_limit_reads…` and `P15_the_fitted_comb_moves_nine_times_less…`.
+⇒ *Measured rather than argued: each of the four is **green on `main`** and was **red on this branch**,
+run here on both trees, so the cause is this diff and nothing else.*
 
-⒣ᵇ **Why it is zero, said rather than left to luck.** The change adds keys to what a *future* solve
-records. It rewrites no banked point, so not one byte-identity gate has anything to compare; it adds no
-figure to any paper, so no figure gate reads it; and it is inside the switch snapshot, not in any
-quantity a receipt pins. The only artefacts whose bytes it can ever move are `config` blobs written
-*after* this revision, and there are none yet.
+⒣ᵇ **WHAT THE FIRST ENUMERATION MISSED, AND IT IS THE GUARD'S OWN CASE.** It reasoned over
+*quantities* — "it rewrites no banked point, adds no figure, pins no number" — and every one of those
+clauses is still true. What it never asked is what pins the instrument's **OWN BYTES**. Four receipts
+compute `ACOUSTIC_two_arm.py`'s git object name from the file itself and assert that the tree REDUCES to
+a banked leg's blob through a declared list of named differences. Adding four keys to `_SWITCH_SNAPSHOT`
+changes the file, hence the blob, hence the reduction — and the composite receipt's own text had said so
+in advance: *"a fifth mechanism in it would redden this rather than pass unnoticed"*. It did.
+⌗ *The standing guard is that a defence against a paper state changing must ENUMERATE the states it may
+produce. An enumeration over one axis — what a change writes — is not an enumeration; the axis it
+omitted, what a change IS, is the one that carried every red.*
+
+⒣ᶠ **THE REPAIR, AND WHY IT IS ONE CHANGE AND NOT FOUR PATCHES.** The four reductions all ask the same
+module what the named differences ARE, so the class is declared once:
+`r7884_60_*/tighten_nuhier.py` gains **`CONFIG_R8018`**, the sixteenth part and a FOURTH kind — not a
+switch, not a default, not a block, but four CONFIG KEYS, reached by the same lever `r7882`'s Ⓚ uses.
+That line alone turned the census and the comb green. Two more followed from it: the `1p57` receipt was
+carrying its **own stale copy** of the strip (ported at `r7803`), the identical defect `r8002` had already
+taken out of the comb — it now reads the shared declaration, and 393 lines of copy came out; and
+`r7916_60_*/which_bank.py` gained the matching **reversion row** plus a `visit_Dict`, with its accounting
+widened so a statement counts as *mentioning* the string keys of a dict it builds — without that it could
+not see a key-only mechanism at all, and would have reported that it accounts for the whole difference
+while blind to the only difference there was. `which_bank.json` was then **re-measured, not edited**: the
+working-tree blob moves from `3b163851…` to `d3ccd438…` and the reversion still lands on the leg
+`661b45d3…` alone. Every bank's own recorded blob is untouched.
+
+⒣ᵍ **THE CLASS, RUN RATHER THAN SAMPLED.** Every receipt in the corpus that reads either changed module —
+seven of them, found by searching the tree for both names, not by recognising titles — passes: the four
+that reddened plus `P15_the_loading_coefficient…`, `P15_on_the_banks_the_limit_reads…` and
+`P15_the_local_response_above_the_lowest_sum…`.
 
 ⒣ᶜ **The three reds this revision did hit were NOT this change's**, and they are named so the class is
 not credited with them: `check_figures_pinned` on the INDEX row (figures of other receipts printed beside

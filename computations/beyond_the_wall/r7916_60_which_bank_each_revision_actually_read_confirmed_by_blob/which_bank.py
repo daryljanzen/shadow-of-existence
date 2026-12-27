@@ -184,6 +184,20 @@ REVERSIONS = (
                'funcs': ('tau_unity_z',),
                'branches': (),
                'hoists': ('r8002',)}),
+    #: ⛭⛭ r8018+60, at `69`'s ruling on `r8016` ②: the four stepped cosmology parameters written
+    #:   into each point's OWN recorded `config`.  ⛔ *A SIXTH KIND, and the narrowest of the six:
+    #:   it binds no name, adds no branch, defines no function and moves no statement — it adds four
+    #:   KEYS to the snapshot dict and nothing else.  So none of the five kinds above can see it,
+    #:   and a reversion that did not declare it would report that today's tree reverts to NOTHING
+    #:   while the tree in fact differs from the leg by these keys alone.*  ⌗ The keys are the same
+    #:   four `r7884_60_*/tighten_nuhier.py` declares as `CONFIG_R8018`, read from there below
+    #:   rather than retyped, so the two machineries cannot drift on which keys they mean.
+    ('r8018', {'names': (),
+               'defaulted': (),
+               'tests': (),
+               'funcs': (),
+               'branches': (),
+               'keys': 'CONFIG_R8018'}),
 )
 #: the union the reversion applies, derived from the table and never typed twice
 _NAMES = tuple(n for _, g in REVERSIONS for n in g['names'])
@@ -193,6 +207,8 @@ _FUNCS = tuple(n for _, g in REVERSIONS for n in g['funcs'])
 _BRANCHES = dict(b for _, g in REVERSIONS for b in g['branches'])
 _REWRITES = {k: v for _, g in REVERSIONS for k, v in g.get('rewrites', {}).items()}
 _BLOCKS = tuple(n for _, g in REVERSIONS for n in g.get('blocks', ()))
+#: ⛭ r8018's kind: config KEYS, named by the declaration in `tighten_nuhier` and resolved below
+_KEYDECLS = tuple(g['keys'] for _, g in REVERSIONS if g.get('keys'))
 #: ⛭ r7998's kind: a module-level `if` whose OFF BRANCH is the banked leg's own statement
 _UNWRAPS = tuple(n for _, g in REVERSIONS for n in g.get('unwraps', ()))
 #: ⛭ r8002's kind: the one RELOCATION the table declares, allowed on the comparison and nowhere else
@@ -236,6 +252,16 @@ def revert_r7982(src):
             self.generic_visit(node)
             return node
 
+        def visit_Dict(self, node):
+            #: ⛭ r8018's kind: drop the declared config KEYS, which is the only place a key-only
+            #:   addition can be reached.  Descend FIRST, so a nested dict is reduced too.
+            self.generic_visit(node)
+            keep = [(k, v) for k, v in zip(node.keys, node.values)
+                    if not (isinstance(k, ast.Constant) and k.value in _KEYS)]
+            node.keys = [k for k, _ in keep]
+            node.values = [v for _, v in keep]
+            return node
+
         def visit_FunctionDef(self, node):
             if node.name in _FUNCS:
                 return None
@@ -275,6 +301,12 @@ def revert_r7982(src):
 #:   not two that can drift apart.
 sys.path.insert(0, R7884)
 import tighten_nuhier as _TN                                                   # noqa: E402
+
+#: ⛭ r8018's keys, RESOLVED from the declaration rather than retyped: the row names the attribute,
+#:   `tighten_nuhier` holds the tuple, and this is the one place the two are joined.  ⛔ *If the
+#:   declaration ever loses the attribute this raises here rather than silently reverting nothing,
+#:   which is the failure mode a `getattr(..., ())` default would have hidden.*
+_KEYS = tuple(k for d in _KEYDECLS for k in getattr(_TN, d))
 
 
 def lands_on(rev_tree, blob_src):
@@ -427,6 +459,16 @@ def _top_dumps(src):
         ids |= {n.name for n in ast.walk(st)
                 if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef))}
         ids |= {n.attr for n in ast.walk(st) if isinstance(n, ast.Attribute)}
+        #: ⛭⛭ r8018+60: a statement also MENTIONS the string keys of any dict it builds.  ⛔ *Without
+        #:   this the accounting could not see a key-only mechanism at all: the four keys `r8018`
+        #:   adds are `Constant` keys whose row binds no name, so the snapshot statement would have
+        #:   come back unaccounted while the reversion that handles it passed — the table would have
+        #:   been reporting that it covers the whole difference on a difference it cannot read.*
+        #:   ⌗ Keys only, not every constant: a string a statement merely passes or prints is not a
+        #:   thing a row can name, and widening to those would let any row account for anything.
+        ids |= {n.value for d in ast.walk(st) if isinstance(d, ast.Dict)
+                for n in d.keys
+                if isinstance(n, ast.Constant) and isinstance(n.value, str)}
         out.append((ast.dump(st), ids))
     return out
 
@@ -437,6 +479,8 @@ _diff = [(d, i) for d, i in _a if d not in _db] + [(d, i) for d, i in _b if d no
 _tokens = {r: set(g['names']) | set(g['defaulted']) | set(g['funcs'])
            | {t[0] for t in g['tests']} | {b[0] for b in g['branches']}
            | set(g.get('rewrites', {}))
+           #: ⛭ r8018's kind is named by its KEYS, which `_top_dumps` now reads off the dicts
+           | set(getattr(_TN, g['keys']) if g.get('keys') else ())
            for r, g in REVERSIONS}
 _by_row = {r: [d for d, i in _diff if i & ts] for r, ts in _tokens.items()}
 _unaccounted = [d for d, i in _diff
