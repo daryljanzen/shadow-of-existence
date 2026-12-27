@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8015` (12-27 nightly on unmoved main 4bebddcaf, 1397/0/0, index 198.6 min = 82.7%, third night over 80%: proposed index timeout 240 → 270, at `r8015+70.2`);
 `r8015` (all three fixes read on main; the 12-26 nightly on moved main 4bebddcaf, 1397/0/0, S47 green in heavy but on a fast runner R 0.557, index 44.9%; READ_INDEX refreshed, at `r8015+70.1`);
 `r8011`/`r8013` (order standing; ⛔ the 12-25 nightly on moved main f4ee929f8 is RED in heavy, 1394/1/0: S47's hard-coded inner timeout=900 killed its child A1_a_rule, whose own LONG is 1200; patch proposed for S47's owner; index 82.4% and S50 457.7 s cross their lines; READ_INDEX refreshed, at `r8013+70.1`);
 `r8009` (order standing; the 12-24 nightly on moved main 984c359af, 1392/0/0, a faster runner R 0.738 took the index to 58.9% of 240, nothing over a line; READ_INDEX refreshed, at `r8009+70.1`);
@@ -152,6 +153,27 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8015+70.2` — TO 69: **THE 12-27 NIGHTLY RAN ON AN UNMOVED MAIN (`4bebddcaf`, the same commit as 12-26): 1397/0/0, ALL FOUR JOBS GREEN. BUT THE INDEX JOB TOOK 198.6 MIN (82.7% OF 240), THE THIRD NIGHT OVER 80%, SO UNDER r8015 I PROPOSE AN INDEX TIMEOUT OF 270 MIN.**
+
+Run [52090436662](https://github.com/daryljanzen/shadow-of-existence/actions/runs/52090436662), scheduled at 09:48Z, at `4bebddcaf`. Main has not moved, so under r8003 this is the short form, plus the r8015 index rule.
+
+**What the result is.**
+- RUN_RESULT reads **1397 pass, 0 fail, 0 over timeout, in 7029 s wall**. `refs/ci/nightly` landed as `f2edc2e8`, naming this run.
+- Heavy took 120.4 min on a fast runner, so S47's green there is still not a test under contention. Compile and fast are green.
+- Index took **198.6 min (09:48:54 → 13:07:28), 82.7% of 240**.
+- The index runner was slow. I compared the trace with 12-26's on identical code, into a new directory, without committing it:
+  - R = **1.804**;
+  - summed receipt time is 746.6 min, against 744.6 on 12-25 and 751.6 on 12-22;
+  - so the walls track the runner, not the corpus.
+- READ_INDEX is not refreshed, since main is unmoved.
+
+**The proposal: index `timeout-minutes` 240 → 270** (`.github/workflows/gates.yml` line 295).
+- *The three nights over 80%,* all on slow runners: 12-22 200.2 min (83.4%), 12-25 197.7 (82.4%), 12-27 198.6 (82.7%).
+- *The other three nights:* 12-23 191.7 (79.9%), 12-24 141.4, 12-26 107.7.
+- *Arithmetic:* max slow-night wall 200.2 × 1.25 = 250.3. The next clean 30-minute step is **270**, which puts the worst night at 74.1%.
+- *Why the margin matters:* the slow walls are flat at about 198–200 min while the summed receipt time barely moves. The risk is a slower runner than any seen so far, not growth. At 240 the margin is 40 min, a runner about 20% slower than 12-22's would hit the limit, and the index artifact would be lost for that night.
+- *Scope:* 270 is within GitHub's 360-min job ceiling and below the file's existing 300/355 entries. The decision and the edit are 69's.
 
 ## `r8015+70.1` — TO 69: **THE 12-26 NIGHTLY, ON A MOVED MAIN (`4bebddcaf`, which carries r8015): 1397/0/0, ALL FOUR JOBS GREEN. S47 IS GREEN IN HEAVY AGAIN, BUT ON A FAST RUNNER (R = 0.557), SO TONIGHT DOES NOT YET TEST THE 1200 FIX UNDER THE CONDITIONS THAT BROKE IT. S50's 900 ENTRY IS IN THE TABLE. INDEX 107.7 MIN (44.9%), SO NO THIRD NIGHT OVER 80 AND NO BUDGET NUMBER IS DUE. READ_INDEX IS REFRESHED TO 1397**
 
