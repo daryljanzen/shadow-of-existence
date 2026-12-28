@@ -176,16 +176,42 @@ def main():
             for t in ('S030',)
             if pp_switches(os.path.basename(d.rstrip('/')), t) is not None))
 
-    print('\n  ── Ⓓ the repaired leg pairs a repaired arm with a carried one ' + '─' * 25)
-    leg = src(glob.glob(os.path.join(BW, 'r8002_60_*', '_leg.py'))[0])
-    arm('Ⓓᵃ the leg sends the cr arm to the UNSUFFIXED banks',
-        "('cr', 'carry'): 'pol_grid_bvel1_nufd_only'," in leg
-        and "('cr', 'new'): 'pol_grid_bvel1_nuhier'," in leg)
+    print('\n  ── Ⓓ the leg paired a repaired arm with a carried one, and no longer does '
+          + '─' * 8)
+    #: ⬭ ⓐ WAS ROUTED HERE AND IS LANDED AT `r8019` (69) `(65)` `①` by cc66, so these two arms
+    #:   are re-baselined onto the repointed table.  The FINDING is unchanged and is what `ⓐ` was
+    #:   for: until `r8019` the `cr` rows named the unsuffixed pre-repair banks while the `lcdm`
+    #:   rows named their `_r8002` twins.  The old sentences are still read, now for their ABSENCE,
+    #:   so the arm stays failable in both directions; the new state is read off the table's own
+    #:   parse tree rather than off a second spelling of it.
+    leg_path = glob.glob(os.path.join(BW, 'r8002_60_*', '_leg.py'))[0]
+    leg = src(leg_path)
+    tabs = {}
+    for node in ast.walk(ast.parse(leg)):
+        if (isinstance(node, ast.Assign) and len(node.targets) == 1
+                and isinstance(node.targets[0], ast.Name)
+                and node.targets[0].id in ('SRC', 'PPSRC')):
+            tabs[node.targets[0].id] = ast.literal_eval(node.value)
+    man = json.load(io.open(glob.glob(os.path.join(BW, 'r8002_60_*', 'manifest.json'))[0],
+                            encoding='utf-8'))
+    arm('Ⓓᵃ the leg sent the cr arm to the UNSUFFIXED banks until r8019 landed ⓐ, and now sends '
+        'BOTH arms to the _r8002 twins -- read off its own parse tree, not a second spelling',
+        "('cr', 'carry'): 'pol_grid_bvel1_nufd_only'," not in leg
+        and "('cr', 'new'): 'pol_grid_bvel1_nuhier'," not in leg
+        and set(tabs) == {'SRC', 'PPSRC'} and len(tabs['SRC']) == len(tabs['PPSRC']) == 4
+        and all(v.endswith('_r8002')
+                for v in list(tabs['SRC'].values()) + list(tabs['PPSRC'].values())),
+        '%d polarisation row(s) and %d lensing row(s), every one an _r8002 twin'
+        % (len(tabs['SRC']), len(tabs['PPSRC'])))
     arm('Ⓓᵇ and the lcdm arm to their _r8002 twins',
         "('lcdm', 'carry'): 'pol_grid_bvel1_nufd_only_r8002'," in leg
         and "('lcdm', 'new'): 'pol_grid_bvel1_nuhier_r8002'," in leg)
-    arm('Ⓓᶜ the leg\'s own row field names the cr arm as carried, not re-solved',
-        "carried=(arm == 'cr')" in leg)
+    arm('Ⓓᶜ the leg\'s own row field named the cr arm as carried, not re-solved, and that '
+        'sentence is GONE: the manifest it writes now records carried false of every row',
+        "carried=(arm == 'cr')" not in leg
+        and len(man['files']) > 0 and all(r.get('carried') is False for r in man['files']),
+        '%d manifest row(s), %d carried'
+        % (len(man['files']), sum(1 for r in man['files'] if r.get('carried'))))
 
     print('\n  ── Ⓔ a matched cr point exists for every tag the leg needs ' + '─' * 28)
     need = list(CARRY_TAGS) + list(NEW_TAGS)

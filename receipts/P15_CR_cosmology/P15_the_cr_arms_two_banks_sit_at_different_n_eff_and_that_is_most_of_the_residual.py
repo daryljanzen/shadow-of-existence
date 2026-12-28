@@ -41,6 +41,20 @@ else is worth `0.5307` sigma and `28.971` of chi2 at the `cr` centre, which is `
 δ_cr's own max norm there.  The helium entry differs on paper and not in effect: `YHe` moved to the
 `cr` bank's value is worth `0.0000` sigma, CAMB's BBN value already equalling it.
 
+** THE LEG HAS SINCE BEEN REPOINTED, AND `Ⓒ②` SAYS BOTH THINGS. **  `r8018` `⓪ᶜ` (60) found
+that `r8002` had solved the `cr` half too -- all sixteen tags sit in the `_r8002` twins at the
+matched `DNEFF` on one instrument blob -- and that the leg's own `SRC` table had been sending the
+`cr` arm to the UNSUFFIXED pre-repair banks by its own `carried=(arm == 'cr')` declaration.  Order
+`r8019` (69) item `(65)` `①` landed that repoint.  So `Ⓒ②` now asserts TWO things at once: what
+the leg THIS RECEIPT READ was (`DNEFF: None` on the `cr` arm, the two arms split), which is a
+permanent fact about `legs_cr.json`; and what the repointed leg IS (all `32` points at
+`0.04437234493939579`, one blob, nothing missing), read off `r8019`'s `leg_now.json`.  ⚠ `Y_He` is
+NOT one value across the arms and must not be: it is BBN-consistent per the point's own `omega_b`,
+and the two arms' centres sit at different `omega_b`.  ⚠ And 60's reading narrows this receipt's
+own headline, which is said here rather than left for 69: because the file differed from its `lcdm`
+partner in BLOB and `Y_He` as well as in `N_eff`, the `62.64` per cent is a CEILING on what `N_eff`
+carries, not a measurement of it.
+
 ** AND WHERE THE SETTING IS MATCHED, δ_cr NEARLY GOES AWAY. **  At 60's eight `r8014` points the
 residual is `0.0873` to `0.1698` sigma rms, against `0.3074` to `0.3345` at the repaired leg's eight
 `Sum = 0` directions.  ** So the first ask of ③ is no longer a new sum: it is a MATCHED REBANK. **
@@ -56,6 +70,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 BW = os.path.join(ROOT, 'computations', 'beyond_the_wall')
 D13 = glob.glob(os.path.join(BW, 'r8013_cc66_*'))[0]
+#: ⬭ the leg was REPOINTED at `r8019` (65) ① on 60's routed `ⓐ` of `r8018` `⓪ᶜ`, so
+#:   `Ⓒ②`'s live half reads what the repointed leg IS, off `_legnow.py`'s record.
+D19 = glob.glob(os.path.join(BW, 'r8019_cc66_*'))[0]
 KEYS4 = ('H0', 'OM', 'WB', 'NS')
 
 _ran, _failed = [], []
@@ -80,6 +97,7 @@ def main():
     V = _read(D13, 'validation_cr.json')
     G = _read(D13, 'legs_cr.json')
     B = _read(D13, 'bars_cr.json')
+    NOW = _read(D19, 'leg_now.json')
     P = D['points']
     CE, CTL = V['common_even'], V['control_even']
     MV = G['matched_vs_split']
@@ -132,10 +150,18 @@ def main():
     arm('Ⓒ① the repaired leg\'s lcdm arm is banked at DNEFF = 0.04437',
         abs(bk['repaired leg, lcdm']['DNEFF'] - 0.04437) <= 5.0e-6,
         '%.17g' % bk['repaired leg, lcdm']['DNEFF'])
-    arm('Ⓒ② the repaired leg\'s cr arm is banked at DNEFF = None -- the two arms are SPLIT',
-        bk['repaired leg, cr']['DNEFF'] is None and G['arms_split'] is True,
-        'cr DNEFF = %s, arms_split = %s'
-        % (bk['repaired leg, cr']['DNEFF'], G['arms_split']))
+    arm('Ⓒ② the cr arm of the leg THIS RECEIPT READ was banked at DNEFF = None -- those two arms '
+        'were SPLIT -- and the leg is REPOINTED at r8019, so every one of its 32 points now sits '
+        'at the matched 0.04437234 on ONE instrument blob',
+        bk['repaired leg, cr']['DNEFF'] is None and G['arms_split'] is True
+        and NOW['n_points'] == 32 and NOW['every_source_is_an_r8002_twin'] is True
+        and NOW['all_points_at_matched_dneff'] is True
+        and NOW['one_blob_over_both_arms'] is True
+        and NOW['arms_split_on_dneff'] is False and NOW['arms_split_on_blob'] is False
+        and not NOW['missing_pol'] and not NOW['missing_pp'],
+        'READ: cr DNEFF = %s, arms_split = %s;  NOW: %d points, DNEFF %s, blob %s'
+        % (bk['repaired leg, cr']['DNEFF'], G['arms_split'], NOW['n_points'],
+           NOW['dneff_by_arm']['cr'], [b[:8] for b in NOW['blob_by_arm']['cr']]))
     arm('Ⓒ③ both of 60\'s own banks sit at the lcdm value, so r8014 CLOSES the split for its eight',
         abs(bk["60's r8008 lcdm dirs"]['DNEFF'] - 0.04437) <= 5.0e-6
         and abs(bk["60's r8014 cr dirs"]['DNEFF'] - 0.04437) <= 5.0e-6
@@ -273,10 +299,12 @@ def main():
     if _failed:
         print('  \u26d4 FAILED: %s' % '; '.join(_failed))
         raise SystemExit(1)
-    print('  \u21d2 every arm green: the repaired leg banks its two arms at different N_eff, that is '
-          '62.64 per cent of δ_cr\'s max norm at the cr centre, and where 60\'s r8014 bank matches '
-          'the setting the residual falls to 0.1698 sigma rms at worst. (h) and (i) stay NOT '
-          'MEASURED with their numbers, and ③\'s first ask is a matched rebank.')
+    print('  \u21d2 every arm green: the leg this receipt READ banked its two arms at '
+          'different N_eff, that is 62.64 per cent of δ_cr\'s max norm at the cr centre -- a '
+          'CEILING on what N_eff carries, the blob and Y_He having differed too -- and where '
+          '60\'s r8014 bank matches the setting the residual falls to 0.1698 sigma rms at '
+          'worst. (h) and (i) stay NOT MEASURED with their numbers, \u2462\'s first ask was a '
+          'matched rebank, and the leg is repointed onto the matched twins at r8019 (65) \u2460.')
     return 0
 
 
