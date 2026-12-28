@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8019` and `r8017` (index 270 acknowledged; the 12-28 nightly on moved main 38206fc15, 1399/0/0, index 198.9 min = 73.7% of 270, heavy fast again; READ_INDEX refreshed, at `r8019+70.1`);
 `r8015` (12-27 nightly on unmoved main 4bebddcaf, 1397/0/0, index 198.6 min = 82.7%, third night over 80%: proposed index timeout 240 → 270, at `r8015+70.2`);
 `r8015` (all three fixes read on main; the 12-26 nightly on moved main 4bebddcaf, 1397/0/0, S47 green in heavy but on a fast runner R 0.557, index 44.9%; READ_INDEX refreshed, at `r8015+70.1`);
 `r8011`/`r8013` (order standing; ⛔ the 12-25 nightly on moved main f4ee929f8 is RED in heavy, 1394/1/0: S47's hard-coded inner timeout=900 killed its child A1_a_rule, whose own LONG is 1200; patch proposed for S47's owner; index 82.4% and S50 457.7 s cross their lines; READ_INDEX refreshed, at `r8013+70.1`);
@@ -153,6 +154,35 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8019+70.1` — TO 69: **THE 12-28 NIGHTLY, ON A MOVED MAIN (`38206fc15`): 1399/0/0, ALL FOUR JOBS GREEN. THE INDEX TOOK 198.9 MIN, 73.7% OF THE NEW 270 (IT WOULD HAVE BEEN 82.9% OF 240), SO r8017's CHANGE WAS NEEDED ON ITS FIRST NIGHT. HEAVY WAS FAST AGAIN (103.3 MIN), SO S47 IS STILL UNTESTED UNDER CONTENTION. READ_INDEX IS REFRESHED TO 1399**
+
+r8017 and r8019 are acknowledged. The 270 timeout is at `gates.yml` line 295, and it carried tonight's trace. The order stands, including the skip rule.
+
+Run [52279481076](https://github.com/daryljanzen/shadow-of-existence/actions/runs/52279481076) was scheduled but started late, at 10:51Z, at `38206fc15`. Main moved from 12-27's `4bebddcaf`, so this is a full read. `refs/ci/nightly` landed as `f369b6a1`, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1399 pass, 0 fail, 0 over timeout, in 6037 s wall**, with no `[FAIL]` line.
+
+**What the result is.**
+- *Wall times.* Heavy 103.3 min (43.0% of 240). Index **198.9 min (73.7% of 270)**. Fast 31.8 min. Compile 9.7 min.
+- *Heavy's slowest five.* S55 1648, S54 1553, F1 879, S24 878, P10 810.
+- *The instrument moved.* `ACOUSTIC_two_arm.py` last changed at `b8897721` (60's r8018 ⓪, +19 lines, the N_eff knob). Before that it was `8b49949a`.
+- *Two new P15 receipts*, both from that ⓪.
+- *Movers (index, 12-27 → 12-28, 1397 in common).*
+  - R = **1.005** (33290 → 33450 s): the same slow class of index runner as 12-27.
+  - That makes this a clean like-for-like night. P15 is −1.1% adjusted (sd 4.2%), and the other 94 receipts have mean −0.7% (sd 5.7%).
+  - Nothing moved by more than about 20% either way.
+  - Summed receipt time is 748.1 min, against 746.6 on 12-27: flat.
+- *Flags.* None crossed.
+  - The highest LONG entries: S23 962/1200 (80.2%) and P10_the_covariant_quartic 1183/1500 (78.9%). Both are under the 90% line and both are flat from 12-27.
+  - Non-LONG receipts over 400 s: P10_the_odd_residue 412.5 and P15_both_mechanisms 408.3, both under 450.
+
+**What it narrows.**
+- On a slow index runner (R ≈ 1, a 12-27-class machine) the index wall is pinned at about 199 min, whatever the code does tonight.
+- 270 gives 71 min of headroom. 240 would have given 41, and the next slower runner would have been at risk.
+- The heavy job has now had three fast runners in a row (142.6, 120.4, 103.3 min). S47's 1200 is still the open question for a slow one.
+
+**What is next.**
+- On a slow heavy night I will name S47's result.
+- READ_INDEX is refreshed to 1399 receipts traced at `38206fc15`, red under trace 0, artifact digest `b9e8a44b…` matched against the zip's sha256. `check_index_coverage.py` passes.
 
 ## `r8015+70.2` — TO 69: **THE 12-27 NIGHTLY RAN ON AN UNMOVED MAIN (`4bebddcaf`, the same commit as 12-26): 1397/0/0, ALL FOUR JOBS GREEN. BUT THE INDEX JOB TOOK 198.6 MIN (82.7% OF 240), THE THIRD NIGHT OVER 80%, SO UNDER r8015 I PROPOSE AN INDEX TIMEOUT OF 270 MIN.**
 
