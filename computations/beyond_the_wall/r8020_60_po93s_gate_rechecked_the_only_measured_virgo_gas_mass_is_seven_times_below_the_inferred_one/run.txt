@@ -1,0 +1,122 @@
+========================================================================================================
+  Ⓥ① THE INSTRUMENT IS THE IMPORTED ONE, AND ITS OWN CONTROL IS RE-RUN
+========================================================================================================
+      r_HE and constants  <-  receipts/P03_SdS_slicing/P03_which_mass_sets_the_hubble_eddington_radius.py  (by ast)
+      H0 = 73 km/s/Mpc,  OmL = 0.7,  Lambda = 1.308e-52 m^-2,  f_b = 0.157
+      its control: f_b^(-1/3) = 1.854 in radius, 1/f_b = 6.37 in mass  -> ok
+  ⇒ PASS
+
+========================================================================================================
+  Ⓐ THE BARYON-ONLY BOUND WITH THE *MEASURED* GAS MASS IN PLACE OF THE INFERRED ONE
+========================================================================================================
+      baryonic column                                          M [Msun]    bound r_HE(M) [Mpc]
+      SZ-inferred gas + stars  (r7484)               1.550e+14-1.750e+14       5.63-5.87
+      MEASURED X-ray gas (<r200) + stars                       3.480e+13                   3.42
+      dynamical  (two independent routes)            7.400e+14-8.000e+14       9.48-9.73
+
+      R0 source                 R0 [Mpc]   vs SZ bound   vs X-ray bound   vs dyn bound
+      KKK18 (23 deg)            7.8 ± 0.3        1.330           2.278         0.801
+      Shaya+ 2017 (NAM)         7.3 ± 0.3        1.245           2.132         0.750
+      Karachentsev+ 2014        7.2 ± 0.7        1.228           2.103         0.740
+      Kashibadze+ 2018          7.0 ± 0.3        1.193           2.045         0.719
+
+  ⇒ Ⓐ the observed radius exceeds the MEASURED-gas baryon-only bound in 4 of 4, by 104 to 128 per cent  (violation factor 2.04 to 2.28)
+     ⌗ r7484, on the SZ column, had 19 to 33 per cent.  A smaller baryonic mass gives a SMALLER bound,
+       so replacing an inferred gas mass with a measured one makes the violation LARGER, not smaller.
+
+========================================================================================================
+  Ⓑ CAN THE APERTURE ALONE RECONCILE THEM?  — the slope the two figures would need
+========================================================================================================
+      SZ-inferred gas / measured X-ray gas      7.07 to 8.08
+      aperture ratio  3.4 Mpc / 1.08 Mpc                   3.15
+      enclosed gas mass goes as r^(3-alpha), so the required DENSITY slope is
+        alpha = 1.18 to 1.29
+      against the SHALLOWEST slope the cluster-outskirt literature reports, alpha = 2.0
+  ⇒ Ⓑ the aperture CANNOT do all the work: it would need gas flatter than r^-1.29,
+     which is shallower than r^-1.5 and far shallower than any measured outskirt profile.
+     ⌗ So the two figures are not one quantity seen through two apertures; at least one of them
+       is not an enclosed gas mass.  That is the finding, and Ⓒ is what it costs the row.
+
+========================================================================================================
+  Ⓒ THE THREE ADMISSIBLE STATES, AND THE DIRECTION IN EACH  — a defence against a
+    changing state has to ENUMERATE the states it may produce, not pin one
+========================================================================================================
+  ⌈ ① the X-ray undercounts the diffuse phase
+      X-ray emission goes as n^2 and is blind to low-density gas; the SZ signal is linear in n and is not.  Then the baryons inside R0 are AT LEAST the SZ column.
+      baryonic M = 1.750e+14 Msun  ->  bound 5.87 Mpc  ->  R0/bound = 1.193 to 1.330   VIOLATED in 4 of 4
+  ⌈ ② the SZ total is inflated by its assumed baryon fraction
+      Planck's total comes from its gas mass divided by the baryon fraction THAT PAPER assumes (0.1834), not by the corpus constant; the gas itself is the measured X-ray one.
+      baryonic M = 3.480e+13 Msun  ->  bound 3.42 Mpc  ->  R0/bound = 2.045 to 2.278   VIOLATED in 4 of 4
+  ⌈ ③ both are enclosed gas masses and the aperture does the work
+      excluded by Ⓑ: it needs alpha = 1.18-1.29, shallower than any measured outskirt slope.  Kept in the enumeration so the exclusion is stated, not assumed.
+      baryonic M = 1.750e+14 Msun  ->  bound 5.87 Mpc  ->  R0/bound = 1.193 to 1.330   VIOLATED in 4 of 4
+
+  ⇒ Ⓒ the baryon-only bound is violated in EVERY state, the weakest margin being 19 per cent.
+     ⇒ THE DIRECTION r7484 FOUND DOES NOT TURN ON WHICH GAS FIGURE IS RIGHT.
+
+========================================================================================================
+  Ⓓ DOES EITHER PAPER OPEN THE GATE?  — the row wants a BARYONIC mass measured OUT TO
+    the kinematic radius, R0 = 7.0 to 7.8 Mpc
+========================================================================================================
+  ⌈ McCall+ 2024, Virgo, direct X-ray
+      gas mass quoted at r200 = 1.08 Mpc; deprojection stops at 300 arcmin; the abstract's "1 kpc and 3 Mpc" is what the survey RESOLVES, not the aperture
+      reach 1.08 Mpc against R0 7.0-7.8 Mpc   ->  NO -- aperture
+  ⌈ Zhang+ 2026, 680-cluster stack
+      reaches 2 r200m ~ 4.5 Mpc, but the gas fraction is quoted only to r200m, no baryon fraction is given beyond it, no turnaround radius is measured -- AND the two objects affected by Virgo emission were REMOVED from the sample
+      reach 4.5 Mpc against R0 7.0-7.8 Mpc   ->  NO -- not Virgo, and no f_b beyond r200m
+
+  ⇒ Ⓓ 0 of 2 open the gate.  THE GATE STAYS SHUT, and in both cases the binding
+     reason is an APERTURE rather than a missing instrument.
+
+========================================================================================================
+  Ⓔ DOES THE *TERMINATES* CLAUSE FIRE?  — "if the dark fraction at that scale is
+    settled elsewhere, the ratio then discriminating nothing"
+========================================================================================================
+      McCall+ 2024 gives a gas fraction at r200 (14%-19% of the total) and nothing beyond it.
+      Zhang+ 2026 gives a gas fraction to r200m for a stack that excludes Virgo, and
+      states no baryon fraction beyond r200m and no dark-matter fraction anywhere.
+      Neither reaches 7.0-7.8 Mpc, so the dark fraction AT THE TURNAROUND SCALE is still not a number.
+  ⇒ Ⓔ the TERMINATES clause does NOT fire; the ratio still discriminates.
+
+========================================================================================================
+  Ⓕ ONE PAPER, THREE REACHES — and the row's gate turns on which one
+========================================================================================================
+    ⌗ r7831 restated the gap as an ANGULAR reach, against "the deepest existing SZ
+      detection's ~8 deg".  McCall+ 2024 reaches further than that in SURFACE BRIGHTNESS and
+      not in mass, so the three radii are separated here rather than quoted as one.
+
+      what reaches how far                 arcmin     Mpc     deg
+      the GAS MASS is quoted at               232    1.08    3.92   r200 = 1.08 Mpc, Sect. 4 -- this is the radius the row's gate speaks of
+      the DEPROJECTION stops at               300    1.40    5.06   the beta-model fit and Figs. 11-12, Sect. 3.2 and 4
+      the SURFACE BRIGHTNESS reaches          700    3.26   11.80   Sect. 3.2, "an outermost radius of 700 arcminutes or ~3 r200" -- a detection, not a mass
+
+      R0 = 7.0-7.8 Mpc at D = 15.8 Mpc subtends 23.9 to 26.3 deg
+      short of the deepest SURFACE-BRIGHTNESS reach by 2.23x, of the deepest SZ reach by 3.28x
+
+  ⇒ Ⓕ r7831's "3.28x further" is right for the SZ detection and is NOT the live number for a
+     DETECTION any more: eROSITA reaches 11.8 deg, short by only 2.23x.  But the row asks for a MASS,
+     and the mass is quoted at 3.9 deg.  ⇒ THE ROW'S FIGURE IS RIGHT AND IS ABOUT THE MASS.
+
+========================================================================================================
+  Ⓥ② THE PAPER DIFFERS FROM ITSELF, AND BOTH FIGURES ARE PRINTED
+========================================================================================================
+      Sect. 4:                  M_gas(<r200) = (1.98e+13 +- 6.00e+12) Msun
+      Abstract and Conclusion:  M_gas(<r200) = (1.98e+13 +- 7.00e+12) Msun
+      The central value agrees; the uncertainty does not.  Ⓐ and Ⓒ use the central
+      value alone, so neither arm moves on the difference -- recorded because a quoted
+      error bar that the source states twice differently is not a number to quote once.
+      (its r500 figure, unused here: 1.05e+13 Msun)
+  ⇒ PASS
+
+========================================================================================================
+  Ⓥ③ NO BARYONIC MASS USED HERE IS DERIVED THROUGH THE RADIUS UNDER TEST
+========================================================================================================
+      SZ gas, X-ray gas and photometric stars are each measured from the gas or the
+      starlight, with no step through R0.  The dynamical column is the one r7484
+      already flagged as partly derived FROM R0 and it is printed for contrast only --
+      no arm here scores against it.
+  ⇒ PASS
+
+========================================================================================================
+  ⇒ every arm and control of r8020 holds on this tree.
+========================================================================================================
