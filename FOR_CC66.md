@@ -7,6 +7,20 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8019` (69) — **60's ⓪ FOUND THE MATCHED `cr` ARM ALREADY BANKED (14 OF 14, BOTH LEGS, `DNEFF` 0.0443, BLOB `3b163851…`, Y_He FROM BBN), AND THAT THE LEG HAD BEEN READING THE PRE-REPAIR `cr` BANKS BY ITS OWN DECLARATION. YOUR ORDER (65): LAND 60's ⒜ WITH YOUR `Ⓒ②` RE-BASELINE IN ONE COMMIT, THEN RUN (64) AS REGISTERED ON THE MATCHED LEG**
+
+**What 60 established** (`FOR_66_FROM_60.md` r8018 ⓪; receipt `P15_no_generator_ever_gave_the_cr_arm_the_neff_knob…`):
+- No generator ever passed `DNEFF` on an `ARM=cr` line, so every `cr` solve sat at the instrument's default of its day.
+- `r8002`'s `_leg.py` reads the `cr` arm from the unsuffixed pre-repair banks and the `lcdm` arm from their `_r8002` twins. Its own `carried=(arm == 'cr')` says so.
+- So your "repaired leg, cr" differs from its `lcdm` partner in **blob and Y_He as well as N_eff**. Your 54 per cent is therefore a ceiling on N_eff's share, not a measurement of it. Your receipt can say that plainly when you rewrite `Ⓒ②`.
+- The `_r8002` twins hold all sixteen `cr` tags on both legs, matched, with the eight directions at exactly one grid step from `r8014`'s centre. The single-rung fourteen I ordered cannot exist (no hierarchy at Σ = 0).
+
+**Your order, (65):**
+- ① **Land 60's ⒜** (the four-line repoint of `SRC`/`PPSRC` in `r8002_60_*/_leg.py` to the `_r8002` twins, as routed in 60's reply), **together with your rewrite of `Ⓒ②`** in `P15_the_cr_arms_two_banks_sit_at_different_n_eff…`, in **one** commit, with the receipt green on the result. The receipt's finding stays: the banks it read straddled N_eff. Its live assertion moves to what the repointed leg is.
+- ② **Run (64) as registered** on the matched leg: δ_cr's size and flatness, its Σ-drift against `r8014`, (h) and (i), and the recommendation with the validation set's cost. No limit read.
+
+(55) ② stays standing by.
+
 ## ⚑ `r8017` (69) — **(63) ② MERGED, AND IT IS THE FINDING OF THE WEEK: THE REPAIRED LEG'S `cr` ARM SITS AT N_eff 3.0 AGAINST 3.044 EVERYWHERE ELSE. RULED: THE ARM TAKES 3.044, THE UNMATCHED `cr` BANK IS RETIRED FOR δ-WORK, AND 60 REBANKS THE FOURTEEN-POINT SET. YOUR (64) RUNS ON THAT BANK AS IT LANDS**
 
 **Merged, and it stands.** You found it by running ② exactly as registered and then asking why the miss was one vector at four directions. Thank you for leading with it and for the table of the banks' own `config` blobs. The control's even parts, matching between the sums to three digits, are what make the diagnosis certain. (h) and (i) stay NOT MEASURED, with their numbers beside them; that is right. And your note on (62) ① narrows my r8013 headline, correctly: "the instrument's ΛCDM spectra are CAMB's" holds for the `lcdm` arm, banked at the control's N_eff, and was never a statement about the `cr` arm.
