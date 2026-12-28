@@ -2,6 +2,9 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{booktabs}
+\usepackage{amsthm}
+\usepackage{url}
+\newtheorem{proposition}{Proposition}
 
 % =====================================================================
 % THE P18 REVIEW (corpus/CR_synthesis.tex), for Foundations of Physics
@@ -63,54 +66,90 @@ Cosmological Relativity is a programme built on two results and one selection. T
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
-% SOURCE: P18 abstract and opening paragraphs of each section.
-% CONTENT: what the programme is and what a reader is asked to grant
-% (nothing beyond general relativity for Secs 2 and the boundary
-% distinction; the augmentation for the rest); the three registers
-% (theorem or computation, reading, conjecture) and the rule that each
-% claim is stated at its source's; the reading order; where the
-% companion papers and the computations are. Target 1.5 pp.
+General relativity is silent on which foliation of spacetime, if any, is physical. Cosmological Relativity is a programme that fills that silence from two directions, observational and structural, and then asks what follows. The answer has been worked out in a series of companion papers~\cite{JanzenModernParallax,JanzenBHcausality,JanzenCircle,JanzenSlicing,JanzenShadowExistence,JanzenGroupoid,JanzenOperator,JanzenRange,JanzenDynamics,JanzenAlgebroid,JanzenCanonicalTime,JanzenCRframework,JanzenCRcosmology,JanzenCosmogenesis,JanzenMatter,JanzenBoundary,JanzenGeometricCore}, each self-contained, and this review states their results in one place for a reader who has read none of them.
+
+The argument has three steps. A cosmic foliation is forced, by a measurement and independently by the causal structure of gravitational collapse (Sec.~\ref{sec:forcing}). Reading that foliation as physical is the augmentation of general relativity the programme rests on; it alters no field equation. Maximal symmetry then leaves exactly one manifold to carry the foliation, de~Sitter space, which serves as the substrate that the spacetimes of general relativity are read off (Sec.~\ref{sec:object}). The forcings work by separating pairs of ideas the standard reading holds fused, and Sec.~\ref{sec:pairs} states the pairs, because a reader who keeps any of them fused will read the rest as claiming something other than what it claims. Section~\ref{sec:derived} gives what is derived from the substrate, Sec.~\ref{sec:data} how the resulting cosmology meets the data, Sec.~\ref{sec:dissolved} which standing problems it dissolves and in what order, Sec.~\ref{sec:declined} what it declines to claim, Sec.~\ref{sec:joins} the identities between results that only an assembly makes visible, and Sec.~\ref{sec:frontier} its open frontier and what would displace it.
+
+One discipline governs the whole. Each result is stated at the strength its source establishes it: a theorem as a theorem, a computation as a computation, an interpretive reading as a reading, and a conjecture as a conjecture. The limits the companion papers place on their own results are carried with the results, since several of the sharpest statements below are of that kind, and a summary that dropped them would misreport the programme rather than shorten it. Where a claim depends on the augmentation rather than on general relativity alone, the text says so.
 
 \section{What forces a cosmic time}\label{sec:forcing}
-% SOURCE: P18 1.1--1.2 (the modern parallax; the metric-singularity
-% route; the dynamics as a third that is not a route; independence
-% exhibited by the two papers' mutual disclaimers).
-% CONTENT: the redshift-isotropy floor (path integral of the rate;
-% telescoping vs accumulating; ~200x the measured anisotropy; a floor;
-% the self-defeating evasion; the structured escape closed by the
-% Copernican principle); what one datum establishes (cosmic time,
-% uniform advance, maximal symmetry of slices within the observable
-% region); the augmentation (lapse = objective rate, shift = relativity
-% of synchrony; no field equation altered); Einstein 1917, de Sitter,
-% Eddington 1920 in two sentences; the structural route; independence.
-% Target 2.5 pp.
+\subsection{The measurement}
+The cosmological redshift is not a property that an emitting source carries. It is the integral of the expansion rate along the photon's own path, accumulated continuously rather than fixed at emission~\cite{JanzenModernParallax}. That is what makes the isotropy of the microwave background's monopole a measurement of something other than what it is usually taken to measure.
+
+Grant the usual reading its strongest form and suppose that last scattering was perfectly homogeneous. Then the observed temperature contrast is exactly the variation in the integrated expansion across the sky, with nothing left over, and the observed isotropy states that the integrated expansion was the same in every direction. Homogeneity at the source does not supply the isotropy; granted perfectly, it removes one term and leaves the isotropy as a direct measurement of uniform expansion.
+
+Suppose instead that the large-scale expansion rate tracks the matter distribution region by region, with no single global scale factor. The accumulated redshift would then scatter across the sky at the level of $10^{-2}$, and even with the matter taken as uncorrelated along the ray, at some two hundred times the entire measured anisotropy of the microwave background. The alternative is excluded by more than two orders of magnitude, and since every choice in the estimate biases it downward, that figure is a floor rather than an estimate~\cite{JanzenModernParallax}. The reason the two cases differ is mechanical rather than statistical. Inhomogeneity on a single background is carried by a potential, and the redshift acquired descending into a well is undone climbing out, so the contributions telescope. Differential expansion has nothing to cancel against, so it accumulates. The isotropy is therefore a measurement selecting telescoping over accumulating, and statistical homogeneity does not account for it.
+
+Two escapes remain and both close. A programme of locally differential rates escapes the floor only by requiring those rates to average to a common value in every direction, which is a global uniform expansion in a cosmic time and reinstates what it was introduced to avoid. A finely tuned inhomogeneity centred on the observer would give an isotropic redshift without uniform expansion; it is structured rather than statistical, so the floor does not reach it, and it is closed by the Copernican principle together with the independently measured isotropy of the expansion history.
+
+The floor constrains the rate and not the content. Uniform expansion and inhomogeneous matter are consistent, and what is excluded is an expansion rate that tracks the inhomogeneity. What the datum then establishes is larger than a parameter bound. The rejected region is the whole class of histories lacking a single global scale factor on a single global time, and rejecting it selects a global, time-ordered expansion: a cosmic foliation, together with the uniformity of its advance and, within the observable region and under the Copernican principle, the maximal symmetry of its slices~\cite{JanzenModernParallax}. The foundational kinematics of the standard cosmological model are not idealisations the data tolerate; they are what the data force.
+
+\subsection{The augmentation, and the structural route}
+Augmenting general relativity by fixing a physical foliation and reading it as physical, with the lapse as the objective rate at which the existing world advances and the shift as the relativity of synchrony, is necessary and sufficient for a coherent formal description of an existing, evolving world~\cite{JanzenCRframework}. It is necessary because a description without the lapse collapses existence into occurrence (Sec.~\ref{sec:pairs}), and sufficient because the two parts close the only coherent escapes. No field equation is altered.
+
+The structure this forces was posited, attacked, defended and set aside within four years. Einstein assumed a cosmic time in 1917 on the empirical ground that stellar velocities are small compared with $c$; de~Sitter objected that in Einstein's solution time has a separate position; Eddington defended it in 1920 on geometric grounds, in the declared absence of any observation on cosmical scales. The assumption was correct, and the objection described the structure correctly while giving no reason to reject it~\cite{JanzenModernParallax}.
+
+The measurement is not the only route. The event horizon of a collapsing body is a metric singularity met only at infinite exterior time, so no finite spatial slice carries a completed horizon (Sec.~\ref{sec:boundary}); this is a structural forcing from general relativity alone~\cite{JanzenBHcausality}. The dynamics supplies no third route, because it does not single out one time: internal clocks remain available with a positive cosmological constant, through areal foliations of $T^{2}$-symmetric spacetimes~\cite{ClausenIsenberg2007} and through unimodular time~\cite{Unruh1989,HenneauxTeitelboim1989}. What the dynamics shows is that the Hamiltonian constraint deparametrizes on the foliation the two routes fix~\cite{JanzenCanonicalTime,JanzenDynamics}. The two routes are independent, one measured and one causal, and the independence is exhibited rather than asserted: the papers carrying them cite each other only to disclaim reliance~\cite{JanzenModernParallax,JanzenBHcausality}. Their convergence is therefore evidence rather than construction.
 
 \section{The substrate and what a boundary of it is}\label{sec:object}
-% SOURCE: P18 1.3--1.7.
-% CONTENT: three senses of "real"; Proposition: de Sitter is the
-% unique real maximally symmetric manifold with intrinsic Lorentzian
-% signature (Minkowski and AdS have it imposed); the signature turning
-% through a pole, not a zero; imaginary instruments landing on real
-% geometry (casus irreducibilis of the horizon cubic, one sentence);
-% one scale (Cayley--Klein constant alpha; c, Lambda, G as unit gauges;
-% no free dimensionless constant, one sentence on the mode sums'
-% log-scale); metric vs curvature singularity, the two species, the
-% coincidence theorem (two separations force the third), completion as
-% the sorting criterion (Rindler); perspectival is not unreal.
-% Target 2.5 pp.
+\subsection{Three senses of ``real''}
+Three senses of the word are kept apart throughout, and they are not degrees of one thing. A geometry is real in the arithmetic sense when it has a real coordinate basis, with no imaginary coordinate doing any work. A feature is real by construction when a construction builds it and it is really seen from the vantage that builds it, as the Schwarzschild mass term is (Sec.~\ref{sec:pairs}). And the existent, in the ontological sense, is fixed by temporality: what exists is the evolving three-dimensional layer, and the four-dimensional manifold is its record~\cite{JanzenCRframework}. Nothing below claims that a higher-dimensional object is what exists; the substrate is the geometric core that the construction reads and cuts.
+
+\subsection{What maximal symmetry selects}
+The maximally symmetric solutions of $R_{\mu\nu}=\Lambda g_{\mu\nu}$ form a one-parameter family with curvature radius $\alpha=\sqrt{3/|\Lambda|}$. They are usually presented as hypersurfaces in a flat five-dimensional space, which is a convenient picture rather than the manifold: eliminating the fifth coordinate returns an intrinsic four-dimensional line element in four real coordinates, whatever the sign of the curvature, so the imaginary fifth coordinate of one embedding is a property of the picture and not of the surface. Reading the metric's eigenvalues off that real line element, three are always positive and the sign of the fourth is fixed by real data alone.
+
+\begin{proposition}\label{prop:dS}
+De~Sitter space is the only real maximally symmetric manifold carrying an intrinsic Lorentzian signature~\cite{JanzenGeometricCore,JanzenThesis}.
+\end{proposition}
+
+\noindent Intrinsic means that the signature is an output of the construction rather than an input. Minkowski and anti-de~Sitter space are maximally symmetric and Lorentzian, but their signature is imposed, by a separate definition of time, on a positive-definite member of the family. And where the signature turns, the fourth eigenvalue passes through a pole rather than through zero, so the metric does not degenerate there; it vanishes only on the null cone, the family's own singular leaf~\cite{JanzenGeometricCore}. The construction meets imaginary quantities at several points (the embedding coordinate, the continuation of an equatorial seam, the conjugate branch reached in imaginary cosmic time) and in each case lands on real geometry. In one case the detour is unavoidable: below the Nariai mass the horizon cubic of the Schwarzschild--de~Sitter metric has three distinct real roots and is irreducible over the field of the mass parameter, which is the casus irreducibilis, so the three horizon radii admit no expression in real radicals and every radical route to them passes through the complex numbers.
+
+\subsection{One scale}
+The substrate carries a single dimensionful scale. Read projectively, it is a Cayley--Klein geometry whose absolute is the null cone, with Cayley--Klein constant $\alpha$~\cite{JanzenGeometricCore}. The constants through which physics is written on it are unit gauges, each a nameable feature of the substrate: $c$ is the slope of its null rulings, $\Lambda$ fixes its waist, and $G$ enters only through the length $GM/c^{2}$, the mass being the offset of a slice from the central geodesic~\cite{JanzenGeometricCore,JanzenOperator,JanzenSlicing}. On this accounting the classical gravitational and cosmological sector spends no free dimensionless constant, because the substrate offers one invariant and a dimensionless magnitude needs two. The quantized graviton tower spends one, the logarithmic scale of its spectral zeta function, which belongs to the definition of the mode sums rather than to the geometry~\cite{JanzenCanonicalTime}.
+
+\subsection{What a boundary is}\label{sec:boundary}
+Everything downstream depends on a distinction between two kinds of singular locus. A metric singularity is a locus at which a spatial extent contracts to zero, and it comes in two species, at finite and at divergent curvature~\cite{JanzenCircle}. A curvature singularity is a locus at which a curvature invariant diverges. The event horizon of a collapsing body is a metric singularity of the first species: a null hypersurface along whose generators the spatial extent also contracts to zero, reached only as the null future boundary at infinite exterior time~\cite{JanzenBHcausality}.
+
+What makes this a category rather than a description is an elementary theorem. Two events that are null-separated and spatially coincident along the connection have vanishing proper-time separation as well, since $\Delta s^{2}=\Delta x^{2}-\Delta\tau^{2}$ leaves the third no freedom once two vanish. The events remain topologically distinct and causally ordered, the affine parameter carrying the order, while the metric assigns them no separation of any kind. Null separation alone does not do this: points of a past light cone are null-separated without coinciding.
+
+Three consequences follow. First, observer-dependence is not the criterion that sorts horizons: the Rindler horizon is perspectival and still carries a flux. What sorts the horizons treated in the companion papers is completion, whether the boundary is reached on any finite slice~\cite{JanzenBHcausality}. Second, the locus at $r=0$, where invariants computed on the areal radius diverge, is a different object; that the two admit a common treatment, and what becomes of the divergence at $r=0$ under it, is the subject of~\cite{JanzenCircle,JanzenSlicing}. Third, formal likeness does not sort the two classes: a chart such as Eddington--Finkelstein draws a single metric place as an extended line, and Mercator's projection draws the North Pole the same way, for the opposite reason. And two guards belong here. Perspectival does not mean unreal: a feature called perspectival is built by a construction and really seen from the vantage that builds it, and the curvature divergence of a perspectival metric is real as that metric's~\cite{JanzenShadowExistence,JanzenCircle}. Nor is identifying a feature as perspectival a dismissal of the construction that carries it: sweeping a radial curve to chart a spatial geometry is the natural way to chart from a vantage, and it agrees with the standard geometry on every observable outside the horizon; what is identified is a misreading of its product, not an illegitimate operation~\cite{JanzenCircle}.
 
 \section{Seven separated pairs}\label{sec:pairs}
-% SOURCE: P18 2.1--2.7.
-% CONTENT: one table (pair, what fusing it claims, what separating it
-% supports) and a paragraph each: literal/perspectival (the involution's
-% eigenspaces: 1 - r^2/alpha^2 literal, -2M/r perspectival; the
-% description groupoid and its two kinds of morphism); coordinate/metric
-% x finite/divergent curvature (four cells, one empty on principle);
-% saving/explaining; existence/occurrence (the block re-imports a
-% lapse); simultaneity/synchrony (the modal fallacy; the lapse measured,
-% the shift conventional); map/territory (the direction of construction;
-% "collapsed" as a tense); requiring/permitting (least arbitrariness as
-% transitivity, i.e. maximal superintegrability). Target 2.5 pp.
+The forcings of Sec.~\ref{sec:forcing} do their work by separating pairs of ideas that the standard reading holds fused. In each case the fused form makes a claim the evidence refuses or the formalism cannot carry, and the separated form is what the rest of the construction is written on. Table~\ref{tab:pairs} lists them.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{@{}p{0.27\textwidth}p{0.33\textwidth}p{0.33\textwidth}@{}}
+\toprule
+Pair & What the fused form claims & What the separation supports\\
+\midrule
+Literal / perspectival & every appearance images the world & the vacuum profile's split under the mass reflection\\
+Coordinate / metric, and finite / divergent curvature & coordinate means unreal and crossable, real means terminal & the horizon as a metric collapse at finite curvature\\
+Saving / explaining & reproducing an appearance explains it & dissolution by identifying what an appearance is\\
+Existence / occurrence & the four-manifold exists & the evolving layer exists; the manifold is its record\\
+Simultaneity / synchrony & relative synchrony denies an objective present & the shift is conventional, the lapse measured\\
+Map / territory & coordinates fix the ontology & ontology from evidence, coordinates last\\
+Requiring / permitting & an accommodated phenomenon is explained & preference for the structure that requires it\\
+\bottomrule
+\end{tabular}
+\caption{The seven pairs the forcings separate.}
+\label{tab:pairs}
+\end{table}
+
+\paragraph{Literal and perspectival.} Appearances divide into components a projection images faithfully and components that are artefacts of the projection, and both classes are non-empty: the Sun's annual path along the ecliptic is the Earth's motion seen from the Earth, while the Moon's monthly circuit is a literal orbit~\cite{JanzenShadowExistence}. In one case the separation is read off rather than inferred. Where the projection is an exact involution, the partition appears as its two eigenspaces: the static vacuum profile splits under the mass reflection into the part it fixes, the de~Sitter term $1-r^{2}/\alpha^{2}$, which images the substrate, and the part it reverses, the Schwarzschild term $-2M/r$, which the vantage carries~\cite{JanzenGroupoid,JanzenShadowExistence}. What makes ``vantage'' a definite notion is that the slicing curve is intrinsic: moving the charting observer changes the image and not the geometry, so the descriptions form a groupoid with the geometry as its single invariant~\cite{JanzenGroupoid}. The groupoid has two kinds of morphism. Those within one geometry permute the labelling of the sky angle at fixed mass and are discretely generated, so the vantages of one geometry form a finite structure, and a locus can be a seam from one vantage and a branch point from another (both defined in Sec.~\ref{sec:derived}) without either being wrong. Those between geometries change the mass, and the reflection among them supplies the full discrete symmetry of the solution space.
+
+\paragraph{Coordinate and metric, finite and infinite curvature.} Whether a singular locus is a coordinate artefact or a metric collapse, and whether the curvature there is finite or divergent, are two independent questions that the received classification fuses into one. Separating them fills a cell the fused version has no room for: the event horizon is a metric collapse at finite curvature, real and removable by no chart, and terminal of nothing~\cite{JanzenBHcausality}. The locus $r=0$ is a metric collapse at divergent curvature, and a Mercator pole is the coordinate case at finite curvature. The fourth cell, a coordinate artefact at divergent curvature, is empty on principle, because curvature invariants are scalars and no chart within one geometry makes or removes their divergence.
+
+\paragraph{Saving an appearance and explaining it.} An admissible account must exhibit the projection under which an appearance arises and show why it appears as it does, not merely reproduce it~\cite{JanzenShadowExistence}. A model can reproduce the planets' retrograde loops exactly while saying nothing true about them; the loops are the parallax of the Earth's own motion, and the right theory dissolves the puzzle by identifying what the appearance is.
+
+\paragraph{Existence and occurrence.} Events occur; the world exists. To hold the four-manifold itself the existent is to treat occurrences as existents, and whatever endures does so through some time, so a four-manifold said to exist requires a further time it endures through~\cite{JanzenModernParallax}. The block reading does not dispense with the lapse; it re-imports it one level up, informally~\cite{JanzenCRframework}, and the frozen Hamiltonian constraint of canonical gravity is the formal symptom: a formalism reporting correctly that on the block's premise there is nothing for a generator to do (Sec.~\ref{sec:dissolved}).
+
+\paragraph{Simultaneity and synchrony.} The relativity of synchrony is general, a feature of relative motion whose magnitude the light postulate fixes, and it is the shift. To read it as denying an objective simultaneity is a modal fallacy: from the absence of a local discriminator between two candidate worlds it does not follow that the worlds are identical~\cite{JanzenModernParallax,JanzenShadowExistence}. Local triviality does not imply global triviality, as a locally flat embedding can be globally knotted. The two halves of the $3+1$ split are now separately settled: the shift is relative and conventional, as it always was, and the lapse is measured. The history of astronomy records the fallacy committed and corrected: the absence of detectable stellar parallax was read for two millennia as telling against the Earth's motion, and a later non-local measurement supplied the discriminator~\cite{JanzenShadowExistence}.
+
+\paragraph{The map and the territory.} The valid order of construction builds the ontology from the evidence, the kinematics from the ontology and the coordinates from the kinematics; reading an ontology off a coordinate system runs the chain backward~\cite{JanzenShadowExistence}. The reversal can hide in a verb tense: to call a black hole a ``collapsed'' object reads horizon formation into the causal past of an exterior observer, where the causal structure places it only at the infinite-future boundary~\cite{JanzenBHcausality}.
+
+\paragraph{Requiring a phenomenon and permitting it.} Prefer the world that requires the observed phenomena as a consequence of its structure to the world that permits them through adjustable parameters~\cite{JanzenShadowExistence}. A structure carrying an unforced parameter, such as a modulus fixing how some symmetry is broken, is a family of worlds rather than a world, and the maximally symmetric structure is the unique one with no such modulus. The criterion has an exact dynamical counterpart. A modulus is a coordinate transverse to the orbits of the symmetry group, so it exists precisely when the group does not act transitively; on the substrate's geodesics, transitivity on the unit tangent bundle is maximal superintegrability, every geodesic being every other seen from another vantage~\cite{JanzenGeometricCore}. One guard keeps the criterion from inverting: it selects a symmetry of the world and never a symmetry of the description.
 
 \section{What is derived from the substrate}\label{sec:derived}
 % SOURCE: P18 3.1--3.12.
@@ -232,5 +271,51 @@ Every computation the paper quotes is public, with the companion papers, at the 
 % REFERENCES: P18's forty-nine, less those whose passages the cut
 % leaves to the companions; the companion papers cited by title, the
 % submitted standalones as submitted.
+
+\begin{thebibliography}{99}
+\bibitem{JanzenModernParallax} D.~Janzen, \emph{The modern parallax: the redshift-isotropy floor, the empirical forcing of cosmic time and uniform expansion, and the measured resolution of the relativity of simultaneity}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenBHcausality} D.~Janzen, \emph{The event horizon is a metric singularity: a missing definition in general relativity, and the black-hole problems it dissolves}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenCircle} D.~Janzen, \emph{The Schwarzschild and de Sitter circle: the intrinsic geometry of one homogeneous ring---the event horizon and the curvature singularity at $r=0$ its two poles, run through by a single continuation}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenSlicing} D.~Janzen, \emph{The de Sitter substrate and its slicing curve: horizons as turning points, and de Sitter and Schwarzschild as two readings of one slicing}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenShadowExistence} D.~Janzen, \emph{The shadow of existence: scientific theory-choice as an empirically grounded discipline, calibrated on the historical record and on a live programme}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenGroupoid} D.~Janzen, \emph{The Schwarzschild--de Sitter description groupoid: generators, relations, and Schwarzschild as the asymmetric realisation}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenOperator} D.~Janzen, \emph{Covariance of geometries over the de Sitter substrate: the slicing operator, the vacuum kernel, and matter as the bend of the cut}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenRange} D.~Janzen, \emph{The range of the de Sitter slicing operator: surjectivity onto the symmetry-reducible sector of general relativity, the Kerr--NUT--(A)dS vacuum kernel, and the wall of inhomogeneity}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenDynamics} D.~Janzen, \emph{Why the cut bends: the dynamics of the de Sitter cut, the confined gravitational wave, the generative boundary of the slicing operator, and chirality as the turning of the polarization plane}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenAlgebroid} D.~Janzen, \emph{General relativity's constraint algebra as the symmetric-space structure of a de Sitter substrate: the action Lie algebroid of the symmetry-reducible sector, and the structure function as the substrate's coset metric}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenCanonicalTime} D.~Janzen, \emph{The canonical problem of time as a category error: an empirically forced cosmic time, deparametrization, the dissolution of frozen dynamics, and a graviton quantization the de~Sitter horizon closes without a free parameter---the seam where $\hbar$ enters gravity---in Cosmological Relativity}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenCRframework} D.~Janzen, \emph{Collapsed matter must become a universe: the necessary and sufficient augmentation of general relativity into a description of structural existence, proven for gravitational collapse of any symmetry}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenCRcosmology} D.~Janzen, \emph{The cosmology of Cosmological Relativity: the expansion history from causal reassignment on a de~Sitter background, the cosmogenesis branch point, and the scalar perturbation sector}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenCosmogenesis} D.~Janzen, \emph{Cosmogenesis: the Big Bang as a synthesis of Cosmological Relativity's deductively forced consequences, and the primordial light-element abundances it produces}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenMatter} D.~Janzen, \emph{The fermion sector of Cosmological Relativity: three chiral generations from the maximally-symmetric slicing structure}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenBoundary} D.~Janzen, \emph{The de Sitter substrate and the Standard Model: four converging routes to a geometric boundary on what one maximally-symmetric Lorentzian substrate's isometry does and does not force, and the framework and gauge on its two real forms}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenGeometricCore} D.~Janzen, \emph{Reached through the imaginary, real by construction: the maximally symmetric substrate as the geometric--ontological core of Cosmological Relativity}, available with the companion papers at \url{https://github.com/daryljanzen/shadow-of-existence}.
+
+\bibitem{JanzenThesis} D.~Janzen, \emph{A Solution to the Cosmological Problem of Relativity Theory} (PhD dissertation, University of Saskatchewan, 2012), ch.~3.
+
+\bibitem{ClausenIsenberg2007} A.~Clausen and J.~Isenberg, \emph{Areal foliation and AVTD behavior in $T^2$ symmetric spacetimes with positive cosmological constant}, J.\ Math.\ Phys.\ \textbf{48} (2007) 082501, arXiv:gr-qc/0701054.
+
+\bibitem{Unruh1989} W.~G.~Unruh, \emph{Unimodular theory of canonical quantum gravity}, Phys.\ Rev.\ D \textbf{40} (1989) 1048.
+
+\bibitem{HenneauxTeitelboim1989} M.~Henneaux and C.~Teitelboim, \emph{The cosmological constant and general covariance}, Phys.\ Lett.\ B \textbf{222} (1989) 195.
+
+% Sections 5--11 add their references here when written.
+\end{thebibliography}
 
 \end{document}
