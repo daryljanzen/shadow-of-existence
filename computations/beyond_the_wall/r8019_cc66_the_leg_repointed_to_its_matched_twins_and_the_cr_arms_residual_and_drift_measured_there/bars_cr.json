@@ -1,0 +1,225 @@
+{
+ "arm": "cr",
+ "bars": [
+  {
+   "bar": "k",
+   "measured": "max|\u03b4|/\u03c3 = 0.3699 against a bar of 0.4236 -- 43.7 per cent of the unmatched 0.8471, so matching N_eff removed 56.3 per cent of the residual's worst bin and the bar is met with 0.0536 to spare.",
+   "text": "THE MATCHED CENTRE'S MAX NORM IS AT MOST HALF THE UNMATCHED 0.8471, i.e. max_b |\u03b4_b|/\u03c3_b \u2264 0.4236",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "l",
+   "measured": "chi2(\u03b4) = 8.319 against a bar of 26.748 -- 15.6 per cent of the unmatched 53.496. In chi2 the repair removes 84.4 per cent, well past the half this seat registered, and 30.3 per cent MORE than the 54.2 per cent (63) II's control-side substitution read -- which is not a contradiction of 69's CEILING ruling but a consequence of it: the repoint matched blob and Y_He as well as N_eff, so 84 per cent is what matching ALL THREE removes and the 54 per cent stays an upper bound on N_eff's share ALONE. In the max norm the repair removes 56.3 per cent, UNDER that reading's 62.6 per cent, as a ceiling requires.",
+   "text": "THE MATCHED CENTRE'S chi2 IS AT MOST HALF THE UNMATCHED 53.496, i.e. \u2264 26.75",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "m",
+   "measured": "max|\u03b4|/\u03c3 = 0.3699 against a bar of 0.3986: the matched residual is 1.856 times lcdm's own centre of 0.1993, which is SHORT of the factor 2 this seat registered -- by 0.0287 sigma, about one part in fourteen of the bar. \u03b4_cr does not vanish, but at the matched setting it is no longer twice lcdm's own distance from CAMB, and this seat registered that it would be. The arm survives the repair as a residual between one and two times the control's.",
+   "text": "\u03b4_cr DOES NOT VANISH WITH THE REPAIR: the matched centre still exceeds lcdm's own centre by at least a factor 2, max_b |\u03b4_b|/\u03c3_b \u2265 0.3986",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "n",
+   "measured": "11 of the fourteen fall at or below 0.4585 \u03c3 -- NSm, NSp, OMp, S000, S006, S015, S030, S045, S060, WBm, WBp -- the smallest being 0.2865 at S060 against the unmatched smallest of 0.7959. (63) (c) held because every unmatched point stood further from CAMB than lcdm's worst; at the matched setting all fourteen but H0m, H0p, OMm do not, so that separation was in the majority the N_eff split and not the arm.",
+   "text": "(63)'s (c) IS REFUTED AT THE MATCHED SETTING: at least one of the fourteen matched points falls at or below lcdm's worst of twenty-two, 0.4585 \u03c3",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "o",
+   "measured": "NSm reach or pass one bandpower sigma: the worst is 1.2084 at NSm, against the unmatched 1.2071 at NSm -- a change of +0.0014, i.e. +0.11 per cent. \u26ed THIS IS THE FINDING OF THE PAIR: the lensing half of \u03b4_cr is almost EXACTLY what it was before the repair (centre 0.3507 against 0.3336), so the N_eff split that carried most of the polarisation residual carried next to none of the lensing one. Whatever the nine bandpowers are seeing is the arm.",
+   "text": "THE MATCHED LENSING HALF STAYS BELOW 1.0 BANDPOWER SIGMA AT EVERY ONE OF THE FOURTEEN, against the unmatched worst of 1.2071 at NSm",
+   "verdict": "REFUTED"
+  },
+  {
+   "bar": "p",
+   "measured": "all four rise -- H0 20.39 -> 32.08, OM 18.64 -> 42.46, WB 30.04 -> 50.38, NS 72.67 -> 210.97 -- and so does \u03a3 (42.95 -> 44.06). The offset the repoint removed was therefore common across the stencil to within what this test can see, which is the half of (p) this seat was least sure of: \u03b4_cr's response to each direction is nearly UNCHANGED while \u03b4_cr itself shrank, so what the N_eff split was adding was a direction-independent vector.",
+   "text": "EVERY DIRECTION'S MATCHED FLATNESS FACTOR IS LARGER THAN ITS UNMATCHED VALUE: removing a common additive offset that does not track a direction's response can only raise the ratio, and if any factor falls instead, the offset was not common",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "q",
+   "measured": "the smallest is 32.08 on H0 (bar \u2265 10), and the four read 32.08 / 42.46 / 50.38 / 210.97 against lcdm's 59.9 / 55.7 / 65.2 / 327.7. \u03b4_cr at the matched setting is between 32.08 and 210.97 times flatter than the cr spectrum, which is 1.57 to 2.90 times the unmatched flatness and brings the arm to about HALF of lcdm's own: the direction stencil is the cheap axis on this arm too.",
+   "text": "NO MATCHED FACTOR FALLS BELOW 10 -- (63)'s (e) STAYS REFUTED AT THE MATCHED SETTING",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "r",
+   "measured": "the matched \u03a3 factor is 44.06 against 42.95 -- larger, but by only 2.58 per cent where the four directions rose by 57 to 190 per cent. \u26ed The \u03a3 axis BARELY moved under the repair (\u03b4_cr moves 0.0581 \u03c3 across the sum against 0.0582 before), so the sum-axis response is not what the N_eff split was contaminating, and the dear axis stays dear: against lcdm's 58.7 the arm is still 1.33 times rougher in \u03a3.",
+   "text": "THE MATCHED \u03a3 FACTOR (0 -> 0.30) EXCEEDS THE UNMATCHED 42.95",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "h",
+   "measured": "the worst first-order ratio is 1.9746 on OM (bar > 1.00, lcdm 2.58), the response moving 0.1324 sigma on a response of 0.0671, and all four read H0 1.3451, OM 1.9746, WB 1.4152, NS 1.5484. \u26ed MEASURED AT LAST, AND IT WAS r8013's ONLY REASON FOR RECORDING IT NOT MEASURED: there the \u03a3 = 0 end sat at DNEFF = None and the \u03a3 = 0.30 end at 0.04437234, so the ratio straddled a setting change; both ends now sit at 0.04437234493939579 on one instrument blob and the comparison is the \u03a3-drift the register asked for. The drift is SMALLER than lcdm's 2.58 and still past its own bar by 97.5 per cent, and it accounts for the absolute reading's whole miss (0.2361 sigma of drift against a worst miss of 0.2617).",
+   "text": "\u03b4_cr's OWN FIRST-ORDER RESPONSE DRIFTS BY MORE THAN ITS OWN SIZE between \u03a3 = 0 and \u03a3 = 0.30 -- the ratio > 1 for the worst k, as it was 2.58 on lcdm",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "i",
+   "measured": "\u24ea\u1d47 returns REJECT on the fractional reading (worst 0.7858 sigma, 3.280 chi2, 29.8509 bandpower sigma) and NEITHER on the absolute one (worst 0.2617 sigma, 1.980 chi2, 0.1264 bandpower sigma), against ACCEPT at 0.10 / 1.0 / 0.10 and REJECT past 0.30 / 9.0. Neither is ACCEPT, so the bar HOLDS -- and at the matched setting it holds on its own terms: the fractional reading is REJECTed by \u03b4 crossing zero inside the kept set, the absolute one misses ACCEPT on all three legs at once (2.62x sigma, 1.98x chi2, 1.26x bandpower), and the even common vector that made r8013 withhold this verdict is now 0.1121 sigma in max against 0.9705 there.",
+   "text": "AND \u24ea\u1d47 DOES NOT RETURN ACCEPT ON EITHER READING",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "s",
+   "measured": "the absolute reading lands NEITHER, and the factor against the full cr spectrum at the same point is 3.26 in the max norm (bar < 5) and 17.33 in chi2. \u24ea\u1d47's middle band asks for \u2265 5 AND \u2265 10 together, so \u03b4_cr is NOT much smaller than the full-spectrum emulator's own error: it beats it comfortably in chi2 and by only 3.26 in the worst bin. Against r8013's unmatched 0.97 / 0.89 the matched expansion is 3.35 times better in the max norm, so the repair bought real accuracy and still not the registered factor.",
+   "text": "\u24ea\u1d47 RETURNS NEITHER ACCEPT NOR REJECT ON THE ABSOLUTE READING \u24a5 -- the middle band -- so the reported quantity is the factor against the full-cr-spectrum emulator at the same point, and that factor is BELOW 5 in the max norm",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "t",
+   "measured": "the fitting set is Sigma = 0.30 -- 60's eight matched cr directions at r8014, already banked at DNEFF = 0.04437234493939579, so the coefficients cost no new solve. The validation set is Sigma = 0.15 -- the eight cr directions at a sum no coefficient was fitted on; the centre at Sigma = 0.15 is already banked on the leg (S015) but its eight directions are not. The construction: YES -- the ABSOLUTE residual with a Sigma-dependent response, and the matched measurement STRENGTHENS the case the unmatched one made: delta_cr is now 0.37 sigma at the centre rather than 0.85, its direction stencil carries it 32 to 211 times more easily than it carries the cr spectrum, and the fractional reading is still structurally wrong because delta crosses zero inside the kept set -- because (h) HOLDS at the matched setting: the first-order response drifts 1.97 times its own size between Sigma = 0 and Sigma = 0.30, so one stencil cannot carry the sum axis and the dear axis is real rather than an artefact of the N_eff split r8013 was reading across.",
+   "text": "THE RECOMMENDATION NAMES \u03a3 = 0.30 AS THE FITTING SET AND \u03a3 = 0.15 AS THE VALIDATION SET, because r8014's eight matched \u03a3 = 0.30 directions are already banked and an independent set must be one no coefficient was fitted on",
+   "verdict": "HELD"
+  },
+  {
+   "bar": "u",
+   "measured": "16 instrument solves and 8 CAMB solves here, plus two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30) (4 further instrument solves) -- the same numbers (63) III stated, and nothing is started. \u26ed What DID change is the price of the matched measurement itself: the 28-solve, 17-to-19-hour matched rebank (63) III asked for and r8017 ordered of 60 is NOT needed: r8018 found the matched tags already banked and (65) I repointed the leg onto them at zero solves, so the whole cost of the matched measurement was a four-line edit.",
+   "text": "THE COST STATED FOR THAT VALIDATION SET IS UNCHANGED FROM (63) \u2462: the eight cr directions at \u03a3 = 0.15, 16 instrument solves and 8 CAMB solves, plus two further cr sum nodes between 0.30 and 0.60 at 4 more. It is NOT ordered by this order and is not started",
+   "verdict": "HELD"
+  }
+ ],
+ "held": 11,
+ "item": "(65) \u2461 = (64) as registered, matched leg",
+ "matched": {
+  "centre": {
+   "bp_sigma": 0.3506807852486323,
+   "chi2": 8.318942661179102,
+   "max_sigma": 0.3699367505292142
+  },
+  "factors": {
+   "H0": 32.07646607261765,
+   "NS": 210.9655361533607,
+   "OM": 42.46434972294361,
+   "WB": 50.381159876479714
+  },
+  "min_of_14": {
+   "key": "S060",
+   "value": 0.2864557212142951
+  },
+  "sum_factor": 44.05543102501747,
+  "worst_bp_of_14": {
+   "key": "NSm",
+   "value": 1.2084418309687974
+  },
+  "worst_of_14": {
+   "key": "H0m",
+   "value": 0.7662231491088772
+  }
+ },
+ "not_measured": 0,
+ "recommendation": {
+  "also": "two further cr sum nodes between 0.30 and 0.60, where the held-out spline error is worst (0.4688 sigma extrapolating to 0.60 against 0.0620 interpolating to 0.30)",
+  "also_instrument_solves": 4,
+  "construction": "YES -- the ABSOLUTE residual with a Sigma-dependent response, and the matched measurement STRENGTHENS the case the unmatched one made: delta_cr is now 0.37 sigma at the centre rather than 0.85, its direction stencil carries it 32 to 211 times more easily than it carries the cr spectrum, and the fractional reading is still structurally wrong because delta crosses zero inside the kept set",
+  "fitting_set": "Sigma = 0.30 -- 60's eight matched cr directions at r8014, already banked at DNEFF = 0.04437234493939579, so the coefficients cost no new solve",
+  "not_ordered": true,
+  "rebank_no_longer_needed": "the 28-solve, 17-to-19-hour matched rebank (63) III asked for and r8017 ordered of 60 is NOT needed: r8018 found the matched tags already banked and (65) I repointed the leg onto them at zero solves, so the whole cost of the matched measurement was a four-line edit",
+  "unchanged_from_63": true,
+  "validation_camb_solves_here": 8,
+  "validation_instrument_solves": 16,
+  "validation_set": "Sigma = 0.15 -- the eight cr directions at a sum no coefficient was fitted on; the centre at Sigma = 0.15 is already banked on the leg (S015) but its eight directions are not",
+  "why_sigma_dependent": "because (h) HOLDS at the matched setting: the first-order response drifts 1.97 times its own size between Sigma = 0 and Sigma = 0.30, so one stencil cannot carry the sum axis and the dear axis is real rather than an artefact of the N_eff split r8013 was reading across"
+ },
+ "refuted": 2,
+ "register": "r8017_cc66_*/PREDICTION.md at 5bf9f182f",
+ "revision": "r8019",
+ "second_item": {
+  "drift": [
+   {
+    "first_order_drift_sigma": 0.23607022232377728,
+    "first_order_ratio": 1.3451319353233389,
+    "first_order_scale_sigma": 0.1754996785999519,
+    "key": "H0",
+    "lens_drift_bp_sigma": 0.11444833995759161,
+    "lens_scale_bp_sigma": 0.5212755579045505,
+    "second_order_drift_sigma": 0.060071353432705483,
+    "second_order_scale_sigma": 0.36738214937493585
+   },
+   {
+    "first_order_drift_sigma": 0.13243125010058732,
+    "first_order_ratio": 1.9745981441039038,
+    "first_order_scale_sigma": 0.06706744382193583,
+    "key": "OM",
+    "lens_drift_bp_sigma": 0.0747390735462745,
+    "lens_scale_bp_sigma": 0.3807067185167575,
+    "second_order_drift_sigma": 0.017199817908881174,
+    "second_order_scale_sigma": 0.10427537566245348
+   },
+   {
+    "first_order_drift_sigma": 0.05458295815558776,
+    "first_order_ratio": 1.41524061890943,
+    "first_order_scale_sigma": 0.03856797029868238,
+    "key": "WB",
+    "lens_drift_bp_sigma": 0.01188623502942578,
+    "lens_scale_bp_sigma": 0.019163276110450118,
+    "second_order_drift_sigma": 0.010266357678413445,
+    "second_order_scale_sigma": 0.02162980448985844
+   },
+   {
+    "first_order_drift_sigma": 0.007125802573170268,
+    "first_order_ratio": 1.5483885442197465,
+    "first_order_scale_sigma": 0.004602076526445146,
+    "key": "NS",
+    "lens_drift_bp_sigma": 0.11003819224187303,
+    "lens_scale_bp_sigma": 1.0095371643542883,
+    "second_order_drift_sigma": 4.272113167167336e-05,
+    "second_order_scale_sigma": 0.0006394542322570346
+   }
+  ],
+  "verdict": {
+   "absolute": {
+    "accept": false,
+    "call": "NEITHER",
+    "much_smaller": false,
+    "reject": false,
+    "worst_bp_sigma": 0.12644250445577804,
+    "worst_chi2": 1.9803299320461794,
+    "worst_factor_chi2": 17.330401111013366,
+    "worst_factor_sigma": 3.2624289341137764,
+    "worst_max_sigma": 0.26168675786755613
+   },
+   "fractional": {
+    "accept": false,
+    "call": "REJECT",
+    "much_smaller": false,
+    "reject": true,
+    "worst_bp_sigma": 29.85092995589204,
+    "worst_chi2": 3.2803153757847316,
+    "worst_factor_chi2": 11.153593895741679,
+    "worst_factor_sigma": 1.1578159449945817,
+    "worst_max_sigma": 0.7857605193932823
+   }
+  },
+  "worst_first_order_ratio": 1.9745981441039038
+ },
+ "setting": {
+  "dneff": 0.04437234493939579,
+  "n_points": 32,
+  "one_blob": true,
+  "twins": true
+ },
+ "unmatched": {
+  "centre": {
+   "bp_sigma": 0.3335578571177773,
+   "chi2": 53.49648520506064,
+   "max_sigma": 0.847109637998388
+  },
+  "factors": {
+   "H0": 20.3859275923275,
+   "NS": 72.66550066830956,
+   "OM": 18.63976374463639,
+   "WB": 30.036099177921376
+  },
+  "sum_factor": 42.94734837694158,
+  "worst_bp_of_14": {
+   "key": "NSm",
+   "value": 1.2070865621745945
+  },
+  "worst_of_14": {
+   "key": "H0p",
+   "value": 0.9854570493738142
+  }
+ }
+}
