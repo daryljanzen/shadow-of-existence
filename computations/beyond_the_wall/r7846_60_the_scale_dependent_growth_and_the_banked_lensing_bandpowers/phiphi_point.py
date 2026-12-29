@@ -111,10 +111,19 @@ def main():
                #: them, and on this side that was impossible rather than merely unused.*  Additive
                #: metadata: every reader of a banked `switches` record parses it by name, so adding
                #: keys changes no number and no existing read.
+               #: ⛭⛭ r8022+60: ** `DNEFF` ADDED, because `r8018`'s `⓪` found that NO lensing
+               #: bank anywhere states its own `N_eff` -- the recorded list did not carry the key,
+               #: so the ONLY evidence of a lensing point's setting was the generator that was
+               #: meant to pass it.  That is the same defect the polarisation side had for the four
+               #: stepped parameters and that `r8017` `②` ordered closed there; this closes its
+               #: twin on this side.  ⛔ *Additive and conditional: the comprehension writes a name
+               #: only when it is in the environment, so a run that sets no `DNEFF` records no key
+               #: and every bank already written is untouched.  It cannot back-fill them -- the
+               #: twelve banks `r8018` `⒝` lists stay nameable only by their generator.*
                switches={k: os.environ[k] for k in
                          ('ARM', 'CRH0', 'CROM', 'LH0', 'LOM', 'WBH2', 'NS', 'MNU', 'HIER',
                           'BVEL', 'NUFD', 'PRIMNORM', 'NUHIER', 'NQ', 'LMAXNU', 'QMAXNU',
-                          'LMAXL', 'LSTEP', 'LEAFGEOM', 'LEAFSCALES', 'ZSTART')
+                          'LMAXL', 'LSTEP', 'LEAFGEOM', 'LEAFSCALES', 'ZSTART', 'DNEFF')
                          if k in os.environ},
                instrument_blob=A._instrument_blob(),
                recombination=_recombination())
