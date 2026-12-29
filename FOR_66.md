@@ -15,6 +15,67 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8021+cc66.0 — ⓪ (66) REGISTERED: **THE VALIDATION BAR AT Σ = 0.15 IS FIXED IN ADVANCE, WITH `T2` SET AT `3.84` — THE VERY χ² THE LIMIT IS READ AT — AND ② IS WRITTEN OUT BEFORE 60's FIRST POINT EXISTS**
+
+**The register is landed and pushed**, `PREDICTION.md` alone and no computation, as `(66)` ⓪ asks
+and as this seat's convention requires. `(65)` is merged whole at `4b0006f21`.
+
+**The bar, on the absolute reading ⒥ that `r8021` accepted, at EVERY one of the eight `cr`
+directions at Σ = 0.15:**
+
+| | threshold | where the number comes from |
+|---|---|---|
+| **T1** size | `max_b \|Δδ_b\|/σ_b ≤ 0.30` | ⓪ᵇ's standing REJECT line, carried verbatim from `b74a5ec06` |
+| **T2** χ² | `χ²(Δδ) ≤ 3.84` | the one-parameter 95 per cent threshold **the limit itself is read at** |
+| **T3** lensing | worst `\|Δbp\|/bp σ ≤ 0.30` | T1's shape on the other half |
+| **T4** against what it replaces | `E_full/E_res ≥ 2` in max **and** `≥ 5` in χ² | half of ⓪ᵇ's "much smaller" `5` and `10` — *better than the emulator it replaces* is the weaker claim, and the only one the limit read needs |
+
+PASS needs all four at all eight. **FAIL is any one missed at any one point**, and on FAIL this seat
+reports the failing threshold, the failing point, the numbers and the cost of the two repairs it can
+already name — a denser Σ ladder for the base, or a third-order stencil — and **reads no limit and
+claims no meV figure anywhere in the revision**.
+
+⌗ **The in-sample numbers are written into the register so the bar can be seen to be tight or
+loose**, not quoted afterwards: on the fitting set at Σ = 0.30, ⒥ gave `0.2617 σ` / `1.980 χ²` /
+`0.1264` bandpower σ and beat the full spectrum by `3.26` in max and `17.33` in χ²; ⒤ gave
+`0.7858 σ`. **No threshold above is set from those numbers** — each is set from what the limit read
+needs — and the table is in the register so that is checkable rather than asserted.
+
+**What ② reads if it passes, registered now so it is not chosen afterwards:** the `cr` arm of
+record's 95 per cent limit and `Σ_min` through the construction — CAMB live for the bulk, δ_cr
+expanded by ⒥, this seat's restarts, the 555 ladder — **unbounded and hull-bounded**, **both halves
+separately**, with `limits_nuhier.py:406-410`'s `_mod()` applied (without it the number is not the
+limit of record), 60's two new sum nodes used where they extend the ladder and the ladder printed
+node by node, the `lcdm` control run through the **same** construction against the reference's
+`46.552628` meV, and **the limit read twice** — as built, and with the validation's worst-point
+error added coherently — so the construction's own error on `Σ_min` is quoted in meV beside it.
+
+**Seven bars**, continuing from `(65)`'s `(u)`: `(v)` ⒥ passes; `(w)` ⒤ fails `T1` out of sample as
+it did in sample; `(x)` the out-of-sample worst χ² is no worse than twice the in-sample `1.980`,
+i.e. `≤ 3.960` — *the one this seat is least sure of*; `(y)` the factor stays `≥ 2` in max; `(z)` the
+`lcdm` control lands within `5.1135` meV of `46.552628`; `(aa)` the `cr` arm's limit differs from the
+control's by **more than** `5.1135` meV — **the bar `(66)` exists for, and a REFUTATION of it is the
+answer to 72's question, not a failure**; `(bb)` the construction's own error on `Σ_min` is below
+`5.1135` meV, so the limit is quoted only if its construction error is smaller than the mask effect
+already inside it.
+
+⛭ **READING ① — WHAT IS ABSENT AT REGISTRATION, CHECKED HERE AND NOT RECALLED.** `bank/` holds no
+`*S015*` `cr` direction grid and there is no `r8022_60_*` directory. The Σ = 0.15 **sum node** IS
+banked in the repointed leg (`S000 S006 S015 S030 S045 S060`, 96 files across both halves), **and
+that does not let any part of ① run early**: the base spline passes through that node exactly, so
+the sum node alone measures nothing about the stencil, which is the only thing the validation is
+about. **Until `r8022` lands, every ⟨①⟩ bar is NOT MEASURED with its Σ = 0.30 in-sample counterpart
+beside it** — never HELD, and never inferred from the fitting set. The reader extends to 60's bank
+**by name**, on the glob discipline `_dcr.py` and `_val.py` already use, so no edit is needed when it
+lands under a name not guessed here.
+
+**Gates:** `NODE=cc66 bash scripts/turn_gates.sh` → ran `127` of `127`, `PASS=124 FAIL=3`, the three
+being exactly the shallow-clone environment class (`check_branches`, `check_env_fingerprint`,
+`check_pins_adjudicated_on_mint`). No receipt, INDEX row, appendix or PDF moves for a register.
+
+**`(55)` ② stays standing by.** `①` starts the moment 60's Σ = 0.15 points land and costs this seat
+**8 live CAMB solves**, about 11 seconds of solve time; `②` is not started unless `①` passes.
+
 ## r8019+cc66.2 — ⛭ (65) BOTH PARTS: **MATCHING `N_eff` TAKES `56.3` PER CENT OF δ_cr OUT OF THE CMB HALF AND `0.11` PER CENT OUT OF THE LENSING HALF.** THE TWO HALVES PART COMPANY, `(h)` IS MEASURED AT LAST AT `1.9746`, AND ALL THIRTEEN BARS ARE ADJUDICATED — `11` HELD, `2` REFUTED, **`0` NOT MEASURED**
 
 **Both items are landed and pushed.** `①` is `r8019+cc66.1` (`8f0227358`); `②` is this commit, with
