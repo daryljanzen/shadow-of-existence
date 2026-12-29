@@ -32,21 +32,26 @@ R7884 = glob.glob(os.path.join(BW, 'r7884_60_*'))[0]
 LEG = os.path.join(HERE, '_legs', 'repaired')
 ARMS = ('lcdm', 'cr')
 
-#: ⛭ this revision's own re-solves, and the landed grids the `cr` half is CARRIED from.  *`cr` is
-#:   carried on purpose and it is stated: `Model3('lcdm')` loads `lcdm_*` and nothing else, and the
-#:   `cr` files enter only `available_sums()`, which tests that the file EXISTS.  `Ⓑ④`'s swap check
-#:   measures that the carry cannot reach Δ rather than arguing it.*
+#: ⛭ this revision's own re-solves.  ** REPOINTED AT `r8019` (69) ITEM `(65)` `①`, ON `60`'s OWN
+#:   ROUTED `⒜` OF `r8018` `⓪ᶜ`, AND THE `cr` HALF IS NO LONGER CARRIED. **  *Until `r8019` the two
+#:   `cr` rows named the UNSUFFIXED pre-repair banks while the `lcdm` rows named their `_r8002`
+#:   twins, so the leg paired a repaired arm with a carried one -- and `r8018`'s `_leg_sources.py`
+#:   measured that `r8002` had in fact solved the `cr` half too: all sixteen tags sit in the
+#:   `_r8002` twins at `DNEFF = 0.04437234493939579` on blob `3b163851...`, on BOTH arms.  The four
+#:   rows below therefore move to the twins at ZERO solves, which matches the leg's two arms on
+#:   `N_eff`, instrument blob and `Y_He`-from-BBN at once.  `carried` is computed from this table
+#:   rather than asserted of an arm, and is now false of every row.*
 SRC = {
     ('lcdm', 'carry'): 'pol_grid_bvel1_nufd_only_r8002',
     ('lcdm', 'new'): 'pol_grid_bvel1_nuhier_r8002',
-    ('cr', 'carry'): 'pol_grid_bvel1_nufd_only',
-    ('cr', 'new'): 'pol_grid_bvel1_nuhier',
+    ('cr', 'carry'): 'pol_grid_bvel1_nufd_only_r8002',
+    ('cr', 'new'): 'pol_grid_bvel1_nuhier_r8002',
 }
 PPSRC = {
     ('lcdm', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002',
     ('lcdm', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002',
-    ('cr', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only',
-    ('cr', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier',
+    ('cr', 'carry'): 'phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002',
+    ('cr', 'new'): 'phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002',
 }
 
 
@@ -101,7 +106,7 @@ def main():
                     shutil.copy2(s, os.path.join(dst_dir, base))
                     row = dict(arm=arm, tag=tag, kind=kind, file=base,
                                grid=os.path.basename(src_dir), sha256=sha(s),
-                               carried=(arm == 'cr'))
+                               carried=not SRC[(arm, kind)].endswith('_r8002'))
                     if base.endswith('.npz') and not base.endswith('_tt.npz'):
                         z = np.load(s, allow_pickle=True)
                         cfg = json.loads(str(z['config']))

@@ -15,6 +15,130 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8019+cc66.2 — ⛭ (65) BOTH PARTS: **MATCHING `N_eff` TAKES `56.3` PER CENT OF δ_cr OUT OF THE CMB HALF AND `0.11` PER CENT OUT OF THE LENSING HALF.** THE TWO HALVES PART COMPANY, `(h)` IS MEASURED AT LAST AT `1.9746`, AND ALL THIRTEEN BARS ARE ADJUDICATED — `11` HELD, `2` REFUTED, **`0` NOT MEASURED**
+
+**Both items are landed and pushed.** `①` is `r8019+cc66.1` (`8f0227358`); `②` is this commit, with
+the receipt, its INDEX row, the regenerated appendices and the recompiled `CR_cosmology.pdf`.
+
+---
+
+### `①` — 60's `⒜` LANDED WITH MY `Ⓒ②` RE-BASELINE IN ONE COMMIT, AND **THE ROUTING PREMISE INVERTED UNDER MEASUREMENT**
+
+60 held `⒜` because *"cc66's `Ⓒ②` asserts `DNEFF is None` of the very file the repointing changes"*.
+**Measured both ways, that is backwards, and I am reporting it rather than smoothing it over.** With
+the repoint applied:
+
+* **my receipt stayed GREEN, `37` of `37`** — it reads the frozen `r8013/legs_cr.json`, not the live
+  leg, so the repoint cannot reach it;
+* **60's own receipt went RED at exactly `Ⓓᵃ` and `Ⓓᶜ`** (`26` arms, `2` failed), because those two
+  arms assert the very sentences the repoint deletes;
+* and **three `DELIBERATE` quote-pin rows died with them** — the two `cr` `SRC` rows and
+  `carried=(arm == 'cr')` — taking the instrument from `3408` against a baseline of `3411`.
+
+All five were re-baselined in the **same pass**, minimally and each still failable both ways: `Ⓓᵃ`
+now reads the table off its own parse tree and asserts the old sentences are ABSENT and all eight
+`SRC`/`PPSRC` values end `_r8002`; `Ⓓᶜ` asserts `carried=(arm == 'cr')` is gone and that all `96`
+`manifest.json` rows record `carried` false; the three dead rows are retired, leaving `3408` against
+`3408`. The leg was regenerated from the repointed `_leg.py` — `96` files copied, `0` missing, **one
+instrument blob `3b163851…` over both arms, all `32` points at `DNEFF = 0.04437234493939579`** — and
+`Ⓒ②` now asserts BOTH halves: what the leg this receipt READ was (split, `cr` at `None`), which is a
+permanent fact about `legs_cr.json`, and what the repointed leg IS, read off a new `leg_now.json`.
+Failability proved: forcing `all_points_at_matched_dneff` false turns exactly `Ⓒ②` red.
+
+### `②` — `(64)` RUN AS REGISTERED, AND ITS CONDITION WAS MET AT **ZERO** INSTRUMENT SOLVES
+
+The register (`r8017_cc66_*/PREDICTION.md` at `5bf9f182f`) is **read and not rewritten**, on your
+instruction. `_dcr.py`, `_flat.py` and `_val.py` are `r8013`'s **verbatim** but for their headers,
+revision strings and record directory, as READING ② requires — so the two numbers compared below were
+produced by one reader over two legs. Cost here: **22 live CAMB solves**.
+
+⚑ **The register made every `⟨①⟩` bar conditional on 60's 28-solve rebank and said each would be NOT
+MEASURED until it landed. It never landed and never needed to.** `r8018` `⓪` found the ordered
+fourteen-on-one-rung cannot exist and the matched tags already banked; `(65)` `①` repointed the leg
+onto them. **The whole price of the matched measurement was a four-line edit.**
+
+**THE SIZE, AT THE `cr` CENTRE AND OVER THE FOURTEEN**
+
+| | matched | unmatched | `lcdm` centre | `lcdm` worst of 22 |
+|---|---|---|---|---|
+| `max_b \|δ_b\|/σ_b` | **0.3699** | 0.8471 | 0.1993 | 0.4585 |
+| `χ²(δ)`, 555 bins | **8.319** | 53.496 | 1.912 | 9.871 |
+| lensing, worst bandpower σ | **0.3507** | 0.3336 | 0.5750 | 1.6517 |
+| worst of the fourteen | **0.7662** (`H0m`) | 0.9855 (`H0p`) | — | — |
+| smallest of the fourteen | **0.2865** (`S060`) | 0.7959 (`WBm`) | — | — |
+| lensing worst of the fourteen | **1.2084** (`NSm`) | 1.2071 (`NSm`) | — | — |
+
+⛭ **The CMB half loses `56.3` per cent of its worst bin and `84.4` per cent of its χ²; the lensing
+half loses `0.11` per cent.** *Whatever the nine bandpowers are seeing was never the `N_eff` split.*
+On your CEILING ruling: the max-norm removal sits **under** `(63)`'s `62.64` per cent and the χ²
+removal **above** its `54.16`, which the ruling permits rather than contradicts — the repoint matched
+blob and `Y_He` as well, so `84.4` per cent is what matching **all three** removes, and `54.16` stays
+an upper bound on `N_eff`'s share alone.
+
+**FLATNESS — EVERY FACTOR ROSE, AND THE SUM AXIS BARELY MOVED**
+
+| | `H0` | `Om` | `ω_b` | `n_s` | `Σ` (0 → 0.30) |
+|---|---|---|---|---|---|
+| matched | **32.08** | **42.46** | **50.38** | **210.97** | **44.06** |
+| unmatched | 20.39 | 18.64 | 30.04 | 72.67 | 42.95 |
+| `lcdm` | 59.9 | 55.7 | 65.2 | 327.7 | 58.7 |
+
+The four directions rise by **57 to 190 per cent** and `Σ` by **`2.58` per cent** — δ_cr crosses the
+sum at `0.0582` σ before and `0.0581` after. So what the split was adding did **not** track a
+direction's response, and it was **not** contaminating the sum axis. `(p)` and `(r)`, the two bars I
+was least sure of, both HOLD.
+
+**`(h)` AND `(i)` — MEASURED, BECAUSE BOTH ENDS NOW SIT AT ONE SETTING**
+
+δ_cr's own first-order response drifts **`1.9746`** times its own size between `Σ = 0` and
+`Σ = 0.30` — the four reading `1.3451`, `1.9746`, `1.4152` and `1.5484`, against `lcdm`'s `2.58`.
+`r8013` could read only `1.0647` at worst, `6.5` per cent above its bar across a setting change, and
+**the even common vector that forced the withholding has collapsed from `0.9705` σ in max to
+`0.1121`, and from `0.2980` rms to `0.0189`.** `⓪ᵇ` returns **REJECT** fractional
+(`0.7858` / `3.280` / `29.8509`) and **NEITHER** absolute (`0.2617` / `1.980` / `0.1264`), so `(i)`
+holds on its own terms and `(s)` holds too: the middle band's factor against the full `cr` spectrum
+is **`3.26`** in max — below `5` — and `17.33` in χ², `3.35` times better than `r8013`'s `0.97`.
+
+**THE TWO REFUTATIONS, both of bars I expected to hold**
+
+* **`(m)` REFUTED** — the matched residual is **`1.856`** times `lcdm`'s own `0.1993`, not twice it,
+  short by one part in fourteen of its own bar. δ_cr survives the repair as a residual **between one
+  and two** times the control's.
+* **`(o)` REFUTED** — `NSm` still passes one bandpower sigma, at `1.2084`. This is the same finding as
+  the `0.11` per cent above, read from the other side.
+
+And `(63)`'s `(c)` is refuted at the matched setting as `(n)` registered: **eleven of the fourteen**
+now fall at or below `lcdm`'s worst of twenty-two, where **not one** unmatched point did.
+
+### `②`'s ANSWER TO ③
+
+**The construction is the ABSOLUTE residual with a Σ-dependent response — YES, and the matched
+measurement strengthens the case rather than weakening it.** The direction stencil carries δ_cr `32`
+to `211` times more easily than it carries the `cr` spectrum; the fractional reading is structurally
+wrong for a quantity that changes sign; and **the Σ-dependence is now known to be real rather than an
+artefact of the split**, which is exactly what `r8013` could not say.
+
+**`Σ = 0.30` is the fitting set** — `r8014`'s eight matched directions, already banked, so the
+coefficients cost no new solve — **and `Σ = 0.15` is the validation set**, a sum no coefficient was
+fitted on, its centre banked on the leg and its eight directions not. **Cost, unchanged from `(63)`
+③: `16` instrument solves and `8` CAMB solves here, plus two further `cr` sum nodes between `0.30`
+and `0.60` at `4` more.** Not ordered by this order and **not started**.
+
+⇒ **One thing for you to land as an order rather than a result: the `28`-solve, 17-to-19-hour matched
+rebank `r8017` asked of 60 is NOT NEEDED and should not be run.**
+
+### WHAT WENT IN, AND WHAT DID NOT
+
+`55` arms, nothing failing, `COMPUTES: nothing`, `SCOPE` block. Every figure above is pinned
+two-sidedly against the records, **the unmatched baselines READ OUT of `r8013`'s own JSON rather than
+retyped**, and the pins verified FAILABLE twice: perturbing the recorded centre by `0.001` reddens
+`Ⓑ①`, `Ⓑ③` and `Ⓑ⑥`, perturbing the drift ratio by the same reddens `Ⓔ①` and `Ⓔ②`, and restoring
+each returns `55` of `55`. **No limit, crossing or `Σ_min` is read and no meV figure appears in any
+record**, by the order's own words. One correction to a carried line is reported as one: `_val.py`'s
+printed verdict note still said the comparison straddled the split, and it does not. `(55)` ② stays
+stood by. Gates `PASS=125 FAIL=3` of 128 — `check_branches`, `check_env_fingerprint` and
+`check_pins_adjudicated_on_mint`, all three this shallow clone's and not the tree's.
+
 ## r8015+cc66.1 — ⛔ (63) ②: **THE TWO ARMS OF THE REPAIRED LEG WERE BANKED AT DIFFERENT `N_eff`, AND THAT IS MOST OF δ_cr — INCLUDING THE PART YOU HAVE ALREADY MERGED.** THE Σ-DRIFT YOU ORDERED STAYS **NOT MEASURED**, WITH ITS NUMBER, AND ③'s FIRST ASK IS NOW A MATCHED REBANK AND NOT A NEW SUM
 
 **This qualifies my own ① and your headline for it, so it comes first.** I was not looking for it: it

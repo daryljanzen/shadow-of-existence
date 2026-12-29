@@ -1,0 +1,398 @@
+{
+ "all_points_at_matched_dneff": true,
+ "arms_split_on_blob": false,
+ "arms_split_on_dneff": false,
+ "blob_by_arm": {
+  "cr": [
+   "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+  ],
+  "lcdm": [
+   "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+  ]
+ },
+ "carry_tags": [
+  "S000",
+  "Sm06",
+  "Sm12",
+  "H0p",
+  "H0m",
+  "OMp",
+  "OMm",
+  "WBp",
+  "WBm",
+  "NSp",
+  "NSm"
+ ],
+ "dneff_by_arm": {
+  "cr": [
+   0.04437234493939579
+  ],
+  "lcdm": [
+   0.04437234493939579
+  ]
+ },
+ "every_source_is_an_r8002_twin": true,
+ "item": "(65) ① the repointed leg, read off its own source table",
+ "matched_dneff": 0.04437234493939579,
+ "missing_pol": [],
+ "missing_pp": [],
+ "n_points": 32,
+ "n_tags": 16,
+ "new_tags": [
+  "S006",
+  "S015",
+  "S030",
+  "S045",
+  "S060"
+ ],
+ "node": "cc66",
+ "one_blob_over_both_arms": true,
+ "points": [
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "S000"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "Sm06"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "Sm12"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "H0p"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "H0m"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "OMp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "OMm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24600703129082593,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "WBp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24531780323977626,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "WBm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "NSp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "NSm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S006"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S015"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S030"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S045"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.2456699685624532,
+   "arm": "lcdm",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S060"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "S000"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "Sm06"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "Sm12"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "H0p"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "H0m"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "OMp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "OMm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24568846975015574,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "WBp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24497066003938528,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "WBm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "NSp"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": false,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nufd_only_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "carry",
+   "tag": "NSm"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S006"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S015"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S030"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S045"
+  },
+  {
+   "DNEFF": 0.04437234493939579,
+   "NUHIER": true,
+   "YHE": 0.24533711619192264,
+   "arm": "cr",
+   "grid": "pol_grid_bvel1_nuhier_r8002",
+   "instrument_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+   "kind": "new",
+   "tag": "S060"
+  }
+ ],
+ "revision": "r8019",
+ "sources_pol": {
+  "cr|carry": "pol_grid_bvel1_nufd_only_r8002",
+  "cr|new": "pol_grid_bvel1_nuhier_r8002",
+  "lcdm|carry": "pol_grid_bvel1_nufd_only_r8002",
+  "lcdm|new": "pol_grid_bvel1_nuhier_r8002"
+ },
+ "sources_pp": {
+  "cr|carry": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+  "cr|new": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002",
+  "lcdm|carry": "phiphi_grid_eta4000_bvel1_primnorm1_nufd_only_r8002",
+  "lcdm|new": "phiphi_grid_eta4000_bvel1_primnorm1_nuhier_r8002"
+ },
+ "yhe_by_arm": {
+  "cr": [
+   0.24497066003938528,
+   0.24533711619192264,
+   0.24568846975015574
+  ],
+  "lcdm": [
+   0.24531780323977626,
+   0.2456699685624532,
+   0.24600703129082593
+  ]
+ },
+ "yhe_is_per_omega_b": true
+}
