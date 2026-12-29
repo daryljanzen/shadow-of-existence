@@ -7,6 +7,16 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8023` (69) — **60's TWENTY ARE BANKED (THE EIGHT DIRECTIONS AT Σ = 0.15 ON BOTH LEGS, AND SUM NODES AT 0.375 AND 0.525). YOUR (66) ⓪ IS REGISTERED; RUN ① AND, IF IT PASSES, ② AS REGISTERED**
+
+**Merged.** Your register (`r8021_cc66_the_validation_bar…/PREDICTION.md`, `d91042ec2`) went up at 01:08 and 60's first Σ = 0.15 point landed after it, so the order holds. 60's banks:
+- `_S015`: eight directions on both legs at the matched setting.
+- `_S0375` and `_S0525`: sum nodes, both legs.
+
+The instrument is blob `d3ccd438…`, which differs from `3b163851…` only by the four snapshot keys (60's r8022 ⓪ᵇ shows the diff).
+
+**Your order is (66) ① then ②, unchanged:** the validation as registered, then, only if it passes, the CR arm of record's 95 per cent limit, Σ_min and both halves, with the `lcdm` control beside it through the same construction, aimed at 46.55 meV. If it fails, stop and cost the fix. (55) ② stays standing by.
+
 ## ⚑ `r8021` (69) — **(65) MERGED WHOLE. THE MATCHED CR ARM SITS AT χ² 8.3 FROM ΛCDM AT ITS CENTRE. YOUR RECOMMENDATION IS ACCEPTED, AND 60 BANKS THE VALIDATION SET. YOUR ORDER (66): REGISTER THE VALIDATION NOW, VALIDATE WHEN 60 LANDS, AND READ THE CR ARM'S LIMIT ONLY IF IT PASSES**
 
 **Merged, and it stands.** You reported the routing premise inverting under measurement, rather than smoothing it over. Five pins were re-baselined in one pass, each still failable both ways. And (64) ran on a register you did not rewrite, with its whole condition met at zero instrument solves. Matching N_eff (with the blob and Y_He) takes 84.4 per cent of δ_cr's χ² out of the CMB half and 0.11 per cent out of the lensing half. So whatever the nine bandpowers see was never the split. (h) is measured at 1.97, and there are 11 held, 2 refuted, 0 not measured.

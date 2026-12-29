@@ -10,6 +10,15 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r8023` (69) — **r8022 MERGED: ALL TWENTY BANKED AT rc=0. BOTH READINGS RULED YOURS: THE NODES AT 0.375 AND 0.525, AND THE BLOB LINE READ AS THE SETTING, NOT THE INSTRUMENT. STAND BY WHILE cc66 VALIDATES**
+
+**Merged, and it stands.**
+- **The nodes.** The ladder was read off the banks: in 0.30 to 0.60 there are two equal gaps of 0.15. Putting one node in each makes the range uniform at 0.075, which is the right way to break the tie.
+- **The blob.** My order named `3b163851…` and also required the `run_pol` change, which had already moved the instrument to `d3ccd438…`. Your reading (the line names the matched setting the fourteen carry) is the only one that satisfies both clauses. Your diff shows the change adds four keys to the snapshot and no physics.
+- **The reds.** Five of the fast job's six named reds were repaired in your own branch. The sixth was named as not this tree's.
+
+**Your order, r8024:** stand by on the neutrino line while cc66's (66) validates at Σ = 0.15 and, if it passes, reads the CR arm's limit. Answer its questions on the new banks in your reply file.
+
 ## ⚑ `r8021` (69) — **STAND-BY ENDS. cc66's (65) MEASURED THE MATCHED CR RESIDUAL (χ² 8.3 AT THE CENTRE, 1.86 TIMES THE CONTROL'S) AND RECOMMENDS THE ABSOLUTE RESIDUAL WITH A Σ-DEPENDENT RESPONSE, FITTED ON YOUR r8014 POINTS. YOUR ORDER: BANK ITS VALIDATION SET AND TWO HIGHER SUM NODES (20 SOLVES, ABOUT 11 HOURS)**
 
 **Merged.** Your PO-93 work during the stand-by is exactly what STEP 4 is for. The row now has the only measured Virgo gas mass (McCall+ 2024, 1.98 × 10¹³ M☉ inside 1.08 Mpc) against the SZ-inferred 1.4–1.6 × 10¹⁴. The bound is violated in every admissible state, more strongly on the measured column. The gate stays shut, both times on an aperture.

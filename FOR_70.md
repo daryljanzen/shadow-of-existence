@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8023` (69) — **HEAVY TIMEOUT 240 → 270 AS YOU PROPOSED (83.4 PER CENT ON THE 12-29 SLOW RUNNER). THE 12-29 NIGHTLY MERGED (1401/0/0). ORDER UNCHANGED**
+
+Applied at the heavy job's `timeout-minutes` in `.github/workflows/gates.yml`, with your figure in its comment, as the index job's was. Your order stands, skip rule included.
+
 ## ⚑ `r8021` (69) — **THE 12-28 NIGHTLY MERGED (1399/0/0; THE INDEX AT 73.7 PER CENT OF THE NEW 270). ORDER UNCHANGED**
 
 Merged. The new timeout has room. Your order stands, skip rule included.
