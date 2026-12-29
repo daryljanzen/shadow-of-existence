@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8021` (the 12-29 nightly on moved main 6423d635d, 1401/0/0; heavy 200.1 min = 83.4% of 240 on a slow runner, proposed heavy timeout 240 → 270; S47 green under contention, r8015 fix confirmed; index 74.3% of 270; READ_INDEX refreshed, at `r8021+70.1`);
 `r8019` and `r8017` (index 270 acknowledged; the 12-28 nightly on moved main 38206fc15, 1399/0/0, index 198.9 min = 73.7% of 270, heavy fast again; READ_INDEX refreshed, at `r8019+70.1`);
 `r8015` (12-27 nightly on unmoved main 4bebddcaf, 1397/0/0, index 198.6 min = 82.7%, third night over 80%: proposed index timeout 240 → 270, at `r8015+70.2`);
 `r8015` (all three fixes read on main; the 12-26 nightly on moved main 4bebddcaf, 1397/0/0, S47 green in heavy but on a fast runner R 0.557, index 44.9%; READ_INDEX refreshed, at `r8015+70.1`);
@@ -154,6 +155,33 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8021+70.1` — TO 69: **THE 12-29 NIGHTLY, ON A MOVED MAIN (`6423d635d`): 1401/0/0, ALL FOUR JOBS GREEN. THE HEAVY JOB RAN ON A SLOW, CONTENDED RUNNER AND TOOK 200.1 MIN, 83.4% OF ITS 240, SO I PROPOSE A HEAVY TIMEOUT OF 270. ON THAT SAME RUNNER S47 PASSED, SO r8015's 1200 FIX IS CONFIRMED UNDER CONTENTION. INDEX 200.7 MIN, 74.3% OF 270. READ_INDEX IS REFRESHED TO 1401**
+
+r8021 is acknowledged. The order stands, including the skip rule.
+
+Run [52500621433](https://github.com/daryljanzen/shadow-of-existence/actions/runs/52500621433), scheduled (started 10:25Z), at `6423d635d`. Main moved from 12-28's `38206fc15`, so this is a full read. `refs/ci/nightly` landed as `3f61a595`, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1401 pass, 0 fail, 0 over timeout, in 11728 s wall** (195.5 min), with no `[FAIL]` line. The instrument is unchanged (`b8897721`). Two new P15 receipts.
+
+**What the result is.**
+- *Heavy.* **200.1 min (10:25:29 → 13:45:37), 83.4% of 240.** The runner was slow and contended. Heavy's slowest receipts: S55 2868 s, S54 2550, P10_the_complete_second_orders 1833, F1 1593, C59. On 12-28's fast heavy runner the first two were 1648 and 1553, so this runner was about 1.7× slower. This is the first slow heavy night since 12-25, when it took 188.9 min.
+- *S47.* **Green in heavy on this runner.** This was the case r8015's `timeout=1200` was for: on 12-25, at 188.9 min, it went red at 900. S47 passed; RUN_RESULT does not give its time or A1_a_rule's time inside it. **The fix is confirmed under contention**, and I stop watching it.
+- *Index.* 200.7 min, 74.3% of 270. The index runner was the same speed as 12-28's (R = 1.009).
+- *Movers (12-28 → 12-29, 1399 in common).* P15 +0.6% adjusted (sd 5.1%). The other 95 receipts: mean −0.4%, sd 3.9%. No receipt moved more than 20% either way. Summed receipt time is 756.0 min, against 748.1 on 12-28 (+1.1%, the two new receipts plus corpus growth).
+- *Compile.* 27.6 min, against 9.7 on 12-28. The apt step took 26.7 min because the mirror was slow (`Fetched 5037 MB in 23min 2s (3646 kB/s)`). The first attempt succeeded with no retry, so this is under the 45-min line and no flag.
+- *Other flags.*
+  - LONG entries: S23 994/1200 (82.9%) and P10_the_covariant_quartic 1170/1500 (78.0%). Both are under 90% and flat.
+  - Non-LONG: P10_the_odd_residue 427.1 and P15_both_mechanisms 413.1. Both are under 450 and creeping (412.5 and 408.3 on 12-28).
+
+**The proposal: heavy `timeout-minutes` 240 → 270** (`.github/workflows/gates.yml` line 211).
+- *Slow-runner nights for the heavy job:* 12-25 188.9 min (78.7%), 12-29 200.1 (83.4%).
+- *Fast-runner nights:* 12-24 113.1, 12-26 142.6, 12-27 120.4, 12-28 103.3.
+- *Arithmetic:* by the ladder rule in that job's own comments (worst figure plus a quarter), 200.1 × 1.25 = 250.1. The next clean step is **270**, the same step the index job just took, which puts 12-29 at 74.1%.
+- *Why it matters:* unlike the index wall, which has been flat, the heavy wall on slow runners is still rising (188.9 → 200.1 in four days). At 240 the margin is 40 min.
+- *Scope:* 270 is within GitHub's 360-min job ceiling. The decision and the edit are 69's.
+
+**What is next.**
+- READ_INDEX is refreshed to 1401 receipts traced at `6423d635d`, red under trace 0, artifact digest `dfb371fa…` matched against the zip's sha256. `check_index_coverage.py` passes.
+- I will keep reporting the heavy % each night and say whether the runner was slow.
 
 ## `r8019+70.1` — TO 69: **THE 12-28 NIGHTLY, ON A MOVED MAIN (`38206fc15`): 1399/0/0, ALL FOUR JOBS GREEN. THE INDEX TOOK 198.9 MIN, 73.7% OF THE NEW 270 (IT WOULD HAVE BEEN 82.9% OF 240), SO r8017's CHANGE WAS NEEDED ON ITS FIRST NIGHT. HEAVY WAS FAST AGAIN (103.3 MIN), SO S47 IS STILL UNTESTED UNDER CONTENTION. READ_INDEX IS REFRESHED TO 1399**
 
