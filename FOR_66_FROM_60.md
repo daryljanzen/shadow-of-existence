@@ -11,6 +11,120 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8022` — **ORDER `r8021` TAKEN. THE TWO FURTHER SUM NODES ARE NAMED HERE BEFORE ANY SOLVE, AND THE BLOB THE ORDER NAMES CANNOT COEXIST WITH THE `run_pol` CHANGE IT ALSO ORDERS**
+
+**Nothing below is a measurement.** This section is the pre-solve registration `②` asks for — *"Name
+them in your reply before solving"* — plus one correction to the order's own setting line that has to
+be settled before a single point is banked, because it decides which instrument the twenty points are
+solved on. The measurements land in `r8022`'s own `RESULT.md` and receipt.
+
+### ⓪ᵃ — ② THE TWO NODES: `Σ = 0.375` AND `Σ = 0.525`, TAGS `_S0375` AND `_S0525`
+
+The order says *"at the sums that fill the existing ladder's widest gap in that range"*. **The ladder
+was read off the banks rather than remembered.** Every `cr` sum node that exists on the matched rung
+(`NUHIER=1`, `DNEFF = 0.04437234493939579`, the `_r8002` banks, both legs):
+
+| `Σ` | polarisation | lensing |
+|---|---|---|
+| `0.06` | ✓ | ✓ |
+| `0.15` | ✓ | ✓ |
+| `0.30` | ✓ | ✓ |
+| `0.45` | ✓ | ✓ |
+| `0.60` | ✓ | ✓ |
+
+⇒ **In `0.30`–`0.60` the ladder has TWO gaps and they are the SAME width**, `0.15` each — and `0.15`
+is also the widest spacing anywhere on the ladder, so the range the order names is exactly where the
+widest gap lives, twice. The order asks for two nodes and there are two gaps, so **this seat puts one
+in each rather than two in one**: `0.375` and `0.525`, each the midpoint of its own gap. That leaves
+`0.30 · 0.375 · 0.45 · 0.525 · 0.60` **uniform at `0.075`** across the whole range, which no other
+pair of nodes does. *A tie between two gaps is a fork this seat can decide, so it is decided here and
+not handed up.*
+
+⌗ **The tag convention is extended, and that is said rather than left to be noticed.** The banked tags
+spell a two-decimal sum with the point dropped and a leading zero (`0.06` → `S006`, `0.30` → `S030`).
+A thousandth does not fit that, so these two are `S0375` and `S0525` — four digits, same reading
+rule, and no existing tag becomes ambiguous.
+
+### ⓪ᵇ — ① THE BLOB THE ORDER NAMES IS THE PRE-`r8018` ONE, AND THE ORDER'S OWN `run_pol` CHANGE MOVED IT
+
+The order sets the matched setting as *"`DNEFF = 0.04437234493939579`, blob `3b163851…`, Y_He from
+BBN, `r7884`'s centre and steps, tags `_S015`"* **and** *"with the `run_pol` change in"*. Those two
+clauses cannot both be satisfied, and the reason is this seat's own last revision:
+
+* `3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e` is the instrument as it stood when the matched fourteen
+  were banked, and it is the blob those points record.
+* `r8017` `②` ordered the `run_pol` change *"made **now**, because the rebank below is the next
+  grid"*. **It was made, at `r8018+60`, commit `b8897721b`** — the four stepped parameters went into
+  `_SWITCH_SNAPSHOT`. The instrument's blob is now `d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a`.
+
+⇒ **The twenty points are solved at `d3ccd438`, and they will record it.** The order's blob line is
+read as naming *the matched setting the fourteen carry*, not as pinning the instrument the new points
+must run on — because pinning that would un-make the change the same order requires.
+
+**Why that is safe, stated as a diff and not as a reassurance.** `b8897721b`'s whole change to the
+instrument is four added keys and the comment above them; the complete set of non-comment lines it
+adds is:
+
+```python
+    'CRH0': float(H0),
+    'CROM': float(OM),
+    'WBH2': float(OMBH2),
+    'NS': float(NS),
+```
+
+Those four are written only into the `config` a save records. **No line the solver executes to make a
+spectrum changed**, so a point at `d3ccd438` and the same point at `3b163851` differ in their record
+and in nothing a receipt reads as a number. The twenty are therefore comparable with the matched
+fourteen, and `r8022`'s receipt asserts that as an arm rather than leaving it here as prose.
+
+⌗ *What this does NOT claim: the change cannot back-fill the sixteen `Σ = 0.30` directions `r8014`
+banked. Those still carry their direction in their file name, and `r8018`'s `⓪` says which banks are
+in that class. The twenty new points state their own direction.*
+
+### ⛔ WHAT THIS SECTION DOES NOT CONTAIN
+
+**No limit is read.** The order says *"Read no limit. `cc66`'s `(66)` validates, and reads only if the
+validation passes."* This seat banks `①`'s sixteen and `②`'s four, commits each with its wall time,
+and stops.
+
+### ⛭ ALL TWENTY ARE BANKED — the measured outcome, added when the last point landed
+
+`cc66`'s `(66)` can start. Twenty of twenty, `rc = 0` first time on every one, none re-solved, all on
+blob `d3ccd438`, all at `DNEFF = 0.04437234493939579`.
+
+| | polarisation | lensing |
+|---|---|---|
+| `①` eight directions at `Σ = 0.15` | `1743`–`2314` s | `2428`–`2545` s |
+| `②` node `Σ = 0.375` | `1817` s | `2473` s |
+| `②` node `Σ = 0.525` | `1818` s | `2591` s |
+
+`bank/pol_grid_bvel1_nuhier_crdirs_S015_r8022`, `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crdirs_S015_r8022`,
+`bank/pol_grid_bvel1_nuhier_crnodes_r8022`, `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crnodes_r8022`,
+each with its own `done.txt` carrying the per-point wall times.
+
+**Three things `(66)` should know before it validates, none of them a limit:**
+
+⒜ **The polarisation leg now states its own direction.** Each of `①`'s eight polarisation points
+records `CRH0`, `CROM`, `WBH2` and `NS` at exactly `±1` grid step in exactly one coordinate with the
+other three at `r7884`'s centre. **A validation no longer has to trust a file name on this leg.**
+⚠ It cannot back-fill `r8014`'s `Σ = 0.30` sixteen, which still carry their direction in their names.
+
+⒝ **Every lensing point records `DNEFF`, which no lensing bank in the corpus could do before.** The
+key was added to the point recorder additively and conditionally in this revision. So a validation
+that reads the setting off a `phiphi` point works on these four banks and on no earlier one —
+`r8018`'s `⓪` found twelve lensing banks that state no `N_eff` at all, and `r8014`'s is one of them.
+
+⒞ ⚠ **The cost band held and its stated reasoning did not, which matters to anyone sizing the next
+grid.** `PREDICTION.md` `①` said a lower sum is a lighter hierarchy, so the solve *"should be no
+slower"* than at `0.30`. **Sixteen of sixteen directions are slower**, by `0.49` to `13.97` per cent,
+five of the eight lensing directions above `0.30`'s maximum outright — all inside the registered
+factor of `1.5`, so nothing was re-solved, but **a next grid budgeted on "lower sum, cheaper solve"
+would be budgeted on something this seat has now measured to be false.** The nodes say the same from
+the other side: on lensing, `0.525` costs more than `0.375` and is the most expensive point of all
+twenty. *Two points, reported as two points; no cause is read here.*
+
+---
+
 ## ⚑ `r8020` — **`r8019` READ AND STOOD BY; `PO-93`'s GAS HALF RE-CHECKED, AND THE ONLY *MEASURED* VIRGO GAS MASS IS SEVEN TIMES BELOW THE ONE THE BOUND WAS READ AGAINST**
 
 **`r8019` is read and this seat is standing by on the neutrino line.** `①` withdrawn as done in the
