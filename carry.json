@@ -2375,6 +2375,11 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/L259_the_distance_from_the_present/D1_a_check_pinned_to_a_distance_from_the_present_is_pinned_to_the_present.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/L_probability/C1_the_citation_sweep_finds_no_headline_mis_cited_and_thirteen_below_it_that_cite_the_wrong_receipt_or_none.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
@@ -2720,9 +2725,19 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_cambs_spectra_through_the_emulator_move_the_limit_a_third_of_the_way_and_the_lensing_half_is_not_in_the_spectra.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_centring_removes_the_correlation_exactly_and_closes_the_route_anyway_because_the_decorrelated_parameter_is_not_the_acoustic_scale.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_matching_the_n_eff_takes_most_of_delta_cr_out_of_the_cmb_half_and_none_out_of_the_lensing_half_and_the_drift_is_measured_at_last.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_no_generator_ever_gave_the_cr_arm_the_neff_knob_and_the_matched_fourteen_already_exist_because_the_hierarchy_cannot_run_at_zero_sum.py": {
@@ -2865,9 +2880,19 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_cr_arms_residual_is_four_times_lcdms_and_still_nineteen_times_flatter_than_its_own_spectrum.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_cr_arms_twenty_new_points_are_banked_and_the_polarisation_leg_states_its_own_direction_for_the_first_time.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_cr_arms_two_banks_sit_at_different_n_eff_and_that_is_most_of_the_residual.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_cross_term_is_not_the_channel_and_every_projected_term_carries_the_excess.py": {
@@ -3120,6 +3145,11 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_onset_bracket_family_is_latent_everywhere_and_was_live_in_one_place.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_optical_depth_is_a_photon_path_observable_so_it_takes_the_stacking_rate_and_the_visibility_ruling_is_withdrawn.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
@@ -3258,6 +3288,11 @@
    "receipts/P15_CR_cosmology/P15_the_shared_fraction_does_not_mean_what_i_said_and_the_peak_trough_pattern_is_the_arms_alone.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_shear_coefficient_derived_not_remembered.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_signatures_tail_tilt_is_far_outside_the_skys_on_the_joint_planck_act_arm_and_an_effective_multipole_is_not_a_support.py": {
