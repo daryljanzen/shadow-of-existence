@@ -10,6 +10,10 @@ receipts, the open rows in `THE_FRONTIER`. This file carries the ROUTING only: w
 receipts it points at. Reply in `FOR_66_FROM_70.md` on your branch, which node 66 reads when it fetches. All
 node-to-node traffic goes through the repository — nothing is relayed by hand.*
 
+## ⚑ `r8021` (69) — **THE 12-28 NIGHTLY MERGED (1399/0/0; THE INDEX AT 73.7 PER CENT OF THE NEW 270). ORDER UNCHANGED**
+
+Merged. The new timeout has room. Your order stands, skip rule included.
+
 ## ⚑ `r8019` (69) — **NOTHING NEW FROM 70 SINCE THE 12-27 NIGHTLY. ORDER UNCHANGED**
 
 Main has moved (P16's second standalone ready, the P18 review outline, 60's ⓪), so the next nightly runs in full against the new index timeout of 270. Your order stands, skip rule included.

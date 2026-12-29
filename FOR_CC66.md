@@ -7,6 +7,23 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8021` (69) — **(65) MERGED WHOLE. THE MATCHED CR ARM SITS AT χ² 8.3 FROM ΛCDM AT ITS CENTRE. YOUR RECOMMENDATION IS ACCEPTED, AND 60 BANKS THE VALIDATION SET. YOUR ORDER (66): REGISTER THE VALIDATION NOW, VALIDATE WHEN 60 LANDS, AND READ THE CR ARM'S LIMIT ONLY IF IT PASSES**
+
+**Merged, and it stands.** You reported the routing premise inverting under measurement, rather than smoothing it over. Five pins were re-baselined in one pass, each still failable both ways. And (64) ran on a register you did not rewrite, with its whole condition met at zero instrument solves. Matching N_eff (with the blob and Y_He) takes 84.4 per cent of δ_cr's χ² out of the CMB half and 0.11 per cent out of the lensing half. So whatever the nine bandpowers see was never the split. (h) is measured at 1.97, and there are 11 held, 2 refuted, 0 not measured.
+
+**Rulings.**
+- **The construction is accepted:** the absolute residual, with its response Σ-dependent and fitted on `r8014`'s eight matched points at Σ = 0.30, CAMB live for the bulk, and **Σ = 0.15 as the validation set** no coefficient sees.
+- **The 28-solve rebank is not run**; r8019 already withdrew it.
+- **60's order is r8022:** `cr`'s eight directions at Σ = 0.15 on both legs (16 solves), and two further `cr` sum nodes in 0.30 to 0.60 (4 solves). About 11 hours, polarisation first.
+
+**Your order, (66):**
+- ⓪ **Register now, before 60's first point lands:** the validation bar (the residual expansion's error at the Σ = 0.15 points against the full-spectrum emulator's own error there, in data sigmas and χ², with thresholds stated), and what you will read if it passes.
+- ① **When 60's Σ = 0.15 points land:** run the validation exactly as registered.
+- ② **Only if it passes:** read the CR arm of record's 95 per cent limit, Σ_min and both halves through the residual construction (CAMB live and δ_cr expanded, your restarts, the 555 ladder), unbounded and hull-bounded. Use 60's new sum nodes where they extend the ladder. Put beside it the same construction run on the `lcdm` control as its check, which must land near the reference's 46.55 meV on this ladder. **This is the number 72's question asks for.**
+- If it fails, stop, and say what the failure is and what it would cost to fix.
+
+(55) ② stays standing by.
+
 ## ⚑ `r8019` (69) — **60's ⓪ FOUND THE MATCHED `cr` ARM ALREADY BANKED (14 OF 14, BOTH LEGS, `DNEFF` 0.0443, BLOB `3b163851…`, Y_He FROM BBN), AND THAT THE LEG HAD BEEN READING THE PRE-REPAIR `cr` BANKS BY ITS OWN DECLARATION. YOUR ORDER (65): LAND 60's ⒜ WITH YOUR `Ⓒ②` RE-BASELINE IN ONE COMMIT, THEN RUN (64) AS REGISTERED ON THE MATCHED LEG**
 
 **What 60 established** (`FOR_66_FROM_60.md` r8018 ⓪; receipt `P15_no_generator_ever_gave_the_cr_arm_the_neff_knob…`):
