@@ -60,8 +60,12 @@ import profile_likeforlike as PL                                             # n
 import refit as R                                                            # noqa: E402
 import score_ttteee as SC                                                    # noqa: E402
 
-ARM = 'cr'
-OUT = os.path.join(HERE, '_d66')
+#: ⛭ the arm is a PARAMETER so the `lcdm` CONTROL goes through this same reader rather than a
+#:   second spelling of it.  `(66)` ② requires the control "through the same construction", and a
+#:   second reader is how two numbers come to be compared that were never the same quantity.
+#:   Default `cr`, so ①'s run and its records are untouched.
+ARM = os.environ.get('DELTA_ARM', 'cr')
+OUT = os.path.join(HERE, '_d66' if ARM == 'cr' else '_d66_%s' % ARM)
 KEYS4 = ('H0', 'OM', 'WB', 'NS')
 TAU = PL.X0[4]
 T2 = M6.T_CMB_UK ** 2
@@ -120,7 +124,7 @@ def points():
                             pp_dir=os.environ['PPGRID']))
     for tag, s, what in (('S030', 0.30, 'the FITTING set (60, r8014)'),
                          ('S015', 0.15, 'the VALIDATION set (60, r8022) -- (66) ①')):
-        pol, pp = dirs_at(tag)
+        pol, pp = dirs_at(tag) if ARM == 'cr' else (None, None)
         if pol:
             for k in KEYS4:
                 for sg, v in (('p', +1.0), ('m', -1.0)):
@@ -128,7 +132,7 @@ def points():
                                     pp='%s%s_%s' % (k, sg, tag), sum=s, off={k: v},
                                     where='direction re-solved at Sum = %.2f' % s,
                                     item=what, pol_dir=pol, pp_dir=pp))
-    npol, npp = nodes_bank()
+    npol, npp = nodes_bank() if ARM == 'cr' else (None, None)
     if npol:
         for tag, s in NEW_NODES:
             if os.path.exists(os.path.join(npol, '%s_%s.npz' % (ARM, tag))):
@@ -205,9 +209,9 @@ def main():
     F, dat = mod.cmb.F, mod.cmb.d
     sig = np.sqrt(np.diag(SC.COV))[ok]
     bp_sig = np.sqrt(np.diag(LL.COV))
-    pol30, _ = dirs_at('S030')
-    pol15, _ = dirs_at('S015')
-    npol, _ = nodes_bank()
+    pol30, _ = dirs_at('S030') if ARM == 'cr' else (None, None)
+    pol15, _ = dirs_at('S015') if ARM == 'cr' else (None, None)
+    npol, _ = nodes_bank() if ARM == 'cr' else (None, None)
     print('\n  arm = %s   centre = %s' % (ARM, centre()))
     print('  the kept set: %d of %d bins; the lensing half: %d bandpowers'
           % (int(ok.sum()), int(SC.NBIN), int(LL.NBP)))
@@ -291,9 +295,9 @@ def main():
                cr_S015_bank=(os.path.basename(pol15) if pol15 else None),
                cr_nodes_bank=(os.path.basename(npol) if npol else None),
                points={k: v for k, v in recs.items()})
-    with io.open(os.path.join(HERE, 'delta_cr.json'), 'w', encoding='utf-8') as fh:
+    with io.open(os.path.join(HERE, 'delta_%s.json' % ARM), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(out, indent=1, sort_keys=True))
-    print('\n  %d point(s) measured on the cr arm' % len(recs))
+    print('\n  %d point(s) measured on the %s arm' % (len(recs), ARM))
     return 0
 
 
