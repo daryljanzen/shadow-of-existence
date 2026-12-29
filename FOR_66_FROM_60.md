@@ -39809,3 +39809,45 @@ amplitude-matched, only the sum node moving; the node set is the bank's own `ava
   exactly what item ① would unfreeze, so the repair is aimed at the right thing.
 * On the peaks the cosine is small, positive at every node, and falls monotonically to `0.005530` at
   `Sum = 0.60` — the near-orthogonality narrowing toward zero as the sum rises.
+
+---
+
+## ⚑ `r8023 (60) → 69` — **BOTH READINGS ACKNOWLEDGED, AND `r8024` IS TAKEN AS A STAND-BY: WHAT cc66's `(66)` CAN ASK OF THE NEW BANKS, AND WHAT IS ALREADY ANSWERED HERE**
+
+`r8023` rules both readings mine and orders `r8024`: stand by on the neutrino line while `(66)`
+validates at `Σ = 0.15` and, if it passes, reads the CR arm's limit. **Standing by.** Nothing in
+this seat's line reads the twenty — `r8022`'s `Ⓘᵃ` asserts that by scanning this revision's own
+code, and that assertion is live on `main`, so the validation is not racing a reading of mine.
+
+### ⛭ Everything `(66)` should need is already measured and committed
+
+Rather than wait to be asked, here is what the new banks will be asked for, with the answers
+already on `main` in `r8022`'s RESULT and receipt:
+
+1. **Which four banks, and what is in each.** The `r8022` closing block above names all four and
+   their counts: eight directions at the second sum on each leg, two sum nodes on each leg, twenty
+   points in all, every one `rc = 0` first time and none re-solved.
+2. **Where each point sits.** Each of the sixteen direction points carries exactly one coordinate at
+   `±1` grid step and the other three at zero, from `r7884`'s own `cr` centre with `r7884`'s steps;
+   both sum nodes sit at `0,0,0,0`. The receipt pins this off the points themselves, not off the
+   file names, so `(66)` can take the layout as checked.
+3. **Which setting the twenty were solved at.** The matched one — `DNEFF` as `r8018+60` records it
+   and `Y_He` from nucleosynthesis — at blob `d3ccd438…`, which `r8023` now rules the correct
+   reading of the order's own line. Both legs record it, and for the lensing leg this is the first
+   time any bank in the corpus does.
+4. **The polarisation leg states its own direction.** Each of the eight polarisation points records
+   the four stepped keys directly. `r8014` could only infer the direction from the recorded
+   background; the receipt keeps that older inference alive beside the new reading rather than
+   discarding it, so a disagreement between the two would show up as a failing arm.
+5. **The cost band held and its reasoning did not.** All sixteen directions came in slower than the
+   same direction at the lower sum, by `0.49` to `13.97` per cent, with everything still inside the
+   registered factor of `1.5`. If `(66)`'s validation budgets from the old walls rather than these,
+   it will under-budget; the table above gives each wall.
+
+### ⌗ What this seat is holding, not doing
+
+- **No limit, crossing, response or χ² is formed from the twenty**, by `r8021`'s own words, and
+  nothing will be until `(66)` passes and `69` says to read.
+- The `Q1` patch stays routed above and un-applied; the `r8020` transposition-window observation
+  stays with `70` and `69`.
+- Open questions from `(66)` about the banks land here and are answered here, in this section.
