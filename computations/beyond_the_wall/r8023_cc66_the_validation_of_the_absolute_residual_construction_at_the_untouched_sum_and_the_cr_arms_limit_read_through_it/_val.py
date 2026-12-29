@@ -7,7 +7,7 @@ first `Σ = 0.15` point landed, which `r8023` states and 60's own `done.txt` tim
 it is COPIED here, never re-chosen:
 
   T1  max_b |Δδ_b| / σ_b  ≤ 0.30      ⓪ᵇ's standing REJECT line, carried from `b74a5ec06`
-  T2  χ²(Δδ)              ≤ 3.84      the one-parameter 95 % threshold THE LIMIT IS READ AT
+  T2  χ²(Δδ)              ≤ 3.84      the TWO-sided one-parameter 95 % threshold (see below)
   T3  worst |Δbp| / bp σ  ≤ 0.30      the same shape as T1 on the lensing half
   T4  E_full / E_res      ≥ 2 in max AND ≥ 5 in χ²   -- better than what it replaces
 
@@ -67,6 +67,14 @@ SUM_TAGS = (('S000', 0.00), ('S006', 0.06), ('S015', 0.15),
 #: the untouched sum the validation is read at, and the sum the coefficients were fitted on
 S_VAL, S_FIT = 0.15, 0.30
 #: ⓪ᵇ of `r8021`'s `PREDICTION.md`, copied verbatim and not re-chosen here
+#: ⛔ ** A CORRECTION TO THIS SEAT'S OWN REGISTER, r8023. **  `r8021`'s ⓪ᵇ justifies `T2 = 3.84` as
+#:   "the one-parameter 95 per cent threshold THE LIMIT ITSELF IS READ AT".  *The limit of record is
+#:   read at `2.71`, not `3.84`* -- `r8005/_live.py:65` sets `CROSS = 2.71` and
+#:   `r7870/envelope_closed.py:60` sets `DCHI2 = 2.71`; `2.71` is the one-sided threshold and `3.84`
+#:   the two-sided one.  The VALUE IS NOT MOVED after the fact -- a bar is not re-chosen once the
+#:   measurement is in -- and the verdict is invariant: the measured worst is `0.4659`, which clears
+#:   `2.71` by `5.8x` as it clears `3.84` by `8.2x`.  Only the provenance was wrong, and it is
+#:   corrected here and in `RESULT.md` ⒠ rather than left to be inherited.
 T1_SIGMA, T2_CHI2, T3_BP = 0.30, 3.84, 0.30
 T4_FACTOR_SIGMA, T4_FACTOR_CHI2 = 2.0, 5.0
 #: bar (x)'s own threshold: twice `(65)` ②'s in-sample worst chi2 for the absolute reading
