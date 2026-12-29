@@ -1608,6 +1608,11 @@
     "since": "a0398a0ff9a76c969d7f32d7d5bbce4a203d7599",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52436473719",
+    "since": "941fbeebd5e5b0d48912be4122c28332b1ed3cab",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52421254543",
     "since": "3c0bf7f16d8710896105d31d65b727e2fef13ea4",
