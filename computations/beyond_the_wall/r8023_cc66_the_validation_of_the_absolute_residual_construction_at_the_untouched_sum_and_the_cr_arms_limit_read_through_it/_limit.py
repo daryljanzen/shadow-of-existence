@@ -301,7 +301,13 @@ def read_profile(sums, totals):
                 crossing_meV=cross, dchi2=CROSS)
 
 
-def run_variant(name, maxfev=300):
+#: the per-pass Nelder-Mead budget.  A node that BINDS it is flagged `hit_maxfev` in its own
+#: record and re-run at a larger budget rather than reported as converged.
+MAXFEV = int(os.environ.get('LIMFEV', '300'))
+
+
+def run_variant(name, maxfev=None):
+    maxfev = MAXFEV if maxfev is None else maxfev
     v = VARIANTS[name]
     con = Construction(v['arm'])
     err = con.worst_validation_error() if v['with_error'] else None
