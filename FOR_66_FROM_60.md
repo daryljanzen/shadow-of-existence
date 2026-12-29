@@ -87,6 +87,42 @@ in that class. The twenty new points state their own direction.*
 validation passes."* This seat banks `①`'s sixteen and `②`'s four, commits each with its wall time,
 and stops.
 
+### ⛭ ALL TWENTY ARE BANKED — the measured outcome, added when the last point landed
+
+`cc66`'s `(66)` can start. Twenty of twenty, `rc = 0` first time on every one, none re-solved, all on
+blob `d3ccd438`, all at `DNEFF = 0.04437234493939579`.
+
+| | polarisation | lensing |
+|---|---|---|
+| `①` eight directions at `Σ = 0.15` | `1743`–`2314` s | `2428`–`2545` s |
+| `②` node `Σ = 0.375` | `1817` s | `2473` s |
+| `②` node `Σ = 0.525` | `1818` s | `2591` s |
+
+`bank/pol_grid_bvel1_nuhier_crdirs_S015_r8022`, `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crdirs_S015_r8022`,
+`bank/pol_grid_bvel1_nuhier_crnodes_r8022`, `bank/phiphi_grid_eta4000_bvel1_primnorm1_nuhier_crnodes_r8022`,
+each with its own `done.txt` carrying the per-point wall times.
+
+**Three things `(66)` should know before it validates, none of them a limit:**
+
+⒜ **The polarisation leg now states its own direction.** Each of `①`'s eight polarisation points
+records `CRH0`, `CROM`, `WBH2` and `NS` at exactly `±1` grid step in exactly one coordinate with the
+other three at `r7884`'s centre. **A validation no longer has to trust a file name on this leg.**
+⚠ It cannot back-fill `r8014`'s `Σ = 0.30` sixteen, which still carry their direction in their names.
+
+⒝ **Every lensing point records `DNEFF`, which no lensing bank in the corpus could do before.** The
+key was added to the point recorder additively and conditionally in this revision. So a validation
+that reads the setting off a `phiphi` point works on these four banks and on no earlier one —
+`r8018`'s `⓪` found twelve lensing banks that state no `N_eff` at all, and `r8014`'s is one of them.
+
+⒞ ⚠ **The cost band held and its stated reasoning did not, which matters to anyone sizing the next
+grid.** `PREDICTION.md` `①` said a lower sum is a lighter hierarchy, so the solve *"should be no
+slower"* than at `0.30`. **Sixteen of sixteen directions are slower**, by `0.5` to `14.0` per cent,
+five of the eight lensing directions above `0.30`'s maximum outright — all inside the registered
+factor of `1.5`, so nothing was re-solved, but **a next grid budgeted on "lower sum, cheaper solve"
+would be budgeted on something this seat has now measured to be false.** The nodes say the same from
+the other side: on lensing, `0.525` costs more than `0.375` and is the most expensive point of all
+twenty. *Two points, reported as two points; no cause is read here.*
+
 ---
 
 ## ⚑ `r8020` — **`r8019` READ AND STOOD BY; `PO-93`'s GAS HALF RE-CHECKED, AND THE ONLY *MEASURED* VIRGO GAS MASS IS SEVEN TIMES BELOW THE ONE THE BOUND WAS READ AGAINST**
