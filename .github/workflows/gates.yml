@@ -208,7 +208,9 @@ jobs:
     # ⌗ r7867 (69), on node 70's r7861+70.1: the 11-24 slow-runner night used 153.4 of 180 minutes, climbing from
     #   108.0 (11-22) and 126.9 (11-23) as the corpus grows.  The worst figure is now 153.4; plus a quarter is 191.75,
     #   and the next step on this ladder is 240, leaving room for two more weeks of growth on slow runners.
-    timeout-minutes: 240
+    # ⌗ r8023 (69), on node 70's r8021+70.1: the 12-29 slow-runner night used 83.4 per cent of 240 minutes, the
+    #   index job's own crossing three nights earlier; 270, the index job's step.
+    timeout-minutes: 270
     permissions: { contents: write }   # PO-65: the record step below pushes refs/ci/nightly, and nothing else
     steps:
       # ⛔ r6977+70.1 (70): FULL HISTORY.  With the default depth-1 checkout every receipt that reads an
