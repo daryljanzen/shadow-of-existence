@@ -97,12 +97,25 @@ REF_CMB_HALF = 46.552628
 MASK_MEV = 5.1135
 
 VARIANTS = {}
-for _arm, _tag in (('cr', 'cr'), ('lcdm', 'lcdm'), ('cr', 'crerr')):
+for _arm, _tag in (('cr', 'cr'), ('lcdm', 'lcdm'), ('cr', 'crerr'), ('lcdm', 'camb')):
     for _half in ('cmb', 'joint'):
         for _b in ('free', 'hull'):
             VARIANTS['%s_%s_%s' % (_tag, _half, _b)] = dict(
                 arm=_arm, lensing=(_half == 'joint'), bound=_b,
-                with_error=(_tag == 'crerr'))
+                with_error=(_tag == 'crerr'), zero_delta=(_tag == 'camb'))
+#: ⛭ ** THE CONTROL'S OWN CONTROL, ADDED AT `r8023` BECAUSE THE CONTROL MISSED. **
+#:   The register asks that the `lcdm` arm through the construction land near the reference's
+#:   `46.552628` meV.  It does NOT -- it lands near `103` meV -- and TWO DIFFERENT THINGS can
+#:   produce that miss, which bar (z) cannot distinguish on its own:
+#:     ⒤ δ_lcdm itself: adding δ back gives the INSTRUMENT's `lcdm` arm, not CAMB, and the
+#:        reference is pure CAMB (`profile_likeforlike`);
+#:     ⒥ the PROTOCOL: `46.552628` is the reference's own 613-bin profile points RE-SCORED on
+#:        the 555 ladder (`r8005` ⓪), whereas every read here is RE-PROFILED on the 555 ladder,
+#:        and re-profiling at each sum can only flatten the rise, so it can only WEAKEN the limit.
+#:   The `camb_*` variants are this file's identical ladder, protocol and bounds with **delta = 0**,
+#:   so they are the reference's CMB half re-profiled on the 555 ladder and nothing else.  They
+#:   separate ⒤ from ⒥ by subtraction, and WITHOUT them a missed (z) would be reported as the
+#:   construction's failure when it may be the yardstick's.  Diagnostic, not a re-registered bar.
 
 
 def _amp(m, F, d):
@@ -113,8 +126,9 @@ def _amp(m, F, d):
 class Construction(object):
     """⒥, the absolute reading, on one arm: the base spline over the banked sums plus the stencil"""
 
-    def __init__(self, arm):
+    def __init__(self, arm, zero_delta=False):
         self.arm = arm
+        self.zero_delta = bool(zero_delta)
         path = os.path.join(HERE, 'delta_%s.json' % arm)
         D = json.load(io.open(path, encoding='utf-8'))
         self.D, P = D, D['points']
@@ -143,6 +157,8 @@ class Construction(object):
         self.E = M3.ARMS[arm]['E']
 
     def delta(self, x4, s, half):
+        if self.zero_delta:
+            return np.zeros_like(self.base_c(0.0) if half == 'cmb' else self.base_l(0.0))
         b = (self.base_c if half == 'cmb' else self.base_l)(float(s))
         g = self.g_c if half == 'cmb' else self.g_l
         h = self.h_c if half == 'cmb' else self.h_l
@@ -309,7 +325,7 @@ MAXFEV = int(os.environ.get('LIMFEV', '300'))
 def run_variant(name, maxfev=None):
     maxfev = MAXFEV if maxfev is None else maxfev
     v = VARIANTS[name]
-    con = Construction(v['arm'])
+    con = Construction(v['arm'], zero_delta=v.get('zero_delta', False))
     err = con.worst_validation_error() if v['with_error'] else None
     os.makedirs(os.path.join(OUT, name), exist_ok=True)
     print('\n  %s: arm %s, %s half, %s, %s' % (name, v['arm'],
@@ -318,7 +334,9 @@ def run_variant(name, maxfev=None):
                                                else 'unbounded |x|≤6',
                                                'δ + the worst validation error (%s, %.4f σ)'
                                                % (err['point'], err['max_sigma']) if err
-                                               else 'δ as built'))
+                                               else ('δ = 0, pure live CAMB: the control'
+                                                     "'s own control" if con.zero_delta
+                                                     else 'δ as built')))
     print('    the construction\'s base ladder: %s'
           % ' '.join('%.3f' % x for x in con.node_sums)
           + ('   (60\'s new nodes: %s)' % ' '.join('%.3f' % x for x in con.extends)
@@ -352,7 +370,7 @@ def run_variant(name, maxfev=None):
         x0 = list(det['x'])                 # the warm start the next node begins from
     out = read_profile([r['sum'] for r in rows], [r['total'] for r in rows])
     out.update(variant=name, arm=v['arm'], bound=v['bound'], lensing=v['lensing'],
-               with_error=bool(err is not None),
+               zero_delta=bool(con.zero_delta), with_error=bool(err is not None),
                error_point=(err['point'] if err else None),
                error_max_sigma=(float(err['max_sigma']) if err else None),
                base_ladder=[float(x) for x in con.node_sums],
