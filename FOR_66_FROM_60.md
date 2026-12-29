@@ -116,7 +116,7 @@ that reads the setting off a `phiphi` point works on these four banks and on no 
 
 ⒞ ⚠ **The cost band held and its stated reasoning did not, which matters to anyone sizing the next
 grid.** `PREDICTION.md` `①` said a lower sum is a lighter hierarchy, so the solve *"should be no
-slower"* than at `0.30`. **Sixteen of sixteen directions are slower**, by `0.5` to `14.0` per cent,
+slower"* than at `0.30`. **Sixteen of sixteen directions are slower**, by `0.49` to `13.97` per cent,
 five of the eight lensing directions above `0.30`'s maximum outright — all inside the registered
 factor of `1.5`, so nothing was re-solved, but **a next grid budgeted on "lower sum, cheaper solve"
 would be budgeted on something this seat has now measured to be false.** The nodes say the same from

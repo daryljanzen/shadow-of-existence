@@ -37,9 +37,9 @@ resolution the ladder cannot use.  Both sums were named in `FOR_66_FROM_60.md` b
 was solved, and the receipt's `Ⓕ` re-reads the ladder off the banks to confirm the uniformity rather
 than restating it.
 
-⌗ *The tag convention is extended from three digits to four — `_S0375`, `_S0525` — because `_S037`
-and `_S052` would have been readable as `0.37` and `0.52`.  A tag is a name, and this is the first
-sum on this ladder that three digits cannot write.*
+⌗ *The tag convention is extended from three digits to four — `_S0375`, `_S0525` — because a
+three-digit tag cannot write either sum without being read as a different, coarser one already on the
+ladder.  A tag is a name, and these are the first sums on this ladder that three digits cannot write.*
 
 ## ⓪ᵇ THE ORDER PINS A BLOB THAT ITS OWN `run_pol` REQUIREMENT HAD ALREADY MOVED
 
@@ -97,7 +97,7 @@ surprise**.
 
 Every one of the twenty is inside the factor-of-`1.5` band, so **the item does not fail**.  But the
 *direction* is wrong, and not marginally: **every single one of the sixteen directions is slower than
-the same direction at `Σ = 0.30`** — sixteen of sixteen, by `0.5` to `14.0` per cent, with the
+the same direction at `Σ = 0.30`** — sixteen of sixteen, by `0.49` to `13.97` per cent, with the
 comparison read out of `r8014`'s own `done.txt` records rather than retyped.
 
 | | `r8014` at `Σ = 0.30` | here at `Σ = 0.15` |

@@ -246,7 +246,12 @@ def main():
           'advance -- inside the factor-of-`1.5` band, so the item does not fail, but the stated '
           'reasoning does',
           len(rises) == 16 and min(rises) > 0.0,
-          '16 of 16 slower, by %.1f to %.1f per cent' % (100 * min(rises), 100 * max(rises)))
+          '16 of 16 slower, by %.2f to %.2f per cent' % (100 * min(rises), 100 * max(rises)))
+    check('Ⓓᶠ ** AND THE TWO EXTREMES OF THAT RISE ARE WHERE THIS REVISION PRINTS THEM **, so the '
+          'figures the INDEX row and the RESULT carry would fail here if either moved',
+          abs(100 * min(rises) - 0.49) < 0.005 and abs(100 * max(rises) - 13.97) < 0.005,
+          'cheapest rise %.2f per cent, dearest %.2f per cent'
+          % (100 * min(rises), 100 * max(rises)))
     pp_dir_w = [v['wall_s'] for v in w_pp.values()]
     ppn_w = [v['wall_s'] for v in w_ppn.values()]
     check('Ⓓᵉ ** AND BOTH LENSING NODES COST MORE THAN THE CHEAPEST DIRECTION ON THEIR OWN LEG **, '
@@ -288,11 +293,46 @@ def main():
               abs(float(poln[tag]['cfg']['MNU']) - want) < 1e-12
               and abs(float(ppn[tag]['mnu']) - want) < 1e-12,
               'MNU = %.6f on both legs' % float(poln[tag]['cfg']['MNU']))
-    ladder = sorted(set([0.30, 0.45, 0.60] + [w for _, w in NODES]))
+    # ── the ladder is READ off the matched rung's own banks, never typed from memory ───────
+    rung = set()
+    for d in sorted(glob.glob(os.path.join(BANK, 'pol_grid_bvel1_nuhier_*'))):
+        for f in glob.glob(os.path.join(d, 'cr_*.npz')):
+            if f.endswith('_tt.npz'):
+                continue
+            try:
+                c = json.loads(str(np.load(f, allow_pickle=True)['config']))
+            except Exception:
+                continue
+            if truthy(c.get('NUHIER')) and c.get('DNEFF') is not None:
+                rung.add(round(float(c['MNU']), 9))
+    before = sorted(w for w in rung if w not in [round(x, 9) for _, x in NODES])
+    check('Ⓕᵃᵃ ** THE MATCHED RUNG THIS REVISION EXTENDED CARRIED EXACTLY FIVE SUM NODES BEFORE IT '
+          '**, read off the banks and not off a memory of the ladder',
+          len(before) == 5 and abs(before[0] - 0.06) < 1e-9 and abs(before[1] - 0.15) < 1e-9
+          and abs(before[2] - 0.30) < 1e-9 and abs(before[3] - 0.45) < 1e-9
+          and abs(before[4] - 0.60) < 1e-9,
+          'the rung read %s' % ', '.join('%.3f' % w for w in before))
+    inside = [w for w in before if 0.30 - 1e-9 <= w <= 0.60 + 1e-9]
+    pre_gaps = [round(b - a, 9) for a, b in zip(inside, inside[1:])]
+    check('Ⓕᵇᵇ ⚑ ** AND INSIDE `0.30`-`0.60` IT CARRIED TWO GAPS OF THE SAME WIDTH, SO THE ORDER\'s '
+          '"THE widest gap" HAD NO REFERENT **, which is the tie this seat decided rather than '
+          'routed',
+          len(pre_gaps) == 2 and len(set(pre_gaps)) == 1 and abs(pre_gaps[0] - 0.15) < 1e-9,
+          'two gaps of %.3f each, a tie and not a maximum' % pre_gaps[0])
+    ladder = sorted(rung | set(round(w, 9) for _, w in NODES))
+    ladder = [w for w in ladder if 0.30 - 1e-9 <= w <= 0.60 + 1e-9]
     gaps = [round(b - a, 9) for a, b in zip(ladder, ladder[1:])]
-    check('Ⓕᶜ ** AND THE RANGE THE ORDER NAMED IS NOW UNIFORM **, which no other pair of nodes in '
-          'it does', len(set(gaps)) == 1 and abs(gaps[0] - 0.075) < 1e-9,
+    check('Ⓕᶜ ** AND THE RANGE THE ORDER NAMED IS NOW UNIFORM **, which filling either gap twice '
+          'could not have done', len(set(gaps)) == 1 and abs(gaps[0] - 0.075) < 1e-9,
           'the ladder 0.30 .. 0.60 now steps by %.3f at every rung' % gaps[0])
+    check('Ⓕᵈ ** AND THE TWO SUMS ARE THE TWO MIDPOINTS TO THE LAST DIGIT THEIR TAGS PRINT **, on '
+          'both legs, so the nodes named in the reply before solving are the nodes that were solved',
+          abs(float(poln['S0375']['cfg']['MNU']) - 0.375) < 1e-9
+          and abs(float(ppn['S0375']['mnu']) - 0.375) < 1e-9
+          and abs(float(poln['S0525']['cfg']['MNU']) - 0.525) < 1e-9
+          and abs(float(ppn['S0525']['mnu']) - 0.525) < 1e-9,
+          'the lower node at %.3f and the upper at %.3f, polarisation and lensing alike'
+          % (float(poln['S0375']['cfg']['MNU']), float(poln['S0525']['cfg']['MNU'])))
 
     # ══ Ⓗ THE INSTRUMENT CHANGE THAT MOVED THE BLOB IS A RECORD CHANGE ══════════════════════
     print('\nⒽ  WHY THE TWENTY ARE COMPARABLE WITH THE MATCHED FOURTEEN AT A DIFFERENT BLOB')
