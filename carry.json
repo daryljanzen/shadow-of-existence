@@ -1013,6 +1013,11 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_cambs_spectra_through_the_emulator_move_the_limit_a_third_of_the_way_and_the_lensing_half_is_not_in_the_spectra.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_centring_removes_the_correlation_exactly_and_closes_the_route_anyway_because_the_decorrelated_parameter_is_not_the_acoustic_scale.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
@@ -1333,9 +1338,19 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_cr_arms_residual_is_four_times_lcdms_and_still_nineteen_times_flatter_than_its_own_spectrum.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_cr_arms_twenty_new_points_are_banked_and_the_polarisation_leg_states_its_own_direction_for_the_first_time.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_cr_arms_two_banks_sit_at_different_n_eff_and_that_is_most_of_the_residual.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52615671120",
+    "since": "580815e15ce9f4974555decb4b8890bf1e160491",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_cross_term_is_not_the_channel_and_every_projected_term_carries_the_excess.py": {
