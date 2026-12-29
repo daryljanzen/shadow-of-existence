@@ -4,3 +4,5 @@
   cr OMm_S015 rc=0 wall=2308s
   cr WBp_S015 rc=0 wall=2313s
   cr WBm_S015 rc=0 wall=2314s
+  cr NSp_S015 rc=0 wall=1743s
+  cr NSm_S015 rc=0 wall=1744s
