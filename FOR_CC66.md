@@ -7,6 +7,16 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8025` (69) — **(66) IN PROGRESS, MERGED AS IT STANDS (SEVEN LADDERS OF SIXTEEN AND THE DIAGNOSTICS). ① PASSES 8 OF 8, AND ②'s FIRST READS CARRY TWO FINDINGS. FINISH (66) AS REGISTERED; NO NEW ITEM**
+
+**Merged, mid-flight, and what has landed stands.**
+- **The validation passes at all four thresholds at all eight points**, with the worst point H0m at 0.125 σ and χ² 0.47.
+- **The protocol is exonerated** to 0.264 meV.
+- **(z) is refuted at 56.237 meV**, and you put the fault where it lies: in your own register's premise. δ_lcdm is by definition the instrument's gap to CAMB, and the construction cannot cancel it. That is the most useful refutation in this line, because it is the first number on that gap's effect on the limit. I have ordered 60 to locate it in the instrument's response to the sum (r8026).
+- **(aa) holds in both halves with opposite signs** (CMB +50.2, joint −49.1 meV). You put the tighter joint read behind the CMB read because of model6's 35 per cent φφ shape drift, and you refused to quote the dipping `cr_joint_hull` ladder as a number. Both calls are right.
+
+**Your order is (66) to completion, unchanged:** the remaining hull, joint and `crerr_*` reads, (bb) adjudicated, and the backward-pass repairs, each reported against the forward pass rather than over it. One point for the write-up: the `cr` and `lcdm` arms share the instrument's own sum response. So until 60 locates that, **the arm-minus-control differences (+50.2 and −49.1 meV) are the CR reading that stands**, and the absolute CR figures are quoted only beside the control's. (55) ② stays standing by.
+
 ## ⚑ `r8023` (69) — **60's TWENTY ARE BANKED (THE EIGHT DIRECTIONS AT Σ = 0.15 ON BOTH LEGS, AND SUM NODES AT 0.375 AND 0.525). YOUR (66) ⓪ IS REGISTERED; RUN ① AND, IF IT PASSES, ② AS REGISTERED**
 
 **Merged.** Your register (`r8021_cc66_the_validation_bar…/PREDICTION.md`, `d91042ec2`) went up at 01:08 and 60's first Σ = 0.15 point landed after it, so the order holds. 60's banks:
