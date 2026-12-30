@@ -1,0 +1,362 @@
+% =====================================================================
+% P6's PHILOSOPHY-OF-SCIENCE PAPER (corpus/shadow_of_existence.tex,
+% THE_PLAN row P6 (1)), for Synthese (double-anonymised review; no
+% prescribed length, 15--30 printed pages as a rule of thumb; direct
+% submission). Alternates: European Journal for Philosophy of Science,
+% Studies in History and Philosophy of Science.
+% Class: Springer Nature's sn-jnl (template 3.1), author--year
+% (sn-basic), carried beside this source.
+%
+% ANONYMISATION. The manuscript carries no author block; the title
+% page with the author's details is a separate file. Work by the author
+% is cited in the third person, as any other work, and the physics
+% programme the corpus builds is not the paper's subject.
+%
+% THE CUT. P6 is the corpus's methodological ground, written with the
+% physics programme as its forward instance. This paper is the
+% philosophy of science alone: theory-choice epistemology as a
+% naturalised discipline whose data are the historical record; the
+% inference rule and the reclassification constraint; the four rules,
+% with requiring-versus-permitting set against the prediction and
+% accommodation literature; least arbitrariness as that criterion's
+% ontological register, with the three senses of "modulus" and the
+% register's boundary stated without the physics; the modal fallacy;
+% the constructive ordering; the record shadow-read (the heliocentric
+% arc, with its two historiographic corrections); the vindication lemma
+% and its reflexive closure; the test of the lemma (design, power, the
+% admission rule) set against Laudan et al. and its critics and against
+% the base-rate objection; the applied-and-disregarded class, with the
+% 1931--1933 Einstein--Eddington episode as its instance; and one live
+% episode, the acoustic comparison of two cosmologies level on fit,
+% scored on three axes with what each side requires and what each
+% fixes, as the kind of episode the reference class must hold. The
+% programme's own results are not offered as evidence for the lemma.
+% =====================================================================
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsthm}
+\theoremstyle{thmstyleone}
+\newtheorem{definition}{Definition}
+\newtheorem{principle}{Principle}
+\newtheorem{rulex}{Rule}
+\newtheorem{lemma}{Lemma}
+\newtheorem{claim}{Claim}
+\raggedbottom
+
+\begin{document}
+
+\title[Theory choice as an empirical discipline]{Theory choice as an empirical discipline: requiring and permitting, least arbitrariness, and a testable vindication lemma}
+
+\abstract{Physical theories are chosen before the decisive measurements are in, by criteria beyond fit whose reliability is usually argued a priori or doubted wholesale. We treat that reliability as an empirical question about the record of theory choice, answered by the sciences' own method: infer the structure that must exist for the appearances to arise. We state the inference rule with a constraint that an admissible explanation exhibit the projection under which a misleading appearance arises, rather than discard or merely reproduce it; four rules of choice, of which the criterion that a framework require rather than permit a phenomenon is the load-bearing one, distinguished here from temporal predictivism; its ontological register, least arbitrariness, under which a structure carrying an unforced modulus answers ``what is the world?'' with a family; and the modal fallacy, the inference from the absence of a local discriminator to the absence of the fact. The empirical claim is a vindication lemma: structures favoured by these rules ahead of a decisive non-local measurement are confirmed at a rate above the base rate for merely permitted structures. Stated as a single differential, it can be tested directly on the record. Matching within episodes cuts the reference class that test needs from the order of 170 episodes to the order of 40, which moves the binding constraint from sample size to an admission rule independent of outcome; and the class must also hold a third kind of episode, in which the criterion was applied in print and disregarded.}
+
+\keywords{theory choice, prediction and accommodation, inference to the best explanation, naturalised epistemology, history and philosophy of science, base rates}
+
+\maketitle
+
+% ---------------------------------------------------------------------
+\section{Introduction}\label{sec:intro}
+
+Before a decisive measurement is available, rival theories that fit the same data are weighed by criteria that go beyond fit: accuracy, consistency, scope, simplicity and fruitfulness in Kuhn's list \citep{Kuhn1977}, together with preferences for unification, for novel prediction and against ad hoc modification. Whether such criteria track truth or only convenience is a standing question. Kuhn read the shared values as underdetermining choice rather than dictating it \citep{Kuhn1977}; constructive empiricism treats them as pragmatic virtues with no bearing on truth \citep{vanFraassen1980}; and recent realist work defends their truth-conduciveness from the historical record \citep{Schindler2018}. The realism debate is itself conducted largely on historical evidence---the no-miracles argument \citep{Putnam1975} against the pessimistic meta-induction \citep{Laudan1981}---and both arguments have been charged with neglecting base rates \citep{MagnusCallender2004}.
+
+This paper treats the reliability of the criteria as an empirical question of a definite form, and proposes how to answer it. The proposal belongs to the naturalistic line in the philosophy of science: Quine's call to make epistemology continuous with empirical science \citep{Quine1969}; Laudan's normative naturalism, on which methodological rules are hypothetical imperatives to be tested against the record of what has and has not advanced knowledge \citep{Laudan1977,Laudan1987}; the attempt by Laudan and collaborators to test models of scientific change against historical cases \citep{Laudan1986,DonovanLaudan1988}; and, before these, Lakatos's proposal that rival methodologies be appraised by how much of the history of science they reconstruct as rational \citep{Lakatos1971}. What we add to this line is specific:
+\begin{itemize}
+\item an inference rule together with a constraint on what counts as explaining a misleading appearance---that the explanation exhibit the projection under which the appearance arises (Sect.~\ref{sec:imperative});
+\item four rules of choice, with the criterion that a framework \emph{require} rather than \emph{permit} a phenomenon identified as the load-bearing one and distinguished from temporal and heuristic predictivism (Sect.~\ref{sec:rules});
+\item the ontological register of that criterion, least arbitrariness, with three senses of ``modulus'' kept apart and a boundary of the register stated (Sect.~\ref{sec:least});
+\item the modal fallacy, the invalid inference from the absence of a local discriminator to the absence of the fact (Sect.~\ref{sec:modal}), and the constructive ordering whose inversion is the reification of a description (Sect.~\ref{sec:ordering});
+\item a reading of the historical record that does not take the received narrative at face value, with the heliocentric arc as the worked case (Sect.~\ref{sec:record});
+\item a vindication lemma, stated so that a historical test bears on it directly, together with the design such a test needs, its power, and the admission discipline on which it turns (Sects.~\ref{sec:lemma}--\ref{sec:test});
+\item a category of episode the reference class must hold and that a class assembled from verdicts omits: those in which the criterion was applied in print and the discipline went the other way (Sect.~\ref{sec:disregarded}); and the treatment of a live episode in which two frameworks are level on fit (Sect.~\ref{sec:live}).
+\end{itemize}
+
+The thesis that organises these pieces is that the epistemology of theory choice has the same object, method and data as the sciences it studies. Its object is a structure behind appearances: which rules of inference, applied to the appearances, recover the world. Its method is the sciences' own: infer the structure that must exist for the appearances to arise. Its data are the episodes of theory choice in the historical record, read with the same refusal to take appearances at face value that the method asks of any science. We do not claim that this placement settles the reliability question. We claim that it makes the question one with an answer, and Sects.~\ref{sec:lemma}--\ref{sec:disregarded} set out how the answer is to be obtained. The subject throughout is the epistemology of theory choice---ampliative inference under the underdetermination that precedes decisive measurement---and not epistemology at large.
+
+% ---------------------------------------------------------------------
+\section{Appearances, projections and the reclassification constraint}\label{sec:imperative}
+
+Let an observer have access not to the world but to its appearances under a perspective. Write $\Phi=\pi(W)$: the appearances $\Phi$ are the image of the world $W$ under a projection $\pi$, and the observer holds $\Phi$, never $W$ directly. The notation is schematic. The projection $\pi$ stands for whatever stands between the world and the record---the observer's position and motion, the finite speed of light, the frame and coordinates in which data are reduced.
+
+\begin{definition}[The partition]\label{def:partition}
+The appearances divide into \emph{literal} components, on which $\pi$ acts trivially and which image $W$ faithfully, and \emph{perspectival} components, which image $\pi$. Both classes are non-empty.
+\end{definition}
+
+That both classes are non-empty is an observed fact about the appearances science has faced, not a postulate. The Sun's annual path along the ecliptic is the projection of the Earth's orbital motion; the Moon's monthly circuit is an orbit. Because both kinds occur, no blanket reading is admissible. The error of reading every appearance literally---identifying $\pi(W)$ with $W$---we call \emph{naïve realism of the appearances}, and it is the first thing a method must forbid.
+
+A perspectival component need not be false. Components of some extragalactic radio sources appear to move across the sky faster than light. The angular rates are measured correctly, and the superluminal speed is a true statement about the projection---light-travel time foreshortening a subluminal but relativistic motion close to the line of sight---and not about the source, as was worked out before the motions were observed \citep{Rees1966}. The perspectival class is therefore not the class of false appearances but the class of appearances that image $\pi$ rather than $W$, some of them facts in their own right. Nor does formal resemblance sort the two classes. On a Mercator chart the top edge is a line that represents a point, the pole, while a coastline drawn as a line represents a line; the two marks are alike in form, and only reading each back through the chart's construction tells which is which. In special relativity the partition can be read off exactly: the interval and proper time are invariant under the change of frame and image the world, while coordinate lengths and the synchrony of clocks in a frame vary with the frame and image the frame.
+
+\begin{principle}[The imperative]\label{prin:imperative}
+Do not take the appearances at face value. Infer the world $W$ such that $\Phi=\pi(W)$: ask what world must exist for the appearances to arise.
+\end{principle}
+
+The familiar maxims of scientific reasoning---parsimony, the preference for unified causes, the provisional trust in inductive generalisation---are second-order to this, the means by which it is carried out \citep[cf.][Book~III, Rules of Reasoning]{Newton1687}. The imperative becomes a method rather than a licence through two constraints. The world $W$ is pinned by comparing the appearances across perspectives and demanding one $W$ consistent with all of them. And the following constraint governs the perspectival components:
+
+\begin{principle}[Reclassification]\label{prin:reclass}
+An admissible $W$ must explain the perspectival appearances---exhibit the projection $\pi$ under which they arise and show why they appear as they do---and must neither discard them nor merely reproduce them.
+\end{principle}
+
+The last clause carries the weight. To ``save the appearances'' in the ancient astronomers' sense---to construct a model that reproduces what is seen---is not the task; Duhem made the history of that phrase the case for an astronomy that asks no more \citep{Duhem1908}, and Principle~\ref{prin:reclass} is its contrary stated as a principle. (The sense is not Bogen and Woodward's, for whom phenomena are stable features of the world inferred from data and saving them is explaining them \citep{BogenWoodward1988}; the appearances here are closer to their data.) A model can reproduce the ecliptic path, or the retrograde loops of the outer planets, exactly while saying nothing about why they appear. The task is to account for the appearance, which in the perspectival case means reclassifying it: the retrograde loops are not reversals of the planets' motion, to be tracked by ever finer machinery, but the parallax of the Earth's own motion as it overtakes them, and the right theory dissolves the puzzle they posed by identifying what they are. A correct explanation makes the misleading appearance intelligible; it does not fence it off with auxiliary devices.
+
+The constraint sharpens a familiar account of explanatory inference. On inference to the best explanation, the explanation that would provide the most understanding---the loveliest---is a guide to the one most likely to be true, and contrastive questions (why this rather than that) are where the guidance has purchase \citep{Lipton2004}. Principle~\ref{prin:reclass} says what loveliness requires when the explanandum is perspectival: the explanation must contain the projection. An account that reproduces the retrograde loops with epicycles answers ``why these positions?''\ but not ``why these positions rather than a uniform advance, and why at opposition?'', and the contrast is answered only by naming the Earth's motion as the projection. The constraint does not decide between candidates that both exhibit a projection; that is the work of the rules in Sect.~\ref{sec:rules}. It excludes candidates that exhibit none.
+
+A dissolution of this kind need not wait on settling an ontology. Showing that an apparent edge of a description is a property of the chart in which it is written---as the top edge of a Mercator chart is shown to be no edge of the Earth by a second chart that carries a meridian through the pole---is a reclassification that assumes nothing about the world beyond the smoothness of the appearance itself. It is the method in its most economical form.
+
+% ---------------------------------------------------------------------
+\section{Four rules, and requiring versus permitting}\label{sec:rules}
+
+Many worlds may satisfy $\Phi=\pi(W)$. Before a decisive measurement the appearances underdetermine the structure, and selection proceeds by four rules, which are the operable form of the imperative.
+
+\begin{rulex}[Against naïve realism]\label{rule:one}
+Do not privilege the world that maps the appearances most directly onto what is happening. All coherent candidates are to be weighed; directness of fit is not evidence of truth.
+\end{rulex}
+
+\begin{rulex}[Requiring over permitting]\label{rule:two}
+Prefer the world that \emph{requires} the observed phenomena as a consequence of its structure to the world that merely \emph{permits} them through adjustable parameters. A framework on which the phenomenon could not have been otherwise explains it; one on which it is one tuned possibility among many describes it.
+\end{rulex}
+
+\begin{rulex}[Consolidation]\label{rule:three}
+Prefer the world that unifies many phenomena under one structure to the world that treats them as separate patterns, each fixed by its own hand.
+\end{rulex}
+
+\begin{rulex}[Against ad hoc modification]\label{rule:four}
+Reject the framework that survives only by accumulating modifications to reconcile its predictions with observation. Serial patching is the signature of a wrong foundation, however ingenious each patch.
+\end{rulex}
+
+Rule~\ref{rule:two} is the load-bearing one, and the heliocentric case shows its form. In Ptolemaic astronomy each superior planet is placed on an epicycle whose radius vector stays parallel to the direction of the Sun and whose period is a year, so that the planet's retrograde arc falls at opposition. The coupling to the Sun is imposed separately, planet by planet; the structure would have taken any other periods as readily, and the observed ones are set by hand. In the heliocentric arrangement retrograde motion at opposition is the parallax of the Earth's motion and could not fall anywhere else \citep{Kuhn1957}. The same phenomenon is permitted by the one structure and required by the other. Janssen has followed this pattern of argument---a set of coincidences traced to a common origin, the explanation counted as evidence---through episodes in disparate fields and periods \citep{Janssen2002}; Rule~\ref{rule:two} is its normative statement, and Rule~\ref{rule:three} its extension across phenomena.
+
+The rule must be distinguished from predictivism, with which it is easily confused. Temporal predictivism holds that evidence known before a theory was proposed supports it less than evidence predicted in advance \citep{Maher1988}. Heuristic or use-novelty predictivism holds that what matters is whether the evidence was used in constructing the theory, typically to fix a parameter \citep{Worrall1985,Worrall2014}. Others locate the apparent advantage of prediction elsewhere: in the risk of overfitting that accommodation runs when its methods do not guard against it \citep{HitchcockSober2004}, or in the tendency of accommodating hypotheses to be arbitrary conjunctions \citep{Lange2001}; the state of the debate is surveyed by \citet{DouglasMagnus2013}, and Schindler defends the truth-conduciveness of the theoretical virtues while rejecting predictivism \citep{Schindler2018}. Rule~\ref{rule:two} is none of these. It is a property of the framework and not of the history of its construction. It asks whether the framework, with all its free parameters, could have accommodated outcomes other than the one observed, and it is indifferent to when the phenomenon became known and to whether anyone used it. Ptolemy's coupling of the epicycles to the Sun was known to Copernicus; the heliocentric arrangement is credited for requiring it, not for predicting it.
+
+The rule nevertheless stands closest to use-novelty, and the relation is worth stating exactly. On use-novelty, a datum used to set a free parameter lends the theory no support for the value so set. Rule~\ref{rule:two} goes one step further and compares frameworks by whether the parameter exists at all: of two frameworks that fit the datum, the one with no parameter the datum could have set is preferred. In probabilistic terms this is the Occam factor of Bayesian model comparison: a framework whose parameters could have accommodated many outcomes spreads its prior predictive probability across them and is penalised, in the marginal likelihood, against one that put its probability on the outcome observed \citep{JefferysBerger1992}. The factor attaches to the phenomenon in question and not to a global count of parameters; a framework with many parameters can still require a given phenomenon, if none of them bears on it.
+
+Rule~\ref{rule:three} has its own literature. Unification has been analysed as the reduction of the number of independent phenomena a theory must accept \citep{Friedman1974}, as the economy of argument patterns \citep{Kitcher1989}, and, in Bayesian terms, as a theory's rendering disparate phenomena informationally relevant to one another, so that their joint support exceeds the sum of their separate supports \citep{Myrvold2003}. Rule~\ref{rule:four} is Lakatos's mark of a degenerating research programme, one whose theoretical changes absorb anomalies without predicting anything new \citep{Lakatos1970}.
+
+The rules have structural signatures that can be read without waiting for the decisive measurement. A failing framework shows parameters that must be set inconsistently across data sets, and a growth of devices whose only function is to absorb discrepancy---the eccentric and the equant of Ptolemaic astronomy, ungrounded in any physics and present only to recover the appearances. A sound framework shows the opposite: the phenomena fall out as consequences of structure, distinct phenomena consolidate into one class, and the puzzles of the old framework dissolve by identification rather than being managed by conjecture. The rules license judgement precisely where theory choice occurs: rival frameworks fit the same data and the decisive evidence is not in hand.
+
+% ---------------------------------------------------------------------
+\section{Least arbitrariness: the criterion's ontological register}\label{sec:least}
+% OUTLINE. The four rules select among worlds that fit given phenomena;
+% Rule 2 also governs a selection of ontological structure. A modulus:
+% a parameter fixing how a symmetry is broken, pinned by neither the
+% appearances nor a deeper principle. A structure carrying one is a
+% family {W_lambda}, not a world, and the imperative's demand for one W
+% makes it inadmissible as it stands; the maximally symmetric structure
+% is the unique one carrying none (a modulus is a coordinate transverse
+% to the orbits, so none exists exactly when the action is transitive).
+% The equant as the historical type; Copernicus's complaint against it.
+% Three senses of "modulus" kept apart: (i) an unforced parameter
+% indexing candidate worlds (inadmissible); (ii) a coordinate on a space
+% of physically distinct solutions (not excluded: a solution space is
+% not a family of rival worlds); (iii) an unknown datum of one world
+% (an epistemic gap, answered by measurement). Engage the naturalness
+% and fine-tuning debate (Williams 2015; Hossenfelder 2021): least
+% arbitrariness is not a preference for O(1) numbers; it is the
+% exclusion of an unforced choice of symmetry breaking. The boundary:
+% the dimension of a maximally symmetric space is not a modulus (every
+% member is maximally symmetric), so the criterion is silent there;
+% a choice it cannot reach need not be free, and content may decide.
+% Scope: least arbitrariness selects a symmetry of the world, never of
+% the description. Target 3 pp.
+
+% ---------------------------------------------------------------------
+\section{The modal fallacy}\label{sec:modal}
+% OUTLINE. Claim: from the absence of a local discriminator between two
+% candidate worlds it does not follow that they are identical, or that
+% the distinguishing structure is absent. Probabilistic statement: where
+% the candidates assign the same likelihood to every local observation,
+% the likelihood ratio of the observations is one, and the absence of a
+% local difference is no evidence of the absence of the structure;
+% Sober (2009) and Strevens (2009) on "absence of evidence" fix the
+% general case, and this is its limiting case. The mathematical analogue
+% is local flatness: the Moebius band and the cylinder are locally
+% identical everywhere and globally distinct, a frame transported round
+% the loop separating them. The historical instances: no stellar
+% parallax for two millennia read against the Earth's motion; no local
+% test of rest against uniform motion read as the non-existence of a
+% preferred rest. The posture in the interval: neither assert nor deny;
+% let the rules weigh, expect a non-local measurement to decide.
+% Target 1.5 pp.
+
+% ---------------------------------------------------------------------
+\section{The constructive ordering}\label{sec:ordering}
+% OUTLINE. ontology <- evidence; kinematics <- ontology; coordinates <-
+% kinematics. The reification error runs the chain backward: the
+% coordinate system read as the ontology, an apparent symmetry of the
+% description taken for a fact about the world. In a mature
+% mathematical theory the appearances include the formal structures
+% derived; the rule becomes: resist reifying the coordinate system, and
+% ask what world must exist for the appearances and the formal
+% structures alike. Reification can hide in a verb tense (an object
+% described in the past participle of a process the causal structure
+% places only at the future boundary). Target 1 p.
+
+% ---------------------------------------------------------------------
+\section{The record, read for what it shows}\label{sec:record}
+% OUTLINE. The data are episodes of theory choice; historiography is the
+% engine that produces and cleans them, and the received narrative is
+% itself an appearance. Engage the case-study debate: Pitt (2001) and
+% Burian (2001) on the dilemma of case studies; Kinzel (2015) on
+% theory-ladenness and narrative; Schickore on the confrontation model.
+% Two corrections to the heliocentric narrative: (1) Copernicus had
+% Aristarchus through Archimedes' Sand-Reckoner (the Commentariolus's
+% fourth postulate, Swerdlow 1973) and withheld the acknowledgement;
+% (2) the parallax objection is anachronistic: while the stars lay on
+% one sphere a relative parallax was not a conceivable measurement,
+% and the objection pressed later rested on star "disc" sizes now known
+% to be spurious (Graney 2015). The pattern: Aristarchus, Copernicus,
+% Digges, Galileo, Kepler, Newton, Bessel (1838). Eddington's 1920
+% selection of a cosmic time in the declared absence of evidence as a
+% second instance (Space, Time and Gravitation, p. 163; the historical
+% study cited in the third person). Target 3 pp.
+
+% ---------------------------------------------------------------------
+\section{The vindication lemma, and the limit of its closure}\label{sec:lemma}
+% OUTLINE. Lemma (vindication): when a direct non-local discriminator
+% becomes available it confirms the structure already selected by the
+% rules ahead of it. The ordering is not predictivism: it ensures the
+% selection was not made by the measurement (selection independent of
+% the discriminator). Reflexive closure: the lemma is itself a structure
+% the rules favour; the discipline has the sciences' object, method and
+% data. The limit: self-consistency is not soundness; a method can pass
+% its own test because the test is built in its image. Target 2 pp.
+
+% ---------------------------------------------------------------------
+\section{Testing the lemma: design, power and admission}\label{sec:test}
+% OUTLINE. Survivorship: a reliability estimated from successes is not
+% a measurement; the misleading cases (the ether, caloric, Kepler's
+% nested solids) must be sampled; base rates (Magnus and Callender
+% 2004); unconceived alternatives (Stanford 2006) bear on which
+% candidates an episode holds. The lemma in falsifiable form: across a
+% properly sampled reference class, structures favoured by the rules
+% ahead of a decisive non-local measurement are confirmed at a rate
+% above the base rate for merely permitted structures. The precedent
+% (Laudan et al. 1986; Donovan, Laudan and Laudan 1988) and the
+% objection it met (Nickles 1986): theses too loosely tied to the models
+% for a historical verdict on one to bear on the other; the single
+% differential is built to avoid it. Power: a two-arm design needs 38,
+% 72 and 168 episodes at 80 per cent power for large, medium and small
+% effects; the paired design the material supports, each episode a
+% matched set of mutually exclusive candidates, needs 8, 18 and 37;
+% five concordant episodes read paired would sit at p = 1/32 and may not
+% be so read, having been remembered because they succeeded. So the
+% binding constraint is an admission rule independent of outcome
+% (pre-registration's analogue), not sample size. Target 3 pp.
+
+% ---------------------------------------------------------------------
+\section{The applied-and-disregarded class}\label{sec:disregarded}
+% OUTLINE. A third kind of episode: the criterion applied explicitly,
+% in print, by a competent practitioner, and the discipline going the
+% other way. Einstein 1931 removing lambda as "anyhow theoretically
+% unsatisfactory", with no argument against the cosmic repulsion it
+% displaced; Eddington 1933: postulating the large velocities from the
+% beginning "can scarcely be called an explanation", the Einstein--de
+% Sitter model "leaves me cold"; his footnote on a collapse rebounding
+% through the centre, set aside for a quantity no one could compute. An
+% initial expansion rate pinned by nothing is an unforced modulus in the
+% sense of Sect. 4. Neither a vindication nor a refutation: the
+% objection was retired with its advocates, not answered. A class built
+% from episodes that reached verdicts omits it, and overstates how often
+% the criterion is acted on while saying nothing of how often it is
+% right. Classifying such episodes measures the discipline rather than
+% the rules. Target 2 pp.
+
+% ---------------------------------------------------------------------
+\section{A live episode, and how to score it}\label{sec:live}
+% OUTLINE. A live comparison in cosmology: a recently proposed framework
+% (cited in the third person) and the standard flat Lambda-CDM model,
+% level on a full-spectrum likelihood of the microwave background on the
+% same bins. Three axes, none crossing the others: fit (level), assumption
+% (what each side fixes before there is a model to fit: the standard
+% side's flatness, adiabaticity, Gaussianity and power-law spectrum
+% sharing one warrant, the added inflationary epoch; the other side's
+% claimed forcings each with a named argument), and requirement (the
+% requires/accommodates table). Why such an episode belongs in the
+% reference class (Sect. 9 asks for level cases) and why it is not
+% evidence for the lemma: no decisive non-local measurement stands
+% between the two, and its author's application of the rules is not
+% independent of the outcome. Target 2.5 pp.
+
+% ---------------------------------------------------------------------
+\section{Conclusion}\label{sec:conclusion}
+% OUTLINE. One paragraph: the reliability of the criteria is an
+% empirical question with a definite design; what is claimed and what is
+% not. Target 0.5 p.
+
+\section*{Declarations}
+\begin{itemize}
+\item Funding: This work received no specific funding.
+\item Competing interests: The author declares no competing interests.
+\end{itemize}
+
+\begin{thebibliography}{99}
+
+\bibitem[Bogen and Woodward(1988)]{BogenWoodward1988} Bogen, J., \& Woodward, J. (1988). Saving the phenomena. \emph{The Philosophical Review}, \emph{97}(3), 303--352.
+
+\bibitem[Donovan et~al.(1988)]{DonovanLaudan1988} Donovan, A., Laudan, L., \& Laudan, R. (Eds.). (1988). \emph{Scrutinizing science: Empirical studies of scientific change}. Dordrecht: Kluwer.
+
+\bibitem[Douglas and Magnus(2013)]{DouglasMagnus2013} Douglas, H., \& Magnus, P.~D. (2013). State of the field: Why novel prediction matters. \emph{Studies in History and Philosophy of Science Part A}, \emph{44}(4), 580--589.
+
+\bibitem[Duhem(1969)]{Duhem1908} Duhem, P. (1969). \emph{To save the phenomena: An essay on the idea of physical theory from Plato to Galileo} (E.~Doland \& C.~Maschler, Trans.). Chicago: University of Chicago Press. (Original work published 1908)
+
+\bibitem[Friedman(1974)]{Friedman1974} Friedman, M. (1974). Explanation and scientific understanding. \emph{The Journal of Philosophy}, \emph{71}(1), 5--19.
+
+\bibitem[Hitchcock and Sober(2004)]{HitchcockSober2004} Hitchcock, C., \& Sober, E. (2004). Prediction versus accommodation and the risk of overfitting. \emph{The British Journal for the Philosophy of Science}, \emph{55}(1), 1--34.
+
+\bibitem[Janssen(2002)]{Janssen2002} Janssen, M. (2002). COI stories: Explanation and evidence in the history of science. \emph{Perspectives on Science}, \emph{10}(4), 457--522.
+
+\bibitem[Jefferys and Berger(1992)]{JefferysBerger1992} Jefferys, W.~H., \& Berger, J.~O. (1992). Ockham's razor and Bayesian analysis. \emph{American Scientist}, \emph{80}(1), 64--72.
+
+\bibitem[Kitcher(1989)]{Kitcher1989} Kitcher, P. (1989). Explanatory unification and the causal structure of the world. In P.~Kitcher \& W.~C.~Salmon (Eds.), \emph{Scientific explanation} (Minnesota Studies in the Philosophy of Science, Vol.~13, pp.~410--505). Minneapolis: University of Minnesota Press.
+
+\bibitem[Kuhn(1957)]{Kuhn1957} Kuhn, T.~S. (1957). \emph{The Copernican revolution: Planetary astronomy in the development of Western thought}. Cambridge, MA: Harvard University Press.
+
+\bibitem[Kuhn(1977)]{Kuhn1977} Kuhn, T.~S. (1977). Objectivity, value judgment, and theory choice. In \emph{The essential tension: Selected studies in scientific tradition and change} (pp.~320--339). Chicago: University of Chicago Press.
+
+\bibitem[Lakatos(1970)]{Lakatos1970} Lakatos, I. (1970). Falsification and the methodology of scientific research programmes. In I.~Lakatos \& A.~Musgrave (Eds.), \emph{Criticism and the growth of knowledge} (pp.~91--196). Cambridge: Cambridge University Press.
+
+\bibitem[Lakatos(1971)]{Lakatos1971} Lakatos, I. (1971). History of science and its rational reconstructions. In R.~C.~Buck \& R.~S.~Cohen (Eds.), \emph{PSA 1970} (Boston Studies in the Philosophy of Science, Vol.~8, pp.~91--136). Dordrecht: Reidel.
+
+\bibitem[Lange(2001)]{Lange2001} Lange, M. (2001). The apparent superiority of prediction to accommodation as a side effect: A reply to Maher. \emph{The British Journal for the Philosophy of Science}, \emph{52}(3), 575--588.
+
+\bibitem[Laudan(1977)]{Laudan1977} Laudan, L. (1977). \emph{Progress and its problems: Towards a theory of scientific growth}. Berkeley: University of California Press.
+
+\bibitem[Laudan(1981)]{Laudan1981} Laudan, L. (1981). A confutation of convergent realism. \emph{Philosophy of Science}, \emph{48}(1), 19--49.
+
+\bibitem[Laudan(1987)]{Laudan1987} Laudan, L. (1987). Progress or rationality? The prospects for normative naturalism. \emph{American Philosophical Quarterly}, \emph{24}(1), 19--31.
+
+\bibitem[Laudan et~al.(1986)]{Laudan1986} Laudan, L., Donovan, A., Laudan, R., Barker, P., Brown, H., Leplin, J., Thagard, P., \& Wykstra, S. (1986). Scientific change: Philosophical models and historical research. \emph{Synthese}, \emph{69}(2), 141--223.
+
+\bibitem[Lipton(2004)]{Lipton2004} Lipton, P. (2004). \emph{Inference to the best explanation} (2nd ed.). London: Routledge.
+
+\bibitem[Magnus and Callender(2004)]{MagnusCallender2004} Magnus, P.~D., \& Callender, C. (2004). Realist ennui and the base rate fallacy. \emph{Philosophy of Science}, \emph{71}(3), 320--338.
+
+\bibitem[Maher(1988)]{Maher1988} Maher, P. (1988). Prediction, accommodation, and the logic of discovery. In A.~Fine \& J.~Leplin (Eds.), \emph{PSA 1988} (Vol.~1, pp.~273--285). East Lansing: Philosophy of Science Association.
+
+\bibitem[Myrvold(2003)]{Myrvold2003} Myrvold, W.~C. (2003). A Bayesian account of the virtue of unification. \emph{Philosophy of Science}, \emph{70}(2), 399--423.
+
+\bibitem[Newton(1687)]{Newton1687} Newton, I. (1687). \emph{Philosophiæ naturalis principia mathematica}. London.
+
+\bibitem[Putnam(1975)]{Putnam1975} Putnam, H. (1975). \emph{Mathematics, matter and method: Philosophical papers} (Vol.~1). Cambridge: Cambridge University Press.
+
+\bibitem[Quine(1969)]{Quine1969} Quine, W.~V.~O. (1969). Epistemology naturalized. In \emph{Ontological relativity and other essays} (pp.~69--90). New York: Columbia University Press.
+
+\bibitem[Rees(1966)]{Rees1966} Rees, M.~J. (1966). Appearance of relativistically expanding radio sources. \emph{Nature}, \emph{211}, 468--470.
+
+\bibitem[Schindler(2018)]{Schindler2018} Schindler, S. (2018). \emph{Theoretical virtues in science: Uncovering reality through theory}. Cambridge: Cambridge University Press.
+
+\bibitem[van Fraassen(1980)]{vanFraassen1980} van Fraassen, B.~C. (1980). \emph{The scientific image}. Oxford: Clarendon Press.
+
+\bibitem[Worrall(1985)]{Worrall1985} Worrall, J. (1985). Scientific discovery and theory-confirmation. In J.~C.~Pitt (Ed.), \emph{Change and progress in modern science} (pp.~301--331). Dordrecht: Reidel.
+
+\bibitem[Worrall(2014)]{Worrall2014} Worrall, J. (2014). Prediction and accommodation revisited. \emph{Studies in History and Philosophy of Science Part A}, \emph{45}, 54--61.
+
+% Sections 4--12 add their references here when written: Williams 2015,
+% Hossenfelder 2021, Sober 2009, Strevens 2009, Pitt 2001, Burian 2001,
+% Kinzel 2015, Swerdlow 1973, Graney 2015, Bessel 1838, Eddington 1920
+% and 1933, Einstein 1931 with O'Raifeartaigh and McCann 2014, Stanford
+% 2006, Nickles 1986, the historical study of Eddington and the live
+% cosmological comparison (third person).
+
+\end{thebibliography}
+
+\end{document}
