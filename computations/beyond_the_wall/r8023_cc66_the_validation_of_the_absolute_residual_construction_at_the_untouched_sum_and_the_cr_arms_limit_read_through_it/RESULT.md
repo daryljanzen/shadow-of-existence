@@ -123,10 +123,110 @@ and is corrected in the same pass.
 
 ---
 
-## ② THE LIMIT READ THROUGH THE CONSTRUCTION — IN FLIGHT
+## ② THE LIMIT READ THROUGH THE CONSTRUCTION — PARTIAL, SEVEN LADDERS OF SIXTEEN
 
-① passed, so ② is unlocked and is running. What is being read, and the choices the register left to this
-revision, are in `_limit.py`'s own head; the numbers land here when the runs finish.
+① passed, so ② is unlocked. What is being read, and the three choices the register left to this revision
+— the hull, the BAO term, and τ — are in `_limit.py`'s own head. Seven of the sixteen variants are
+finished; this section is written as they land rather than at the end, because this container is reclaimed
+unpredictably and a result that exists only in a running process is a result that can be lost.
+
+### ⑦ the ladders as they stand
+
+Every crossing is `Δχ² = 2.71` above that ladder's own minimum, read by `r7870`'s own `crossing()`
+reproduced in `read_profile`. `Σ_min` is where that minimum sits.
+
+| variant | δ | half | bound | `Σ_min` | 95 % crossing | monotone |
+|---|---|---|---|---|---|---|
+| `camb_cmb_free` | `≡ 0` | CMB | free | `0.0000` eV | **`46.289` meV** | yes |
+| `lcdm_cmb_free` | `δ_lcdm` | CMB | free | `0.0000` eV | `102.790` meV | yes |
+| `cr_cmb_free` | `δ_cr` | CMB | free | `0.0300` eV | `153.008` meV | yes |
+| `cr_cmb_hull` | `δ_cr` | CMB | hull | `0.2000` eV | `247.455` meV | yes |
+| `lcdm_joint_free` | `δ_lcdm` | joint | free | `0.0000` eV | `82.079` meV | yes |
+| `cr_joint_free` | `δ_cr` | joint | free | `0.0000` eV | **`32.993` meV** | yes |
+| `cr_joint_hull` | `δ_cr` | joint | hull | `0.0000` eV | *`54.023`* ⚠ | **NO** |
+
+### ⑧ the protocol is exonerated to `0.264` meV
+
+`camb_cmb_free` carries `δ ≡ 0`: it is the reference's own CMB half, re-profiled live on the 555 ladder
+through this revision's protocol and nothing else. It reads `46.289` meV against the banked
+`REF_CMB_HALF = 46.552628` meV — a gap of **`0.264` meV, a twentieth of the mask's `5.1135`**. The
+construction's protocol therefore reproduces the register's own yardstick, and every displacement below is
+`δ`'s and not the reader's.
+
+### ⑨ **(z) is REFUTED, at `56.237` meV**, and the `δ ≡ 0` arm says why
+
+The bar asked the `lcdm` control through the construction to land within `5.1135` meV of `46.552628`.
+It lands at `102.790` — **`56.237` meV out, eleven times the bar**. Holding the protocol fixed and
+switching `δ` from zero to `δ_lcdm` moves the read by `+56.501` meV, so the cause is `δ` itself.
+
+⛔ **AND THE BAR'S PREMISE WAS THIS SEAT'S OWN MISTAKE.** `δ_lcdm ≡ A_lcdm·m_lcdm − A_camb·m_camb` is
+*defined* as the gap between the instrument's `lcdm` arm and CAMB, so putting it through the construction
+cannot land on CAMB except by cancelling itself. The bar is adjudicated as written — REFUTED — and not
+re-worded; what it measures is the size of that gap, which no revision had put a number on before.
+
+### ⑩ **(aa) HOLDS IN BOTH HALVES, AND THE SIGN REVERSES BETWEEN THEM**
+
+| half | `cr` | `lcdm` | `cr − lcdm` |
+|---|---|---|---|
+| CMB | `153.008` meV | `102.790` meV | **`+50.218` meV** |
+| joint | `32.993` meV | `82.079` meV | **`−49.086` meV** |
+
+(aa) asked whether the arm's limit differs from the control's by more than `5.1135` meV. It does, in both
+halves, by about ten times the bar — so **(aa) HOLDS**, and the answer to 72's question is *not* "the arm's
+limit is the control's limit".
+
+The sign is the finding. On the CMB half the arm is `50.218` meV **looser** than the control; add the nine
+lensing bandpowers to that same CMB half, on the same ladder, through the same construction, and the arm
+becomes `49.086` meV **tighter**. The two displacements agree in size to `1.132` meV — a fifth of the mask
+— and point opposite ways. **Which arm looks more constrained is decided entirely by whether the lensing
+half is in**, and a revision reporting one half alone would have got the sign of this comparison backwards.
+
+### ⑪ the halves do not agree, and the tighter one is the less defensible
+
+Same arm, same ladder, same construction, same restarts: `153.008` meV on the CMB half, `32.993` meV with
+the nine bandpowers added — **`120.015` meV apart**, and `Σ_min` falls from `0.030` eV to zero. That is
+the "both halves" the register asked for, and they do not agree to anything like the mask.
+
+⚠ The tighter number is the one carrying a named systematic. `model6`'s own head reports the `φφ` shape
+drift at `35.0760` per cent across `L = 28` to `377` **on the bank this limit reads**, and says in terms
+that *"any limit from it is confounded with that drift and with τ"*. This revision therefore prints
+`32.993` meV behind `153.008` meV, not in front of it.
+
+### ⑫ the hull matters more than the register assumed
+
+Confined to the stencil's own convex hull — `Σ_k |x_k| ≤ 1`, the region where ① validated the
+coefficients — the `cr` CMB read goes from `153.008` to `247.455` meV and `Σ_min` moves off zero to
+`0.200` eV. The unbounded profile reaches its low-`Σ` minimum only by walking to `|x_4|max = 2.295`,
+more than twice the `|x| = 1` where the coefficients were measured. The free read is therefore quoting the
+construction outside the region ① vouches for, and the hull read is the conservative one.
+
+### ⑬ ⛔ `cr_joint_hull`'s LADDER DIPS, SO ITS `54.023` meV IS NOT REPORTED AS A NUMBER
+
+The forward pass returned `Σ_min = 0.0000` and a crossing of `54.023` meV with
+`monotonic_above_min = False` and a **`−2.047` χ² dip at `Σ = 0.250`**. A CMB-plus-lensing χ² cannot
+fall as `Σ` rises, so this is the optimiser. The node records say where: at `Σ = 0.200` Nelder-Mead
+stopped after 185 evaluations at `782.1369`, while `Σ = 0.250` — reached after 483 evaluations and a
+restart that dropped it `12.7` χ² — came in at `780.0895`. **All thirteen nodes have `Σ|x| = 1.000`**:
+every optimum lies exactly on the hull face, and on a face the `fatol` test fires on a collapsed simplex.
+The dip is `76` per cent of the `2.71` threshold the crossing is read at.
+
+`_reseed.py` is the repair: it walks the same ladder *downward* and re-profiles each node from the node
+above it, keeping whichever reads lower. A profile is a minimum, so a lower χ² at the same `Σ` is never a
+worse answer and never a free parameter — construction, bound, data and threshold are untouched and only
+the starting simplex changes. The forward `54.023` meV is kept in the JSON so the repair can be read
+against it rather than over it.
+
+### ⑭ the restart discipline was load-bearing, and this revision measured how much
+
+`r8005` found Nelder-Mead collapsing on this problem. In `cr_joint_free` **the second pass lowered χ² at
+nine of the thirteen nodes**, so a single-pass read would have been high almost everywhere; in
+`cr_joint_hull` it lowered `Σ = 0.250` by `12.7` χ² on its own.
+
+### ⑮ what is still running
+
+`camb_cmb_hull` (the control's own control under the hull), the two `crerr_*` reads that carry ①'s worst
+validation point coherently into `δ` for **(bb)**, and the remaining `lcdm_*` and `crerr_*` hull and joint
+combinations. **(bb) is unadjudicated** until the `crerr_*` reads land; nothing below claims it either way.
 
 ---
 
