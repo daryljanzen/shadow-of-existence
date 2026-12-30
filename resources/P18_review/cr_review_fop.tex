@@ -1,69 +1,60 @@
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb}
-\usepackage{booktabs}
-\usepackage{amsthm}
-\usepackage{url}
-\newtheorem{proposition}{Proposition}
-
 % =====================================================================
 % THE P18 REVIEW (corpus/CR_synthesis.tex), for Foundations of Physics
 % (review-type article; a proposal to the Editor-in-Chief precedes
 % submission, as the journal asks). Alternate: Gen. Rel. Grav.
-% Class: Springer Nature's sn-jnl at drafting time (pdflatex,
-% sn-mathphys-num); a plain article PDF serves the proposal.
+% Class: Springer Nature's sn-jnl (template version 3.1, pdflatex,
+% sn-mathphys-num), installed under TEXMFHOME/tex/latex/sn.
 %
-% THE CUT. P18 is the corpus assembling itself: sixty pages, every
-% claim at its source's register, with the joins, the bounds and the
-% frontier. The review keeps that discipline and roughly half the
-% length (target 30--35 journal pages), for a reader who has read none
-% of the companion papers. What it keeps: the two forcings of the cosmic
-% foliation; the substrate and the boundary distinction; the separated
-% pairs (as one table with a paragraph each); the derived results (the
-% vacuum kernel, matter as the bend, the reach and the wall, collapse
-% continuing as a cosmology, the constraint algebra as the substrate's
-% grading, the layered reading's four consequences); the confrontation
-% with data in three places with its three-axis verdict; the graded
-% dissolutions, with the one-radius convergence as tier two's worked
-% case; the declines; a selection of the joins; the frontier with its
-% discharges and the predictions a reader can test.
-% What it leaves to the companions: the hinge geometry beyond one
-% paragraph (Steiner, the five equivalent statements, the hexagon); the
-% zeta-function scoping of the one-scale ledger (one sentence); the
-% assumptions ledger of the acoustic comparison (Table 1 and its
-% discussion), which goes to P6's philosophy-of-science paper per
+% THE CUT. P18 is the corpus assembling itself, every claim at its
+% source's register, with the joins, the bounds and the frontier. The
+% review keeps that discipline at roughly half the length, for a reader
+% who has read none of the companion papers. It keeps: the two forcings
+% of the cosmic foliation; the substrate and the boundary distinction;
+% the separated pairs (one table with a paragraph each); the derived
+% results; the confrontation with data in three places with its
+% three-axis verdict; the graded dissolutions, with the one-radius
+% convergence as tier two's worked case; the declines; a selection of
+% the joins; the frontier with its discharges and the predictions a
+% reader can test. It leaves to the companions: the hinge geometry
+% beyond one paragraph; the zeta-function scoping of the one-scale
+% accounting (one sentence); the assumptions ledger of the acoustic
+% comparison, which goes to P6's philosophy-of-science paper per
 % THE_PLAN; the quantum sector's dimension-six completion; the two real
-% forms' rhyme verdict beyond one paragraph; the matter sector's
-% neutrino windows beyond the stated predictions; the probabilistic and
-% mode-degeneracy negatives of P18's joins section.
+% forms beyond one subsection; the neutrino windows beyond the stated
+% predictions; the probabilistic and mode-degeneracy negatives and the
+% Petrov-type-D identity of P18's joins section.
 %
-% THE APPARATUS. P18's internal markers go: bracketed companion numbers
-% become citations of the companion papers by title (the submitted
-% standalones as submitted, the rest as available in the repository);
-% ledger superscripts (L2, L12, ...) and the register-tag census (P18R2)
-% are removed, their content cited to the paper that carries it or
-% dropped; receipt markers become one statement that every computation
-% is public, with the repository cited once. Census counts (results by
-% register, environments, receipts) are not carried: a review states
-% what is established and cites where, rather than counting.
-%
-% OUTLINE. Each section's content, source and target length are in the
-% comment at its head.
+% THE APPARATUS. P18's internal markers are not carried: companion
+% papers are cited by title (the submitted standalones as submitted),
+% with the repository cited once; ledger superscripts and register-tag
+% censuses are removed, their content cited to the paper that carries
+% it or dropped; every computation is stated public in one sentence.
+% Census counts are not carried: a review states what is established
+% and cites where, rather than counting.
 % =====================================================================
-
-\title{Cosmological Relativity: a cosmic time forced by observation and by causal structure, the de~Sitter substrate that carries it, and what follows}
-\author{Daryl Janzen\\
-\small Department of Physics and Engineering Physics, University of Saskatchewan\\
-\small 116 Science Place, Saskatoon, SK S7N 5E2, Canada\\
-\small \texttt{daryl.janzen@usask.ca}}
-\date{}
+\documentclass[pdflatex,sn-mathphys-num]{sn-jnl}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{amsthm}
+\usepackage{url}
+\theoremstyle{thmstyleone}
+\newtheorem{proposition}{Proposition}
+\raggedbottom
 
 \begin{document}
+
+\title[Cosmological Relativity: a review]{Cosmological Relativity: a cosmic time forced by observation and by causal structure, the de~Sitter substrate that carries it, and what follows}
+
+\author*{\fnm{Daryl} \sur{Janzen}}\email{daryl.janzen@usask.ca}
+\affil{\orgdiv{Department of Physics and Engineering Physics}, \orgname{University of Saskatchewan}, \orgaddress{\street{116 Science Place}, \city{Saskatoon}, \postcode{S7N 5E2}, \state{SK}, \country{Canada}}}
+
+\abstract{Cosmological Relativity is built on two results and one selection. The isotropy of the microwave background's monopole, read as a measurement of the integrated expansion along each line of sight, excludes by more than two orders of magnitude any expansion rate that tracks the matter distribution, and so forces a cosmic time with uniform expansion; independently, the event horizon of a collapsing body is a metric singularity met only at infinite exterior time. Reading the forced foliation as physical is the augmentation of general relativity the programme rests on, and maximal symmetry then selects de~Sitter space, the only real maximally symmetric manifold with an intrinsic Lorentzian signature, as the substrate it slices. The review states each consequence at the strength it is established. The vacuum sector is the kernel of one first-order equation, the Schwarzschild--de~Sitter family, and matter is the bend of a slice off it. The slicing reaches the symmetry-reducible sector of general relativity, bounded by free gravitational radiation, and general relativity's hypersurface-deformation brackets are the symmetric-space grading of the substrate's algebra. Gravitational collapse cannot terminate and continues as an expanding cosmology with one geometric parameter and one epoch; its light-element abundances and microwave spectrum are level with the standard model's. The horizon-based black-hole problems, the problem of time and the cosmological puzzles are dissolved in tiers graded by what an objector must dispute. Colour as a geometric isometry and the mass hierarchy are declined with arguments, and the open frontier is two measurements of the Hubble--Eddington radius.}
+
+\keywords{cosmic time, foliation of spacetime, de~Sitter space, gravitational collapse, problem of time, cosmology}
+
 \maketitle
 
-\begin{abstract}
-Cosmological Relativity is a programme built on two results and one selection. The isotropy of the microwave background's monopole, read as a measurement of the integrated expansion along each line of sight, excludes, by more than two orders of magnitude, any expansion rate that tracks the matter distribution, and so forces a single cosmic time with uniform expansion; independently, the event horizon of a collapsing body is a metric singularity met only at infinite exterior time, so no finite spatial slice carries a completed horizon. Reading the forced foliation as physical is the augmentation of general relativity the programme rests on, and maximal symmetry then selects de~Sitter space, the only real maximally symmetric manifold with an intrinsic Lorentzian signature, as the substrate the foliation is a slicing of. This review states what follows, at the register each result is established at. The vacuum sector is the kernel of one first-order equation whose solution space is exactly the Schwarzschild--de~Sitter family, and matter is the bend of a slice off that vacuum profile, the Hamiltonian constraint read leftward. The range of the slicing construction is the symmetry-reducible sector of general relativity, bounded by the onset of free gravitational radiation. At the symmetric cut, general relativity's hypersurface-deformation brackets are term for term the symmetric-space grading of the substrate's algebra, and on the symmetry-reducible sector the structure function that makes them an algebroid is the coset metric. On the augmentation, gravitational collapse cannot terminate and continues as an expanding cosmology, whose rate carries one geometric parameter and one epoch; the light-element abundances follow from a standard synthesis on the cooling leg, and the microwave spectrum computed on the rate the universe has is level with the standard model's. The horizon-based black-hole problems, the problem of time and the cosmological puzzles are dissolved rather than solved, in tiers graded by what an objector must dispute. The construction declines colour as a geometric isometry, the mass hierarchy and the matter sector's generative law, each with an argument that the structure cannot supply it, and its open frontier is two measurements of the Hubble--Eddington radius.
-\end{abstract}
 
 \section{Introduction}\label{sec:intro}
 General relativity is silent on which foliation of spacetime, if any, is physical. Cosmological Relativity is a programme that fills that silence from two directions, observational and structural, and then asks what follows. The answer has been worked out in a series of companion papers~\cite{JanzenModernParallax,JanzenBHcausality,JanzenCircle,JanzenSlicing,JanzenShadowExistence,JanzenGroupoid,JanzenOperator,JanzenRange,JanzenDynamics,JanzenAlgebroid,JanzenCanonicalTime,JanzenCRframework,JanzenCRcosmology,JanzenCosmogenesis,JanzenMatter,JanzenBoundary,JanzenGeometricCore}, each self-contained, and this review states their results in one place for a reader who has read none of them.
@@ -120,7 +111,7 @@ The forcings of Sec.~\ref{sec:forcing} do their work by separating pairs of idea
 \begin{table}[t]
 \centering
 \small
-\begin{tabular}{@{}p{0.27\textwidth}p{0.33\textwidth}p{0.33\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
 \toprule
 Pair & What the fused form claims & What the separation supports\\
 \midrule
@@ -192,7 +183,7 @@ Generically the map is causal and not metric: the two horizons' areas and surfac
 On the augmentation, gravitational collapse cannot terminate: it continues as an expanding cosmology. The conclusion extends beyond the spherical case.
 \end{proposition}
 
-\noindent The progenitor sits on the conjugate branch, so the matter of the resulting universe collapsed as antimatter, a standing conjugation across the branch point rather than a baryogenesis event. That identity is fixed at the level of representations: under the mass reflection the conjugate branch is the antifundamental of the matter branch. The field-level charge structure is not settled, so the claim concerns representations and not yet charges~\cite{JanzenCRframework}. The reassignment also closes the orientation. Every spacelike slicing reaches a collapse horizon only in the limit of infinite exterior time, so the horizon selects a null direction and an orientation with it, and the reassignment makes that orientation the timelike direction of cosmic evolution: the cosmology's time is the horizon structure's own selection. One guard is essential. The areal radius read along a reassigned ruling obeys the $\sinh^{2/3}$ law, not the $\cosh$ of the closed orthogonal slicing of de~Sitter space, whose comoving geodesics are a different family; the reassigned rulings are the fundamental worldlines of the cosmology. The two metrics share one foliation, the round three-sphere evolving as $\alpha\cosh(T/\alpha)$, and what the reassignment changes is which congruence is comoving with respect to those leaves~\cite{JanzenCRframework,JanzenCanonicalTime}.
+\noindent The progenitor sits on the conjugate branch, so the matter of the resulting universe collapsed as antimatter, a standing conjugation across the branch point rather than a baryogenesis event. That identity is fixed at the level of representations: under the mass reflection the conjugate branch is the antifundamental of the matter branch. The field-level charge structure rides on the matter content the construction declines to derive (Sec.~\ref{sec:declined}), so the claim concerns representations and not charges~\cite{JanzenCRframework}. The reassignment also closes the orientation. Every spacelike slicing reaches a collapse horizon only in the limit of infinite exterior time, so the horizon selects a null direction and an orientation with it, and the reassignment makes that orientation the timelike direction of cosmic evolution: the cosmology's time is the horizon structure's own selection. One guard is essential. The areal radius read along a reassigned ruling obeys the $\sinh^{2/3}$ law, not the $\cosh$ of the closed orthogonal slicing of de~Sitter space, whose comoving geodesics are a different family; the reassigned rulings are the fundamental worldlines of the cosmology. The two metrics share one foliation, the round three-sphere evolving as $\alpha\cosh(T/\alpha)$, and what the reassignment changes is which congruence is comoving with respect to those leaves~\cite{JanzenCRframework,JanzenCanonicalTime}.
 
 \subsection{General relativity's constraint algebra is the substrate's grading}
 At the symmetric cut the substrate's algebra splits as $\mathfrak{so}(5,1)=\mathfrak{h}\oplus\mathfrak{m}$ with $\mathfrak{h}=\mathfrak{so}(4,1)$, and all three symmetric-space inclusions hold. Under the correspondence between $\mathfrak{m}$ and the normal deformations of a hypersurface and between $\mathfrak{h}$ and the tangential ones, these are the hypersurface-deformation brackets term for term~\cite{JanzenAlgebroid}. The shape that makes the Dirac algebra puzzling, two normal deformations bracketing into a tangential one, is the shape of a symmetric-space coset, two coset directions bracketing into the isotropy. No structure is added to general relativity. The normal generator, in the coset part, is smeared by the lapse, and the tangential generators, in the isotropy part, by the shift, so the lapse and the shift, which Sec.~\ref{sec:forcing} separates by measurement, are the two graded pieces of one decomposition.
@@ -212,7 +203,7 @@ The layer's propagating degree of freedom is the transverse-traceless shear, whi
 The construction's covariance claim is that general relativity holds a single geometry invariant under change of chart while this construction holds the substrate invariant under change of geometry, with the slicing curve as the gauge object: ``many line elements, one geometry'' becomes ``many geometries, one substrate''. That is a reading. The vacuum kernel, the bend identity, the lapse split and the cosmological geodesic are theorems, and the covariance reading is adopted on their strength without following from them as a corollary~\cite{JanzenOperator}.
 
 \section{Confrontation with data}\label{sec:data}
-The construction meets data in three places: a rate, a set of light-element abundances, and the angular structure of the microwave background. The third turns on one assignment, the rate on which the projection's distance is built, which the construction derives and on which the data agree with it.
+The construction meets data in three places: a rate, a set of light-element abundances, and the angular structure of the microwave background. The third turns on one assignment, the rate on which the projection's distance is built; the construction derives that rate, and on it the construction and the data agree.
 
 \subsection{The rate: one parameter and one epoch}
 The vacuum family carries two parameters, the substrate scale and the cut's offset. The cosmology, however, sits on the one member where two horizon roots merge, and there the mass is fixed by the substrate scale, so the amplitude and the rate of the expansion law are both set by that scale~\cite{JanzenCRcosmology}. The member is forced rather than fitted, by routes sharing no premise. Structurally, a collapse selects a null direction tangent to its horizon, and the unique member whose null-generator direction is tangent to its own horizon is the merged-root configuration~\cite{JanzenCRframework}. Algebraically, the same member is the unique fixed point of the vantage involution, generic vantages falling into two-cycles that forbid the reassignment~\cite{JanzenGroupoid}. A third route comes from the hinge geometry by the angles alone~\cite{JanzenSlicing}.
@@ -241,7 +232,7 @@ A likelihood scores two models, not two theories. Both arms fit the same four pa
 \begin{table}[t]
 \centering
 \small
-\begin{tabular}{@{}p{0.24\textwidth}p{0.36\textwidth}p{0.32\textwidth}@{}}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.24\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.32\textwidth}@{}}
 \toprule
 Phenomenon & This construction & The standard model\\
 \midrule
@@ -269,14 +260,14 @@ A mode approaching a horizon is governed by how the metric function vanishes the
 A dissolution is not a solution. A solution supplies a mechanism that answers a question; a dissolution shows that the question rested on a premise the construction does not carry, so that it is discharged and nothing is owed in its place. The dissolutions are graded by what an objector must dispute to reject them, because a flat list would offer a reader the whole set to reject at once~\cite{JanzenCRframework}.
 
 \subsection{Tier one: the layered reading}
-The horizon--singularity family sits here for its reading and not for its ground. That the event horizon of a collapsing body is a metric singularity met only at infinite exterior time, so that no completed horizon is realised on any finite exterior slice, is general relativity's own theorem, proved for every admissible exterior slicing~\cite{JanzenBHcausality}; an objector who declines the augmentation still owes this family an answer. Four results follow, each discharged for a different reason. Penrose's theorem~\cite{Penrose1965} is correct and its hypothesis is a realised closed trapped surface inside the event horizon; with no completed horizon there is none, so the curvature singularity remains a feature of a global extension the realised worldtube never instantiates, and cosmic censorship is unneeded rather than proved. The Bogoliubov construction behind horizon radiation~\cite{Hawking1975} requires a globally defined horizon, a completed causal structure across it, and a permanent loss of causal contact that makes the two vacua inequivalent; by Shale's criterion two Fock representations are unitarily equivalent precisely when the Bogoliubov coefficient $\beta$ is Hilbert--Schmidt~\cite{Shale1962}, and a thermal $\beta$ fails that test at the infrared end, its $1/\omega$ tail making the norm logarithmically divergent~\cite{JanzenBHcausality}. This is not the claim that black holes do not radiate; it is the claim that the construction's third premise, a permanent loss of causal contact, is unmet on a realised worldtube. The information paradox needs a completed horizon that forms and then evaporates, and both premises fail together, the realised spacetime keeping a global Cauchy surface and unitary evolution. The laws of black-hole mechanics~\cite{BardeenCarterHawking1973,Hawking1971} are correct results whose subject, a realised event horizon with definite area and surface gravity, is never instantiated on a finite layer.
+The horizon--singularity family sits here for its reading and not for its ground. That the event horizon of a collapsing body is a metric singularity met only at infinite exterior time, so that no completed horizon is realised on any finite exterior slice, is general relativity's own theorem, proved for every admissible exterior slicing~\cite{JanzenBHcausality}; an objector who declines the augmentation still owes this family an answer. Four results follow, each discharged for a different reason. Penrose's theorem~\cite{Penrose1965} is correct and its hypothesis is a realised closed trapped surface inside the event horizon; with no completed horizon there is none, so the curvature singularity remains a feature of a global extension the realised worldtube never instantiates, and cosmic censorship is unneeded rather than proved. The Bogoliubov construction behind horizon radiation~\cite{Hawking1975} requires a globally defined horizon, a completed causal structure across it, and a permanent loss of causal contact that makes the two vacua inequivalent; by Shale's criterion two Fock representations are unitarily equivalent precisely when the Bogoliubov coefficient $\beta$ is Hilbert--Schmidt~\cite{Shale1962}, and a thermal $\beta$ fails that test at the infrared end, its $1/\omega$ tail making the norm logarithmically divergent~\cite{JanzenBHcausality}. This is not the claim that black holes do not radiate; it is the claim that the Bogoliubov construction's third premise, a permanent loss of causal contact, is unmet on a realised worldtube. The information paradox needs a completed horizon that forms and then evaporates, and both premises fail together, the realised spacetime keeping a global Cauchy surface and unitary evolution. The laws of black-hole mechanics~\cite{BardeenCarterHawking1973,Hawking1971} are correct results whose subject, a realised event horizon with definite area and surface gravity, is never instantiated on a finite layer.
 
 The apparatus splits rather than falling whole. Area is a property of a two-surface, and the completed four-manifold is a genuine record, so the area theorem keeps its subject as a representation. Entropy cannot make that move: it is a state variable, a state needs a bearer, and on this reading the bearers are layers. The three premises denied to the radiation are the ones the entropy's own routes require: the Euclidean and Noether-charge derivations~\cite{GibbonsHawking1977,Wald1993} need the completed stationary geometry, the first-law route runs through the temperature already removed, and the information route needs matter to become permanently inaccessible~\cite{JanzenBHcausality}. And the criterion that sorts these cases is completion and not perspective: the Rindler horizon is observer-dependent and complete, and the Unruh spectrum is thermal.
 
 The problem of time, the hole argument and closed timelike curves carry the reading's full weight, each turning on whether a foliation is a convention. The frozen Hamiltonian constraint is the faithful canonical image of the block, correctly reporting that if the block is what exists there is nothing for a generator to do~\cite{JanzenCanonicalTime}. With the cosmic clock in hand the same constraint solves for a generator and gives unitary evolution in cosmic time. Deparametrization is standard once a clock is in hand, and no novelty is claimed for the mechanism; what the construction supplies is a warrant. The objection that there are many candidate internal times with inequivalent quantisations has force when the choice of clock is a matter of convenience, and loses it when the clock is fixed from outside the theory by observation. The competing programmes are not charged with internal error: the premise they share, that there is no objective cosmic present, is the premise the measurement of Sec.~\ref{sec:forcing} refuses.
 
 \subsection{Tier two: the single scale}
-These require less: an objector may reject the layered reading and still owe an answer, because they follow from the substrate carrying one scale. The cosmological-constant problem is discharged by an accounting rather than a cancellation. The Planck values mix a thermal constant with the geometric ones, so they are gauge combinations and not physical scales; the one physical length is the substrate's curvature radius, and its ratio to the Planck length is the size of the universe in gauge units, a number and not a tuning~\cite{JanzenGeometricCore}. There is no Planck scale for the observed curvature to be small against, and with the curvature geometrically primary a constant vacuum energy is absorbed into it, leaving no bare term for a cancellation to act on. The curvature's value is the ledger's one input and is not predicted. The Bekenstein--Hawking value on the horizon whose thermal state fixes $\hbar$ is $\pi(\alpha/\ell_{P})^{2}$, of order $10^{122}$, which is the gauge count squared; whether $S=A/4$ carries to a cosmological horizon on this reading is left unsettled~\cite{JanzenGeometricCore}. The coincidence problem dissolves on the same accounting: the matter density and the dark-energy fraction are readings of one cosmic clock rather than drivers of the expansion~\cite{JanzenCRcosmology}.
+These require less: an objector may reject the layered reading and still owe an answer, because they follow from the substrate carrying one scale. The cosmological-constant problem is discharged by an accounting rather than a cancellation. The Planck values mix a thermal constant with the geometric ones, so they are gauge combinations and not physical scales; the one physical length is the substrate's curvature radius, and its ratio to the Planck length is the size of the universe in gauge units, a number and not a tuning~\cite{JanzenGeometricCore}. There is no Planck scale for the observed curvature to be small against, and with the curvature geometrically primary a constant vacuum energy is absorbed into it, leaving no bare term for a cancellation to act on. The curvature's value is the accounting's one input and is not predicted. The Bekenstein--Hawking value on the horizon whose thermal state fixes $\hbar$ is $\pi(\alpha/\ell_{P})^{2}$, of order $10^{122}$, which is the gauge count squared; whether $S=A/4$ carries to a cosmological horizon on this reading is left unsettled~\cite{JanzenGeometricCore}. The coincidence problem dissolves on the same accounting: the matter density and the dark-energy fraction are readings of one cosmic clock rather than drivers of the expansion~\cite{JanzenCRcosmology}.
 
 The local--cosmic boundary is tier two's worked case. For the marginally bound congruence of this cosmology, $(dr/d\tilde\tau)^{2}=E^{2}-f$, so
 \begin{equation}\label{eq:accel}
@@ -364,12 +355,15 @@ What retires a physical framework is a better or equivalent account of what it e
 \section{Conclusion}\label{sec:conclusion}
 A cosmic time is forced, by a measurement and independently by the causal structure of collapse; reading it as physical is a single augmentation of general relativity, and maximal symmetry then leaves de~Sitter space as the substrate it slices. What follows is a set of theorems on the vacuum sector and its range, an algebraic identification of general relativity's constraint algebra with the substrate's grading, a cosmology with one geometric parameter and one epoch that meets the light-element and microwave data, and a graded set of dissolutions of standing problems, together with a matching set of declines, each argued. A framework with this record is not immune to disqualification. It is expensive to disqualify, and the two measurements of Sec.~\ref{sec:frontier}, the predictions listed there, and the declines of Sec.~\ref{sec:declined} are where a competitor would start.
 
-\section*{Acknowledgments}
+\bmhead{Acknowledgements}
 Large language model assistance (Anthropic's Claude) was used in preparing this manuscript.
 
-\section*{Data and code availability}
-Every computation the paper quotes, and the companion papers themselves, are public in the repository of Ref.~\cite{JanzenRepository}.
-
+\section*{Declarations}
+\begin{itemize}
+\item Funding: This work received no specific funding.
+\item Competing interests: The author declares no competing interests.
+\item Data and code availability: Every computation the paper quotes, and the companion papers themselves, are public in the repository of Ref.~\cite{JanzenRepository}.
+\end{itemize}
 
 \begin{thebibliography}{99}
 \bibitem{JanzenModernParallax} D.~Janzen, \emph{The modern parallax: the redshift-isotropy floor, the empirical forcing of cosmic time and uniform expansion, and the measured resolution of the relativity of simultaneity}, companion paper~\cite{JanzenRepository}.
