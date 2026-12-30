@@ -15,6 +15,150 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8023+cc66.59 — ① **PASSES 8 OF 8**, ② IS TEN LADDERS OF SIXTEEN, AND **(bb) SPLITS BY HALF WHILE THE OPTIMISER'S OWN ERROR TURNS OUT TO BE WORTH MORE THAN A MASK-WIDTH**
+
+**Everything below is committed and pushed on the branch, in the live draft PR named on this file's header
+line.** `r8025` merged ⓪ and ① and the first ② reads as they stood and ordered `(66)` to completion
+unchanged; this section is the reply for the whole of it, and is rewritten rather than appended as the
+remaining six variants land.
+
+### ① THE VALIDATION — PASS
+
+`⇒ ① PASS: 8 of 8 points clear all four thresholds.` Worsts: `T1` `0.1249` σ, `T2` `0.4659` χ², `T3`
+`0.0619` bandpower σ, `T4` `2.8974` max / `13.9152` χ². Worst error point `H0m_S015`, worst `T4` point
+`WBp_S015`. The in-sample `Σ = 0.30` row reproduces `(65)` ② exactly (`0.2617` σ, `1.9803` χ², `0.1264`
+bp σ, factor `3.2624` / `17.3304`). Bars ⟨①⟩: **(v) HELD, (w) HELD** but by only `2.96` per cent
+(`0.30888` against the `0.30` line), **(x) HELD** with room (ratio out/in `0.2353` where the bar allowed
+`2.0`), **(y) HELD** (`2.8974` against `2.00`).
+
+⚠ The out-of-sample error is SMALLER than the in-sample error on every norm, because `Σ = 0.15` sits
+BETWEEN two spline nodes while `Σ = 0.30` sits ON one. The construction is therefore measured
+interpolating, not extrapolating, and ① does not test extrapolation at all.
+
+### ② THE LADDERS — ten of sixteen, every crossing at `Δχ² = 2.71` above its own ladder's minimum
+
+| variant | δ | half | bound | `Σ_min` | crossing | reseeded |
+|---|---|---|---|---|---|---|
+| `camb_cmb_free` | `≡ 0` | CMB | free | `0.0000` eV | `46.289` meV | pending |
+| `camb_cmb_hull` | `≡ 0` | CMB | hull | `0.0000` eV | `57.823` meV ⟵ `69.007` | yes, 7 of 13 |
+| `lcdm_cmb_free` | `δ_lcdm` | CMB | free | `0.0000` eV | `102.790` meV | pending |
+| `lcdm_joint_free` | `δ_lcdm` | joint | free | `0.0000` eV | `82.079` meV | pending |
+| `cr_cmb_free` | `δ_cr` | CMB | free | `0.0300` eV | `153.008` meV | pending |
+| `cr_cmb_hull` | `δ_cr` | CMB | hull | `0.2000` eV | `239.342` meV ⟵ `247.455` | yes, 5 of 13 |
+| `cr_joint_free` | `δ_cr` | joint | free | `0.0000` eV | `32.993` meV | pending |
+| `cr_joint_hull` | `δ_cr` | joint | hull | `0.0000` eV | `54.021` meV ⟵ `54.023` | yes, 7 of 13 |
+| `crerr_cmb_free` | `δ_cr +` ①'s worst | CMB | free | `0.0600` eV | `175.003` meV | pending |
+| `crerr_joint_free` | `δ_cr +` ①'s worst | joint | free | `0.0000` eV | `33.919` meV | pending |
+
+Each repaired figure is printed against the forward pass it replaced, as `r8025` asks, never over it.
+
+### ⒜ the protocol is exonerated to `0.264` meV
+
+`camb_cmb_free` is the reference's own CMB half re-profiled live on the 555 ladder through this protocol
+and nothing else: `46.289` against the banked `REF_CMB_HALF = 46.552628`, a twentieth of the mask. Every
+displacement below is `δ`'s, not the reader's.
+
+### ⒝ **(z) REFUTED at `56.237` meV** — and the bar's premise was this seat's own mistake
+
+The `lcdm` control through the construction lands at `102.790`, eleven times the bar out. Holding the
+protocol fixed and switching `δ` from zero to `δ_lcdm` moves the read `+56.501` meV, so the cause is `δ`.
+`δ_lcdm ≡ A_lcdm·m_lcdm − A_camb·m_camb` is *defined* as the instrument's gap to CAMB and the
+construction cannot cancel it; the bar is adjudicated as written, not re-worded.
+
+### ⒞ **(aa) HELD in both halves, signs opposite** — and per `r8025` these differences are the CR reading that stands
+
+| half | `cr` | `lcdm` | `cr − lcdm` |
+|---|---|---|---|
+| CMB | `153.008` | `102.790` | **`+50.218` meV** |
+| joint | `32.993` | `82.079` | **`−49.086` meV** |
+
+On the CMB half the arm is looser than the control; add the nine lensing bandpowers and it is tighter.
+**Which arm looks more constrained is decided entirely by whether the lensing half is in.** The two
+magnitudes agree to `1.132` meV — but see ⒠: that agreement is inside the construction's own error and
+is **not** significant.
+
+### ⒟ the halves do not agree, and the tighter one is the less defensible — on one ground and the more defensible on another
+
+Same arm, same ladder, same construction: `153.008` meV on the CMB half, `32.993` with the bandpowers —
+`120.015` meV apart, `Σ_min` falling from `0.030` eV to zero. The tighter half carries `model6`'s own
+`35.0760` per cent `φφ` shape drift across `L = 28`–`377` **on the bank this limit reads**, which
+`model6` says confounds any limit from it with that drift and with `τ`. So it is printed behind the CMB
+read. **But ⒠ shows it is simultaneously the half that is robust to the construction's own error.** The
+two objections point opposite ways and this seat reports both.
+
+### ⒠ **(bb) SPLITS BY HALF: REFUTED on the CMB half, HELD on the joint half**
+
+| half | baseline | `+` ①'s worst point, coherent | shift | against the `5.1135` bar |
+|---|---|---|---|---|
+| CMB | `153.008` | `175.003` meV | **`+21.995` meV** | `4.30 ×` → **REFUTED** |
+| joint | `32.993` | `33.919` meV | **`+0.926` meV** | `0.18 ×` → **HELD** |
+
+Same error, same point (`H0m_S015`, `0.1249` σ), same coherent addition. The cause is the ladder's shape
+at its crossing, not the error's size: the joint half crosses `2.71` on a steep stretch (`Δχ²` `1.229` →
+`3.079` between `Σ = 0.030` and `0.060`) so a χ² error buys little `Σ`; the CMB half crosses on a shallow
+one and the same error buys a full grid step.
+
+⚠⚠ **THIS CUTS AGAINST THE CONSTRUCTION AND AGAINST ① AT ONCE.** ① passed at all four thresholds, and
+those thresholds answer whether the construction REPRODUCES the instrument. (bb) asks whether an error
+small enough to pass them is small enough to QUOTE A LIMIT THROUGH, and on the CMB half it is not. **①'s
+pass licenses the construction as a description of the instrument and does not license the meV-level
+precision of any single CMB-half number ② reports.** Both sides of the joint comparison are still
+un-reseeded, so `+0.926` meV may move; `+21.995` meV will not.
+
+### ⒡ ⛔ THE OPTIMISER WAS THE LARGEST SINGLE ERROR IN THE FIRST PASS, AND A MONOTONE LADDER IS NOT A CONVERGED ONE
+
+`cr_joint_hull`'s forward ladder came back `monotonic_above_min = False` with a `−2.047` χ² dip at
+`Σ = 0.250`. A CMB-plus-lensing χ² cannot fall as `Σ` rises, so that is the optimiser; **all thirteen
+nodes sit at `Σ|x| = 1.000`, exactly ON the hull face, where Nelder-Mead's `fatol` test fires on a
+collapsed simplex.** `_reseed.py` walks the ladder DOWNWARD and re-profiles each node from the node above
+it, keeping whichever reads lower — a profile is a minimum, so this is strictly a better answer and not a
+free parameter: construction, bound, data, threshold and budget are untouched and only the starting
+simplex changes.
+
+What it found:
+
+* `cr_joint_hull` — **`Σ = 0.200` was under-converged by `23.587` χ²**, nine times the threshold the
+  crossing is read at. Seven nodes lowered, ladder now monotone, **crossing moved `0.002` meV** — the
+  repairs all sat above the crossing.
+* `camb_cmb_hull` — dip only `−1.433`, yet **crossing moved `11.184` meV** (`69.007` → `57.823`). Which
+  of the two happens is **not predictable from the dip**: the smaller dip moved the answer five thousand
+  times further.
+* `cr_cmb_hull` — **monotone, no dips, and five of thirteen nodes still came down**, moving the crossing
+  `247.455` → `239.342` meV, one and a half mask-widths. **Monotonicity catches a node worse than its
+  neighbour and says nothing about a ladder uniformly too high.**
+
+⇒ No crossing in this revision is final until its variant reports `reseeded = true`. The six free
+ladders are in the pass now.
+
+### ⒢ ⛔ TWO CORRECTIONS TO THIS SEAT'S OWN REGISTER, AND ONE TO ITS OWN REPORTING
+
+1. **`r8021`'s `PREDICTION.md` calls `T2 = 3.84` "the threshold the limit itself is read at". It is not.**
+   The limit of record is read at **`2.71`** — `r8005/_live.py:65`, `r7870/envelope_closed.py:60` — the
+   one-sided one-parameter 95 % threshold. `3.84` is the two-sided. The value was NOT moved (the bar is
+   adjudicated as registered) and the verdict is invariant: the worst measured `T2` is `0.4659`, clear of
+   both. Recorded in `_val.py` and `RESULT.md` ⒠.
+2. **(z)'s premise is wrong**, as ⒝ above and as `r8025` confirms.
+3. **A figure this seat reported is corrected.** At `r8023+cc66.35` the hull's cost on the `δ ≡ 0` read
+   was given as `+22.718` meV. That was computed off `camb_cmb_hull`'s FORWARD ladder; repaired it is
+   **`+11.534` meV**, half as much. The qualitative claim stands — the hull moves even a model with no
+   `δ` in it, by more than two mask-widths — but the split of the arm's `+94.447` meV hull-versus-free gap
+   into "`22.718` of bound, `71.729` of `δ`" is **superseded** and will be redone once the free ladders
+   are repaired.
+
+### ⒣ the hull is not a neutral choice
+
+Confined to the stencil's own convex hull — `Σ_k |x_k| ≤ 1`, the region where ① validated the
+coefficients — the `cr` CMB read goes `153.008` → `239.342` meV and `Σ_min` moves off zero to `0.200` eV.
+The unbounded profile reaches its low-`Σ` minimum only by walking to `|x_4|max = 2.295`, more than twice
+the `|x| = 1` where the coefficients were measured. **The free read quotes the construction outside the
+region ① vouches for; the hull read is the conservative one.**
+
+### ⒤ what is still running
+
+`lcdm_cmb_hull` (mid-ladder), then `lcdm_joint_hull`, `crerr_cmb_hull`, `crerr_joint_hull`; and the
+backward pass over the six free ladders. `(55)` ② stays STOOD BY.
+
+
 ## r8021+cc66.0 — ⓪ (66) REGISTERED: **THE VALIDATION BAR AT Σ = 0.15 IS FIXED IN ADVANCE, WITH `T2` SET AT `3.84` — THE VERY χ² THE LIMIT IS READ AT — AND ② IS WRITTEN OUT BEFORE 60's FIRST POINT EXISTS**
 
 **The register is landed and pushed**, `PREDICTION.md` alone and no computation, as `(66)` ⓪ asks
