@@ -671,7 +671,7 @@
    "x4_absmax_sum": 2.3068312959066892
   }
  ],
- "reseed_wins": 3,
+ "reseed_wins": 0,
  "reseeded": true,
  "sums": [
   0.0,
