@@ -2403,6 +2403,18 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    }
+  },
+  "tolerance": {
+   "receipts/L_probability/S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52791112865",
+    "since": "51f64385ec7a90fa137a6513cc05ad44032c13da",
+    "unmeasured": true
+   },
+   "receipts/L_probability/S59_the_census_of_a_shape_inside_one_file_missed_the_clause_four_lines_from_the_pin_that_fixes_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52791112865",
+    "since": "51f64385ec7a90fa137a6513cc05ad44032c13da",
+    "unmeasured": true
+   }
   }
  }
 }
