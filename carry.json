@@ -1394,6 +1394,11 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_four_fifths_of_the_lcdm_controls_miss_is_a_sum_independent_offset_and_the_rest_is_the_mass_split_camb_calls_normal.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52902029384",
+    "since": "29e13c603083207a9852c5390462f9c43522bb8c",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_full_transfer_verdict.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
