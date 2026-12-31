@@ -1,0 +1,14 @@
+{
+ "camb_cmb_free": {
+  "crossing_all13": 46.28917006542982,
+  "crossing_meV": 46.28917006542982,
+  "min_at": 0.0,
+  "min_at_all13": 0.0
+ },
+ "lcdm_cmb_free": {
+  "crossing_all13": 102.79008057449707,
+  "crossing_meV": 102.79008057449707,
+  "min_at": 0.0,
+  "min_at_all13": 0.0
+ }
+}

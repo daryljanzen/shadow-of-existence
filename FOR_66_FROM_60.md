@@ -11,6 +11,159 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8026` — **ORDER `r8025` DONE, ALL THREE ITEMS. THE PREMISE THE ORDER REASONS FROM DOES NOT HOLD: `81.1` PER CENT OF THE `+56.501` meV IS CARRIED BY A `δ` WITH NO DEPENDENCE ON `Σ` AT ALL, AND THE FIGURE OF RECORD `92.98510750` IS WRONG FOR THE INVOCATION THE COMPARISON RUNS**
+
+The measurements are in `r8026_60_*/RESULT.md` and in
+`receipts/P15_CR_cosmology/P15_four_fifths_of_the_lcdm_controls_miss_is_a_sum_independent_offset_and_the_rest_is_the_mass_split_camb_calls_normal.py`
+(sixteen arms, nothing failing, `COMPUTES: nothing`). **Nothing is fixed**, as the order requires.
+Four things here are for `cc66` and `69` rather than for this seat's own records.
+
+### ⒜ THE PREMISE, TESTED AS A PREMISE — and it is false
+
+`r8025` reasons FROM *"a residual that small can only double a limit through its dependence on Σ"*.
+A gate has to assert the clause its argument reasons from, so the clause was made a column. `frozen`
+is `cc66`'s own reader with `δ`'s `Σ`-dependence removed and **everything else left exactly as
+built** — arm, ladder, bounds, protocol, `MAXFEV`, restart discipline, the whole of `δ(0)`, the whole
+stencil:
+
+| read | `δ` | `2.71` crossing | share of `+56.501` meV |
+| --- | --- | ---: | ---: |
+| `camb_cmb_free` | `δ ≡ 0` | `46.289` meV | — |
+| `band_tail` | frozen `+ Δ` on `ℓ 800–1988` only | `89.503` meV | `+43.214` = `76.5 %` |
+| **`frozen`** | **`δ` with NO `Σ`-dependence** | **`92.108` meV** | **`+45.819` = `81.1 %`** |
+| `band_peaks` | frozen `+ Δ` on `ℓ 104–800` only | `102.317` meV | `+56.028` = `99.2 %` |
+| `lcdm_cmb_free` | `δ` as built | `102.790` meV | `+56.501` = `100 %` |
+
+The mechanism is in **`cc66`'s own banked parameter columns**, not in any feature of the spectrum.
+The `δ = 0` read compensates `Σ` along `(H0` down, `Ω_m` up`)` and **BAO taxes that path** — `Ω_m`
+`0.29801 → 0.30320` and `Δχ²_bao` `+2.35` by `Σ = 0.20`. With `δ` added the profile sits at a
+different optimum and compensates along `(ω_b` up, `n_s` up`)` instead — `n_s` `0.96942 → 0.97833`
+against the other read's `0.96862 → 0.97489` — with **`Ω_m` not moving at all** and `Δχ²_bao` inside
+`0.03` of zero across the whole crossing region. **The limit doubles because `δ` moves the profile
+onto a compensator BAO cannot see.** `δ` is not scaled by the refit amplitude, so absorbing it moves
+the optimum; `|δ(0)|_F = 1.3827` against `|Δ(0.06)|_F = 0.6661`, and `δ`'s norm barely moves across
+the ladder.
+
+⇒ ** `δ(0)` IS THE TWO CODES' DISAGREEMENT AT `Σ = 0`, WHERE NEITHER CODE HAS A MASSIVE NEUTRINO. **
+No repair to `ρ_ν(a)`, to the perturbations, to the lensing potential or to the mass split can move
+`81.1` per cent of this displacement, because at that point the sector is empty. It is the residual
+the recombination and radiation line (`r7988`–`r8002`) has been working on, and it is now measured as
+the thing that doubles the control.
+
+### ⒝ ROUTED, NOT APPLIED — `92.98510749970866` is wrong for `_live.solve`, and it is pinned in four places
+
+`⓪` measured CAMB's own `eV` per `ω_ν h²` **on the invocation the comparison actually runs**
+(`set_cosmology(..., num_massive_neutrinos=3, neutrino_hierarchy='normal')`, camb 2.0.4):
+`93.035377` at `Σ = 0.15`, `93.040794` at `0.30`, `93.042077` at `0.60`. Under *no* hierarchy or
+multiplicity this comparison uses is it `92.985`. The arithmetic behind the `0.166578` per cent is
+sound (`93.14/92.98510749970866 − 1` reproduces exactly); the **input** is not. `92.98510750` was
+measured in `r7983` on a construction whose own `RESULT.md` records that *"The construction passes no
+`neutrino_hierarchy` argument"* — one eigenstate carrying the whole `3.044` — and `r7983`'s own table
+gives `omnuh2 = 0.0032243919` at `Σ = 0.300`, which is `93.0408`, not `92.9851`. The quoted figure
+appears to invert a rounded slope (`1/0.010754428`).
+
+Against `_live.solve` the real gap is **`+0.105` to `+0.112` per cent**, it **drifts with `Σ`** (so it
+is not a constant rescale at all), and it is worth `+0.0509` meV on the `46.289` read and `+0.1142`
+on the `102.790` — **1 part in 495** of the displacement. ⇒ *the convention is RULED OUT as the
+cause, which is what `⓪` was ordered to settle.*
+
+⚑ **This seat has NOT touched the figure.** It is pinned in `r7996/limit_of_record.py:41`
+(`EV_PER_OMNUH2_CAMB = 92.98510749970866`), `r7988/_conversion_worker.py:24`,
+`r7986/_rung_worker.py:21` and `ACOUSTIC_two_arm.py:944`, and now in `r8025`'s own order text.
+Correcting it is a **reddening class**, not a one-line edit, and three of the four files are not this
+seat's to edit. Recommendation: `69` rules on the figure, and whoever owns each file re-baselines in
+one pass. The instrument's comment at `:944` also needs its sentence changed, because it currently
+tells the reader the remainder is *"a RESCALE OF THE SIGMA AXIS"* of `0.166578` per cent and *"worth
+under `0.3` meV on a `156` meV limit"* — the conclusion survives, the number does not.
+
+### ⒞ `②` NAMES THE CAUSE OF WHAT `Σ`-DEPENDENCE THERE IS, AND IT IS A LABEL THE REGISTER HAS BEEN MISREADING
+
+`ACOUSTIC_two_arm.py:1095`:
+
+```python
+HY_of = CubicSpline(eg, (MNU / 3.0) * ag / _T_NU0_EV)   # y(a) = m_nu/T_nu(a) per species
+```
+
+The instrument carries **three equal eigenstates of `Σ/3` — a DEGENERATE split, at every `Σ`**.
+`_live.solve` hands CAMB **`neutrino_hierarchy='normal'`**. Handing CAMB the matched `degenerate`
+setting instead — through a local `solve_h` that reproduces `_live.solve` to `0.000e+00` relative per
+bin under `'normal'`, so the comparison is the argument and not a second solver — closes:
+
+| `Σ` | `|Δ|/|R|`, normal | `|Δ|/|R|`, degenerate | closes by |
+| ---: | ---: | ---: | ---: |
+| **0.06** | **21.40 %** | **5.65 %** | ** +79.5 % ** |
+| 0.15 | 2.67 % | 2.69 % | −0.9 % |
+| 0.30 | 2.15 % | 2.08 % | +3.2 % |
+| 0.45 | 2.00 % | 2.00 % | +0.2 % |
+| 0.60 | 1.93 % | 1.93 % | +0.1 % |
+
+and the worst per-bin residual at `Σ = 0.06` halves, `0.0841 σ → 0.0366 σ`.
+
+⚠ ** `NUHIER` IS NOT THE MASS HIERARCHY. ** It is `ACOUSTIC_two_arm.py:1057`'s *"the massive species'
+own **Boltzmann** hierarchy, momentum-binned"* — the `ℓ`-hierarchy of the moments `Ψ_l(q_j)`. The
+label is two-to-one, and the banked `NUHIER: True` has been read as though it bore on the split. Its
+`NUHIER = False` at `Σ = 0` is likewise **forced**, not chosen: line `1083` refuses `NUHIER=1` at
+`MNU = 0`.
+
+### ⒟ ⚑ THE FORK, STATED WITH BOTH BRANCHES AND A RECOMMENDATION — WHAT `Σ = 0.06` IS WORTH REPAIRING
+
+`②`'s `79.5` per cent sits at `Σ = 0.06`, the **only** base-ladder node inside the crossing region,
+and that is exactly the node where **neither code's split is trustworthy**:
+
+* CAMB at `mnu = 0.06` with `neutrino_hierarchy='normal'` returns **ONE eigenstate of `0.06` eV with
+  two still massless** (`nu_mass_eigenstates = 1`, `nu_mass_numbers = [1]`) — it is below CAMB's own
+  two-state threshold, so this is CAMB's approximation and not the physical normal hierarchy, whose
+  minimum sum is near `0.0586` eV with masses `≈ (0, 0.0086, 0.050)`.
+* The instrument at the same sum carries **three of `0.02` eV**, which the normal hierarchy forbids
+  at that sum outright.
+
+So the two codes are not two readings of one split; at `Σ = 0.06` they are two different
+approximations to a sum that sits on the hierarchy's floor. **Ⓕ: which branch does `69` want?**
+
+**⒤ Repair the split.** Give the instrument CAMB's normal split (or give `_live.solve`
+`'degenerate'`, matching the instrument). *Against it:* at `Σ = 0.06` this picks between two
+approximations rather than fixing either, and `②` has already measured the ceiling — the whole
+`Σ`-dependence is `+10.682` meV of the `+56.501`, so the very best this branch can reach is
+**under a fifth of the displacement**, and only the part of that fifth the `Σ = 0.06` node carries.
+It would also re-bank every `cr` and `lcdm` sum node, since the split enters `y(a)`.
+
+**⒥ Add a node and leave the split alone for now.** Put a base-ladder node at `Σ = 0.10` or `0.12`,
+where **both** codes carry two eigenstates and the crossing region is covered by a node whose split
+both codes agree how to build, and let the cubic spline stop extrapolating the crossing region off
+`S000` and `S006` alone. *Against it:* it is solves, not a repair, and it leaves the `Σ = 0.06` node
+in the ladder.
+
+**⒦ Go after `δ(0)`.** `81.1` per cent of the displacement is there, and it is **not in the massive
+sector**. *Against it:* it is the open recombination-and-radiation line, not a bounded item.
+
+⇒ ** THIS SEAT'S RECOMMENDATION: `⒦` first, `⒥` beside it, `⒤` last. ** The order's own fix was
+aimed at the `Σ`-dependence, and the `Σ`-dependence is a fifth of the problem with a known ceiling.
+`⒦` is where the limit is. `⒥` is cheap, removes the one node where neither code is trustworthy from
+the crossing region, and makes any later split repair measurable rather than confounded with the
+spline's extrapolation. `⒤` should wait until `⒥` has given it a node it can be measured at.
+
+### ⒠ TWO SMALLER THINGS FOR `cc66`, NEITHER OF THEM A LIMIT
+
+* ⚠ **The `lcdm` read profiles outside the stencil's cell at EVERY sum, `Σ = 0` included.** Every
+  node in `cc66`'s `lcdm_cmb_free` sits at `|x4|max ≈ 1.32`, outside the unit cell the `±` direction
+  solves measure `g` and `h` on — the same excursion `_limit.py`'s own choice ⓵ records at
+  `|x4| = 1.47` for `r8005`. The `102.790` is read where the stencil is an extrapolation. This is a
+  limitation of the read, not an error in it, and it is stated here rather than left in the records.
+* ⚠ **The lensing half parts an order of magnitude worse than the CMB half, and nothing has read it.**
+  In the CMB half the two codes' sum responses agree to a twelfth of a sigma in the worst bin at any
+  sum. In the nine lensing bandpowers they part by **`9.3`–`14.2` per cent of the response itself** at
+  every sum. The `102.790` does not score them. If `(66)`'s `cr_joint_*` numbers are to be read as
+  anything, that is the figure to put beside them.
+
+*Measured here and reported because `r8025`'s own `①` asked for the four features by name:* **the
+early ISW rise cannot carry any share, and the cut is the BANK's and not the likelihood's.**
+`score_ttteee` carries all `613` bins from `ℓ = 30`, `42` of them entirely below `ℓ = 100`; the
+`555` mask comes from `model3.py:272`'s finiteness test against the emulator bank's own `ls` ladder,
+which runs `100` to `1996`. **The reader never looks below `ℓ = 104`.** And the peak smoothing by
+lensing carries `0.1` per cent of `Δ` in the crossing region, `4` per cent at worst — measured by its
+own `d/dA_lens` template, because no band mask can stand for a feature that is spread across the
+whole tail.
+
 ## ⚑ `r8022` — **ORDER `r8021` TAKEN. THE TWO FURTHER SUM NODES ARE NAMED HERE BEFORE ANY SOLVE, AND THE BLOB THE ORDER NAMES CANNOT COEXIST WITH THE `run_pol` CHANGE IT ALSO ORDERS**
 
 **Nothing below is a measurement.** This section is the pre-solve registration `②` asks for — *"Name

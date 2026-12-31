@@ -1,0 +1,217 @@
+{
+ "centre": {
+  "H0": 67.4,
+  "NS": 0.965,
+  "OM": 0.315,
+  "WB": 0.0224
+ },
+ "gate": {
+  "max_rel": 0.0,
+  "passed": true,
+  "rdrag_new": 147.68947000448478,
+  "rdrag_ref": 147.68947000448478
+ },
+ "matched": [
+  {
+   "closes": 0.7945587475934726,
+   "degenerate_cos": 0.40946211817825345,
+   "degenerate_maxsig": 0.036575622735413954,
+   "degenerate_nDelta": 0.13683484529643242,
+   "degenerate_nR": 2.4230132826968207,
+   "degenerate_rel": 0.0564730066787479,
+   "normal_cos": -0.9567810834826685,
+   "normal_maxsig": 0.084060258491569,
+   "normal_nDelta": 0.6660534030704963,
+   "normal_nR": 3.111881632956375,
+   "normal_rel": 0.21403558413554657,
+   "sum": 0.06
+  },
+  {
+   "closes": -0.009170207356471671,
+   "degenerate_cos": 0.7004653998316693,
+   "degenerate_maxsig": 0.03441326511740655,
+   "degenerate_nDelta": 0.20444034784593773,
+   "degenerate_nR": 7.596807675153794,
+   "degenerate_rel": 0.026911349686340312,
+   "normal_cos": 0.6957998772331283,
+   "normal_maxsig": 0.034425777741632635,
+   "normal_nDelta": 0.20258262318451772,
+   "normal_nR": 7.599061710063553,
+   "normal_rel": 0.026658899600227548,
+   "sum": 0.15
+  },
+  {
+   "closes": 0.03233708879158437,
+   "degenerate_cos": 0.7455275074470823,
+   "degenerate_maxsig": 0.04218241648236251,
+   "degenerate_nDelta": 0.3427553121318383,
+   "degenerate_nR": 16.46498511935418,
+   "degenerate_rel": 0.020817225745861014,
+   "normal_cos": 0.7553666700005407,
+   "normal_maxsig": 0.0424598817158602,
+   "normal_nDelta": 0.3542094133832267,
+   "normal_nR": 16.45291001515437,
+   "normal_rel": 0.0215286786992072,
+   "sum": 0.3
+  },
+  {
+   "closes": 0.002482616508615698,
+   "degenerate_cos": 0.7070437233469625,
+   "degenerate_maxsig": 0.07175971762793754,
+   "degenerate_nDelta": 0.5007523842422271,
+   "degenerate_nR": 25.067644432330944,
+   "degenerate_rel": 0.0199760446416889,
+   "normal_cos": 0.7127381721642083,
+   "normal_maxsig": 0.07122586408857523,
+   "normal_nDelta": 0.5019986543889159,
+   "normal_nR": 25.063932439573975,
+   "normal_rel": 0.02002872676102093,
+   "sum": 0.45
+  },
+  {
+   "closes": 0.0010363147797208816,
+   "degenerate_cos": 0.7058858816453629,
+   "degenerate_maxsig": 0.08970338841998925,
+   "degenerate_nDelta": 0.641362572376972,
+   "degenerate_nR": 33.27421374694565,
+   "degenerate_rel": 0.019275063184200553,
+   "normal_cos": 0.7083944688619223,
+   "normal_maxsig": 0.0894749265496967,
+   "normal_nDelta": 0.642027915394689,
+   "normal_nR": 33.272148836682426,
+   "normal_rel": 0.019296256413918644,
+   "sum": 0.6
+  }
+ ],
+ "split": [
+  {
+   "hierarchy": "normal",
+   "masses": [
+    0.06
+   ],
+   "numbers": [
+    1
+   ],
+   "spread": Infinity,
+   "states": 1,
+   "sum": 0.06
+  },
+  {
+   "hierarchy": "degenerate",
+   "masses": [
+    0.02
+   ],
+   "numbers": [
+    3
+   ],
+   "spread": 0.0,
+   "states": 1,
+   "sum": 0.06
+  },
+  {
+   "hierarchy": "normal",
+   "masses": [
+    0.042046632681247094,
+    0.0659067346375058
+   ],
+   "numbers": [
+    2,
+    1
+   ],
+   "spread": 0.5674676052453631,
+   "states": 2,
+   "sum": 0.15
+  },
+  {
+   "hierarchy": "degenerate",
+   "masses": [
+    0.049999999999999996
+   ],
+   "numbers": [
+    3
+   ],
+   "spread": 0.0,
+   "states": 1,
+   "sum": 0.15
+  },
+  {
+   "hierarchy": "normal",
+   "masses": [
+    0.09584501187515,
+    0.10830997624970001
+   ],
+   "numbers": [
+    2,
+    1
+   ],
+   "spread": 0.13005334477695274,
+   "states": 2,
+   "sum": 0.3
+  },
+  {
+   "hierarchy": "degenerate",
+   "masses": [
+    0.09999999999999999
+   ],
+   "numbers": [
+    3
+   ],
+   "spread": 0.0,
+   "states": 1,
+   "sum": 0.3
+  },
+  {
+   "hierarchy": "normal",
+   "masses": [
+    0.1472043631712156,
+    0.1555912736575689
+   ],
+   "numbers": [
+    2,
+    1
+   ],
+   "spread": 0.056974605274426215,
+   "states": 2,
+   "sum": 0.45
+  },
+  {
+   "hierarchy": "degenerate",
+   "masses": [
+    0.15
+   ],
+   "numbers": [
+    3
+   ],
+   "spread": 0.0,
+   "states": 1,
+   "sum": 0.45
+  },
+  {
+   "hierarchy": "normal",
+   "masses": [
+    0.19789630740837788,
+    0.20420738518324427
+   ],
+   "numbers": [
+    2,
+    1
+   ],
+   "spread": 0.03189083140314941,
+   "states": 2,
+   "sum": 0.6
+  },
+  {
+   "hierarchy": "degenerate",
+   "masses": [
+    0.19999999999999998
+   ],
+   "numbers": [
+    3
+   ],
+   "spread": 0.0,
+   "states": 1,
+   "sum": 0.6
+  }
+ ],
+ "tau": 0.054
+}
