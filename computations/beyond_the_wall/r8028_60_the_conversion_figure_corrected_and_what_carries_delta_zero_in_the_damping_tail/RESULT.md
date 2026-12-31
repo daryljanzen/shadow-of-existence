@@ -208,3 +208,70 @@ needed while the trace was broken have been **removed**, since `R*` decides them
 
 This is worth one line to the others: a receipt can lose a gate's cover without failing anything,
 and the only way to see it is to ask the instrument what it reports, which is a cheap call.
+
+---
+
+## ② — one base-ladder node at `Σ = 0.10`, both arms and both legs
+
+`r8027` asked for one node, matched setting, the sum named before solving. Four solves landed:
+
+| leg | arm | what it banked |
+|---|---|---|
+| polarisation | `lcdm` | `Dl` on 238 bins, `l_A = 301.574800` |
+| polarisation | `cr` | `Dl` on 238 bins, `l_A = 301.694074` |
+| lensing | `lcdm` | 9 bandpowers, `1.4130e-07 .. 2.7320e-08` |
+| lensing | `cr` | 9 bandpowers, `1.2755e-07 .. 2.6220e-08` |
+
+The ladder of record carries `0.06`, `0.15`, `0.3`, `0.45`, `0.6`. `0.10` falls strictly inside the
+first gap and halves it: `0.09` becomes two of `0.04` and `0.05`. The massive species' share of the
+budget comes out `0.00750248` on `lcdm` and `0.00784038` on `cr`, and the sum is still divided by
+three at two sites, which is the registered impossibility this line has carried since `r7919`.
+
+**Matched setting was checked as a diff, not asserted.** Against the ladder node of the *same arm*,
+each point differs in the sum, in the four stepped parameters `r8018 ⓪` made a polarisation point
+record, in `DNEFF` on the lensing leg — and in nothing else. The recombination block differs in **no
+key on either leg**, which is the check that would have shown the node and the ladder are not on one
+instrument whatever their filenames say.
+
+### The control, which is the part that was not free
+
+An existing ladder point re-solved here came back at `9.823436e-11` worst field against its banked
+self. `r8002 Ⓑ⑤` measured this bank's self-consistency floor as exactly `0.0` — one tree, one
+machine, the threads it had — and **this comparison holds none of those three**, so the residue is
+not at the floor and the floor is not a tolerance. Reporting it and moving on would have been the
+easy option. Instead:
+
+| comparison | `Dl` | `Dl_TE` | `Dl_EE` |
+|---|---|---|---|
+| banked ladder → here | `2.322e-11` | `9.823e-11` | `1.218e-15` |
+| the same point again, same tree, different thread count | `0.000e+00` | `0.000e+00` | `0.000e+00` |
+
+The second row does two things at once. It makes `⓪`'s comment edit **inert as a measurement rather
+than an assertion** — the tree before the edit and the tree after it give byte-identical spectra at
+this point — and it shows this machine is deterministic here, so the first row is not run-to-run
+noise. The earlier reading of the `TT`/`EE` asymmetry as *accumulation order* does not survive it
+and is **withdrawn**: an accumulation difference would have appeared between these two solves.
+
+That leaves exactly two candidates for the `9.823e-11`: the one commit between the banked tree and
+the solving tree, or the environment the two solves ran in. The commit is settled by reading **both
+blobs** rather than anyone's description of them — `git cat-file` each, AST-parse each, locate every
+differing line against that file's own `_SWITCH_SNAPSHOT` span. Changed line ranges outside the
+recording dictionary: **none**. A commit that only adds keys built from values the run has already
+computed cannot move a spectrum.
+
+⇒ **By elimination the residue belongs to the environment**, and that makes it a measured consequence
+of this revision's own fingerprint finding rather than a second hypothesis: this container's
+interpreter is not the one the tolerance class was swept on, and what that costs here is `1e-10` on
+`TT` and `TE` with `EE` untouched at `1e-15`. It is also the right *form* for the warning already
+routed to `69` — "the local green is weaker than it was" is supported; "the local green is wrong" is
+not, and only the measurement could tell those apart.
+
+⛔ **No third solve was run** to separate the two candidates on a checkout of the banked tree.
+Reading two blobs is cheaper *and* stronger than re-solving, and the standing rule against
+re-running a long job for reassurance binds a control as much as it binds anything else.
+
+⚐ One operational note, because it cost an hour: the first attempt at the lensing `cr` point was
+launched detached from this seat's task tracking and was reaped at about 58 minutes, five minutes
+short of finishing, leaving no output and no exit line. Re-run under tracking it completed in
+`3007 s` against the `lcdm` point's `6285 s` under four-way contention. A long solve belongs under
+the tracking, not beside it.

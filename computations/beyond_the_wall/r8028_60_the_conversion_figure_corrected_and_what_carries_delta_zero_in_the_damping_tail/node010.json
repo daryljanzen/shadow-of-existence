@@ -5,6 +5,7 @@
   "pol lcdm S010": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
   "pol lcdm S015ctl": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
   "pol lcdm S015ctl2": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+  "pp  cr S010": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
   "pp  lcdm S010": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
   "the banked ladder": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
  },
@@ -76,6 +77,7 @@
   ]
  },
  "f_nu": {
+  "cr": 0.007840381940398974,
   "lcdm": 0.007502478978516805
  },
  "four_points": [
@@ -96,8 +98,8 @@
   },
   {
    "leg_arm": "pp  cr",
-   "ok": false,
-   "what": "absent"
+   "ok": true,
+   "what": "bandpowers 9, 1.2755e-07 .. 2.6220e-08"
   }
  ],
  "gap_halved": [
@@ -113,6 +115,20 @@
   0.6
  ],
  "live_blob": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+ "numbers": {
+  "gap_hi": 0.15,
+  "gap_lo": 0.06,
+  "gap_width": 0.09,
+  "l_A_cr": 301.6940740523703,
+  "l_A_lcdm": 301.5748004387639,
+  "ladder_sums": [
+   0.06,
+   0.15,
+   0.3,
+   0.45,
+   0.6
+  ]
+ },
  "sum_divided_by_three_lines": [
   394,
   1112
@@ -182,6 +198,19 @@
     "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a"
    ]
   ],
+  "pp cr": [
+   [
+    "DNEFF",
+    null,
+    "0.04437234493939579"
+   ],
+   [
+    "MNU",
+    "0.15",
+    "0.10"
+   ]
+  ],
+  "pp cr recomb": [],
   "pp lcdm": [
    [
     "DNEFF",

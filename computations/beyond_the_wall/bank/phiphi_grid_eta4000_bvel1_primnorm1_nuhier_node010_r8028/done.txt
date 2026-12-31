@@ -1,1 +1,2 @@
   lcdm S010 rc=0 wall=6285s
+  cr S010 rc=0 wall=3007s

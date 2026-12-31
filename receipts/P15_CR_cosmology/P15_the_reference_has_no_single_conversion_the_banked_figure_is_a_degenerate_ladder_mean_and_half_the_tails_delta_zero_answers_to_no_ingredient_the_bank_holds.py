@@ -373,6 +373,125 @@ def main():
         and abs(IO['residue_x_e_at_z1953'] - 1.17e-03) < 5e-6,
         'reion width alone %.6f, tau alone %.6f' % (IO['reion_width_alone'], IO['tau_alone']))
 
+    # ------------------------------------------------------- Ⓝ the node at 0.10, and its control
+    #: ⚠ `②` ASKED FOR ONE LADDER NODE AND A MATCHED SETTING, which means the thing to check is not
+    #:   only that four files exist but that they were solved on ONE question.  The order's own
+    #:   wording -- "both arms and both legs, matched setting, sum named before solving" -- makes
+    #:   the switch diff part of the deliverable, so these arms read the banked record rather than
+    #:   re-deriving anything: `_node010.py` wrote it, and a receipt that re-solved to check would
+    #:   be re-running a long job for reassurance.
+    NODE = sorted(glob.glob(os.path.join(BW, 'r8028_60_*', 'node010.json')))
+    if not NODE:
+        arm('Ⓝ the node`s record is present', False, 'node010.json not found under r8028_60_*')
+    else:
+        N = jload(NODE[0])
+        pts = N.get('four_points', [])
+        arm('Ⓝ① the node at 0.10 was solved on BOTH arms and BOTH legs -- four points, all landed',
+            len(pts) == 4 and all(q.get('ok') for q in pts),
+            '%d point(s): %s' % (len(pts), ', '.join(
+                '%s %s' % (q.get('leg_arm', '?'), '\u00b7' if q.get('ok') else '\u2717')
+                for q in pts)))
+
+        #: ⌗ the placement is a FACT ABOUT THE LADDER OF RECORD, not about this revision's taste:
+        #:   the sums the ladder already carries are read out of the record, and 0.10's job is the
+        #:   gap it halves.  A node that fell on a sum already solved would not be a new node.
+        sums, gap = N.get('ladder_sums', []), N.get('gap_halved', [])
+        arm('Ⓝ② 0.10 falls strictly inside the ladder`s widest low gap and halves it',
+            len(gap) == 2 and gap[0] < 0.10 < gap[1] and 0.10 not in sums,
+            'ladder %s; 0.10 between %s, halving %.2f' % (sums, gap, (gap[1] - gap[0]) if len(gap) == 2 else -1))
+
+        #: ⚠ THE CONTROL IS THE ARM THAT COULD HAVE EMBARRASSED THIS REVISION, so it is asserted in
+        #:   the direction that keeps it able to: the residue is REPORTED and is NOT claimed to be
+        #:   at the floor.  `r8002 Ⓑ⑤` measured that floor as exactly 0.0 with tree, machine and
+        #:   threads all held, and this comparison holds none of the three.  ⛔ An arm that asserted
+        #:   "the control is at the floor" would be asserting the clause the argument reasons FROM.
+        C = N.get('control', {})
+        arm('Ⓝ③ the control`s residue is recorded and NOT asserted to be at the measured floor',
+            C.get('worst_relative', 0.0) > C.get('floor', 0.0) and C.get('ls_identical') is True
+            and C.get('n_modes_identical') is True,
+            'worst %.6e against a floor of %s, bins and modes identical'
+            % (C.get('worst_relative', -1.0), C.get('floor')))
+
+        #: ⌗ and THIS is what makes the residue readable rather than a shrug: the SAME point solved
+        #:   twice on the SAME tree, at different thread counts.
+        RR = N.get('control_run_to_run', {})
+        arm('Ⓝ④ `⓪`s comment edit is INERT, measured: the same point re-solved is bit-identical',
+            bool(RR) and max(RR.values()) == 0.0,
+            'run-to-run %s on %d field(s), against %.3e banked-to-here'
+            % (max(RR.values()) if RR else None, len(RR), C.get('worst_relative', -1.0)))
+
+        #: ⚠ WITH ⒜` BIT-EXACT THE RESIDUE HAS TO BELONG TO SOMETHING, and only two candidates are
+        #:   left: the one commit between the banked tree and the solving tree, or the environment.
+        #:   The commit is settled by READING BOTH BLOBS -- every differing line located against
+        #:   that file's own `_SWITCH_SNAPSHOT` span -- so the elimination is a measurement here
+        #:   and not a description of a commit message.
+        E = N.get('elimination', {})
+        arm('Ⓝ⑤ the one commit between the two trees touches NOTHING outside the recording dict',
+            E.get('changes_outside_the_recording_dict') == [] and E.get('run_to_run_bitexact') is True,
+            'spans %s -> %s, outside: %s' % (E.get('snapshot_span_old'), E.get('snapshot_span_new'),
+                                             E.get('changes_outside_the_recording_dict')))
+
+        #: ⌗ MATCHED SETTING, CHECKED AS A DIFF rather than asserted: against the ladder node of the
+        #:   same arm, a point of this revision may differ in the sum it was solved at, in the four
+        #:   stepped parameters `r8018 ⓪` made a polarisation point record, and in the blob -- and
+        #:   in nothing else.  The lensing leg carries `DNEFF` instead, because that is the knob
+        #:   `r8002`'s repaired ladder is pinned at.
+        D = N.get('switch_diffs', {})
+        ALLOWED = {'MNU', 'CRH0', 'CROM', 'WBH2', 'NS', 'instrument_blob', 'DNEFF'}
+        stray = {}
+        for k, v in D.items():
+            if k.endswith('recomb'):
+                continue
+            names = set()
+            for e in (v or []):
+                if isinstance(e, (list, tuple)) and e:
+                    names.add(str(e[0]))
+                elif isinstance(e, dict):
+                    names.add(str(e.get('key', '?')))
+                else:
+                    names.add(str(e).split()[0])
+            extra = sorted(n for n in names if n not in ALLOWED)
+            if extra:
+                stray[k] = extra
+        #: ⛔ AND THE DIFF MUST NOT BE EMPTY.  "Nothing outside the allowed set" passes vacuously on a
+        #:   point that differs in nothing at all -- which would mean the sum never moved and the
+        #:   node is the ladder node over again.  So the arm also requires `MNU` itself among the
+        #:   differing keys, on every point: that is the clause "a NEW node at 0.10" reasons from.
+        live = [k for k in D if not k.endswith('recomb')]
+        moved = []
+        for k in live:
+            names = set()
+            for e in (D[k] or []):
+                if isinstance(e, (list, tuple)) and e:
+                    names.add(str(e[0]))
+            if 'MNU' not in names:
+                moved.append(k)
+        arm('Ⓝ⑥ every point differs from its ladder node in the SUM, and outside {sum, direction, '
+            'blob} in nothing',
+            not stray and not moved and len(live) == 4,
+            ('stray: %s' % stray) if stray else
+            (('the sum did not move on: %s' % moved) if moved else
+             '%d point(s) diffed, every one at a moved MNU, nothing outside '
+             '{sum, the four stepped, DNEFF, blob}' % len(live)))
+
+        #: ⚠ AND THE ONE THAT WOULD HAVE INVALIDATED THE NODE: a recombination block that moved
+        #:   between the ladder and this point would mean the two are not on the same instrument at
+        #:   all, whatever the sum says.
+        recomb = [k for k in D if k.endswith('recomb')]
+        arm('Ⓝ⑦ the recombination block does not differ on either leg`s point',
+            bool(recomb) and all((D[k] or []) == [] for k in recomb),
+            '%d block(s) diffed, %d key(s) differing'
+            % (len(recomb), sum(len(D[k] or []) for k in recomb)))
+
+    #: ⌗ the node's record, opened once for the pins below as well as for `Ⓝ`'s arms.  ⛔ Absent,
+    #:   the handles stay empty and every `②` pin reads off -- a missing record must not pass.
+    _N = jload(NODE[0]) if NODE else {}
+    _NUM, _FNU = _N.get('numbers', {}), _N.get('f_nu', {})
+    _NSUM = None
+    for _e in (_N.get('switch_diffs', {}).get('pol lcdm') or []):
+        if isinstance(_e, (list, tuple)) and _e and _e[0] == 'MNU':
+            _NSUM = float(_e[2])
+
     # ------------------------------------------------- Ⓟ every figure the INDEX row prints
     #: ⚠ THE PIN BOARD.  A figure printed beside a receipt that would not fail if it were wrong is
     #:   a figure with no receipt behind it.  Every number this revision's `INDEX` row prints is
@@ -437,6 +556,25 @@ def main():
         ('0.50       the smallest margin any joint clears the accident floor by',
          min(FL[k]['over_the_floor'] for k in FL),
          abs(min(FL[k]['over_the_floor'] for k in FL) - 0.50) <= 0.005),
+        #: ⌗ `②`'s seven, each off `node010.json` -- the node's own record, not a transcript of it.
+        #:   `0.10` is recovered from the SUM's own diff entry against the ladder node rather than
+        #:   written down: a pin that restated the number this revision chose would check nothing.
+        ('0.10       the node`s sum, off the MNU diff against the ladder node of the same arm',
+         _NSUM, _NSUM is not None and abs(_NSUM - 0.10) <= 0.0005),
+        ('0.09       the gap in the ladder of record that 0.10 halves',
+         _NUM.get('gap_width'), abs(_NUM.get('gap_width', -9) - 0.09) <= 0.0005),
+        ('0.45       the fourth rung of the ladder of record',
+         (_NUM.get('ladder_sums') or [None] * 4)[3],
+         (_NUM.get('ladder_sums') or [None] * 4)[3] is not None
+         and abs((_NUM.get('ladder_sums') or [0] * 4)[3] - 0.45) <= 0.0005),
+        ('301.574800 the acoustic scale the polarisation leg lands on lcdm at 0.10',
+         _NUM.get('l_A_lcdm'), abs(_NUM.get('l_A_lcdm', -9) - 301.574800) <= 0.0000005),
+        ('301.694074 the same on cr',
+         _NUM.get('l_A_cr'), abs(_NUM.get('l_A_cr', -9) - 301.694074) <= 0.0000005),
+        ('0.00750248 the massive species` share of the budget on lcdm',
+         _FNU.get('lcdm'), abs(_FNU.get('lcdm', -9) - 0.00750248) <= 0.000000005),
+        ('0.00784038 the same on cr',
+         _FNU.get('cr'), abs(_FNU.get('cr', -9) - 0.00784038) <= 0.000000005),
     ]
     print('\n  Ⓟ  EVERY FIGURE THE INDEX ROW PRINTS, PINNED TO HALF ITS LAST DIGIT')
     print('  ' + '-' * 98)

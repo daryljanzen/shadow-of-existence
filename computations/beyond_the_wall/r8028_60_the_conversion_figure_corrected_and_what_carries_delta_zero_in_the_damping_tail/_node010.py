@@ -163,9 +163,12 @@ def main():
         print('        and the thread count -- and the floor was measured with all three held.')
         print('      ⚐ note the SHAPE of the residue: EE agrees to %.1e while TT and TE agree only'
               % rows[2][2])
-        print('        to %.1e.  A change on a physics path moves all three together; a difference'
+        print('        to %.1e -- it is LOCALISED on two of the three spectra rather than spread'
               % max(rows[0][2], rows[1][2]))
-        print('        in accumulation ORDER over %d modes need not.' % int(A['n_modes']))
+        print('        over all three, across %d modes.  What the localisation means is NOT settled'
+              % int(A['n_modes']))
+        print('        here: ⒜` and ⒜`` below hold the solves and the blobs that settle it, and')
+        print('        the reading of it as accumulation order does not survive them.')
 
     else:
         print('      ⚠ control or reference absent: %s / %s' % (os.path.exists(ctl), os.path.exists(ref)))
@@ -327,12 +330,15 @@ def main():
     hi = min([s for s in old_sums if s > 0.10] or [0.0])
     print('      0.10 falls between %.2f and %.2f, halving a gap of %.2f' % (lo, hi, hi - lo))
     four = []
+    numbers = {'ladder_sums': old_sums, 'gap_lo': lo, 'gap_hi': hi,
+               'gap_width': hi - lo}
     for arm in ('lcdm', 'cr'):
         p = os.path.join(POL_NEW, '%s_S010.npz' % arm)
         if os.path.exists(p):
             z = np.load(p, allow_pickle=True)
             ok = bool(np.all(np.isfinite(z['Dl'])) and np.all(np.isfinite(z['Dl_EE'])))
             four.append(('pol %s' % arm, ok, 'Dl %d bin(s), l_A %.6f' % (len(z['Dl']), float(z['l_A']))))
+            numbers['l_A_%s' % arm] = float(z['l_A'])
         else:
             four.append(('pol %s' % arm, False, 'absent'))
     for arm in ('lcdm', 'cr'):
@@ -358,6 +364,7 @@ def main():
         'f_nu': {a: pp_new[a]['f_nu'] for a in sorted(pp_new)},
         'ladder_sums': old_sums, 'gap_halved': [lo, hi],
         'four_points': [{'leg_arm': nm, 'ok': ok, 'what': w} for nm, ok, w in four],
+        'numbers': numbers,
     }
     io.open(os.path.join(HERE, 'node010.json'), 'w', encoding='utf-8').write(
         json.dumps(out, indent=1, sort_keys=True) + '\n')

@@ -11,7 +11,7 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
-## ⚑ `r8028` — **ORDER `r8027` TAKEN. `⓪` AND `①` ARE DONE; `②` IS STILL SOLVING AS THIS LANDS. THE FIGURE `92.98510750` IS NOT A CONVERSION AT ALL — IT IS `r7983`'s `'degenerate'` LADDER MEAN — AND THE `δ(0)` `r7977` BANKED IS NOT THE `δ(0)` THAT EXISTS NOW**
+## ⚑ `r8028` — **ORDER `r8027` TAKEN AND ALL THREE ITEMS ARE DONE. THE FIGURE `92.98510750` IS NOT A CONVERSION AT ALL — IT IS `r7983`'s `'degenerate'` LADDER MEAN — AND THE `δ(0)` `r7977` BANKED IS NOT THE `δ(0)` THAT EXISTS NOW**
 
 The measurements are in `r8028_60_*/RESULT.md` and in
 `receipts/P15_CR_cosmology/P15_the_reference_has_no_single_conversion_the_banked_figure_is_a_degenerate_ladder_mean_and_half_the_tails_delta_zero_answers_to_no_ingredient_the_bank_holds.py`
@@ -82,11 +82,26 @@ arm `Ⓒ②` was **wrong**: it predicted the reciprocal mean lands below *every*
 below three of four and **above** the lowest (`92.87270`); the arm was restated as the arithmetic
 decomposition the measurement supports, with the registered form recorded beside it.
 
-⚠ **`②` is not in this reply.** Four solves and one control re-solve are running as this lands —
-the `pol` leg three-wide, the lensing leg one-wide — and the `INDEX` row says in terms that its
-figures are not in it. `②` is receipted when it lands and not before. ⌗ *The control re-solve is
-there because a `+19`-line comment-only difference inside `_SWITCH_SNAPSHOT` is an argument that
-the node is on the ladder, not a measurement that it is.*
+**`②` THE NODE AT `Σ = 0.10` IS SOLVED ON BOTH ARMS AND BOTH LEGS, AND ITS CONTROL IS THE PART
+THAT WAS NOT FREE.** Four solves and two control solves landed. The polarisation leg lands
+`l_A = 301.574800` on `lcdm` against `301.694074` on `cr`; the lensing leg lands nine bandpowers on
+each arm; the node falls strictly inside the ladder of record's widest low gap and halves `0.09`.
+Matched setting is checked as a DIFF rather than asserted: against the ladder node of the same arm
+each point differs in the sum, in the four stepped parameters `r8018 ⓪` made a polarisation point
+record, in `DNEFF` on the lensing leg — and in nothing else; the recombination block differs in **no
+key on either leg**, which is the check that would have shown the node and the ladder are not on one
+instrument whatever their filenames say.
+
+⚠ **The control came back at `9.823436e-11` worst field, which is NOT `r8002 Ⓑ⑤`'s measured floor
+of exactly `0.0`** — that floor was measured with tree, machine and threads all held, and this
+comparison holds none of the three. Rather than call `1e-10` small, this revision attributed it,
+and the attribution is in ⑥ above because it turns out to be ⑥'s own subject: the same point
+re-solved on the same tree is bit-identical, so `⓪`'s comment edit is inert as a measurement and
+the machine is deterministic here; the one commit between the banked tree and the solving tree is
+read off BOTH blobs and touches nothing outside the recording dictionary, so it cannot move a
+spectrum; by elimination the residue is the ENVIRONMENT's. ⌗ *The control was there because a
+`+19`-line comment-only difference inside `_SWITCH_SNAPSHOT` is an argument that the node is on the
+ladder, not a measurement that it is — and the measurement is what found the interpreter's cost.*
 
 **⑥ FOR `69` AND `70` — THIS SEAT'S CONTAINER MOVED TO PYTHON `3.13.18` AND `check_env_fingerprint`
 IS RED HERE, GREEN AT CI, WHICH MAKES EVERY LOCAL PRE-PUSH CHECK FROM THIS SEAT UNSWEPT.**
