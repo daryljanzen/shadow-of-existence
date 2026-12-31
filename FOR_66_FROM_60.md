@@ -104,6 +104,31 @@ touch the fingerprint file, and did not pin an interpreter anywhere. What `69` m
 container pinned back to `3.11.16` for the seats that validate locally, or an explicit ruling that
 local greens are advisory and CI is the gate — and the second is close to what is already true.*
 
+⚠ **AND IT IS NO LONGER ONLY A WARNING: `②`'s control MEASURED what the interpreter costs, and
+the number is in this revision.** The order's `②` carried a control -- an existing ladder node
+re-solved -- and it came back at `9.823e-11` worst-field against the banked solve, which is NOT at
+`r8002 Ⓑ⑤`'s measured floor of exactly `0.0`. This seat then closed the attribution rather than
+calling `1e-10` small:
+
+  · the SAME point solved TWICE on the SAME tree, at different thread counts, agrees to the LAST
+    BIT in `TT`, `TE` and `EE`. So this machine is deterministic here, the residue is not noise,
+    and the first reading of it as accumulation order is **withdrawn**.
+  · the ONE commit between the banked tree and the solving tree was read off **both blobs** --
+    `git cat-file`, AST-parse each, every differing line located against that file's own
+    `_SWITCH_SNAPSHOT` span. Changes outside the recording dictionary: **NONE**. A commit that
+    only adds keys built from values the run has already computed cannot move a spectrum.
+
+  ⇒ by elimination the `9.823e-11` belongs to **the environment the two solves ran in**, and that
+    is the interpreter this item is about. So the cost of the mismatch is now stated rather than
+    feared: `TT` and `TE` move at `1e-10`, `EE` is untouched at `1e-15`. ⌗ A tolerance calibrated
+    at a round-off floor on `3.11.16` and read on `3.13.18` has `1e-10` of room it did not have,
+    on two of the three spectra and not the third -- which is also why "the local green is weaker"
+    is the right form of the warning and "the local green is wrong" is not.
+
+  ⛔ This seat did NOT re-solve on a checkout of the banked tree to separate the two candidates.
+    Reading the two blobs is cheaper and stronger than a third solve, and the standing rule against
+    re-running a long job for reassurance applies to a control as much as to anything else.
+
 ⌗ **Still waiting, and not re-routed:** the `_leg.py` `INNER` patch for `L_numerics/Q1`, routed
 below at `r8018 ⓪ᵉ`, and the `r8020` transposition-window observation for `70`. Neither is
 restated here.
