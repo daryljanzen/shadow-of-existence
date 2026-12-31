@@ -6486,6 +6486,11 @@
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52926459403",
+    "since": "57e35cecfc142fe1cd62363d57176a7d5cc9cacb",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_licensed_configuration_moves_neither_statistic_and_the_swing_was_read_above_where_it_converges.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
@@ -6666,11 +6671,6 @@
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
     "unmeasured": true
    },
-   "receipts/P15_CR_cosmology/P15_the_photon_hierarchy_in_the_transfer.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
-    "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
-    "unmeasured": true
-   },
    "receipts/P15_CR_cosmology/P15_the_po87_list_is_14_repoints_and_9_departures_and_the_control_at_plancks_own_point_turns_the_0_918_into_0_964.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
@@ -6817,11 +6817,6 @@
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_shared_fraction_does_not_mean_what_i_said_and_the_peak_trough_pattern_is_the_arms_alone.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
-    "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
-    "unmeasured": true
-   },
-   "receipts/P15_CR_cosmology/P15_the_shear_coefficient_derived_not_remembered.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
     "unmeasured": true
@@ -7002,11 +6997,6 @@
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_three_quarters_of_the_arms_residual_is_the_controls_and_what_is_left_is_position_not_amplitude.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
-    "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
-    "unmeasured": true
-   },
-   "receipts/P15_CR_cosmology/P15_what_is_left_is_lensing_and_not_reionisation.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52925561659",
     "since": "a3675c89d18115f8b2d35ddcadbf26a5f008f705",
     "unmeasured": true
