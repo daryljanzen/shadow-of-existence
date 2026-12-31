@@ -69,9 +69,16 @@ def main():
         and abs(float(L['0.000']['num_nu_massless']) - 3.044) < 5e-4
         and float(L['0.000']['omnuh2']) == 0.0)
     #: THE CONSTANT THE INDEX ROW PRINTS
+    #: ⚠ ** CORRECTED AT `r8028+60`, ON `r8027` (69)'s RULING. **  *`92.9851` is `r7983`'s
+    #:   RECIPROCAL MEAN over four rungs of a `'degenerate'` build, not a conversion either code
+    #:   uses: under the build the comparison runs CAMB gives `93.035377` to `93.042077`.  ⇒ *The
+    #:   departure from linearity this arm reports IS the reason there is no single constant, and
+    #:   `r8028` traces three quarters of the gap to the one rung at `Σ = 0.030`.*  The banked
+    #:   values stay: a revision directory is a record.
     arm('the neutrino density is linear in the sum, and the CONSTANT is given rather than assumed: '
-        '`0.010754` per eV, that is the sum over `92.9851` eV -- which is NOT the `93.14` usually '
-        'quoted, and the departure from linearity is `0.18` per cent across the rungs',
+        '`0.010754` per eV, that is the sum over `92.9851` eV -- which is `r7983``s ladder mean '
+        'and NOT the `93.14` coded here nor the `93.035`-to-`93.042` the reference`s own build '
+        'returns, and the departure from linearity is `0.18` per cent across the rungs',
         abs(float(NS['omnuh2_per_eV']) - 0.010754) < 5e-7
         and abs(float(NS['eV_per_omnuh2']) - 92.9851) < 5e-5
         and abs(100.0 * float(NS['omnuh2_per_eV_spread']) - 0.1809) < 5e-5)

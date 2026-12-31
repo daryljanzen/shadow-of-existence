@@ -1,0 +1,642 @@
+{
+ "accident_floor": {
+  "tail EE": {
+   "analytic": 0.03810933840700326,
+   "mean": 0.03825948952948611,
+   "measured": 0.8428094218560077,
+   "over_the_floor": 0.7625778046940894,
+   "p95": 0.08023161716191828
+  },
+  "tail TE": {
+   "analytic": 0.03810933840700326,
+   "mean": 0.0371741004512832,
+   "measured": 0.6825179976436174,
+   "over_the_floor": 0.6070281705153926,
+   "p95": 0.0754898271282248
+  },
+  "tail TT": {
+   "analytic": 0.03810933840700326,
+   "mean": 0.039168977583701574,
+   "measured": 0.7311537955050673,
+   "over_the_floor": 0.6593227055864993,
+   "p95": 0.07183108991856797
+  },
+  "tail TT+TE+EE": {
+   "analytic": 0.012539680989692825,
+   "mean": 0.013212902724843309,
+   "measured": 0.5289918521943029,
+   "over_the_floor": 0.5049137416263275,
+   "p95": 0.02407811056797539
+  }
+ },
+ "banked_delta_whitened_norm_all": 7.33148292226815,
+ "banked_delta_whitened_norm_tail": 4.976872641369483,
+ "beside_not_owned": [
+  "H0",
+  "Om",
+  "Sigma",
+  "ns",
+  "ombh2",
+  "theta*"
+ ],
+ "commensurate_tt_rms_relative": 0.008664141405741392,
+ "cosine_banked_live_all": 0.15390168145833508,
+ "cosine_banked_live_tail": -0.3373275941445225,
+ "delta_whitened_norm_all": 1.382676575089401,
+ "delta_whitened_norm_tail": 1.1286056313215826,
+ "ee_leaders": {
+  "added_by_the_other_four": 0.06096093592247809,
+  "best_alone": 0.5762310639966624,
+  "effective_rank_sum_over_max": 1.0931224123866317,
+  "five_jointly": 0.6371919999191404,
+  "names": [
+   "recomb fudge_He",
+   "tau",
+   "recomb fudge",
+   "reion width",
+   "ns"
+  ],
+  "pairwise_cosines": {
+   "ns|ns": 1.0000000000000002,
+   "ns|recomb fudge": 0.9643622138688464,
+   "ns|recomb fudge_He": 0.9618933142123719,
+   "ns|reion width": -0.9093396157818694,
+   "ns|tau": -0.9653984055406433,
+   "recomb fudge_He|ns": 0.9618933142123719,
+   "recomb fudge_He|recomb fudge": 0.9541904275628522,
+   "recomb fudge_He|recomb fudge_He": 0.9999999999999999,
+   "recomb fudge_He|reion width": -0.927214973932998,
+   "recomb fudge_He|tau": -0.9894122612760661,
+   "recomb fudge|ns": 0.9643622138688464,
+   "recomb fudge|recomb fudge": 1.0,
+   "recomb fudge|recomb fudge_He": 0.9541904275628522,
+   "recomb fudge|reion width": -0.8776663170142502,
+   "recomb fudge|tau": -0.9593578795858199,
+   "reion width|ns": -0.9093396157818694,
+   "reion width|recomb fudge": -0.8776663170142502,
+   "reion width|recomb fudge_He": -0.927214973932998,
+   "reion width|reion width": 1.0,
+   "reion width|tau": 0.9246147851829942,
+   "tau|ns": -0.9653984055406433,
+   "tau|recomb fudge": -0.9593578795858199,
+   "tau|recomb fudge_He": -0.9894122612760661,
+   "tau|reion width": 0.9246147851829942,
+   "tau|tau": 1.0
+  },
+  "singular_values": [
+   198.90109831821508,
+   11.814640269468509,
+   6.423790366708215,
+   0.28364141243316354,
+   7.805313294990025e-05
+  ]
+ },
+ "fixes_nothing": true,
+ "ionisation_tail": {
+  "reion_width_alone": 0.05667586299883487,
+  "reion_width_cosine": 0.33187282587010175,
+  "residue_sits_above_z800": true,
+  "residue_x_e_at_z1953": 0.00117,
+  "tau_alone": 0.029055489147554514,
+  "tau_cosine": 0.23930473636245778,
+  "template_exists_for_the_residue": false
+ },
+ "kd_movers": [
+  "Y_He",
+  "N_eff",
+  "ombh2",
+  "Om",
+  "H0"
+ ],
+ "r7977_delta_whitened_norm_its_own_window": 3.693529995982956,
+ "r7977_shares_carry_over": false,
+ "shrink_factor_whitened_all": 5.302384559306005,
+ "window": "ell >= 800 on the bin midpoints, which is 800 to 1988 on this ladder",
+ "windows": {
+  "tail EE": {
+   "all_coefficients": {
+    "A_L": -0.9275612957617192,
+    "H0": 18.734457836647,
+    "N_eff": -0.8994582947840984,
+    "Om": -0.3221932333775136,
+    "Sigma": -6.335407492686136,
+    "Y_He": -0.5390510742714572,
+    "ns": 0.012173251449059501,
+    "ombh2": -0.0055777973465293805,
+    "recomb AGauss1": 37.279140035543676,
+    "recomb fudge": -0.19266689662643147,
+    "recomb fudge_He": -0.5123990885830545,
+    "reion width": 440.461306248282,
+    "tau": 0.05009250343896865,
+    "theta*": 0.004775621357585739
+   },
+   "all_jointly": 0.893293431376433,
+   "all_leftover": 0.10670656862356699,
+   "bins": 107,
+   "delta_whitened_norm": 0.26210554995513546,
+   "kd_span_jointly": 0.6306262925355333,
+   "kd_span_leftover": 0.3693737074644667,
+   "largest_alone": "recomb fudge_He",
+   "largest_alone_fraction": 0.5762310639966624,
+   "largest_owned": "recomb fudge_He",
+   "largest_owned_fraction": 0.5762310639966624,
+   "owned_coefficients": {
+    "A_L": -0.0006356297259095823,
+    "N_eff": 0.009125994320820195,
+    "Y_He": -0.07221444213195684,
+    "recomb AGauss1": 5.41812029614789,
+    "recomb fudge": -0.033203252603559864,
+    "recomb fudge_He": -0.010623543725989143,
+    "reion width": -218.54576897474033,
+    "tau": 0.0018065498632620924
+   },
+   "owned_jointly": 0.8428094218560077,
+   "owned_leftover": 0.1571905781439923,
+   "per_template": {
+    "A_L": {
+     "coefficient": -0.004584009251554804,
+     "cosine": 0.06750648762221366,
+     "fraction": 0.002281164791948287,
+     "owned": true
+    },
+    "H0": {
+     "coefficient": 0.00018647568175478963,
+     "cosine": 0.0034929719452432896,
+     "fraction": 6.1004451130663995e-06,
+     "owned": false
+    },
+    "N_eff": {
+     "coefficient": -0.0016404936503406767,
+     "cosine": 0.1433721941033648,
+     "fraction": 0.0103311594487846,
+     "owned": true
+    },
+    "Om": {
+     "coefficient": -7.433924160999156e-05,
+     "cosine": 0.09482617857717383,
+     "fraction": 0.004506154787258576,
+     "owned": false
+    },
+    "Sigma": {
+     "coefficient": 0.031174654230765327,
+     "cosine": 0.5466247427612172,
+     "fraction": 0.16262231305029817,
+     "owned": false
+    },
+    "Y_He": {
+     "coefficient": -0.003057566139770579,
+     "cosine": 0.32467830842901857,
+     "fraction": 0.05417549406051514,
+     "owned": true
+    },
+    "ns": {
+     "coefficient": 0.0050988358086757,
+     "cosine": 0.8173323375288801,
+     "fraction": 0.4238334875840347,
+     "owned": false
+    },
+    "ombh2": {
+     "coefficient": -4.547193838051252e-05,
+     "cosine": 0.42927433325185427,
+     "fraction": 0.0968258491236722,
+     "owned": false
+    },
+    "recomb AGauss1": {
+     "coefficient": 0.3131057443224468,
+     "cosine": 0.40891417026421867,
+     "fraction": 0.08742715284908609,
+     "owned": true
+    },
+    "recomb fudge": {
+     "coefficient": 0.007499663962426115,
+     "cosine": 0.8485843189424239,
+     "fraction": 0.4709398392951678,
+     "owned": true
+    },
+    "recomb fudge_He": {
+     "coefficient": 0.11946672967752817,
+     "cosine": 0.9057703289899699,
+     "fraction": 0.5762310639966624,
+     "owned": true
+    },
+    "reion width": {
+     "coefficient": -1014.0752649365088,
+     "cosine": 0.8412953963207565,
+     "fraction": 0.4594243289515326,
+     "owned": true
+    },
+    "tau": {
+     "coefficient": -0.001215585627257579,
+     "cosine": 0.8932235335016773,
+     "fraction": 0.5503871452029223,
+     "owned": true
+    },
+    "theta*": {
+     "coefficient": 5.5075951396529535e-05,
+     "cosine": 0.145359851850521,
+     "fraction": 0.010621147653744112,
+     "owned": false
+    }
+   }
+  },
+  "tail TE": {
+   "all_coefficients": {
+    "A_L": -0.1102911740999941,
+    "H0": 2.369407762100864,
+    "N_eff": 0.20822872257511799,
+    "Om": -0.005326747210877558,
+    "Sigma": 0.36754517523260516,
+    "Y_He": 0.039675118533872025,
+    "ns": 0.00916567319096306,
+    "ombh2": -0.0002875032715941398,
+    "recomb AGauss1": -3.8500005272050224,
+    "recomb fudge": -0.058265405518584265,
+    "recomb fudge_He": -0.16124952126101338,
+    "reion width": -37.18673274887072,
+    "tau": -0.014141516021978748,
+    "theta*": -0.011510548103144756
+   },
+   "all_jointly": 0.8427083389143526,
+   "all_leftover": 0.1572916610856474,
+   "bins": 107,
+   "delta_whitened_norm": 0.436822505725235,
+   "kd_span_jointly": 0.3052107385947781,
+   "kd_span_leftover": 0.6947892614052219,
+   "largest_alone": "ombh2",
+   "largest_alone_fraction": 0.0737402411766308,
+   "largest_owned": "N_eff",
+   "largest_owned_fraction": 0.06963095173025802,
+   "owned_coefficients": {
+    "A_L": -0.04318545421527983,
+    "N_eff": -0.0030365112919131833,
+    "Y_He": -0.04317640837636375,
+    "recomb AGauss1": 4.162928629847877,
+    "recomb fudge": -0.04501752136475135,
+    "recomb fudge_He": 0.1763421626491126,
+    "reion width": -42.802509668455635,
+    "tau": -0.0039978518067750705
+   },
+   "owned_jointly": 0.6825179976436174,
+   "owned_leftover": 0.3174820023563826,
+   "per_template": {
+    "A_L": {
+     "coefficient": -0.0012916256385122093,
+     "cosine": 0.028879126412492157,
+     "fraction": 0.0004170889527714827,
+     "owned": true
+    },
+    "H0": {
+     "coefficient": -0.01194260424495246,
+     "cosine": 0.3614963482143801,
+     "fraction": 0.06762647494275797,
+     "owned": false
+    },
+    "N_eff": {
+     "coefficient": 0.00268528778571274,
+     "cosine": 0.36662437728778297,
+     "fraction": 0.06963095173025802,
+     "owned": true
+    },
+    "Om": {
+     "coefficient": -0.0001722178243637542,
+     "cosine": 0.359430287185793,
+     "fraction": 0.06682806050892298,
+     "owned": false
+    },
+    "Sigma": {
+     "coefficient": -0.013955837749011728,
+     "cosine": 0.29300043932820125,
+     "fraction": 0.043887693545637374,
+     "owned": false
+    },
+    "Y_He": {
+     "coefficient": 0.0019235775307989542,
+     "cosine": 0.2831726822455315,
+     "fraction": 0.04093105981380518,
+     "owned": true
+    },
+    "ns": {
+     "coefficient": -0.0002065047564716267,
+     "cosine": 0.02394943792526342,
+     "fraction": 0.00028682892388398606,
+     "owned": false
+    },
+    "ombh2": {
+     "coefficient": 2.3553059171963732e-05,
+     "cosine": 0.3768857375710494,
+     "fraction": 0.0737402411766308,
+     "owned": false
+    },
+    "recomb AGauss1": {
+     "coefficient": 0.14883819035612428,
+     "cosine": 0.3139219826172555,
+     "fraction": 0.05055121842742283,
+     "owned": true
+    },
+    "recomb fudge": {
+     "coefficient": -9.467807526182377e-05,
+     "cosine": 0.008207582893056061,
+     "fraction": 3.368277573800871e-05,
+     "owned": true
+    },
+    "recomb fudge_He": {
+     "coefficient": 0.007832319029123526,
+     "cosine": 0.04221873511951099,
+     "fraction": 0.0008916082802086223,
+     "owned": true
+    },
+    "reion width": {
+     "coefficient": 143.23224710040887,
+     "cosine": 0.21975525796567,
+     "fraction": 0.02444496485516423,
+     "owned": true
+    },
+    "tau": {
+     "coefficient": -1.7150403496583747e-05,
+     "cosine": 0.006261118342863911,
+     "fraction": 1.960099355124978e-05,
+     "owned": true
+    },
+    "theta*": {
+     "coefficient": -8.892071522302566e-05,
+     "cosine": 0.36560545665102945,
+     "fraction": 0.06923007672841508,
+     "owned": false
+    }
+   }
+  },
+  "tail TT": {
+   "all_coefficients": {
+    "A_L": -0.18401599265374333,
+    "H0": 0.7406352136131936,
+    "N_eff": 0.621801635890023,
+    "Om": 0.005765217236853094,
+    "Sigma": -0.058362235490097746,
+    "Y_He": -0.07182647842580407,
+    "ns": -0.013444740577278288,
+    "ombh2": -9.448919241662195e-05,
+    "recomb AGauss1": 1.0695505567775938,
+    "recomb fudge": 0.031685335324493774,
+    "recomb fudge_He": 0.11780893801375929,
+    "reion width": -8.000207142589781,
+    "tau": -0.0003963104729608335,
+    "theta*": 0.010544369695273734
+   },
+   "all_jointly": 0.8007635459314291,
+   "all_leftover": 0.19923645406857096,
+   "bins": 107,
+   "delta_whitened_norm": 1.0070935657750133,
+   "kd_span_jointly": 0.5171265234242617,
+   "kd_span_leftover": 0.48287347657573837,
+   "largest_alone": "N_eff",
+   "largest_alone_fraction": 0.42884949286847784,
+   "largest_owned": "N_eff",
+   "largest_owned_fraction": 0.42884949286847784,
+   "owned_coefficients": {
+    "A_L": -0.027117002444028968,
+    "N_eff": -0.0013395716657541184,
+    "Y_He": -0.021606964720259927,
+    "recomb AGauss1": 2.889973949859032,
+    "recomb fudge": -0.0767737895190712,
+    "recomb fudge_He": 0.26282495760846547,
+    "reion width": 4.1911467330820225,
+    "tau": -0.015458489403652353
+   },
+   "owned_jointly": 0.7311537955050673,
+   "owned_leftover": 0.2688462044949327,
+   "per_template": {
+    "A_L": {
+     "coefficient": 0.007294534526003403,
+     "cosine": 0.11845710239568118,
+     "fraction": 0.0070408291918447885,
+     "owned": true
+    },
+    "H0": {
+     "coefficient": -0.04025116120522085,
+     "cosine": 0.7739960246409571,
+     "fraction": 0.36680954378639363,
+     "owned": false
+    },
+    "N_eff": {
+     "coefficient": 0.010483578989643026,
+     "cosine": 0.820845355839579,
+     "fraction": 0.42884949286847784,
+     "owned": true
+    },
+    "Om": {
+     "coefficient": -0.0005532873092946267,
+     "cosine": 0.7619298671382759,
+     "fraction": 0.35234046169098276,
+     "owned": false
+    },
+    "Sigma": {
+     "coefficient": -0.048580587407953714,
+     "cosine": 0.6021222854019506,
+     "fraction": 0.20159612136317118,
+     "owned": false
+    },
+    "Y_He": {
+     "coefficient": 0.0008979808710285286,
+     "cosine": 0.16895761100675705,
+     "fraction": 0.014376681646132372,
+     "owned": true
+    },
+    "ns": {
+     "coefficient": 0.00045966607623838823,
+     "cosine": 0.11808565242303277,
+     "fraction": 0.006996586767282542,
+     "owned": false
+    },
+    "ombh2": {
+     "coefficient": 7.819913382467965e-05,
+     "cosine": 0.7283616423760737,
+     "fraction": 0.3148070943776282,
+     "owned": false
+    },
+    "recomb AGauss1": {
+     "coefficient": 0.09590792605897977,
+     "cosine": 0.23906158570744007,
+     "fraction": 0.02899559308979216,
+     "owned": true
+    },
+    "recomb fudge": {
+     "coefficient": 0.0014507165311607485,
+     "cosine": 0.2499771438169197,
+     "fraction": 0.03174826229480221,
+     "owned": true
+    },
+    "recomb fudge_He": {
+     "coefficient": 0.009032494140643926,
+     "cosine": 0.08740024252795502,
+     "fraction": 0.0038267231018216386,
+     "owned": true
+    },
+    "reion width": {
+     "coefficient": -100.73152796410328,
+     "cosine": 0.3824330137685592,
+     "fraction": 0.07601678046628091,
+     "owned": true
+    },
+    "tau": {
+     "coefficient": -0.00025710495158869605,
+     "cosine": 0.22785407039904756,
+     "fraction": 0.026304707517497694,
+     "owned": true
+    },
+    "theta*": {
+     "coefficient": -0.0003189780723348755,
+     "cosine": 0.7946417453315769,
+     "fraction": 0.39292134234813936,
+     "owned": false
+    }
+   }
+  },
+  "tail TT+TE+EE": {
+   "all_coefficients": {
+    "A_L": -0.12171212474868034,
+    "H0": 0.9071021970927211,
+    "N_eff": 0.33786094798232524,
+    "Om": 0.002605049198366656,
+    "Sigma": 0.07919506350537894,
+    "Y_He": -0.04886475380880235,
+    "ns": -0.013774386218309781,
+    "ombh2": -0.0001391483853242936,
+    "recomb AGauss1": 0.7491016391036175,
+    "recomb fudge": -0.017854616924017158,
+    "recomb fudge_He": 0.08147058126323499,
+    "reion width": -3.793602424249142,
+    "tau": -0.006892365456566728,
+    "theta*": 0.0009752343434559822
+   },
+   "all_jointly": 0.7565813819404683,
+   "all_leftover": 0.24341861805953174,
+   "bins": 321,
+   "delta_whitened_norm": 1.1286056313215826,
+   "kd_span_jointly": 0.3159027429758311,
+   "kd_span_leftover": 0.6840972570241689,
+   "largest_alone": "N_eff",
+   "largest_alone_fraction": 0.2358105264969076,
+   "largest_owned": "N_eff",
+   "largest_owned_fraction": 0.2358105264969076,
+   "owned_coefficients": {
+    "A_L": 0.0027925844080530816,
+    "N_eff": 0.013033478124728961,
+    "Y_He": 0.0010902839450731006,
+    "recomb AGauss1": 0.04467155813674857,
+    "recomb fudge": -0.04233569336876792,
+    "recomb fudge_He": 0.0897072874909546,
+    "reion width": -22.93413958018284,
+    "tau": -0.007647263187580811
+   },
+   "owned_jointly": 0.5289918521943029,
+   "owned_leftover": 0.47100814780569705,
+   "per_template": {
+    "A_L": {
+     "coefficient": 0.004657861532388321,
+     "cosine": 0.08021377484230578,
+     "fraction": 0.0032223164990361486,
+     "owned": true
+    },
+    "H0": {
+     "coefficient": -0.029929977880624715,
+     "cosine": 0.635338840754457,
+     "fraction": 0.22776651365744127,
+     "owned": false
+    },
+    "N_eff": {
+     "coefficient": 0.0071727890753656215,
+     "cosine": 0.644991820558266,
+     "fraction": 0.2358105264969076,
+     "owned": true
+    },
+    "Om": {
+     "coefficient": -0.0004241095486736472,
+     "cosine": 0.6362080730281716,
+     "fraction": 0.22848247731254956,
+     "owned": false
+    },
+    "Sigma": {
+     "coefficient": -0.030970824054947343,
+     "cosine": 0.4433634053083026,
+     "fraction": 0.10365805027689035,
+     "owned": false
+    },
+    "Y_He": {
+     "coefficient": 0.0009268141448709364,
+     "cosine": 0.1659059889623476,
+     "fraction": 0.013858426580430017,
+     "owned": true
+    },
+    "ns": {
+     "coefficient": 0.0005505872717558686,
+     "cosine": 0.1302343162037452,
+     "fraction": 0.00851675612598346,
+     "owned": false
+    },
+    "ombh2": {
+     "coefficient": 5.42284772923733e-05,
+     "cosine": 0.5745229004337287,
+     "fraction": 0.18151149251976928,
+     "owned": false
+    },
+    "recomb AGauss1": {
+     "coefficient": 0.10559190805375605,
+     "cosine": 0.2522226322314934,
+     "fraction": 0.03233076736406626,
+     "owned": true
+    },
+    "recomb fudge": {
+     "coefficient": 0.001546444737804884,
+     "cosine": 0.246747167185523,
+     "fraction": 0.030920108821816727,
+     "owned": true
+    },
+    "recomb fudge_He": {
+     "coefficient": 0.013143905439629656,
+     "cosine": 0.11902748796087935,
+     "fraction": 0.007109040674796674,
+     "owned": true
+    },
+    "reion width": {
+     "coefficient": -96.33907253845976,
+     "cosine": 0.33187282587010175,
+     "fraction": 0.05667586299883487,
+     "owned": true
+    },
+    "tau": {
+     "coefficient": -0.00029138623835335103,
+     "cosine": 0.23930473636245778,
+     "fraction": 0.029055489147554514,
+     "owned": true
+    },
+    "theta*": {
+     "coefficient": -0.00022685628112471725,
+     "cosine": 0.6355971460002756,
+     "fraction": 0.2279791013215352,
+     "owned": false
+    }
+   }
+  }
+ },
+ "z_star_is_a_knob": false,
+ "z_star_movers": {
+  "recomb AGauss1": {
+   "coefficient_per_unit_dz_star": 0.0022691732029746755,
+   "d_z_star_per_step": 0.021490029347887685,
+   "tail_cosine": 0.2522226322314934,
+   "tail_fraction": 0.03233076736406626
+  },
+  "recomb fudge": {
+   "coefficient_per_unit_dz_star": 0.00017124732225150653,
+   "d_z_star_per_step": 0.11073614081715277,
+   "tail_cosine": 0.246747167185523,
+   "tail_fraction": 0.030920108821816727
+  },
+  "recomb fudge_He": {
+   "coefficient_per_unit_dz_star": 6.786830720711827e-09,
+   "d_z_star_per_step": 5.163481091585709e-07,
+   "tail_cosine": 0.11902748796087935,
+   "tail_fraction": 0.007109040674796674
+  }
+ }
+}

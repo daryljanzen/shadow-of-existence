@@ -285,9 +285,10 @@ def main():
         ('0.0366      the same, degenerate, sigma', dsig, abs(dsig - 0.0366) <= 0.00005),
         ('93.14       the instrument`s own eV per omega_nu h^2', zj['ev_inst'],
          abs(zj['ev_inst'] - 93.14) <= 0.005),
-        ('92.98510750 the figure of record', zj['ev_cc66'],
-         abs(zj['ev_cc66'] - 92.98510750) <= 0.000000005),
-        ('0.166578    the per cent gap it implies', pcg, abs(pcg - 0.166578) <= 0.0000005),
+        ('92.98510750 `r7983``s ladder mean, NOT the reference`s conversion (`r8028`)',
+         zj['ev_cc66'], abs(zj['ev_cc66'] - 92.98510750) <= 0.000000005),
+        ('0.166578    the per cent gap that figure implies, superseded by `r8028`',
+         pcg, abs(pcg - 0.166578) <= 0.0000005),
         ('93.0408     what r7983`s OWN omnuh2 at Sigma = 0.300 implies', impl,
          abs(impl - 93.0408) <= 0.00005),
         # r8027 (69): the three n_s pins re-read off cc66's ladders after its backward-pass reseeding (0.96862, 0.96942, 0.97833 -> 0.96870, 0.96945, 0.97831); the compensation directions are unchanged.
