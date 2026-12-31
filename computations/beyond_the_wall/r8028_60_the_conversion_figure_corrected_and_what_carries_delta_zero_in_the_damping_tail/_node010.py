@@ -182,17 +182,90 @@ def main():
             print('      %-8s run-to-run on THIS tree          max relative %.3e' % (k, r2[k]))
         w2 = max(r2.values())
         print('\n      run-to-run worst %.6e against banked-to-here %.6e' % (w2, worst))
-        if w2 >= worst:
-            print('      ⇒ THE TREE IS EXONERATED: re-solving the same point here moves it by as')
-            print('        much as the banked comparison does, so the residue is the machine`s')
-            print('        accumulation order and not `⓪`s comment edit.')
+        if w2 == 0.0:
+            print('      ⇒ `⓪`s COMMENT EDIT IS INERT, MEASURED AND NOT ASSERTED: the same point')
+            print('        solved on the tree before the edit and on the tree after it agrees to')
+            print('        the LAST BIT in all three spectra -- and across different thread counts,')
+            print('        so this machine is deterministic here and the residue in ⒜ is not noise.')
+        elif w2 >= worst:
+            print('      ⇒ the residue is run-to-run: re-solving the same point here moves it by as')
+            print('        much as the banked comparison does.')
         else:
-            print('      ⇒ ⚠ THE TREE IS NOT EXONERATED: the banked comparison moves MORE than')
-            print('        re-solving here does, so something beyond run-to-run variance is in it.')
+            print('      ⇒ ⚠ the banked comparison moves MORE than re-solving here does, so')
+            print('        something beyond run-to-run variance is in it.')
+
     else:
-        print('      ⚠ the second solve is not present (%s) -- the residue is NOT attributed, and'
+        print('      ⚠ the second solve is not present (%s) -- the residue is NOT attributed,'
               % CTL2)
-        print('        this revision says so rather than calling %0.1e small.' % worst)
+        print('        and this revision says so rather than calling %0.1e small.' % worst)
+    # --------------------------------------------- ⒜`` what is LEFT once the edit is ruled inert
+    #: ⚠ WITH ⒜` BIT-EXACT, ⒜'s 9.8e-11 HAS TO BELONG TO SOMETHING.  Two candidates remain between
+    #:   the banked solve and this one: the ONE commit that separates the banked tree from the
+    #:   `pol` half's, and the environment the solve ran in.  The first is settled HERE, off the
+    #:   two blobs themselves rather than off anyone's description of them: if every line that
+    #:   differs sits INSIDE the recording dictionary, the commit cannot move a spectrum and the
+    #:   residue is the environment's by elimination.  ⛔ That is cheaper and stronger than a third
+    #:   solve, and it is the reason this revision does not run one.
+    banner('⒜``  THE ONE COMMIT BETWEEN THE TWO TREES, READ OFF BOTH BLOBS')
+    elim = {}
+    bank_blob = census.get('the banked ladder')
+    pol_blob = census.get('pol lcdm S010')
+    try:
+        import ast as _ast
+        src_old = subprocess.run(['git', 'cat-file', '-p', bank_blob], cwd=ROOT,
+                                 capture_output=True, text=True).stdout
+        src_new = subprocess.run(['git', 'cat-file', '-p', pol_blob], cwd=ROOT,
+                                 capture_output=True, text=True).stdout
+
+        def snap_span(src):
+            t = _ast.parse(src)
+            for n in _ast.walk(t):
+                if isinstance(n, _ast.Assign) and any(
+                        getattr(x, 'id', '') == '_SWITCH_SNAPSHOT' for x in n.targets):
+                    return n.lineno, n.end_lineno
+            return None
+
+        bitexact = bool(r2) and max(r2.values()) == 0.0
+        so, sn = snap_span(src_old), snap_span(src_new)
+        import difflib
+        ol, nl = src_old.split('\n'), src_new.split('\n')
+        outside = []
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, ol, nl).get_opcodes():
+            if tag == 'equal':
+                continue
+            if i2 > i1 and not (so and so[0] <= i1 + 1 and i2 <= so[1]):
+                outside.append(('removed', i1 + 1, i2))
+            if j2 > j1 and not (sn and sn[0] <= j1 + 1 and j2 <= sn[1]):
+                outside.append(('added', j1 + 1, j2))
+        print('      the banked tree`s instrument   %s  (%d lines)' % (bank_blob, len(ol)))
+        print('      the pol half`s                 %s  (%d lines)' % (pol_blob, len(nl)))
+        print('      `_SWITCH_SNAPSHOT` spans lines %s and %s respectively' % (so, sn))
+        print('      changed line range(s) OUTSIDE that dictionary: %s'
+              % (outside if outside else 'NONE'))
+        elim = {'banked_blob': bank_blob, 'pol_blob': pol_blob, 'run_to_run_bitexact': bitexact,
+                'snapshot_span_old': so, 'snapshot_span_new': sn,
+                'changes_outside_the_recording_dict': outside}
+        if not outside and bitexact:
+            print('\n      ⇒ EVERY line that differs is INSIDE the recording dictionary, which is')
+            print('        built from values the run has already computed.  Such a commit cannot')
+            print('        move a spectrum -- so by elimination ⒜`s %.3e belongs to THE' % worst)
+            print('        ENVIRONMENT the two solves ran in, not to any code this line changed.')
+            print('      ⚠ AND THAT IS A MEASURED CONSEQUENCE of this revision`s own fingerprint')
+            print('        finding, not a second hypothesis: the interpreter here is not the one')
+            print('        the tolerance class was swept on.  The residue is what that costs on')
+            print('        `TT` and `TE`, and `EE` is untouched by it -- which also says the')
+            print('        difference is NOT in the accumulation order, since ⒜` is bit-exact')
+            print('        across thread counts.')
+        elif not outside:
+            print('\n      ⇒ every line that differs is INSIDE the recording dictionary, so the')
+            print('        commit cannot move a spectrum -- but ⒜` has not come back bit-exact,')
+            print('        so the elimination does not close and the residue stays unattributed.')
+        else:
+            print('\n      ⇒ ⚠ the commit touches lines OUTSIDE the recording dictionary, so it is')
+            print('        NOT ruled inert by reading and the elimination does not close.')
+    except Exception as exc:                                   # pragma: no cover
+        print('      ⚠ the two blobs could not both be read: %r' % (exc,))
+        elim = {'error': repr(exc)}
 
     # ------------------------------------------------------------------ ⒝ the switches, diffed
     banner('⒝  THE SWITCHES, DIFFED KEY BY KEY against the ladder node of the same arm')
@@ -276,7 +349,7 @@ def main():
         'live_blob': blob,
         'ladder_blob': banked['instrument_blob'],
         'blob_census': census, 'distinct_trees': trees,
-        'control_run_to_run': r2,
+        'control_run_to_run': r2, 'elimination': elim,
         'control': {'worst_relative': worst, 'floor': FLOOR_REL, 'floor_source': FLOOR_SRC,
                     'fields': [{'field': k, 'what': w, 'relative': r} for k, w, r in rows],
                     'ls_identical': bool(same_l), 'n_modes_identical': bool(same_n)},

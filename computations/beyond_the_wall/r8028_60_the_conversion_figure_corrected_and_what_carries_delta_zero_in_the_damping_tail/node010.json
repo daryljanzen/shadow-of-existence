@@ -1,0 +1,199 @@
+{
+ "blob_census": {
+  "live tree": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+  "pol cr S010": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
+  "pol lcdm S010": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
+  "pol lcdm S015ctl": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
+  "pol lcdm S015ctl2": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+  "pp  lcdm S010": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+  "the banked ladder": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e"
+ },
+ "control": {
+  "fields": [
+   {
+    "field": "Dl",
+    "relative": 2.3224977380217047e-11,
+    "what": "238 bin(s)"
+   },
+   {
+    "field": "Dl_TE",
+    "relative": 9.823436474334589e-11,
+    "what": "238 bin(s)"
+   },
+   {
+    "field": "Dl_EE",
+    "relative": 1.217549057327003e-15,
+    "what": "238 bin(s)"
+   },
+   {
+    "field": "r_s",
+    "relative": 0.0,
+    "what": "144.6467347 vs 144.6467347"
+   },
+   {
+    "field": "D_M",
+    "relative": 0.0,
+    "what": "13874.26868 vs 13874.26868"
+   },
+   {
+    "field": "l_A",
+    "relative": 0.0,
+    "what": "301.3362219 vs 301.3362219"
+   },
+   {
+    "field": "ns",
+    "relative": 0.0,
+    "what": "0.965 vs 0.965"
+   }
+  ],
+  "floor": 0.0,
+  "floor_source": "r8002 \u24b7\u2464: one ladder point solved twice -- one tree, one machine, the threads it had",
+  "ls_identical": true,
+  "n_modes_identical": true,
+  "worst_relative": 9.823436474334589e-11
+ },
+ "control_run_to_run": {
+  "Dl": 0.0,
+  "Dl_EE": 0.0,
+  "Dl_TE": 0.0
+ },
+ "distinct_trees": [
+  "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+  "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a"
+ ],
+ "elimination": {
+  "banked_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+  "changes_outside_the_recording_dict": [],
+  "pol_blob": "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a",
+  "run_to_run_bitexact": true,
+  "snapshot_span_new": [
+   1404,
+   1502
+  ],
+  "snapshot_span_old": [
+   1404,
+   1483
+  ]
+ },
+ "f_nu": {
+  "lcdm": 0.007502478978516805
+ },
+ "four_points": [
+  {
+   "leg_arm": "pol lcdm",
+   "ok": true,
+   "what": "Dl 238 bin(s), l_A 301.574800"
+  },
+  {
+   "leg_arm": "pol cr",
+   "ok": true,
+   "what": "Dl 238 bin(s), l_A 301.694074"
+  },
+  {
+   "leg_arm": "pp  lcdm",
+   "ok": true,
+   "what": "bandpowers 9, 1.4130e-07 .. 2.7320e-08"
+  },
+  {
+   "leg_arm": "pp  cr",
+   "ok": false,
+   "what": "absent"
+  }
+ ],
+ "gap_halved": [
+  0.06,
+  0.15
+ ],
+ "ladder_blob": "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+ "ladder_sums": [
+  0.06,
+  0.15,
+  0.3,
+  0.45,
+  0.6
+ ],
+ "live_blob": "2d45dc85b6da0d349fb35d137d9eb6bfcf709c46",
+ "sum_divided_by_three_lines": [
+  394,
+  1112
+ ],
+ "switch_diffs": {
+  "pol cr": [
+   [
+    "CRH0",
+    null,
+    68.57073
+   ],
+   [
+    "CROM",
+    null,
+    0.291246
+   ],
+   [
+    "MNU",
+    0.15,
+    0.1
+   ],
+   [
+    "NS",
+    null,
+    1.015066
+   ],
+   [
+    "WBH2",
+    null,
+    0.021643
+   ],
+   [
+    "instrument_blob",
+    "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+    "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a"
+   ]
+  ],
+  "pol lcdm": [
+   [
+    "CRH0",
+    null,
+    67.4
+   ],
+   [
+    "CROM",
+    null,
+    0.315
+   ],
+   [
+    "MNU",
+    0.15,
+    0.1
+   ],
+   [
+    "NS",
+    null,
+    0.965
+   ],
+   [
+    "WBH2",
+    null,
+    0.0224
+   ],
+   [
+    "instrument_blob",
+    "3b163851ea82381b7eebbfcb54ac8a66ed2dbc8e",
+    "d3ccd43897f6d4b8bdd2b713f0f582c4057cb87a"
+   ]
+  ],
+  "pp lcdm": [
+   [
+    "DNEFF",
+    null,
+    "0.04437234493939579"
+   ],
+   [
+    "MNU",
+    "0.15",
+    "0.10"
+   ]
+  ],
+  "pp lcdm recomb": []
+ }
+}
