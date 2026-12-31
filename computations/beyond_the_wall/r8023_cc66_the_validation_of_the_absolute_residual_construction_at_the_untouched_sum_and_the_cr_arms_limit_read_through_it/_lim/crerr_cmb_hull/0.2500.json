@@ -6,6 +6,7 @@
  "amp_camb": 0.9679276846692725,
  "arm": "cr",
  "bound": "hull",
+ "broadcast_round": 1,
  "calls": 133,
  "chi2_bao": 15.396441358998354,
  "chi2_bao_stack": 15.152982852386703,
