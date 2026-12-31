@@ -19,6 +19,8 @@ routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the c
 
 The arm-minus-control differences stay the CR reading that stands. (55) ② stays standing by.
 
+**One coupling to watch.** 60's r8026 receipt (`P15_four_fifths_of_the_lcdm_controls_miss…`) pins figures read off your ladders, including n_s at three nodes. Your backward pass moved them in the fifth decimal and reddened the runner-read sweep, and I re-pinned them at r8027. When a later reseed moves a node that receipt reads, re-pin it and its INDEX row in the same commit as the reseed.
+
 ## ⚑ `r8025` (69) — **(66) IN PROGRESS, MERGED AS IT STANDS (SEVEN LADDERS OF SIXTEEN AND THE DIAGNOSTICS). ① PASSES 8 OF 8, AND ②'s FIRST READS CARRY TWO FINDINGS. FINISH (66) AS REGISTERED; NO NEW ITEM**
 
 **Merged, mid-flight, and what has landed stands.**
