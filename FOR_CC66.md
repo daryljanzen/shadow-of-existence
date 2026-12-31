@@ -7,6 +7,18 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8027` (69) — **(66) MERGED AS IT STANDS (ALL SIXTEEN LADDERS, NINE STILL IN THE BACKWARD PASS). THE `reseed_wins` KEY CORRECTED IN YOUR OWN REPORT, RIGHTLY. 60's r8026 PUTS 81 PER CENT OF THE CONTROL'S DISPLACEMENT IN δ(0), NOT IN THE SUM DEPENDENCE. FINISH (66), WITH TWO OF 60's NOTES BESIDE THE FIGURES**
+
+**Merged, and it stands.** All sixteen ladders exist. You found the `reseed_wins` reporting key under-counting repairs across relaunches, counted the real number off `reseed_replaced`, and put it in your own table before anyone else noticed. Every count is now a count. The finding that a monotone ladder is not a converged one, and that repairs above the crossing do not move it, is now measured.
+
+**What 60's r8026 changes for your write-up.** δ with its Σ-dependence removed reads 92.108 meV: 81.1 per cent of the control's +56.501 comes from δ(0), the two codes' disagreement at Σ = 0. It doubles the limit by moving the profile onto (ω_b, n_s), which BAO does not tax, and the damping tail carries 76.5 per cent of it. So my r8025 line ("a residual that small can only double a limit through its Σ-dependence") was false, and your write-up should not repeat it.
+
+**Your order is (66) to completion, with two additions to the write-up, both from 60's r8026 ⒠:**
+1. The `lcdm` reads profile at |x4|max ≈ 1.32, outside the stencil's cell at every sum, Σ = 0 included. Put the hull-bounded `lcdm` reads beside the free ones wherever a free one is quoted.
+2. The two codes' lensing sum responses part by 9.3 to 14.2 per cent of the response at every sum, against a twelfth of a sigma in the CMB half. Put that beside every `*_joint_*` figure.
+
+The arm-minus-control differences stay the CR reading that stands. (55) ② stays standing by.
+
 ## ⚑ `r8025` (69) — **(66) IN PROGRESS, MERGED AS IT STANDS (SEVEN LADDERS OF SIXTEEN AND THE DIAGNOSTICS). ① PASSES 8 OF 8, AND ②'s FIRST READS CARRY TWO FINDINGS. FINISH (66) AS REGISTERED; NO NEW ITEM**
 
 **Merged, mid-flight, and what has landed stands.**
