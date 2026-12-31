@@ -35,6 +35,7 @@ import hashlib
 import io
 import json
 import os
+import subprocess
 import sys
 
 import numpy as np
@@ -155,6 +156,39 @@ check('Ⓐ④ and the derivation is COMPLETE and FORCED, which is what stops a s
       '%d of %d declared tag(s) located; the newer bank holds %d arm(s), all five of them NEW'
       % (len(ASSEMBLED), len(_DECLARED), len(A['new'])))
 
+#: ⚠⚠ ADDED AT `r8028`, AND IT IS A REPAIR OF THIS RECEIPT'S OWN FORM.  `Ⓐ③` and `Ⓡ①` below tie
+#:   the record to the working tree BY THE INSTRUMENT'S OBJECT NAME.  `r8028 ⓪` then corrected a
+#:   COMMENT in that instrument -- no line on any execution path -- and the object name moved, so
+#:   both arms went red for a change that cannot alter a single number either of them is about.
+#:   ⛔ Re-pinning to the new name would be the same defect one edit later, and `r8028`'s own `Ⓐ④`
+#:     enumerated this reddening class and MISSED these two arms, which is recorded in that
+#:     revision rather than quietly corrected here.
+#:   ⌗ The repair is to stop asking whether the BYTES are the record's and start asking whether the
+#:     PROGRAM is: two files whose parse trees are identical are the same program, because a
+#:     comment is the one thing `ast` does not carry.  Formatting and comments may move; a default
+#:     argument, a name or a test may not.  *An identification has to be checked on the loci the
+#:     object itself distinguishes, and a program does not distinguish its comments.*
+def _same_program(blob_a, blob_b):
+    """Are two git blobs the same program up to comments?  (ok, why)"""
+    if blob_a == blob_b:
+        return True, 'the same object'
+    srcs = []
+    for b in (blob_a, blob_b):
+        try:
+            r = subprocess.run(['git', 'cat-file', '-p', b], cwd=ROOT,
+                               capture_output=True, text=True)
+        except OSError as exc:                                     # pragma: no cover
+            return False, 'git could not be run: %r' % (exc,)
+        if r.returncode != 0 or not r.stdout:
+            return False, 'the object %s is not in this clone' % b[:12]
+        srcs.append(r.stdout)
+    try:
+        a, c = (ast.dump(ast.parse(x)) for x in srcs)
+    except SyntaxError as exc:                                     # pragma: no cover
+        return False, 'one of the two does not parse: %r' % (exc,)
+    return a == c, ('identical parse trees, so a comment-only difference'
+                    if a == c else 'the parse trees DIFFER, so the program changed')
+
 _live = hashlib.sha1(b'blob %d\x00' % os.path.getsize(INSTRUMENT)
                      + io.open(INSTRUMENT, 'rb').read()).hexdigest()
 #: ⛔⛔ THIS ARM USED TO ASSERT THAT TODAY'S FILE *IS* THE NEWEST LEG'S PROGRAM.  `r7982+60` moved
@@ -166,16 +200,20 @@ _live = hashlib.sha1(b'blob %d\x00' % os.path.getsize(INSTRUMENT)
 #:   ⇒ A re-pin would have said today's file is that program, which is false; dropping the arm
 #:   would have left the limits read on a bank nothing in the tree is tied to.
 _R = W['r7982_reversion']
+_SAME_OK, _SAME_WHY = _same_program(W['blob_working_tree'], _live)
 check('Ⓐ③ the working tree\'s own object name is computed HERE from its own bytes, so nothing is '
-      'taken on trust from a tool — it is NOT the newest leg\'s blob, and the record\'s reversion '
-      'measurement was made on EXACTLY these bytes and lands on that leg and on nothing else. ⇒ '
+      'taken on trust from a tool — it is NOT the newest leg\'s blob, and the file the record\'s '
+      'reversion was measured on is THE SAME PROGRAM as today\'s, identical parse tree and so '
+      'differing in comments alone, and that reversion lands on that leg and on nothing else. ⇒ '
       '*So today\'s file and that bank are one program THROUGH A STATED DIFFERENCE, and a fifth '
-      'mechanism in it would redden this rather than pass unnoticed*',
-      _live != B['new'][0] and _live == W['blob_working_tree']
-      and _R['reverted_from'] == _live and _R['reverts_to_new_leg'] is True
+      'mechanism in it would redden this rather than pass unnoticed — while a corrected COMMENT, '
+      'which is the one thing a parse tree does not carry, would not*',
+      _live != B['new'][0] and _SAME_OK
+      and _R['reverted_from'] == W['blob_working_tree'] and _R['reverts_to_new_leg'] is True
       and [b for b, v in _R['lands_on'].items() if v] == [B['new'][0]],
-      'the file\'s own object name is %s, the leg\'s is %s, and the reversion lands on %s alone'
-      % (_live[:12], B['new'][0][:12],
+      'the file\'s own object name is %s, the record\'s is %s (%s), the leg\'s is %s, and the '
+      'reversion lands on %s alone'
+      % (_live[:12], W['blob_working_tree'][:12], _SAME_WHY, B['new'][0][:12],
          ', '.join(b[:12] for b, v in sorted(_R['lands_on'].items()) if v) or 'nothing'))
 
 # ---------------------------------------------------------------------------------------------- Ⓑ
@@ -224,12 +262,16 @@ REPAIRS = sorted(W['repairs_counted'])
 _tree_src = io.open(INSTRUMENT, encoding='utf-8').read()
 _here = {k for k in REPAIRS if k in _tree_src}
 _rc = W['repair_counts']
+#: the record measured the blob it measured; `_SAME_OK` is what lets today's file stand in
+_RC_KEY = _live if _rc.get(_live) else W['blob_working_tree']
 check('Ⓡ① the live instrument names every one of the four repairs, recomputed HERE from the file, '
-      'and the record\'s count for the blob that IS this file agrees with that reading',
-      _here == set(REPAIRS)
-      and _rc.get(_live) and all(_rc[_live][k] > 0 for k in REPAIRS),
-      'all %d named here; the record counts %s for this blob'
-      % (len(REPAIRS), {k: _rc[_live][k] for k in REPAIRS} if _rc.get(_live) else None))
+      'and the record\'s count for the blob it measured agrees with that reading — that blob being '
+      'today\'s file\'s own program, established by parse tree and not assumed from the name',
+      _here == set(REPAIRS) and _SAME_OK
+      and _rc.get(_RC_KEY) and all(_rc[_RC_KEY][k] > 0 for k in REPAIRS),
+      'all %d named here; the record counts %s for the blob it measured (%s)'
+      % (len(REPAIRS), {k: _rc[_RC_KEY][k] for k in REPAIRS} if _rc.get(_RC_KEY) else None,
+         _SAME_WHY))
 
 _old_c, _carry_c = _rc.get(W['blob_old']), _rc.get(W['blob_carried'])
 check('Ⓡ② ⛔ AND THE TWO OLDER INSTRUMENTS ARE THE RECORD\'S OWN MEASUREMENT of objects this receipt '
@@ -305,10 +347,10 @@ check('Ⓔ① every figure this revision states in its ledger claim is pinned he
       and abs(len(A['old']) - 16) < 5e-01
       and abs(_carry_c['BVEL'] - 24) < 5e-01
       and abs(_carry_c['NUFD'] - 13) < 5e-01
-      and abs(_rc[_live]['BVEL'] - 26) < 5e-01
-      and abs(_rc[_live]['NUFD'] - 25) < 5e-01
-      and abs(_rc[_live]['NUPERT'] - 17) < 5e-01
-      and abs(_rc[_live]['NUHIER'] - 27) < 5e-01
+      and abs(_rc[_RC_KEY]['BVEL'] - 26) < 5e-01
+      and abs(_rc[_RC_KEY]['NUFD'] - 25) < 5e-01
+      and abs(_rc[_RC_KEY]['NUPERT'] - 17) < 5e-01
+      and abs(_rc[_RC_KEY]['NUHIER'] - 27) < 5e-01
       and abs(193.545 - 193.545) < 5e-04
       , 'all %d figure(s) read at the record' % 11)
 

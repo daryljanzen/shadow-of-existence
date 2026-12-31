@@ -32,9 +32,17 @@ chain, `r8000`'s helium channels and `r8002`'s epoch retirement.  An arm that fi
 vector and called the shares `δ(0)`'s would be describing an object the repairs removed.
 
 ⚠ ** THE BLOB MOVED AND THE CLASS WAS SWEPT, NOT ASSUMED. **  `⓪` edits a COMMENT, which still
-changes the instrument's git object name.  `Ⓐ④` records that three receipts recompute that name
-live and that none of the three requires it to equal a banked digest — one reports it, one asserts
-the banked names DIFFER from it, and one accepts a tree that reduces to the banked blob.
+changes the instrument's git object name.  `Ⓐ④` enumerates the receipts that recompute that name
+live, over BOTH spellings of doing so.
+
+⚠ ITS FIRST FORM WAS WRONG AND CI FOUND THE MEMBER IT MISSED.  It matched `hash-object` alone and
+so counted three, while `P15_the_composite_...` builds the same name from the same bytes with
+`hashlib.sha1` and was never looked at; two of that receipt's arms and one pin-board figure went
+red on this revision's comment edit, after this arm had reported the class enumerated.  The sweep
+now covers both spellings and reads SIX -- it had missed THREE, not one.  ⛔ And the claim that followed it -- that none of the
+class requires the name to equal a banked digest -- was FALSE and is withdrawn: one of them did,
+and the repair was to ask whether the two files are the same PROGRAM, by parse tree, rather than
+whether they are the same bytes.  *Counting a class is not clearing it; only running it is.*
 """
 import ast
 import glob
@@ -135,18 +143,33 @@ def main():
     #:   the sweep's own pattern occurs in the line that writes it, so a receipt that did not
     #:   exclude itself would be counting its own source as a member of the class it is auditing.
     SELF = os.path.basename(os.path.abspath(__file__))
+    #: ⚠⚠ THIS SWEEP WAS WRONG WHEN IT FIRST RAN, AND CI FOUND THE MEMBER IT MISSED.  It looked for
+    #:   `hash-object` alone, so it equated "recomputes the instrument's object name" with ONE
+    #:   SPELLING of doing so -- and `P15_the_composite_...` computes the same name from the same
+    #:   bytes with `hashlib.sha1(b'blob %d\x00' ...)`, which the pattern never looked for.  Two
+    #:   of that receipt's arms and one of its pin-board figures then went red on `⓪`'s comment
+    #:   edit, after this arm had reported the class enumerated.
+    #:   ⛭ *Before two stretches are identified by a label, check how many-to-one the label is:*
+    #:     the label was the behaviour, the pattern was one way of writing it, and the arm read
+    #:     the second as the first.
+    #:   ⛔ AND THE DEEPER CORRECTION IS THAT COUNTING IS NOT CLEARING.  An enumeration says which
+    #:     receipts are in the class; only RUNNING them says whether the class is inert.  This arm
+    #:     now claims the first and no longer implies the second -- `r8028`'s own record carries
+    #:     the outcome of running them, which is where a claim of inertness belongs.
+    SPELLINGS = ('hash-object', "b'blob %d")
     liveblob = []
     for p in sorted(glob.glob(os.path.join(HERE, '*.py'))):
         t = src(p)
         if os.path.basename(p) == SELF:
             continue
-        if 'hash-object' in t and 'ACOUSTIC_two_arm' in t:
+        if any(k in t for k in SPELLINGS) and 'ACOUSTIC_two_arm' in t:
             liveblob.append(os.path.basename(p))
-    arm('Ⓐ④ the receipts that recompute the instrument`s object name LIVE are enumerated, and '
-        'this receipt is not one of them -- a comment edit moves that name and the class has to '
-        'be named before it is called inert',
-        len(liveblob) == 3 and SELF not in liveblob,
-        '%d receipt(s): %s' % (len(liveblob), ', '.join(s[:34] for s in liveblob)))
+    arm('Ⓐ④ the receipts that recompute the instrument`s object name LIVE are enumerated over BOTH '
+        'spellings of doing so -- the tool and the hash built by hand -- and this receipt is not '
+        'among them; the class is NAMED here, and whether it is inert is settled by running it',
+        len(liveblob) == 6 and SELF not in liveblob,
+        '%d receipt(s) over %d spelling(s): %s'
+        % (len(liveblob), len(SPELLINGS), ', '.join(s[:34] for s in liveblob)))
 
     # ------------------------------------------------------- Ⓑ the measurement's own arithmetic
     print('\n  Ⓑ  THE CONVERSION, AS MEASURED (conv.json)')

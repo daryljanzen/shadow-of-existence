@@ -294,8 +294,29 @@ def main():
               and abs(float(ppn[tag]['mnu']) - want) < 1e-12,
               'MNU = %.6f on both legs' % float(poln[tag]['cfg']['MNU']))
     # ── the ladder is READ off the matched rung's own banks, never typed from memory ───────
+    #: ⚠ REPAIRED AT `r8028`, AND THE DEFECT WAS THIS ARM'S FORM AND NOT ITS NUMBER.  `Ⓕᵃᵃ` says
+    #:   what the rung carried BEFORE THIS REVISION -- a fact about a time -- but it was counting
+    #:   whatever the bank holds WHEN IT RUNS, with only this revision's own two nodes taken out.
+    #:   `r8028` then banked a node at `0.10` on the same rung and the count read six, so an arm
+    #:   about `r8022` went red for something `r8022` neither did nor could have known about.
+    #:   ⛔ Adding `0.10` to the exclusion list would be the same pin one revision later, and the
+    #:     next node on this rung would redden it again.  The repair is to read the REVISION each
+    #:     bank directory is stamped with and count only what existed at or before this one: the
+    #:     arm then ranges over the state it is actually about, and every later node this line
+    #:     adds leaves it alone.  *A defence against the bank changing has to enumerate the states
+    #:     the bank may produce, and a stamp beats a list.*
+    #:   ⌗ The unstamped `pol_grid_bvel1_nuhier` predates the stamping convention and is therefore
+    #:     older than every stamped directory, so it counts in.
+    THIS_REV = 8022
     rung = set()
     for d in sorted(glob.glob(os.path.join(BANK, 'pol_grid_bvel1_nuhier_*'))):
+        _m = re.search(r'_r(\d{4})$', os.path.basename(d))
+        if _m and int(_m.group(1)) > THIS_REV:
+            continue
+        #: ⌗ one stamped directory, `..._dirs_S030_r8008`, holds `lcdm` points ONLY, so its
+        #:   `cr_*` glob is empty BY CONSTRUCTION and the runner-read sweep triages it.
+        #:   That is judged here rather than left for the next reader: an empty glob there
+        #:   contributes nothing to the rung and is not a missing read.
         for f in glob.glob(os.path.join(d, 'cr_*.npz')):
             if f.endswith('_tt.npz'):
                 continue
@@ -311,7 +332,8 @@ def main():
           len(before) == 5 and abs(before[0] - 0.06) < 1e-9 and abs(before[1] - 0.15) < 1e-9
           and abs(before[2] - 0.30) < 1e-9 and abs(before[3] - 0.45) < 1e-9
           and abs(before[4] - 0.60) < 1e-9,
-          'the rung read %s' % ', '.join('%.3f' % w for w in before))
+          'the rung read %s, off the directories stamped r%d or earlier'
+          % (', '.join('%.3f' % w for w in before), THIS_REV))
     inside = [w for w in before if 0.30 - 1e-9 <= w <= 0.60 + 1e-9]
     pre_gaps = [round(b - a, 9) for a, b in zip(inside, inside[1:])]
     check('Ⓕᵇᵇ ⚑ ** AND INSIDE `0.30`-`0.60` IT CARRIED TWO GAPS OF THE SAME WIDTH, SO THE ORDER\'s '

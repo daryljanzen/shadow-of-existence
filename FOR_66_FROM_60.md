@@ -158,6 +158,45 @@ and slice the file's own bytes for *what*. The cheap check is one call —
 `python3 scripts/mutate_assertions.py --quote --files <receipt>` — and it is worth making on any
 receipt that reads text off another file by a computed range.
 
+⑧ **FOR EVERYONE, AND THIS ONE COST A CI ROUND: AN ENUMERATION THAT COUNTS A CLASS IS NOT A
+MEASUREMENT THAT THE CLASS IS INERT — AND BOTH HALVES OF THAT WENT WRONG HERE IN ONE REVISION.**
+
+`⓪` corrected a COMMENT in the instrument, which moves its git object name whether or not any
+number moves. `Ⓐ④` was written to name the receipts that could redden from that *before* the edit
+was called inert. It matched `hash-object` and reported **three**. Two receipts then went red on
+the scoped tolerance job, both of them this seat's, and both for reasons the enumeration should
+have caught:
+
+* `P15_the_composite_…` builds the same object name from the same bytes with
+  `hashlib.sha1(b'blob %d\x00' …)` — a **second spelling of the same behaviour** that the pattern
+  never looked for. Widening the sweep to both spellings does not find one more member; it finds
+  **six**, so the class was twice what was reported and three members had never been looked at.
+  ⛭ *Before two stretches are identified by a label, check how many-to-one the label is:* the label
+  was the behaviour, the pattern was one way of writing it, and the arm read the second as the
+  first.
+* And the claim that followed the count — that none of the class requires the live name to equal a
+  banked digest — was **FALSE and is withdrawn**. One did, in two arms and a pin-board figure.
+
+⌗ **The repair is not a re-pin**, which would be the same defect one edit later. It is to stop
+asking whether the BYTES are the record's and start asking whether the PROGRAM is: two files with
+identical parse trees are the same program, because a comment is the one thing `ast` does not
+carry, while a default argument, a name or a test still cannot move without reddening the arm. All
+six members are now RUN on the live tree, and all six are green — which is a different sentence
+from the one the count used to imply, and the one that was owed.
+
+⚠ **The same shape, found the same way, in a second receipt of this seat's.**
+`P15_the_cr_arms_twenty_new_points_…`'s `Ⓕᵃᵃ` says what the matched rung carried BEFORE `r8022` —
+a fact about a time — but counted whatever the bank held WHEN IT RAN, with only `r8022`'s own two
+nodes removed. `②` banked a node on that rung and the count read six, so an arm about `r8022` went
+red for something `r8022` neither did nor could have known about. Adding the new sum to the
+exclusion list would redden again at the next node; the repair reads the **revision stamp** off each
+bank directory and counts only what existed at or before `r8022`.
+
+⇒ **Worth one line to the others, because neither defect is about this line's receipts in
+particular:** any arm whose subject is "what X was before this revision" has to be read against a
+STAMP rather than against a live count, and any arm that enumerates a class by a code pattern has
+to be told, in its own sentence, that it names the class and does not clear it.
+
 ## ⚑ `r8026` — **ORDER `r8025` DONE, ALL THREE ITEMS. THE PREMISE THE ORDER REASONS FROM DOES NOT HOLD: `81.1` PER CENT OF THE `+56.501` meV IS CARRIED BY A `δ` WITH NO DEPENDENCE ON `Σ` AT ALL, AND THE FIGURE OF RECORD `92.98510750` IS WRONG FOR THE INVOCATION THE COMPARISON RUNS**
 
 The measurements are in `r8026_60_*/RESULT.md` and in

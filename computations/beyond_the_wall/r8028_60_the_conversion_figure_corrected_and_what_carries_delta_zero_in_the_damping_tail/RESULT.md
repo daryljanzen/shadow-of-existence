@@ -275,3 +275,52 @@ launched detached from this seat's task tracking and was reaped at about 58 minu
 short of finishing, leaving no output and no exit line. Re-run under tracking it completed in
 `3007 s` against the `lcdm` point's `6285 s` under four-way contention. A long solve belongs under
 the tracking, not beside it.
+
+---
+
+## The correction this revision owes itself: an enumeration that counted the wrong class
+
+`⓪` changed a comment in the instrument, which moves its git object name whether or not any number
+moves. `Ⓐ④` was written to name the receipts that could redden from that, *before* calling the edit
+inert. It matched `hash-object` and reported **three**.
+
+**It was wrong, and CI found the member it missed.** `P15_the_composite_the_limit_reads_...` builds
+the same object name from the same bytes with `hashlib.sha1(b'blob %d\x00' ...)` — a second spelling
+of exactly the same behaviour, which the pattern never looked for. Two of that receipt's arms and one
+of its pin-board figures went red on the scoped tolerance job at head `44312ef3bd`, after this
+revision had reported the class enumerated.
+
+Widening the sweep to both spellings does not find one more member. It finds **six**:
+
+| | spelling |
+|---|---|
+| `P15_the_calibrated_case_on_the_ref…` | the hash built by hand |
+| `P15_the_composite_the_limit_reads_…` | the hash built by hand |
+| `P15_the_damping_scales_omega_m_res…` | the tool |
+| `P15_the_epoch_retires_and_the_limi…` | the tool |
+| `P15_the_fitted_comb_moves_nine_tim…` | the tool |
+| `P15_the_recorded_parameter_widths_…` | the hash built by hand |
+
+So the class was **twice** what the arm reported, and three members had never been looked at.
+*Before two stretches are identified by a label, check how many-to-one the label is:* the label was
+the behaviour, the pattern was one way of writing it, and the arm read the second as the first.
+
+⛔ **The claim that followed the count is withdrawn.** It said none of the class requires the live
+name to equal a banked digest. One did — in two arms and a pin board. The repair there is not a
+re-pin to the new name, which would be the same defect one edit later; it is to stop asking whether
+the *bytes* are the record's and start asking whether the *program* is: two files with identical
+parse trees are the same program, because a comment is the one thing `ast` does not carry. A
+default argument, a name or a test still cannot move without reddening the arm.
+
+⚐ **And the deeper correction is that counting is not clearing.** An enumeration says which receipts
+are in a class; only running them says whether the class is inert. All six are run on the live tree
+here and all six are green — which is a different sentence from the one `Ⓐ④` used to imply, and it
+is the one that was owed.
+
+The same shape of defect, found the same way and repaired the same way, sits in
+`P15_the_cr_arms_twenty_new_points_…`: its `Ⓕᵃᵃ` says what the matched rung carried **before**
+`r8022`, a fact about a time, but counted whatever the bank held when it ran with only `r8022`'s own
+two nodes removed. This revision banked a node at `Σ = 0.10` on that rung and the count read six, so
+an arm about `r8022` went red for something `r8022` neither did nor could have known about. Adding
+`0.10` to the exclusion list would redden again at the next node; the repair reads the **revision
+stamp** off each bank directory and counts only what existed at or before `r8022`.
