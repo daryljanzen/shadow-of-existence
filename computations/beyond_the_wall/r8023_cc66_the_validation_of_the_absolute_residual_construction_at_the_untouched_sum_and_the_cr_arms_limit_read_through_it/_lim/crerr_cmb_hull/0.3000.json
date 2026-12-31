@@ -17,6 +17,8 @@
  "nfev": 442,
  "pass1": 706.7318453689237,
  "pass2": 706.7318453687474,
+ "polish_best_chi2": 706.7318453684601,
+ "polish_done": true,
  "rdrag": 149.87356901933873,
  "reseed_done": true,
  "reseed_replaced": 714.3283978898489,
