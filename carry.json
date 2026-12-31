@@ -3856,5 +3856,23 @@
     "unmeasured": true
    }
   }
+ },
+ "main": {
+  "suite": {
+   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
+    "gates": [
+     "AssertionError @ L344"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52903727437",
+    "since": "9175cb7b197907a290d5343318e7c0f5648e302a"
+   },
+   "receipts/L_probability/S51_the_queue_closes_whole_and_both_arms_fail_because_one_arbiter_was_counting_its_own_ledger_and_the_other_counts_a_defect_the_fix_removes_before_the_record.py": {
+    "gates": [
+     "\u24b9\u2460"
+    ],
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52903727437",
+    "since": "9175cb7b197907a290d5343318e7c0f5648e302a"
+   }
+  }
  }
 }
