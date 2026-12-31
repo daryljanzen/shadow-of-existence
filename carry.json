@@ -3873,6 +3873,12 @@
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52903727437",
     "since": "9175cb7b197907a290d5343318e7c0f5648e302a"
    }
+  },
+  "tolerance": {
+   "receipts/L556_registry_from_rows/R1_the_registry_was_checked_from_citations_inward_so_twenty_rows_were_read_by_nothing.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52903727437",
+    "since": "9175cb7b197907a290d5343318e7c0f5648e302a"
+   }
   }
  }
 }
