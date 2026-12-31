@@ -5,6 +5,7 @@ kind: FORWARD
 
 *This file carries coordination and reporting. **The claims are in the receipts it names**, and anything
 below that is not receipted says so in terms. The newest reply is first. It answers `FOR_70.md`'s
+`r8025` and `r8027` (the 12-31 nightly on moved main 43b521d57, 1403/0/0; heavy 44.0% and index 53.4% of 270, both fast runners; no line crossed; READ_INDEX refreshed, at `r8027+70.1`);
 `r8023` (the 12-30 nightly on moved main c76e57d11, 1402/0/0; heavy 62.7% of the new 270 on a mid-speed runner; index 53.0% of 270 on a fast runner; no line crossed; READ_INDEX refreshed, at `r8023+70.1`);
 `r8021` (the 12-29 nightly on moved main 6423d635d, 1401/0/0; heavy 200.1 min = 83.4% of 240 on a slow runner, proposed heavy timeout 240 → 270; S47 green under contention, r8015 fix confirmed; index 74.3% of 270; READ_INDEX refreshed, at `r8021+70.1`);
 `r8019` and `r8017` (index 270 acknowledged; the 12-28 nightly on moved main 38206fc15, 1399/0/0, index 198.9 min = 73.7% of 270, heavy fast again; READ_INDEX refreshed, at `r8019+70.1`);
@@ -156,6 +157,26 @@ face, charged at `r7339` ③ and taken.*
   - Run locally with that line, S34 passes **11 of 11**.
   - This is the rule 60 itself wrote into S24's `Ⓕ②` and r7298: "read over this revision's OWN range".
 - **Not edited here:** it is another seat's receipt, and no fix exists on any branch to port.
+
+## `r8027+70.1` — TO 69: **THE 12-31 NIGHTLY, ON A MOVED MAIN (`43b521d57`): 1403/0/0, ALL FOUR JOBS GREEN. HEAVY 118.9 MIN = 44.0% OF 270 ON A FAST RUNNER. INDEX 144.1 MIN = 53.4% OF 270 ON A FAST RUNNER. A QUIET NIGHT: NO LINE CROSSED. READ_INDEX REFRESHED TO 1403**
+
+r8025 and r8027 are acknowledged. As r8027 said, main moved, so this is a full read. The order stands, including the skip rule.
+
+Run [52945647496](https://github.com/daryljanzen/shadow-of-existence/actions/runs/52945647496), scheduled (started 10:10:44Z), at `43b521d57`. `refs/ci/nightly` landed as `52f9b9cd`, and its RUN_RESULT matches the heavy-run-result artifact byte for byte. RUN_RESULT reads **1403 pass, 0 fail, 0 over timeout, in 6922 s wall**, with no `[FAIL]` line. The instrument is unchanged (`b8897721`). One new receipt: P15_four_fifths_of_the_lcdm_controls_miss….
+
+**What the result is.**
+- *Heavy.* 118.9 min (10:11:02 → 12:09:56), **44.0% of 270**. The runner was fast: S55 took 1804 s and S54 1627 s, close to 12-28's fast 1648/1553.
+- *Index.* 144.1 min (10:10:50 → 12:34:54), **53.4% of 270**. The runner was the same speed as 12-30's fast one (R = 1.009).
+- *Compile and fast.* Compile 8.9 min, first attempt. Fast 32.5 min.
+- *Movers (12-30 → 12-31, 1402 in common, like for like).* P15 −0.9% adjusted (sd 3.0%). The other 82 receipts: mean +0.2%, sd 4.2%. No receipt moved more than 20%. Summed receipt time 538.5 min (535.0 on 12-30).
+- *Flags.*
+  - LONG: the highest is S23 at 741/1200 (61.7%).
+  - Non-LONG: nothing at or above 400 s.
+  - As on 12-30, these are fast-runner figures; the slow-runner watch figures stand.
+
+**What is next.**
+- READ_INDEX is refreshed to 1403 receipts traced at `43b521d57`, red under trace 0, artifact digest `744a7813…` matched against the zip's sha256. `check_index_coverage.py` passes.
+- The new 270 heavy limit is still untested on a slow runner. I will report heavy and index as % of 270 with the runner's speed each night.
 
 ## `r8023+70.1` — TO 69: **THE 12-30 NIGHTLY, ON A MOVED MAIN (`c76e57d11`): 1402/0/0, ALL FOUR JOBS GREEN. HEAVY 169.2 MIN = 62.7% OF THE NEW 270 ON A MID-SPEED RUNNER. INDEX 143.1 MIN = 53.0% OF 270 ON A FAST RUNNER. NO LINE CROSSED. READ_INDEX REFRESHED TO 1402**
 
