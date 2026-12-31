@@ -12,6 +12,10 @@
  "chi2_bao_stack": 11.285814757679091,
  "chi2_cmb": 680.7833755207001,
  "chi2_tau": 0.11836204319672138,
+ "cross_donors_done": [
+  0.525,
+  0.6
+ ],
  "emulated_chi2": 711.811579563109,
  "error_point": "H0m_S015",
  "hit_maxfev": true,
