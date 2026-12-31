@@ -2733,13 +2733,6 @@
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
     "unmeasured": true
    }
-  },
-  "tolerance": {
-   "receipts/L255_the_exemption_was_a_claim/E1_an_exemption_is_a_claim_and_all_three_were_false.py": {
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52859375560",
-    "since": "eeab884ee33584e2473dc41d0097e0c467a48cbf",
-    "unmeasured": true
-   }
   }
  }
 }
