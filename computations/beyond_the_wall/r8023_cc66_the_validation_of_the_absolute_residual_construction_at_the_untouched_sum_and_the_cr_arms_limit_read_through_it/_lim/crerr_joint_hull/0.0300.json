@@ -13,6 +13,9 @@
  "chi2_cmb": 670.1612587147969,
  "chi2_lens": 30.03132134055734,
  "chi2_tau": 0.01923280312472208,
+ "cross_donors_done": [
+  0.6
+ ],
  "error_point": "H0m_S015",
  "hit_maxfev": false,
  "lensing": true,
