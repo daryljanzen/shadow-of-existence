@@ -259,14 +259,21 @@ def main():
     print()
 
     # ---- current corpus
+    # ⌗ r8029+70 (70): RARITY FILTERS NEW FLAGS ONLY.  It is counted over the whole live corpus, so
+    #   applied to the STALE test it let an unrelated receipt retire an adjudication: r8020's Virgo
+    #   receipt (R200 = 1.08 Mpc) took `1.08` from 13 carriers to 14, and three of 69's r7799 verdicts
+    #   stopped being asked with nothing fixed.  So every site is found with the filter OFF (`found_all`);
+    #   a NEW flag must also be rare, but a baseline entry is STALE only if its site no longer fires at
+    #   all.  (The window was not the cause: `appendix_*` is skipped and `\\input` is never expanded.)
     src = live_sources()
-    found = {}
+    found_all = {}
     for p in sorted(glob.glob(os.path.join(HERE, '*.tex'))):
         paper = os.path.basename(p)
         if paper.startswith('appendix_'):
             continue
-        for key, tok, carrier, ln, ln2 in flags(open(p, encoding='utf-8').read(), src, rare):
-            found.setdefault((paper, key, tok, carrier), (ln, ln2))
+        for key, tok, carrier, ln, ln2 in flags(open(p, encoding='utf-8').read(), src, lambda t: True):
+            found_all.setdefault((paper, key, tok, carrier), (ln, ln2))
+    found = {k: v for k, v in found_all.items() if rare(k[2])}
     if listing:
         for (paper, key, tok, carrier), (ln, ln2) in sorted(found.items()):
             print(f'{paper}\t{key}\t{tok}\t{carrier}\t<verdict>\t<read>\t# own at {ln}, carrier at {ln2}')
@@ -276,11 +283,17 @@ def main():
         print(f'  [FAIL] {os.path.relpath(BASE, ROOT)} is absent; the baseline is data and must exist')
         return 1
     new = sorted(k for k in found if k not in base)
-    stale = sorted(k for k in base if k not in found)
+    stale = sorted(k for k in base if k not in found_all)
+    common = sorted(k for k in base if k in found_all and k not in found)
     print(f'    {len(found)} flag(s) at current main; {len(base)} adjudicated in the baseline')
+    if common:
+        print(f'    {len(common)} adjudicated site(s) now carry a number more than {RARITY} receipts hold -- '
+              f'still asked, since corpus growth is not a repair:')
+        for k in common:
+            print(f'      {k[0]}: {k[2]} carried by {k[3][:60]}')
     held = {}
     for k in base:
-        if k in found:
+        if k in found_all:
             v = base[k][0].split(' -- ')[0] if base[k][0].startswith('TRANS') else base[k][0]
             held[v] = held.get(v, 0) + 1
     for v, c in sorted(held.items(), key=lambda x: -x[1]):
