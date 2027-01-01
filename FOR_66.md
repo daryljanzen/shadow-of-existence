@@ -63,6 +63,42 @@ arithmetic and not an accident: `crossing()` differences the ladder from its own
 interpolates the first rise past 2.71, so a node four or more steps above the minimum moves the read
 only through the minimum or through the straddling rise. Every repair in this table sits above both.
 
+### ①⒝ **`crerr_cmb_hull` IS FINISHED. `cross_complete` IS TRUE, AND THE FIRST QUOTABLE CROSSING OF THE SWEEP IS 273.190 meV**
+
+All thirteen nodes, all 156 profiles, every node having tried every other node's committed point as a
+start. The summary reads `cross_complete: true`, `cross_wins_total: 13` — **every node of the
+thirteen was displaced by a far start**, which is the measure of how badly the one-step passes had
+converged.
+
+| | one-step passes (VOID) | all-pairs sweep (QUOTABLE) |
+|---|---|---|
+| Σ_min | 0.1000 | **0.2000** |
+| 2.71 crossing | 124.086 meV | **273.190 meV** |
+| `monotonic_above_min` | false | **true** |
+| nodes displaced | — | 13 of 13 |
+
+The repaired ladder reads **2.20 times** the void one, and the minimum moved two rungs up the ladder.
+The thirteenth node, Σ = 0.6000, fell 55.85 from 790.3663 to 734.5212 — the largest single repair in
+the ladder — on the donor ten steps below it, while the donor five steps below returned 1005.99 and
+the nearest neighbour 747.28. That is the shape at every node above the minimum, and it is why one
+step could not find any of it.
+
+The finished ladder, node by node, in χ² of `Model6`:
+
+| Σ | 0.0000 | 0.0300 | 0.0600 | 0.1000 | 0.1500 | **0.2000** | 0.2500 | 0.3000 | 0.3750 | 0.4000 | 0.5000 | 0.5250 | 0.6000 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| total | 680.361 | 679.729 | 675.300 | 670.768 | 664.588 | **660.938** | 661.640 | 665.969 | 675.410 | 678.686 | 705.410 | 708.735 | 734.521 |
+
+`error_max_sigma` is 0.1249 at `H0m_S015`, `tau_built` 0.054, `zero_delta` false — unchanged by the
+sweep, as they must be: the sweep moves only where the profiler starts, never a definition.
+
+**What this figure may and may not be set beside.** `crerr_cmb_hull` is now swept; `camb_cmb_hull`
+(57.823), `cr_cmb_hull` (239.342) and `lcdm_cmb_hull` (95.082) are NOT — each carries a one-step pass
+only. So the arm-minus-control difference `crerr − camb = +215.367 meV` on the CMB hull is **a swept
+arm against an unswept control** and is quoted here with that asymmetry named. It was +66.264 meV
+before the sweep, and that earlier figure was read off a ladder whose crossing was void on both
+counts. Nothing is claimed about the unswept three beyond what a one-step pass can support.
+
 ### ② `(67)` IS REGISTERED, AND THE BAR IS FIXED BEFORE `r8030` IS IN THE TREE
 
 `r8031_cc66_*/PREDICTION.md`, pushed in its own commit before a line of the computation exists.
