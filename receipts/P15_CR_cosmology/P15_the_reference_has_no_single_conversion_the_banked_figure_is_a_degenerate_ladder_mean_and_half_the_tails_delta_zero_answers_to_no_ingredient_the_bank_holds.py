@@ -164,12 +164,44 @@ def main():
             continue
         if any(k in t for k in SPELLINGS) and 'ACOUSTIC_two_arm' in t:
             liveblob.append(os.path.basename(p))
+    #: ⚠⚠ AND IT WAS WRONG A SECOND TIME, IN THE OTHER DIRECTION: the arm pinned `len(liveblob)`
+    #:   to `6`, which is not the clause it reasons from.  The argument needs the enumeration to be
+    #:   COMPLETE -- every member present is listed -- and this file excluded from it.  A count is
+    #:   a proxy for completeness that answers a DIFFERENT question, and the two part company the
+    #:   moment the class legitimately grows: `r8030`'s receipt recomputes the same name over the
+    #:   same bytes, so it is a true member, and the count reddened on a correct enumeration.  The
+    #:   class also grows from lines other than this one, so an exact count makes every seat's next
+    #:   receipt a red here.
+    #:   ⛭ *A gate must assert the clause its argument reasons FROM.*  So the six members this arm
+    #:     was built against are pinned BY NAME, which still catches a member LEAVING the class --
+    #:     the undercount CI caught the first time -- while a member arriving is reported and not
+    #:     failed.  Naming them is also the thing the arm claims to do.
+    FOUNDING = (
+        'P15_the_calibrated_case_on_the_references_own_ruler_is_ninety_meV_and_the_damping_tail'
+        '_carries_none_of_the_gap.py',
+        'P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither'
+        '_repair.py',
+        'P15_the_damping_scales_omega_m_response_is_a_reading_and_not_the_redshift_and_no_term_makes'
+        '_the_expansion_rate_the_expensive_compensator.py',
+        'P15_the_epoch_retires_and_the_limit_reads_258_meV_on_the_cmb_half_while_the_lensing_half'
+        '_cannot_bound_the_sum_at_all.py',
+        'P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate'
+        '_takes_the_comb_from_299_1_to_298_94.py',
+        'P15_the_recorded_parameter_widths_carry_the_step_once_too_many_and_the_bank_holds_the_total'
+        '_matter_density.py',
+    )
+    absent = [q for q in FOUNDING if q not in liveblob]
+    joined = [q for q in liveblob if q not in FOUNDING]
     arm('Ⓐ④ the receipts that recompute the instrument`s object name LIVE are enumerated over BOTH '
-        'spellings of doing so -- the tool and the hash built by hand -- and this receipt is not '
-        'among them; the class is NAMED here, and whether it is inert is settled by running it',
-        len(liveblob) == 6 and SELF not in liveblob,
-        '%d receipt(s) over %d spelling(s): %s'
-        % (len(liveblob), len(SPELLINGS), ', '.join(s[:34] for s in liveblob)))
+        'spellings of doing so -- the tool and the hash built by hand -- every one of the six this '
+        'arm was built against is still in the class, and this receipt is not among them; the class '
+        'is NAMED here, and whether it is inert is settled by running it',
+        not absent and SELF not in liveblob,
+        ('%d of the six founding member(s) have LEFT the class: %s'
+         % (len(absent), ', '.join(q[:34] for q in absent))) if absent else
+        ('%d receipt(s) over %d spelling(s), the six founding plus %d joined since: %s'
+         % (len(liveblob), len(SPELLINGS), len(joined),
+            ', '.join(q[:34] for q in joined) if joined else 'none')))
 
     # ------------------------------------------------------- Ⓑ the measurement's own arithmetic
     print('\n  Ⓑ  THE CONVERSION, AS MEASURED (conv.json)')
