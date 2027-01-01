@@ -140,7 +140,7 @@ NUM = re.compile(r'-?\d+\.\d+(?:[eE][-+]?\d+)?')
 #   of its checks it could not run is the not-a-sweep class one level in. **  Now the child's return code
 #   reads 'TIMEOUT', a line names the sample and whether it was tightened, the verdict that consumes it fails
 #   BY NAME, and every other verdict still runs -- so the count of checks that did run stays visible.
-INNER = 600   # this receipt's own limit on one sample child
+INNER = 1200  # this receipt's own limit on one sample child; r8029 (69) on 60's r8018 measurement: 50 s here, 615 s on a loaded runner, so 600 sat inside the noise
 
 
 def run(path, tighten):

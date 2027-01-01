@@ -1,0 +1,264 @@
+{
+ "arms_run": 11,
+ "asymptote_at_3p044": 93.04250326053935,
+ "camb_version": "2.0.4",
+ "cc66_arms_failed": [
+  "Ⓐ⓷ omnuh2 is LINEAR in the sum to better than 0.1 per cent across the nonzero rungs",
+  "Ⓒ⓶ dY_He/d(omega_b) is NEGATIVE"
+ ],
+ "cc66_ladder": [
+  {
+   "eigen": 1,
+   "ev": 92.87270392006722,
+   "omnuh2": 0.00032302279069876234,
+   "sum": 0.03
+  },
+  {
+   "eigen": 1,
+   "ev": 92.99994504707023,
+   "omnuh2": 0.0006451616715432691,
+   "sum": 0.06
+  },
+  {
+   "eigen": 1,
+   "ev": 93.02717249965177,
+   "omnuh2": 0.0010749547397065555,
+   "sum": 0.1
+  },
+  {
+   "eigen": 1,
+   "ev": 93.040799297625,
+   "omnuh2": 0.003224391904032771,
+   "sum": 0.3
+  }
+ ],
+ "cc66_lowest_rung_ev": 92.87270392006722,
+ "cc66_reciprocal_mean": 92.98510749970866,
+ "cc66_reciprocal_mean_without_the_lowest_rung": 93.02263584698957,
+ "cc66_rung_ev_max": 93.040799297625,
+ "cc66_rung_ev_min": 92.87270392006722,
+ "cc66_spread_recorded": 0.0018088712070851631,
+ "crossings_read": {
+  "camb": 46.29968783595112,
+  "lcdm": 102.7859392587736
+ },
+ "derivation_further_by": [
+  3.160602285097124,
+  3.445275653614498
+ ],
+ "ev_cc66": 92.98510749970866,
+ "ev_inst": 93.14,
+ "ev_live": [
+  {
+   "eigen": 1,
+   "ev": 93.02357799289494,
+   "gap_per_cent": 0.12515322417929742,
+   "massive": 1,
+   "omnuh2": 0.0003224988830497508,
+   "sum": 0.03
+  },
+  {
+   "eigen": 1,
+   "ev": 93.03777036672406,
+   "gap_per_cent": 0.10987971108182837,
+   "massive": 1,
+   "omnuh2": 0.0006448993754203254,
+   "sum": 0.06
+  },
+  {
+   "eigen": 2,
+   "ev": 93.02400276700736,
+   "gap_per_cent": 0.12469602418976322,
+   "massive": 3,
+   "omnuh2": 0.0010749913680930833,
+   "sum": 0.1
+  },
+  {
+   "eigen": 2,
+   "ev": 93.03537716653207,
+   "gap_per_cent": 0.11245489259494867,
+   "massive": 3,
+   "omnuh2": 0.0016122899113044063,
+   "sum": 0.15
+  },
+  {
+   "eigen": 2,
+   "ev": 93.04079363042356,
+   "gap_per_cent": 0.10662674479164913,
+   "massive": 3,
+   "omnuh2": 0.0032243921004334866,
+   "sum": 0.3
+  },
+  {
+   "eigen": 2,
+   "ev": 93.04141118644448,
+   "gap_per_cent": 0.10596229388435408,
+   "massive": 3,
+   "omnuh2": 0.004030463373438547,
+   "sum": 0.375
+  },
+  {
+   "eigen": 2,
+   "ev": 93.04174541001464,
+   "gap_per_cent": 0.10560269430928138,
+   "massive": 3,
+   "omnuh2": 0.004836538674300964,
+   "sum": 0.45
+  },
+  {
+   "eigen": 2,
+   "ev": 93.0419466427738,
+   "gap_per_cent": 0.10538618415054657,
+   "massive": 3,
+   "omnuh2": 0.005642616249375031,
+   "sum": 0.525
+  },
+  {
+   "eigen": 2,
+   "ev": 93.04207716373088,
+   "gap_per_cent": 0.10524575466732689,
+   "massive": 3,
+   "omnuh2": 0.006448695238651534,
+   "sum": 0.6
+  }
+ ],
+ "ev_live_ladder_max": 93.04207716373088,
+ "ev_live_ladder_min": 93.03537716653207,
+ "ev_live_max": 93.04207716373088,
+ "ev_live_min": 93.02357799289494,
+ "ev_variants": {
+  "1/degenerate": [
+   93.03777036672406,
+   93.04174592686233,
+   93.0423139245961,
+   93.0424559263958
+  ],
+  "3/degenerate": [
+   92.99994504707023,
+   93.03568822655436,
+   93.040799297625,
+   93.04207725703327
+  ],
+  "3/inverted": [
+   93.02357799289494,
+   93.03512748375131,
+   93.04079338610973,
+   93.0420771710369
+  ],
+  "3/normal": [
+   93.03777036672406,
+   93.03537716653207,
+   93.04079363042356,
+   93.04207716373088
+  ],
+  "interface default": [
+   93.03777036672406,
+   93.04174592686233,
+   93.0423139245961,
+   93.0424559263958
+  ]
+ },
+ "failed": [],
+ "gap_share_lowest_rung": 0.7465406009700158,
+ "gap_share_the_build": 0.25345939902998416,
+ "gap_to_the_ladder_floor": 0.05026966682341083,
+ "implied_Neff_of_banked": 3.046505500389485,
+ "item": "(0) the conversion figure and the NUHIER label",
+ "label_flagged": [
+  {
+   "around": " that asserts the figure as current. Leave the revision directories (`r7986`, `r7988`, `r7996`, and cc66's `r7983`) as the records of what was measured then. Do it in one pass, with every touched receipt green. - **The `NUHIER` label.** It is the momentum-binned Boltzmann hierarchy, not the mass hierarchy, as you showed. Where a live document reads it as the split, the sentence is corrected in the same pass. No banked switch is renamed.  **Yo",
+   "at": 2362,
+   "file": "FOR_60.md"
+  },
+  {
+   "around": " 2.67 % | 2.69 % | −0.9 % | | 0.30 | 2.15 % | 2.08 % | +3.2 % | | 0.45 | 2.00 % | 2.00 % | +0.2 % | | 0.60 | 1.93 % | 1.93 % | +0.1 % |  and the worst per-bin residual at `Σ = 0.06` halves, `0.0841 σ → 0.0366 σ`.  ⚠ ** `NUHIER` IS NOT THE MASS HIERARCHY. ** It is `ACOUSTIC_two_arm.py:1057`'s *\"the massive species' own **Boltzmann** hierarchy, momentum-binned\"* — the `ℓ`-hierarchy of the moments `Ψ_l(q_j)`. The label is two-to-one, and the ban",
+   "at": 6552,
+   "file": "FOR_66_FROM_60.md"
+  },
+  {
+   "around": "NOT THE MASS HIERARCHY. ** It is `ACOUSTIC_two_arm.py:1057`'s *\"the massive species' own **Boltzmann** hierarchy, momentum-binned\"* — the `ℓ`-hierarchy of the moments `Ψ_l(q_j)`. The label is two-to-one, and the banked `NUHIER: True` has been read as though it bore on the split. Its `NUHIER = False` at `Σ = 0` is likewise **forced**, not chosen: line `1083` refuses `NUHIER=1` at `MNU = 0`.  ### ⒟ ⚑ THE FORK, STATED WITH BOTH BRANCHES AND A RE",
+   "at": 6783,
+   "file": "FOR_66_FROM_60.md"
+  },
+  {
+   "around": ".11 meV; the Sigma-dependent remainder (+10.682 meV) at 0.06 eV is the mass split (CAMB 'normal' one eigenstate at 0.06, the instrument three of 0.02; matched 'degenerate' closes that node's response gap 79.5 per cent); NUHIER shown to be the momentum-binned Boltzmann hierarchy, not the mass hierarchy; the early ISW outside the reader (no bin below l 104); lensing peak smoothing 0.1-4 per cent; the lcdm read outside the stencil's cell at ever",
+   "at": 421164,
+   "file": "THE_CONSOLIDATION_LEDGER.md"
+  },
+  {
+   "around": "/ 3: a DEGENERATE split, at every Σ',         len(live_hy) == 1 and len(thirds) == 1,         (thirds[0][:72] if thirds          else ('%d HY_of assignment(s), %d of them live' % (len(hy), len(live_hy)))))     #: ⇒ and `NUHIER` is the MOMENT hierarchy, not the MASS hierarchy: the label is two-to-one and     #:   the register has been reading the split off it.     #: the switch's own header is written in CAPITALS, so the window is matched case",
+   "at": 5545,
+   "file": "receipts/P15_CR_cosmology/P15_four_fifths_of_the_lcdm_controls_miss_is_a_sum_independent_offset_and_the_rest_is_the_mass_split_camb_calls_normal.py"
+  }
+ ],
+ "label_live_files": [
+  "FOR_60.md",
+  "FOR_66.md",
+  "FOR_66_FROM_60.md",
+  "FOR_66_FROM_70.md",
+  "FOR_70.md",
+  "FOR_CC66.md",
+  "THE_CONSOLIDATION_LEDGER.md",
+  "computations/beyond_the_wall/ACOUSTIC_two_arm.py",
+  "receipts/INDEX.md",
+  "receipts/P15_CR_cosmology/P15_four_fifths_of_the_lcdm_controls_miss_is_a_sum_independent_offset_and_the_rest_is_the_mass_split_camb_calls_normal.py",
+  "receipts/P15_CR_cosmology/P15_matching_the_n_eff_takes_most_of_delta_cr_out_of_the_cmb_half_and_none_out_of_the_lensing_half_and_the_drift_is_measured_at_last.py",
+  "receipts/P15_CR_cosmology/P15_no_generator_ever_gave_the_cr_arm_the_neff_knob_and_the_matched_fourteen_already_exist_because_the_hierarchy_cannot_run_at_zero_sum.py",
+  "receipts/P15_CR_cosmology/P15_none_of_my_named_figures_import_model3_and_the_visibility_weighted_suppression_is_cut_dependent_because_the_damping_integral_diverges.py",
+  "receipts/P15_CR_cosmology/P15_the_1p57_has_no_parameter_address_because_the_arms_tt_minimum_sits_on_its_own_bao_minimum_while_the_controls_pays_fifteen_in_chi2_to_leave_planck.py",
+  "receipts/P15_CR_cosmology/P15_the_background_separates_flat_in_the_sum_and_the_dust_approximation_is_not_in_force_on_the_bank_the_limit_reads.py",
+  "receipts/P15_CR_cosmology/P15_the_banks_assembly_was_the_only_thing_missing_and_the_pointwise_damping_carries_a_fifth_of_the_matter_densitys_tail_disagreement.py",
+  "receipts/P15_CR_cosmology/P15_the_ceiling_is_a_twentyfourth_of_the_remainder_while_the_criterion_lands_a_redshift_too_high_so_one_epoch_cannot_serve_a_ruler_seven_times_less_sensitive_than_the_damping_scale.py",
+  "receipts/P15_CR_cosmology/P15_the_census_counted_four_but_the_blob_equality_needed_nine_and_the_lensing_grid_does_not_fit_so_the_item_splits_as_registered.py",
+  "receipts/P15_CR_cosmology/P15_the_composite_the_limit_reads_spans_two_instruments_and_the_zero_nodes_carries_neither_repair.py",
+  "receipts/P15_CR_cosmology/P15_the_controls_point_is_reproduced_bit_for_bit_and_camb_makes_the_sum_0_9988_degenerate_while_tau_is_almost_pure_amplitude.py",
+  "receipts/P15_CR_cosmology/P15_the_cr_arms_residual_is_four_times_lcdms_and_still_nineteen_times_flatter_than_its_own_spectrum.py",
+  "receipts/P15_CR_cosmology/P15_the_cr_arms_twenty_new_points_are_banked_and_the_polarisation_leg_states_its_own_direction_for_the_first_time.py",
+  "receipts/P15_CR_cosmology/P15_the_definitional_part_of_the_gap_between_the_two_limits_is_the_held_parameters_not_the_ruler_and_the_expectation_was_refuted_by_the_record_it_rested_on.py",
+  "receipts/P15_CR_cosmology/P15_the_fitted_comb_moves_nine_times_less_than_the_scale_that_rules_it_so_the_one_rate_takes_the_comb_from_299_1_to_298_94.py",
+  "receipts/P15_CR_cosmology/P15_the_free_streaming_knob_is_common_to_both_arms_and_the_switch_sweep_finds_no_further_shadow.py",
+  "receipts/P15_CR_cosmology/P15_the_frozen_lensing_direction_is_per_cent_wrong_per_bandpower_and_a_four_thousandth_of_a_chi2_in_the_score_so_the_held_parameter_channel_is_real.py",
+  "receipts/P15_CR_cosmology/P15_the_gap_is_the_response_carried_from_sum_zero_and_the_banked_interpolation_is_sound_on_both_halves.py",
+  "receipts/P15_CR_cosmology/P15_the_instrument_is_camb_where_it_is_banked_so_the_residual_is_flatter_and_still_will_not_expand.py",
+  "receipts/P15_CR_cosmology/P15_the_lensing_grid_is_frozen_for_a_runner_and_its_closures_refuse_an_incomplete_or_unprovenanced_grid_with_the_teeth_checked_on_faulted_copies.py",
+  "receipts/P15_CR_cosmology/P15_the_lensing_half_carries_the_sums_suppression_at_every_stage_and_the_two_instruments_part_only_in_its_L_shape.py",
+  "receipts/P15_CR_cosmology/P15_the_lensing_half_of_the_limits_likelihood_is_normalised_twice_and_inert_and_the_width_factor_is_the_marginalisation.py",
+  "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py",
+  "receipts/P15_CR_cosmology/P15_the_limit_is_read_on_the_runners_grid_and_the_jointly_validated_repair_moves_it_away_from_the_reference_with_the_closure_ruled_out_as_the_cause.py",
+  "receipts/P15_CR_cosmology/P15_the_limit_of_record_on_nuhier_moves_outward_by_more_than_its_own_width_and_the_minimum_itself_walks_to_0p15.py",
+  "receipts/P15_CR_cosmology/P15_the_loading_coefficient_was_the_whole_remaining_sound_horizon_remainder_and_correcting_it_overshoots_while_the_damping_scale_stays_the_opacitys.py",
+  "receipts/P15_CR_cosmology/P15_the_local_response_above_the_lowest_sum_is_flat_and_full_strength_so_the_halving_is_in_the_stretch_below_it.py",
+  "receipts/P15_CR_cosmology/P15_the_other_arms_sixteen_at_three_tenths_are_self_describing_and_the_polarisation_leg_came_in_faster_than_the_prediction_allowed.py",
+  "receipts/P15_CR_cosmology/P15_the_repaired_instrument_carries_three_times_the_pre_repair_information_and_the_two_rungs_are_interchangeable_so_the_composite_pairing_is_legitimate.py",
+  "receipts/P15_CR_cosmology/P15_the_repairs_moved_eight_printed_figures_and_four_of_them_change_what_their_sentences_claim.py",
+  "receipts/P15_CR_cosmology/P15_the_ruler_was_never_frozen_and_is_not_what_separates_the_two_limits_while_the_lensing_half_differs_by_five_times_a_limit.py",
+  "receipts/P15_CR_cosmology/P15_the_second_fitter_lands_on_the_repaired_limit_to_a_part_in_five_million_and_the_cmb_half_carries_more_than_the_whole_move.py",
+  "receipts/P15_CR_cosmology/P15_the_seven_response_vectors_bank_at_the_controls_point_and_the_tau_column_is_identically_zero_on_the_mask.py",
+  "receipts/P15_CR_cosmology/P15_the_species_own_boltzmann_hierarchy_validates_jointly_in_both_blocks_at_both_sums_and_it_is_jointness_not_size_because_the_weight_change_alone_was_closer_in_tt_and_out_of_band_in_ee.py",
+  "receipts/P15_CR_cosmology/P15_the_three_held_columns_reclose_on_the_committed_composite_inside_the_registered_bands_and_lensing_carries_more_of_the_tail_gap_than_the_pointwise_damping.py",
+  "receipts/P15_CR_cosmology/P15_the_units_repair_lands_on_the_bank_bit_for_bit_and_the_two_refined_crossings_were_read_on_a_bank_that_is_not_in_version_control.py"
+ ],
+ "neutrino_mass_fac": 94.06410581217612,
+ "point": {
+  "H0": 67.4,
+  "OM": 0.315,
+  "WB": 0.0224,
+  "tau": 0.054
+ },
+ "reference_between_the_two_derived": true,
+ "rescale_ladder_per_cent_max": 0.11245489259494867,
+ "rescale_ladder_per_cent_min": 0.10524575466732689,
+ "rescale_meV": {
+  "camb": [
+   0.048728455871563305,
+   0.05206626422771535
+  ],
+  "lcdm": [
+   0.10817783746479648,
+   0.11558781759616304
+  ]
+ },
+ "rescale_per_cent_max": 0.12515322417929742,
+ "rescale_per_cent_min": 0.10524575466732689,
+ "revision": "r8028"
+}

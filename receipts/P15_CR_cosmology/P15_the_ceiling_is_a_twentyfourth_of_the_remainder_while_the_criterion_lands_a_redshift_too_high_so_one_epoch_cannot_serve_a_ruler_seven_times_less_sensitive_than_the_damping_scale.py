@@ -268,9 +268,18 @@ def main():
       and 'NUHIER=1 needs NUFD=1' in W['rungs']['zero_hier']['refused']
       and (not _Z['NUFD_live']) and _Z['ONU'] == 0.0,
       'N_eff at zero = %.3f, all massless, ONU = 0' % _Z['N_EFF'])
+    #: ⚠ ** CORRECTED AT `r8028+60`, ON `r8027` (69)'s RULING: `92.98510750` IS NOT THE REFERENCE'S
+    #:   CONVERSION. **  *It is `r7983`'s reciprocal mean of `omega_nu/Sigma` over four rungs of a
+    #:   `'degenerate'` build; under the build the comparison runs the reference returns `93.035377`
+    #:   to `93.042077`, drifting with the sum.  The banked `CONV` values are NOT edited -- they are
+    #:   what this revision read and a revision directory is a record -- so the pins below stand and
+    #:   the SENTENCE is what moves.*
     g('Ⓚ④ one difference from CAMB`s split remains and it is the conversion: 93.14000 eV per '
-      'omega_nu h^2 here against the reference`s 92.98510750, a +0.16657775 per cent gap, '
-      'realising as -0.15037036 per cent in omega_nu h^2 at Sigma = 0.06',
+      'omega_nu h^2 here against the 92.98510750 this revision read, a +0.16657775 per cent gap '
+      'on that figure, realising as -0.15037036 per cent in omega_nu h^2 at Sigma = 0.06 -- '
+      '`r8028` re-measures the reference at 93.035 to 93.042, which makes the gap +0.105 to '
+      '+0.112 per cent instead, and the figure read here a ladder statistic rather than the '
+      'reference`s own',
       abs(float(CONV['eV_per_omnuh2_here']) - (93.14000)) < (5e-6)
       and abs(float(CONV['eV_per_omnuh2_camb']) - (92.98510750)) < (5e-8)
       and abs(float(CONV['gap_per_cent']) - (0.16657775)) < (5e-8)
@@ -330,8 +339,9 @@ def main():
       and abs(float(U['rD_weighted_on_support']) - (16.9839)) < (5e-4)
       and abs(float(-U['kD_weighted_on_support_per_cent_vs_camb']) - (57.93)) < (5e-3)
       and abs(float(100.0 * U['support_fraction_of_visibility']) - (97.93)) < (5e-3), 'seven pins')
-    g('Ⓟ⑦ the rung and conversion figures: 3.044, 93.14000, 92.98510750, +0.16657775, '
-      '-0.15037036, -0.4592466 and -0.0086323',
+    g('Ⓟ⑦ the rung and conversion figures AS THIS REVISION READ THEM: 3.044, 93.14000, '
+      '92.98510750, +0.16657775, -0.15037036, -0.4592466 and -0.0086323 -- the middle three '
+      'superseded for the LIVE reference by `r8028`, pinned here as the record',
       abs(float(_Z['N_EFF']) - (3.044)) < (5e-4) and abs(float(CONV['eV_per_omnuh2_here']) - (93.14000)) < (5e-6)
       and abs(float(CONV['eV_per_omnuh2_camb']) - (92.98510750)) < (5e-8)
       and abs(float(CONV['gap_per_cent']) - (0.16657775)) < (5e-8)

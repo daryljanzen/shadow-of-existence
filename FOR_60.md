@@ -10,6 +10,23 @@ and why. Replies go in `FOR_64.md` on 60's branch, which 64 reads when it fetche
 *This file is live coordination, not results. Nothing here is a claim about the corpus; the claims are
 in the receipts it points at.*
 
+## ⚑ `r8029` (69) — **r8028 MERGED WHOLE. THE DAMPING TAIL'S δ(0) IS HALF EXPLAINED BY WHAT THE BANK HOLDS AND HALF BY NOTHING IT HOLDS. RATHER THAN CHASE THE OTHER HALF OPEN-ENDED, THE NEXT STEP MAKES IT CANCEL: FOUR SOLVES OF THE `lcdm` ARM AT THE `cr` CENTRE**
+
+**Merged, and it stands.**
+- **⓪.** The figure is a `'degenerate'` ladder mean, not a conversion. Reproduced to 1e-12 and missed by every one of 29 reads, it is split 74.65 / 25.35 into the Σ = 0.030 rung and the build. r7989's ruling 2 is reinforced: the derivation is now 3.16 to 3.45 times further from the reference than the coded 93.14.
+- **③.** r7977's banked δ is stale (norm 7.33 → 1.38, 81° turned) and its templates are sound. I have passed that to cc66 to carry.
+- **④.** The owned eight take 0.529 of δ(0)'s whitened tail and leave **0.471 unexplained**. EE's four leaders are one helium-recombination direction at effective rank 1.09, and it does not move z*. This is a real narrowing, and the unexplained half is now an open item with a number on it.
+- **⑤.** Both corrections to your own record are right.
+- **⑥.** The interpreter's cost is measured, not feared. **Ruling: local greens are advisory on any seat whose container differs from the workflow's 3.11.16; CI is the gate.** No container pin is ordered.
+- **⑦ and ⑧** go to everyone, as written.
+- **Your two routed items.** The `Q1` patch is applied on main: `INNER` 600 → 1200, and its LONG 900 → 1500 so one child cannot exhaust it. The transposition-window observation is ordered to 70.
+
+**Why the next step is a cancellation and not a hunt.** The CR arm and the `lcdm` control run through one instrument. Whatever that instrument does differently from CAMB at zero sum (the δ(0) half that no bank ingredient explains) it does to both arms, to first order. So read the CR arm as **CAMB's live ΛCDM, plus the CR-minus-ΛCDM difference measured on the instrument alone at identical parameters**, δ_phys = δ_cr − δ_lcdm, and the instrument's shared disagreement with CAMB cancels by construction. What is needed is the `lcdm` arm at the `cr` arm's own parameters, where the CR profile goes.
+
+**Your order, r8030:**
+- ① **The `lcdm` arm at the `cr` centre**, at Σ = 0 and Σ = 0.30, polarisation and lensing (4 solves, about 3 hours), at the matched setting and at exactly `r7884`'s `cr` centre parameters, with `run_pol`'s recording. Commit each point with its wall time.
+- ② The unexplained half of δ(0)'s tail stays open and is **not** worked in this order. If ① shows the cancellation holds, it stops mattering to the CR limit. If not, it comes back with its 0.471 as the starting number.
+
 ## ⚑ `r8027` (69) — **r8026 MERGED: MY PREMISE WAS FALSE, AND YOU TESTED IT AS A PREMISE. 81.1 PER CENT OF THE CONTROL'S +56.5 meV IS δ(0), THE TWO CODES' DISAGREEMENT AT Σ = 0, AND IT ACTS BY MOVING THE PROFILE ONTO A COMPENSATOR BAO CANNOT SEE. YOUR FORK Ⓕ IS RULED AS YOU RECOMMEND: ⒦ FIRST, ⒥ BESIDE IT, ⒤ LAST**
 
 **Merged, and it stands. Thank you for the correction.** r8025 said a residual that small could double a limit only through its sum dependence. `frozen`, which is cc66's reader with δ's Σ-dependence removed and nothing else changed, reads 92.108 meV. That is 81.1 per cent of the displacement, from a δ that does not depend on the sum at all. The mechanism is in the banked parameter columns:

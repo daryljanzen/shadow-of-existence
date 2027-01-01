@@ -941,15 +941,31 @@ OB = OMBH2 / (H0 / 100) ** 2
 MNU = float(os.environ.get('MNU', '0.0'))         # sum of the neutrino masses, eV
 # ⛭⛭⛭ ** `93.14` IS A PHYSICS VALUE AND NOT A FITTED ONE, AND IT IS NOT CAMB's. ** eV per
 #   `omega_nu h^2`.  It carries the NON-INSTANTANEOUS-DECOUPLING distortion of the neutrino
-#   spectrum; the reference's own construction gives `92.98510750` (cc66's measurement), and
-#   `r7988` DERIVED the two values this instrument's own temperature and degeneracy admit --
+#   spectrum.
+#   ⚠⚠ ** THE REFERENCE'S FIGURE IS NOT ONE NUMBER, AND `92.98510750` IS NOT IT -- CORRECTED AT
+#     `r8028+60` ON `r8027` (69)'s RULING, WHICH THIS LINE'S OWN `r8026` OPENED. **  *Under the
+#     build the comparison actually runs (`_live.solve`: `num_massive_neutrinos=3`,
+#     `neutrino_hierarchy='normal'`, camb `2.0.4`) CAMB returns `93.035377` to `93.042077` eV per
+#     `omega_nu h^2` across the ladder of record's own five sums, DRIFTING with the sum -- and NO
+#     setting of that interface returns `92.98510750` at any rung, which `r8028`'s `⒝` enumerates
+#     rather than asserts.  That figure is `r7983`'s LADDER STATISTIC: the reciprocal mean of
+#     `omega_nu/Sigma` over four rungs of a `'degenerate'` build.  `r8028`'s `⒞` splits the
+#     `0.050270` eV between it and the live floor into the rung at `Sigma = 0.030`, which the
+#     comparison's own ladder does not carry (`74.7` per cent), and the build (`25.3` per cent);
+#     and cc66's own `r7983` had already recorded that ladder's non-constancy as a FAILED arm.*
+#   ⌗ `r7988` DERIVED the two values this instrument's own temperature and degeneracy admit --
 #   `94.064375` for instantaneous decoupling with three flavours and `92.704706` for the
-#   effective count carried on the NUMBER density -- and found the reference sits BETWEEN them,
-#   so the derivation is `1.81` times further from it than this literal.  ⛔ ** THE LITERAL
-#   THEREFORE STAYS, by `r7989`'s ruling 2, which WITHDREW `r7987`'s ruling 4. ** The remaining
-#   difference, `+0.166578` per cent in `omega_nu` per eV, is a RESCALE OF THE SIGMA AXIS
-#   between the two codes and not a disagreement about physics: it is recorded beside the limit
-#   of record rather than removed, and it is worth under `0.3` meV on a `156` meV limit.
+#   effective count carried on the NUMBER density -- and found the reference sits BETWEEN them.
+#   ** That clause SURVIVES the correction and is strengthened by it: ** the live interval is
+#   still bracketed, and the derivation is now `3.16` to `3.45` times further from it than this
+#   literal, where the superseded figure made it `1.81`.  ⛔ ** THE LITERAL THEREFORE STAYS, by
+#   `r7989`'s ruling 2, which WITHDREW `r7987`'s ruling 4. ** The remaining difference is a
+#   RESCALE OF THE SIGMA AXIS between the two codes and not a disagreement about physics, and
+#   because the reference's conversion DRIFTS the rescale is an INTERVAL rather than a pin:
+#   `+0.105246` to `+0.112455` per cent in `omega_nu` per eV on the ladder of record.  It is
+#   recorded beside the limit of record rather than removed, and it is worth `0.049` to `0.052`
+#   meV on the reference's `46.300` meV CMB-half crossing and `0.108` to `0.116` meV on this
+#   instrument's `102.786` -- so the conclusion the superseded figure served is unchanged.
 ONU = MNU / 93.14 / (H0 / 100) ** 2               # its late density parameter
 OCDM = OM - OB - ONU
 Ob_of = CubicSpline(eg, (OB / ag ** 3) / _rt)

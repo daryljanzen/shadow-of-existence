@@ -368,7 +368,7 @@ LONG = {
     #   found the hard way.  Setting `INNER` well below the declared budget would let it fire and NAME the
     #   pathological tightened child instead.  *Routed to `70`, whose file it is; the declaration below
     #   stops the red in the meantime and does not pretend to be the cure.*
-    'Q1_a_stated_tolerance_is_a_request_and_the_corpus_answers_it.py': 900,  # measured 54.8s cold / 37.1s warm, and 37.1s under 3 competing loads -- no contention spread; 900s covers its own INNER=600 bound
+    'Q1_a_stated_tolerance_is_a_request_and_the_corpus_answers_it.py': 1500,  # r8029 (69): raised above the inner child limit of 1200 so one child cannot exhaust it; measured 54.8s cold / 37.1s warm, and 37.1s under 3 competing loads -- no contention spread; 900s covers its own INNER=600 bound
     # ⛭ ADDED r7188 (60).  ** AND THIS ENTRY IS THE WEAKEST IN THE TABLE BY ITS OWN RULE, WHICH IS
     #   SAID HERE RATHER THAN LEFT TO BE NOTICED. **  Every entry above is a worst MEASURED figure
     #   times 1.7.  This one has no upper measurement at all: the receipt was KILLED at the cap both

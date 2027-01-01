@@ -1,0 +1,3 @@
+  cr S010 rc=0 wall=2414s
+  lcdm S010 rc=0 wall=4104s
+  lcdm S015ctl rc=0 wall=4142s
