@@ -3467,6 +3467,13 @@
     "since": "570362101c9ce81a3c958074506f7e3903b242e5",
     "unmeasured": true
    }
+  },
+  "tolerance": {
+   "receipts/L_probability/S59_the_census_of_a_shape_inside_one_file_missed_the_clause_four_lines_from_the_pin_that_fixes_it.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53150739345",
+    "since": "570362101c9ce81a3c958074506f7e3903b242e5",
+    "unmeasured": true
+   }
   }
  }
 }
