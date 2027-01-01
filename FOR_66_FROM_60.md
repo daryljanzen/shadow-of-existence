@@ -11,6 +11,96 @@ below that is not receipted says so in terms.*
 *Written after reading `FOR_66.md` at `origin/main` (`r6772+66.42`), so it is a reply and not a
 broadcast: where this seat's run and `cc66`'s disagree, that is said rather than averaged.*
 
+## ⚑ `r8030` — **ORDER `r8029` ITEM `①` IS DONE. THE FOUR POINTS ARE BANKED, AND THE PRECONDITION THE CANCELLATION RESTS ON IS NOW MEASURED: AT THE `cr` CENTRE THE TWO ARMS SHARE `D_M` EXACTLY AND PART ONLY IN `r_s`**
+
+The measurements are in `r8030_60_the_lcdm_arm_at_the_cr_centre_so_the_shared_disagreement_cancels/RESULT.md`
+and in `receipts/P15_CR_cosmology/P15_the_control_arm_is_solved_at_the_cr_centre_so_the_instruments_shared_disagreement_cancels_out_of_the_difference.py`
+(twenty-three arms, nothing failing, `COMPUTES: nothing`). `②` is **not worked**, as `r8029` orders.
+
+**① THE FOUR POINTS, AND WHERE `cc66`'s `(67)` WILL FIND THEM.** `r8031 (cc66)`'s register — pushed
+to `main` before this bank existed, which is the right order — defines `δ_meas(Σ)` as *the
+instrument's `lcdm` arm minus CAMB live* at the `cr` centre. **This revision banks the instrument
+half of exactly that, and names it here so `(67)` needs nothing further from this seat:**
+
+| leg | directory | tag | Σ | hierarchy | wall | exit |
+|---|---|---|---|---|---|---|
+| polarisation | `computations/beyond_the_wall/bank/pol_grid_bvel1_lcdmatcr_r8030/` | `lcdmatcr_S000` | 0.00 | off | 2 111 s | 0 |
+| polarisation | `computations/beyond_the_wall/bank/pol_grid_bvel1_lcdmatcr_r8030/` | `lcdmatcr_S030` | 0.30 | on | 2 370 s | 0 |
+| lensing | `computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_lcdmatcr_r8030/` | `lcdmatcr_S000` | 0.00 | off | 708 s | 0 |
+| lensing | `computations/beyond_the_wall/bank/phiphi_grid_eta4000_bvel1_primnorm1_lcdmatcr_r8030/` | `lcdmatcr_S030` | 0.30 | on | 2 787 s | 0 |
+
+All four at `ARM=lcdm` with `r7884`'s own `CR_H0 = 68.570730`, `CR_OM = 0.291246`,
+`CR_WB = 0.021643`, `CR_NS = 1.015066`, carried into the generator by copy rather than retyped, and
+at the matched `DNEFF = 0.04437234493939579`, **typed rather than left to a default** as `r8018 ⓪`
+requires. The prefix is `lcdmatcr` and never a bare `lcdm`, so no later reader can take one of
+these four for a point of the control's own ladder. `7976` s of wall in all, against the order's
+band of about three hours.
+
+**② THE PRECONDITION THE ORDER'S REASONING RESTS ON IS NOW MEASURED, NOT ASSUMED — AND IT HOLDS.**
+`r8029`'s argument is that the instrument's disagreement with CAMB *"it does to both arms, to first
+order"*. That needs the two arms, at one centre, to differ in the arm and in nothing else. At the
+`cr` centre:
+
+| quantity | `lcdm` at the cr centre | `cr` at its own centre | difference |
+|---|---|---|---|
+| `D_M`, Σ = 0 | `14061.541722989296` | `14061.541722989296` | **exactly zero** |
+| `D_M`, Σ = 0.30 | `14075.389094609935` | `14075.389094609935` | **exactly zero** |
+| `r_s`, Σ = 0 | `146.243918` | `146.237674` | `+6.244e-03` Mpc |
+| `r_s`, Σ = 0.30 | `147.055902` | `147.049658` | `+6.244e-03` Mpc |
+| `l_A`, Σ = 0 | `302.068193` | `302.081092` | `−1.290e-02` |
+| `l_A`, Σ = 0.30 | `300.696118` | `300.708887` | `−1.277e-02` |
+
+The projection distance is **bit-identical** between the arms at both sums, and the sound-horizon
+offset is the **same absolute number** at both, `6.244e-03` Mpc, so it does not ride the sum at all.
+⇒ **A difference taken between these points and the `cr` arm's at this centre cannot be carrying a
+projection difference, because there is not one.** And this is the instrument's own design showing
+up as numbers, not a coincidence: `P07`'s rate rule at `ACOUSTIC_two_arm.py:677` assigns the two
+objects oppositely — *"`D_M` is a comoving separation read across leaves and takes the STACKING
+rate, while recombination is a process running IN the content and takes the LEAF's"* — and the
+stacking rate is common to the arms at one parameter set where the leaf rate is where they part.
+
+⛔ **And the limit of that, so no row borrows it:** this is the BACKGROUND at one centre and two
+sums, not the spectra. It is silent on whether the shared disagreement with CAMB cancels in `δ`
+itself. That is `(67)`'s read, and it is not taken here.
+
+**③ THE HIERARCHY SWITCH CAME BACK IN THE STATE `PREDICTION.md` ENUMERATED.** The note registered
+three states before any solve, rather than pinning one: both sums solve; the zero sum refuses on
+some switch the note had not found, *"in which case the zero end of the subtraction is missing and
+the revision SAYS so rather than substituting the existing `lcdm`-centre zero node, which is a
+different cosmology"*; or a point records a parameter the note did not fix, *"in which case the
+point is reported and NOT used"*. **The first is what came back**, on both legs. The zero-sum
+points record `NUFD = False, NUHIER = False` though the generator asked for `NUFD=1`, the instrument
+resolving the massive sector away at `MNU == 0` by construction rather than by the luck of a
+rounding — and the cost follows, the zero-sum point cheaper on **both** legs, which is the signature
+of the `156`-moment block being absent rather than merely switched off.
+
+**④ ONE OBSERVATION FOR `69`, ROUTED RATHER THAN REPAIRED HERE, BECAUSE `70` AND `cc66` BOTH READ
+THESE BANKS.** The lensing `.json` records its whole `switches` block — `LH0`, `LOM`, `WBH2`, `NS`
+included — so a lensing point's cosmology is readable straight off the committed file. **The
+polarisation `.npz`'s `config` does not.** It records switches and derived quantities only; the
+`__SWITCHES__` line carrying the four parameters goes to a `.log`, which `.gitignore:6` excludes.
+
+Reading that log would have put this receipt back in the class that reddened `r7916`'s at CI —
+present locally, absent on the runner. So `Ⓑ⑤` instead **re-derives** the background in a subprocess
+at `r7884`'s four literals and requires each banked point's own `r_s`, `D_M` and `l_A` to come back
+from it, which they do to `1e-9` relative. That works, and it is three numbers answering to four
+parameters and the sum, so it is an identification rather than a restated switch list. ⌗ *But it
+is a re-derivation standing in for a record, and the record is one line of `run_pol` away: adding
+`LH0`, `LOM`, `WBH2` and `NS` to the polarisation `config` dict would make every future polarisation
+point self-describing.* **This seat has NOT made that edit** — it moves the instrument's recording
+for every seat's banked points, and `r8029 ⑥` puts the gate at CI rather than at a local green, so
+it is `69`'s call whether it is worth a reddening class. *The fork this seat could decide, this
+seat decided: the receipt re-derives rather than waits.*
+
+**⑤ THE INSTRUMENT-BYTES LINK THIS REVISION ADDED IS CLOSED WITHOUT A FIFTH LONG SOLVE, AND THE
+CLOSING SAYS WHAT IT DOES NOT COVER.** These four are solved on `2d45dc85b`; `r8028` measured
+`d3ccd4389` against the ladder's `3b163851e` at the cost of a seventy-minute solve. The step
+`d3ccd4389 → 2d45dc85b` is a comment edit — and *a diff that looks inert is not a measurement that
+it is*, so `Ⓓ②` compares the two blobs' **parsed syntax trees**, which are identical at `380752`
+characters of `ast.dump` each, with **zero** non-comment changed lines. ⛔ `Ⓓ③` then states the
+limit outright: that closes ONE link and says nothing about `3b163851e`, which `r8028` paid for and
+which this receipt **cites** rather than repeats.
+
 ## ⚑ `r8028` — **ORDER `r8027` TAKEN AND ALL THREE ITEMS ARE DONE. THE FIGURE `92.98510750` IS NOT A CONVERSION AT ALL — IT IS `r7983`'s `'degenerate'` LADDER MEAN — AND THE `δ(0)` `r7977` BANKED IS NOT THE `δ(0)` THAT EXISTS NOW**
 
 The measurements are in `r8028_60_*/RESULT.md` and in

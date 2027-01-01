@@ -260,6 +260,14 @@ _MARKERS = {
     #   writes the superscript: the same label in a second spelling, which is exactly how a
     #   family-shaped table gets a hole.  Translated to its family's form, not to nothing.
     '\u0299': '\\textsuperscript{b}',
+    # ⛭ r8030: U+2016, the DOUBLE VERTICAL LINE, found by check_glyph_coverage the first time a row
+    #   quoted a WHITENED NORM in the source (`‖R‖ ≤ 0.35 ‖δ_meas‖`).  It is real mathematics, so it
+    #   survives as mathematics rather than as nothing.  ** And it is translated to the spelling the
+    #   corpus ALREADY uses, not to a new one: ** `\\|` appears 889 times against 107 for the
+    #   `\\lVert`/`\\rVert` pair, and `\\|` is self-pairing where that pair is not -- which is what a
+    #   table keyed on ONE character can honour.  *The hole this table keeps growing is the same mark
+    #   in a second spelling, so the choice is made by counting the tree, not by taste.*
+    '\u2016': '\\ensuremath{\\|}',
 }
 for _k, _v in _MARKERS.items():
     _UNI.setdefault(_k, _v)
