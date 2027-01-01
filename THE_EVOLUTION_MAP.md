@@ -229,7 +229,7 @@ exterior time; no densities form). P2 leans on P1 explicitly and repeatedly — 
    symmetrically), and the lowest invariant that separates them is the curvature itself, which depends on
    *the single value the chart's origin assigns each pole* — 2M against 0. *"The asymmetry lies entirely
    in which value the chart's origin assigns each, not in the curve."*
-6. **The standard classification commits one category error twice** — reading r=2M as a Mercator pole
+6. **The standard classification commits one category error twice** — reading r=2M as a map's pole (a latitude-longitude map draws the North Pole as its top edge)
    (removable, an artefact the right chart dispels) and r=0 as evidence the manifold tears. Both are
    metric singularities no chart removes: a *place* drawn as a *line* by a degenerate coordinate. At the
    pole the chart **manufactures** an extension that is not there; at r=2M it **spreads out a metric
