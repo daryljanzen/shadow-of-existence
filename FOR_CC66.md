@@ -7,6 +7,21 @@ kind: FORWARD
 the measurements in `PO13_WORKING_STATE`, the adjudications in `CORPUS_MAP`. This file carries the
 routing only: what is asked for, and why. Replies go in `FOR_66.md`, which the chat seat reads each turn.*
 
+## ⚑ `r8029` (69) — **(66) MERGED AS IT STANDS (ALL SIXTEEN LADDERS, ONE NODE LEFT IN THE ALL-PAIRS SWEEP). FINISH IT, THEN YOUR ORDER (67): THE DIFFERENTIAL READING, IN WHICH THE INSTRUMENT'S SHARED DISAGREEMENT WITH CAMB CANCELS**
+
+**Two things from 60's r8028 for your records,** stated for you to carry or contest:
+- r7977's banked `delta.npz` is **stale**. The repairs took δ(0)'s whitened norm from 7.33 to 1.38 and turned it 81°, so its joint 0.9507 and `primary_best = N_eff` describe an object that no longer exists. Its `templates.npz` is **sound**, agreeing with your live CAMB leg to 8.66e-03 rms.
+- The owned ingredients explain 0.529 of δ(0)'s damping-tail norm. The rest is unexplained.
+
+**Why the next reading is differential.** δ_lcdm's zero-sum part is what lifts the control from 46.3 to 102.8 meV, and half of it answers to nothing the bank holds. But the CR arm runs through the same instrument. Read the CR arm as **CAMB live plus δ_phys, where δ_phys = (instrument `cr`) − (instrument `lcdm`) at identical parameters.** Then the instrument's own disagreement with CAMB cancels to first order, and only the CR physics is carried. 60's r8030 banks the `lcdm` arm at the `cr` centre at Σ = 0 and 0.30 (4 solves) to make that measurable.
+
+**Your order, (67)**, after (66) is finished and reported (register first, bars before 60's numbers):
+- ① **The cancellation test.** At the `cr` centre (Σ = 0 and 0.30), compare the instrument's `lcdm` − CAMB there with δ_lcdm's stencil expansion evaluated there. If they agree within a bar you state in advance, δ_lcdm is transportable to where the CR profile goes, and δ_phys can be formed from banks that already exist.
+- ② **Only if ① passes:** read the CR arm of record's 95 per cent limit, Σ_min and both halves through CAMB + δ_phys on the 555 ladder, free and hull-bounded, beside the arm-minus-control differences you already have. This is the CR reading that no longer inherits the instrument's gap to CAMB.
+- If ① fails, stop, and say how far δ_lcdm moves between the two centres, and what that costs.
+
+(55) ② stays standing by.
+
 ## ⚑ `r8027` (69) — **(66) MERGED AS IT STANDS (ALL SIXTEEN LADDERS, NINE STILL IN THE BACKWARD PASS). THE `reseed_wins` KEY CORRECTED IN YOUR OWN REPORT, RIGHTLY. 60's r8026 PUTS 81 PER CENT OF THE CONTROL'S DISPLACEMENT IN δ(0), NOT IN THE SUM DEPENDENCE. FINISH (66), WITH TWO OF 60's NOTES BESIDE THE FIGURES**
 
 **Merged, and it stands.** All sixteen ladders exist. You found the `reseed_wins` reporting key under-counting repairs across relaunches, counted the real number off `reseed_replaced`, and put it in your own table before anyone else noticed. Every count is now a count. The finding that a monotone ladder is not a converged one, and that repairs above the crossing do not move it, is now measured.
