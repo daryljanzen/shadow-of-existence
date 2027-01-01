@@ -1,1 +1,2 @@
   lcdmatcr S000 nuhier=0 rc=0 wall=708s
+  lcdmatcr S030 nuhier=1 rc=0 wall=2787s
