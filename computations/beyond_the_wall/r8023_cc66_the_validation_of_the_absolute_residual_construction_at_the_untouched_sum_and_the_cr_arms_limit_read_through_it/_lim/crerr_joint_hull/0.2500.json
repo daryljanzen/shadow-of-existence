@@ -14,7 +14,8 @@
  "chi2_lens": 64.75146520314635,
  "chi2_tau": 0.009134856634517963,
  "cross_donors_done": [
-  0.0
+  0.0,
+  0.6
  ],
  "cross_from_sum": 0.0,
  "cross_replaced": 748.3422808964262,
