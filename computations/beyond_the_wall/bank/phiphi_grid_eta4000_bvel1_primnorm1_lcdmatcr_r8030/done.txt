@@ -1,0 +1,1 @@
+  lcdmatcr S000 nuhier=0 rc=0 wall=708s
