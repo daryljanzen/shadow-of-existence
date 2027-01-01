@@ -20,6 +20,8 @@
  "pass1": 716.7622344481503,
  "pass2": 716.7621965154049,
  "rdrag": 148.47985136756895,
+ "reseed_backward_chi2": 716.763179686789,
+ "reseed_done": true,
  "restart_helped": true,
  "start": [
   -0.7953277835660413,
