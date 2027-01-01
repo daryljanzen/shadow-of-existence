@@ -338,9 +338,19 @@
     "since": "e30e1bf5d8378b4b4b73b5cc4afab62d2f9cf251",
     "unmeasured": true
    },
+   "receipts/L211_closure_adjacency/A1_the_venue_question_dissolves_and_curvature_remains.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
    "receipts/L211_closure_adjacency/A3_the_second_free_function_is_where_the_progenitor_route_lives.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53002421453",
     "since": "e30e1bf5d8378b4b4b73b5cc4afab62d2f9cf251",
+    "unmeasured": true
+   },
+   "receipts/L213_external_constraint/Y1_supplying_the_requirement_made_it_an_ADD.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
     "unmeasured": true
    },
    "receipts/L218_reader_package/C2_the_rule_is_enforceable_and_enforceable_means_severe.py": {
@@ -356,6 +366,26 @@
    "receipts/L220_arrival_paths/V2_the_arrival_path_admits_no_metric.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
+    "unmeasured": true
+   },
+   "receipts/L221_quark_lepton/C2_gradings_become_fields_by_being_a_kernel.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
+   "receipts/L221_quark_lepton/P14_the_three_bridges_off_the_grading_all_land_on_the_same_ceiling.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
+   "receipts/L221_quark_lepton/Q1_the_missing_operator_and_the_higgs_identification_are_one_gap.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B10_po2_resemblance_is_now_a_construction.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
     "unmeasured": true
    },
    "receipts/L221_the_bridge/B11_three_triples_two_identifications.py": {
@@ -428,6 +458,11 @@
     "since": "45eadd00b8e5b9b3bc543e4ffec2de4ba41d30a1",
     "unmeasured": true
    },
+   "receipts/L221_the_bridge/B42_the_route_was_taken_and_p14_is_the_work.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
    "receipts/L221_the_bridge/B47_the_wall_is_exactly_critical.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53153953342",
     "since": "8c919a7778b9131023965025a0ecf82172be0fae",
@@ -443,6 +478,11 @@
     "since": "45eadd00b8e5b9b3bc543e4ffec2de4ba41d30a1",
     "unmeasured": true
    },
+   "receipts/L221_the_bridge/B56_it_is_lambda_8_not_a_coupling.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
    "receipts/L221_the_bridge/B59_the_routes_are_enumerable_and_one_is_absent.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52608552405",
     "since": "6530630726908c7a240422eec5a9f416edce6af8",
@@ -451,6 +491,21 @@
    "receipts/L221_the_bridge/B61_the_walls_do_not_cover_the_spectral_route.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/52805853334",
     "since": "45eadd00b8e5b9b3bc543e4ffec2de4ba41d30a1",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B64_the_composite_route_does_not_close.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B7_two_unbuilt_sectors_not_one.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
+    "unmeasured": true
+   },
+   "receipts/L221_the_bridge/B9_po3_why_is_answered_dimensionally.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53190129703",
+    "since": "1302893a212a2ac0acccc0756d3133f3e70e0c39",
     "unmeasured": true
    },
    "receipts/L230_computes_convention/C1_the_uptake_is_falling_and_this_line_is_why.py": {
