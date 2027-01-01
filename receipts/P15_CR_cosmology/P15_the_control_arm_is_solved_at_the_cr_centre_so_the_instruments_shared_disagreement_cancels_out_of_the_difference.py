@@ -165,12 +165,14 @@ def main():
     POLF = {t: os.path.join(POL, 'lcdmatcr_%s.npz' % t) for t, _, _ in SUMS}
     PPF = {t: os.path.join(PPG, 'lcdmatcr_%s.json' % t) for t, _, _ in SUMS}
     missing = [p for p in list(POLF.values()) + list(PPF.values()) if not os.path.exists(p)]
+    # ⛭ ONE arm with a COMPUTED verdict rather than two branches each asserting a literal:
+    # `arm(..., True)` in the else-branch is an assertion that cannot fail where the gate reads it,
+    # and the fact that the other branch would have failed is not visible to a static read.
+    arm('Ⓩ all four points of the order are banked', not missing,
+        ('%d missing: %s' % (len(missing), ', '.join(os.path.basename(q) for q in missing)))
+        if missing else 'two polarisation, two lensing, at Σ = 0.00 and Σ = 0.30')
     if missing:
-        arm('Ⓩ all four points of the order are banked', False,
-            '%d missing: %s' % (len(missing), ', '.join(os.path.basename(p) for p in missing)))
         return 1
-    arm('Ⓩ all four points of the order are banked', True,
-        'two polarisation, two lensing, at Σ = 0.00 and Σ = 0.30')
 
     G = src(GEN)
     CENTRE = centre_from_r7884(R84GEN)
@@ -401,6 +403,41 @@ def main():
         and not glob.glob(os.path.join(r30, '*limit*'))
         and '0.471' in src(os.path.join(r30, 'PREDICTION.md')),
         'the scope header is `COMPUTES: nothing` and PREDICTION.md carries the open number')
+
+    # --------------------------------------------------- Ⓖ the figures the INDEX row prints
+    # ⛭ `check_figures_pinned`'s rule: a figure a citing sentence prints must FAIL its receipt if it
+    # were wrong.  Ⓐ and Ⓑ above compare one READ value against another READ value -- banked against
+    # re-derived -- which is the stronger check of the two, but it is invariant under both sides
+    # moving together, so it does NOT pin the DIGITS the row prints.  ** This block does, and it is
+    # the one place in this receipt where the centre's digits are written out. **  That does not undo
+    # `Ⓐ①`: the centre still TRAVELS by copy, generator to generator, and what is typed here is a
+    # pin on the row, not a source the generator reads.
+    # ⌗ Each pin is written as `abs(read − printed) < tol`, one figure at a time, because that is a
+    #   form the gate can SEE -- a tuple compared against a local list is a pin a reader can follow
+    #   and a static check cannot, and a gate that cannot see a pin is a gate the pin does not answer.
+    print('\n  Ⓖ  THE FIGURES THE INDEX ROW PRINTS, PINNED TO THEIR OWN DIGITS')
+    print('  ' + '-' * 98)
+    _h0, _om, _wb, _ns = (float(CENTRE[0]), float(CENTRE[1]), float(CENTRE[2]), float(CENTRE[3]))
+    arm('Ⓖ① the four centre digits the row prints are the four `r7884` carries -- `H0 = 68.570730`, '
+        '`Ω_m = 0.291246`, `ω_b = 0.021643`, `n_s = 1.015066` -- so a row that printed a different '
+        'centre would fail here',
+        abs(_h0 - 68.570730) < 5e-07 and abs(_om - 0.291246) < 5e-07
+        and abs(_wb - 0.021643) < 5e-07 and abs(_ns - 1.015066) < 5e-07,
+        'r7884 gives %s' % ' '.join(CENTRE))
+    _dm0 = float(PZ['S000']['D_M'])
+    _dm3 = float(PZ['S030']['D_M'])
+    arm('Ⓖ② and the two projection distances the row prints, `14061.541722989296` at `Σ = 0` and '
+        '`14075.389094609935` at `Σ = 0.30`, are the banked ones to every digit it shows -- which is '
+        'what makes the row`s claim of a BIT-IDENTICAL `D_M` between the arms a statement a reader '
+        'can check rather than one they must take',
+        abs(_dm0 - 14061.541722989296) < 1e-09 and abs(_dm3 - 14075.389094609935) < 1e-09,
+        'banked %.12f and %.12f' % (_dm0, _dm3))
+    arm('Ⓖ③ the larger sum the row names is the sum both legs were solved at, printed as the row '
+        'prints it',
+        all(abs(float(PC[t]['MNU']) - sm) < 1e-12 for t, sm, _ in SUMS)
+        and abs(float(PC['S030']['MNU']) - 0.30) < 1e-12,
+        'S000 %g | S030 %g, the row printing 0.30' % (float(PC['S000']['MNU']),
+                                                      float(PC['S030']['MNU'])))
 
     print('\n  %d arm(s), %d failed' % (len(_RAN), len(fails)))
     if fails:
