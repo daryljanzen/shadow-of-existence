@@ -3169,16 +3169,5 @@
     "unmeasured": true
    }
   }
- },
- "claude/shadow-of-existence-setup-6awafl": {
-  "suite": {
-   "receipts/P15_CR_cosmology/P15_the_reference_has_no_single_conversion_the_banked_figure_is_a_degenerate_ladder_mean_and_half_the_tails_delta_zero_answers_to_no_ingredient_the_bank_holds.py": {
-    "gates": [
-     "\u24b6\u2463"
-    ],
-    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53176048785",
-    "since": "443fee763dbaf07358002e5fc89a81b4e72c4e32"
-   }
-  }
  }
 }
