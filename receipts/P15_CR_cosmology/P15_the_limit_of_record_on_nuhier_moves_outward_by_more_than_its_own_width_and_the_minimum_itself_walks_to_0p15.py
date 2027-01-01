@@ -229,8 +229,17 @@ check('Ⓓ⑤ the `93.14`/`92.985` axis note is carried beside every figure: the
       '%.5f meV against %.5f' % (_resc, abs(_tot)))
 _here = float(REC['axis_note']['ev_per_omnuh2_here'])
 _camb = float(REC['axis_note']['ev_per_omnuh2_reference'])
+#: ⚠ ** `92.98510750` IS NO LONGER CALLED THE REFERENCE'S OWN -- CORRECTED AT `r8028+60`, ON
+#:   `r8027` (69)'s RULING. **  *It is `r7983`'s LADDER STATISTIC (the reciprocal mean of
+#:   `ω_ν/Σ` over four rungs of a `'degenerate'` build), and the reference's actual conversion
+#:   under the build this limit's comparison runs is `93.035377` to `93.042077`, drifting with Σ.
+#:   The banked value below is NOT edited: it is what this revision read, and a revision
+#:   directory is a record.  What is corrected is the SENTENCE, which called a ladder statistic
+#:   the reference's own figure -- and the axis note it carries is now an INTERVAL.*
 check('Ⓓ⑤ᵇ and the two axes are named, not implied: `93.14000` eV per `ω_ν h²` on this side '
-      'against the reference`s own `92.98510750`',
+      'against the `92.98510750` this revision read -- `r8028` corrects what that figure IS '
+      '(`r7983``s ladder statistic, not the reference`s conversion, which is `93.035` to '
+      '`93.042` and drifts) and the banked value stays as the record of what was read',
       abs(_here - 93.14) < 5e-06 and abs(_camb - 92.98510750) < 5e-07,
       '%.5f against %.8f' % (_here, _camb))
 

@@ -231,8 +231,17 @@ def main():
       abs(float(V['T_nu0_eV']) - (1.6763891605e-04)) < (5e-14)
       and abs(float(V['fd_number_integral_vs_3zeta3_over_2']) - (1.0)) < (1e-12),
       'n per flavour %.6e per cubic metre' % V['n_one_flavour_per_m3'])
+    #: ⚠ ** CORRECTED AT `r8028+60`, ON `r8027` (69)'s RULING: the `92.98510750` these three sit
+    #:   against is `r7983`'s LADDER STATISTIC, not the reference's conversion. **  *The reference's
+    #:   own conversion under the build the comparison runs is `93.035377` to `93.042077`, drifting
+    #:   with Σ.  ** The CLAUSE this arm reasons from is unharmed and is in fact stronger: ** the
+    #:   reference still sits BETWEEN `94.064375` and `92.704706`, and against the re-measured
+    #:   interval the derivation is `3.16` to `3.45` times further from it than the coded literal
+    #:   rather than `1.81`.  The banked values are the record and are not edited.*
     g('Ⓥ② the three figures: 94.064375 at three flavours (+1.160689 per cent), 92.704706 on the '
-      'instrument`s own N_eff (-0.301555 per cent), against the reference`s 92.98510750',
+      'instrument`s own N_eff (-0.301555 per cent), against the 92.98510750 this revision took '
+      'for the reference -- `r8028` re-measures that at 93.035 to 93.042 and the bracketing, '
+      'which is what this arm reasons from, holds either way',
       abs(float(_3['eV_per_omnuh2']) - (94.064375)) < (5e-6)
       and abs(float(_3['gap_to_reference_per_cent']) - (1.160689)) < (5e-6)
       and abs(float(_n['eV_per_omnuh2']) - (92.704706)) < (5e-6)
@@ -241,8 +250,9 @@ def main():
       'the reference sits BETWEEN the two constructions this instrument admits')
     _cg = 100.0 * (V['coded'] / V['reference'] - 1.0)
     g('Ⓥ③ ⛔ and the coded 93.14 sits +0.166578 per cent away where the derivation sits -0.301555, '
-      'so adopting the derivation would move the conversion AWAY by a factor of 1.81 — which is why '
-      'the record says it was not adopted',
+      'so adopting the derivation would move the conversion AWAY by a factor of 1.81 on the figure '
+      'read here — which is why the record says it was not adopted, and `r8028``s re-measurement '
+      'makes that factor 3.16 to 3.45, so the ruling is reinforced and not disturbed',
       abs(float(_cg) - (0.166578)) < (5e-6)
       and abs(abs(float(_n['gap_to_reference_per_cent'] / _cg)) - (1.81)) < (5e-3)
       and W['conversion_adopted'] is False,
@@ -276,8 +286,9 @@ def main():
       abs(float(DEAD_DENOM) - (0.6166)) < (5e-5)
       and abs(float(DEAD_EXP) - (0.9052)) < (5e-5),
       'the fit has t^-0.6166 / (1 + 0.6703 t^0.53)')
-    g('Ⓟ④ the conversion`s figures: 94.064375, 92.704706, 93.14, 92.98510750, +1.160689, '
-      '-0.301555, +0.166578 and 1.81',
+    g('Ⓟ④ the conversion`s figures AS THIS REVISION READ THEM: 94.064375, 92.704706, 93.14, '
+      '92.98510750, +1.160689, -0.301555, +0.166578 and 1.81 -- the last three superseded for the '
+      'LIVE reference by `r8028` and pinned here as the record',
       abs(float(_3['eV_per_omnuh2']) - (94.064375)) < (5e-6)
       and abs(float(_n['eV_per_omnuh2']) - (92.704706)) < (5e-6)
       and abs(float(V['coded']) - (93.14)) < (5e-3)
