@@ -4542,6 +4542,11 @@
     "since": "cc04a120c77121199095c1b1cdba148f821a2562",
     "unmeasured": true
    },
+   "receipts/P15_CR_cosmology/P15_the_lensing_normalisation_is_repaired_from_each_grids_own_declaration_and_the_re_read_limit_moves_the_wrong_way.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53157709817",
+    "since": "8286b6c4a21c1d748526ff41115043d5efdd6569",
+    "unmeasured": true
+   },
    "receipts/P15_CR_cosmology/P15_the_likelihood_pair_is_another_instruments_and_the_crossing_run_needed_a_missing_knob.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53152461023",
     "since": "7025792e5c6344eff3b40e50577249300149871a",
@@ -4610,6 +4615,11 @@
    "receipts/P15_CR_cosmology/P15_the_phase_is_already_carried_into_the_projections_variable_and_the_two_statements_of_the_sound_horizon_agree_identically.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53154067555",
     "since": "cc04a120c77121199095c1b1cdba148f821a2562",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_phase_slope_does_not_separate_the_loading_from_the_driving_because_a_primordial_tilt_moves_it_as_much_as_the_baryon_density_and_the_clean_lever_is_not_banked.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53157709817",
+    "since": "8286b6c4a21c1d748526ff41115043d5efdd6569",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_phase_systematic_leaves_the_step_standing_and_carries_a_third_of_the_retention_slope_through_a_phase_drift_between_the_sources.py": {
@@ -4690,6 +4700,11 @@
    "receipts/P15_CR_cosmology/P15_the_second_read_confirms_the_anchored_self_ruler_and_the_pure_offset_but_the_rounding_changes_which_parameter_the_two_agree_least_about.py": {
     "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53154067555",
     "since": "cc04a120c77121199095c1b1cdba148f821a2562",
+    "unmeasured": true
+   },
+   "receipts/P15_CR_cosmology/P15_the_sections_opening_figures_on_the_one_rate_and_the_published_comb_is_298_5_not_298_94.py": {
+    "run": "https://github.com/daryljanzen/shadow-of-existence/actions/runs/53157709817",
+    "since": "8286b6c4a21c1d748526ff41115043d5efdd6569",
     "unmeasured": true
    },
    "receipts/P15_CR_cosmology/P15_the_segments_conformal_length_is_the_closed_form_of_the_papers_own_integral_and_the_two_damping_rates_differ_by_the_sound_speed.py": {
