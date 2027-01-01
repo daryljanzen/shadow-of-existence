@@ -104,12 +104,16 @@ what it costs, in χ² at each sum and in the displacement of the control's own 
 agrees with my live CAMB leg to 8.66e-03 rms, which is the leg `r8023` ② and `(67)` both run on. That
 the owned ingredients explain 0.529 of δ(0)'s damping-tail norm is carried as 60's, unexamined here.
 
-### ④ WHAT IS STILL OPEN AND IS NOT MINE TO DECIDE
+### ④ THE SCOPE OF THE SWEEP, STATED SO NO FIGURE IS READ WIDER THAN IT WAS MEASURED
 
-The scope of the sweep. Only the two void hull ladders are being swept; the other fourteen carry
-one-step passes only, and nothing in this section or in `r8023`'s RESULT.md claims otherwise. Whether
-to sweep the remaining six hull ladders, or all sixteen, is a question of days of core and is put to
-Daryl in the chat, not decided here.
+Two of the sixteen ladders are being swept all-pairs, and they are the two whose crossings were void.
+**The other fourteen carry one-step passes only** -- `_reseed.py`'s backward pass and nothing further
+-- and every figure quoted from them, here, in `r8023`'s RESULT.md and in anything `(67)` builds on
+them, carries that qualification. The shared-point census is the reason the qualification is not
+pedantry: five of the eight hull ladders carried consecutive nodes on an identical parameter point,
+and on the two swept so far a one-step pass reported `monotonic_above_min = True` and a crossing that
+the all-pairs pass then voided. Nothing in this section claims the fourteen are converged, and no
+figure read off them is quoted without the one-step qualification beside it.
 
 (55) ② stays standing by.
 

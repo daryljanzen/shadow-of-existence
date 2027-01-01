@@ -16,7 +16,9 @@
  "cross_donors_done": [
   0.0,
   0.03,
-  0.06
+  0.06,
+  0.1,
+  0.6
  ],
  "cross_from_sum": 0.06,
  "cross_replaced": 739.0221212852125,
