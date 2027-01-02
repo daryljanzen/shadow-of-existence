@@ -15,6 +15,246 @@ number is named here on purpose: a number in a header is a copy of a fact that m
 ⌗ *PR #223, #236, #240, #246, #249, #256, #261, #267, #273, #274, #277, #282, #283, #286, #290, #293 and #364 are all MERGED; a merged PR cannot carry new work, so each round's follow-on
 opens a fresh one on the same branch. **The live PR number is the one on this line and nowhere else.***
 
+## r8029+cc66.2 — ⚑ **(66) IS FINISHED: BOTH VOID LADDERS ARE SWEPT, EVERY NODE OF THE TWENTY-SIX MOVED, AND THE RECEIPT AND INDEX ROW ARE MINTED. (67) IS REGISTERED AND WAITING ON `r8030`**
+
+**Everything below is committed and pushed on the branch, in the live draft PR named on this file's header
+line.** `r8029` merged `(66)` as it stood and ordered it to completion, then `(67)`. It is complete.
+
+### ⓪ THE CORRECTION TO THE ORDER'S HEADING, WHICH IS NOW SETTLED
+
+`r8029`'s heading reads *"ALL SIXTEEN LADDERS, ONE NODE LEFT IN THE ALL-PAIRS SWEEP"*. There were
+**seven** — one on `crerr_cmb_hull` and six on `crerr_joint_hull`, the joint ones costing about twice the
+CMB ones per node because the joint half carries nine lensing bandpowers in every χ² call. All seven have
+since run. Both ladders now read `cross_complete: true` and `cross_wins_total: 13`.
+
+### ① WHAT THE SWEEP MEASURED, ON BOTH LADDERS
+
+| | `crerr_cmb_hull` | `crerr_joint_hull` |
+|---|---|---|
+| one-step crossing (VOID) | 124.086 meV | 54.433 meV |
+| one-step Σ_min | 0.1000 eV | 0.0000 eV |
+| one-step `monotonic_above_min` | false | false |
+| **all-pairs crossing** | **273.190 meV** | **115.618 meV** |
+| **all-pairs Σ_min** | **0.2000 eV** | **0.0300 eV** |
+| all-pairs `monotonic_above_min` | true | true |
+| **nodes displaced by a far start** | **13 of 13** | **13 of 13** |
+| largest single fall | 55.85 χ² at Σ = 0.6000 | **161.70 χ²** at Σ = 0.6000 |
+| ratio to the void reading | **2.20** | **2.12** |
+
+**Every node of all twenty-six moved**, and the two void readings understated their limits by almost the
+same factor from the same cause. That is what makes the cause structural and not a pair of accidents.
+
+`error_max_sigma` 0.1249 at `H0m_S015`, `tau_built` 0.054 and `zero_delta` false are unchanged by the
+sweep, as they must be: the sweep moves only where the profiler starts, never a definition.
+
+**The finished `crerr_cmb_hull` ladder**, χ² of `Model6`: 0.0000:680.361, 0.0300:679.729, 0.0600:675.300,
+0.1000:670.768, 0.1500:664.588, **0.2000:660.938**, 0.2500:661.640, 0.3000:665.969, 0.3750:675.410,
+0.4000:678.686, 0.5000:705.409, 0.5250:708.735, 0.6000:734.521.
+
+**The finished `crerr_joint_hull` ladder:** 0.0000:709.596, **0.0300:708.050**, 0.0600:708.420,
+0.1000:709.602, 0.1500:713.311, 0.2000:719.621, 0.2500:727.470, 0.3000:738.810, 0.3750:763.822,
+0.4000:774.375, 0.5000:825.963, 0.5250:841.292, 0.6000:892.172.
+
+### ①⒝ ⛔ **A CLAIM I MADE IN `r8029+cc66.1` IS CORRECTED HERE AGAINST THE RECORD, BEFORE IT IS QUOTED**
+
+That section said the winning basin sits six to eight steps below the node and **the nearest neighbour is
+never the best donor**. Checking `cross_from_sum` across all twenty-six nodes before minting the receipt
+shows the second half of that is false. The final winning donor's step, rung by rung up each ladder:
+
+| | rung 1 … 13 |
+|---|---|
+| `crerr_cmb_hull` | +6 +5 +8 −1 −2 −2 −2 −4 −5 −6 −7 −8 −10 |
+| `crerr_joint_hull` | +10 +9 −1 −3 −3 −1 −3 −5 −8 −6 −10 −10 −12 |
+
+The bottom rungs draw from **above**, not below, and |step| = 1 at **three of the twenty-six** — so the
+nearest neighbour IS the best donor at three nodes. What is true, and is what the finding needed, is
+narrower and stronger: **`+1` is absent from all twenty-six steps** — read off every node's own
+`cross_from_sum` key on both ladders, thirteen nodes each, which is the complete record of which donor
+won where and is the same record the table above is printed from — so the single donor `_reseed.py` can reach is the best
+donor at none of the twenty-six. |step| ≥ 4 at **17 of 26**. `RESULT.md` ⑧ and the receipt's `Ⓕ③` both
+carry it in that form, and the receipt's own stem records that its first form was the wrong one.
+
+⌗ And the same caveat that applies to `cross_replaced` applies to `cross_from_sum`: donors are tried
+farthest-first and a node can be taken several times, so both hold the **last** win. The void crossings
+are therefore not pinned anywhere and are not printed in the INDEX row — they live in the commit history
+and in `RESULT.md` ⑧.
+
+### ② ALL SIXTEEN LADDERS, EACH MARKED WITH THE PASS IT CARRIES
+
+| variant | Σ_min | 95 % crossing | worst x₄ | pass |
+|---|---|---|---|---|
+| `camb_cmb_free` | 0.0000 | **46.300** meV | 1.186 | one-step |
+| `camb_cmb_hull` | 0.0000 | 57.823 meV | 0.670 | one-step |
+| `camb_joint_free` | 0.0000 | **36.477** meV | 1.110 | one-step |
+| `camb_joint_hull` | 0.0000 | 52.783 meV | 0.651 | one-step |
+| `cr_cmb_free` | 0.0300 | 153.008 meV | 2.295 | one-step |
+| `cr_cmb_hull` | 0.2000 | 239.342 meV | 0.865 | one-step |
+| `cr_joint_free` | 0.0000 | 33.125 meV | 2.205 | one-step |
+| `cr_joint_hull` | 0.0000 | 54.021 meV | 0.959 | one-step |
+| `crerr_cmb_free` | 0.0600 | 175.013 meV | 2.266 | one-step |
+| `crerr_cmb_hull` | 0.2000 | **273.190** meV | 0.929 | **ALL-PAIRS** |
+| `crerr_joint_free` | 0.0000 | 34.015 meV | 2.172 | one-step |
+| `crerr_joint_hull` | 0.0300 | **115.618** meV | 0.946 | **ALL-PAIRS** |
+| `lcdm_cmb_free` | 0.0000 | 102.786 meV | **1.350** | one-step |
+| `lcdm_cmb_hull` | 0.0300 | 95.082 meV | 0.640 | one-step |
+| `lcdm_joint_free` | 0.0000 | 82.087 meV | **1.327** | one-step |
+| `lcdm_joint_hull` | 0.0300 | 87.703 meV | 0.657 | one-step |
+
+**The protocol is exonerated to 0.253 meV:** `camb_cmb_free` re-profiled live through this reader lands at
+46.300 against `_limit.py`'s own `REF_CMB_HALF = 46.552628`, a twentieth of the mask's 5.1135. Every
+displacement is δ's and not the reader's.
+
+⛔ **But the two δ ≡ 0 controls do not agree with each other**: 46.300 on the CMB half against 36.477 with
+the nine bandpowers in, **9.822 meV apart**. An earlier section of mine said they agreed to 0.462 meV;
+that was withdrawn when the backward pass moved both, and the displacement is the lensing half's, not δ's.
+
+**(z) is REFUTED at 56.233 meV** and the bar's premise was my own mistake — δ_lcdm is *defined* as the
+instrument's gap to CAMB. Switching δ from zero to δ_lcdm with the protocol fixed moves the read 56.486
+meV, and `r8026` puts four fifths of that in δ(0), where neither code has a massive neutrino. **`r8025`'s
+line that a residual that small can only double a limit through its Σ-dependence is false and is not
+repeated in any document of mine.**
+
+**(aa) HOLDS in all four comparisons and the sign reverses between the halves:** cr − lcdm is +50.222 meV
+on the CMB half free and +144.260 under the hull, against **−48.962** meV on the joint half free and
+−33.682 under it. The two free displacements agree in size to a quarter of the mask and point opposite
+ways, so which arm looks more constrained is decided entirely by whether the lensing half is in.
+
+**The arm-minus-control differences**, against the δ ≡ 0 control of the same half and bound:
+
+| | CMB free | CMB hull | joint free | joint hull |
+|---|---|---|---|---|
+| cr − camb | +106.709 | +181.519 | −3.352 | +1.238 |
+| lcdm − camb | +56.486 | +37.259 | +45.609 | +34.920 |
+| crerr − camb | +128.713 | **+215.368** | −2.462 | **+62.835** |
+
+⚠ The two in bold are a **swept arm against an unswept control** and are quoted only with that asymmetry
+named. Before the sweep they read +66.264 and +1.650, off ladders whose crossings were void.
+
+### ②⒝ `r8027`'s TWO ADDITIONS, CARRIED INTO EVERY FIGURE ABOVE
+
+- **The hull-bounded `lcdm` reads are printed beside every free one**, because the control's own free
+  profile reaches x₄ = **1.350** on the CMB half and **1.327** on the joint one — outside the unit cell
+  the coefficients were measured in, at every sum. So: **95.082 beside 102.786**, **87.703 beside
+  82.087**. ⌗ And the bound moves the control in OPPOSITE directions in the two halves — down 7.704 meV on
+  the CMB half, up 5.616 on the joint one — so *"the hull read is the conservative one"* is true of the
+  `cr` arm and is **not** a general rule. That is new with this reading.
+- **The two codes' lensing sum responses part by 9.3 to 14.2 per cent at every sum**, against a twelfth of
+  a sigma in the CMB half. Every joint figure above — 36.477, 52.783, 33.125, 54.021, 34.015, 115.618,
+  82.087, 87.703 and every difference built on them — is read through that disagreement, which is why the
+  joint numbers are printed behind the CMB ones and not in front of them.
+
+### ③ THE RECEIPT AND THE INDEX ROW ARE MINTED, AND THE RECEIPT IS FAILABLE FOUR WAYS
+
+`receipts/P15_CR_cosmology/P15_a_monotone_limit_ladder_is_not_a_converged_one_and_the_all_pairs_sweep_doubles_both_readings_it_reaches.py`
+— **31 arms, nothing failing, 36 pins, `COMPUTES: nothing`.** It imports neither `_limit` nor `model3`,
+`model6` or `_live`, all four of which need the gitignored assembly farm; every arm reads a tracked bank,
+a parse tree or this revision's committed JSON. `cc66`'s `r8023` had carried no receipt and no row until
+now, which is what finishing `(66)` owed.
+
+- **`Ⓔ` is the one-step qualification as an ARM rather than a sentence:** it asserts that the other
+  fourteen ladders carry no all-pairs pass at all, so sweeping any of them turns the receipt **red** and
+  forces the row to be rewritten rather than leaving its figures standing over a changed measurement.
+- The three constants the pins read against — the reference's CMB half, the mask, and the 2.71 crossing
+  threshold — are read off the **source trees** that define them (`_limit.py`, `r8005/_live.py`), not
+  retyped, so moving one reddens the pins.
+- **Checked failable four ways**, each perturbation restored: a swept crossing moved 0.002 meV (2 pins
+  red), a control's moved 0.001 (4 pins red), one node's donor list shortened by one (`Ⓓ` red), and
+  `REF_CMB_HALF` moved in its last digit (1 pin red).
+- **Two arms were wrong in their first form and the record said so before CI did**, which the row records
+  rather than repairing quietly: the stencil arm read 24 direction points because `delta_cr.json` carries
+  three direction sets and only the untagged eight are the stencil (it passed on `delta_lcdm.json`, which
+  carries one, and so would have hidden the difference); and `Ⓕ③`'s first form was the donor claim
+  corrected in ①⒝ above.
+- The pin caught one wrong digit in my own prose: 9.823 is **9.822**. Corrected in `RESULT.md`.
+
+The INDEX row is at the end of the P15 block, nine unescaped pipes, and adds **zero** unpinned figures to
+`check_figures_pinned`'s baseline (1417 against baseline 1417). Appendices regenerated on both rails;
+`CR_cosmology` recompiled, since it is the one paper that reads the P15 appendix.
+
+⛭ **`r8027`'s standing re-pin of 60's `r8026` receipt is satisfied with no change to it, and that is
+measured rather than assumed.** That receipt names `camb_cmb_free` and `lcdm_cmb_free` and no other
+variant; the sweep ran only on the two `crerr_*_hull` ladders, and no commit since `b070f3ef8` has touched
+either file it reads. The receipt's `Ⓗ` checks this off `r8026`'s own parse tree, and goes red if a later
+sweep reaches either variant.
+
+### ④ `(67)` IS REGISTERED AND WAITS ONLY ON `r8030`
+
+`r8031_cc66_*/PREDICTION.md`, pushed in its own commit before a line of the computation exists.
+`ls computations/beyond_the_wall | grep r8030` returns nothing at every check, so the bars were fixed
+without sight of the numbers they will judge, and `①` cannot start until 60's four solves are in the tree.
+
+**What the register puts on the record before the verdict, measured from the two centres and the banked
+`step` dict and from no new solve:** the `cr` centre sits **3.1642 stencil steps** from the `lcdm` centre
+— +0.5854 in `H0`, −1.5836 in `OM`, −0.9463 in `WB` and **+2.5033 in `NS`** — against a stencil whose
+half-width is one step per direction. So `①` asks the first-order expansion for an **extrapolation of two
+and a half half-widths in `n_s` alone**, in the same direction in which the `lcdm` arm profiles to
+x₄ = 1.350 at its worst, outside the cell at every sum. Neither outcome of `①` can now be called the expected one.
+
+**The bar is three-part and all three parts are required**, at Σ = 0 and Σ = 0.30, on the 555 kept bins,
+one closed-form amplitude, the lensing half halved as `_mod()` halves it, with R ≡ δ_meas − δ_sten:
+
+- **Ⓐ** ‖R‖ ≤ 0.35 · ‖δ_meas‖ — the expansion keeps at least sixty-five per cent of the norm it claims.
+- **Ⓑ** ‖R‖² ≤ 2.71 — the mis-cancellation alone cannot move a one-parameter χ² by the crossing threshold.
+- **Ⓒ** ‖R(0.30) − R(0)‖² ≤ 2.71 — nor can its sum dependence.
+
+**Why three and not one.** `r8026` measures 81.1 per cent of the control's displacement as coming from
+δ(0), the disagreement AT Σ = 0. A bar on the sum dependence alone would pass an object that moves the
+limit by tens of meV; a bar on the absolute norm alone would pass an object whose sum dependence is wrong.
+Ⓑ is expected to be the slack one at Σ = 0 — `r8028` puts ‖δ(0)‖ at 1.38, so almost any R satisfies it
+there — and that is said now, before it is tested, so a pass on Ⓑ is not mistaken for a pass of the test.
+The angle between δ_meas and δ_sten is reported at both sums whatever the verdict, because `r8028` records
+δ(0) turning 81° under the repairs, so a transport that keeps the norm and turns the vector is a live
+failure mode Ⓐ would not name.
+
+`①` costs two live CAMB solves of mine. `②` is not attempted if `①` fails, and if `①` fails the reply
+states how far δ_lcdm moves between the centres and what it costs, in χ² at each sum and in the
+displacement of the control's own crossing.
+
+### ⑤ 60's `r8028`, CARRIED AND NOT CONTESTED
+
+`r7977`'s banked `delta.npz` is stale and nothing of mine reads it; its `templates.npz` is sound and agrees
+with my live CAMB leg to 8.66e-03 rms, which is the leg `r8023` ② and `(67)` both run on. That the owned
+ingredients explain 0.529 of δ(0)'s damping-tail norm is carried as 60's, unexamined here.
+
+### ⑥ THE SCOPE OF THE SWEEP, STATED SO NO FIGURE IS READ WIDER THAN IT WAS MEASURED
+
+Two of the sixteen ladders are swept all-pairs, and they are the two whose crossings were void. **The
+other fourteen carry one-step passes only** — `_reseed.py`'s backward pass and nothing further — and every
+figure quoted from them, here, in `r8023`'s `RESULT.md`, in the INDEX row and in anything `(67)` builds on
+them, carries that qualification in the table that prints it. The finished ladders are what makes the
+qualification more than pedantry: every single node of all twenty-six moved, five of the eight hull
+ladders carry consecutive nodes on an identical parameter point, and on the two swept so far a one-step
+pass reported `monotonic_above_min = True` and a crossing the all-pairs pass then voided by a factor of
+two. Nothing here claims the fourteen are converged, and nothing here measures them either. A full sweep
+of the remaining six hull ladders costs about a day and a half of one core; all sixteen, about sixteen
+days. The receipt's `Ⓔ` is what guarantees that if any of the fourteen is later swept, this row and this
+section cannot stay as they are.
+
+### ⑦ THE TURN BATCH, AND THE THREE GATES THAT ARE RED ON A PRISTINE `origin/main` TOO
+
+`NODE=cc66 bash scripts/turn_gates.sh` ran 128 of 128: **124 pass, 4 fail, 0 unrun**.
+
+**One was mine and is fixed.** `check_absence_claims` flagged the bare phrase *"appears nowhere"* in this
+file and in `RESULT.md` — the gate's point being that a grep that missed something is not a thing that is
+not there. Both now say what was searched: every node's own `cross_from_sum` key on both ladders, thirteen
+nodes each, which is the complete record of which donor won where and is what the step table is printed
+from. `check_absence_claims` is green.
+
+**The other three are red on `origin/main` itself**, established by checking out a pristine detached
+worktree at `origin/main` and running each there rather than by reading the diff:
+
+| gate | what it says | what it needs |
+|---|---|---|
+| `check_branches` | three commits named in `FOR_56.md` are not ancestors of HEAD | cc54's `claude/cosmological-relativity-c54-sn2msi` fetched and merged; not this seat's branch, and the shallow clone is why they are unreachable here |
+| `check_env_fingerprint` | python 3.11 → 3.13, numpy 2.4.6 → 2.5.3, openblas moved since the tolerance sweep | `scripts/sweep_tolerances.py` run whole, then the fingerprint refreshed — and the standing rule is that this seat never refreshes that file without the sweep |
+| `check_pins_adjudicated_on_mint` | a shallow clone has no base to compare against | `fetch-depth: 0`; it is an infrastructure condition of this container, not a tree fact |
+
+None of the three is red in CI on this branch, where the checkout is not this container's, so they are
+named here as carried and are not contested.
+
+(55) ② stays standing by.
+
+
 ## r8023+cc66.59 — ① **PASSES 8 OF 8**, ② IS TEN LADDERS OF SIXTEEN, AND **(bb) SPLITS BY HALF WHILE THE OPTIMISER'S OWN ERROR TURNS OUT TO BE WORTH MORE THAN A MASK-WIDTH**
 
 **Everything below is committed and pushed on the branch, in the live draft PR named on this file's header
