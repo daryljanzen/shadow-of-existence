@@ -15,7 +15,9 @@
  "chi2_tau": 0.001999030516688076,
  "cross_donors_done": [
   0.0,
-  0.03
+  0.03,
+  0.06,
+  0.1
  ],
  "cross_from_sum": 0.0,
  "cross_replaced": 1053.8766496172068,
