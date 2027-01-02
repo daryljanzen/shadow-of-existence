@@ -216,10 +216,10 @@ construction's protocol therefore reproduces the register's own yardstick, and e
 `δ`'s and not the reader's.
 
 ⚠ **The two `δ ≡ 0` controls do NOT agree with each other.** `camb_cmb_free` reads `46.300` meV and
-`camb_joint_free` `36.477` meV — `9.823` meV apart, the joint one tighter. An earlier section of this
+`camb_joint_free` `36.477` meV — `9.822` meV apart, the joint one tighter. An earlier section of this
 revision claimed they agreed to `0.462` meV; that claim was withdrawn when the backward pass moved both.
 Adding the nine lensing bandpowers to the same ladder with `δ` identically zero moves the read by
-`−9.823` meV, so that displacement is the lensing half's and not `δ`'s.
+`−9.822` meV, so that displacement is the lensing half's and not `δ`'s.
 
 ### ⑩ **(z) is REFUTED, at `56.233` meV**, and the `δ ≡ 0` arm says why
 
