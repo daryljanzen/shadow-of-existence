@@ -68,7 +68,9 @@ shows the second half of that is false. The final winning donor's step, rung by 
 
 The bottom rungs draw from **above**, not below, and |step| = 1 at **three of the twenty-six** — so the
 nearest neighbour IS the best donor at three nodes. What is true, and is what the finding needed, is
-narrower and stronger: **`+1` appears nowhere**, so the single donor `_reseed.py` can reach is the best
+narrower and stronger: **`+1` is absent from all twenty-six steps** — read off every node's own
+`cross_from_sum` key on both ladders, thirteen nodes each, which is the complete record of which donor
+won where and is the same record the table above is printed from — so the single donor `_reseed.py` can reach is the best
 donor at none of the twenty-six. |step| ≥ 4 at **17 of 26**. `RESULT.md` ⑧ and the receipt's `Ⓕ③` both
 carry it in that form, and the receipt's own stem records that its first form was the wrong one.
 
@@ -227,6 +229,28 @@ two. Nothing here claims the fourteen are converged, and nothing here measures t
 of the remaining six hull ladders costs about a day and a half of one core; all sixteen, about sixteen
 days. The receipt's `Ⓔ` is what guarantees that if any of the fourteen is later swept, this row and this
 section cannot stay as they are.
+
+### ⑦ THE TURN BATCH, AND THE THREE GATES THAT ARE RED ON A PRISTINE `origin/main` TOO
+
+`NODE=cc66 bash scripts/turn_gates.sh` ran 128 of 128: **124 pass, 4 fail, 0 unrun**.
+
+**One was mine and is fixed.** `check_absence_claims` flagged the bare phrase *"appears nowhere"* in this
+file and in `RESULT.md` — the gate's point being that a grep that missed something is not a thing that is
+not there. Both now say what was searched: every node's own `cross_from_sum` key on both ladders, thirteen
+nodes each, which is the complete record of which donor won where and is what the step table is printed
+from. `check_absence_claims` is green.
+
+**The other three are red on `origin/main` itself**, established by checking out a pristine detached
+worktree at `origin/main` and running each there rather than by reading the diff:
+
+| gate | what it says | what it needs |
+|---|---|---|
+| `check_branches` | three commits named in `FOR_56.md` are not ancestors of HEAD | cc54's `claude/cosmological-relativity-c54-sn2msi` fetched and merged; not this seat's branch, and the shallow clone is why they are unreachable here |
+| `check_env_fingerprint` | python 3.11 → 3.13, numpy 2.4.6 → 2.5.3, openblas moved since the tolerance sweep | `scripts/sweep_tolerances.py` run whole, then the fingerprint refreshed — and the standing rule is that this seat never refreshes that file without the sweep |
+| `check_pins_adjudicated_on_mint` | a shallow clone has no base to compare against | `fetch-depth: 0`; it is an infrastructure condition of this container, not a tree fact |
+
+None of the three is red in CI on this branch, where the checkout is not this container's, so they are
+named here as carried and are not contested.
 
 (55) ② stays standing by.
 

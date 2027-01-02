@@ -191,7 +191,10 @@ winning donor's step, node by node up each ladder:
 | `crerr_cmb_hull` | `+6` `+5` `+8` `−1` `−2` `−2` `−2` `−4` `−5` `−6` `−7` `−8` `−10` |
 | `crerr_joint_hull` | `+10` `+9` `−1` `−3` `−3` `−1` `−3` `−5` `−8` `−6` `−10` `−10` `−12` |
 
-**`+1` appears nowhere**, so the one donor `_reseed.py` can reach is the winner at none of the twenty-six.
+**`+1` is absent from all twenty-six steps** — read off every node's own `cross_from_sum` key on both
+ladders, thirteen nodes each, which is the complete record of which donor won where and is what the table
+above is printed from; the receipt's `Ⓕ③` asserts the same absence over the same record — so the one donor
+`_reseed.py` can reach is the winner at none of the twenty-six.
 The pattern is not "far below" everywhere, and this section does not say so: **the bottom rungs draw from
 ABOVE** (`+5` to `+10`), the top rungs from four to twelve steps **below**, and the middle from one to
 three below. `|step| ≥ 4` at **17 of 26** nodes and `|step| = 1` at **3**. At `crerr_joint_hull`'s
