@@ -166,10 +166,9 @@ every committed reading, which voided both crossings — `124.086` meV and `54.4
 that are each individually the wrong minimum.
 
 The cause is structural, and is now measured rather than guessed. Both earlier passes move **one step**:
-`_reseed.py` re-profiles a node from the node above it, `_broadcast.py` from the single best node. The
-winning basins are **six to twelve steps away**. `_cross.py` is the repair: for each node it restarts the
-profile from **every** other node's committed point, farthest first, and keeps the lowest — 156 profiles a
-ladder, 12 donors × 13 nodes.
+`_reseed.py` re-profiles a node from the node **above** it — donor step `+1` — and `_broadcast.py` from the
+single best node. `_cross.py` is the repair: for each node it restarts the profile from **every** other
+node's committed point, farthest first, and keeps the lowest — 156 profiles a ladder, 12 donors × 13 nodes.
 
 | | `crerr_cmb_hull` | `crerr_joint_hull` |
 |---|---|---|
@@ -184,14 +183,26 @@ ladder, 12 donors × 13 nodes.
 **Every node of all twenty-six moved.** The two void readings understated their limits by almost the same
 factor, from the same cause, which is what makes the cause structural and not a pair of accidents.
 
-The shape is the same at the top of both ladders: the winning donor sits six to twelve rungs **below** the
-node, the mid-ladder donors are the **worst** of the thirteen, and the nearest neighbour is never the best
-donor. At `crerr_joint_hull`'s `Σ = 0.5250`, the donor eleven steps below wins by `81.00` χ² while every
-donor from three to seven steps below returns `883` to `980` and the neighbour one step above returns
-`929.80`. A one-step pass cannot see any of that by construction.
+⛭ **AND THE DONOR THE ONE-STEP PASS USES IS THE BEST DONOR AT NONE OF THE TWENTY-SIX NODES.** The final
+winning donor's step, node by node up each ladder:
 
-⌗ **`cross_replaced` is NOT the pre-sweep reading.** It records what the LAST winning donor displaced, so
-on a node with several successive wins it holds an intermediate value; on four of the cmb ladder's nodes it
+| | rung 1 … 13 |
+|---|---|
+| `crerr_cmb_hull` | `+6` `+5` `+8` `−1` `−2` `−2` `−2` `−4` `−5` `−6` `−7` `−8` `−10` |
+| `crerr_joint_hull` | `+10` `+9` `−1` `−3` `−3` `−1` `−3` `−5` `−8` `−6` `−10` `−10` `−12` |
+
+**`+1` appears nowhere**, so the one donor `_reseed.py` can reach is the winner at none of the twenty-six.
+The pattern is not "far below" everywhere, and this section does not say so: **the bottom rungs draw from
+ABOVE** (`+5` to `+10`), the top rungs from four to twelve steps **below**, and the middle from one to
+three below. `|step| ≥ 4` at **17 of 26** nodes and `|step| = 1` at **3**. At `crerr_joint_hull`'s
+`Σ = 0.5250` the donor eleven steps below took `81.00` χ² off the incumbent before the donor ten steps
+below took a further `8.17`, while every donor from three to seven steps below returned `883` to `980` and
+the neighbour one step above returned `929.80`. A one-step pass cannot reach any of it by construction.
+
+⌗ **`cross_from_sum` and `cross_replaced` are the LAST win, not the only one.** Donors are tried
+farthest-first and a node can be taken several times, so `cross_from_sum` names the best donor — the last
+one to improve — and the steps above are best donors, not sole ones. `cross_replaced` is the value that
+last donor displaced, which is **NOT the pre-sweep reading.** On a node with several successive wins it holds an intermediate value; on four of the cmb ladder's nodes it
 sits within `0.08` of the node's own final reading. Every pre-sweep figure in this section is read off the
 run logs, which print the incumbent when a node is taken up. The same class of error as the `reseed_wins`
 key under-counting repairs across relaunches, corrected earlier in this revision.
